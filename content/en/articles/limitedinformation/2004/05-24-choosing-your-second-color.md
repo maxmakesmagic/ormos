@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/9e/9f/9e9f97d017416bca2546a0dc61751ede14ddc86929bee51fc9de14b9fd85437f.jpg)
 
+<div class="drop-cap">
+
 I hope you all had a great time at the *Fifth Dawn* pre-releases that took place this past weekend. If you didn't get a chance to play with the new cards yet you don't have long to wait until the set becomes legal for limited play everywhere. New sets always tend to impact limited formats fairly significantly but I think *Fifth Dawn* may do so more than usual with its focus on colour in a format that previously had no such emphasis. Sunburst especially will require a lot of cards from *Mirrodin* and *Darksteel* to be re-evaluated.
+
+</div>
 
 I'll be discussing *Fifth Dawn* a lot more over the coming months but this week we're still on the current format as it was a *Mirrodin-Mirrodin-Darksteel* draft pick that was the topic of last week's poll. For reference here is the situation I gave you to think about last week:
 

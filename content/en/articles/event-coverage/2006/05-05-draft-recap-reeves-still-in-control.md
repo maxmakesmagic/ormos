@@ -43,7 +43,11 @@ archive_source:
   sha256: a97d17a6fd5072dc96274e9f40e26461a24364b73f1141f8d86867c431ea4b1a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The secret is well and truly out. Neil Reeves turns into some kind of legend when he has cards in his hands. If you summon a second Neil Reeves, they both die. Luckily for everyone else at this Pro Tour, there can be only one. A few years back, Neil's laid-back style and southern drawl caused a few opponents to underestimate him, walking into a deadly trap. Today though, having represented the American national team at Worlds, Neil is as much of a threat as ever, but one unlikely to slip under the radar. ![](https://i.ormos.uk/48/7b/487b1d55eaa82f7e573b454aa5a3a05df8bb3c19420e97bd0525478a17d3e500.jpg)*Neil's controllish nature came through in the first draft.*
+
+</div>
 
 A control player at heart, when Neil sat down to draft he knew that he wanted to be going blue in some way shape or form. He finished second at U.S. Nationals with a monoblue control deck, he while he clearly wouldn't be looking to limit himself too much on colours in Prague, the combination of flyers, card drawing and counterspells was still one that the Arkansas native wanted to be in on.
 

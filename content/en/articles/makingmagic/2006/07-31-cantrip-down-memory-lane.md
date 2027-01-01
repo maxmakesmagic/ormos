@@ -86,7 +86,11 @@ render_recovery: []
 ---
 ![Flare](https://i.ormos.uk/f5/37/f537591ebcd597fd2ae7a79b6bbc1b713f076a149aeb3d368689e986cdc10e9f.jpg)
 
-Welcometo Cantrip Week! This week I'll be taking a look at the life and times of the little mechanic that could. Yes, today is all about a mechanic that really knows how to draw… fans. (Yes, be warned that there are more jokes like that coming. And if you didn't know that, welcome to “Making Magic”.) Cantrips have had a few more twists and turns behind the scenes than many of you might realize. So Cantrip, come on down – This is your life!
+<div class="drop-cap">
+
+Welcome to Cantrip Week! This week I'll be taking a look at the life and times of the little mechanic that could. Yes, today is all about a mechanic that really knows how to draw… fans. (Yes, be warned that there are more jokes like that coming. And if you didn't know that, welcome to “Making Magic”.) Cantrips have had a few more twists and turns behind the scenes than many of you might realize. So Cantrip, come on down – This is your life!
+
+</div>
 
 ### Catch Me If You Cantrip
 

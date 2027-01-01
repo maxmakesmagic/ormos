@@ -84,7 +84,11 @@ archive_source:
   sha256: bcf3fb26fb0d6dc27b114a5eacb4088256631811f600371b776f5cd05989a090
 render_recovery: []
 ---
+<div class="drop-cap">
+
 My original plan for this primer was to create a “Choose Your Own Adventure” format to walk you through the process of attending this weekend's [*Ravnica* Prerelease events](https://web.archive.org/web/20050919000000/http://archive.wizards.com/Default.asp?x=events/magic/prereleases). As I started to lay it out it became apparent to me that it was not going to be as easy I as I originally had hoped. The problem stems from having such a wide variety of ways to experience the event. Players have the choice of attending an event Saturday or Sunday in many areas, can play at Midnight Friday in others, can play Sealed Deck, Booster Draft, 3-person Team Sealed Deck, or even Two-Headed Giant. As I attempted to map out the article it quickly sprawled so far out of control that the diagram bore a striking resemblance to the NYC Subway system map.
+
+</div>
 
 Suddenly it dawned on me that the Prerelease itself was a Choose Your Own Adventure experience and there was no need for me to navigate the IRT line to the Bronx. I realized that my energy would be better expended on laying out your options and persuading you to attend. Not that you should need much convincing… I mean, if [this preview](/en/articles/arcana/2005/08-18-a-special-ravnica-preview) is any indication of the power level of the set (and from what I've seen, it most certainly is!) I would be surprised if people weren't lined up down the block when tournament organizers show up for business Saturday morning.
 

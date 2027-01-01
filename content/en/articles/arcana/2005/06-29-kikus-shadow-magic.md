@@ -60,7 +60,11 @@ archive_source:
   sha256: cbea86a7cdd949247a322eb6f45d00e6a0ee9b707a49a8d55378d2c0478c0adb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Legendary assassin **[Kiku, Night's Flower](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiku%2C+Night%27s+Flower)** uses magic instead of messy knives to kill, mystically animating her mark's shadow and forcing it to do the dirty work. She leaves a flower as a calling card; note how she seems to be dropping one on the viewer in her art (meaning the perspective is that of one who's being slain by her):
+
+</div>
 
 [Kiku, Night's Flower](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kiku%252C%2BNight%2527s%2BFlower)
 

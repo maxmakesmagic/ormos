@@ -116,7 +116,11 @@ render_recovery:
   - Whip of Erebos
   occurrences: 49
 ---
+<div class="drop-cap">
+
 It's rare to see Nightveil Specter, Scavenging Ooze, and Reaper of the Wilds all joining forces with Prognostic Sphinx and going on the warpath, but they certainly do in this deck. This is midrange at its finest, with a full complement of resilient threats that also play good defense, a light smattering of removal and disruption, and even seven Planeswalkers to turn board presence into card advantage. 
+
+</div>
 
  ![Reaper of the Wild](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Reaper%20of%20the%20Wild&options=) 
 

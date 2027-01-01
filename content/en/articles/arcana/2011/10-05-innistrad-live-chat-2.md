@@ -68,7 +68,11 @@ archive_source:
   sha256: f87778d148a3ce7c28211bd92284439135ed5cfe0ebea0852fcedfd7a6d2b539
 render_recovery: []
 ---
+<div class="drop-cap">
+
 How are you enjoying *Innistrad* so far? Do you have any questions about it? What if you could ask your question directly to **Mark Rosewater** (the design lead), **Erik Lauer** (the development lead), and **Brady Dommermuth** (the creative lead)?
+
+</div>
 
 The chat is on October 5 at 2:00 PM PDT. That's 5:00 PM on the East Coast, 9:00 PM GMT, and you'll have to figure it out for yourself for the rest of the world.
 

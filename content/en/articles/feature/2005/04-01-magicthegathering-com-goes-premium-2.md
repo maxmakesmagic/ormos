@@ -92,7 +92,11 @@ render_recovery:
   - Tooth and Nail
   occurrences: 1
 ---
+<div class="drop-cap">
+
 You knew it was destined to happen. We've been hiding it in secret messages for weeks. If you read the first letter in each column in order for the last sixteen weeks, for example, you'd notice it read: “Hey obsessive reader, here's a new secret; magicthegathering.com has found a way to let you pay through the nose for even more exclusive material.”) Yet ironically, I'm about to spend an entire article telling you why. But before I get to the reasons (and really, aren't we as a society way too hooked on motivations) let me explain what's happening. 
+
+</div>
 
 As of Monday, April 4th, **magicthegathering.com** is going to have a premium option. Premium option? Yes, basically if you give us money we're going make the site even better. Much, much better. Now I know what you're thinking. Is it even possible to make this site any better? At first blush you might assume no, but we've consulted with experts in online **Magic** content and we've discovered that with a lot of work and a lot of your money, that yes there is a way. I mean it better be for the amount of money we're going to charge. But enough of details that might dissuade you from the brilliance of this idea. 
 

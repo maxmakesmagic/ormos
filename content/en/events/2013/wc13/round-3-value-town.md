@@ -67,7 +67,11 @@ render_recovery: []
 
 * * *
 
+<div class="drop-cap">
+
 If there's one thing that **Magic** players like, it's value. Card advantage, enters-the-battlefield triggers, and two-for-one trades in cards.
+
+</div>
 
 You know. *Value.*
 

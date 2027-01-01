@@ -80,7 +80,11 @@ render_recovery: []
 
 *Editor's note: Regular columnist Scott Wills is taking a three-week break for his wedding and honeymoon. In the interim, Matthew Vienneau will be filling in on Limited Information.*
 
+<div class="drop-cap">
+
 It’s my third and final week here at Limited Information and it’s been a lot of work but also a lot of fun. The many forum posts and emails were very interesting and I wish I had a couple of more weeks just to write some follow-up columns on what I’ve been learning from all the readers. But the draft picks and qualifier Top 8s take precedence, so my collected wisdom will just have to wait until the next time Mr. Wills decides to get married.
+
+</div>
 
 ### The Qualifiers
 

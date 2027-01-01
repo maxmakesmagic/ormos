@@ -100,7 +100,11 @@ archive_source:
   sha256: 68ed41e2a71cfd55ed04ec0fa2cc6be58ed192af5ea68f2f0dacd1198c6eae1e
 render_recovery: []
 ---
-Welcometo *Tempest* Week! This week we'll talk about one of my favorite sets. *Tempest* will always hold a special place in my heart, as it was the first set I designed. I had created cards for *Alliances, Mirage, Visions,* and *Weatherlight,* but *Tempest* was the first set for which I functioned as a designer. In addition, it was the first set for which I ran a design group.
+<div class="drop-cap">
+
+Welcome to *Tempest* Week! This week we'll talk about one of my favorite sets. *Tempest* will always hold a special place in my heart, as it was the first set I designed. I had created cards for *Alliances, Mirage, Visions,* and *Weatherlight,* but *Tempest* was the first set for which I functioned as a designer. In addition, it was the first set for which I ran a design group.
+
+</div>
 
 ### It's in the Cards
 

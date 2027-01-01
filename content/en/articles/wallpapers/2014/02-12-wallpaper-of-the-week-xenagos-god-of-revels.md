@@ -52,7 +52,11 @@ archive_source:
   sha256: 3610c7a3ed0e0d1fa8a4fb844d8c78bb2e740eec6292368992d8e0b2ab7a3b58
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Jason Chan's Xenagos, God of Revels, from *Born of the Gods*. Enjoy.
+
+</div>
 
 <table><tbody><tr><td><img alt="Xenagos, God of Revels" src="https://i.ormos.uk/cb/4c/cb4cda9ee5ab1e8bef48cd7c43d213350c0099286d4dd8492bcd4cf00870585f.jpg"></td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Xenagos, God of Revels" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Xenagos%2C+God+of+Revels"></div>&#10;			</div>&#10;			</td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

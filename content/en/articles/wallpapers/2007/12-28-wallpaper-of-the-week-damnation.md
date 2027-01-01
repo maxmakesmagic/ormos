@@ -61,7 +61,11 @@ render_recovery: []
 ---
 *This article originally ran January 19, 2007*
 
-T this week's desktop wallpaper is Kev Walker's **Damnation** from the *Planar Chaos* set. Enjoy.
+<div class="drop-cap">
+
+This week's desktop wallpaper is Kev Walker's **Damnation** from the *Planar Chaos* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/8b/3f/8b3f867e8855adea0275c536259529a2289f4546543d573d4cf0a62d6ba67d28.jpg)
 

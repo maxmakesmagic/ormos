@@ -95,7 +95,11 @@ render_recovery:
   - Palladium Myr
   occurrences: 19
 ---
+<div class="drop-cap">
+
 Welcome to Metalcraft Week! I've written before about the story of metalcraft in development, but I'll go over it again here. A year or so ago, **Magic** producer Mark Globus was assigned the task of designing his own set as a research project. That set contained a mechanic called presence. It was much like threshold, except that instead of counting cards in the graveyard, it counted permanents under a player's control. When *Scars of Mirrodin* needed an artifact-matters mechanic, Mark Rosewater swooped in, crossed out the word "permanent" and replaced it with "artifact," and flew off into the night with his new mechanic.
+
+</div>
 
 ![](https://i.ormos.uk/74/47/74471e26157a7ded38bc0a5b7ad1b1a76e30e1553d30c05d5ce3f0642eebdd23.jpg) 
 

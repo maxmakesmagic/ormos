@@ -100,7 +100,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 True story time: I'm at work a few months back, and I get a call from the guys upstairs that I have a visitor. None other than the great Jay Moldenhauer-Salazar himself is in town visiting family, and has made time in his busy vacation schedule to visit my humble shop. I traipse upstairs to meet and greet, and I'm hit with this stunning gem:
+
+</div>
 
 “You're a lot more bald than your picture makes you look.”
 

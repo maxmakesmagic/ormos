@@ -68,7 +68,11 @@ archive_source:
   sha256: dd4f61a5b61d59a88cade7008d67a0647a496a52f710c606b691cb4978cfe49a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 T*he **Magic: The Gathering** game expands every year, introducing new worlds filled with deadly perils, new wars between ancient enemies, and fantastic new adventures. At the center is the **Magic** core set, representing the game in its purest form: evocative spells, menacing creatures, and infinite possibilities. But even at its core, the experience is ever changing. The **Magic** 2011 core set continues that tradition.* 
+
+</div>
 
 ***Magic** 2011* goes on sale in the **Magic Online** Store on Monday, August 2 at 9:00 AM PDT (16:00 UTC). ***Magic** 2011* becomes legal in ALL constructed formats following the July 28 downtime.
 

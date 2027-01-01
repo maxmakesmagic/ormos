@@ -68,7 +68,11 @@ archive_source:
   sha256: e14335b597b4f0ecfe3982e619c8169e437765d17bc86ef338683d96ba5d0647
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Remember when we announced *Alara Reborn* [way back when](/en/articles/feature/2008/10-20-announcing-alara-reborn)? 
+
+</div>
 
   
 

@@ -148,7 +148,11 @@ render_recovery:
   - Past in Flames
   occurrences: 261
 ---
+<div class="drop-cap">
+
 Welcome to Modern Week here on **MagicTheGathering.com**! [Modern](https://web.archive.org/web/20131019234943/http://www.wizards.com/Magic/TCG/Resources.aspx?x=judge/resources/sfrmodern) is a Constructed format wherein all core sets from *Eighth Edition* forward and all blocks from *Mirrodin* (the original *Mirrodin*) forward are legal. [Pro Tour Philadelphia](/en/events/2011/ptphi11/estratti-starts-modern-revolution-in-philly) offered us our first glimpse of the new Modern format. The Pro Tour was dominated by blisteringly fast combo decks that intended to win on the second, third, or fourth turns of the game. The combo-centric nature of the format was quickly remedied by [a big set of bannings](/en/articles/feature/2011/09-20-september-20-2011-dci-banned-restricted-list-announcement).
+
+</div>
 
 Wizards wants to make Modern less of a combo-oriented format. This allows creature-based strategies to race combo decks and supports a more play-friendly environment.
 

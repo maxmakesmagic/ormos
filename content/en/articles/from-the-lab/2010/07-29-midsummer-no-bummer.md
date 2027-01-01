@@ -145,7 +145,11 @@ render_recovery:
   - Wild Evocation
   occurrences: 129
 ---
+<div class="drop-cap">
+
 Hey all, and welcome back to the Lab! I've got a special treat for you all at the end of today's column, but you'll have to read to the end to find out what it is! Well, technically you don't. Party-poopers.
+
+</div>
 
 Seriously though, stick around for some wacky decks, wacky banter ... and a slight error from last week. Seven days ago I posed [three original formats](/en/articles/from-the-lab/2010/07-22-multi-magic-mayhem) for multiplayer, and was glad to see they were well received. As a giant fan of time travel in all mediums of fiction, I personally like Future **Magic** the most. Many readers loved Mind Swap **Magic**, but pointed out that I'd made a gratuitous error in its rules. For clarity's sake, here's what I said last week:
 

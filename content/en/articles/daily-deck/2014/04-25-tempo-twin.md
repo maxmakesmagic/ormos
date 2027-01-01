@@ -74,7 +74,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 At this point, Tempo Twin (a [Splinter Twin](https://web.archive.org/web/20140425000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) combo deck with a backup plan) is mostly a known quantity. While your opponent stockpiles removal in an attempt to stop your combo, you end up nickel and diming him or her out with [Snapcaster Mage](https://web.archive.org/web/20140425000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage), [Pestermite](https://web.archive.org/web/20140425000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestermite), and [Lightning Bolt](https://web.archive.org/web/20140425000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt). Oddly enough, it's very effective.
+
+</div>
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Young+Pyromancer)](https://web.archive.org/web/20140425000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer)
 

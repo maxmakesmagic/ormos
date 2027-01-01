@@ -71,7 +71,11 @@ archive_source:
   sha256: b92753669bfd8e877ff128539ef7ba97c646407ca1a438f4b136d8cfc830b8d7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Michael Komarck's planeswalking vampire **Sorin, Lord of Innistrad**, from *[Dark Ascension](https://web.archive.org/web/20120113000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/darkascension)*. Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

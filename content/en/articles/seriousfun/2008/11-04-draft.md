@@ -135,7 +135,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/f5/97/f597865c62b204f510de2c1e288e9b380dd290472291c627fdb80c12346f9586.jpg">&#10;      </div>&#10;      <div>&#10;        <i>The famous Snackpoint Charlie.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 I'm on location in Berlin this week, working on [coverage](/en/events/2008/ptber08/lsv-elves-equals-champion) for the Pro Tour. And while of course that means paying a lot of attention to the stuff actually going on at the Pro Tour, it also reliably means something else: drafting!
+
+</div>
 
 You'd think that after a ten- or twelve-hour day of watching people play **Magic**, writing about people playing **Magic**, editing and posting other peoples' writing about playing **Magic**, etc., the coverage team would be well and truly ready to put **Magic** aside and go grab a bite to eat. And of course there is dinner at the end of the day—we're very hungry—but it's often a rushed affair squeezed in between coverage and the ubiquitous coverage team draft.
 

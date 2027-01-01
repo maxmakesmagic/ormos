@@ -85,7 +85,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 For every set, we put together videos to explain keywords and mechanics. For core sets, that means we explain the basics for new players. So if you know a new player (or even someone who hasn't started playing **Magic** yet), here's what to show them!
+
+</div>
 
 ### A Planeswalker's Primer for Magic 2011: New Card Cycles
 

@@ -52,7 +52,11 @@ archive_source:
   sha256: 7932e7c92c5782ec6f6bbef2abc9ef496d5a5d3b887757a22d7206bf03256ec1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let's talk for a second about [Metallic Mastery](https://web.archive.org/web/20110405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metallic+Mastery), which represents the Phyrexians' ability to use the Mirrans' own technology against them.
+
+</div>
 
 ![Metallic Mastery](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Metallic+Mastery)
 

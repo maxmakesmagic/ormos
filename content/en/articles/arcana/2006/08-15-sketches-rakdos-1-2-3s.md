@@ -71,7 +71,11 @@ archive_source:
   sha256: f94a86f6b778158a07946d92bca7cc905d5644aad5d79a9279b9e6d5182545df
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's Rakdos Week, and today in lieu of a full edition of Rakdos-themed [Sketches](https://web.archive.org/web/20060815000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/fullarchive&tablefilter=sketches:), we're proceeding directly to the sketch-to-final-art process. Leave patience for the lawmages! Do not pass Go, do not collect $200—just stab that mouse button to go from initial submission to final art.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/4b/dd/4bdd195d39551ed3cd442572311a000c0bcd6222e920401ffbb3026726efc323.jpg"><br><i>Rakdos the Defiler sketches and art by Zoltan Boros &amp; Gabor Szikszai</i>&#10;					</td></tr></tbody></table>
 

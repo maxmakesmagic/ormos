@@ -94,7 +94,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 If there is one card that I’m associated with here at **magicthegathering.com**, it is [Morphling](https://web.archive.org/web/20070116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morphling). Which is odd, because it’s a card that I don’t play with a whole lot. 
+
+</div>
 
 ![Morphling](https://i.ormos.uk/40/b3/40b3cca43c57dd01cef837a9cc894192b2f689c19cc87f29db4bcd19292d570c.jpg)
 

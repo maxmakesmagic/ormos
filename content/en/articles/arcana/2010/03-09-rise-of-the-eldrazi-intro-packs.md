@@ -70,7 +70,11 @@ archive_source:
   sha256: a9207fa2f9e430fad092ea68c0da857cac57776d84f906228c0dc0fdba238e54
 render_recovery: []
 ---
+<div class="drop-cap">
+
 R*ise of the Eldrazi* previews start in just a few weeks. So before the preview season begins in earnest on March 29, we should probably get to showing off some of the action. Like the intro packs.
+
+</div>
 
 Hit it!
 

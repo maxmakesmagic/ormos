@@ -168,7 +168,11 @@ render_recovery:
   
   
 
+<div class="drop-cap">
+
 D*uel Decks: Knights vs. Dragons* comes out on Friday and, as the designer of the product, I get to talk a bit about it today as I take you on a tour of the sausage factory. With these articles, my methodology is as follows:
+
+</div>
 
 1.  Sit down to start writing. Bookend piece with profane (but tentative) title and "Until next time..." sign off.
 2.  Take a break to read everything ever published on the Internet.

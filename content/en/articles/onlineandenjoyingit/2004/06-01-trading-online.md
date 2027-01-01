@@ -80,7 +80,11 @@ archive_source:
   sha256: 6f4853d179953c6579e4d6ef23110862c41a6747518541635e6e41de750bca68
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Ever since Wizards of the Coast first assumed that no player would have access to four of every rare (thus reducing the importance of card balance), **Magic** players have been trading. Whether it's friends going through binders, professional dealers making markets in singles and sets, or just Benzo (for whom the deck was named) trading and selling any non-Black cards for tournament entry fees (since, after all, “More Swamps means more death!”), trading is as much a part of **Magic** as deck construction and playing.
+
+</div>
 
 Trading on MTGO is different in many ways from trading offline. Some of those differences are good; others not. Today we're going to look at how to trade, buy and sell on MTGO – how to get the best prices for your unwanted rares, how to raise two tickets quickly when you just want to get in the draft queue, and how to avoid getting ripped off.
 

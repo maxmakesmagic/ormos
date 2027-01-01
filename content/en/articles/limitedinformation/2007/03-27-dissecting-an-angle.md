@@ -76,7 +76,11 @@ archive_source:
   sha256: 37743ca9d18012443ab1c41d8976d6d4a0b2204495331473aab83cbdfdfcd39f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 First off, a few apologies about errors in my [last article](https://web.archive.org/web/20070327000000/https://magic.wizards.com/en/node/620421). In Exercise 1, you were meant to be on 11 life rather than 13 to make the blocking of the [Ashcoat Bear](https://web.archive.org/web/20070327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashcoat+Bear)s necessary. Most people figured this out for themselves, but I correct myself here to placate any irate or confused readers.
+
+</div>
 
 I had intended this week's installment to be a detailed draft walkthrough. However, due to the massive amount of response from both friends and the forums about my last exercise, I will discuss it in detail. It is not often you come across an example that appears so simple and yet is so deep. To my knowledge, no single play has been analysed in this much depth. To start with I present a slightly edited version (as I forgot to include some details last time).
 

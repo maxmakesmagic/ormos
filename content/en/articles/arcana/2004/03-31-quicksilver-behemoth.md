@@ -94,7 +94,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Flavor text is often used to fill gaps in a card's concept. For instance, the flavor text of Drill-Skimmer explains the idea behind its mechanic: Drill-Skimmer is untargetable when you control another artifact creature because, according to its flavor text, that kind of artifact creature generates a magnetic field that forms a protective shield when close to another of its kind. Flavor text might also be used to explain the card's illustration, or the reasoning behind its name.
+
+</div>
 
 But what if the card has no room for flavor text? Well, then you have to read magicthegathering.com.
 

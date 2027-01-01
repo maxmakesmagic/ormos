@@ -1191,7 +1191,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/87/72/8772b49b82a8025f59bddc847319d46129d229691d0dcf1c9902d46d8fc0ed64.jpg)  
 
+<div class="drop-cap">
+
  **Magic Online’s** vibrant and vocal community has always been willing to challenge the **MTGO** team. Now, it is the **MTGO** team’s turn to challenge the community. We have put together this special fun-filled competition to celebrate this spirited relationship.
+
+</div>
 
 Will your community team reign triumphant?
 

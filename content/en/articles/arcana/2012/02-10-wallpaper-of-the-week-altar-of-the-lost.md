@@ -71,7 +71,11 @@ archive_source:
   sha256: b3e74c277fd4dea9ef80aefe9a68372118427c2fae09d77466257d81ef5659af
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Daarken's wistful [Altar of the Lost](https://web.archive.org/web/20120210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Altar+of+the+Lost), from *[Dark Ascension](https://web.archive.org/web/20120210000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/darkascension)*. Enjoy.
+
+</div>
 
 <table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/5e/f0/5ef052656f1be6617e4f90469ce0f0cdc96f9a351e135ea3de01620d74d36cb9.jpg">&#10;							<img alt="Altar of the Lost" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/905_thumb.jpg"></a>&#10;					</td>&#10;					<td> </td>&#10;					<td><div><div><img alt="Altar of the Lost" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Altar+of+the+Lost"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 

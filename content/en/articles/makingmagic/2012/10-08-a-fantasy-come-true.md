@@ -76,7 +76,11 @@ archive_source:
   sha256: 4aea21c31179740b7e098c7b9060d77fd235dcf5df2deb7552095ba86d87513b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The Venn diagram of sports lovers and **Magic**: The Gathering players overlaps quite a bit, with "love of the game" coming in many forms for gamers. One such gamer near the very center of this overlap is [Mike Turian](https://web.archive.org/web/20130813010753/http://www.wizards.com/magic/magazine/archive.aspx?author=mike%20turian), **Magic** Pro Tour Hall of Famer and customer engagement systems manager here at Wizards of the Coast.
+
+</div>
 
 Mike, like most **Magic**-playing sports fans, loves to play in fantasy sports leagues. In fantasy sports, participants build and manage rosters of professional athletes and then compete against other owners by scoring points based on the performances of those athletes in actual games. Fantasy sports has revolutionized the way fans enjoy their favorite sports, with a staggering number of fans participating in fantasy leagues each year.
 

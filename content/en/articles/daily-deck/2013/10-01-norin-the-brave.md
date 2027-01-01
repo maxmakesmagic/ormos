@@ -114,7 +114,11 @@ render_recovery:
   - Surgical Extraction
   occurrences: 44
 ---
+<div class="drop-cap">
+
 Every time I think I've got Modern figured out, a new character shows up. This time, it happens to be everyone's favorite adventurer, none other than Norin the Wary. Norin made his debut in the flavor text of Alpha's Jade Statue, and his legacy continues in that vein. Finally, he got his own card in *Time Spiral* and was widely derided as one of the least useful cards in the set. 
+
+</div>
 
  ![Norin the Wary](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Norin%20the%20Wary&options=) 
 

@@ -132,7 +132,11 @@ render_recovery:
   - Hypnotic Specter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 During Dwarf Week, some readers might expect this column to go in-depth into the dwarf creature type and its prospects in a format such as tribal wars. But a quick look at Gatherer will really tell you all you need to know there. (Search for just "dwar" to get both singular and plural forms. Technically, this also lets in Mindwarper, who may or may not have dwarven relatives; but I'm sure most of you can handle the literary anomaly.) Dwarves could use a good tune-up as a creature type, and there are not too many different kinds of decks you can build if you've modeled your **Magic** career after Thorin Oakenshield.
+
+</div>
 
 While we wait for Wizards to correct this oversight – and not having read [whatever Mark wrote](/en/articles/makingmagic/2005/11-21-thirty-two-short-columns-about-dwarves) yesterday, I can only imagine they will someday – here is a great way to celebrate dwarfdom in your **Magic** group: short deck formats.
 

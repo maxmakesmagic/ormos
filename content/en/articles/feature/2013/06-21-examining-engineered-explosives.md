@@ -60,7 +60,11 @@ archive_source:
   sha256: e60fccc9e2ab1c037dbf83135dd32c4bdcebaa718f119995b5f9cc4917542b64
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There were a number of new art pieces on cards in *Modern Masters*, among them was a rare from *Fifth Dawn* called [Engineered Explosives](https://web.archive.org/web/20130621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engineered+Explosives).
+
+</div>
 
 Even though the new card is in *Modern Masters*, the art remained set on the plane of *Mirrodin*. If you look carefully in the art you can see the hexagonal metalic plates which make up the ground on *Mirrodin*.
 

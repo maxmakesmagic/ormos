@@ -76,7 +76,11 @@ archive_source:
   sha256: d8c0da6df2db8bb5755abc138a612c14fc57c21a4419592a31b2f0f6a18ff288
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Are you ready? It's here—the future has arrived. For the next few weeks we'll be leaving the basics behind and focussing on what *Future Sight* has brought to Limited. With the Prerelease behind us, it is time to look at the changes the new set has brought to the Draft environment. 
+
+</div>
 
 There was a [Pro Tour](/en/articles/event-coverage/undated/wafo-tapa-tops-them-all-2) whilst the Prerelease was being held, so I have yet to do a Sealed Deck—my first will probably be at [GP–Stockholm](/en/events/2007/stockholm07/tournament-information-side-events-entertainment-travel-information-contact) this Saturday. However, the Pros' favourite past time before evening falls at the PT is to draft, and I managed to squeeze six high-level drafts in, posting a 14-4 record against some of the world's best. Some of the drafts crawled to a halt as the site ran out of English packs, resulting in painfully slow picks whilst Masashi struggled to translate such new quirks as "Whenever a Rigger you control would assemble a Contraption, it assembles two Contraptions instead"... Six may be a small sample to work with, but it gave me a good impression of what the future has brought.
 

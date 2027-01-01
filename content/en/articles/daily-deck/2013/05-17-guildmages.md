@@ -102,7 +102,11 @@ render_recovery:
   - Sundering Growth
   occurrences: 45
 ---
+<div class="drop-cap">
+
 Today's deck, played by mtgo4macplz, is definitely my kind of deck. In addition to the newly printed Voice of Resurgence and Ready & Willing, this deck uses both Korozda Guildmage and Vitu-Ghazi Guildmage, which have not seen much play since their printing in *Return to Ravnica*. 
+
+</div>
 
  ![Vitu-Ghazi Guildmage](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Vitu-Ghazi%20Guildmage&options=) 
 

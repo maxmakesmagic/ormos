@@ -726,7 +726,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The only set specifically designed for casual play, *Unglued* has some intriguing mechanics that will surely alter the course of a typical game—yet, a bit surprisingly, it doesn't have that much to offer in the way of combo pieces. A careful examination of the set reveals a few hidden gems, though, including one infinite damage loop—
+
+</div>
 
 What?
 

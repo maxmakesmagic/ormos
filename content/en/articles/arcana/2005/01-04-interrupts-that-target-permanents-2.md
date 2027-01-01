@@ -52,7 +52,11 @@ archive_source:
   sha256: 278e11a4da81098e0e7abd20ec55ee2787b94743dd9bf4717e5b5512a2e8c585
 render_recovery: []
 ---
+<div class="drop-cap">
+
 [Avoid Fate](https://web.archive.org/web/20050104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avoid+Fate) and [Ring of Immortals](https://web.archive.org/web/20050104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ring+of+Immortals) are *Legends* cards that could, according to their printed text, counter interrupts or enchantments that target permanents you control.
+
+</div>
 
 ![Ring of Immortals](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ring+of+Immortals)
 

@@ -70,7 +70,11 @@ archive_source:
   sha256: afb5cf15c0d3bd0f0f9a0f216b521b75338bb6c6a0495e34d57ca8e15d0addc7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let's talk about your PS3 Home space. (If you have one. If you don't have one, you can at least look at some pretty pictures.) Anyway, your Home space. Do you think it's cool enough? Does it, for example, resemble a huge, cool castle, brimming with **Magic** statues, art, and minigames?
+
+</div>
 
 ![](https://i.ormos.uk/bd/e0/bde00499c51c8eb0dc5cfb53bfd331ba30017e45e9c9ac850676fc1c16aad36d.jpg)  
 

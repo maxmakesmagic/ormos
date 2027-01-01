@@ -94,7 +94,11 @@ Team Ireland
 
  
 
+<div class="drop-cap">
+
 Alvin Orri Gislason, Captain of Team Iceland, was walking on sunshine. After shocking the world by making it out of the first round of pool play, they had defeated Israel and now were just one match win away from a place in Sunday's Top 8. If they could defeat France, one of the heavy favorites this weekend, they would be a lock. If not, they still had a second chance in the final round of the day!
+
+</div>
 
 Contrast that with Team France. Anything less than Top 16 would have been a disappointment for them, and then they'd dropped their first round against Greece and had their backs against the wall. A loss here, and they would spend their Sunday on the sidelines.
 

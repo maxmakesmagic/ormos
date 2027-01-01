@@ -68,7 +68,11 @@ archive_source:
   sha256: 3c5d1648ed41348760fc0cb56063bea5ff99a197c464d31075ec3ff9997abd08
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Now is the time to free your brain of the shackles of conventional deck building! Check out every card in the [*Innistrad* card image gallery](https://web.archive.org/web/20110922000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/innistrad/cig) and get your mind ready to enter the gothic horror world of vampires, spirits, werewolves, and dark transformations at the [*Innistrad* Prerelease this weekend](https://web.archive.org/web/20110922000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/prerelease-facts).
+
+</div>
 
 *   **Grand Prix Montreal (***Magic** 2012* Limited)**
 

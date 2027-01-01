@@ -1470,7 +1470,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Last weekend a couple high profile Nationals took place. Out of these, the [Japanese Nationals](/en/events/2007/jpnat07/champs-fall-rookies-rise-in-japan) as well as the [German Nationals](/en/events/2007/gernat07/veteran-stages-triumphant-return) were featured prominently on this very web site. I'm always happy to see tournament coverage, but I was a little disappointed to learn that the Dutch Nationals would not be covered on **magicthegathering.com** this year. The Dutch National Team won the Team Title at last year's World Championships, and some of the decks coming out of last year's Dutch Nationals significantly influenced the Standard metagame in the months after, and I don't think Dutch **Magic** has gotten *that* much worse since. Therefore, I will try to address the relevant Dutch Nationals in my column this week. I'll go over the Top 8 decklists and introduce the National Team.
+
+</div>
 
 But first, I will also share the results of my playtesting for Dutch Nats. I tried to play at least one match with every one of the major decks in order to get a feel for the metagame and to learn which decks I (dis)liked. I wrote down a couple quick thoughts on each of those decks, which is not much, but it still shows my opinion, which I'd like to share. You can find a sample decklist of each archetype in [this forum thread](http://forums.gleemax.com/showthread.php?t=897746).
 

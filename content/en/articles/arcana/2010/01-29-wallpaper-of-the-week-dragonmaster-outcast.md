@@ -60,7 +60,11 @@ archive_source:
   sha256: 6006e35619c3a99b63982b1e15de53c68d339cadf3991cd6e84cc83ab0562355
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Raymond Swanland's Dragonmaster Outcast art from *Worldwake*. Enjoy.
+
+</div>
 
   
 

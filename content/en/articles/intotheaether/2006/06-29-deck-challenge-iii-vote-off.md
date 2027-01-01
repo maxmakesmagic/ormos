@@ -1607,7 +1607,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Wow, I have to say the response to my third Deck Challenge was surprising… and a little horrifying. But in a good way—over 270 deck submissions was a testament to your enthusiasm for the contest, but plowing through all of them over the course of a few days was also a daunting task! I want to thank those who took the time to develop decks and send them in; it was great hearing from all of you!
+
+</div>
 
 I'm still a little bleary-eyed now as I sip some coffee, making the extremely difficult cut down to the final 4 percent. You all made it tough, because after cutting those who didn't follow Da Rules, and those who had shaky mana bases, I was still left with well over 150 decks that all looked like a lot of fun. I won't claim these are without a doubt the very best of the best that were sent in, but these are all submissions that captured my attention for one reason or another, and I wouldn't mind playing any of them. 
 

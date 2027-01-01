@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hey all, and welcome back! Hopefully you've spent the last two weeks with family and friends, as I have—hopefully without experiencing nearly every advisory the National Weather Service offers, as I have. And hopefully, like me, you were fortunate enough to spend time with friends playing **Magic**. Owing to the somewhat hectic and **Magic**-packed nature of my vacation, this week will be something of a grab bag.
+
+</div>
 
 First off, I want to thank everyone who has sent me an email, um, ever. I don't have the time to respond to very many of them, but I have read every single one of the hundreds of emails I've received about the column. I appreciate hearing your feedback about the column, but even more than that, I like hearing your stories, questions, and advice about playing casual **Magic**. Keep 'em coming—especially the questions, as I'm thinking of doing a mailbag column sometime soon. 
 

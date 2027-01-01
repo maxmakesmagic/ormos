@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: a5ff21347362bc0f6e9c983d70180be0721676e4fc183a318e2990ac852e2f37
 ---
+<div class="drop-cap">
+
 Early next week, the ballots for the 2012–13 class of the Pro Tour Hall of Fame will be going out to both the player and selection committees to determine who will be enshrined alongside the likes of Jon Finkel, Kai Budde, and dozens of the game's best and brightest. This year's ballot is a challenging mix of players looking to improve on last year's near misses, like Patrick Chapin and William Jensen, and players new to the ballot like Masashi Oiso, Kenji Tsumura, and Paulo Vitor Damo da Rosa.
+
+</div>
 
 ![](https://i.ormos.uk/54/f7/54f7774927d3ec2109efc9be9e4edd9372c731473e2da2414b458cf09ef7e073.jpg)
 

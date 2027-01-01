@@ -68,7 +68,11 @@ archive_source:
   sha256: ed4ee44e308236711b169707260b751b1a8acaee905b99ff88d140f958c3c2bd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There continents, three **Magic** champions. Last weekend showcased top players at Grand Prix Shanghai and the National Championships in Canada and Great Britain. Japanese superstar Yuuya Watanabe continued his dominance in core set Limited play with his [victory in Shanghai](https://web.archive.org/web/20110825000000/https://magic.wizards.com/en/events/coverage/watanabe-wins-showdown-shanghai), Marc Anderson was [crowned the top player in Canada](https://web.archive.org/web/20110825000000/https://magic.wizards.com/en/events/coverage/anderson-reigns-great-white-north), and Daniel Royde [won in Great Britain](https://web.archive.org/web/20110825000000/https://magic.wizards.com/en/events/coverage/daniel-royde-crowned-king-great-britain) by surviving a three-and-a-half hour final match!
+
+</div>
 
 *   **Grand Prix Shanghai (***Magic** 2012* Limited)**
 

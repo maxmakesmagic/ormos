@@ -68,7 +68,11 @@ archive_source:
   sha256: 160d889cf0776c22dbf0cb023f8f462975f8f13661b17875b45459d803e8ef47
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The [**Magic** Players Championship](https://web.archive.org/web/20120831000000/https://magic.wizards.com/en/events/coverage/watanabe-wins-magic-players-championship) is happening right now! See what sixteen of the best players in the world brought for Modern and what they drafted out of Cube. 
+
+</div>
 
 We also have the Top 8 decklists from some of the last Pro Tour *Return to Ravnica* PTQs. Enjoy! 
 

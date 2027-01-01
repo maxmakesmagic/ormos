@@ -60,7 +60,11 @@ archive_source:
   sha256: 9de0737ac5e8b5bad0e3b21e39e8b38ad8a85336ee80c54c890427f6827f6382
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The time has come to look ahead and peer into the future of the *Theros* block. Last week we announced all the details for *Journey into Nyx*. Let's take a look at the three pieces of key art for the sets in this block.
+
+</div>
 
   
 [![](https://i.ormos.uk/64/72/64721ee6f98f9dc4e8c3684a8eacf57b6b0faa39260fbc2a7b34d368d50e5b00.jpg)](https://web.archive.org/web/20131118000000/https://magic.wizards.com/en/node/648591)  

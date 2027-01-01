@@ -84,7 +84,13 @@ render_recovery:
   - Forest
   occurrences: 42
 ---
-![](https://i.ormos.uk/61/1b/611beef949f82562636f9bd4eefc72511dc5e687ada52a4b911f7aa0206bbf4a.jpg) Z**abutan Nemonaut** required an celestial event in order to make Top 4 but they would need to beat **Shenanigans** in order to have that shot. On the other hand, Osyp's team could likely draw in with a victory this round. Both teams were chock full of CMU/TOGIT members but the **Shenanigans** skewed more toward the Jersey based TOGIT while the Nemonauts had deeper CMU roots in Turian and Wise.
+![](https://i.ormos.uk/61/1b/611beef949f82562636f9bd4eefc72511dc5e687ada52a4b911f7aa0206bbf4a.jpg)
+
+<div class="drop-cap">
+
+Z**abutan Nemonaut** required an celestial event in order to make Top 4 but they would need to beat **Shenanigans** in order to have that shot. On the other hand, Osyp's team could likely draw in with a victory this round. Both teams were chock full of CMU/TOGIT members but the **Shenanigans** skewed more toward the Jersey based TOGIT while the Nemonauts had deeper CMU roots in Turian and Wise.
+
+</div>
 
 ### Game 1
 

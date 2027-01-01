@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 You want the card? You get the card!
+
+</div>
 
   
   

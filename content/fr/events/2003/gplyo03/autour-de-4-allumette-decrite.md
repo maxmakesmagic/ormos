@@ -54,7 +54,13 @@ render_recovery: []
 ---
 ### Jeu Un
 
-![](https://i.ormos.uk/66/92/6692990ac0873a828a3de65a63de21a3587c33311c5350c0fc5e94a0fec23f8b.jpg) Recevoir un match loss a parfois du bon. Plutot que devoir me concentrer sur la suite de mon tournoi, je me retrouve charge dune mission biuen plus amusante, couvrir un match de Wielfried Ranque…. Le ranko-bongo, le seul et l'unique, specialiste du quatres couleurs equilibrees avec des cartes a deux manas colorees
+![](https://i.ormos.uk/66/92/6692990ac0873a828a3de65a63de21a3587c33311c5350c0fc5e94a0fec23f8b.jpg)
+
+<div class="drop-cap">
+
+Recevoir un match loss a parfois du bon. Plutot que devoir me concentrer sur la suite de mon tournoi, je me retrouve charge dune mission biuen plus amusante, couvrir un match de Wielfried Ranque…. Le ranko-bongo, le seul et l'unique, specialiste du quatres couleurs equilibrees avec des cartes a deux manas colorees
+
+</div>
 
 Ceci dit, si le 5-5-4-4 lui reussit admirablement, les bases de mana plus conventionnelles ne lui reussissent pas aussi bien
 

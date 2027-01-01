@@ -62,7 +62,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 The [2005 Magic Invitational](/en/events/2005/mi05/soh-rides-online-skills-to-victory) may be over, but you still have a chance to influence future sets of **Magic**. 
+
+</div>
 
 **[Vote now](/en/events/2005/mi05/vote-for-2005-invitational-cards)** for your favorite card submitted by this year's Invitationalists, and make your mark on the game! Watch Brian David-Marshall's [The Week That Was](/en/articles/theweekthatwas) column for the announcement of the winner of the fan vote. 
 

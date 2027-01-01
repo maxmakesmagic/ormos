@@ -56,7 +56,11 @@ render_recovery: []
 
   
 
+<div class="drop-cap">
+
 Traditionally a **Magic** powerhouse, the United States hadn't won a single Pro Tour in 2005 when the [Pro Tour came to Philadelphia](/en/events/2005/ptphi05/szleifer-seizes-sunday) in 2005. But young Gadiel Szleifer changed that, defeating Kenji Tsumura in the finals, three games to two.
+
+</div>
 
 Of the 311 players in the tournament, only 40 of them left Philadelphia without a prize check, thanks to the one-time-only "skins" payout, which gave a prize for a match win in any round, while the triple elimination took care of winnowing down the field.
 

@@ -50,7 +50,11 @@ archive_source:
   sha256: 6ce703874f1e2ac57630589880fdfd17c855ee766be7a3a3373dc1f0d0c59749
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last weekend, Tyler Lytle piloted Black-Red Zombies to a win at [Grand Prix San Antonio](/en/events/2012/gpsan12/lytles-zombies-big-in-texas). If you are interested in qualifying for Pro Tour *Gatecrash*, though, you will be more interested to check out the decklists and strategies from [Grand Prix Taipei](/en/events/2012/gptai12/mihara-triumphant-in-taipei), won by Japan's Makihito Mihara. Why? Because PTQs are also *Return to Ravnica* Limited! Find a PTQ near you with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#gtc). In the meantime, see what other people are putting together in this season's PTQs with the decklists here. Enjoy! 
+
+</div>
 
 *   **Pro Tour *Gatecrash* Qualifier Season (Standard)**
 

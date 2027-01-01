@@ -76,7 +76,11 @@ archive_source:
   sha256: b9001a9ca33d9267573c55065c90ef58dd503dd3c9b9c3abf930e242f5f0fdea
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Lord Week. This week, we'll be exploring the long-standing tradition of creatures that support and boost members of a specific tribe. Since this is a design column, I thought I'd stroll through **Magic** history and look at how lords have been designed over the last nineteen years (okay, almost—**Magic** turns nineteen in July).
+
+</div>
 
 Before I do that, let me clarify a few things. When I say "lords," I am defining them as creatures that boost all the creatures (nowadays usually ones you control) of one or more creature types. I am not talking about noncreature cards that do this or about creature cards that themselves are boosted by the number of creatures you have of a particular creature type.
 

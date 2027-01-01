@@ -80,7 +80,11 @@ archive_source:
   sha256: f9fb5968d71f64dace8e3bedd7f32c48f680cfe6184bf8efe1d63663a647a2ca
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to MaGo Week! Unfortunately, due to some sort of interpreter snafu, “MaGo Week” has been translated as “Wizard Week” in English. Those of you who speak Portuguese or Italian, though, know where it's at! “MaGo” is more accurately translated as “mage,” which is how it's used in Spanish card titles (but not Spanish creature types). However, in both Portuguese and Italian, the creature type “Wizard” actually appears on cards as “Mago.” It was nice of Scott Johns to name an entire week after me, but next time maybe he could include the whole globe in the celebration of my excellence at being me. (No one does it better!)
+
+</div>
 
 Of course, I'm not the only MaGo to be feted today. *Time Spiral* Wizards that show up in the following combos include [Lim-Dul the Necromancer](https://web.archive.org/web/20061030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lim-Dul%2Bthe%2BNecromancer); [Endrek Sahr, Master Breeder](https://web.archive.org/web/20061030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endrek+Sahr%2C+Master+Breeder); [Mangara of Corondor](https://web.archive.org/web/20061030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mangara+of+Corondor); [Magus of the Mirror](https://web.archive.org/web/20061030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Mirror); [Magus of the Candelabra](https://web.archive.org/web/20061030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Candelabra); and [Magus of the Disk](https://web.archive.org/web/20061030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Disk) (which my Brazilian friends will recognize as the outstandingly named “Mago do Disco”). Even [Tidal Visionary](https://web.archive.org/web/20061030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidal+Visionary) makes an appearance!
 

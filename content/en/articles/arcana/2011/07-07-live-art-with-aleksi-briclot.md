@@ -75,7 +75,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 At Grand Prix Gothenburg, way back in 2010, **Magic** fans got a special treat: the chance to watch artist extraordinaire Aleksi Briclot illustrate a ***Magic** 2012* card in real time, in person. That card was Chandra's Phoenix, and at the time nobody, including Aleksi, knew what it did. All they had was the art description:
+
+</div>
 
 > Color: Red creature  
 >  Location: Mountain area  

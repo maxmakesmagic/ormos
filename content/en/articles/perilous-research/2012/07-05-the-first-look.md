@@ -89,7 +89,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hello and welcome to Perilous Research, the newest column here on **DailyMTG.com**. Perilous Research is a column dedicated to the competitive world of **Magic Online**. Each week, I'm going to look at Daily Event results and explain how decks have changed from the week before. This column is an incredible tool for players looking to improve their results in competitive play. A quick read every week will give you a solid understanding of the metagame in all Constructed formats on **Magic Online**.
+
+</div>
 
 ![](https://i.ormos.uk/49/17/4917ed7ec03fcd62fac8445169d3ba2b12c2496b5ed67ce18a061bf0a86aac1c.jpg)
 

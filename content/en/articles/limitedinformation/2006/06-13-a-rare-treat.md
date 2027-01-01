@@ -84,7 +84,11 @@ archive_source:
   sha256: 8f271dc1446a31e7aaceb7284d94e76e13910261be0c3c4b7c7bfc478056d4d7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hey there, welcome to Super Happy Fun Splashy Rare week! I'm sure my colleagues will be discussing the myriad ways to get Akroma into play. Perhaps something on the art, and how the dev team came to that exact casting cost and ability set will also be said. In Limited Information though, all we're curious about is how good a fancy-pants rare is in your deck. Or, how good is it in your hand? (Hint: not very.) No one's denying a 6/6 flying, first strike, double-pro, heaven-wrought, Ixidor-wrought, beast of earthly delights is a good card in the abstract, but how does Akroma play out in practice? For that matter, how do all these glossy rares do in the field? It's not a simple question; rarity is tricky subset of cards for Limited play. They're certainly exciting and different, but are they *good*?
+
+</div>
 
 [Akroma, Angel of Wrath](https://web.archive.org/web/20060613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%2C+Angel+of+Wrath) is one of flagship splashy rares of recent memory. She's big and game winning, but in practice, really wasn't worth the effort to use in draft. After all, in *Legions*, you already had things to do at eight mana…
 

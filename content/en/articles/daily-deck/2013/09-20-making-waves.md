@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The cards [Master of Waves](https://web.archive.org/web/20130920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves); [Thassa, God of the Sea](https://web.archive.org/web/20130920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thassa%2C+God+of+the+Sea); and [Bident of Thassa](https://web.archive.org/web/20130920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bident+of+Thassa) all look very appealing to me, both by themselves and in concert. After reading [Caleb Durward's article on](http://www.channelfireball.com/articles/spoiler-spotlight-thassa-god-of-the-sea/) [Thassa](https://web.archive.org/web/20130920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thassa%2C+God+of+the+Sea), I was inspired to brew up a similar list. I liked a lot of what Caleb had going on, and decided that taking advantage of [Master of Waves](https://web.archive.org/web/20130920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves) (which may not have been previewed by the time Caleb wrote his article) was a good direction to go. 
+
+</div>
 
 ![](https://i.ormos.uk/e6/8c/e68c133d84c5ffbac98daee76e28d10ae28b4e6a0236a0baf92024d454478d9e.jpg)
 

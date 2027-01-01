@@ -686,7 +686,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 OK! A fresh, new week! Let's dip into the ol' mailbag and see what comes up!
+
+</div>
 
   
   

@@ -134,7 +134,11 @@ render_recovery:
   - Duplicant
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome to another edition of [Sketches](https://web.archive.org/web/20080520181337/http://www.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:)! This week we take a look behind the scenes at the art of *Fifth Dawn*'s **[Relentless Rats](https://web.archive.org/web/20040609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relentless+Rats)** by Thomas M. Baxa. [Relentless Rats](https://web.archive.org/web/20040609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relentless+Rats) was a card that designer Brian Tinsman had to fight hard to keep in the set. Today we get a special perspective from the art end of things -- the artist's! Below, Tom Baxa shares his thoughts about the creation of the piece.
+
+</div>
 
 ### 1\. Art Description
 

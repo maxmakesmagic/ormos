@@ -76,7 +76,11 @@ archive_source:
   sha256: 1641931bd55c724baf04fe56195352cc50f2623455fa67e0c280a9d1a9d22b1c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hey-o!
+
+</div>
 
 ![back_to_basics](https://i.ormos.uk/5a/5a/5a5ae620d9ddc3713a81c6eac77121db1a2028a08321a2bae3e664071bb16de1.jpg) I’m Quentin Martin, and I’ll be your source of all Limited information for the foreseeable future. I suppose a brief introduction is necessary so I’ll present my credentials for your conscientious approval. I started playing when Ice Age was still for sale in the shops and before anyone had even thought about drafting. I played my fair share of PTQs starting from back when Urza’s Saga was legal. My first Pro Tour was Invasion Block Constructed in Tokyo when I was sixteen. Like most players, I failed to make day two and simply enjoyed being in Japan. Since then, I’ve put up several successful Grand Prix finishes including four Top 8s. I finally made it to the Sunday stage of the Pro Tour in Prague last year, and, if you read [BDM’s “What If?” Week article two weeks ago](/en/articles/theweekthatwas/2007/03-02-a-sliver-in-time), almost made a return to it in Geneva. I started off, as I think most people tend to, by playing Constructed; it wasn’t until I attended my first Nationals that I found my way into a draft. But times have changed and now forty-card decks are my specialty, fortunately deemed good enough by the powers that be to enable me to pass on the knowledge I’ve acquired to you. 
 

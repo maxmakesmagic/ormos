@@ -81,7 +81,11 @@ render_recovery:
   - Nykthos, Shrine to Nyx
   occurrences: 7
 ---
+<div class="drop-cap">
+
 As has become tradition over the past few sets, I like to highlight the very cool peek at how the premium foil cards are produced by highlighting the layer which gives them their reflectiveness.
+
+</div>
 
 I posted on Twitter asking for a few ideas as to what to show you and got a slew of responses, I've taken some of them and here they are!
 

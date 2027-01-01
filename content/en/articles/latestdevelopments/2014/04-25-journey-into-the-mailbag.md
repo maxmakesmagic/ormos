@@ -78,7 +78,11 @@ archive_source:
   sha256: 88f7a085b44d3296426911de9913c002028f3625420445d1049dafa4b018d7a1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As you all get ready for the *Journey into Nyx* Prerelease, I wanted to take a week and answer a few questions that my twitter followers had about *Journey into Nyx*, and **Magic** Development as a whole:
+
+</div>
 
 > [samstod @samstod](https://twitter.com/samstod)
 > 

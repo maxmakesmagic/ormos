@@ -212,7 +212,11 @@ render_recovery:
   - reconstructeddecks@gmail.com
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Each time a new **Magic** set rolls around, players across the world begin tinkering with new decks. This is especially true with how *Return to Ravnica* block is structured and the advent of *Gatecrash*. I mean, did you hear the news that there are five new guilds?!? 
+
+</div>
 
 ![](https://i.ormos.uk/6b/84/6b846bada9bb4f988da9f57dcf902b6701afaa6ece089726e5f64708f87f4c43.jpg)
 

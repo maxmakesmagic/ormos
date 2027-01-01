@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 My Monday-colleague here on DailyMTG.com, Mark Rosewater, likes to talk about design. Surprise, surprise—Mark is the lead designer for our favorite game, and passionate about not just **Magic** design, but how things come together, aesthetically and otherwise, in general. Not limiting himself to **Magic** design, or even game design, Mark has written as far afield as designs at Apple, a consumer-facing company that just makes stuff that they think is cool. Some of those heretofore un-heard-of incarnations of cool have been the iPod, the iPhone, the iPad .... innovators that have spawned endless imitators. Apple have become dictators of hip as much as purveyors of personal computers in recent years—some kind of electronic Blair Waldorf—and in many ways (thank Granny Goodness for some of them) have reimagined, then remade, the world in their own, increasingly gorgeous image. You know, like Blair Waldorf.
+
+</div>
 
 You know what Steve Jobs's big innovation was to the personal computer on the way back up?
 

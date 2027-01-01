@@ -68,7 +68,11 @@ archive_source:
   sha256: f5f6112f4ad96e09f2c25096290096e1c87744533b74822893b9577debc0f3a2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When it comes to the animal kingdom, we cover a very wide swath of both the familiar Earthly animals as well as the broad range of mythical and magical animals. From the smallest germs to the massive Krakens. Today though we're going to look at a rather small branch of Magic's creature tree of life: Echinoderms.
+
+</div>
 
 Echinoderms are a phylum of marine animals where the animals are recognizeable by their "radial symmetry" to include sea urchins, sand dollars, sea cucumbers, and... starfish!
 

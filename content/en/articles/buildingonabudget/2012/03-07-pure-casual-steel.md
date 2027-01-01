@@ -81,7 +81,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hello and welcome to Fate Week here on **DailyMTG.com**. I've wanted to write about [Puresteel Paladin](https://web.archive.org/web/20120307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puresteel+Paladin) for some time, but the card has always been in high demand. [Puresteel Paladin](https://web.archive.org/web/20120307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puresteel+Paladin) strategies have fallen out of favor since the release of *Dark Ascension* and the card has become significantly easier to acquire through trading.
+
+</div>
 
 Traditionally, Puresteel decks have been white-blue, playing blue for cards like [Trinket Mage](https://web.archive.org/web/20120307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinket+Mage), [Invisible Stalker](https://web.archive.org/web/20120307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invisible+Stalker), and [Ponder](https://web.archive.org/web/20120307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder). Today, I'd like to experiment with a white-black version of the deck.
 

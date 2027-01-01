@@ -150,7 +150,11 @@ render_recovery:
   - Pyroclasm
   occurrences: 242
 ---
+<div class="drop-cap">
+
 Hello and welcome to another edition of Building on a Budget. I hope all of you got to make it out to the prerelease last weekend. Prereleases are a great first chance to better understand a new set. I'm still a big proponent of the new rules changes and I'm happy I got to play in my first sanctioned event with them.
+
+</div>
 
 [Last week](/en/articles/buildingonabudget/2009/07-08-warp-world-revolution) I talked about Chris Boomer's Warp World Revolution. I was very happy with the response I got. A lot of you asked if I would further explore the options the deck might have after ***Magic** 2010* replaces *Tenth Edition* in Standard. For reference, here's the list we ended up with last week:
 

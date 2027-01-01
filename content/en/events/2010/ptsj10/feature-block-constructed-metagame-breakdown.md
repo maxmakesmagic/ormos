@@ -59,7 +59,11 @@ archive_source:
   sha256: 8b49d41634978a2b5633b3b57a5e0180b45792ebf7d06e51279d5143ce872af7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Three hundred ninety five players were in a tropical paradise. They were ready to play **Magic**. They were here to play *Zendikar* Block Constructed. This would be the only event with this format for the current Pro Tour season. Will the day be ruled by trimmed down standard decks? Or would new and exciting decks emerge from the newly explored format?
+
+</div>
 
 <table><tbody><tr><td><b>Archetype</b></td><td><b>Count</b></td><td><b>Percent</b></td>&#10;				</tr><tr><td>UW Control</td><td>95</td><td>24.05%</td>&#10;				</tr><tr><td>devastating red</td><td>57</td><td>14.43%</td>&#10;				</tr><tr><td>Monument green</td><td>43</td><td>10.89%</td>&#10;				</tr><tr><td>green eldrazi</td><td>34</td><td>8.61%</td>&#10;				</tr><tr><td>Koros</td><td>28</td><td>7.09%</td>&#10;				</tr><tr><td>Vampires</td><td>23</td><td>5.82%</td>&#10;				</tr><tr><td>GW Ramp</td><td>20</td><td>5.06%</td>&#10;				</tr><tr><td>Summoning Trap</td><td>20</td><td>5.06%</td>&#10;				</tr><tr><td>UGR Comet Storm</td><td>18</td><td>4.56%</td>&#10;				</tr><tr><td>UWG Control</td><td>17</td><td>4.30%</td>&#10;				</tr><tr><td>UGR Landfall</td><td>7</td><td>1.77%</td>&#10;				</tr><tr><td>UB Control</td><td>6</td><td>1.52%</td>&#10;				</tr><tr><td>UR Control</td><td>6</td><td>1.52%</td>&#10;				</tr><tr><td>UGB Landfall</td><td>4</td><td>1.01%</td>&#10;				</tr><tr><td>UG Control</td><td>3</td><td>0.76%</td>&#10;				</tr><tr><td>White Eldrazi</td><td>3</td><td>0.76%</td>&#10;				</tr><tr><td>Valakut</td><td>2</td><td>0.51%</td>&#10;				</tr><tr><td>Mono red</td><td>2</td><td>0.51%</td>&#10;				</tr><tr><td>RG LD</td><td>1</td><td>0.25%</td>&#10;				</tr><tr><td>Allies</td><td>1</td><td>0.25%</td>&#10;				</tr><tr><td>BG Landfall</td><td>1</td><td>0.25%</td>&#10;				</tr><tr><td>White Weenie</td><td>1</td><td>0.25%</td>&#10;				</tr><tr><td>GW Tokens</td><td>1</td><td>0.25%</td>&#10;				</tr><tr><td>mono white control</td><td>1</td><td>0.25%</td>&#10;				</tr><tr><td>UGR Jace</td><td>1</td><td>0.25%</td>&#10;				</tr><tr><td> </td>&#10;				</tr></tbody></table>
 

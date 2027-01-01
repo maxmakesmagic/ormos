@@ -75,7 +75,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Mono-Blue Devotion is dead.
+
+</div>
 
   
 

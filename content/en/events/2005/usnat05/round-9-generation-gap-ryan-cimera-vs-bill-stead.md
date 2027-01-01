@@ -320,7 +320,11 @@ render_recovery:
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/72/00/72005552e7321dd535cc746b79a4a81a6ee9601800b9763f859aced0bb5766c5.jpg"><br><i>Bill Stead gives the camera a big smile.</i></td></tr></tbody></table>
 
+<div class="drop-cap">
+
 Ryan Cimera is having one hot rookie year. Before this year's Extended PTQs he was merely a Friday Night Magic champion better known as btape, *Scourge* of the StarCityGames.com forums. But after Grand Prix-Seattle, with his first premiere event Top 8 under his belt, Ryan made sure the world stood up and noticed. He followed up with a Top 8 at Pro Tour-Philadelphia, cutting himself an impressive resume as a Constructed player before falling to eventual finalist Kenji Tsumura in the quarterfinals. Ryan is just 16 years old.
+
+</div>
 
 What can you say about Bill Stead? A Florida player "from way back," Stead is a Grand Prix Champion and reigning member of the U.S. National team. Brian David-Marshall, a guy who is at every premiere event, gives Stead an even more impressive pedigree: "He has great shirts and great sneakers. I love the red Chuck Taylors that are held together with just a string."
 

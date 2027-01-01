@@ -660,7 +660,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Heh heh heh. Oh, goody. It is time—finally—for intercolumnar war.
+
+</div>
 
 I've halfheartedly tried to strike up spats, feuds, and/or rivalries with my fellow columnists for ages, but they've never taken hold. Rosewater has too many other enemies to pay attention to the likes of me. Nate Heiss ran away in fear; the subliminal taunts (notice how I never openly mentioned him in any derogatory way) snapped him like a twig. I still can't touch Forsythe because although I broke into his house and recovered the negatives, I'm pretty sure he's got a set of prints stashed away. I've had to make do with being a menace to the greater **Magic** community as a whole.
 

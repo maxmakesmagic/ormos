@@ -68,7 +68,11 @@ archive_source:
   sha256: f70ad8e6c05e09ca1d9d805da323f236378161eadd65dd9c1717256135a41bd8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 San Francisco, California, played host last week to the [**Magic Online** Championship](/en/events/2014/mocs13/dam-crowned-magic-online-champion), won by Limited Player of the Year Lars Dam. Meanwhile, across the Pacific, Yuuya Watanabe won [Grand Prix Beijing](/en/events/2014/gpbei14/watanabe-does-wonders). That just happens to be his *seventh* Grand Prix victory (tying him with Kai Budde!) and *twentieth* GP Top 8! Wow! Congratulations, Lars and Yuuya! They will be going to Pro Tour ***Magic** 2015* in Portland this August, and you can join them by winning a Pro Tour Qualifier! The M15 PTQ season is Sealed Deck. Find a PTQ near you with [this handy link](https://web.archive.org/web/20140404000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/protour/qualifierlist#m15). Good luck; have fun!
+
+</div>
 
 *   **Grand Prix Beijing (Standard)**
     *   [Top 8 Decklists](https://web.archive.org/web/20140404000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpbei14/welcome#1)

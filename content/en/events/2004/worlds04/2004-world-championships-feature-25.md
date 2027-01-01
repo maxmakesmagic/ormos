@@ -75,7 +75,11 @@ render_recovery:
   - Shock
   occurrences: 27
 ---
+<div class="drop-cap">
+
 Tired of playing the same stock decks in Standard? Blue-red control offers a new option for people who aren't interested in playing the same decks of Standard. Team TOGIT worked with the Kai Budde to bring the newest deck tech to this year World Championships.
+
+</div>
 
 The deck isn't totally new, however, Mike Thicke piloted a similar deck to the Top 8 of Canadian Nationals. Also, Chad Ellis listed a similar deck in his Worlds Magic Online Qualifier article on magicthegathering.com, played by Norihito Nishimura. 
 

@@ -406,7 +406,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The *Weatherlight* Saga had a strong impact on the flavor of sets from *Visions* through *Apocalypse*. Over those years the crew of the skyship *Weatherlight* changed, but many characters are recognizable as being part of that famous crew.
+
+</div>
 
 Just about every one of the crew had one or more cards themed to their characters in name and art. Check out these crew members and the cards that were associated with them. (Note that most of the characters were not mages, so it is not assumed that they were able to *cast* these spells.)
 

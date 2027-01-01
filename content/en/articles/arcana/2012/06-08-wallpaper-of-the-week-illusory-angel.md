@@ -71,7 +71,11 @@ archive_source:
   sha256: fbe02a6b52dabaf6d0908aacf61390420d4f206f54a0532dd17db51d5a8e7689
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Allen Williams's [Illusory Angel](https://web.archive.org/web/20120608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusory+Angel), from the [*Planechase* (2012 Edition)](https://web.archive.org/web/20130519020142/http://www.wizards.com/magic/tcg/ProductArticle.aspx?x=mtg/tcg/planechase2012edition/productinfo) set. Enjoy.
+
+</div>
 
 [![Illusory Angel](https://i.ormos.uk/e1/49/e149305dd4dc247189a688fb50415791a56eeca39ae2bea3e2f2a4394a302824.jpg)](https://i.ormos.uk/75/80/7580c96a84684fc63479f77f10b7c2b83cf382533f11fc781a01a05ae316bd4f.jpg)
 

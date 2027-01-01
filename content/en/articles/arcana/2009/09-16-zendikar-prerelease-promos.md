@@ -71,7 +71,11 @@ archive_source:
   sha256: d750907f12009ee85a0dd10badddc4e5a8376a494203d3639bc04e73176d190a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hey! You! That's right, *you*, the one in front of the computer! Are you going to a [*Zendikar* Prerelease](/en/articles/event-coverage/undated/magic-the-gathering-prereleases-3) on September 26-27?
+
+</div>
 
 Oh, you haven't decided yet. Well, that's understandable. You're just waiting for something to push you over the edge. Well, how about the Prerelease foil? It looks like this, except that it's even cooler in person:
 

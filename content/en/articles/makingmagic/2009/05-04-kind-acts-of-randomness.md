@@ -94,7 +94,11 @@ render_recovery:
   - Wild Wurm
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Welcome to Cascade Week. This week we'll be exploring *Alara* *Reborn*'s new mechanic. Normally, I would use my column to explain the design of the cascade mechanic, but Tom did such a good job back when he [introduced the mechanic](/en/articles/latestdevelopments/2009/04-17-information-cascade) during preview weeks that I thought I'd go a different direction with my column today. Cascade is a very fun mechanic, yet it is also quite random. [Last week](/en/articles/feature/2009/04-27-an-outside-view), I touched upon randomness in gaming and I realized that it was a topic I've been itching to give its own column. I'll, of course, use cascade as one of my key examples of how to use randomness correctly.
+
+</div>
 
 **Roll of the Die** 
 

@@ -121,7 +121,11 @@ render_recovery:
   reason: The archived link runs JavaScript. The preview kept its text.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 This guy has been popping out of boosters since the inception of **Magic**: 
+
+</div>
 
  ![](https://i.ormos.uk/29/77/2977238a68483f9b4273657677fd02aa1a80d2f86b4e0dd8bfa3097ef5209102.jpg) 
 

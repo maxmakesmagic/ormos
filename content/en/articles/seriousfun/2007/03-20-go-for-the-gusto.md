@@ -79,7 +79,11 @@ render_recovery: []
 > *"We can afford to be quite bold...."*  
 > *– Dr. Chinnery, local vet*
 
+<div class="drop-cap">
+
 Jack held Ian's death in his hand: a pair of [Desperate Ritual](https://web.archive.org/web/20070320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desperate+Ritual)s, a [Seething Song](https://web.archive.org/web/20070320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seething+Song), and a freshly drawn [Kaervek's Torch](https://web.archive.org/web/20070320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kaervek%27s+Torch). He had enough mana to blast Ian out of existence. 
+
+</div>
 
 ![Kaervek's Torch](https://i.ormos.uk/91/7e/917ef99b7e5002427b285dae39d63307c2924dd289c65051d98f1bfdb2b65a84.jpg)
 

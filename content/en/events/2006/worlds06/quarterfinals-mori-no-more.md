@@ -318,7 +318,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Katsuhiro Mori calmly sat cross-legged on his chair as this Quarterfinal match was about to start. Twelve months ago he had been in a similar position, and in a year where Japan dominated the Worlds competition, he had been the player to lift the trophy as World Champion. Faced with the prospect of an incredible repeat, the Japanese pro was a picture of calm. He had been here before, and knew what to do.
+
+</div>
 
 <table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds06/QF_Lovett_Mori.jpg"><br><i>Reigning World Champion Katsuhiro Mori and rookie Nick Lovett square off in the Quarterfinals.</i></td></tr></tbody></table>
 

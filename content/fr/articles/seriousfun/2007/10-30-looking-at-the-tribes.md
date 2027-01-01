@@ -909,7 +909,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 *Lorwyn* est sorti, et tous les constructeurs de decks ont les doigts qui les démangent. Regardez toutes ces nouvelles cartes — tout cet impressionnant potentiel encore à l'état brut ! Vous avez déjà commencé à les jouer, mais leur puissance reste encore inconnue. Alors qu'allons-nous faire ? 
+
+</div>
 
 Nous allons organiser notre défi multijoueurs habituel, bien sûr ! Posons-nous tout de suite la question : 
 

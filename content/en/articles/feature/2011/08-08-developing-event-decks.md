@@ -68,7 +68,11 @@ archive_source:
   sha256: b91772244539f575a797c73df0f712bc9fdb75f5359b3fa22575d067c123fa7c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 M**agic** is super fun. Yay! Awesome! Let's go play some **Magic**!
+
+</div>
 
 Unfortunately, **Magic** is also super hard. Gah, jeez! I knew there was a catch!
 

@@ -89,7 +89,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Boggarts are naturally drawn to new sensations, which causes them to be sort of accidental kleptomaniacs. They don't *mean* to steal the delicious pie cooling on the kithkin windowsill—they just couldn't help themselves.
+
+</div>
 
 But there's one important rule among the boggarts: you have to share any new sensation you find with the rest of your warren. 
 

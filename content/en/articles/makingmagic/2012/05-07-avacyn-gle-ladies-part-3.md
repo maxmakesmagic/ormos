@@ -89,7 +89,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome to Pro Tour *Avacyn Restored* Week. This week, the site will be talking all about *Avacyn Restored* and the [Pro Tour that will use it](https://web.archive.org/web/20120507000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/avacynrestored12). To keep in tradition with my [last Pro Tour theme week](/en/articles/makingmagic/2012/02-06-dark-shadows-part-3), I'll be doing the third part of a three-part article of card-by-card stories of the set. Go read [Part 1](/en/articles/makingmagic/2012/04-23-avacyn-gle-ladies-part-1) and [Part 2](/en/articles/makingmagic/2012/04-30-avacyn-gle-ladies-part-2) first if you haven't yet.
+
+</div>
 
 ![](https://i.ormos.uk/fd/c3/fdc3fa5ecacf58a8068bc3e8679201c17b634b8a293087f09ac334b1abb8b0e6.jpg)![](https://i.ormos.uk/d9/e5/d9e5e7f1620b22390559238bbaa0bfb035a9c5c7753c09c699d36b27885a997d.jpg)
 

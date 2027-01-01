@@ -92,7 +92,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 After falling off for a bit, "Mono-Black" Devotion is back! As it turns out, splashing red and splashing blue are both options that help Mono-Black reclaim its top spot in today's metagame. Last week, [I covered Eric Froehlich's BR Devotion](/en/articles/daily-deck/2014/04-01-a-new-flavor-of-devotion), and today I have [Tamás Glied](https://web.archive.org/web/20140408000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/292#2)'s UB Devotion.
+
+</div>
 
 ![Ashiok, Nightmare Weaver](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Ashiok,%20Nightmare%20Weaver&options=)Under the screen name Mazuku94, Glied ran the tables with his version of devotion at the [**Magic Online** Championship](/en/events/2014/mocs13/dam-crowned-magic-online-champion). On top of the unusual choice to splash [Notion Thief](https://web.archive.org/web/20140408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Notion+Thief), Glied also had the full four [Ashiok, Nightmare Weaver](https://web.archive.org/web/20140408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashiok%2C+Nightmare+Weaver)s in his seventy-five! It's clear Glied was ready for control decks, but even though there were only four in the field, he still won all of his Swiss matches.
 

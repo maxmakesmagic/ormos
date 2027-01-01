@@ -84,7 +84,11 @@ archive_source:
   sha256: 3e1928c1d2e2ef237cf9aad3f5433341f88980f9ac4f234ee366e1b78a7000bd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hi there. I enjoy guiding you through *Magic* development stories week by week, showing you all the different paths and pitfalls, like your personal *Magic* development sherpa. But there are also several other *Magic* developers who work hard to make *Magic* as fun as it can be. These developers have a huge impact on every detail of making the sets great. And each *Magic* developer brings his or her own unique style to developing *Magic* sets and making the game fun.
+
+</div>
 
 This week I'd like to introduce you to the other *Magic* developers in more depth, and get some *Eventide* development stories from each one of them. I'll start by interviewing each member of the *Eventide* development team, then go to two more *Magic* developers with key *Eventide* contributions. You may be surprised to learn that developers focus a lot less on mana-costing than you might think, and focus a lot more on making sure that the sets are just plain fun to play, both inside of tournaments or outside of them.
 

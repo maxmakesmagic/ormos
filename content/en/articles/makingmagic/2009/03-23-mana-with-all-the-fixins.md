@@ -84,7 +84,11 @@ archive_source:
   sha256: f40b17e369982d67e8701899af1b0629fc2bd730a66ca60f97f3d14cc5aaf8ef
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Mana Fixing Week! This week we'll be talking about one of the important but more mundane parts of design. As I explained during [my first Nuts & Bolts column](/en/articles/makingmagic/2009/01-12-nuts-bolts-card-codes), the majority of design is about the minutiae. Yes, the splashy stuff sells the sets but making all the small pieces work together is actually the much more time consuming part of design. Mana fixing is definitely in the latter category. It's seldom the thing that draws attention to itself, but its execution has a great deal to do with whether environments (both Limited and Constructed) play well.
+
+</div>
 
 This, of course, begs the question: why are we even bothering to fix mana on a card by card basis? Shouldn't we fix it at a global level? This isn't the topic of today's column, so I'll just cut to the short answer: no, we shouldn't. **Magic**'s mana system is complex and has many moving pieces. It's doing valuable work; just leave it be. As they say, "If it ain't broke, don't fix it" (and yes, I am saying it ain't broke).
 

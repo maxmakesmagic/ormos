@@ -197,7 +197,11 @@ render_recovery:
   - Resounding Thunder
   occurrences: 207
 ---
+<div class="drop-cap">
+
 Hello to all Johnnies! (Don’t worry, other psychological player profile types, you’re also welcome here!) I'm still riding some of the Grixis-y steam from last week, so I’ll start off today by wishing you all a happy Halloween! I hope you’ve all picked out a **Magic**-related costume, such as Kamahl, Pit Fighter, Psychatog, or Barbed Lightning. And no changeling shenanigans are allowed! I felt bad about potentially scaring away all my candy customers with my spooked-up laboratory after last week, so I have taken down nearly all the scary decorations (my endless closet appears to be permanent) and filled my inviting lab windows with decks galore.
+
+</div>
 
 For those who aren’t aware, today marks another installment in the extremely fun House of Commons series kicked off by [Chris Millar](https://web.archive.org/web/20130520092932/http://www.wizards.com/magic/magazine/archive.aspx?author=chris%20millar). These articles usually pop up after the release of a large set such as *Shards of Alara*, *Shadowmoor*, or *Lorwyn*. Basically, House of Commons is a deckbuilding exercise that revolves around using four copies of every common from the new large set. This multitude of commons is spread out into many different decks. As Chris so expertly said in the last installment, "It's like a cross between doing a Sudoku puzzle and [Building on a Budget.](https://web.archive.org/web/20130903230645/http://www.wizards.com/magic/magazine/archive.aspx?tag=building%20on%20a%20budget&description=building%20on%20a%20budget)"
 

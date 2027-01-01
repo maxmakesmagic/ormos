@@ -76,7 +76,11 @@ archive_source:
   sha256: c856a51cf7a3ec0d209fcf6559a12f2c6bb3b91d636d24aaaf42bea5abbb173c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 So let's say you decide one day you want to make a two-mana Planeswalker in *Avacyn Restored*.
+
+</div>
 
 "Hypothetically."
 

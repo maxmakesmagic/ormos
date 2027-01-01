@@ -95,7 +95,11 @@ display_title: <i>Unhinged</i> or No?
 ---
 *   [Worldwide *Unhinged* Release Tournament](https://web.archive.org/web/20040405000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=events/magic/prereleases): November 20, 2004!
 
+<div class="drop-cap">
+
 Welcome to Hidden Gem Week, *Mirrodin* Edition! This week a number of the columnists are picking a card or two from the *Mirrodin* block that we feel are underrated. I though will be discussing a completely different topic (although I do want to say that I think Spellweaver Helix is underrated) - *Unhinged*. I know a lot of you have a number of questions, so let’s just get right to them:
+
+</div>
 
 ### Is *Unhinged* actually going to be released?
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: 64e928d855a5d85112099850c9fe20b673d19206085f5606aea1f9f07d205602
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The reports of blue's death have been greatly exaggerated.
+
+</div>
 
 I just got back from Berlin, where I was covering the **Magic** World Championships for the [Sideboard](https://web.archive.org/web/20030813000000/https://magic.wizards.com/en/articles/archive/event-coverage/3rd4th-place-playoff-rob-nadebaum-vs-daniel-clifton-2015-07-22). Going into the tournament—which was the first to feature post-Core Set Standard—blue was expected to be a non-factor. Without [Counterspell](https://web.archive.org/web/20030813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell), [Memory Lapse](https://web.archive.org/web/20030813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memory+Lapse), [Mana Short](https://web.archive.org/web/20030813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Short), [Opposition](https://web.archive.org/web/20030813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opposition), [Merfolk Looter](https://web.archive.org/web/20030813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter), and [Force Spike](https://web.archive.org/web/20030813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Spike) it was expected that blue could not keep pace with aggressive Zombie decks, black-green creature recursion decks, reanimator decks and so on. 
 

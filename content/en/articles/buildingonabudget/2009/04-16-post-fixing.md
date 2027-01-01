@@ -110,7 +110,11 @@ render_recovery:
   - Thousand-Year Elixir
   occurrences: 85
 ---
+<div class="drop-cap">
+
 Hello, and welcome to another edition of Building on a Budget. The *Alara Reborn* Prerelease is just around the corner, and I'm really excited to see what the new set has to offer. There are a lot of fears and questions whenever a new set is about to be released, but R&D has been so phenomenal recently that this set is bound for radness.
+
+</div>
 
 There are a few special facts about *Alara Reborn* that you may or may not have heard. *Alara Reborn* consists of all multicolor cards. That's right, every card in the set is more than one color. This seems all well and good for a lot of people, but it's a bit scary for someone who writes a weekly column about building decks that are inexpensive.
 

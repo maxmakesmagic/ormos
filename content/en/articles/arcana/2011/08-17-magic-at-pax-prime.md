@@ -68,7 +68,11 @@ archive_source:
   sha256: 4a5c64c44ad380ff1651ada00d584a4432df7293ca8a4942b7ae7d265a90a3ab
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Did you think there *wouldn't* be a lot of **Magic** happening at PAX Prime? That's crazy! Why would you think that? It's in Seattle, which is very close to Wizards of the Coast's headquarters. Some of us (like me!) actually drive past the Convention Center every day on our way to work. It's going to be *full* of **Magic**!
+
+</div>
 
 So let's take a look at some of the action that will fill the Washington State Convention Center in Seattle, Washington from August 26-28!
 

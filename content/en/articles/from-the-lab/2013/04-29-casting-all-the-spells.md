@@ -110,7 +110,11 @@ render_recovery:
   - Beck // Call
   occurrences: 170
 ---
+<div class="drop-cap">
+
 Welcome back to the Lab! I hope you all had fun at the *Dragon's Maze* Prerelease. I know I did. I mean I know I will. I will have had done that now. Man, time travel is confusing. 
+
+</div>
 
 Anyway, *Dragon's Maze* has a few cards that imitate old tournament staples in various ways, some more obviously than others. Today I'll be combining the old with the new in a pair of interesting decks that seek to cast a huge number of spells in one turn. 
 

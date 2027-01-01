@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 This weekend marks the end of the [Pro Tour–Austin qualifier season](https://web.archive.org/web/20090904000000/https://magic.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/austin09-qualifiers). There will be a [Grand Prix in Prague](https://web.archive.org/web/20090904000000/https://magic.wizards.com/magic/TCG/Events.aspx?x=mtgcom/grandprix/prague09) along with the requisite Sunday PTQ, two weekends of Japanese PTQs, and the aptly named Last Chance Qualifier in Austin for those of you still chasing an elusive invite to take part in [Pro Tour–Austin](https://web.archive.org/web/20090904000000/https://magic.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/austin09).
+
+</div>
 
 It has been a long season of Standard—with a smattering of Limited via the Grand Prix circuit—and players have been turning out in record numbers. Here in the Northeast corner of the United States, attendance has ranged between 250 and 320, and nine rounds has become the norm. I heard about one event in Alabama that had so many more players than expected that the event spilled out onto the street and shut down traffic. I wanted to catch up with a handful of players who successfully qualified for Austin and get a sense of how the season shaped up, how the metagame shifted, and what you need to do to safely navigate passage through the white waters of eight or nine rounds of a PTQ—and sometimes even a Top 8.
 

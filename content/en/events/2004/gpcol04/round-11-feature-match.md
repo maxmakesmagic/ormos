@@ -734,7 +734,11 @@ render_recovery:
 ---
 ### Bob Maher vs. Brian Kibler
 
+<div class="drop-cap">
+
 Two of the game's best players faced off this round. Bob Maher had done everything there is to do in the game from Grand Prix Champion to Pro Tour winner. His schedule is not as accommodating of the time demands of the game as it was when he was younger. In addition to other interests, Bob recently took an actual, real-life job--the bane of any Pro Tour mainstay. His competitive fire still burns pretty bright despite less opportunities to play. He was disappointed with the deck he was wielding for the first three rounds, "My deck is fair-it's unspectacular. Actually, I hate saying it is fair, it's very unfair."
+
+</div>
 
 Brian Kibler does not have as many trophies on his mantle but he does have two pieces of Grand Prix hardware in six trips to the Top 8. He also has one Pro Tour Top 8 and countless money finishes as well. He currently writes about the game and edits the Premium side of Brain burst. "My deck is fine--it could have been amazing. I took a Shaman over Predator's Strike and never passed another green card." Despite this his opponent went green and had a pair of Fangren Hunters and a Deconstruct from the second pack that Kibler would have liked to see go one exit farther down the road.
 

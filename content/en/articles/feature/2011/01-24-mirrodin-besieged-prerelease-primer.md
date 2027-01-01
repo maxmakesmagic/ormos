@@ -76,7 +76,11 @@ archive_source:
   sha256: 19b71da7ff456812aa10d1ceb32f15feeed4fb5003ce799daa0188a79815f53c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It is time to choose a side.
+
+</div>
 
 While with *Scars of Mirrodin* the emerging Phyrexian threat was just that, a dark undercurrent threatening to topple a well-buffed metallic utopia, with *Mirrodin Besieged* there can be no doubt that the Phyrexians have arrived, and they mean business.
 

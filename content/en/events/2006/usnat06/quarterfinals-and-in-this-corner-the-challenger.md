@@ -74,7 +74,11 @@ render_recovery:
   - Glare of Subdual
   occurrences: 47
 ---
+<div class="drop-cap">
+
 Antonino De Rosa is the reigning National Champ, but he had to run the table Saturday just to give himself a shot at repeating that feat. He's facing a pretty bad matchup here in the quarterfinals, a deck wielded by the man De Rosa called the best player in this Top 8 - Luis Scott-Vargas. De Rosa's GhaziGlare was a good choice against the rest of the field, but with the Top 8 sporting heavy control and the matches playing out as the best three out of five, it would take more than a fair share of luck for De Rosa to lead the U.S. National team in Paris this November.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/aa/5d/aa5d4b1903242cc20a7ffda785a1d9ac87dac20fbab297a58dde3c538775a4fb.jpg"></div><div><i>'But what you're forgetting, Mr. Bond…'</i></div></td></tr></tbody></table>
 

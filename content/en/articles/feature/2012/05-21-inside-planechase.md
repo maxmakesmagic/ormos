@@ -81,7 +81,11 @@ render_recovery:
   - The Fourth Sphere
   occurrences: 16
 ---
+<div class="drop-cap">
+
 The [Multiverse](https://web.archive.org/web/20130624095816/http://www.wizards.com/Magic/Multiverse/Planes.aspx) can be a vast and confusing place to navigate. More than one Planeswalker has gotten lost in the Blind Eternities, and if you're afraid to stop and ask the nearest Eldrazi for directions, you can be stranded for eons! Not to worry. *Planechase* gives you everything you need to wage an epic multiplayer war against your friends across a multitude of innocent planes, leaving nothing but devastation and chaos in your wake. Chances are, you're originally from the Multiverse, as it happens to encompass all of existence, so it's impossible for you to be from anywhere else. But do you ever really stop to explore it? With a *Planechase* box in your hands, you'll be ready to roll. Literally.
+
+</div>
 
 ![](https://i.ormos.uk/0a/36/0a3694f41380b6c8ba08f29b2ed51cb2010de580c6a854fdc4c8b363493a46a8.jpg) 
 

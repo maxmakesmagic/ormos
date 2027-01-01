@@ -70,7 +70,11 @@ archive_source:
   sha256: ce9f4a425c06ea2a3db7cbd489152f625632e0be4576d055a0ec38cebc73663b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We've got a special edition of Sketches today! Normally, an artist provides one sketch, with maybe a second option. For [Brave the Elements](https://web.archive.org/web/20091029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brave+the+Elements), Goran Josic handed in *six* options. Check it!
+
+</div>
 
 The art description sent to Goran was:
 

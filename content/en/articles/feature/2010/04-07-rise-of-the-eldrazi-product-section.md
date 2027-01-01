@@ -71,7 +71,11 @@ archive_source:
   sha256: 978dc1783b4b5cba54057db60bc77938643ef2680ac89107eaf1f75c7f93735b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's time for another update to the [*Rise of the Eldrazi* Product Section](https://web.archive.org/web/20100407000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/riseoftheeldrazi)! There's a new article about the storyline, a new puzzle, a new wallpaper, and new cards on the Visual Spoiler, the archive of all preview cards that have been officially released.
+
+</div>
 
 [![](https://i.ormos.uk/fc/b9/fcb9575906eae2651928f39b91811db9707671f6bb2d519f09ad3f97ff6ac29b.jpg)](https://web.archive.org/web/20100407000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/riseoftheeldrazi)  
 

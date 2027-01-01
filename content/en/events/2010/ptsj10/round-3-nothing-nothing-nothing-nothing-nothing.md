@@ -104,7 +104,11 @@ render_recovery:
 ---
 ### Gabe Walls (Green-Blue Control) vs. Travis Woo (Red-Green Mana Denial)
 
+<div class="drop-cap">
+
 It was Brew versus Brew in Round 3. Perpetually jolly Gabe Walls was playing a mostly blue green-blue deck concocted with Gab Nassif, stocked with permission, an Oracle eight-pack (Sea Gate AND Mul Daya) and backed up with six creature-stealing enchantments. Travis Woo (best known for his breakout Living End deck at GP–Oakland), was piloting an unorthodox red-green mana-denial deck. Woo's deck aims to punish the mana-hungry big players of the format through Roiling Terrain, Goblin Ruinblaster and Lodestone Golem, accelerated out by Lotus Cobra, Nest Invader, and Overgrown Battlement. On the play it is capable of some cruel starts.
+
+</div>
 
 ### Game 1
 

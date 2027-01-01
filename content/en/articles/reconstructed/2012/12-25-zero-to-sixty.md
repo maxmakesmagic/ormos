@@ -116,7 +116,11 @@ render_recovery: []
 
  
 
+<div class="drop-cap">
+
 ## Welcome to ReConstructed!
+
+</div>
 
 ReConstructed is a brand new weekly column here on **DailyMTG.com** that focuses on deck building, tweaking, and tuning. Figuring out how to improve your deck can be one of the hardest parts of **Magic**, and I'm here to help.
 

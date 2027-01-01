@@ -84,7 +84,11 @@ archive_source:
   sha256: c6c228d34ff87987af8828de67bc2eb5e3fe947704b91fc09feddcf0c5db029e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Dear Mr. Garfield, 
+
+</div>
 
 First off, let me thank you. If it wasn't for you, I wouldn't have the awesome job I have today. After all, if you hadn't invented **Magic: The Gathering**, then Pete Hoefling never would have started StarCityGames.com as a place to publish articles on how to play **Magic**. Without **Magic**, *I* never would have started writing articles on playing politics in multiplayer games. And without both of those factors coming into play, Pete wouldn't have hired me full-time to edit all the **Magic** articles he received, enabling me to quit my other job. 
 

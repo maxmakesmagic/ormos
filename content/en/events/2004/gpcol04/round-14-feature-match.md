@@ -852,7 +852,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/ca/78/ca78e59151f530695719a8c47074553bc1a4461b2fd28035b2faada39b18aacf.jpg)
 
+<div class="drop-cap">
+
 Craig is an affiliate of TOGIT, and part of the TOGIT team that has two fifth place finishes at teams Grand Prixs and a fifth at the Pro Tour. He also has an individual GP top 8 and a ninth place at the Pro Tour, and is looking to add another top 8 today. His opponent, Gerry Thompson, is a Minnesota player who also has a GP top 8, and has competed several times on the Pro Tour. Both must win to preserve top 8.
+
+</div>
 
 Gerry received a gift of some 'bling' before the match started - one of his teammates loaned him a sparkly necklace for good luck, and he posed with it for the camera. Gerry won the die roll and choose to go first.
 

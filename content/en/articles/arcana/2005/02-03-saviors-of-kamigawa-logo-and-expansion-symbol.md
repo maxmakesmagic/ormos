@@ -79,7 +79,11 @@ archive_source:
   sha256: a857452e89b3a2a6235c3520d9720d52e8e118bb68e8adbadcb061630ae2de7e
 render_recovery: []
 ---
+<div class="drop-cap">
+
  *Betrayers of Kamigawa* hits store shelves February 4th. 
+
+</div>
 
 Meanwhile, *Saviors of Kamigawa*, the third set in the Kamigawa Block, releases June 3, 2005. 
 

@@ -78,7 +78,13 @@ render_recovery:
   - Bottle Gnomes
   occurrences: 34
 ---
-![](https://i.ormos.uk/ff/19/ff199ac952a806c43537728bcee177c96ce5fc4714d00f9fa1afb76efd43e3bc.jpg) These two are both Old Schoolers from their regions. Japan’s Osamu Fujita has been glowering his way to victory for some years now, and Norway’s Nicolai Herzog’s grin is practically trademarked. They also share the honor of having swept their first pod, well on their way to securing their seats for drafts three through five.
+![](https://i.ormos.uk/ff/19/ff199ac952a806c43537728bcee177c96ce5fc4714d00f9fa1afb76efd43e3bc.jpg)
+
+<div class="drop-cap">
+
+These two are both Old Schoolers from their regions. Japan’s Osamu Fujita has been glowering his way to victory for some years now, and Norway’s Nicolai Herzog’s grin is practically trademarked. They also share the honor of having swept their first pod, well on their way to securing their seats for drafts three through five.
+
+</div>
 
 Herzog opened with Disciple of the Vault and then threw down Slagwurm Armor and Pyrite Spellbomb. Fujita made a mana Myr that was immediately outclassed by Spikeshot Goblin. Making the best of a bad situation, he dropped Barter in Blood to clear the board. As if to mock him, his deck served up Bonesplitter. He spent his Spellbomb on Fujita’s Vulshok Berserker, and when he drew a second Spikeshot Fujita returned the favor. Neither had a play. Fujita dropped a Viridian Longbow.
 

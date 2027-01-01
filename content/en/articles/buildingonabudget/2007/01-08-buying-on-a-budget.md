@@ -76,7 +76,11 @@ archive_source:
   sha256: c144d976f186689a8c45b5c56beed78cf8de38f5266f963157b134ec1f291c12
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello everyone, and welcome back to Building on a Budget ’07! What’s new and improved from ’06? Building on a Budget now comes with 117% more polls!
+
+</div>
 
 Here at the Building on a Budget Institute for Higher Learning, we receive many e-mails. The most frequently asked question at our organization is if we know a cheap, online source for Viagra. Not taking into account spam mails, though, a question posed quite often is as follows:
 

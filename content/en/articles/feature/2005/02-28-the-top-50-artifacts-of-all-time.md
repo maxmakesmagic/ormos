@@ -102,7 +102,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/e2/b5/e2b5a9060e8f0d1b5581dbc3dcd6332a751d38553451f63e05a072b93525f11b.jpg)
 
+<div class="drop-cap">
+
 It is only fitting that many of *Magic*'s most powerful artifacts were forged early on in the game's history. After all, are not all the best artifacts always ancient and powerful, valuable beyond measure with origins lost in the sands of time? Can you help but wonder what daring powerful demigod dared to craft such power? Are they not so rare and valuable that one can spend their lifetime chasing after them? And do they not give you the things wizards want the most, knowledge and power, for they know they are one in the same? The tour ends in the only place it can, with the card to rule them all, or, if things get desperate, to pay the next few months' rent.
+
+</div>
 
 *Magic*'s artifacts have enjoyed three ages when they towered above all else. First there was the artificer's Golden Age when men were real men, women were real women and you couldn't find a booster pack at retail price. The most overpowered and underpriced enchanted rocks history will ever know were traded for large dragons and slices of pizza. An entire expansion devoted to them came out called *Antiquities*, telling the story of a war between brothers Urza and Mishra. A time of legends (and *Legends*), it could not last. They peaked again several years later for the Artificer's Silver Age, with the great Urza's cycle that unleashed upon our world so many powerful weapons as to echo the ancient times. As my review of the set warned, as things have been before so shall they be again. The avalanche those artifacts and a few of their companions unleashed was so powerful that not only did several cards have to be banned, the power level had to be reworked and the game took over a year to readjust.
 

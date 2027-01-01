@@ -76,7 +76,11 @@ archive_source:
   sha256: 1b3ab9686c8d799ac1b36730b51c23660d93402068e9843981624d309074aca3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In an article [last year](/en/articles/theweekthatwas/2012/07-13-heaping-helping-of-gamers), we talked to the first two recipients of college scholarships from [Gamers Helping Gamers](http://gamershelpinggamers.org/), the nonprofit founded by **Magic** players Tim McKenna, Jon Finkel, Chris Pikula, Bob Maher, Eric Berger, and others who have grown up playing **Magic** and who carried their love of the game into their adult lives and successful careers. With the second-year recipient being announced, I caught up with last year's winners as well as the winner of this year's award.
+
+</div>
 
 When we last checked in with Dylan Fay, the now-twenty-two year old was heading into the stretch run at University of Florida and looking at law schools for the upcoming year. His one-year award from Gamers Helping Gamers meant that he did not need to take a summer job and was able to pursue an unpaid internship with a senator in Washington, DC, instead. Additionally, he spent the time studying for the LSAT and filling out applications to a murderer's row of law schools.
 

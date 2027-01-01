@@ -63,7 +63,11 @@ archive_source:
   sha256: 57d2ea1cd4cbb43b6b38a889c68bb880b7ddbb37f0182258ac7d91f34f6bac30
 render_recovery: []
 ---
+<div class="drop-cap">
+
 After a crushing loss at the hands of Wizards of the Coast in last year's Community Cup, the community is out for revenge. No matter how strange the format, whether it's Wacky Draft or Ironroot Chef, the Community is unafraid of these titans who make **Magic**. Why? Apparently, they're not that good anymore. 
+
+</div>
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)[.](http://www.youtube.com/embed/TglIDt6R2RE)
 

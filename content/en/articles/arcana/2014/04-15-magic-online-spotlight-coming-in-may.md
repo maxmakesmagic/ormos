@@ -68,7 +68,11 @@ archive_source:
   sha256: d40d65e3df0e3ee9078efa3ecf6ee631ebad69b7159f326788e27e37cbdcfc21
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Yesterday, we announced a [**Magic Online** Wide Beta Spotlight](/en/articles/magiconline/2014/04-14-wide-beta-update-spring-fever) starting on Wednesday, May 7, 2014, after **Magic Online** returns from downtime and continuing until 10:00 AM PDT on Friday. During that time we'll also launch *Journey into Nyx* Prereleases on **Magic Online**; those will go live on Thursday, May 8, at 10:00 AM PDT.
+
+</div>
 
 You should read the whole article by Chris Kiritz about the spotlight and about what we've done to improve stability in the Beta client:
 

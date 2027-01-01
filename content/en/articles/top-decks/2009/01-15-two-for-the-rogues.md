@@ -184,7 +184,11 @@ render_recovery:
 > *"Were you suffering from withdrawal or something?"*  
 >  *–Brian David-Marshall*
 
+<div class="drop-cap">
+
 So how did you like [last week's Extended PTQ preseason article](/en/articles/top-decks/2009/01-08-extended-09-threats-and-opportunities)?
+
+</div>
 
 I must admit I was pretty proud of it.
 

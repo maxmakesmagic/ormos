@@ -89,7 +89,11 @@ render_recovery: []
 
 ### Day Ten
 
+<div class="drop-cap">
+
 The labyrinth seems to be decomposing around me. The ground has become muddy and bog-like. I have had to wade through standing water in places and the going has been both slow and tense. The bogs are full of poisonous and venomous creatures. The sound of frogs has been my constant companion all day, and I narrowly escaped what would surely have been a painful death at the fangs of a large serpent as I waded through a knee-deep swamp. Having my long knife already in hand was my only saving grace.
+
+</div>
 
 ![](https://i.ormos.uk/3a/ac/3aace5fba49b30be10f1a1992a6e476efd43eec830b1df641fc5f348c221fe6d.jpg)
 

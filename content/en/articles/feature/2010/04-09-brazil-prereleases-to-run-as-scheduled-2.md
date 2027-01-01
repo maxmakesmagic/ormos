@@ -60,7 +60,11 @@ archive_source:
   sha256: f4643bf70bc3c3bf9d243023d4f9bb7d9d40cf114e74fc5332082c13b4c4c534
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Wizards of the Coast is pleased to announce that prerelease events for *Rise of the Eldrazi* in Brazil will be happening on the global prerelease dates of April 17-18. Our distributors in Brazil were so excited when they received the product, they even took a picture to prove it! 
+
+</div>
 
 ![](http://www.wizards.com/mtg/images/daily/events/newset/roe_brazil.jpg) 
 

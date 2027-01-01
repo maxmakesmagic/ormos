@@ -68,7 +68,11 @@ archive_source:
   sha256: e3061cb83dd7be6041affb1c5a1f7fbef4d6d6456d1aed114d4b2a05cea12623
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I've been at Wizards of the Coast long enough now to be familiar with the frustration of working far in advance on exciting **Magic** projects and not being able to talk about them with anyone but my coworkers. With the opportunity to write some **Magic Online**-related columns, though, I now have the pleasure of experiencing the other side of that coin by being the one to share news about some of those projects with the **Magic** community!
+
+</div>
 
 ### Mind the Gap!
 

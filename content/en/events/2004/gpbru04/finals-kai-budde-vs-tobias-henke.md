@@ -68,7 +68,13 @@ render_recovery:
   - Electrostatic Bolt
   occurrences: 22
 ---
-![](https://i.ormos.uk/92/a8/92a89e316c2af25043fcaea6e325ccb99351a20a3c9b0933b1d247cf4a03b981.jpg) This is it. One more match to go and after an unexpected day one normality seems to have returned. It's the final and surprise surprise two Affinity decks are battling out. There might have been some pretenders to the throne but the Machines will not be stopped. In even less of a surprise one of them is being piloted by Kai Budde. A relatively lean season on the Pro Tour hasn't stopped the Juggernaut from picking up a title earlier in the year in Madrid and now he is on the verge of another piece of Glass for the trophy cabinet. Standing in his way, like so many poor souls have tried before, is the relatively unknown Tobias Henke, also from Germany.
+![](https://i.ormos.uk/92/a8/92a89e316c2af25043fcaea6e325ccb99351a20a3c9b0933b1d247cf4a03b981.jpg)
+
+<div class="drop-cap">
+
+This is it. One more match to go and after an unexpected day one normality seems to have returned. It's the final and surprise surprise two Affinity decks are battling out. There might have been some pretenders to the throne but the Machines will not be stopped. In even less of a surprise one of them is being piloted by Kai Budde. A relatively lean season on the Pro Tour hasn't stopped the Juggernaut from picking up a title earlier in the year in Madrid and now he is on the verge of another piece of Glass for the trophy cabinet. Standing in his way, like so many poor souls have tried before, is the relatively unknown Tobias Henke, also from Germany.
+
+</div>
 
 Henke won the die roll and both players rattled out of the gates with Arcbound Ravagers. Henke was looking the better though as he had a Skullclamp. He made a Frogmite and considered attacking with his Ravager. The Ravager nipped into the red zone and a second skullclamp entered play on Henke's board. To further complicate matters both players had Welding Jars.
 

@@ -186,7 +186,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 After nine rounds of Standard play, Day One is in the books. Out of the original 1463 players, 205 have earned the right to come back tomorrow and compete for the title of Grand Prix Vienna Champion. 
+
+</div>
 
 The biggest stories to come out of Day 1 were the continued dominance of Mono Blue Devotion and Mono Black Devotion, and the revitalisation of Azorius Control and White Weenie. All of those decks have been performing well over the course of the day. One interesting tidbit is that all dealers sold out of Shrivel. 
 

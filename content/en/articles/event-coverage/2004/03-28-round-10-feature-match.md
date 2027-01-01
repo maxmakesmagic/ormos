@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/43/a1/43a13d479e84d73a31288cc982965971af9b2ce90633a64360747cdde2b4cbfb.jpg)
 
+<div class="drop-cap">
+
 The players got to the feature match area nice and early and exchanged some friendly banter. Herzog was expecting to get slaughtered at the hands of Olivier. "If I do anything before turn six it's a miracle!" declared the Norwegian.
+
+</div>
 
 ### Game 1
 

@@ -96,7 +96,11 @@ render_recovery:
   - Ray of Revelation
   occurrences: 41
 ---
+<div class="drop-cap">
+
 Rogue deck builder Conley Woods is at it again! At Grand Prix Salt Lake City this past weekend, the renowned decksmith decided it was time to pull together Titans, Praetors, and Planeswalkers alike to come over the top of his opponents.
+
+</div>
 
 The engine the deck uses is the core ramp strategy seen elsewhere in decks like Red-Green Ramp by utilizing cards like Rampant Growth, Solemn Simulacrum, and Sphere of the Suns to quickly accelerate its mana. Once the deck has reached six mana, it's time for the show to begin! Six Titans alongside two copies of Elesh Norn, Grand Cenobite are enough to wheel show-stopping haymaker after haymaker onto the table.
 

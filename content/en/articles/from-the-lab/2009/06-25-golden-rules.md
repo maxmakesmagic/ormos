@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Hello everybody! If you don't mind, please accept yet another hearty welcome to this lab filled with all things casual, creative, and Johnny. This week carries with it a curious focus, despite it not being a theme week, so I'm pretty eager to dive into it.
+
+</div>
 
 First, though, comes a quick statement about the Birthday Contest. My reminder last week of the incoming deck deadline sparked a massive influx of submissions. After the dust settled at 12:01 last Friday, I had a whopping 238 emails in my Birthday Contest folder. Over the next two weeks, I'll begin the rigorous process of separating these emails into other folders, such as "Neat Decks" and "Not-So-Neat Decks."
 

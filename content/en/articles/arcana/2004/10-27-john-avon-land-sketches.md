@@ -71,7 +71,11 @@ archive_source:
   sha256: c6f10a2bfdee2e7ab1dac78dfebb356c12752c63a8aeb188e49f2ad1cdadd3cf
 render_recovery: []
 ---
+<div class="drop-cap">
+
 John Avon is famous for his photorealistic yet fantastic landscapes. In *Champions of Kamigawa* he illustrated the cycle of allied-color lands (among others). The sketches John submitted for these pieces, though they are in black-and-white, serve to emphasize the blast of color in their respective final pieces. Click on the links below each sketch to see the final art. If you were art director, wouldn't you assign John to illustrate lands too?
+
+</div>
 
 ## [Pinecrest Ridge](https://web.archive.org/web/20041027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pinecrest+Ridge)
 

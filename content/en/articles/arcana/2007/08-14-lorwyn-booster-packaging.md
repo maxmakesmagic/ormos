@@ -89,7 +89,11 @@ render_recovery:
   - the final booster
   occurrences: 5
 ---
+<div class="drop-cap">
+
 It's time for a sneak peek at *Lorwyn*, **Magic**'s next large set that releases in October. You'll find *Lorwyn* boosters in a display box that looks like this:
+
+</div>
 
 ![](https://i.ormos.uk/41/38/413830c142273e8dba9584e0a3c813ffde68f2ec893f05f471deae8266d95a05.jpg) 
 

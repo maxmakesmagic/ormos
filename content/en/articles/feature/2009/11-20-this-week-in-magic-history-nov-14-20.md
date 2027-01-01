@@ -66,7 +66,11 @@ render_recovery: []
 
 ![](https://i.ormos.uk/51/0b/510b0874a06e9e93b44525ca5d492d1fa07f75a02d9bcb31fbabc1d735d1cb86.jpg)
 
+<div class="drop-cap">
+
 On November 19, 2004, *Unhinged* was released onto an unsuspecting world. A few weeks later, at Gen Con SoCal, Mark Rosewater ran some tournaments while wearing a donkey suit. Let's have a look!
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/magic/images/mtgcom/arcana300/MaRoDonkey1.jpg)  
 ![](https://media.magic.wizards.com/image_legacy_migration/magic/images/mtgcom/arcana300/MaRoDonkey2.jpg)  

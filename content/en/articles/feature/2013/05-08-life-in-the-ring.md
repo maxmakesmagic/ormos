@@ -84,7 +84,11 @@ archive_source:
   sha256: 2503b12aef7dd820e87613a6c293ead1a75d873c496b99496f98c1500bbfcfa8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Strips of flaming banners whipped violently around the Carnarium stage, threatening to catch the rafters ablaze. A half dozen goblin stagehands struggled for breath underneath a collapsed girder. There were screams of joy and pain as a cannon, which had become unmoored, tumbled into the crowd. All in all, it was one of the most successful performances of *The Aria of Hilrod* seen since the Decamillenial.
+
+</div>
 
 [![](https://i.ormos.uk/d5/81/d581b4bf70649cdf5f52015250275842794791a3277e867cab66f92a86018882.jpg)](https://web.archive.org/web/20130508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=369057)
 

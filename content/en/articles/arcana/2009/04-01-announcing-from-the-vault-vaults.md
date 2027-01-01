@@ -86,7 +86,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Celebrate the first anniversary of the *From the Vault* series with the *From the Vault: Vaults* Limited Edition boxed set. Inside, you'll unlock 15 vault cards from **Magic**'s past and seal your opponent's fate.
+
+</div>
 
 *No One Is Safe!* 
 

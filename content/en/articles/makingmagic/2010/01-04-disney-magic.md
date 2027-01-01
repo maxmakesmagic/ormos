@@ -86,7 +86,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/5e/bc/5ebc9faadf06e817280807d270e5ceaa58948f798ffc9a2ab1f18ee159d1c9f7.jpg)  
 
+<div class="drop-cap">
+
 From November 18 to 23, 2009, in Rome, Italy, we held the sixteenth **Magic: the Gathering** World Championships. Everyone who is anyone in the **Magic** world was there. Well, except me. I was on a cruise ship in the middle of the Caribbean. Interestingly enough, I was traveling on a ship named *Magic*—the *Disney Magic* to be precise.
+
+</div>
 
 When I got off the ship, I posted a message on my wall on Facebook.
 

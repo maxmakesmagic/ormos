@@ -96,7 +96,11 @@ Paulo Vitor Damo da Rosa
 
 * * *
 
+<div class="drop-cap">
+
 "I think I'm the best *Theros* drafter in the room."
+
+</div>
 
 With these words, Christian Calcano painted an invisible bulls-eye on his back, whether he intended to or not. This came out in a discussion with the players on Thursday night's registration, and it became something that quickly circulated amongst the coverage staff. Calcano had thus far lived up to his own hype, starting off with a 2-0 record and a powerful deck. Saying you're the best means nothing if you don't prove it, and Calcano was doing a good job so far of silencing any potential critics.
 

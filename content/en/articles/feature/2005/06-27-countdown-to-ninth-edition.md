@@ -92,7 +92,13 @@ render_recovery:
   - Nekrataal
   occurrences: 1
 ---
-![Ninth Edition logo](https://i.ormos.uk/a5/2a/a52af2287e8c21a2cfcf8e934af8e7571ed3b96f0c23c9e19d37c5fc2290aa95.jpg) As the highly anticipated release of *Ninth Edition* approaches (release events are July 29th) we wanted to give you an early look at some of the things that set this core set apart. First off, we’re sure you’ll agree that the new art for *Ninth* is incredible. So to start things off, we’ve divided all the new pieces for this set into four groups for your viewing pleasure, based on the first letter of each card name. We’ll show one group per week, in the order you voted for them last week. (You Decided!) As a reminder, the groupings are a-e, f-j, k-r, and s-z. Once you think you know which card goes with each illustration, head to the message boards to see how you compared with the rest of the community. 
+![Ninth Edition logo](https://i.ormos.uk/a5/2a/a52af2287e8c21a2cfcf8e934af8e7571ed3b96f0c23c9e19d37c5fc2290aa95.jpg)
+
+<div class="drop-cap">
+
+As the highly anticipated release of *Ninth Edition* approaches (release events are July 29th) we wanted to give you an early look at some of the things that set this core set apart. First off, we’re sure you’ll agree that the new art for *Ninth* is incredible. So to start things off, we’ve divided all the new pieces for this set into four groups for your viewing pleasure, based on the first letter of each card name. We’ll show one group per week, in the order you voted for them last week. (You Decided!) As a reminder, the groupings are a-e, f-j, k-r, and s-z. Once you think you know which card goes with each illustration, head to the message boards to see how you compared with the rest of the community.
+
+</div>
 
 And while the art is incredible, that’s just one thing that will set *Ninth Edition* apart. Each week, below the art section, we’ll show you three or more [full card images](#fullcards) from the new set. This section will include cards which show new changes to the way the core set has been put together as well as cool reprints that are either returning after an absence or are making their first appearance in **Magic**’s core set. 
 

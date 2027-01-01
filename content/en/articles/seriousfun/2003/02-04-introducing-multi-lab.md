@@ -579,7 +579,11 @@ render_recovery:
   - Flowstone Slide
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It should surprise none of you that I am a man devoted to public service.
+
+</div>
 
 Yes, public service. What other value would compel me to bring you the latest in kitchen table technology? And to find the latest combos with Jangling Automaton? (HINT: provoke.) And to warm up Jay Mutton-Spiceloaf's audience, 48 hours early? That's right—public service.
 

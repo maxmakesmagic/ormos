@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 7e2433632f008c530a58056f1ae0c5ac1ffdc663921da9384cf9493d6c00e2a8
 ---
+<div class="drop-cap">
+
 Welcome to Draft Week. This week we'll be examining the fun world of drafting. As Making Magic is a design column, the topic seems rather straightforward: How do we design cards for drafting? Just as I was about to put words to paper, I remembered something important. This wasn't the first Draft Week. We had done the theme back in March of 2005. 
+
+</div>
 
 In my column from that week, I asked the exact same question. The short version of the answer I gave (you can [go read it](https://web.archive.org/web/20100322000000/https://magic.wizards.com/en/articles/archive/making-magic/amp;gt;http://archive.wizards.com/magic/Magazine/Article.aspx?x=mtgcom/daily/mr167) if you want the long answer) was that we don't specifically design for draft. With few exceptions, we don't design a card thinking "this is for draft." In my last article I explained the different things design does for every set that can have an impact on drafting. Rereading that article, I realized that I was asking the wrong question. The better question is this: What can design and development do to enhance drafting? The answer to this question is "a lot." Design does a lot to help drafting just not so much in the card by card design. Aiding drafting in design requires much bigger picture thinking. Today's column will be examining how we do it.
 

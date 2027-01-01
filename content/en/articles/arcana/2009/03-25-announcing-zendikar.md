@@ -60,7 +60,11 @@ archive_source:
   sha256: 9d7a190d28174a697cda90ed4ce15abd06daeb2677577d8137cfd6ae9566e337
 render_recovery: []
 ---
+<div class="drop-cap">
+
  **Magic**'s October 2009 large set, code-named "Live", is called *Zendikar*. 
+
+</div>
 
   
 

@@ -52,4 +52,8 @@ archive_source:
   sha256: 2a88b32fa9d935ee8dfd522d3424767a19b7131fc60907b818cd30644fec66ad
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Exactly 400 players have come to Okayama this weekend, with Extended decks in tow looking for tournament glory and a piece of the $25,000 up for grabs. This is the first major Extended tournament since the major bannings that followed Pro Tour New Orleans, and it will be interesting to see how the metagame shapes up. Will the environment slow down, or are there more combo menaces waiting to be unleashed? What sort of powerful, creative decks can we expect out of the Japanese this time around? Stay tuned to live coverage throughout the day as we play out eight rounds to make the cut to day two.
+
+</div>

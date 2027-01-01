@@ -95,7 +95,11 @@ render_recovery:
   - Triumph of Ferocity
   occurrences: 29
 ---
+<div class="drop-cap">
+
 Recently, Black-Red Zombies has been on a rampage. Winning Grand Prix events as well as smaller independent tournaments in somewhat of a flurry has made people check out the undead a little more. The debate used to be between Black-Green Zombies and Black-Red Zombies, but Black-Red has grown up so much now that said debate seems to have been settled. 
+
+</div>
 
  ![Predator Ooze](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Predator%20Ooze&options=) 
 

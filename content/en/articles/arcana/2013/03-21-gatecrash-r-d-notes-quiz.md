@@ -65,7 +65,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Quiz time! Let's look at some developer notes and try to figure out what *Gatecrash* card they're talking about. If you need a hint, select the text next to the word "Hint!"
+
+</div>
 
 > DH: Did the more complicated but hopefully very flavorful change to its unblockability. Spy vs Spy!  
 >  TML: This is hilarious.  

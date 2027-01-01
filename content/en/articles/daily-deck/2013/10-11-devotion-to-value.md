@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I'm no stranger to casting large [Sphinx's Revelation](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation)s, but I usually do it the old-fashioned way. No ramp, no tricks, just playing ten lands in a row until I can fire off a Rev for seven. While today's deck can do that just like any Rev deck, it's got the potential to do so much more, all thanks to Nykthos.
+
+</div>
 
 By utilizing a variety of permanent-based solutions, it is easy to build up a devoted following of white mana symbols. [Boros Reckoner](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Reckoner) contributes three; [Precinct Captain](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Precinct+Captain), two; and [Detention Sphere](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere), [Blind Obedience](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blind+Obedience), and [Chained to the Rocks](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chained+to+the+Rocks) pitch in one each. That adds up quickly, and all of the cards listed more than justify themselves. Between Reckoner, Captain, and the one [Spear of Heliod](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spear+of+Heliod), this deck can mount a legitimate offense, and once Heliod himself awakens from his slumber, all bets are off. [Heliod, God of the Sun](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heliod%2C+God+of+the+Sun) also gives the deck a good outlet for the incredibly large amounts of mana the deck tends to produce, as he throws out Spears and Clerics alike.
 

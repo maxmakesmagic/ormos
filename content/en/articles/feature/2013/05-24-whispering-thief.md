@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I spent most of my time testing for [Pro Tour *Dragon's Maze*](https://web.archive.org/web/20130524000000/http://magic.wizards.com/en/events/coverage/voice-raises-wescoe-above-all-pro-tour) trying to build decks that used cipher—either [Hidden Strings](https://web.archive.org/web/20130524000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hidden+Strings), [Whispering Madness](https://web.archive.org/web/20130524000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whispering+Madness), or both. The [Whispering Madness](https://web.archive.org/web/20130524000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whispering+Madness) deck felt close, but the removal in Block just wasn't quite good enough. In Standard, access to better mana and cheaper removal offers a lot of new options, and the combo is definitely outstanding once it gets going. 
+
+</div>
 
 ![Hidden Strings](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hidden+Strings)
 

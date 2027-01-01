@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 9
 ---
+<div class="drop-cap">
+
 Today I want to do something a little bit different. Sure, we're going to go over some of the new Top Decks from important Standard tournaments around the world, but seeing as it is Core Set Week, I wanted to highlight my favorite new-to-the-core-set card from ***Magic** 2012*: Forestfolk!
+
+</div>
 
 You don't know what a Forestfolk is?
 

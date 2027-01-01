@@ -1813,7 +1813,11 @@ render_recovery:
  "My weapon is David."  
  -- from Stephen King's The Dark Tower series*
 
+<div class="drop-cap">
+
 One of the coolest moments in the entire Dark Tower series was a flashback on Roland the Gunslinger's childhood. Roland was from a noble family of Gunslingers and was being trained to eventually become one, which in this world is a sort of noble knight with bullets instead of swords. Due to some upsetting revelations, Roland decides to challenge his teacher to a duel, a rite of manhood a noble boy passes before becoming a Gunslinger with a big “G”. At 14, Roland is way too young and inexperienced to succeed in hand to hand combat with his teacher Cort. 
+
+</div>
 
 <figure class="card-frame"><a><img alt="Defiant Falcon" src="https://i.ormos.uk/e9/33/e933e09141dd6f93882cc3d022c1345dd403b9e372cccaf9e0f0e123693398f3.jpg"></a></figure>
 

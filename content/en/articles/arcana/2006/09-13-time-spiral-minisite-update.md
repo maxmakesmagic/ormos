@@ -73,7 +73,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 It’s Wednesday, and that means it’s time for more *Time Spiral* minisite content!
+
+</div>
 
 You’re getting an excellent value today. The minisite unleashes:
 

@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
+<div class="drop-cap">
+
 I don't know if you've noticed this...
+
+</div>
 
 but if you're a regular reader of this column and stuff...
 

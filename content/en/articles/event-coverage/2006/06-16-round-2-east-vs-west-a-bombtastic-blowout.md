@@ -43,7 +43,11 @@ archive_source:
   sha256: c4dd6014463fdf45d0400ca77661241a9e025ff25a85ef183691400f0853b448
 render_recovery: []
 ---
+<div class="drop-cap">
+
 East vs. West. On one side, Kajiharu80, a squad of young Japanese talent. Tomohiro Kaji and Tomoharu Saito were formerly two-thirds of One Spin, a Top 4 squad from Pro Tour-Atlanta. Joining them as their third is the much-heralded Shouta Yasooka, tasked with the job of filling Kenji Tsumura's slot. On the other side is Southern Comfort, made up of three of the PT's most laid-back personalities - Sam Gomersall, Neil Reeves, and Mark Herberholz. Reeves has a Top 4 to his credit in Team Limited, and Herberholz was the winner of the last constructed Pro Tour in Honolulu, so this should be quite a battle.
+
+</div>
 
 <table id="generic_table"><tbody><tr><td>Kajiharu80</td>&#10;			<td>Southern Comfort</td>&#10;		</tr><tr><td>Kaji: Blue-black-green fatty control</td>&#10;			<td>Herberholz: 5-color fatty control</td>&#10;		</tr><tr><td>Yasooka: Blue-white-black Arbiter control</td>&#10;			<td>Reeves: Blue-white-red Firemane control</td>&#10;		</tr><tr><td>Saito: Black-white-red burn and beats</td>&#10;			<td>Gomersall: Orzhov aggro-discard</td>&#10;		</tr></tbody></table>
 

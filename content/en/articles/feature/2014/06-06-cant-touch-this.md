@@ -75,7 +75,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hexproof is a powerful weapon against decks loaded with spot removal. As it turns out, one of the strongest decks, Black Devotion, is full of targeted removal spells looking to trade cards. A deck full of hexproof creatures can take away the primary game plan of Black Devotion decks by not giving them any targets for their [Hero's Downfall](https://web.archive.org/web/20140606000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall)s. 
+
+</div>
 
 ![Ethereal Armor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ethereal+Armor)
 

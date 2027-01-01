@@ -97,7 +97,11 @@ archive_source:
 
   
 
+<div class="drop-cap">
+
 The three dryads sat in a circle as they had done for the past three months, hoping they could make contact. They did it alone, in a small grove where the branches of the trees curved about them to create a quiet, interior space apart from the massive granite and brick buildings that sprawled about them like an ancient, fallen golem.
+
+</div>
 
 They awoke from their trance and allowed the world to come back into focus—the wind rustling through the leaves; the short song of a bird; and the constant, far-away drone of Ravnica and its inhabitants moving like some endless ocean.
 

@@ -59,7 +59,11 @@ archive_source:
   sha256: c5479c343cd35022218cc660df764580080fd62aaf7dc14adc2b3605b6e877b2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Tere's the overview of what colors everyone drafted and how they did in the pod that was featured on the [draft viewer](https://web.archive.org/web/20130801000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=08_01_2013_1).
+
+</div>
 
 ![](https://i.ormos.uk/ea/30/ea307729927b6b6d43dffef73e9cc676e15cedb35f88fa5263a40db1a623385d.jpg)
 

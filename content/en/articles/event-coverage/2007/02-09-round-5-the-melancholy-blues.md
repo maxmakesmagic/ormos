@@ -43,7 +43,11 @@ archive_source:
   sha256: a0b79b90c3f65cc0c45d51216417b7223d0b53a6deec74a0338626c6cbd539cf
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Jon Sonne and Osyp Lebedowicz were teammates on TOGIT and its variations for years. In fact, they likely counted themselves as friends once, but they had a serious falling out, and the pair have hardly spoken since. That's the background on this draft match of 4-0 Americans.
+
+</div>
 
 ### Game 1
 

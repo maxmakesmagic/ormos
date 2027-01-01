@@ -153,7 +153,11 @@ render_recovery:
   - Wrath of God
   occurrences: 102
 ---
+<div class="drop-cap">
+
 There's an adage of encouragement that goes something like this: "Whatever doesn't kill you makes you stronger." Ostensibly, this reflects the knowledge and personal development achieved through facing down challenges. As you conquer adversity, your capability should grow.
+
+</div>
 
 Realistically, incremental doses of something (like, say, poison) will kill you. Dead. Passed on. No More. Ceased to be.
 

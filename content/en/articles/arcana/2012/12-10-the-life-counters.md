@@ -70,7 +70,11 @@ archive_source:
   sha256: 33c2e05f1f4a3610f709add4665c7d028d256a28fce30aa3f773aebe98a84cbd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello! My name's Monty, and I write the **Magic** Arcana column. You're reading it right now! I recently changed desks, and that meant that a lot of old **Magic** things bubbled up to the surface. And that makes for perfect Arcana fodder!
+
+</div>
 
 ![](https://i.ormos.uk/77/41/7741c44ee61a17536d6f9fa24bde07ae2c59b5459508ca93c3a2b6b518fa1039.jpg)  
 

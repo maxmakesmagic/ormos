@@ -85,7 +85,11 @@ render_recovery:
   - Izzet Chronarch
   occurrences: 67
 ---
+<div class="drop-cap">
+
 Pro Tour-London winner Geoffrey Siron tried for the coin-in-hand game against Ben Caumes at the start of the round, to which Ben gave him the full look up and down, before going straight for the hand with the coin in.
+
+</div>
 
 "Good read."
 

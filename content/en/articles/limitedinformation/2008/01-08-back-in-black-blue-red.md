@@ -974,7 +974,11 @@ render_recovery:
 *"Competitiveness had led to recognition and pleasure for many of us... it was an old and rewarding habit."*  
  –Scott Turow, *1L*
 
+<div class="drop-cap">
+
 I admit, this is not the assignment I was expecting to see six months ago. Is a recap in order? [When we last spoke](/en/articles/limitedinformation/2007/03-06-full-circle-6), I had relinquished the LI reins to professional card slinger Quentin Martin, who did an excellent job with a difficult position. If you haven't yet thanked Q for his hard work these past months, I'm sure he would appreciate hearing from you. Really, it's a tough gig!
+
+</div>
 
 I was moving on because of a cherry development internship spot in **Magic** R&D. While the internship went well, at its expiration no developer position was available. An unfortunate reality to these internships is that a position is not guaranteed, and in this case, the appropriate factors did not materialize. I am happy to report the rest of the crop of GDS hirees did receive full-time contracts either with R&D or in the Digital Games department. As I understand, each of them continues to work with **Magic** in various degrees. As for me, I accepted admission to the Seattle University School of Law. Things are fine all around.
 

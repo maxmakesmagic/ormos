@@ -104,7 +104,11 @@ render_recovery:
 ---
 [![](https://i.ormos.uk/71/5d/715d6aeaf2100f25708e57122234f2cb76b132f901283f65ba2902725904e050.jpg)](/en/events/2012/qualifiers/2012-world-magic-cup-qualifiers)
 
+<div class="drop-cap">
+
 The first [WMCQs](/en/events/2012/qualifiers/2012-world-magic-cup-qualifiers) were this weekend, and for the first time, they happened on the same weekend in every country. That means there were a lot of happy winners this weekend, and a lot of decks for tournament players to study to find out what did well this weekend.
+
+</div>
 
 David Tuite was this weekend's Irish champion. He played a unique take on Esper Control that made some very different pivotal choices. He's chosen to play Snapcaster Mage over Augur of Bolas and the rest of his deck reflects this change. He no longer needs to maximize his spell density, which allows him to play Detention Sphere over other removal spells without hurting his Augurs. And instead of Think Twice, which is good to find with Augur of Bolas but redundant with Snapcaster Mage, he plays Thought Scour, which fuels his Snapcaster Mage. The Thought Scour also helps him find Lingering Souls, which play well with his Sorin, Lord of Innistrad.
 

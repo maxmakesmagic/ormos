@@ -79,7 +79,11 @@ archive_source:
   sha256: 2773936b5cdc8c426dafc5566a3964a95e696d9b72f4bbf677c62f63f5846270
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Magic's October 2007 large set, code-named "Peanut," is called *Lorwyn*.
+
+</div>
 
 <table><thead><tr><th></th>&#10;		<th></th>&#10;	</tr></thead><tbody><tr><td><b>Set Name</b></td>&#10;			<td><i>Lorwyn</i></td>&#10;		</tr><tr><td><b>Release Date</b></td>&#10;			<td>October 12, 2007</td>&#10;		</tr><tr><td><b>Prerelease Events</b></td>&#10;			<td>September 29-30, 2007</td>&#10;		</tr><tr><td><b>Design Team</b></td>&#10;			<td>Aaron Forsythe (lead)<br>&#10;			Mark Rosewater<br>&#10;			Paul Sottosanti<br>&#10;			Brady Dommermuth<br>&#10;			Nate Heiss<br>&#10;			Andrew Finch</td>&#10;		</tr><tr><td><b>Development Team</b></td>&#10;			<td>Devin Low (lead)<br>&#10;			Bill Rose<br>&#10;			Matt Place<br>&#10;			Henry Stern<br>&#10;			Mike Turian<br>&#10;			Doug Beyer</td>&#10;		</tr></tbody></table>
 

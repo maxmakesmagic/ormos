@@ -108,7 +108,11 @@ render_recovery:
   - Thoughtseize
   occurrences: 54
 ---
+<div class="drop-cap">
+
  **Magic Online** Superstar Jaberwocki finished 7th Place in a Modern Premier event with a creatureless deck that isn't trying to win in the first four turns, which is quite unusual in **Magic** these days. 
+
+</div>
 
  ![Life from the Loam](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Life%20from%20the%20Loam&options=) 
 

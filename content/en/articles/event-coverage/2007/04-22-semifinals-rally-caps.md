@@ -43,7 +43,11 @@ archive_source:
   sha256: f19b26adf2dafdfe42146ebd8cb72f7179bbf85144469bb7c76f59376679563c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Both Mark Herberholz and Guillaume Wafo-Tapa had beaten red-green big mana decks in the Quarterfinals, and they found themselves in a pseudo-mirror for the semis. Each of their decks focuses on getting maximum value out of [Mystical Teachings](https://web.archive.org/web/20070422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Teachings), finding the appropriate answer at the appropriate moment, and eventually grinding out a card-advantage win.
+
+</div>
 
 ### Game 1
 

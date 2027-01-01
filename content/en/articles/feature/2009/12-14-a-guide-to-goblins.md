@@ -84,7 +84,11 @@ render_recovery:
   - here
   occurrences: 2
 ---
+<div class="drop-cap">
+
 On Earth, few creatures are as insignificant yet annoying as the lowly mosquito. But over in the Multiverse of **Magic**, it is not the mosquitoes that you have to watch out for, it's the Goblins. Generations of blue mages and similar pond life have scorned the puny-looking Goblins, only to find themselves on the receiving end of a beatdown.
+
+</div>
 
 ![](https://i.ormos.uk/23/b2/23b22add06ed8752aa5297f3737e94253c6cde4ccb18b42768b83459e65c3dff.jpg)
 

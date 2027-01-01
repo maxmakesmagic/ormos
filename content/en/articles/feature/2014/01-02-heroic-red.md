@@ -87,7 +87,11 @@ Wizards of the Coast Staff
 
   
 
+<div class="drop-cap">
+
 I've lost to [Dragon Mantle](https://web.archive.org/web/20140102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Mantle) before, but not usually in Standard. When I played against Tom "The Boss" Ross on **Magic Online**, [Dragon Mantle](https://web.archive.org/web/20140102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Mantle) and [Titan's Strength](https://web.archive.org/web/20140102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titan%27s+Strength) were cast, and I did in fact lose to them. That intrigued me enough to get his list, which he even ended up taking to 1st place at a [StarCityGames](http://www.starcitygames.com/) Invitational Qualifier. 
+
+</div>
 
 ![Akroan Crusader](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Akroan+Crusader)
 

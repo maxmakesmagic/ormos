@@ -142,7 +142,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/62/5e/625eabce7bf757727bedc3c4733ab9af9c057568ff2fde75e08828b3ca0265a1.jpg)
 
+<div class="drop-cap">
+
 If this were the alternate reality of [**Space: The Convergence**](/en/articles/feature/2007/02-26-space-academy-lesson-one), I could go right ahead and improve that pun in the title. However, as things stand now, I prefer this reality, where ***Magic** 2010* is the stuff of articles and combos. No, this isn't a column about a fictional Standard consisting of ***Magic** 2010* and *Odyssey* block. (That would definitely be cool, though. I'd definitely have to use both versions of Haunting Echoes!) Instead, I'm just going to pick three juicy rares from ***Magic** 2010* and have a massive build-around session. You know, like I usually do when I'm not busy with contests and theme weeks.
+
+</div>
 
 Speaking of theme weeks, I just want to quickly acknowledge the sudden spike in emails after [last week's](/en/articles/from-the-lab/2009/08-06-the-lens-of-creativity) contribution to Johnny Week. Many readers have been sending me some very fun-looking decks. This is of course highly appreciated, and although I can't promise they'll all make the column at some point, I applaud your generous Johnnyness (Jonnyrosity?).
 

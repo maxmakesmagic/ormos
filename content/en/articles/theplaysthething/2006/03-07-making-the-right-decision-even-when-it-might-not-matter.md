@@ -80,7 +80,11 @@ render_recovery: []
 
 ![Glorious Anthem](https://i.ormos.uk/fb/39/fb394def9800f8b3ae93c19dfec95fe39b2d259024743f865ea852ae9b5af78e.jpg)
 
+<div class="drop-cap">
+
 Before we begin, a brief correction: Last week I forgot that the [Glorious Anthem](https://web.archive.org/web/20060307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorious+Anthem) was making the [Leonin Skyhunter](https://web.archive.org/web/20060307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Skyhunter) a six power attacker, which changes the scenario in important ways. For now, just assume that [Leonin Skyhunter](https://web.archive.org/web/20060307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Skyhunter) has one less power (say, because it's actually a [Suntail Hawk](https://web.archive.org/web/20060307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suntail+Hawk)). The points I'm trying to make were valid, unfortunately they didn't quite apply to the situation at hand. Thanks to all the people, and I do mean *all* the people, who helped point that out to me.
+
+</div>
 
 I also feel like the experiment with situations that were not fully fleshed out was a success. While they can't be analyzed in the same way as complete and fully fleshed out situations, they are still useful because the focus can be on how different details would change the situation, or whether they would change the situation – I get to hone in on the ideas rather than the details. I still urge everyone to send in your examples with as many details as possible, ideally with all of them, and will try to include as many full examples as I can. However, I will continue to experiment with considering strategic questions that feature incomplete information.
 

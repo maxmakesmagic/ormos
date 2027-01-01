@@ -116,7 +116,11 @@ archive_source:
   sha256: 4a17033b142b6230c9585978f0d1ffc65b660df803c4675d220ee87745d0033c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Ihate the man who married my mother.
+
+</div>
 
 My father died in an accident when I was too young to remember him. My mother always shied away from telling me what happened and I believe she instructed the farmhands not to relate the story. But even as a child I knew he'd had an accident with a load of grain, or more likely rocks cleared from a new field. I remember once she screamed at me when I played near some of the wagons that were full after a harvest, pulling me into her arms and running me away. She never told me what happened to my father, but I knew.
 

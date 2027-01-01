@@ -68,7 +68,11 @@ archive_source:
   sha256: 4d9279370002219c02dfdc3bd5a9c84d66bb8f91ecdf34b5858ce662fe8c54f7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 M**agic 2010** is coming. And it's bringing a Fat Pack with it!
+
+</div>
 
   
   

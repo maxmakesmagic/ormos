@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Congratulations to Ryo Nakada on winning [Grand Prix Shizuoka](https://web.archive.org/web/20131223000000/https://magic.wizards.com/en/events/coverage/nakadas-orzhov-army-marches-victory)! 
+
+</div>
 
 <section class="archive-deck" data-deck id="ryo_nakada">
 <h2>Ryo Nakada</h2>

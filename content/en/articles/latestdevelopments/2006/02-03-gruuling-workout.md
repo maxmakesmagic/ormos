@@ -326,7 +326,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 First off, the Steelers-Seahawks Super Bowl this weekend is a dream matchup for me (and several of my Pennsylvanian coworkers). I have generations of Steeler fans in my blood, but I'd also be happy for Seattle fans if the 'Hawks won. It's always cool to be in a championship city.
+
+</div>
 
 Seattle is like a Selesnya city—lush and loving and full of converts. As for Pittsburgh, it's a Gruul town all the way. Seattle drinks a latte, whereas Pittsburgh knocks back a shot of whiskey and then punches you in the grill for looking at its girlfriend.
 

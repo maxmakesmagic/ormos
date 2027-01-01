@@ -143,7 +143,11 @@ render_recovery:
   - Preordain
   occurrences: 141
 ---
+<div class="drop-cap">
+
 Welcome back to the Lab, that little pocket of cyber-connection that warmly blends into my daily mental affairs. This week carries no theme, but that's okay, for there are still a fair amount of *Dark Ascension* cards I haven't gotten to yet. And a decent sample of them (the subjects of today's article) happens to be green. And, seeing as blue is a color that lends itself to deck building with a flair for combos, today's decks are all green-blue. (It amuses me to stylize even my non-theme weeks. Rule #32: Enjoy the little things. Rule #117: Always pretend to be in *Zombieland.*)
+
+</div>
 
 I've been pondering all things teal or turquoise lately. To get more into the mindset, I read all about the [Simic guild from Ravnica](https://web.archive.org/web/20130608193519/http://www.wizards.com/Magic/Multiverse/Planes.aspx?plane=ravnica), the in-game representation of the two-color pair. The knowledge therein was enough for me to seriously entertain the notion of a shift in my personal color status from blue-red to green-blue. I haven't been feeling too red lately. Emotionally distant and whatnot.
 

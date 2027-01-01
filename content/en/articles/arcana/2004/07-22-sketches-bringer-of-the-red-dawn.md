@@ -60,7 +60,11 @@ archive_source:
   sha256: fdebde571790f6608590b5267f33ad8ae90ec139db48a1e6e1c2aa7a6c4d32b3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to another edition of [Sketches](https://web.archive.org/web/20040722000000/http://archive.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:)! This week we take an interactive look behind the scenes of the art of *Fifth Dawn*'s **[Bringer of the Red Dawn](https://web.archive.org/web/20040722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bringer+of+the+Red+Dawn)** by Christopher Moeller. 
+
+</div>
 
 ### 1\. Art Description
 

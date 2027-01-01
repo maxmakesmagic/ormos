@@ -60,7 +60,11 @@ archive_source:
   sha256: ddb090c742eab1f71b8e337cfcb4c0e429874f46251e4617119c5cb87cee3415
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last week was something of a week of mourning here on DailyMTG.com, as we took a look at the life and, sadly, death, of Elspeth on Theros. You can read a summary of the whole story in last week's "[Journey's End](/en/articles/makingmagic/2014/05-26-journeys-end)" feature.
+
+</div>
 
 Well, not the whole story...
 

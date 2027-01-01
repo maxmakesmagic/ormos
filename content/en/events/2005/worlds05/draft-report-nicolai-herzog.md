@@ -358,7 +358,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Nicolai Herzog is back. After playing just one event earlier in the season, he came Worlds looking to pick up enough points to rejoin the tour. With four Pro Tour Top 8s and two Grand Prix Top 8s to his name, Nicolai is one of the more successful players in the world, and his draft specialty puts him in excellent position Thursday as he left the first day of Constructed at a solid 5-1.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/54/ca/54ca004c9823befdb16afcdc2faad572a24a6fbcfc3f62b5fba97c0be54f44fd.jpg"><br><i>Nicolai Herzog was eager to flex his draft muscles.</i></td></tr></tbody></table>
 

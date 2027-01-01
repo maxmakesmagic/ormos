@@ -637,7 +637,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Alright, I'll start off with last week's Standard recap. This will be the last time that I will cover online Standard before *Planar Chaos* becomes legal, as the release events will replace Constructed Premiers soon. The information in this table is actually real. Good thing nothing is banned in the healthy Standard format.
+
+</div>
 
   
 

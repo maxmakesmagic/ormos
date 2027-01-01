@@ -86,7 +86,11 @@ render_recovery:
   - Vexing Shusher
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The Launch Parties for *Shadowmoor* are less than a week away! And here's the foil [Vexing Shusher](https://web.archive.org/web/20080428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vexing+Shusher) you'll get for participating:
+
+</div>
 
 ![Vexing Shusher: Now 20% More Vexing!](https://i.ormos.uk/a6/f7/a6f7ba40e807a502309b1019a31f5419b4103276d32d12de52e0a7de0d4d1965.jpg)
 

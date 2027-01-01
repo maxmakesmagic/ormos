@@ -68,7 +68,11 @@ archive_source:
   sha256: 643bb4bbd49443603b3496fff18ffafef59c2bab3bc142fb5df5e6f1146e147d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 With just three weeks of voting left as of [last week](/en/articles/selecting10e/2006/08-02-selecting-tenth-edition-week-8), it was time to add in the flavor text choices for your voting approval. This week you'll get the results along with the next-to-last set of flavor text, card vs. card and sketch votes. Then next week we wrap up the final week of voting by adding in the Brand Manager selection as part of the final batch of choices.
+
+</div>
 
 For last week's card vs. card vote, it was a choice between sacrificial outlets. In the end, it was relative newcomer [Nantuko Husk](https://web.archive.org/web/20060809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk) that came out on top, leaving icon [Fallen Angel](https://web.archive.org/web/20060809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fallen+Angel) homeless for another Core Set.
 

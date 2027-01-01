@@ -333,7 +333,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/a3/93/a3936e1d48009f09360c779c8335391f828a602f5e2a4336ea19d6ee64d6418e.jpg) 
 
+<div class="drop-cap">
+
 As all the tables and chairs get packed away and the ardent local crowd finally dissipates into the city night, we're finally able to catch our breath from the long, hectic second day of Grand Prix Mexico City. It looked like Josh Utter-Leyton, who was undefeated until Round 11 was going to clean house. But as the final rounds came to close, it was another American, Paul Rietzl, who was able to take home the trophy. In the finals, Rietzl met up with the only person who beat him in the Draft portion of the event, Venezuela's Humberto Patarca and took him down.
+
+</div>
 
 Rietzl's MVP for the final match was a card he had listed as the worst card in his Sealed deck – the deceptive yet blunt, Bump in the Night. Locals David Hernandez, Mario Flores, and Gustavo Nuñez rounded out a Top 8 with Craig Wescoe, Gottlieb Yeh and Pascal Maynard who all grabbed a couple more Pro Points going into the ever-approaching World **Magic** Cup. However, it's Rietzl who to be the happiest. His performance today got him up to 32 point, inching him closer towards the coveted Pro Player Club's ultimate level – Platinum.
 

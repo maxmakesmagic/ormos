@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 42b313db18a52e3de3918cfa2a06261ca9421a3fff62a8c59e0f89eaf5232b63
 ---
+<div class="drop-cap">
+
 While it's true that you can't know with 100% certainty what your neighbor to your right is taking, in many situations, you actually have a better chance of figuring out what your neighbor to your right has been taking than you have of figuring out what your neighbor to your left will take out of the pack(s) that you've passed.
+
+</div>
 
 Sometimes you can figure out things that you should do to maximize your chances of getting along with the person who is passing to you as early as your second pick.
 

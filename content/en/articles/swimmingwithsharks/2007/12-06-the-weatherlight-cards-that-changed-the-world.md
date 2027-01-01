@@ -88,7 +88,11 @@ archive_source:
   sha256: 10e2a5004d854606f670a7e266342b5d8b49fce4bf1bfd879fe710ff5bb5a705
 render_recovery: []
 ---
+<div class="drop-cap">
+
 *Weatherlight* was a set chock full of remarkable cards... that has, over the years, generated comparatively few remarks. *Weatherlight*'s Standard was very strange, a window to today's multiple-block-structured Standard formats. Right before U.S. Nationals in 1997, *Ice Age* was reinstated, bringing [Swords to Plowshares](https://web.archive.org/web/20071206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares) back with it, which served to overshadow the new set in the short term. Weatherlight was sandwiched between Impulse or [Vampiric Tutor](https://web.archive.org/web/20071206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampiric+Tutor) from *Visions* and the rapid-fire team of [Jackal Pup](https://web.archive.org/web/20071206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jackal+Pup), [Mogg Fanatic](https://web.archive.org/web/20071206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Fanatic), [Wasteland](https://web.archive.org/web/20071206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland), and [Cursed Scroll](https://web.archive.org/web/20071206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Scroll) in *Tempest*. World-shattering as it was in cases... the set was, at the time, somehow overshadowed.
+
+</div>
 
 And yet...
 

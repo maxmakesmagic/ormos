@@ -88,7 +88,11 @@ Wizards of the Coast is out of the office for the Thanksgiving holiday, and will
 Have a great weekend!  
  Scott Johns, **magicthegathering.com** Content Manager 
 
+<div class="drop-cap">
+
 This week, I actually get to play with everyone else and preview an *Unhinged* card. I am doubly excited about this since I have not had the chance to take part in previews since leaving [shark infested waters](/en/articles/swimmingwithsharks) for this column. Plus I got a pretty cool card to highlight. To be fair it seems like you can't miss when previewing an *Unhinged* card. The last couple have been ridiculous with pretty mind bending effects. Speaking of mind mending… What happens when you are playing [Enter the Dungeon](https://web.archive.org/web/20041125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enter+the+Dungeon) in your deck and the guy next to you is desperately trying to avoid denimwalk? Do you just not cast it and treat [Enter the Dungeon](https://web.archive.org/web/20041125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enter+the+Dungeon) as a mulligan when you draw it?
+
+</div>
 
 I wasn't the only one excited about my card either. It set off a flurry of activity on our little magicthegathering.columnist list when Scott announced the card I would be previewing. 
 

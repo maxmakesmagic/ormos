@@ -73,6 +73,10 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 This past weekend, we debuted the *Journey into Nyx* trailer at our PAX East panel! In case you missed watching the live stream of the panel here is your chance to check out the video!
+
+</div>
 
 **Warning:** This video is AWESOME.

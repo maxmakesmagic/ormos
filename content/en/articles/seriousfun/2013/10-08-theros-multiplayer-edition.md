@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 M**agic** is a different game for different people. When I listen to people talking about **Magic** or particular cards in **Magic**, I get an understanding of what kind of game **Magic** is for them. When players tell me how excited they are about the latest commons in the set, they probably prefer to draft each new set and forty cards seems like the right size of deck for them. If a player is excited about a handful of legendary creatures, I am guessing he or she prefers hundred-card decks. 
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/sf/sf268_hythonia.jpg)
 

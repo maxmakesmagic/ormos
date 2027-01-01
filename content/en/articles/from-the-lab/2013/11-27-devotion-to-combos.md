@@ -57,7 +57,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Welcome to the Lab, folks! We're kicking off Devotion Week here on DailyMTG, and I have a pair of decks built around the mechanic for your viewing pleasure. With devotion having only been in one set so far, there aren't a huge number of cards to choose from, and there are a few ideas I'll be saving for later. ([Celestial Dawn](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Dawn), I'm watching you.) However, there are some powerful tools available already. 
+
+</div>
 
 BBB Gun
 

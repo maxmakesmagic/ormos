@@ -107,7 +107,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 When we say "the face of **Magic**, what do you think of? Serra Angel? Shivan Dragon? Mark Rosewater?
+
+</div>
 
 Well, what if we were to tell you (or, in the case of the old-time players, *remind* you) that for years and years, the face of the game was . . . Hurloon Minotaur:
 

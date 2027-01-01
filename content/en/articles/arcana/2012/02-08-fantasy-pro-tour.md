@@ -70,7 +70,11 @@ archive_source:
   sha256: 9feeba32bcd403c9297b5d5fa039ec5c9c3fbb82d87be4c8e5f86d18feb660b0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You look pretty smart. You've probably got the new Standard format all figured out, right? Well, here's your chance to prove it!
+
+</div>
 
 The Fantasy Pro Tour lets you predict which cards will show up in this weekend's Pro Tour *Dark Ascension*. Brian David-Marshall [already went into all the details](/en/articles/theweekthatwas/2012/02-03-so-you-think-you-can-brew), so we'll just hit the high points here.
 

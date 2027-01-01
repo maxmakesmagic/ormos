@@ -102,7 +102,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-Ifyou were to believe my teaser [from last week](/en/articles/makingmagic/2007/10-22-kith-and-kin), you'd expect me to be sharing stories about the designs of various *Lorwyn* cards. Of course, following that logic, you might have expected me to write about planeswalker design during Planeswalker Week last week. Neither, it appears, is going to happen (well, yet), but I'll take a paragraph or two or six to explain why. When I'm done, you're get to read a column I didn't know I was writing until I sat down at the computer.
+<div class="drop-cap">
+
+If you were to believe my teaser [from last week](/en/articles/makingmagic/2007/10-22-kith-and-kin), you'd expect me to be sharing stories about the designs of various *Lorwyn* cards. Of course, following that logic, you might have expected me to write about planeswalker design during Planeswalker Week last week. Neither, it appears, is going to happen (well, yet), but I'll take a paragraph or two or six to explain why. When I'm done, you're get to read a column I didn't know I was writing until I sat down at the computer.
+
+</div>
 
 Okay, let's start with last week. Once upon a time, I used to travel everywhere Wizards would send me. My first summer here (the summer of 1996 for the trivia junkies) I only spent three weeks in the office. If there was **Magic** being played in a convention or a tournament somewhere around the world, I was there. Then I met Lora (a.k.a. Mrs. Rosewater) and my travel slowly started on the decline. I began by no longer going to random places that I was going to simply to go. Then I cut back on conventions. Then non-Pro Tour tournaments. Finally, when my twins were born, I struck the following deal with Lora: I would go to just two tournaments a year. (I touch upon this in more detail in [Life Lessons, Part II](/en/articles/makingmagic/2006/03-06-life-lessons-part-ii) if you care to hear more.)
 

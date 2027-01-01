@@ -82,7 +82,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Greg Staples's **Serra Angel** from the *Ninth Edition* set. Enjoy.
+
+</div>
 
   
 

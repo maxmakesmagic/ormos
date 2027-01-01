@@ -70,7 +70,11 @@ archive_source:
   sha256: c17b84092de55e663b026cf7057b74338d3eaf7acbb561e1527f4b7a86e2559b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Athreos, God of Passage from *Journey into Nyx* by Ryan Barger. Enjoy.
+
+</div>
 
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/8f/cb/8fcbc441c772440b76a587476e467bb26576b6c636cf5ce46e00b57c7d2161dd.jpg"></td>&#10;			<td><img src="https://i.ormos.uk/89/b4/89b4a06c3abeee8dee9875b72908d2d3177582bf37d4cda8dd57e3b5e5b78ac7.jpg"></td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

@@ -81,7 +81,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I'm in a love/hate relationship with hate. There's not a lot to love. It's ugly. It's blunt. It (usually) means we made a mistake. But it solves problems. It smooths edges. It re-corrects. A well-positioned hate card can bring entire environments back into equilibrium. On the other hand, a poorly placed hate card creates more problems than it solves, and by its very presence imbalances an environment in unanticipated, dangerous ways.
+
+</div>
 
 If you're a hater—well, at least if you're the kind of person who plays hate cards—today's gem is for you:
 

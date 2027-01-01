@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 People that work on **Magic**—well, designers specifically—like to tell the story of the first card they ever created. I get to tell that story now. It's not a particularly good story, but it is the only one I have. So here goes…
+
+</div>
 
 When I came to Wizards to run this website, I was recruited by Research & Development to play in the "Future Future League" (or FFL), which is the internal playtesting league that tries to balance upcoming sets for tournament-level constructed play. As my position was not in R&D, keeping up with sets a year in advance was often a daunting task—especially since the web content I was managing deals with current sets—but I eventually fell into a nice groove in which I'd simply ask the developers which cards they thought needed testing and build around those.
 

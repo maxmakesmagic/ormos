@@ -76,7 +76,11 @@ archive_source:
   sha256: 28ff470684ce126cd41f851d4f4dd3fa59a45d37d292a960c183c57decb16fa9
 render_recovery: []
 ---
-As[I've said](/en/articles/seriousfun/2006/10-24-why-are-you-attacking-me), *the* most critical skill you can have in multiplayer is threat assessment. All the cards in the world won't save you if you expend your hand to smash the wrong guy. Learning who's a threat to you and who can be left alone is the key skill in chaos games... and, unfortunately, it's the hardest to teach. 
+<div class="drop-cap">
+
+As [I've said](/en/articles/seriousfun/2006/10-24-why-are-you-attacking-me), *the* most critical skill you can have in multiplayer is threat assessment. All the cards in the world won't save you if you expend your hand to smash the wrong guy. Learning who's a threat to you and who can be left alone is the key skill in chaos games... and, unfortunately, it's the hardest to teach.
+
+</div>
 
 But I can try, albeit hesitatingly, by starting at the basic level—the attack phase. And every time your attack phase rolls around, you should be asking two basic questions: 
 

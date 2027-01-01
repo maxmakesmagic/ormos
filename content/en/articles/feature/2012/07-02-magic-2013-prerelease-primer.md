@@ -76,7 +76,11 @@ archive_source:
   sha256: f62d9c873d3757df89ac211c0607d0973585d3eecad8f3c1274fe45d181fc14c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hey! Are you excited for ***Magic** 2013*?
+
+</div>
 
 What? I can't hear you. Let's try this again. Are you excited for M13!?
 

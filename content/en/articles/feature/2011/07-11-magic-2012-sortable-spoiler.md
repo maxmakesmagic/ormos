@@ -73,7 +73,11 @@ render_recovery: []
 ---
 ![Magic 2012](https://media.magic.wizards.com/image_legacy_migration/images/magic/tcg/products/m12/m12_logo_300.jpg)
 
+<div class="drop-cap">
+
 As is our tradition for the Monday after a new set's Prerelease events, today we post the full card list for the latest set right here on the front page of **magicthegathering.com**. Here is the sortable spoiler list for ***Magic** 2012* and the complete visual spoiler for the entire set, in each of the ten languages it was printed in! Enjoy! 
+
+</div>
 
 **[Launch the ***Magic** 2012* card list](/en/articles/feature/2011/07-07-magic-2012-sortable-spoiler)**
 

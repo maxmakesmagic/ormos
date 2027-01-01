@@ -74,7 +74,11 @@ render_recovery: []
   
 [![](http://archive.wizards.com/magic/sealeddeckbuilder/assets/Frontloader-PreviewJOU.jpg)](https://web.archive.org/web/20140501000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/1484)
 
+<div class="drop-cap">
+
 Welcome back to the **Magic: The Gathering** Sealed Deck Builder! This week, we feature a sealed pool with 2 *Theros*, 2 *Born of the Gods*, and 2 *Journey into Nyx* booster packs.
+
+</div>
 
 [![](https://i.ormos.uk/2a/7a/2a7aeaff64c1d7acc7979f9abccf68735c2248a25e8558e02a20f16bc81a0408.jpg)](https://web.archive.org/web/20140501000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/1484)
 

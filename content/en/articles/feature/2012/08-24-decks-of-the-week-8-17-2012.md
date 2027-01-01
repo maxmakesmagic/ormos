@@ -68,7 +68,11 @@ archive_source:
   sha256: 4e961b8437352ff131cf56180f21427933cd5b5a0163e311a00da8a968c27135
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Congratulations to Chinese Taipei, the winners of the inaugural [World **Magic** Cup](/en/events/2012/wmc12/welcome-to-the-world-magic-cup)! This week, we have all of the teams' Constructed lists as well as the top Standard lists from the tournament. Enjoy! 
+
+</div>
 
 *   **World Magic Cup**
 

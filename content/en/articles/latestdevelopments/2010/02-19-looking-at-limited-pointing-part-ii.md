@@ -77,7 +77,11 @@ archive_source:
   template: drupal
   sha256: 6ff03c3658b25312a5f567f5cdac621a6147394aaad68765c5fb48ecfb064f1d
 ---
+<div class="drop-cap">
+
 Hello! I'm back. Thanks for treating my fellow developer Erik Lauer so well during his [guest column](/en/articles/latestdevelopments/2010/02-12-looking-at-limited-pointing) last week. He's the man behind our new and improved pointing system, and I hope you enjoyed both his perspective and the chance to use the system he built. This article won't make much sense if you didn't read last week's column first, so I encourage you to go back and do that if you haven't yet.
+
+</div>
 
 I struggled a lot with the pointing system we used before Erik's new system. Although Erik presented it for contrast, he didn't ask you to use it like Aaron did the last time we ran this kind of exercise. It has many logical problems, and even though Erik pointed them out, it's hard to understand just how strange the old system was without trying to play by its rules for a little while. 
 

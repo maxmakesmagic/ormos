@@ -154,7 +154,11 @@ render_recovery:
   - Geralf's Messenger
   occurrences: 137
 ---
+<div class="drop-cap">
+
 Before Damnation...
+
+</div>
 
   
 

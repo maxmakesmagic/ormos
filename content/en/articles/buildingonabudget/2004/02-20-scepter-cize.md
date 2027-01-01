@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Everyone get on the bandwagon. 
+
+</div>
 
 Go on, get on. It won't hurt you. Really kid, here is some candy. Try out this goblin, his name is Gurt. Gurt is your friend, yes?
 

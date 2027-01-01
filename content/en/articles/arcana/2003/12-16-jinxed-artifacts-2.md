@@ -118,7 +118,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Unless you're the size of a homunculus or are wearing powerful glasses, it can be hard to make out small details of **Magic** card art. 
+
+</div>
 
 Have you seen the [little surfer](/en/articles/arcana/2002/06-12-surfs-up) on Flame Wave, for example?
 

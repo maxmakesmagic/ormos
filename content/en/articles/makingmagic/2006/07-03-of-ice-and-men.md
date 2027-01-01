@@ -85,7 +85,11 @@ archive_source:
 render_recovery: []
 display_title: Of <i>Ice</i> and Men
 ---
+<div class="drop-cap">
+
 Welcome to Week Two of the *Coldsnap* Previews. I have another exciting preview card for you (there are some perks to being one of the “insider” columns), but as with last week's card, I'm not going to show it to you just yet. I'm going to make you work for it. Well, work for it or just scroll down and look at it. But don't do that. Give me a chance to set up the card before you take a peek.
+
+</div>
 
 So when last we left this column, I explained how snow mana came to be. This week, I'm going to talk about how we got *Ice Age* and *Alliances* into *Coldsnap*. No, not the actual sets. (That would make for a mighty large expansion.) Rather I'm talking about the spirit of *Ice Age* and *Alliances*. *Coldsnap* could not be the “lost set” if it didn't harken back to the first two sets of the *Ice Age* block.
 

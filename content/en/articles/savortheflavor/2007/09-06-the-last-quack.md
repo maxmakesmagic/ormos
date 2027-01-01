@@ -76,7 +76,11 @@ archive_source:
   sha256: feeb239472d683f96636b3d009e4b6ea4ce47be7e3503713828e2d65ca55f064
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Ah, it is a strange, feathery weight to bear, the plight of the lame duck. I know, and everybody knows, that these are my last quacks. But it is not so bad. Next week it will be bad for me, as I will transform from the lame duck into the dead horse. But for now, this bird has one last article in which to squawk, so away we go...
+
+</div>
 
 [![Confusion_in_the_Ranks](https://i.ormos.uk/4b/ff/4bffaca5f1913c7d5af2c660f2f5f6c3358c89b919f867b197af20d71dcc2000.jpg)](https://web.archive.org/web/20070906000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Confusion%2Bin%2Bthe%2BRanks)
 

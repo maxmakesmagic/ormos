@@ -93,7 +93,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It's Enchantment Week at **Magicthegathering.com**, and I'm not going to even pretend that there's another heir to the throne of The Best Multiplayer Enchantment of All Time. I've written about its power several times in my less-than-half-a-year's stint, and I'll mention it again because it's that good. 
+
+</div>
 
 ![Pernicious Deed](https://i.ormos.uk/49/96/4996b657b30ecacff0c75dce95da832a1220d13fdd57272918be747c553f7fdd.jpg)
 

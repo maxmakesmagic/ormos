@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: cd49ccefed683247022b4e2020804e124e20f689616c8bc7a86e93e8508b2c6f
 ---
+<div class="drop-cap">
+
 Worlds is always an odd event for me when it comes to deadline time for my column since by the time [The Week That Was](https://web.archive.org/web/20101210000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?tag=The%20Week%20That%20Wasamp;description=The%20Week%20That%20Was) rolls around it is still the week that is with between one and two days of World Championship **Magic** in the books. Fortunately, I have access to Pro Tour photographer extraordinaire Craig Gibson to help me out with a look around the hall at the pieces that assemble into **Magic**'s four finest days of the year. 
+
+</div>
 
 This year's event is taking place in Chiba, Japan and if you haven't already been checking out the coverage I urge you to do so now by going [here](/en/events/2010/worlds10/theres-no-jace-like-guillaume). Most of the coverage team arrived a few days early to get used to the time difference and to take advantage of a trip to Japan. More than a few hours were spent at the local arcade trying to figure out how to play the games. Here we see Ray Walkinshaw and Tim Willoughby trying to decipher the rules to playing this maze of lights.
 

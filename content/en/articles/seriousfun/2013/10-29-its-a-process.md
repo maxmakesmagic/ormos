@@ -89,7 +89,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 When planning for Commander Week's article, I knew I wanted to do something different. It isn't often you get a theme week that is so focused on casual **Magic**, so I knew I wanted to do something special. [Adam Styborski](https://web.archive.org/web/20130626082839/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Adam%20Styborski) and I brainstormed and we decided we would each build a deck with a new commander. This in itself is not all that exciting, but we want to take this opportunity to showcase different deck-building styles. I'll lay out my deck-building style and you'll get the chance to compare it to what [the Stybs](https://twitter.com/the_stybs) displays for all of us on Thursday.
+
+</div>
 
 ![](https://i.ormos.uk/17/c5/17c5ef9597b060439dec7ebdf416a89ba114a99bd848b8b6503d086032201a59.jpg)
 

@@ -770,7 +770,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 It felt inevitable that there was going to be a Rogue Week once *Morningtide* came out. Having an article of this title, with this topic, could hardly be considered a surprise. I suppose that the only real surprise here is who's writing it. My name is Tim Willoughby, and while you may recognize my name from Pro Tour coverage, this is my first article on **Magic** in some time. Conveniently enough, it's one for which I feel well qualified, for while I may not be a regular on the Pro Tour as anything other than a writer, I am most definitely a rogue.
+
+</div>
 
 While Rogue has only been a supported creature type for a relatively fleeting period of time thus far, there have been rogue players for almost as long as the game itself. As long as there have been people playing remotely established deck types, or playing in a particular fashion, there have been rogues, looking to profit from their predictability. 
 

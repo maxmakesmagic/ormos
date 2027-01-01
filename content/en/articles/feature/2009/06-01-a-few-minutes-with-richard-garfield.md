@@ -76,7 +76,11 @@ archive_source:
   sha256: 642b13748b676129477f5cbd95db2b921102c93be9dbcbd28014593d58a328bb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Mark Rosewater recently sat down with Richard Garfield to pick his brain about the state of **Magic** today and the game's run over the past five years. Here's what Richard had to say.
+
+</div>
 
 **Mark Rosewater:** What do you think have been the most fundamental changes to **Magic**?
 

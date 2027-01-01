@@ -76,7 +76,11 @@ archive_source:
   sha256: b67f7c6734a280fcdb91cd737c961b193a3f78d615d888c24249680d1cebcdb9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 A card that is universally considered great in Limited one day could be considered merely good a week later, while a card that is dismissed as being completely unplayable might turn out to be a true gem that is worthy of being first-picked once people discover the right applications for it.
+
+</div>
 
 The fact is, cards shift in value (sometimes quite dramatically) as people gain more experience with a format. 
 

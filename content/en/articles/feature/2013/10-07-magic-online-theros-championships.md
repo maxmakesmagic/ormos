@@ -74,7 +74,11 @@ render_recovery: []
 *   **Constructed Championship:** January 18, 2014, @8 AM
 *   **Limited Championship:** January 25, 2014, @8 AM
 
+<div class="drop-cap">
+
 Now that *Theros* has officially launched on **Magic Online**, we're very excited to tell you about the two new *Theros* Championship events. We want to really make this a big deal--it is a championship, after all! We are introducing both a *Theros* Limited Championship and a *Theros* Standard Constructed Championship, happening in the weeks before *Born of the Gods* is released. Both of these championships will have dedicated qualifier events during the week leading up to them. We'll also be awarding more prizes to the top finishers and to more players overall. After the events conclude, we'll then celebrate top finishers and their decklists on a *Theros* Championship web page!
+
+</div>
 
 In this article:
 

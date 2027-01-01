@@ -138,7 +138,11 @@ render_recovery:
   - here
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hey all and welcome back to the Lab! Today I get to show off an extremely exciting card from *Scars of Mirrodin*. After today, it will join its fellow extremely exciting preview cards in the [Visual Spoiler](https://web.archive.org/web/20130701161434/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/scarsofmirrodin/spoiler), for what is sure to be an extremely exciting set (and block!) *Scars of Mirrodin* definitely has me tapping my lip, and since that's originally the first law of From the Lab, I get the sense that I'll have nothing but artifacts and poison on my mind for a while.
+
+</div>
 
 ![](https://i.ormos.uk/1e/f0/1ef0ad1f504d8043e9b04a4abe2e8aa64a1f47c02b816ab5adbfd906d05c50d4.jpg)
 

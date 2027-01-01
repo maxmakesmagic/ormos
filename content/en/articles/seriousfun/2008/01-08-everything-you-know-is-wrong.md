@@ -84,7 +84,11 @@ archive_source:
   sha256: bff03c9a21ab9af9f74de0621649df76120f24ec44c1993f2fa49c3c4a5d5e0d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Today, we have something you don't see that often: a card that completely transforms the way you can play an *entire card type*. That's right—after you see what we have to offer today, you'll never look at Equipment the same way again.
+
+</div>
 
 And you know, it's not like equipment was *bad* in multiplayer before Stonehewer Giant was printed. I've long been a proponent of the lifegain and trample—two of the finest multiplayer creature mechanics ever—that [Loxodon Warhammer](https://web.archive.org/web/20080108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Warhammer) grants, and Mark Rosewater [seems to agree with me](/en/articles/makingmagic/2007/12-17-seeing-the-forest-for-the-treefolk). But why are Equipment cards good? Bear with me for a moment as I analyze why Equipment works in multiplayer, because Stonehewer Giant takes the biggest weakness of Equipment and does a perfect end-run right around it.
 

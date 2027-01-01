@@ -110,7 +110,11 @@ render_recovery:
   - Talus Paladin
   occurrences: 36
 ---
+<div class="drop-cap">
+
 The last time I Hada Freeblade in play was *Zendikar*-*Zendikar*-*Worldwake* Draft, and I imagine that's true for most people, but not Tobbb8. This visionary saw a world where Allies, Humans, and Cyborgs that pretend to be either could team up and crush their enemies. It's a fine world, and one I'd like to explore. 
+
+</div>
 
  ![Hada Freeblade](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Hada%20Freeblade&options=) 
 

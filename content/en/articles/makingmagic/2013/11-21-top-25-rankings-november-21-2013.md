@@ -68,7 +68,11 @@ archive_source:
   sha256: 57e3a18cd00718f7f173ba81c24add76b419a388c7e16084e9b55d22c58c8365
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last week, we told you that [Grand Prix Washington DC](https://web.archive.org/web/20131121000000/https://magic.wizards.com/en/events/coverage/turtenwald-finally-triumphant-dc) could be a big deal for this week's **Magic** Top 25 Pro Rankings. It turns out we were right in a big way, with twelve ranked players in attendance, five navigating to Day Two, and three going all the way to the [Top 8](https://web.archive.org/web/20131121000000/https://magic.wizards.com/en/events/coverage/turtenwald-finally-triumphant-dc). 
+
+</div>
 
 The biggest story of the weekend was Owen Turtenwald. Starting the week ranked No. 22, Turtenwald monstered his way past all opposition, including a stacked Top 8, to claim his first Grand Prix title. A player who tends to hide his emotions, Turtenwald was clearly overwhelmed by his success, coming after a career list littered with Grand Prix Top 8s but without an elusive title until this weekend. He now stands at No. 16 in the rankings.
 

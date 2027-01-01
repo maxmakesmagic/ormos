@@ -75,7 +75,11 @@ render_recovery:
   - Forest
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper, following up on [Monday's](/en/articles/arcana/2005/08-29-the-basics-of-the-setting) and [Wednesday's](/en/articles/arcana/2005/08-31-the-basics-of-the-setting-part-ii) basic land art previews, is Stephan Martiniere's **Forest** from the *Ravnica: City of Guilds* set. Enjoy.
+
+</div>
 
   
 

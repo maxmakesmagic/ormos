@@ -86,7 +86,11 @@ render_recovery: []
 ---
 **If you're interested in working for Wizards of the Coast, make sure you check out the end of this column.**
 
+<div class="drop-cap">
+
 Last week was my five hundredth week writing Making **Magic** (feels weird for me to write that) so that means it's time for another "X Hundred and Counting" article. In these articles I review the last hundred weeks of columns by grading them and talking about each one. This is obviously the fifth such column. Here are the first four:
+
+</div>
 
 > *   [One Hundred and Counting](/en/articles/makingmagic/2003/11-24-one-hundred-and-counting)
 > *   [Two Hundred and Counting](/en/articles/makingmagic/2005/10-31-two-hundred-and-counting)

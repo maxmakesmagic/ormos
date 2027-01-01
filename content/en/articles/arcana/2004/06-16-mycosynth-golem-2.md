@@ -60,7 +60,11 @@ archive_source:
   sha256: 4fa4180d4c6dd39c352375af26cec44af8e004037d00fb7b5c13d12a1367f09c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 [Mycosynth Golem](https://web.archive.org/web/20040616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycosynth+Golem) -- in rules terms -- is an artifact creature that grants the "affinity for artifacts" ability to your other artifact creatures. In flavor terms, it's a six-armed, eight-eyed golem in charge of commanding armies of mechanical minions. Let's take a closer look at the art of [Mycosynth Golem](https://web.archive.org/web/20040616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycosynth+Golem) for more inside information.
+
+</div>
 
 [Mycosynth Golem](https://web.archive.org/web/20040616000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mycosynth%2BGolem)  
 ***[Mycosynth Golem](https://web.archive.org/web/20040616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycosynth+Golem)** art by Paolo Parente*

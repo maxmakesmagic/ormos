@@ -629,7 +629,11 @@ render_recovery:
   - Vedalken Shackles
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Now is a pretty exciting time to be working on Constructed formats. We've just had a [Pro Tour in Standard](/en/events/2009/ptkyo09/nassif-the-greater-power), a pair of Grand Prix ([Hanover](/en/events/2009/gphan09/hometown-hero-takes-the-gold) and [Singapore](/en/events/2009/gpsin09/saito-slaughters-singapore)) in Extended, a [Legacy GP](/en/events/2009/gpchi09/two-victories-in-a-row-for-gabriel-nassif), and in the weeks and months to come there will be both qualifiers for Nationals (Standard) and work for Pro Tour–Honolulu, which is Block Constructed. That pretty much covers us for formats! 
+
+</div>
 
 ![](https://i.ormos.uk/74/7b/747bcac7806ea3cec28625627ac7a45d2b2e6971e5f6e844f9034b171cf3e790.jpg) 
 

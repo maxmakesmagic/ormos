@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 A short time ago, I found out what card I was going to get to preview for *Modern Masters*. *And she was a pretty good card*; a Planeswalker of no ambiguous past performance.
+
+</div>
 
 In an unofficial poll to my many Twitter followers, I asked a question that I thought I might already know the answer to:
 

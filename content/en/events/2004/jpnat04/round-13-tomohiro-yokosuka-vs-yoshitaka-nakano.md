@@ -350,7 +350,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/dd/af/ddaf729ec711505caad91854f23d5e268f07f6048f9c0dd0b699b6e19b97a839.jpg)
 
+<div class="drop-cap">
+
 You may not be familiar with Tomohiro Yokosuka, but he has a Pro Tour Top 8 to his name. Now, he's two rounds away from playing in tomorrow's Top 8, and adding more to his reputation. Yoshitaka Nakano is a local player from Osaka, who playtests with Tsuyoshi Fujita, Masahiko Morita and Masashiro Kuroda. With that kind of backup, success shouldn't be surprising. This is not to say that he's lacking playskill either, as he made Top 8 at Grand Prix Hiroshima.
+
+</div>
 
 ### Game 1
 

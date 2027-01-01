@@ -93,7 +93,11 @@ render_recovery:
   - the scry lands
   occurrences: 1
 ---
+<div class="drop-cap">
+
 You may have [heard from Mark Rosewater](http://markrosewater.tumblr.com/post/60151583699/who-is-the-brilliant-individual-who-first-suggested) that of all of the mechanics in *Theros*, scry is the one that wasn't handed off from design. The story of how scry was added to *Theros* is one that I am excited to tell because it is one I had a hand in. During my early days of being an intern, before I was on many teams, and well before I was leading products, I spent most of my days [FFL](/en/articles/latestdevelopments/2013/08-16-days-of-future-future-part-2)ing and playing in Limited playtests. It was during this time that [Erik Lauer](https://web.archive.org/web/20140301070036/http://www.wizards.com/magic/magazine/archive.aspx?author=Erik%20Lauer), who was the lead developer of *Theros*, was telling me about the problem he was trying to solve for the set—making it so players would actually play with Auras so the Limited games weren't constantly decided by people either drawing all of their heroic creatures and no enablers, or all of their Auras and no creatures to put them on. We had already split up bestow into having two costs—one for the creature, and one to cast it as an Aura—which had helped, but it had not solved the problem as a whole. Erik was in the process of putting in cards like Commune with the Gods to help, but a few commons wouldn't be enough. 
+
+</div>
 
 ![](https://i.ormos.uk/6d/92/6d92e2ac257e2353d1550321b63c25ba54d3bc0390269efdd900bda98244c9fd.jpg) 
 

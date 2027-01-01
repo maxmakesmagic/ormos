@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab! As always, I'm here to provide the latest crazy, wacky, insane, or just plain ridiculous **Magic** related combos, straight from my mind. Contrary to popular belief, I'm not really in control. This stuff just pops in my head and demands to be written about, and I willingly oblige. It's sorta like a flashing pop-up that I actually *want* to click on.
+
+</div>
 
 As you all know (or at least you should by now), *Mirrodin Besieged* is being meticulously unveiled, one card at a time. Or something. I guess technically there's a steady flow of five to six cards being added to the [Visual Spoiler](https://web.archive.org/web/20110120000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/mirrodinbesieged/spoiler) each day. And boy, are they exciting! I was a definite fan of *Scars of Mirrodin*, and its first expansion seems to be living up to the hype. Living weapon! Battle cry! Belligerently stupid cards like Blightsteel Colossus, the mere sight of which will cause an approximately 117-second coma! And what seems to be a cycle of Zeniths, which is a cool cycle concept, if I've ever seen one.
 

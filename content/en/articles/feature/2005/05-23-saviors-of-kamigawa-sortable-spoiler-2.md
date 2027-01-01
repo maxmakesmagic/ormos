@@ -77,7 +77,11 @@ render_recovery:
 ---
 ![Saviors of Kamigawa](https://i.ormos.uk/78/b8/78b8ee7dd282cd02d726196a2f668e84a10b300e1b12b256ba1449646867baab.jpg)
 
+<div class="drop-cap">
+
 Because readers have sometimes had trouble finding the spoilers for new sets, or commented that they didn’t know when the spoiler would be going up on the site, we will now be posting the spoiler for each new set on the Monday after the prerelease event. To increase visibility we’ll be posting it in the Feature Article slot on the site’s front page. Here then is the sortable spoiler list for *Saviors of Kamigawa*. Enjoy!
+
+</div>
 
  **[Launch the *Saviors of Kamigawa* card list](https://web.archive.org/web/20090602114425/http://www.wizards.com/Magic/TCG/Article.aspx?x=magic/cardlist/saviorsofkamigawa)** 
 

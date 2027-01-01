@@ -68,7 +68,11 @@ archive_source:
   sha256: 8c9e501a3b204351fb6120eb78b756bef1cdaa5d0286dda6c264c4d7b13d46dd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The eight finalists of the Great Designer Search 2 got the judges' feedback on their initial design tests [last week](/en/articles/greatdesignersearch2/2010/11-10-gds2-episode-1-lets-start-at-the-very-beginning). They were also given, concurrently with the audience, the first Design Challenge. Each designer was asked to submit a set name and "logline" (updated as appropriate) and eighteen common card designs in a single color. They're working within the constraints of the "world designs" they submitted for the initial design test, with tweaks based on the judges' feedback and design suggestions from people on the [GDS2 page](https://web.archive.org/web/20101117000000/http://community.wizards.com/magicthegathering/wiki/labs:Gds/gds2) of the **Magic** Wiki.
+
+</div>
 
 ![](https://i.ormos.uk/5e/de/5ede02836f681b499142a989409534b5e633bdfce12af1d7a533cf9ddafea3ea.jpg) 
 

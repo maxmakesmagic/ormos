@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ## A wizard, a shopping trip, and a chance encounter...
 
+<div class="drop-cap">
+
 What are they doing in here? An upscale mage’s emporium is not the place one would expect to see a couple of goblins. Oh, look at them. They’re perusing the wares as if they have a clue as to what any of this is for. I chuckle to myself and continue picking up the components on my list. I give the awful duo no more thought... Until I happen to catch a couple real words among the gibberish they spit and bark to each other. “Echo magic.”
+
+</div>
 
 You know, the reason that I understood those words is because goblins have no magic lexicon of their own. They steal our words and, as I suspect, they just steal our spells as well. They can hardly figure out how to use a fork and knife, let alone how to channel and convert mana into magical matter. I guess if they were to stumble upon some arcane secrets, they would end up foolishly buying into echo magic too.
 

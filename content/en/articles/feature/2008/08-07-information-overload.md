@@ -51,7 +51,11 @@ archive_source:
   template: drupal
   sha256: 12fc56a9872e85acb6508f51250a8e2d4f6ea64384f65541c01936f93c804ba8
 ---
+<div class="drop-cap">
+
 Here at **magicthegathering.com** we billed the weekend past as "A Weekend of Champions" ... and with good reason. For Standard afficionados, four different National Championships were decided. For those slugging it out in the Block Constructed PTQs and unsure what to run this weekend... a Japanese Grand Prix tells us the answer (yet again).
+
+</div>
 
 Up first:
 

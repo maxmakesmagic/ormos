@@ -71,7 +71,11 @@ archive_source:
   sha256: c245fc59352a812ef833925a53ea075b5ee91c843ba5dabf6842c7403ed7050b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Like so many gift sequences, it all began with an indestructible fruitcake.
+
+</div>
 
 ![](https://i.ormos.uk/96/d5/96d53bea11b113ada2928f27f0b81821e5758ae6416b6139d5d9af4f0d20c177.jpg)\
 

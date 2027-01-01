@@ -496,7 +496,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Today is a day I veer wildly away from the usual focus of this column (that's *“**Magic** Online*” for those of you still waking up) and preview an *Unhinged* card. Some of you, I know, are already hitting the “Discuss” button below so that you can respond with outrage. “How *dare* Wizards force JMS to do an *Unhinged* preview! It's a snub in the face of ***Magic** Online* players everywhere! *Unhinged* will never come to MTGO, so why torture us? Down with the oppressive marketing dictators! YEEEAAAARRRRGGGGGHHHHH!”
+
+</div>
 
 See, the thing is, every weekly columnist is doing an *Unhinged* preview either last week or this week. For most of us, this means we're going off-topic (for example, does Mike Flores think Richard Garfield, Ph.D. is going to be [making a splash](/en/articles/swimmingwithsharks/2004/11-10-phelddagrif) on the tournament scene?). Let's all embrace the spirit of *Unhinged* and have some fun.
 

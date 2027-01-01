@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 11
 ---
+<div class="drop-cap">
+
 First up, this week's Top 8 trends:
+
+</div>
 
 |   |   |
 | --- | --- |

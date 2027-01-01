@@ -79,7 +79,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to **Magic** Rules Manager John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20050521000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20050521000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 Like most every **Magic** judge I know, I love prerelease weekends. How cool is it that three times a year the **Magic** community gets together to have fun and look at wild new cards while testing our skills with unexpected situations? This week I'm filling up Ssaturday School with only *Kamigawa* block questions, and since [Saturday is the prerelease](https://web.archive.org/web/20050521000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/prereleases), I can finally answer all the *Saviors* questions I want. This is somewhat challenging since the set's not out as I'm writing, but that doesn't stop me from offering several *Saviors*-related suggestions in the answers. If you're reading a little early, perhaps I can whet your appetite for the new hotness, but nothing beats smashing face with a few hundred close friends.
 

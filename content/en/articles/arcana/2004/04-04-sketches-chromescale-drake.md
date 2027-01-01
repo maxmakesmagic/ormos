@@ -119,7 +119,11 @@ render_recovery:
   - Thirst for Knowledge
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome to another edition of [Sketches](https://web.archive.org/web/20080520181337/http://www.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:). This week we take a look behind the scenes at the art of *Darksteel's* **[Chromescale Drake](https://web.archive.org/web/20040404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromescale+Drake)** by Ben Thompson. This is a *Mirrodin* block twist on the classic **Magic** drake -- as its name implies, it takes on a chromed, silvery look to fit with the artifact-world of Mirrodin.
+
+</div>
 
 ### 1\. Art Description
 

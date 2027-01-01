@@ -60,7 +60,11 @@ archive_source:
   sha256: 2369e7ae94276cba5b4da1c3334370c21c64bd6c685fa4b63bbef5d07bc0c0bb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to once again to Sketches! This time, we're going to link up with the week's theme. So prepare yourself for an example of a card with imprint!
+
+</div>
 
 ### Artist Portfolio
 

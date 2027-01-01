@@ -70,7 +70,11 @@ archive_source:
   sha256: 0aeaa75ecf36f86b2fe81e309cb30a0e8cebf0e39e85a9a19bcfbcf393d00d5e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hope all you Americans out there enjoyed your turkey for Thanksgiving! While you were feasting on food of an avian variety, Decks of the Week was feasting on tons of deck lists from around the world! We've got more deck lists from the 2009 World Championships, **Magic Online**, and the Pro Tour Qualifiers for San Diego.
+
+</div>
 
 Enjoy!
 

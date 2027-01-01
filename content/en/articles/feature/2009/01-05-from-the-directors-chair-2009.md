@@ -76,7 +76,11 @@ archive_source:
   sha256: c8c5e9ae12ddcf0ba857e1d42a0d9c1389890428ceb58d1dd75285a9cfbc3782
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to 2009! It has been a long arduous road to get here but, man, am I glad to be here!
+
+</div>
 
 ![](https://i.ormos.uk/82/78/8278d3d3b9126d01297f5587879ac82ed5f5971e4990a3c81efa129c99bbf184.jpg)
 

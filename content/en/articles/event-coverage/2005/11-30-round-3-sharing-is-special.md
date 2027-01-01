@@ -43,7 +43,11 @@ archive_source:
   sha256: dd2ae360ca6144fed33f775fd315d1311b27280cb57d103859fc087a6821c52b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As both these players settled into the feature match area, I asked them what their record was so far. They both said 1-1, but Olivier chuckled, saying "But I have one little problem: my deck is terrible."
+
+</div>
 
 Hoaen, who had the chance to watch the end of Olivier's previous match, knew he was playing a four-color Gifts concoction sporting Yosei, Kokusho, and [Greater Good](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Good). Hoaen said he'd tried the same deck while practicing for the event.
 

@@ -142,7 +142,11 @@ render_recovery:
     card text.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 In what has become a sort of unintentional series over the last couple of articles, I have taken a look at what sorts of behaviors impoverish multiplayer games, and what sorts of behaviors improve them. Reader response has been very thoughtful to both articles, and I appreciate the comments.
+
+</div>
 
 One such comment spurred this article. I don't often base entire articles on reader emails, but I did find this one inspiring. From Raymond Russell:
 

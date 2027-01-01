@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Welcome back to the Lab, comrades! It's *Modern Masters* week here on Daily MTG, and in honor of the set, today I'll be showing off a pair of combo decks that are Modern-legal. The popularity of the format has continued to grow over the last few years, and many stores are even holding [Friday Night **Magic**](https://web.archive.org/web/20130527000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=events/magic/fnm) events using the Modern format. Feel free to try out one of these decks at a local tournament or just use them against your friends. 
+
+</div>
 
 Yes Zur
 

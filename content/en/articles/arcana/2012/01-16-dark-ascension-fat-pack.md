@@ -70,7 +70,11 @@ archive_source:
   sha256: 65b79658c0ca2caa5ce78eeef9d90fc7ea64d86c4169f713692842f921a7cb74
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We got an actual *Dark Ascension* Fat Pack at Arcana Headquarters. Would you like to see what's in it? Of yourse you would!
+
+</div>
 
 ![Dark Ascension Fat Pack](https://i.ormos.uk/31/14/3114e372ee60f1779a4e6b7bd77fac13de76f63a075b100a77a30e5875052c98.jpg)  
 

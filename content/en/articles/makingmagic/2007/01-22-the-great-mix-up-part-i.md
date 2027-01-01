@@ -84,7 +84,11 @@ archive_source:
   sha256: 25193f4fd47f3a2f1a91294e8d5a98f310f6240ae78a1812c681cd2432c7a372
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The prerelease is over and *Planar Chaos* is finally public knowledge. But, I understand that some players wish to see the cards for the first time when they start cracking open packs. To all of my readers out there who fall into this camp, I salute you and I warn you to turn away now. Come back next week and read this column then. I’m going to be talking about a fundamental aspect of the set and it would sadden me if I accidentally ruined anything for you. Bye, see you next week.
+
+</div>
 
 Okay, for everyone else, I’m going to use my column today to address one of the biggest questions I’ve been getting: What is thing X doing in color Y? Yes, today I’m going to walk through some of the color swapping madness (there was too much for a single article – Part II will be in two weeks) and explain why we shifted the things we did. As you will see, there was a clear method to our madness.
 

@@ -200,7 +200,11 @@ render_recovery:
   occurrences: 240
 display_title: Magic 2013's Online Debut!
 ---
+<div class="drop-cap">
+
 M***agic** 2013* is finally available on **Magic Online**. Last week, we had an opportunity to see what the last days of pre-M13 Standard looked like. This week, we get to see how players on **Magic Online** have decided to approach the new format. ***Magic** 2013*'s **Magic Online** release was just this Monday, meaning that last Saturday's daily events were still pre-M13. I've decided to look at the 4–0 daily lists from Monday, July 30, instead of the results from last Saturday's events. This ensures that I'm not giving you old information.
+
+</div>
 
 ![](https://i.ormos.uk/61/84/6184406b6ca060ef4154462c6c946c074665c01f6a1ac094f1616f5deb26c02a.jpg)
 

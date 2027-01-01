@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Christopher Moeller's **Sphere of Reason** from the *Odyssey* set. Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

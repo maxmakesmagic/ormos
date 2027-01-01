@@ -102,7 +102,11 @@ render_recovery:
   - Scarred Vinebreeder
   occurrences: 3
 ---
+<div class="drop-cap">
+
 The elves of Lorwyn often hunt *eyeblights*, creatures who fail the elves' exacting standards of beauty and therefore have the lowest status in their eyes. But sometimes, instead, they create *vinebred* minions from such creatures. Elves can animate a parasitic plant called *nettlevines* to bind around their victims, creating twisted, but powerful and eminently controllable minions.
+
+</div>
 
 In the background of the art of Elvish Branchbender, you can see the elf's victim, a tree that has taken on a twisted life as a result of the nettlevine. Other treefolk would be horrified by such a vinebred creature—it has not undergone a true *Rising* (the process by which a tree gains sentience and motility to become a treefolk), but is instead an unnatural mockery of a treefolk.
 

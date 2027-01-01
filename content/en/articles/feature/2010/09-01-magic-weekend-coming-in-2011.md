@@ -70,7 +70,11 @@ render_recovery: []
 ---
 ![Magic Weekend](https://media.magic.wizards.com/image_legacy_migration/images/magic/tcg/resources/logo_magicweekend_350.jpg)
 
+<div class="drop-cap">
+
 Are you ready to experience nonstop **Magic** with thousands of players? Grab your cards and make plans to attend **Magic** Weekend.
+
+</div>
 
 Wizards of the Coast is excited to announce the **Magic** Weekend schedule for 2011. With stops in Paris, Nagoya, Philadelphia, and San Francisco, **Magic** Weekend is the place to be if you're a **Magic** fan. 
 

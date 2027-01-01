@@ -92,7 +92,11 @@ archive_source:
   sha256: 302ee2b88fefcbe198b2cd9202583fff630fa421cff0abefd0e86ca2fa209c24
 render_recovery: []
 ---
-Oneof the perks of writing a weekly column is I get a chance to hear from the **Magic** playing public every single day in my mailbox. If there is an issue at foot, a number of you let me know. If I say something that you agree or disagree with, you let me know. If I make a small mistake in one of my columns, you let me know. If I have forever destroyed the game you love, you let me know. If my hard work and dedication have had a positive effect on the game, you let me know. Pretty much regardless of the issue (and at times it doesn't even have anything to do with **Magic** – but often neither does my column, so fair game), you let me know.
+<div class="drop-cap">
+
+One of the perks of writing a weekly column is I get a chance to hear from the **Magic** playing public every single day in my mailbox. If there is an issue at foot, a number of you let me know. If I say something that you agree or disagree with, you let me know. If I make a small mistake in one of my columns, you let me know. If I have forever destroyed the game you love, you let me know. If my hard work and dedication have had a positive effect on the game, you let me know. Pretty much regardless of the issue (and at times it doesn't even have anything to do with **Magic** – but often neither does my column, so fair game), you let me know.
+
+</div>
 
 And you know what? I'm glad. I love getting mail from all of you. That said, some of you are a lot nicer than others, but regardless, you speak from the heart. And as I read every letter (this isn't a line – I honestly read every letter sent to me – well, as long as I'm being honest, I *start* reading every letter sent to me... some of you have got to learn to get to the point – you don't need twenty pages to stress how much you miss farm animal creature types), it really gives me a good sense of what issues the **Magic** playing public has.
 

@@ -75,7 +75,11 @@ render_recovery:
   - Knight of the Reliquary
   occurrences: 1
 ---
+<div class="drop-cap">
+
 There may have been some confusion about *Duel Decks: Knights vs. Dragons*, which we announced [last October](/en/articles/arcana/2010/10-11-announcing-duel-decks-knights-vs-dragons). Specifically, some people appear to believe it to be a joke, just because it's being released on April 1.
+
+</div>
 
 Allow us to be clear: this is a real product that just happens to be coming out on April 1. April 1 is the day we make jokes, not the day we make jokes *about*. Look, we even have a preview of the alternate art for Knight of the Reliquary!
 

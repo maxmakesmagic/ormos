@@ -68,7 +68,11 @@ archive_source:
   sha256: 253a9f95defa411eb12183ce042614b7183d83ab041028343c43e8ef63487abc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We're halfway through design stage of the "Show Your Colors" design competition and the response has been massive. There have been 200 designs submitted so far, and the numbers continue to grow! If you have an obscure favorite card (as **magicthegathering.com** team member Monty Ashley does), you just might see it on a shoe. Wanna see a random sampling of submissions? Sure you do!
+
+</div>
 
 Of course, there's over 150 more designs, so check them out and tell us [what you think](/en/articles/event-coverage/2008/05-24-feature-designing-coverage). Think you can do better? There's still [time to submit](/en/articles/event-coverage/2008/05-24-feature-designing-coverage)! The design stage closes on June 17th, and with the help of your critique, our panel chooses the top 18 finalists. Then the voting begins.
 

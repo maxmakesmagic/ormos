@@ -189,7 +189,11 @@ render_recovery:
   - Famine
   occurrences: 321
 ---
+<div class="drop-cap">
+
 The StarCityGames.com Open Series event in Orlando, Florida gave us our first big event look at our brave New Phyrexian world.
+
+</div>
 
 Some stuff stayed the same, some not-that-old stuff dusted off the cobwebs, some players continued to excel with both old and new decks, and, as predicted, there is an all-new power casting a long and combo-tacular shadow across the state of Standard.
 

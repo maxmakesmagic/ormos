@@ -63,7 +63,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 A partire dall'espansione *Frammenti di Alara*, che sarà pubblicata il 3 Ottobre 2008, la Wizards of the Coast apporterà numerose modifiche al Gioco di Carte Collezionabili **Magic: the Gathering** e alle offerte editoriali. Ecco una lista completa di tutti i cambiamenti che avverranno. 
+
+</div>
 
 ### Modifiche ai Prodotti del Gioco di Carte Collezionabili
 

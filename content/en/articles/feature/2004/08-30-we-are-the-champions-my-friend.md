@@ -78,7 +78,11 @@ render_recovery: []
 ---
 [](https://web.archive.org/web/20040830000000/http://archive.wizards.com/magic/displayexpansion.asp?set=chk&page=1)
 
+<div class="drop-cap">
+
 Some call the world of Kamigawa “the Land of a Thousand Stories.” But all those stories will end in tragedy if the kami get their way. *Champions of Kamigawa* will introduce you to this new plane, and to its very serious troubles. From bloodthirsty ogres to scheming scholars to the minor problem of gods attacking their worshippers, there’s certainly enough happening for a thousand stories – maybe even more.
+
+</div>
 
 Loosely based on Japanese myths and folklore, Kamigawa is a chance to really put today’s Creative vision to the test. Although there is a central story told in the novels, the set’s many legendary creatures give artists and flavor text writers the opportunity to start any one of a number of stories that branch off, or have nothing to do with, the core tale. Of course, some of these stories have already been told through the [official *Champions* website](https://web.archive.org/web/20040830000000/http://archive.wizards.com/magic/displayexpansion.asp?set=chk&page=1), but many more have been left for you, the player, to seek and imagine. As far as we’re concerned, this is a good thing, because that means we’ve given you a rich world and interesting characters that aren’t limited to just acting within a single story. 
 

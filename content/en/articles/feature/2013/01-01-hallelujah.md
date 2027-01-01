@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Alexander Hayne won the second Pro Tour of the year, [Pro Tour *Avacyn Restored*](https://web.archive.org/web/20130101000000/https://magic.wizards.com/en/events/coverage/angels-carry-hayne-miraculous-victory) in Barcelona, with an innovative deck most players hadn't considered or tested against. 
+
+</div>
 
 ![Temporal Mastery](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temporal+Mastery)
 

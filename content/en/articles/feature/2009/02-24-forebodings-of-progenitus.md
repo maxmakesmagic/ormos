@@ -60,7 +60,11 @@ archive_source:
   sha256: fef8832483cf979912f67f71886574af0efb7f683db38cc41fc1abb21feeae85
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hey, wanna see something cool?
+
+</div>
 
 As you know, [Progenitus](https://web.archive.org/web/20090224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Progenitus) did not appear in *Shards of Alara*, but it did appear in *Conflux*. Just so you remember it clearly, and because it looks cool blown up, here's the art for [Progenitus](https://web.archive.org/web/20090224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Progenitus):
 

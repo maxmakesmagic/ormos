@@ -66,7 +66,11 @@ reprint_of:
 ---
 *This article originally ran on September 9, 2009.*
 
+<div class="drop-cap">
+
 Let's play a game! You like games, right? Good!
+
+</div>
 
 Here's how this works. We went to [Wordle](http://www.wordle.net/) and whipped up some word clouds using the flavor text of some **Magic** sets. Your challenge is to identify which set each of these word clouds came out of. Ready? Go!
 

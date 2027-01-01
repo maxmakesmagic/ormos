@@ -160,7 +160,11 @@ render_recovery:
   - Mass Polymorph
   occurrences: 134
 ---
+<div class="drop-cap">
+
 The release has come and gone. The waiting, for everyone, is over. The hour of darkness is upon us: the Phyrexians are back!
+
+</div>
 
   
 

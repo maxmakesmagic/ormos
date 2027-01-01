@@ -43,7 +43,11 @@ archive_source:
   sha256: 1fcc04a1ab710d0f184263a6de92c90eb54abbf7ed6112fd41fc8287faa64edf
 render_recovery: []
 ---
+<div class="drop-cap">
+
 James Hustad and Gaudenis Vidugiris hail from Madison, Wisconsin and had tested the format with Pro Tour-Geneva champion Mike Hron. While not as famous as their compatriot, both have previous Pro Tour experience. Their opponents for this round, Masami Kaneko and Genki Taru, have plenty of Pro Tour experience as well with 12 appearances between them. While not as famous as some of their other compatriots (like Kenji Tsumura, sitting elsewhere in the feature match area), with 24 points going into the round they're threatening to be the next breakout stars from the land of the rising sun.
+
+</div>
 
 ![](https://i.ormos.uk/62/06/6206df005b63a9597470848b34077b224d1be103139e8473f98c5efa01131df8.jpg)*Time will tell how the luck of Rosewater the Rat fares for Vidugiris and Hustad.*
 

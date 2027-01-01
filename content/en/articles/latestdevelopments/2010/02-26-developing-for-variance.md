@@ -97,7 +97,11 @@ render_recovery:
   - Sensei's Divining Top
   occurrences: 20
 ---
+<div class="drop-cap">
+
 W*orldwake* contains five common creatures with multikicker.
+
+</div>
 
   
 

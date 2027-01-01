@@ -77,7 +77,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/63/4f/634f76c88f5f4f6d63119fcf006a81e4f7605c5a081d35f7189b864c4202a42e.jpg)
 
+<div class="drop-cap">
+
 The early landscape of Dominarian tournament warfare was a vast plain of almost biblical violence ... except where and when it was peppered by what can only be described as long, grating stretches of nigh-apocalyptic peace and calm. Most starting turns of these bygone days were defined by vast swings in immediate resources: life, creatures, cards in hand—sometimes even land—typified by the disparate tensions of first-turn [Black Vise](https://web.archive.org/web/20090129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Vise) or first-turn [Hypnotic Specter](https://web.archive.org/web/20090129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hypnotic+Specter). 
+
+</div>
 
 The animals climbing the bumpy hillside of tournament viability were a mismatched patchwork of black creatures with protection from white, strange and clunky reds or greens, and of course the odd appearance of Lord Hypno; for once, nothing blue at all. The Specter in question sat a unique throne bought by exactly one card's worth of black mana, [Dark Ritual](https://web.archive.org/web/20090129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Ritual) (later trials—ten years and more removed from the Wild West of Pro Tour One and its environs—would prove that sans [Dark Ritual](https://web.archive.org/web/20090129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Ritual), Lord Hypno's glossy fortunes were largely stacked with seashells and wooden pennies). But through the lenses of the middle 1990s, there were few early attackers who could drive so many red-blooded Magicians quite so yellow. 
 

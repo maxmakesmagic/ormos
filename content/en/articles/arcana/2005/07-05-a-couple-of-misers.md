@@ -60,7 +60,11 @@ archive_source:
   sha256: 0be8d2fb091f4a7b98ee44c8c30dee3bb513ec408feb2798e7051c6e6f09a09d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 *Saviors of Kamigawa* enhances the rest of the Kamigawa block in part by making hand size explicitly matter. Two blue creatures, [Minamo Scrollkeeper](https://web.archive.org/web/20050705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Minamo+Scrollkeeper) and [Trusted Advisor](https://web.archive.org/web/20050705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trusted+Advisor), do that by increasing your maximum hand size, allowing you to build up bigger and bigger [Soramaro, First to Dream](https://web.archive.org/web/20050705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Soramaro%252C%2BFirst%2Bto%2BDream)s or [Sokenzan Spellblade](https://web.archive.org/web/20050705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sokenzan+Spellblade)s, for example.
+
+</div>
 
 Since black is the color of discard, it instead forces your opponent to have a *smaller* hand size. Two black creatures punish your opponent's hand in ways that mirror the Scrollkeeper and the Advisor. Both are rat shamans, representing a particular sect of the Nezumi: *insect* shamans.
 

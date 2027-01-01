@@ -86,7 +86,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/76/60/7660ccd912d7fecb4e62526c192acc81f079569b95f81ee76cda61e8229014a8.jpg)
 
+<div class="drop-cap">
+
 I still vividly remember being in the coverage cave at Pro Tour–Columbus and having Randy Beuhler come running back to let us know that there was an undefeated Affinity deck most of the way through Day One. Given the archetype's track record of dominance that may not seem all that startling but by all accounts the deck had been "hated" out of the format. Only eight players even dared to bring the archetype to that event. One of those eight players was Pierre Canali, who would go on to win the tournament—and whose unusual take on the deck had sent Randy careening across the Greater Columbus Convention Center to alert the coverage team. 
+
+</div>
 
   
 

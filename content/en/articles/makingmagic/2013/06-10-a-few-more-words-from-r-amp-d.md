@@ -60,7 +60,11 @@ archive_source:
   sha256: ef74316d12f9b4e1430a3c7e696062bfa015796819e544a5c0f655ac7433602e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Alittle more than eight years ago, I wrote an article entitled "[A Few Words from R&D](/en/articles/makingmagic/2005/01-24-a-few-words-from-r-d)," in which I listed a bunch of R&D lingo that I then went on to define. Well, in the last eight years, we've managed to come up with a lot more lingo, so I thought I would write a follow-up with an entire article of even more R&D vocabulary explained.
+
+</div>
 
 Note that I've chosen not to repeat any lingo that appeared in the first article, so I would check it out if you haven't read it yet. I will warn you that a bunch of the lingo is outdated, so here are the ones that we still use today (some more often than others): "Bah-roken," C, Clever Cards, D, The Danger Room, Discriminator card, The Free Table, FFL, Hat Trick, Incrementals, Johnny, Johnny Card, Looter ability, Multiverse, [Ophidian](https://web.archive.org/web/20130610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ophidian) ability, The Pit, Promotable, Rangestrike, [Rootwalla](https://web.archive.org/web/20130610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rootwalla) ability, Sexy, Spike, Spike card, Sticker Stock, Tim ability, Timmy, Timmy card, Tweak, Vanilla creature, WUBRG, and Wyluli ability.
 

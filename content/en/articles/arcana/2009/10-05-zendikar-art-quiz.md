@@ -106,7 +106,11 @@ render_recovery:
     card text.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Z*endikar* is full of hidden perils. Also priceless treasures. And flying rocks, both Hedron and otherwise. How many of these *Zendikar* cards can you identify from the airborne things in their art?
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a>&#10;        <div>&#10;          <img alt="Click to see!" src="http://www.wizards.com/mtg/images/daily/arcana/291_thumb1.jpg" title="Click to see!">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a>&#10;        <div>&#10;          <img alt="Click to see!" src="http://www.wizards.com/mtg/images/daily/arcana/291_thumb2.jpg" title="Click to see!">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a>&#10;        <div>&#10;          <img alt="Click to see!" src="http://www.wizards.com/mtg/images/daily/arcana/291_thumb3.jpg" title="Click to see!">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a>&#10;        <div>&#10;          <img alt="Click to see!" src="http://www.wizards.com/mtg/images/daily/arcana/291_thumb4.jpg" title="Click to see!">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a>&#10;        <div>&#10;          <img alt="Click to see!" src="http://www.wizards.com/mtg/images/daily/arcana/291_thumb5.jpg" title="Click to see!">&#10;        </div>&#10;      </a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td colspan="5">&#10;      <i>After you guess, click the images above to see the full art</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

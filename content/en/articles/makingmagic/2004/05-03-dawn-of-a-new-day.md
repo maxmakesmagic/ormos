@@ -84,7 +84,11 @@ archive_source:
   sha256: 7366cbc245ce96bae421b10b5e077d4efcdf83fd57572559b080b3d97220bfd4
 render_recovery: []
 ---
-Welcometo the first week of the *Fifth Dawn* previews! I have a pretty cool preview card for you, but I want to wait until I set it up properly. Please don't peek ahead as I think it will be a much cooler reveal if I set it up first.
+<div class="drop-cap">
+
+Welcome to the first week of the *Fifth Dawn* previews! I have a pretty cool preview card for you, but I want to wait until I set it up properly. Please don't peek ahead as I think it will be a much cooler reveal if I set it up first.
+
+</div>
 
 ### The Design Team
 

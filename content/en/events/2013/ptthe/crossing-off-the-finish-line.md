@@ -50,7 +50,11 @@ archive_source:
   template: drupal
   sha256: 74520fcdb293f116d781136d7d4a013eaab092d7aab877f63d5a339af022a447
 ---
+<div class="drop-cap">
+
 The 2013–14 season on the Pro Tour begins in earnest this weekend as the city of Dublin, Ireland, hosts Pro Tour *Theros*. It is the first of the four pillars of the season and making the Top 8 of any of these events is an accomplishment many **Magic** players dream about. The ten players I am highlighting in this week's article probably dream about it a little more than the rest. They might even have nightmares about it. They are the ten players qualified to play this weekend with the most lifetime Pro Points and no Pro Tour Top 8 on their resumes. We did [a similar article last season](/en/articles/theweekthatwas/2013/02-15-next-man-up) prior to [Pro Tour *Gatecrash*](/en/events/2013/ptgtc13/martell-calls-down-reckoning-at-pro-tour) and both Gerry Thompson and Owen Turtenwald crossed their names off of it in short order.
+
+</div>
 
 *   10—Matt Nass (94 Lifetime Points)
 

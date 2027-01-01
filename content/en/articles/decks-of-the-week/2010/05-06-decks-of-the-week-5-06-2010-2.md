@@ -74,7 +74,11 @@ render_recovery:
   - Baneslayer Angel
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome to the new Standard metagame! *Rise of the Eldrazi* saw wide use throughout the world as new deck types emerged showing off the new cards. Want to turn a humble 0/1 plant token into Emrakul, the Aeons Torn? Check out the winning deck from Montreal's PTQ. How about dropping an Eldrazi Conscription on a Baneslayer Angel? Then Salt Lake City and San Diego have the deck for you. With the [Pro Tour–Amsterdam qualifier season](/en/events/2010/amsterdam10-qualifiers/pro-touramsterdam-2010-qualifiers) in full swing plus [National Qualifiers](/en/articles/event-coverage/undated/2011-national-qualifiers) being run around the world, there are lots of opportunities to put the new tech to work.
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;&#10;&#10;&#10;&#10;&#10;<div id="storelocatorsearchbox491241815">&#10;    <img src="https://i.ormos.uk/fa/0f/fa0f5455139d96402fbfc65c5045e07e8e274398df9100a5712c620b88f76e71.png">&#10;    <div>Find a Qualifier Near You!</div>&#10;    <div>Find a Qualifier Near You!</div>&#10;    <img src="https://i.ormos.uk/aa/2d/aa2d856b8b1852be77c7f1ab5a2a8d77bb1a0a6905da307d9b4e020d21db0d65.png">&#10;    <div id="storelocatorinput491241815">&#10;        &#10;        <div id="storelocatorsearchbutton491241815"></div>&#10;    </div>&#10;</div>&#10;&#10;&#10;&#10;<div>&#10;&#10;</div></td>&#10;    <td>&#10;&#10;&#10;&#10;&#10;&#10;<div id="storelocatorsearchbox421410079">&#10;    <img src="https://i.ormos.uk/93/46/9346973541b25f3db8096dae125643ea10b8648bb6fb2125858c1db22d8149a3.png">&#10;    <div>Find a National Qualifier Near You!</div>&#10;    <div>Find a National Qualifier Near You!</div>&#10;    <img src="https://i.ormos.uk/aa/2d/aa2d856b8b1852be77c7f1ab5a2a8d77bb1a0a6905da307d9b4e020d21db0d65.png">&#10;    <div id="storelocatorinput421410079">&#10;        &#10;        <div id="storelocatorsearchbutton421410079"></div>&#10;    </div>&#10;</div>&#10;&#10;&#10;&#10;<div>&#10;&#10;</div></td>&#10;  </tr>&#10;</tbody></table>
 

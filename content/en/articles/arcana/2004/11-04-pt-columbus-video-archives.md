@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Perhaps you heard about decks like this at last weekend's [Pro Tour Columbus](/en/articles/event-coverage/undated/canali-crushes-columbus-2). Your confusion is understandable...
+
+</div>
 
 <section class="archive-deck" data-deck id="cephalid_breakfast">
 <h2>Cephalid Breakfast</h2>

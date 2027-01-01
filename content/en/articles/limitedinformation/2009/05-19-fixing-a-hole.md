@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 So you sit down for a *Shards* / *Conflux* / *Alara Reborn* draft. You open up your first pack and it contains:
+
+</div>
 
 ![](https://i.ormos.uk/eb/d2/ebd2e713dae4b4353b97768b62fef94c4b88bb35564b5ea88292e867026a3e57.jpg)
 

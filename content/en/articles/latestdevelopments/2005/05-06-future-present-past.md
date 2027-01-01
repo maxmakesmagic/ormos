@@ -88,7 +88,11 @@ render_recovery: []
 
 [![](https://i.ormos.uk/78/b8/78b8ee7dd282cd02d726196a2f668e84a10b300e1b12b256ba1449646867baab.jpg)](https://web.archive.org/web/20050506000000/http://archive.wizards.com/magic/displayexpansion.asp?set=sok&page=1)
 
+<div class="drop-cap">
+
 Beginning Monday here on **magicthegathering.com** will be the card previews for the final set in the *Kamigawa* block, *Saviors of Kamigawa*. We shall be leaving Ninja and Genju behind for a while and embracing whatever wild, weird, and new nasties *Saviors* has to offer.
+
+</div>
 
 Mark Rosewater will be going over the *Saviors* design team in his article on Monday, so I figured I'd one-up him and introduce the development team first! (That way I can concentrate on the *really* important thing next week… the card preview!)
 

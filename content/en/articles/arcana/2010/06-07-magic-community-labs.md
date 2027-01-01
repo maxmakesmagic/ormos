@@ -70,7 +70,11 @@ render_recovery: []
 ---
 [![](https://i.ormos.uk/42/e1/42e1f0acbc2b88cd6ee365628fd1f55ddbf148ccac4249685efe36399b6f2f49.jpg)](https://web.archive.org/web/20100607000000/http://archive.wizards.com/Magic/TCG/Resources.aspx?x=mtg/tcg/resources/multiplayer)
 
+<div class="drop-cap">
+
 You know what **Magic** needs? More multiplayer formats. We've got Free-for-All, we've got *Archenemy*, and we've got Two-Headed Giant. But that's what *we've* got. What have *you* got?
+
+</div>
 
 We've created the **Magic** Community Labs to find out. Everyone has their own local rules, right? Well, what happens if there's a place where your house rules bump up against other people's house rules and create *new* house rules? Well, presumably new ideas would be created, right? Whole new forms of life! Well, new forms of multiplayer, anyway.
 

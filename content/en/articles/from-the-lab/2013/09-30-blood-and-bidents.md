@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Greetings, my lovely pupils! Today we're kicking off Enchantment Week here on DailyMTG, and I've got a couple exciting enchantment-based brews to show you all. As a lover of odd combos, enchantments are one of my favorite card types. Many of the craziest abilities in **Magic** can be found on enchantments, and some can even meddle with the basic rules of the game. With hundreds of enchantments to choose from, the variety of interesting combos you can put together is staggering. To start off with, I'll take a look at a combo that uses three enchantments in combination to quickly drain your opponent's life away. 
+
+</div>
 
 ![](https://i.ormos.uk/88/f6/88f6857c854a4bac92502ced5547cf043097cc25d66ebb32e96179005e3b34e6.jpg)
 

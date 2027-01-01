@@ -106,7 +106,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The goal of the Lexicon is to teach players the meanings of some of the more obscure words we use in card names. While many of the offbeat names (like "Groodion") are simply made up, we often dig around dictionaries for real little-used and archaic words for inspiration. Check out these Lexicon entries drawn from *Ravnica: City of Guilds* cards.
+
+</div>
 
 * * *
 

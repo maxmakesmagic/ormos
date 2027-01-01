@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/53/cd/53cdae04bde2bc1ff8108aa534e8e42ab2ff961ad38e8fe5c041b80c8054befb.jpg)
 
+<div class="drop-cap">
+
 Your relationship with your neighbors in a ***Magic** 2010* draft is very different from your relationship with your neighbors in a *Shards* / *Conflux* / *Reborn* draft. 
+
+</div>
 
 In a *Shards* block draft, you generally care about what shards people are drafting, not what individual colors they are in. So even if you think that Esper and Grixis cards are being sucked up by the players to your right, that doesn't mean that you shouldn't be drafting black. In fact, that might put you in a perfect place to draft Jund and get a bunch of late [Putrid Leech](https://web.archive.org/web/20090721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrid+Leech)es and [Rhox Brute](https://web.archive.org/web/20090721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhox+Brute)s when pack 3 rolls around.
 

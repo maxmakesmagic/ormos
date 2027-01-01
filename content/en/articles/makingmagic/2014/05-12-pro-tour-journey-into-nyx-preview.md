@@ -68,7 +68,11 @@ archive_source:
   sha256: 2450638a6faa759ad47e1790cdf6164d73682e6ad04a4f8f9c3a1cdd8f3138b3
 render_recovery: []
 ---
-I t's that time again: the time when you cast all your cares aside, leave your worries on the doorstep (where someone else can trip over them), and plant yourself firmly in front of your plasma, laptop, phone, iPad, or other presumably-failing-in-the-event-of-the-zombie-apocalypse device, and settle in for three glorious days of Pro Tour action.
+<div class="drop-cap">
+
+It's that time again: the time when you cast all your cares aside, leave your worries on the doorstep (where someone else can trip over them), and plant yourself firmly in front of your plasma, laptop, phone, iPad, or other presumably-failing-in-the-event-of-the-zombie-apocalypse device, and settle in for three glorious days of Pro Tour action.
+
+</div>
 
 [![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/features/2014/feat_1k19_299_ptjou.jpg)](/en/events/2004/webcast/magic-the-gathering-webcast-schedule)
 

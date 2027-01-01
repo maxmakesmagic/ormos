@@ -762,7 +762,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/92/69/9269030d4b2172d74870f4314fb90ebc424f8b0820c58ce807910d00e4b82bbd.jpg)
 
+<div class="drop-cap">
+
 Whoah. Well *that's* weird. How did I end up on Monday all of a sudden? And wasn't "Building On A Budget," like, three days ago? And wasn't the topic Ninja decks?
+
+</div>
 
 It all started with my ["Preconstructing Constructed" experiment](/en/articles/intotheaether/2004/12-14-excellent-and-anthonys-part-two-puzzle-jay), many moons ago. My four-part deckbuilding adventure felt a little out of scope for [a dedicated ***Magic** Online* column](/en/articles/intotheaether), but I was enamored with the idea of taking a preconstructed deck and slowly transforming it into a reasonable deck. Scott Johns gave me some latitude to pursue the idea, and away I went to build a *Kamigawa* Block Samurai deck. When I had finished, I reflected that it was some of the most fun I've had, both playing and writing, in years.
 

@@ -92,7 +92,11 @@ render_recovery:
   - Volcanic Strength
   occurrences: 22
 ---
+<div class="drop-cap">
+
 As we approach the end of a Standard season before a new set comes in and changes everything, sometimes it just might not be worth learning all the intricacies of a format to figure out how to perfectly play a control deck. If you're looking to show up to a [Friday Night **Magic**](/en/articles/event-coverage/undated/friday-night-magic-6) tournament after taking some time away from tournaments to gear up to play with *Gatecrash* after the upcoming release, you may be looking for a straightforward deck always trying to execute the same plan. 
+
+</div>
 
  ![Thundermaw Hellkite](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Thundermaw%20Hellkite&options=) 
 

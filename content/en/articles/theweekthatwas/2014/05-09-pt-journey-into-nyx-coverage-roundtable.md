@@ -77,7 +77,11 @@ archive_source:
   sha256: 5441f37fef07162899249e9e8ed390ea6b84813419ac5a52f27f07c83c481914
 render_recovery: []
 ---
+<div class="drop-cap">
+
 One more week. Just one week until we get to see a distillation of the game's best players competing in Atlanta to be the [Pro Tour *Journey into Nyx*](https://web.archive.org/web/20140509000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/journeyintonyx14) champion. That person will win $40,000, a coveted seat at the World Championship in Nice, and Platinum status all the way through next season. We will be providing you a courtside seat from the first draft pack to the winner's interview at the newsdesk. I have persuaded (okay... okay.... bribed them with the promise of homemade cranberry/cherry/orange corn cookies) some of the people who I will be working with all weekend to bring you that coverage, to talk about what we expect to see next weekend and what ramifications the event will have on the various races as we enter the back half of the Pro Tour season.
+
+</div>
 
 ![](https://i.ormos.uk/3e/fd/3efd3b9f93e9e4d6e64d2ecd3f12c46a980f5e41bde4d9214e40482cf9d6aa01.png)
 

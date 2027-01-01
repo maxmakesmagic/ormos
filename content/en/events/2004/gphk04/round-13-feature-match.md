@@ -432,7 +432,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/ec/13/ec13420ae13bec8de3d0b0f0641b55d68ec571e6b4af68175b6b56188f2f6e9d.jpg)
 
+<div class="drop-cap">
+
 Both players were thinking about a draw this round but just as Olivier had run through the math for the young Malaysian he stopped himself short and realized, "I am so bad at math, we have to play." In fact, Olivier needed to win out with his deck in order to make Top 8.
+
+</div>
 
 ### Game 1
 

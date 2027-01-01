@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Like you, I have been following along each day as another tantalizing morsel from ***Magic** 2011* is parceled out here and on other sites around the blogosphere. As exciting and revolutionary as M10 was for a core set release, the bar was set very high for this year's iteration and M11 has not only cleared it but left a seemingly impossible vault for ***Magic** 2012* next year. 
+
+</div>
 
 ![](https://i.ormos.uk/e1/02/e10229f2fe8220113a9168dbaee4cb9c94f0e094ecc4db753ca664660c251ba6.jpg)
 

@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Two weeks ago I promised a column on [Heartless Summoning](https://web.archive.org/web/20111123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartless+Summoning), but I'm not confident enough in my [Heartless Summoning](https://web.archive.org/web/20111123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartless+Summoning) list to share it with you in good faith. And last week I was out due to technical difficulties. Make sure to tune in next week for a column on [Heartless Summoning](https://web.archive.org/web/20111123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartless+Summoning). I should have that deck in a good place by then. (I promise it's worth the wait!)
+
+</div>
 
 In the meantime...
 

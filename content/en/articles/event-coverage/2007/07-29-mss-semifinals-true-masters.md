@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ## Peter Montalbano vs. Ryan Ward
 
+<div class="drop-cap">
+
 This round represented one of the most prevalent control matchups faced all weekend. Peter Montalbano sported a blue-green Chord/Pickles control deck. His opponent this round was Ryan Ward. Ryan has brought his blue-white-red control to the table in an attempt to take home the big prize.
+
+</div>
 
 This matchup, or one similar to it, played out more times than I'd like to count throughout the Standard rounds of the National tournament in the last couple of days, and it went both ways, with no deck really having a distinct advantage over the other.
 

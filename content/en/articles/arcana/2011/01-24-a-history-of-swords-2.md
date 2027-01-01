@@ -77,7 +77,11 @@ render_recovery:
   - Sword of Body and Mind
   occurrences: 7
 ---
+<div class="drop-cap">
+
 One of the cards in *Mirrodin Besieged* is the Sword of Feast and Famine. Let's take a look!
+
+</div>
 
   
 

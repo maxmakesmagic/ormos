@@ -59,7 +59,11 @@ render_recovery:
   - Darksteel Pendant
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It is time to put up the chairs and flick the lights. Day one of Grand Prix Hong Kong has come to a close. That sound you hear is the Pros exhaling a collective sigh of relief. Nearly all of the star power that was here today will have the chance to shine in the draft portion tomorrow. Despite almost universal cries of "my deck can't win" almost everyone squeaked out the wins they needed.
+
+</div>
 
 Masashi Oiso of Japan, last year's Rookie of the Year, showed no signs of the sophomore slump with an impressive 8-0 record on the day. Also undefeated were Chuen Hwa Tan from Malaysia and Steven Tan from Singapore. Victoriano Lim from the Philippines had a nearly unblemished record at 7-0-1 as well. 
 

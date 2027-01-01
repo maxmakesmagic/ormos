@@ -75,7 +75,11 @@ render_recovery:
   - Click here
   occurrences: 2
 ---
+<div class="drop-cap">
+
 With the coming of *Shadowmoor*, races have changed, sometimes in subtle ways. Take a look at what the *Lorwyn* Style Guide has to say about Elves, and then we'll switch to the *Shadowmoor* version to highlight the differences.
+
+</div>
 
   
 

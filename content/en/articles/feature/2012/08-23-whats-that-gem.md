@@ -60,7 +60,11 @@ archive_source:
   sha256: 6078cf4d23051fe7d34071f0c01adf0f43b57d0252ccdd0fb725adf173b64bf0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Think about [Gem of Becoming](https://web.archive.org/web/20120823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gem+of+Becoming).
+
+</div>
 
 ![Gem of Becoming](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gem+of+Becoming)
 

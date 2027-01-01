@@ -129,7 +129,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/b1/09/b10945142e099bdcbbbc7dd634012970de5f26d5845eb35a425969cc5ff10afb.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Working the crowd.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Between competing for many years as a pro—since the second ever Pro Tour—and then working for Wizards and helping with event coverage, I've been to a *lot* of Pro Tour events. And while I've participated in these events in all kinds of ways, one thing I'd never done before this weekend was gunslinging. 
+
+</div>
 
 For those who don't know, Pro Tour events have *lots* of different things going on in addition to the main event itself. Between artist signings, 'round-the-clock side events, league and intro play, and more, there's always something fun to do or try at the Pro Tour. For each of these events, Wizards of the Coast sends a combination of R&D and Hall of Fame members and then puts them in their own section where anybody can line up for the chance to play against them. There are always prizes like booster packs and drawings for cool gear, plus what for many people is a unique chance to meet and play against people they've heard or read about. 
 

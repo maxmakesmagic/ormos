@@ -70,7 +70,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 It's time again to take a look at the sketches and art of some of the mind-blowing *Planar Chaos* preview cards. Read the italicized text to see the description handed over to the artist, check out the sketch he or she turned in thereafter, and then mouse over the sketch to see the final art!
+
+</div>
 
 ### Torchling
 

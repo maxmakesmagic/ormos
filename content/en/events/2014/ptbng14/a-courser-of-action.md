@@ -69,7 +69,11 @@ render_recovery:
   - Thundermaw Hellkite
   occurrences: 31
 ---
+<div class="drop-cap">
+
 While the impact of *Born of the Gods* is certainly being felt in Limited, its impact on Modern has been more, well, limited. 
+
+</div>
 
 Coming into the weekend, it was expected that a few cards had some potential for Modern play. We've had a Brimaz, King of Oreskos sighting and Searing Blood does an okay Searing Blaze impression, but no one expected the set to upend things as much as the bannings and unbannings have. 
 

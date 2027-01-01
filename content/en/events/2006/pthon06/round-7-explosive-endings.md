@@ -71,7 +71,11 @@ render_recovery:
   - Gaze of Adamaro
   occurrences: 23
 ---
+<div class="drop-cap">
+
 The last time Antoine Ruel played Standard at a premiere event, he went 6-0 with Critical Mass at Worlds, a deck he said he was underwhelmed by in spite of his exceptional performance in Yokohama. His new deck, however, is anything but underwhelming. Dubbed Owling Mine by most of the players running it (who seem to be either French or Japanese), it relies on keeping its opponent's hand full and then using both Ebony Owl Netsuke and Sudden Impact to erase their life total.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/72/60/7260fb6ec986524efba3f16ab37a1cf971745780101f5e4c59a85bca639a5fe4.jpg"></div><div><i>Rich didn't like his chances against Antoine</i></div></td></tr></tbody></table>
 

@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 [Last week](/en/articles/limitedinformation/2005/02-07-adding-betrayers-to-the-mix-2) I tackled the overview of the white, blue and black cards and today I'll be dealing with the rest. As I said last week, I don't believe it's possible to give out strict pick orders within colours simply because a lot of the time your optimum choice will be decided as much by mana curve, card type, and the needs of your deck as by the actual quality of the cards in question. This is even truer when you get to the third pack of the draft, which is when you'll be seeing your first *Betrayers* cards of the draft for the next four months.
+
+</div>
 
 So, continuing our trek around the colour wheel, we move from black onwards into red.
 

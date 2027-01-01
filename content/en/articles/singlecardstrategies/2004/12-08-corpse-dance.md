@@ -655,7 +655,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 I have a very fine-tuned process when it comes to selecting the cards I write about each week. This week is a great example of that process. I asked a bunch of people what card I should cover and then I chose the funnest one. Now I know that “funnest” isn't a real word, but one of the great things about writing about **Magic** is that a lot of the words in **Magic** aren't real words (scry, anyone?), so I think you're actually allowed to get away with it.
+
+</div>
 
 This week, I got a bunch of great suggestions from a ton of old-school magicians in the Wisconsin area. In the end, I chose Sam Black's fantastic suggestion of Corpse Dance, not only because it has some really terrific Brian Snoddy artwork, but also because I have a soft spot in my heart for any card that I've used in actual constructed decks more than once (especially if they win).
 

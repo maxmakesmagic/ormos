@@ -68,7 +68,11 @@ archive_source:
   sha256: bb0f2dada4384c580331b818792ffa4be3278a4f46912f4185f395e1ac3c145c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Attendance records for Grand Prix continue to fall like dominoes. Last weekend saw the largest Grand Prix in South America; 884 attended [Grand Prix Buenos Aires](https://web.archive.org/web/20140321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grand+Prix+Buenos+Aires), which Philippe Monlevade won. Canada’s new record-holder was the 1,622-player [Grand Prix Montréal](https://web.archive.org/web/20140321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grand+Prix+Montr%C3%A9al) won by Gerard Fabiano. Congratulations, Gerard and Philippe, for your victories! Those two record-breaking Grand Prix start off the Pro Tour ***Magic** 2015* season, and you can try to join Gerard and Philippe by winning a Pro Tour Qualifier! The M15 PTQ season is Sealed Deck. Find a PTQ near you with [this handy link](https://web.archive.org/web/20140321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=this+handy+link). Good luck; have fun!
+
+</div>
 
 *   **Grand Prix Buenos Aires (Standard)**
     *   [Top 8 Decklists](https://web.archive.org/web/20140321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Top+8+Decklists)

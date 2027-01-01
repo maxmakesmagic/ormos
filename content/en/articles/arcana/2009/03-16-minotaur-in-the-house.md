@@ -71,7 +71,11 @@ archive_source:
   sha256: 8d7074f39997c6fc9a1a2bd2d4d68a5322e9ef4868b891b3f76a5dd525bb6907
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As you know, we have a [Shivan Dragon](https://web.archive.org/web/20090316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Dragon) in our lobby. It looks like this:
+
+</div>
 
   
 ![](https://i.ormos.uk/f2/1b/f21b62330429ea97dc12f0c219be62f8ba71c4fa270c475dc6bd98206bbdbf25.jpg)  

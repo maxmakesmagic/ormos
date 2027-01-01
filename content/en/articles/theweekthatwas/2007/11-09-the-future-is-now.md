@@ -93,7 +93,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 As the elimination bracket for [Grand Prix–Krakow](/en/articles/event-coverage/undated/cheon-conquers-in-krakow-2) began to fill in this past weekend, **Magic** fans around the world continually refreshed their browsers waiting to see which player and what deck would emerge victorious from the Top 8. If you had Paul Cheon with Pickles in your office pool, you were the big winner.
+
+</div>
 
 Many of the players from my local play group emailed/IM'd me as the event came to a close excited by the news that an American player had nailed down Level 6 status for the first time since the introduction of the Pro Players Club. I was surprised by how much meaning this held for these younger Pro Tour aspirants. I was even more surprised when I realized that they had come to that conclusion on their own; only the bracket had been updated on the Tournament Center at that point and none of the text coverage had gone up yet.
 

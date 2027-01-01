@@ -95,7 +95,11 @@ render_recovery:
   - Gifts Given
   occurrences: 1
 ---
+<div class="drop-cap">
+
 You're a hip, plugged-in member of the **Magic** community. You probably noticed the similarities between [Realms Uncharted](https://web.archive.org/web/20100505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Realms+Uncharted) and [Gifts Ungiven](https://web.archive.org/web/20100505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven) right away.
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Gifts Ungiven" src="https://i.ormos.uk/70/80/7080bee3b203975a75a14095b091e6a565262d949d818c8c44e2c6396d0c4f01.jpg">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Realms Uncharted" src="https://i.ormos.uk/45/76/4576d5561945098343713ac165dbfa33fa846837d1d720839e882a54dd911548.jpg">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

@@ -79,7 +79,11 @@ archive_source:
   sha256: 8fc4e1722b3e48166b3dd8a3ed40d50a63ba5f80f49efcd0f011054f6e659978
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello! Enjoying *Planar Chaos*? You're probably wondering what the future holds for *Time Spiral* block, aren't you? Well, we can't tell you exactly what the future holds, but we *can* show you what will be holding *Future Sight,* if you see what we mean:
+
+</div>
 
 ![](https://i.ormos.uk/44/26/4426b2e7a84edde48900d1cd588ff3722c377cb74b292156c075825e84968e16.jpg)  
 *Future Sight booster packaging*

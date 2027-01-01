@@ -219,7 +219,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Now that you know [all the cards in *Tenth Edition*](https://web.archive.org/web/20071222192610/http://www.wizards.com/default.asp?x=magic/cardlist/tenthedition), and you know that the lack of reminder text on *Tenth Edition* foils makes room for [alternate flavor text](/en/articles/arcana/2007/07-12-the-premium-foils-of-tenth-edition) in certain cases, you might wonder how to find out what flavor text appears on the foil versions of your favorite *Tenth* cards. 
+
+</div>
 
 You can find the answer in [Gatherer](https://web.archive.org/web/20070717000000/http://ww2.wizards.com/gatherer/).
 

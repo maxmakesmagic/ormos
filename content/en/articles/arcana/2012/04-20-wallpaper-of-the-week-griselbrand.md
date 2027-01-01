@@ -71,7 +71,11 @@ archive_source:
   sha256: a1adccff180c12c78ebed5fe91bb5c39bd5c5f395e715f619da26d9aedb23aa6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Igor Kieryluk's Griselbrand from the [*Avacyn Restored*](https://web.archive.org/web/20120420000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/avacynrestored) set. Enjoy.
+
+</div>
 
 <table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/1d/c7/1dc7d892e63c29a0df047d207883c9930625fd26dae4f18fc8e91d0120cf67f8.jpg">&#10;							<img alt="Griselbrand" src="https://i.ormos.uk/34/f3/34f3396d572b7bb94c0dc6c4625a07c5068d44b2ac3ee87ef87636d2fb306acc.jpg"></a>&#10;					</td>&#10;					<td> </td>&#10;					<td><img alt="Griselbrand" src="https://i.ormos.uk/f9/9c/f99cbb5a6a7be7e3e85d3fb150a5632e9752d8ee1bf72c65b075082a286c766c.jpg"></td>&#10;				</tr></tbody></table>
 

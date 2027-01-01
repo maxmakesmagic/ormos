@@ -77,7 +77,11 @@ render_recovery:
   - Corpsejack Menace
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Flavor text is an oft overlooked piece of what makes Magic so amazing. Like the tidbits of conversation you overhear on the train or bus. For example, I overheard this snippet from a guy talking on his cellphone: 
+
+</div>
 
 “Not with my pizza you won’t!”
 

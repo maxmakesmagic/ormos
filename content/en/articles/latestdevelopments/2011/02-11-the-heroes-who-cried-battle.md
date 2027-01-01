@@ -95,7 +95,11 @@ render_recovery:
   - Vengevine
   occurrences: 15
 ---
+<div class="drop-cap">
+
 Today is the end of Battle Cry Week. Mark Rosewater talked during the first *MIrrodin Besieged* preview week about the genesis of the battle cry mechanic. I was on the *Mirrodin Besieged* development team, so I'll be picking up the story after that mechanic was given to us.
+
+</div>
 
 Battle cry was one of the odder mechanics I've dealt with as part of a development team in terms of process. The decision to add it was made well after the preliminary design handoff. Rather than being handed a bunch of cards that use the mechanic, we just got a mechanic, and were told to go ahead and make some cards. That's not our usual process, but by then development had done enough work that we all thought it would be best for the people who were closest to the file to be making the card that had to be fit in somehow.
 

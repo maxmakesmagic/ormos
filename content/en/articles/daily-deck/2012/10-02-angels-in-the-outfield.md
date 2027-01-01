@@ -99,7 +99,11 @@ render_recovery:
   - Phantasmal Image
   occurrences: 39
 ---
+<div class="drop-cap">
+
 So, with the release of *Avacyn Restored*, **Magic** gained access to miracles. The cards came across as unique and completely different, but also very powerful. Immediately following the release of *Avacyn Restored*, the [set's Pro Tour](/en/events/2012/ptavr12/angels-carry-hayne-to-miraculous-victory) was won by a White-Blue Miracle deck. From there, the mechanic took a turn to Legacy, where Brainstorm allows it to be manipulated more. We have not seen all that much from miracles in Standard, though. Sundayss decided to change that on **Magic Online**.
+
+</div>
 
  ![Entreat the Angels](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Entreat%20the%20Angels&options=) 
 

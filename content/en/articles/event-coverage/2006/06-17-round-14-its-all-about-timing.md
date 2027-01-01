@@ -43,7 +43,11 @@ archive_source:
   sha256: 91d6f144b9e11ea185783eb6d77e8772ac585e31f921b983b884fa0cdbc62066
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Two days of play … 14 rounds of grueling competition … all leading to this final round to determine which of these highly talented teams would be playing on Sunday at Pro Tour-Charleston. The nervous energy filled the air, as both teams were well aware of exactly where they stood: Win and keep playing, lose and call this tournament finished. Kajiharu80 was especially excited to make it this far. They had come into the day a 4-3 and needed precisely a 7-0 on Day Two even to have a chance for Sunday.
+
+</div>
 
 While the sentiment between the two teams was cordial, very little was said. Partially this was the language barrier; Schere Stein Papier hailed from Germany and Kajiharu80 was a Japanese grouping. Mostly though, each player was just focused on the upcoming fight. Who needs small talk? Every player was thinking exactly the same thing: *Win this round*!
 

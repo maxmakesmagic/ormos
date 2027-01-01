@@ -78,7 +78,13 @@ render_recovery:
   - Pteron Ghost
   occurrences: 33
 ---
-![Osyp Lebedowicz](https://i.ormos.uk/a7/41/a741bf567d681822cc9e01b17bcc10a1c6442f9a4f805c599707ae4e2fb1758e.jpg "Osyp Lebedowicz") Osyp: "My deck is SO bad. I'm almost embarrassed to bring it to the table. This match, however, should be very interesting."
+![Osyp Lebedowicz](https://i.ormos.uk/a7/41/a741bf567d681822cc9e01b17bcc10a1c6442f9a4f805c599707ae4e2fb1758e.jpg "Osyp Lebedowicz")
+
+<div class="drop-cap">
+
+Osyp: "My deck is SO bad. I'm almost embarrassed to bring it to the table. This match, however, should be very interesting."
+
+</div>
 
 Osyp: "Judge, my opponent isn't here."  
  Judge: "Is he in an interview?"  

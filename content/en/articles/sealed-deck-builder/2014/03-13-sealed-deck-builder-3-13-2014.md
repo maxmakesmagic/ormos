@@ -64,7 +64,11 @@ render_recovery: []
 
 ![](https://i.ormos.uk/8f/57/8f57e4b08c8c1b3906874db03a9ee7479293d6a0548f61bfaa596063c7707abe.jpg)
 
+<div class="drop-cap">
+
 Welcome back to the **Magic: The Gathering** Sealed Deck Builder! This week, we feature a sealed pool with 3 *Theros* and 3 *Born of the Gods* booster packs.
+
+</div>
 
 [![Open the Theros Block Sealed Deck Builder](https://i.ormos.uk/0f/b1/0fb187618744babba0baf86c0010d8512904f4904555a72efb224dbe69cbf705.jpg)](/sealed-deck-builder/2014-03-13)
 

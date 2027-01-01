@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/22/c2/22c261f06e12cf206feed437ee9985e06f25e0ee20ede82e55c4a76440262c39.jpg)
 
+<div class="drop-cap">
+
 Both players have a slim chance at top 8, with the winner having to wait for a lot of results in order to know his fate.
+
+</div>
 
 ### Game 1
 

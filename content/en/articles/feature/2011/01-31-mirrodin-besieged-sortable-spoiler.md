@@ -73,7 +73,11 @@ render_recovery: []
 ---
 ![Mirrodin Besieged](https://i.ormos.uk/9e/52/9e52727c58e24f48e0baf0fd38163846d8f3a2652cda093f69fa9d34e9f3e22e.jpg)
 
+<div class="drop-cap">
+
 As is our tradition for the Monday after a new set's Prerelease events, today we post the full card list for the latest set right here on the front page of **magicthegathering.com**. Here is the sortable spoiler list for *Mirrodin Besieged* and the complete visual spoiler for the entire set, in each of the ten languages it was printed in! Enjoy! 
+
+</div>
 
 **[Launch the *Mirrodin Besieged* card list](/en/articles/feature/2011/01-28-mirrodin-besieged-sortable-spoiler)**
 

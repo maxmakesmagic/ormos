@@ -76,7 +76,11 @@ render_recovery:
   - Skeletal Vampire
   occurrences: 44
 ---
+<div class="drop-cap">
+
 Round 16 had come for these two teams. That's the final round for those counting at home. In the A seat we had Tomohiro Kaji, whose unusual deck choices had inspired a lot of respect for his unique take on green-black-blue control. Moroii, Clutch of the Undercity, and Twisted Justice weren't cards seen in very many Pro tour decks this weekend. Yet those cards, and his self-proclaimed MVP Bound/Determined from the side, had taken Kajiharu80 to the finals and possibly a Pro Tour victory.
+
+</div>
 
 Opposing was one Celso Zampere of Raaala Pumba. He too was playing green-black-blue, but was with a more conventional build focused on the aggro matchups. Starting triple Ribbons of Night, Celso's MVP was this weekend's most imposing creature: Simic Sky Swallower.
 

@@ -206,7 +206,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 It is beginning to look a lot like…Team PTQ season, of course. Of all the qualifying seasons this is always my favorite -- although that is likely due to the fact that it is the only Pro Tour I have ever qualified for. 
+
+</div>
 
 <table><tbody><tr><td><p></p><h3>A writer's dilemma?</h3> A couple weeks ago, I wrote about Jon Becker's Pro Tour–Nagoya dilemma of choosing between attending Pro Tour–Nagoya on Wizards of the Coast's dime or cashing in the invite he won at a Maryland PTQ in hope of winning enough to offset the travel cost. Jon grudgingly (he does everything grudgingly, to be fair) has decided to remain in front of the camera doing coverage instead of starting out behind the eight-ball.<p></p>&#10;<p>Hopefully, I will have a similar dilemma to face come Pro Tour-Atlanta -- although it is a little easier to eat the travel cost. I am going to be playing in a Team PTQ this weekend alongside Michael J. Flores and Tim McKenna. </p>&#10;<p>You may not have heard of Tim, but the only thing you need to know is that he is better than either of his teammates and I saved his life once. We Q'd together for the last Boston event and I chose to play rather than do coverage. </p>&#10;</td>&#10;</tr>&#10;</tbody></table>
 

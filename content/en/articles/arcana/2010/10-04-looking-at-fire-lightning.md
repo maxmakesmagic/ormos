@@ -70,7 +70,11 @@ archive_source:
   sha256: a2feaef62dc53f8ca35fbc46f18c79fb5a4dd3439f9f60dbd5818aba10382dff
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hey, remember when we [announced *Premium Deck Series: Fire & Lightning*](/en/articles/arcana/2010/06-22-announcing-premium-deck-series-fire-lightning)? And we told you all about how it was a sixty-card all-foil deck packed with burn spells and quick creatures from across the history of **Magic**?
+
+</div>
 
 Well, sharp-eyed viewers (which sounds like a medical condition that would make blinking painful) probably noticed that we didn't show a picture of the product itself. We did show this neat new piece of art, though:
 

@@ -60,7 +60,11 @@ archive_source:
   sha256: 44b37c46171f9198ea0347f5d5e9f9f034999561ac62d0092560b40818d60651
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Did you go to Gen Con? If you didn't, you missed seeing a lot of **Magic** artists. Luckily for you, we've got some pictures of them We'll run the first batch today and another batch tomorrow. Here we go!
+
+</div>
 
 ![Thomas M. Baxa, Jeremy Jarvis, and Scott Altmann](https://i.ormos.uk/c7/0f/c70f60220d8ac61ed9574391101d32bfcedd52ef824e2484da396ed616102f19.jpg)*Thomas M. Baxa (left) and Scott Altmann (right) stop by the Wizards of the Coast booth to pose with Jeremy Jarvis (middle)*  
   

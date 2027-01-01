@@ -60,7 +60,11 @@ archive_source:
   sha256: 95c52a9aca389f5ea58db6344a3e94ed7bb6173e317816d3c14d07463001e51e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 F***ar from the metal plane of Mirrodin, in a distant corner of the multiverse, lies Kamigawa, a world that waged a brutal war against its own gods.***
+
+</div>
 
  
 

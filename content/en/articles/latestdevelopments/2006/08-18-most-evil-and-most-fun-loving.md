@@ -92,7 +92,11 @@ archive_source:
   sha256: ca0382a9a75e1f902fcbc652bf7dcb2fdc56dcc4e40327edccf083024b5db91a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This, finally, is the last of ten articles about the development of *Ravnica*-block guilds. You can read up on the other two from *Dissension* here ([Azorius](/en/articles/latestdevelopments/2006/05-05-azorius-b-i-g) and [Simic](/en/articles/latestdevelopments/2006/06-02-simic-engineering)), and the previous seven guilds are linked from there.
+
+</div>
 
 Everyone working on the block knew how Rakdos was supposed to feel going in. We even had a card to go off of—[Fiery Conclusion](https://web.archive.org/web/20060818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Conclusion) from *Ravnica*.
 

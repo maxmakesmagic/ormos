@@ -94,7 +94,11 @@ archive_source:
   sha256: 65a3e3d335bb0bf96346dd704f4f9f28c002e549b33ff936e69b942cd20e6017
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello everyone and welcome once again to Limited Information. Thanks to everyone who took the time to write in with their thoughts on the *Fifth Dawn* related articles they'd like to see. The general consensus seemed to be that an overview article was definitely required along with some discussion relating to the impact *Fifth Dawn* would have on the individual colours as well. As a result I'm going to give you a general overview of the new mechanics today and I'll go into a bit more depth on each colour over the coming weeks.
+
+</div>
 
 I certainly won't be dragging out a long series of articles as I think it's important to get some initial thoughts out there early. *Fifth Dawn* will only be around in the Limited formats until *Champions of Kamigawa* takes over in October. Although four months sounds like a long time it'll soon pass and I think it's better to get some *Fifth Dawn* opinions out there now, even if they may turn out not to be 100% correct once we have more time to get used to the set. It's always difficult to predict exactly how a set like *Fifth Dawn* will affect things so soon after it's introduction but I definitely feel that there are some obvious things we can discuss even at this early stage.
 

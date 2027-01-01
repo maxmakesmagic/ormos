@@ -145,7 +145,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The last time we had one of these Pro Tour-ish thingies, the 2011 World Championships, we talked about the importance of *character* over content in terms of making memorable moments.
+
+</div>
 
 This year's [Pro Tour *Dark Ascension*](/en/events/2012/ptdka12/kibler-triumphs-in-epic-pro-tour) was nothing if not *memorable.* First of all, it took place in paradise (my favorite Pro Tour ever, by the way, was Mark Herberholz's Pro Tour Honolulu... if you've ever been to one of these, in Hawaii, you would know why); secondly, Pro Tour *Dark Ascension* marked the beginning of a whole new level of online coverage for the million-dollar [Black Lotus](https://web.archive.org/web/20120216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus)**Magic: The Gathering** Pro Tour. If you appreciated the nonstop video coverage by Pro Tour Historian Brian David-Marshall; the never-ending enthusiasm of the voice of the Pro Tour, Rich Hagon; and the steady authority of Sheldon Menery (and every other awesome coverage person) *make sure to let Wizards know.*
 

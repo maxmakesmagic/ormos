@@ -248,7 +248,11 @@ render_recovery:
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/82/4b/824b6d8c14198dec8f7d4df7ebad4c917c2f02fb8d2f546bc7628b91f61fefa7.jpg"><br><i>Kenji Tsumura was cool and confident heading into the final round.</i></td></tr></tbody></table>
 
+<div class="drop-cap">
+
 The reigning Player of the Year found himself with the wall pressed firmly against his back from his first game on Saturday morning. After narrowly making it into Day Two at the end of six rounds of play yesterday, Kenji picked up the dreaded third loss during the seventh round. Round 8 commenced on Saturday, and he had no losses to give if he wanted to reach the Top 8 for the fourth time in his young career. 
+
+</div>
 
 Things started off well for him, and we caught up with him in a Feature Match early Saturday after he had rattled off three straight wins. He had not stopped winning by the time he reentered the Feature Match area for the fifteenth and final round of Swiss play. Things had exactly followed the game plan that Kenji drew up in the proverbial locker room before he took the proverbial field this morning: Win and in. But he would need to get through Norway's Thomas Gundersen to do it.
 

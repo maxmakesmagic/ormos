@@ -83,7 +83,11 @@ render_recovery:
 ---
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/d3/70/d370cc546db512398abd1fbec3ee4a7f517f4b8de6f8535cbd39fca20f9914ba.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Olivier Ruel and Ben Rubin in a PT New Orleans grudge match… of sorts.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
+<div class="drop-cap">
+
 With just one more draft to go after this match, Olivier Ruel is currently at 9-3, while his opponent Ben Rubin is just a draw behind at 8-3-1. These players haven't faced each other yet this weekend, and in fact it turns out they haven't played each other since all the way back to Pro Tour - New Orleans, where they were matched up in the first round and ended up with a draw. Olivier quipped that it was the only point he got that weekend, his deck was so bad, drawing a laugh from Ben and the crowd.
+
+</div>
 
 ### Game 1
 

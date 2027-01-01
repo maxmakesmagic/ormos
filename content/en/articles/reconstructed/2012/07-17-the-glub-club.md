@@ -316,7 +316,11 @@ render_recovery:
   - Thought Scour
   occurrences: 409
 ---
+<div class="drop-cap">
+
 There's trouble brewing under the sea.
+
+</div>
 
 Merfolk is a deck Modern players have been talking about since the format's inception. As a staple of the Legacy format, it always seemed like the deck was teetering on the edge of Modern playability. Its tempo-based, disruptive-aggressive strategy serves as a foil to the spell-heavy combo decks, and its creatures grow so quickly that the sea-legged creatures can even roll over midrange decks!
 

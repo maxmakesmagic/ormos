@@ -84,7 +84,11 @@ archive_source:
   sha256: 155659e41320a7f46579813a9f6f91fcdd452f5444028824b446f2f467113746
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Artifact Creature Week! In honor of *Mirrodin*'s release, we're going to spend this week talking about colorless creatures (and I don't mean animated lands). Since I have the honor of writing the design column, I thought I'd use "Making Magic" this week to discuss the challenges of designing artifact creatures (and artifacts in general) and then take a look at the design of a few of the artifact creatures in *Mirrodin*.
+
+</div>
 
 ### There's No Place Like Gnome
 

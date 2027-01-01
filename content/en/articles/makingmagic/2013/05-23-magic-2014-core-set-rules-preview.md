@@ -106,7 +106,11 @@ render_recovery:
   - Djinn of Wishes
   occurrences: 29
 ---
+<div class="drop-cap">
+
 If you've cruised around this wonderful Internet of ours lately, you may have noticed that information about ***Magic** 2014—Duels of the Planeswalkers* has begun to spread. Of course, a major part of that game is the ***Magic** 2014 Core Set*, so information about those cards has also begun to spread. So, with M14 on the horizon, it's time to go over some of the rule changes and new templates debuting with that set. This isn't a complete list. Each set has maintenance tweaks that are largely invisible to most players, and the ***Magic** 2014 Core Set* is no different. But this article will review the major changes and how they may impact you. 
+
+</div>
 
 Let me begin by making one thing clear: these changes take effect on July 13, the date of the ***Magic** 2014 Core Set* Prerelease. On **Magic Online**, the changes will go live on or around July 24, the date of the ***Magic** 2014 Core Set* build. From now until then, the current rules are still in effect. 
 

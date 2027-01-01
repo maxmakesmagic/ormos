@@ -76,7 +76,11 @@ archive_source:
   sha256: f2b29d04e36964a0bc94d16814a7affcb60e01016a1da93b257e5fc395e834f4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This weekend was the first leg of a three-week coverage marathon that has me zigzagging across North America before flying across the International Date Line. Ultimately my adventures will bring me to Singapore for the closing weeks of the Extended season. This coming weekend I am bound for Atlanta to see if Jeroen Remie, Kamiel Cornelissen and Jelger Wiegersma can defend their title, if Itaru Ishida and the gang can finally win one, and what impact *Betrayers of Kamigawa* will have on Limited play.
+
+</div>
 
 But this column is not called the Week That Will Be -- if you want to read ahead on Atlanta you can [consult my preview article](/en/articles/event-coverage/2005/03-08-pro-touratlanta-preview). This past weekend, I got to travel to the birthplace of **Magic** (yes, yes, I know it was conceived in Pennsylvania but it was born in Seattle, the same way you were likely born in a hospital but conceived . . . ummm . . . never mind that). I went to Seattle, we'll leave it at that.
 

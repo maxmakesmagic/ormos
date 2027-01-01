@@ -83,7 +83,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Barrels are funny. It's a comedy fact. Has there ever been a barrel that wasn't humorous in some way? The *least* funny example I can think of is going over Niagara Falls in a barrel, and that's *hysterical!* When the rich guy in a cartoon becomes suddenly destitute, he's pictured wearing a barrel. Something simple is described as being easier than shooting fish in a barrel, a mental image that's bizarre to say the least. And then there are the on-point examples: Something absurdly amusing is a barrel of laughs, or, even better, is more fun than a barrel of monkeys. To top things off, I've got to mention the funniest line of all time, delivered by Dave Eckelberry: “That dress makes you look like a barrel.” (I guess that loses a little something out of context.)
+
+</div>
 
 Get ready for the cavalcade of laughs to continue with today's *Saviors of Kamigawa* preview card.
 

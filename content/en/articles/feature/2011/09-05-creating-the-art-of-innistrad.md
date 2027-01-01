@@ -76,7 +76,11 @@ archive_source:
   sha256: c1dc29ff969aa1c6d7879e7983f3d53f2153329237431002eeff4af99f7f7e97
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Innistrad is a plane of misty hills, autumnal color, canopied forest, overcast days, and deadly nights. I'm going to take you on a guided journey down the twisty path that led us here visually.
+
+</div>
 
 ![](https://i.ormos.uk/03/4a/034a804a9d582f484cb42646abe1876605c3536873afaad64597e2b64c60baed.jpg)
 

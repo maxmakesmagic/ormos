@@ -71,7 +71,11 @@ archive_source:
   sha256: 240f03dd42bd11ef3287fd5ecd6e1569e6786014d6bd004b217e79fbf896117d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As you may remember, [on September 8](https://web.archive.org/web/20111013000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/794), we told you about a new *Magic* comic book that was coming out from IDW soon. The cover looks like this:
+
+</div>
 
 ![Magic: The Gathering Comic Book](https://i.ormos.uk/e2/42/e242eb05df0b535a90065848b3bc857bbdeb0ea0680def5ce0354cfcc54f45a6.jpg "Magic: The Gathering Comic Book")
 

@@ -88,7 +88,11 @@ archive_source:
   sha256: 61cceca7e0b11519cb1753017216a40fb459512575c83ad1164bc6a1124ee43a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 After almost two years - more than three and half when including Mr. Horvik's tutelage, Saturday School is closing its doors. Saturday won't be without its merits though; **magicthegathering.com** has a brand new series slated to pick up the weekend timeslot.
+
+</div>
 
 For our last class together, we're going to do a quick review of the rules. We'll be looking specifically at conceptual highlights that make them easier to understand. We'll also cover some basic lists and mnemonic devices that help with recalling specific details. Pencils up, and let's begin…
 

@@ -45,7 +45,13 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/75/bc/75bc9f5f15901986bd68c2a74bec8c669c41acda63ab508119b3d88ec1d81604.jpg)*Jonsson and*
 
-Arita were off to slow starts.Day One had been pretty rough on the Class of Nagoya through the first two rounds of the tournament. Of the seven players from the Top 8 of that event here in London, only one of them was not facing virtual elimination in the final round of the first draft pod.
+Arita were off to slow starts.
+
+<div class="drop-cap">
+
+Day One had been pretty rough on the Class of Nagoya through the first two rounds of the tournament. Of the seven players from the Top 8 of that event here in London, only one of them was not facing virtual elimination in the final round of the first draft pod.
+
+</div>
 
 "Everyone from the Top 8 from Nagoya is 0-2," sighed a disappointed Anton Jonsson. Players need to have at least a 4-2 record on Day One in order to advance to the second day of battle. If you are wondering how one of the 0-2 players was not facing elimination this round, it is because Pro Tour Nagoya winner Shu Komuro was the beneficiary of a bye. He was parked along the rail to watch the face-off between Jonsson, his opponent from the Finals in Nagoya, and Columbus Top 8 competitor Ryuchi Arita.
 

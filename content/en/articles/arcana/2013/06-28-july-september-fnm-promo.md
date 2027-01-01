@@ -69,7 +69,11 @@ render_recovery:
   - Experiment One
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Here we are on the cusp of a new month, so it's time for me to share with you a new FNM promo! You should already be aware of the July FNM promo, it is Rakdos Cackler.
+
+</div>
 
 ![](https://i.ormos.uk/39/90/39903dfbb43dbd5063d8be8fb6987d959f3d105a0f2302754acfda1d8ff5d7bd.jpg) 
 

@@ -70,7 +70,11 @@ archive_source:
   sha256: 15046cf4fabc2c0f1a05589981c3ce98a1b741b4e1e115528e147a06e531ff5d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We're gearing up for the holidays, but Decks of the Week isn't on vacation yet! Check out the latest lists from around the world. We've got what's hot on **Magic Online**, where the 2010 **Magic Online** Championship Series has just been announced! That's right, after the success of the 2009 season, the MOCS is back and it's better than ever! There's also still time to qualify for Pro Tour-San Diego, and we've got the latest Top 8 decklists from the PTQ circuit right here!
+
+</div>
 
 Enjoy!
 

@@ -174,7 +174,11 @@ render_recovery:
   - Whispersilk Cloak
   occurrences: 130
 ---
+<div class="drop-cap">
+
 You want to know what the ***Magic** 2011* Intro Packs look like. And you're also a little disturbed by the way your innermost thoughts have just appeared on the Internet for everyone to see. Well, we can't help you with that second thing. But as for your Intro Pack quest, read on!
+
+</div>
 
 ![](https://i.ormos.uk/4f/1f/4f1f9e9adb6b5a1c7dc7eceaf54fbd1adbeb1d5ccb41299cc61dd79ac0b73000.jpg) 
 

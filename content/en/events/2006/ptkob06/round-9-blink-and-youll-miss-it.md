@@ -73,7 +73,11 @@ render_recovery:
   - Pit Keeper
   occurrences: 47
 ---
+<div class="drop-cap">
+
 If you are a long-time Pro Tour coverage reader, you will recall the name of France's Amiel Tenenbaum from Pro Tour - New York 2001 when he, Nicolas Oliveri, and a fresh-faced Gabriel Nassif finished second to the Germans. Amiel has posted some modest finishes in the intervening years but has never returned to the Sunday stage. Recently, he made the German National team (although French, he lives in Berlin) along with his sworn enemy, Max Bracht. It could easily be the most dysfunctional National team in history.
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/b1/4f/b14f75b326ee0a53f7a62c9c129b768ca46110cbfece767bda13d48129975a58.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Amiel Tenenbaum blames Rogier Maaten for his draft deck.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

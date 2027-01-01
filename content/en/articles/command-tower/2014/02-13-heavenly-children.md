@@ -67,8 +67,12 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 The power of the gods of Theros are closer than ever to the mortal realm.  
   
+
+</div>
 
 ![](https://i.ormos.uk/26/24/2624043d99749d5671273148484687db9b90e8d8c380260f16da6d76ff516a38.jpg)
 

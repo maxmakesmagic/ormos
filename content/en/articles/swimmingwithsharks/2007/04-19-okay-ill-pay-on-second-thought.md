@@ -80,7 +80,11 @@ archive_source:
   sha256: 21bb3198b4340f0d982f09d8fa8be1449e42d6a85777bbf9331b1e501ebdc950
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I don't really know how to introduce this card but to say that it is a serious contender for strongest non-restricted, non-banned card ever printed:
+
+</div>
 
 ![Pact of Negation](https://i.ormos.uk/e9/61/e961d8e8cbf9be3acaf40bf3bfd0d74557c2ab5cc781ec450fd341570c959b94.jpg)
 

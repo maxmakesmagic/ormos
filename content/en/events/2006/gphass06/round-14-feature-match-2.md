@@ -64,7 +64,11 @@ render_recovery:
   - Glare of Subdual
   occurrences: 15
 ---
+<div class="drop-cap">
+
 These players have met twice this weekend, and Tiago won both times. This would definitely be the last time they played each other, as they needed to win the last to games to have a shot at top 8 - and obviously only one of them could do so. Tiago had the traditional Dimir-milling deck, while Olivier.... - well, he had some rare-cards in four different colors
+
+</div>
 
 Tiago needed to mulligan, and the only lands he had for quite a while were Islands, which he couldn't use for anything constructive. He did however have a handful of counters, so even though Olivier had a Bloodletter Quill, a Compulsive Research, and a transmutable Drift of Phantasms, his only offense consisted of a lonely Courier Hawk. But when Tiago was forced to counter Dimir Guildmage, Olivier used his remaining mana to cast the mighty Cerulean Sphinx. The round after that, the Spinx was enchanted by Followed Footsteps, and the two copies of Brainspoil that Tiago had looked a little silly. Olivier took his time, and only had five cards left in his library when he won, but as Tiago didn't have a Psychic Drain, he was never in real danger. 
 

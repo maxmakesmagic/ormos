@@ -573,7 +573,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 About a month ago, I had the privilege of attending the biggest tennis tournament held on soil twenty minutes from my house. The final match of the 2007 Rogers Cup pitted Serbia's Jelena Jankovic against the number-one ranked player in the world, Belgium's Justine Henin. Having never seen professional tennis in person before, I was immediately impressed with the power on display, especially from the diminutive Henin, who gave up a great deal of size to Jankovic but still hit the ball harder.
+
+</div>
 
 In my zeal to sound like a sportscaster, I leaned over to my friend to express, quite astutely, that Henin was like a powder keg, a small package full of densely-packed explosive potential. Unfortunately, there was a bit of a mix-up between the part of my brain that generates sports / incendiary device metaphors and the tip of my tongue. Thinking that the powder keg metaphor was inapt anyway, I decided to just call her a little "powerhouse" instead. That was my plan. 
 

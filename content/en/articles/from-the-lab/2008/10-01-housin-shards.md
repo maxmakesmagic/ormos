@@ -157,7 +157,11 @@ render_recovery:
   - Ajani Vengeant
   occurrences: 146
 ---
+<div class="drop-cap">
+
 As *Shards of Alara* is let loose among the general public, I (with teary eyes and a tender heart) have bidden farewell to *Time Spiral* block and the last set of *Ice Age* block. Apparently *Time Spiral*'s last vanishing counter came off, causing its rotation. As for *Coldsnap*, I couldn't afford to pay any more cumulative upkeep. Or hypothermia costs. Or for Jokulmorder, that Timmy-esque rare that screams "Use me!! I'm shiny!" and yet laughs in the face of decent deck-building in general. While thinking up unused angles for forgotten *Coldsnap* cards last week, I managed to land an Elemental Mastery on the giant orca (who was saddled with Pacifism at the time), and play an Island to create 12 hasty tokens to win the game. That happened all of once, but it was still thrilling.
+
+</div>
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Jokulmorder" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Jokulmorder&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Elemental Mastery" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Elemental%20Mastery&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 

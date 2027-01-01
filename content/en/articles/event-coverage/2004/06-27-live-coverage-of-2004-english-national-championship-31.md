@@ -43,7 +43,11 @@ archive_source:
   sha256: 6ef4db7adf0b42eb5273f241420990990c728274fac17de3321fc3e3330b7879
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Both players now have the relief of having Qualified for Worlds, although this match should still be hard fought. The pride of national team and the title of English national champion is still to be decided, as well as the small matter of cash prizes. John is Playing [Tooth and Nail](https://web.archive.org/web/20040627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail) vs Jeremy's Goblin deck. John's deck is a very minorly modified version of a deck from the Junior supies, where as Jeremy's deck orriginates from Dave Humpreys and the winning deck from Japanese Nationals.
+
+</div>
 
 ![Goblin Sharpshooter](https://i.ormos.uk/b2/6a/b26af3ba349483528fc8c3a3bd96adae62a00ee9100441d03eb0dd40c6c6d7b5.jpg)
 

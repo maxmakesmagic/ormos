@@ -70,7 +70,11 @@ archive_source:
   sha256: 12bebaadcc7433b318ca2e782d277ba387739e0e5f6dd61f9787541a43d151f4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let's talk Intro Packs! These are the sixty-card theme decks that are designed to provide an introduction to **Magic** in general and *Dark Ascension* in specific. These are not necessarily FNM level decks; for that, you'll have to wait for the *Dark Ascension* Event Decks. Okay, enough with the definitions. It's time to look at things!
+
+</div>
 
 ![](https://i.ormos.uk/4a/db/4adbf9a72cdcab9b99af132c32c7426cca0c54c042aa0436ea6bbd7c30f1d196.jpg)  
 

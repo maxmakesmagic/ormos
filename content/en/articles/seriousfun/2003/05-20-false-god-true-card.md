@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 When I first saw the *Scourge* set, there was one preview I sort of wanted to do. At first, it was just because it looked flashy and had an obvious nod to the casual game. But as days passed and I kept re-reading the spoiler list, the card began to grow on me. I kept coming up with more and more things that it could do. Before long, I was dying to get it as a preview assignment.
+
+</div>
 
 Well I didn't, but that's what open weeks for us writers are for!
 

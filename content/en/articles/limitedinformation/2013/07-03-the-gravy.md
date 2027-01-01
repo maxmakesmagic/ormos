@@ -73,7 +73,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Having written this column for a while now, I have to say that preview season feels like it comes around quickly. While I'm still concerned with the intricacies of *Return to Ravnica* block Limited, and *Modern Masters* draft on **Magic Online**, new and interesting cards start peeking over the horizon. 
+
+</div>
 
 Since the reboot of the core set methodology that began with ***Magic** 2010*, quite a few surprises have come our way. Introducing new cards in the core set was pure genius (core sets used to be reprint-only). It gave the folks in R&D the flexibility to make the set more compelling as a product, and (more importantly to us) as a Limited format. Filling in gaps in play with cards that simply didn't exist before is an invaluable tool when designing a Limited format. 
 

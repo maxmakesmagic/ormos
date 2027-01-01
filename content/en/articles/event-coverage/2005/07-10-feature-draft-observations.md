@@ -43,7 +43,11 @@ archive_source:
   sha256: 18c4a1fb9b8019c86a4ca44bd78e58a24bd093fc25f842a6710a4c88238b30e5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 By now we hope you've thoroughly reviewed the Top 8 draft with our new [Draft Viewer](https://web.archive.org/web/20050710000000/http://gatherer.wizards.com/magic/draftools/draftviewer2.asp?draftid=7_10_2005_3_34_53_0) and come to your own conclusions about the picks. Our coverage team was lurking behind the players during the Top 8 draft and here are some of their observations: ![](https://i.ormos.uk/d9/0d/d90dd139e6edb647344a8cb13354f58a116d4b81d9b1cca8d3a1107f886111cc.jpg)*Geoffrey Siron had reason to be excited after the draft.*
+
+</div>
 
 ### Ted Knutson
 

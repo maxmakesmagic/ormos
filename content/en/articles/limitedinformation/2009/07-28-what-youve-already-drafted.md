@@ -80,7 +80,11 @@ render_recovery: []
 
   
 
+<div class="drop-cap">
+
 Some cards, like [Doom Blade](https://web.archive.org/web/20090728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade), are going to be extremely good for you regardless of what type of a deck you have. You could be a controlling blue-black deck that hopes to win by locking up the ground and killing with evasion creatures, or you could be a hyper-aggressive white-black deck with a ton of one- and two-drops that wins by getting in a bunch of early damage and then swarming your opponent.
+
+</div>
 
 And there are cards like [Yawning Fissure](https://web.archive.org/web/20090728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yawning+Fissure), which you would never want to play in a two-player format.
 

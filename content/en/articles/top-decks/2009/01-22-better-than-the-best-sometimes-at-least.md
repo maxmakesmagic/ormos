@@ -77,7 +77,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/2a/28/2a28c0049ae03e9d236c5331e31cf111db993044afc9cd05fb95f11c0a0a9740.jpg)
 
+<div class="drop-cap">
+
 One night last summer I was having dinner with Seth Burn, his frequent collaborator Hall of Famer Zvi Mowshowitz, Grand Prix Champion Steve Sadin, and some other friends for some barbecue and the NBA finals (if memory serves I had a bacon appetizer and a plate of brisket and pulled pork, while the Lakers gave up a 49-point halftime lead).
+
+</div>
 
 Barbecue? *Bah.*
 

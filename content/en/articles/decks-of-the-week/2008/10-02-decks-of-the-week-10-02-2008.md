@@ -70,7 +70,11 @@ archive_source:
   sha256: 43d73cb596a2693b8b4d530961559663be76d59b730a44e996d31629b3a3d739
 render_recovery: []
 ---
+<div class="drop-cap">
+
 And we're back! Hope you enjoyed your Prelease events for the brand spanking new *Shards of Alara* and don't forget about the upcoming [Release Events](/en/articles/event-coverage/undated/magic-the-gathering-launch-parties-4). In preparation for the upcoming States tournaments as well as an all new Standard format, we bring you all the lists from premier events on **Magic Online**. They'll provide a great jumping off point as we move into a brave new world (or should we say five new worlds?). Of course, if you're looking for the hottest tech for your next premier queue, you've also come to the right spot.
+
+</div>
 
 Enjoy!
 

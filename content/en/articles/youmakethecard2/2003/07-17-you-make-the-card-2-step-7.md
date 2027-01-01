@@ -77,7 +77,11 @@ archive_source:
   sha256: f180d14bdbc8f0b890815afc96d32f7d692dea0b6f9464fb69e1f89650df14cd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The people have spoken and You Make the Card #2 will feature **Mechanic A**. The card was given a temporary design name by its creator, Ralph Tice. (The complete list of mechanic creators will come in a future article.) Don't worry, you'll all have a chance to give it a real name later in the process.
+
+</div>
 
 ![[Gazarsgo's Plow]](https://i.ormos.uk/82/70/8270fd6a8188d3ca8f9eef8951321685547a4295351613835d6bde1a4b72508c.jpg)
 

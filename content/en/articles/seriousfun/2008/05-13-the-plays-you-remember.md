@@ -94,7 +94,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The universe has a way of handing what I need to me, when I need it. Take this past Tuesday, for example. 
+
+</div>
 
  I was feeling pretty down because, well, it's springtime. Every spring, the chemicals in my brain go haywire, and I get very blue. [\*](#footnote1) It's a struggle to remember the good things in life. 
 

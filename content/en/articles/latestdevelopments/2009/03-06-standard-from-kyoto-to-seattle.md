@@ -88,7 +88,11 @@ render_recovery:
 ---
 [![](https://i.ormos.uk/44/37/4437799b50577e7100a8fbc2a8c23043eb3538a3b306967642bcf7df74b62216.jpg)](https://web.archive.org/web/20090306000000/https://magic.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/welcome)
 
+<div class="drop-cap">
+
 Last weekend, the best **Magic** players in the world converged on Kyoto for a Standard-format Pro Tour that was also *Conflux*'s debut on the high-level tournament scene. The same weekend, I played in an unsanctioned Standard tournament here in Seattle. Today, I'll talk about why we care about Pro Tour results, what we learned from the results of [Pro Tour–Kyoto](https://web.archive.org/web/20090306000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptkyo09/welcome), and my own experiences playing Standard in the real world.
+
+</div>
 
 As developers, we care about Pro Tour results for two major reasons. One reason is that it's very important to us that **Magic** is fun to play no matter how you play it. Many games degenerate when they are taken extremely seriously. We're very proud of how fun **Magic** is even when players are doing their very best to win, and we have every intention of maintaining that. Pro Tour results are the best way for us to measure how well we are fulfilling on that intention.
 

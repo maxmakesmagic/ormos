@@ -84,7 +84,11 @@ archive_source:
   sha256: d75bc6913baf8bc5783d77bfe7eda23445fbe60962ad809d54ea87ff9e7d3a14
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Planeswalkers are hard. One of the things that makes them so difficult to develop is that they have a ton of knobs to tweak. They have casting cost, starting loyalty, and the size of their pluses and minuses, not to even mention what the text on those abilities is. They are also one of the most important cards to get right in every set—both because they tend to be some of the most flashy and because they are an important part of our brand's identity. It's okay if a Planeswalker doesn't make a huge impact in Standard, but it should at least be cool.
+
+</div>
 
 To that end, the individual Planeswalker cards are the cards that usually get the most actual attention in a set during development. Sometimes they change wildly, sometimes it is a long testing period to get every last stat exactly correct. Because, early on, many other cards are also off slightly, the Planeswalkers need to be constantly adjusted as the set keeps developing and react to the stronger Constructed cards around them.
 

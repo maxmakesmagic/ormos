@@ -128,6 +128,8 @@ Having said that, you can see that *Mirage* block is dramatically more advanced 
 [Warrior's Honor](https://web.archive.org/web/20071207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warrior%27s+Honor)  
  (7!)
 
+<div class="drop-cap">
+
 ***Weatherlight***  
 [Agonizing Memories](https://web.archive.org/web/20071207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agonizing+Memories)  
 [Aura of Silence](https://web.archive.org/web/20071207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aura+of+Silence)  
@@ -143,6 +145,8 @@ Having said that, you can see that *Mirage* block is dramatically more advanced 
 [Sage Owl](https://web.archive.org/web/20071207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sage+Owl)  
 [Steel Golem](https://web.archive.org/web/20071207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Golem)  
  (13!!)
+
+</div>
 
 ![](https://i.ormos.uk/1e/f4/1ef4b953e13dbdde241b6011c3de9352873cb9c512239e1e8ebc6edee8013224.jpg)
 

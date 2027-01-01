@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 T*he glinting light that scattered across the razor grass was a welcome sign to Arniss. The heavy footfalls trailing behind were a solemn reminder of how vulnerable they still were—though the danger, finally, seemed far behind. It was a bit shy of ten days ago that they had set out for Bladehold—barely visible on the horizon—with all the haste their wounded could afford.*
+
+</div>
 
 *A cold cry drew attention to the rear.*
 

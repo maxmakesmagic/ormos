@@ -140,7 +140,13 @@ render_recovery:
   - Sword of Light and Shadow
   occurrences: 138
 ---
-![](https://i.ormos.uk/b6/e4/b6e4122a0c219036ff3e4ba68a10602ea1fa93a251905c3342f988ceac0d7734.jpg) This match pits the Dutch Schietkoe team against the French NPC All Stars. Tom Van De Logt heads the team of two Cornelissen brothers, while the French team consists of Alexandre peset, Sylvain Lehoux and Loic Degrou, the former fresh off a PT Top 8 in Kobe.
+![](https://i.ormos.uk/b6/e4/b6e4122a0c219036ff3e4ba68a10602ea1fa93a251905c3342f988ceac0d7734.jpg)
+
+<div class="drop-cap">
+
+This match pits the Dutch Schietkoe team against the French NPC All Stars. Tom Van De Logt heads the team of two Cornelissen brothers, while the French team consists of Alexandre peset, Sylvain Lehoux and Loic Degrou, the former fresh off a PT Top 8 in Kobe.
+
+</div>
 
 The Dutch team won the coin flip and chose to kick off the draft. 
 

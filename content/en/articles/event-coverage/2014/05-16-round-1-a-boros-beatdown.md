@@ -49,7 +49,11 @@ render_recovery: []
 
 * * *
 
+<div class="drop-cap">
+
 This is what happens at Pro Tours. As longtime teammates, friends, and two of the best Limited players in the world, few players in the room are as familiar with one another as ChannelFireball compatriots Martin Juza and No. 4 Ranked Player Ben Stark. They've tested together, traveled together, and naturally, drafted together.
+
+</div>
 
 And it certainly shows this round.
 

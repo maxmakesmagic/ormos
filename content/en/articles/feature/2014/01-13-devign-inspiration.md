@@ -95,7 +95,11 @@ render_recovery:
   - Walking Corpse
   occurrences: 11
 ---
+<div class="drop-cap">
+
 I was the lead developer for *Born of the Gods*. It feels strange to type that, as it's been a long time since I wrote a development article. Before I started working on *Born of the Gods*, though, it had been a little while since I worked on a **Magic** set. I love **Magic**, though, and it feels good to be home. 
+
+</div>
 
 Before we get into the meat of the article, let's talk about the *Born of the Gods* development team. 
 

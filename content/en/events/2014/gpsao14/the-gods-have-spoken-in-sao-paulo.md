@@ -210,7 +210,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 With Iroas, God of Victory, on their side, it was little surprise that Tulio Jaudy, Guilherme Merjan, and Carlos dos Santos Esteves would emerge victorious in the Finals of Grand Prix São Paulo. After being unable to attend Pro Tour *Journey into Nyx* due to visa issues, Jaudy has secured a second crack at a Pro Tour with this victory, but this time, he will be traveling with two friends by his side. 
+
+</div>
 
 Jaudy, Merjan, and Esteves had the blessings of not just Iroas, but also those of Keranos, God of Storms. With two gods on their side, they could do no wrong. Up against Cezar Choji, Eduardo dos Santos Vieira, and Marcos Santiago Brandt, the draft and finals seemed to go completely in favor of the gods' chosen. Esteves's match against Choji was bogged down incredibly early and didn't look to be finishing anytime soon. While they slogged through the dregs, Jaudy swiftly dismantled Brandt, first thanks to Iroas and then again with a Sigiled Skink/Flamespeaker Adept combination. With that match in hand, Merjan was able to take his hilariously overpowered Blue/Red deck and ram Arbiter of the Ideal, Shipbreaker Kraken, and Keranos, God of Storms, down Vieira's throat until he conceded the match and the title. 
 
@@ -603,7 +607,11 @@ It would be the start of my professional career.
     *by Nate Price*
   
 
+<div class="drop-cap">
+
 A little over two weeks ago, Tulio Jaudy was set and ready to attend Pro Tour Journey to Nyx, marking a hard-fought return to the Pro Tour. When he found out that his visa application to the US had been rejected, those plans came crashing down. While he was trying hard to find a way to get his qualification transferred to Pro Tour ***Magic** 2014* in hopes that his next visa application would be successful, he had never really counted on trying to get qualified for Portland the old-fashioned way. 
+
+</div>
 
 "I suppose this will do, too," he joked on his way to his Top 4 draft table. Here alongside his teammates Carlos dos Santos Esteves, better known as \_batutinha, the **Magic Online** end-boss, and Guilherme Merjan, Jaudy has a chance to just flat-out win an invite to Portland. Still, there is one more team to defeat if he and his teammates are going to grab their invitations, and they are also quite skilled players. Lucas Esper Berthoud, Paulo Ricardo Cortez, and Walter Perez are three old-school Brazilian **Magic** players with Pro Tour experience, and we've seen just how good some of the old guard can be in team events. Think Hron/Hayne/Hoaen and Longo/Phillipps/Berger. It's going to be a tough road, and it all begins with a successful three-on-three draft. 
 
@@ -738,7 +746,11 @@ With a shake of his head, Bunles extended the hand in defeat, and Choji's teamma
     *by Nate Price*
   
 
+<div class="drop-cap">
+
 There are few things as painful in life as the sting of a missed opportunity. A few weeks ago, Tulio Jaudy was informed that his visa application to the US had been denied, forcing him to miss Pro Tour *Journey into Nyx*. Here in Latin America, missing a Pro Tour for which you are qualified is a very big deal. There are so few opportunities to get the points needed to make Silver or Gold, so every shot at the Pro Tour counts for so much more. While players in the Canada, the US, or Europe may be playing with thoughts of hitting Platinum or placing in the money on their minds, most of the Latin American players are simply looking for an additional opportunity to play on the Pro Tour. This match marks the final hurdle on Jaudy's way to reclaiming an invitation to the Pro Tour for him and his friends Guilherme Merjan and Carlos dos Santos Esteves. 
+
+</div>
 
 ![](https://i.ormos.uk/65/0f/650f31f92bc77646319585034488ebb19daa352c6560ca24df07dfdc0afcebab.jpg)  
  *From near to far: Perez, Berthoud, and Cortez on the left, and Esteves, Jaudy, and Merjan on the right.* 

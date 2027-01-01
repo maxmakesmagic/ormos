@@ -79,7 +79,11 @@ render_recovery:
 ---
  ![Mistform Ultimus](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Mistform%20Ultimus&options=) 
 
+<div class="drop-cap">
+
 Well it’s been over a year since our last Mistform Ultimus check-in, so I think it’s about time we see how *Return to Ravnica*, ***Magic** 2014*, and *Theros* have been treating it. 
+
+</div>
 
 For those of you who might not know what I’m talking about, here’s the deal. Before Changeling was an ability in *Lorwyn* block, Mistform Ultimus was the only odd creature to have every creature type. Over the years, we’ve been keeping tabs on Mistform Ultimus to see how its type line has changed.
 

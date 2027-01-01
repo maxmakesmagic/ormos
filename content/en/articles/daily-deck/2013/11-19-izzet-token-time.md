@@ -93,7 +93,11 @@ render_recovery:
   - Turn // Burn
   occurrences: 47
 ---
+<div class="drop-cap">
+
 We're going to kick this week off with a reader submission, as I was sent an interesting list that combines Young Pyromancer, Master of Waves, and Bident of Thassa for an impressive amount of card-drawing potential. Jean R. sent me his blue-red tokens list (which you can do too, using the email link at the bottom of the page), and I made a couple changes that seemed reasonable. 
+
+</div>
 
  ![Young Pyromancer](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Young%20Pyromancer&options=) 
 

@@ -65,7 +65,13 @@ render_recovery:
   - Starstorm
   occurrences: 12
 ---
-![](https://i.ormos.uk/43/1e/431eb65c2c5b05e7450df6df5a0760e455d482d5b648f112171058e18829c9e8.jpg) Both players are with goblins here in the final round of day one. When asked for accomplishments Stefane mentioned his two 2 GP top 8s (Lisbon and Genoa) while Vasilis has only a PTQ win. Not a fair match-up if you look at it that way…
+![](https://i.ormos.uk/43/1e/431eb65c2c5b05e7450df6df5a0760e455d482d5b648f112171058e18829c9e8.jpg)
+
+<div class="drop-cap">
+
+Both players are with goblins here in the final round of day one. When asked for accomplishments Stefane mentioned his two 2 GP top 8s (Lisbon and Genoa) while Vasilis has only a PTQ win. Not a fair match-up if you look at it that way…
+
+</div>
 
 ### Game 1
 

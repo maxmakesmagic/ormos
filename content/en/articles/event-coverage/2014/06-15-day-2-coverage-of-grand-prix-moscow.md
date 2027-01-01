@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/events/2014/gpmos14/opening-day-2.jpg)
 
+<div class="drop-cap">
+
 It's been an exciting and surprisingly weekend at Grand Prix Moscow in the Elektrifikatsiya center. More than 500 Magicians showed up to prove their skills against some of Russia's finest players as well as some international competition that was trying to lock up Silver or in some cases even Platinum at one of the last Grand Prix of the season.
+
+</div>
 
 The familiar archetypes, most notably Black Devotion decks and Jund Monsters, put up strong numbers, proving once again that you need to have them on your radar when you're preparing for a Standard tournament. Their firm grip on the metagame left very little room for innovation, making it hard for creative deck builders to come up with something unique that could make a lasting impression in the Russian capital.
 
@@ -139,7 +143,11 @@ Also still in competition are (16) Lee Shi Tian, Alessandro Portaro, Antonino De
 
  
 
+<div class="drop-cap">
+
 Sweden's Susanne Bornelöv has managed to win all of her games yesterday, leaving her with a perfect 8 - 0 record. Her G/B Devotion deck was working like a well-oiled machine and it hadn't failed her so far.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/events/2014/gpmos14/fm9-susanne-bornelov.jpg)  
 *Susanne Bornelöv was sporting a perfect record yesterday!* 
@@ -233,7 +241,11 @@ She was desperately looking for answers, but her deck wouldn't provide her with 
 
  
 
+<div class="drop-cap">
+
 Usually, the focus of our event coverage is on the players and their epic conquest of making the cut for Day 2, the Top 8 or in some cases some particular Pro Points threshold that would secure them Silver, Gold or even Platinum Membership in the Pro Players Club. While this article is also about leveling up, we're approaching the topic from a very different direction.
+
+</div>
 
 You see, all of these events wouldn't be possible without the help of our dedicated volunteers that are investing just as much time as many of the players do to ensure a fair environment where we can eventually crown the Grand Prix champion.
 
@@ -294,7 +306,11 @@ Thank you for the short interview, Daniel!
 
  
 
+<div class="drop-cap">
+
 While only a few European players made the trip here this weekend, one group of Swedes did. Ramquist made the trip together with Susanne Bornelöv and a few other friends from Uppsala, and three of them are still playing on Day Two.
+
+</div>
 
 Ramquist made Top 8 at Grand Prix Warsaw earlier this year, proving his standard prowess. He's also piloted the Blue devotion deck he's running this weekend to the Top 4 of a 200-player standard championship in Sweden two weeks ago.
 
@@ -374,7 +390,11 @@ Niklas Ramquist saw the writing on the wall, and shortly after on the result sli
 
  
 
+<div class="drop-cap">
+
 Day 2 of Grand Prix Moscow has begun, and we've got a metagame breakdown of what the field looks like here on Sunday. 23 different decks are in the field, but the four archetypes make up roughly 60 per cent of it. Jund Monsters seems to have had its big break in Russia, and every fourth player today chose the deck as their weapon of choice.
+
+</div>
 
 Here are all the numbers:
 
@@ -625,7 +645,11 @@ Here are all the numbers:
 
  
 
+<div class="drop-cap">
+
 We invited the former Grand Prix Champion Lee Shi Tian, who is currently ranked 16th in the Top 25, to our feature match table in round 11. He went with Mono-Black Devotion this weekend and so far it's serving him well, leaving him on a 8 - 1 record.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/events/2014/gpmos14/fm11-lee-shi-tian.jpg)  
 *Lee Shi Tian is No. 16 in the World just now!* 
@@ -697,7 +721,11 @@ It wasn't enough for the Russian, though; Shi Tian cast [Gray Merchant of Asphod
 
  
 
+<div class="drop-cap">
+
 Standard might seem stale, and you might already have settled on what deck to play for the remainder of the season. But even in a field where 60 per cent chose to go with the four biggest decks there are some hidden gems lurking among the deck lists.
+
+</div>
 
 I stole Frank Karsten from his video commentary duties and scavenged through the pile of the 88 players still playing on Day Two. Here are some of the most interesting decks we found!
 
@@ -937,7 +965,11 @@ We've seen Green/Black graveyard decks before, but Yorke's version has several i
 
  
 
+<div class="drop-cap">
+
 Even if you happened to be a regular follower of our official coverage, you might have mistaken Dmitriy Butakov's Top 8 finish at Grand Prix Valencia as his "breakout performance". It was anything but that since Butakov had already taken down the **Magic** Online Championship earlier that year. So even after someone pulled the plug from his PC, he continued to show great skills, demonstrating that it is possible to make the transition from online to the card game.
+
+</div>
 
 I wanted to know how hard it was for him to adapt to the different environment and learn a little more about the unique challenges of that transition.
 

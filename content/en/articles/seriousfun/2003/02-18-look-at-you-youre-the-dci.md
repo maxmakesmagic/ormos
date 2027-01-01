@@ -805,7 +805,11 @@ render_recovery:
   - seriousfun@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I've said in the past that I don't endorse banning cards in casual formats. For those of you who missed the long version, here's the short one: *I don't endorse banning cards in casual formats.*
+
+</div>
 
 So why am I going to suggest you start banning cards in your group? I'll start with a story. (No, it's not a Rosewater-style-commit-a-full-two-hours-on-a-56K-modem-[choose-your-own-adventure](/en/articles/makingmagic/2003/02-10-a-day-in-the-life) story. You people are so spoiled! This thing is going to last, like, a paragraph. Brace yourself for disappointment.) 
 

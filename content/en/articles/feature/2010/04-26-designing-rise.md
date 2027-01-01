@@ -68,7 +68,11 @@ archive_source:
   sha256: 1bdfe0bc5f7441dd894d2226c9002d172a088ff81ad0219bfb3c9ef4f54d478c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 My name is Brian Tinsman, and I'm the *Rise of the Eldrazi* design team lead. I was also lead designer of *Judgment*, *Scourge*, *Champions of Kamigawa*, *Saviors of Kamigawa*, and *Time Spiral*. My job title is Game Design Manager, New Business Development. That means that in addition to designing **Magic** sets I lead the game design teams of many other products at Wizards. I'm also an author, speaker, and teacher of game design so I have among the highest game design expertise in the company.
+
+</div>
 
 ![](https://i.ormos.uk/ad/a7/ada7f64a2e9dcd461e63d525b8bad9fb659bc78563defde5d7e2b1fb6c5c3468.jpg)  
 

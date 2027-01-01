@@ -82,7 +82,11 @@ render_recovery:
   - here
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Each week we'll post a "comic" made from three random pieces of **Magic** art. Your challenge is to take that comic and finish it off with whatever funny text, thought bubbles, or other dialogue makes it work. 
+
+</div>
 
 First off, here's the comic from last week:
 

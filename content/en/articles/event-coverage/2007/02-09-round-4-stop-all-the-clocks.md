@@ -43,7 +43,11 @@ archive_source:
   sha256: cb6ea856bca879d61d141c1f9ffadf3683e60d37f078dd2f0caa3ce2785e6de0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Quentin Martin loves *Planar Chaos* more than most. He has a natural penchant for having a hand full of cards and attacking for lots. The alternate reality with green as the colour of card drawing has caused the whole colour's value to skyrocket in draft, and Quentin has been taking advantage of it, with a blue-green deck that will happily refill its hand when it runs out of monsters, while actually killing things thanks to the two hallmark blue commons, [Shaper Parasite](https://web.archive.org/web/20070209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shaper+Parasite) and [Erratic Mutation](https://web.archive.org/web/20070209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erratic+Mutation).
+
+</div>
 
 Quentin won the roll and led with an [Island](https://web.archive.org/web/20070209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island). It was Scott-Vargas who had the first play of the game, though, with a [Gemhide Sliver](https://web.archive.org/web/20070209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gemhide+Sliver) on turn two. Quentin replied with [Spiketail Drakeling](https://web.archive.org/web/20070209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiketail+Drakeling), while Luis was building up with a suspended [Nantuko Shaman](https://web.archive.org/web/20070209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Shaman).
 

@@ -223,7 +223,11 @@ render_recovery:
   - Squall Line
   occurrences: 213
 ---
+<div class="drop-cap">
+
 We are heading into the unofficial last weekend of summer and **Magic** players everywhere are packing up their backpacks, getting to know their new dormmates, and preparing for a fall of dreaming up *Shards of Alara* Block Constructed decks in class. 
+
+</div>
 
 It is also the last weekend of the *Lowryn/Shadowmoor* Block Constructed PTQ season. Good luck to everyone trying to close the summer out on a high note. It has been a long time since I road tripped up and down the seaboard to attend PTQs but it is not so long ago that I don't recall the fervor of that final weekend. I have to tip my metaphorical hat to anyone attempting the final weekend run between two PTQs, which here on the East Coast of the U.S. means a long overnight haul to Rochester, N.Y. 
 

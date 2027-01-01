@@ -520,7 +520,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/f9/4f/f94f9dccf756e17af41dc82c9b08f057b149b43d5b5be10a5163df80faa1d4dc.jpg)
 
+<div class="drop-cap">
+
 There is no need to panic. Please clear your mind of thoughts. We will think for you.
+
+</div>
 
 Thinking has been scientifically linked to elevated levels of stress, high blood pressure, and spontaneous combustion. Please don't take unnecessary risks. We have only your best interests at heart.
 

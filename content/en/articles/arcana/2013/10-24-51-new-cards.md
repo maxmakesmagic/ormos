@@ -60,7 +60,11 @@ archive_source:
   sha256: 67405b2d673b5b39f3163c2b8b76ee2f36fa81f4323088ceafd32f1381696b0e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There are 51 new cards in the *Commander* (2013 Edition) decks. For those of you haven't seen them before [we announced all five decklists](/en/articles/feature/2013/10-18-all-five-commander-decklists) last Friday. Now here's a collection of all 51 new cards, I will be doing another arcana in the near future to highlight the reprints that got new art!
+
+</div>
 
 Underneath each card below you'll see which deck, or decks, the card is available in, as well as the three colors of that deck. At the end of the Arcana is a poll where you can vote on a *Commander* (2013 Edition) wallpaper!
 

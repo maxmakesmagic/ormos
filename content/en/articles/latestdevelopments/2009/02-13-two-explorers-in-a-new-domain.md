@@ -143,7 +143,11 @@ render_recovery:
 ---
  ![Shard_Convergence](https://i.ormos.uk/06/38/06380946c2911bc20599ed8163a2e081b7e94cbadc6884827543996bf14ad52f.jpg)
 
+<div class="drop-cap">
+
 Domain as a theme was part of *Conflux* from the very beginning, and that never changed from conception to print. However, every **Magic** card we print goes through rigorous testing, and Ken Nagle and I both put lots of time into making *Conflux*-based domain decks as fun as possible. Today we'll peer into the period of *Conflux* development where we were doing that work, and you'll understand parts of how we think about making build-around themes functional and fun.
+
+</div>
 
 The domain theme in *Conflux* presented us with an interesting development challenge. Domain encourages people to build whole decks around the mechanic. However, there were no explicit domain cards in *Shards of Alara*, so we had one 145-card set with which to make a domain deck functional and fun. Of course, we couldn't just put cards in the set that rewarded having lots of basic land types. For all those tempting domain cards to work, we needed to include cards that helped people find the right basic lands. Essentially, we had to put all of the enablers and rewards for an archetype into one small set, and the end result needed to be fun.
 

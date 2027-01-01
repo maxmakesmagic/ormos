@@ -966,7 +966,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Something occurred to me as I was watching replays to gather information on the recent 4x Premier Events for this week's recaps—while ***Magic** Online* replays are constantly referred to by lots of **Magic** writers, some people may not be aware of how to utilize this incredibly useful and fun feature of ***Magic** Online*. The grizzled veterans of the game can skip down a few paragraphs to get to the 4x recaps, but if you're new to ***Magic** Online* or maybe still sitting on the fence about whether to jump into MTGO, here's some 4-1-1 that you should know.
+
+</div>
 
 If you play **Magic** competitively, whether at the pro level, the occasional qualifiers, Champs, or your local Friday Night **Magic**, it can be worth your while to download ***Magic** Online* simply for the tournament replay value (though it's hard to resist buying the Momir Vig avatar for 3-4 tix and playing some insanely fun casual Momir Magic). Granted, downloading ***Magic** Online* does technically cost you $10, but you do get that right back in credit for the ***Magic** Online* store. Even if you never cash that in, viewing replays is a valuable resource—and I say that as a longtime **Magic** player and fan of the game, not just as writer for Wizards. When I stop writing this column, I will still be doing research on the online Premier Events using my personal account. You can't currently get decklists, but you can watch the games unfold and make note of the relevant cards played while learning a lot about what good cards and strategies have risen to the top of the tournament heap. Here's how you do it.
 

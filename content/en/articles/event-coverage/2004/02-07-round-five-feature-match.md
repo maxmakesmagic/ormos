@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![Juggernaut](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Juggernaut)
 
+<div class="drop-cap">
+
 Phil Freneau is one of what seems like an ever-increasing number of semi-retired Pros making a push to get back in the game. It may not be fair to call him semi-retired since he played in Amsterdam. He had such a good time that it reinvigorated and played in the PTQ there on Sunday. He went 7-0-2 over fifteen hours and proceeded to lose in the Top 4 of a two-slot qualifier.
+
+</div>
 
 He also traveled to Alaska to attempt to qualify for Kobe in the waning days of the Extended PTQ season. He lost in the Top 8 of that event. It is clear that the Oregonian is trying to get back on the top of his game.
 

@@ -71,7 +71,11 @@ archive_source:
   sha256: 1aa4e6e40a1637b2103953c20304bd09752e0b50911a919f2f0ee1e6ab6bd4d5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last week, we had a Google+ Hangout, where Jon Hickey, Mark Rosewater (co-lead designer of *Gatecrash*), and Dave Humpherys (lead developer of *Gatecrash*) answered questions put to them by you, the community. If you missed it, do not despair! The video was recorded and is available for your viewing pleasure. Right now!
+
+</div>
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)[.](http://www.youtube.com/embed/yWHH5GE26Fg)
 

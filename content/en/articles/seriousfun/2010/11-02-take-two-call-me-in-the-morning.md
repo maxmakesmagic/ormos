@@ -138,7 +138,11 @@ render_recovery:
   - Mimic Vat
   occurrences: 105
 ---
+<div class="drop-cap">
+
 Personal evolution—that is, the changes we willfully enact upon ourselves—is a strange beast. Running into someone you know who seems dramatically different can be both a strangely exciting and disappointingly self-reflective moment. 
+
+</div>
 
 It's Infect Week here and if you're wondering why I'm bringing up aging it's because infect is poison, but it *isn't*. Like the same-but-completely-different person at a 10 year reunion, poison has been reinvented completely without losing its original charm of being an alternate win condition.
 

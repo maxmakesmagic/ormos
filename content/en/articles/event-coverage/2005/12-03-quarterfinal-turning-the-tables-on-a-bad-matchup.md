@@ -43,7 +43,11 @@ archive_source:
   sha256: b56d49d7a143c894b165ffb97a07d76273b14652cceb52bed21fcd4cbd61805f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Marcio Carvalho came into the Top 8 sitting pretty on top of the standings. While he only managed 4-2 in the Standard portion with his Blue-black control deck, his 5-1 draft performance followed by 4-0-2 in Extended was more than enough to propel Carvalho to the top of the pile coming into the playoffs. Facing off against Carvalho is Akira Asahara, who despite being the only player on 39 points to squeeze into the Top 8, managed to pick up more wins than Carvalho in Standard finishing at 5-1.
+
+</div>
 
 ![](https://i.ormos.uk/13/57/13577dc594b3147c9238cd775dc5d595a1a192d4de33441bc3c445784739e127.jpg)*Marcio entered the Top 8 as the No. 1 seed.*
 

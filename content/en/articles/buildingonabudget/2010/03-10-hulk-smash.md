@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It's Adventure Week here on **magicthegathering.com**, so strap on your [Adventuring Gear](https://web.archive.org/web/20100310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adventuring+Gear) and get ready for a wild ride. This week I am proud to introduce a new Extended archetype that has the ability to win games on the first turn!
+
+</div>
 
 ![](https://i.ormos.uk/5f/59/5f593c032d368301af540252a35b53b4a97551b6b81a6248cca076110b3c1521.jpg)  
 

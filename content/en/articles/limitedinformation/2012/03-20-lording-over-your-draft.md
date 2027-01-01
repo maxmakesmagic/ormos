@@ -76,7 +76,11 @@ archive_source:
   sha256: 884d512142a563d87717cb0bb15d8459d030b55cb5c208b837785a7ca778283d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Red-Green Werewolves and White-Blue Fliers are two of the best decks in *Dark Ascension–Innistrad* Limited. If you begin your draft with an [Immerwolf](https://web.archive.org/web/20120320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Immerwolf) or a [Drogskol Captain](https://web.archive.org/web/20120320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drogskol+Captain), you're going to be off to a great start.
+
+</div>
 
 And if you don't end up fighting (that much) with your neighbors, you're probably going to end up with a really good deck.
 

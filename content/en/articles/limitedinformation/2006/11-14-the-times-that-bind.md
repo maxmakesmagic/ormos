@@ -79,7 +79,11 @@ render_recovery: []
 "Moderation is a fatal thing. Nothing succeeds like excess."  
  -Oscar Wilde
 
+<div class="drop-cap">
+
 Early on when I started this column, I did an article on the [Simic](/en/articles/limitedinformation/2006/05-30-simic-to-win-it). It ended with a "choose the card to draft" poll. It was a close call, and the decision generated a lot of debate on the boards. Someone made the point that they would take Card A (uncommon) over Card B (common), because they would be more likely to get a copy of Card B later on. Someone else retorted that if one copy of Card B is good, two copies are better, and the debate took a new direction.
+
+</div>
 
 It was a really fascinating discussion, and brought up some of the very subtle and convoluted points in drafting. The concept of multiples in a draft, and how values change based on the *quantity* of a card you have, is one the higher aspects of, and completely exclusive to, Limited play. In Constructed your choice of how many to run ranges from 0-4, and within that range each value is carefully calculated. The difference between zero cards in a Standard deck and one card is pronounced, just like the difference between two cards and four. But that decision is made way before the tournament starts, and has its own set of criteria. Limited is a whole nother ball of wax. In Draft, adding multiples of a card to a deck is within your purview. Sometimes. It gets complicated.
 

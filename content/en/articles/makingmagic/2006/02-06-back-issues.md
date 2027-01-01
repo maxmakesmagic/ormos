@@ -92,7 +92,11 @@ archive_source:
   sha256: fd92c41c45d7f346d8893249a70be1925035bdcd0a4c7081f0e2b4333b5db593
 render_recovery: []
 ---
-Oneof the perks of this column is that it grants me a direct connection to the public through my e-mail. As I have stated many times, while I do not have the time to respond to all my e-mail, I do read every letter sent to me. One of the many reasons I feel this is so important is that I've found my mailbag to be a good barometer for issues that are on the mind of the public. In essence, when Wizards of the Coast does something that upsets you, you guys (well, at least a subset of you guys) are not afraid to let me know. In writing. En masse.
+<div class="drop-cap">
+
+One of the perks of this column is that it grants me a direct connection to the public through my e-mail. As I have stated many times, while I do not have the time to respond to all my e-mail, I do read every letter sent to me. One of the many reasons I feel this is so important is that I've found my mailbag to be a good barometer for issues that are on the mind of the public. In essence, when Wizards of the Coast does something that upsets you, you guys (well, at least a subset of you guys) are not afraid to let me know. In writing. En masse.
+
+</div>
 
 I've always tried to using “Making Magic” as a means to explain decision processes made by R&D and/or Wizards of the Coast. I don't always expect you to agree with me, but I feel it is my duty as “spokesperson” to be honest with all of you and let you know why we are doing the things we are doing. Be it [bad cards](/en/articles/makingmagic/2002/01-28-when-cards-go-bad), [new frames](/en/articles/makingmagic/2003/01-27-frames-of-reference), or [unpopular decisions](/en/articles/makingmagic/2005/06-27-its-a-long-story-weve-got-the-beatdown), I've always tried to use my column as a means to let you in on the thinking behind the scenes. That's what today is all about. I was recently looking through my mailbag when I realized that there have been a number of issues that have reached a certain threshold, and have never been publicly addressed. That ends today. Before my column is over, I'm going to tackle the issues that have brought me the most mail over these last few months.
 

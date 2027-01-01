@@ -43,7 +43,11 @@ archive_source:
   sha256: 8b09def36e7b4749755689ab36ae6389c9b4d2d306065386c101e10a8fbd8116
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Going into Round 6, Steve Wolfman and Level 6 mage Olivier Ruel find themselves on the brink of elimination. The winner will advance to Day Two, while the loser will have to watch from the bleachers.
+
+</div>
 
 ### Game 1
 

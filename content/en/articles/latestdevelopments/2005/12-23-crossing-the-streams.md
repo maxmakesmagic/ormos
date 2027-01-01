@@ -94,7 +94,11 @@ render_recovery: []
 ---
 Hybrid cards were one of the most innovative things we did in all of 2005—they have a new mechanic and a new look, but still fit right into the “gold world” that is *Ravnica*. I spent many hours working on making these cards come to life, and here's a rundown of all the problems and hurdles it had to overcome before seeing print…
 
+<div class="drop-cap">
+
 Let's say you're building a white weenie deck, and you have to decide between the following two cards. Which one would you want in your deck?
+
+</div>
 
 *   [Tundra Wolves](https://web.archive.org/web/20051223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tundra+Wolves)
 *   a card very similar to [Tundra Wolves](https://web.archive.org/web/20051223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tundra+Wolves), except it can't block [Paladin en-Vec](https://web.archive.org/web/20051223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paladin+en-Vec).

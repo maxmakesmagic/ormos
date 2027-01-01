@@ -76,7 +76,11 @@ archive_source:
   sha256: 37a60a2714fb3226d4b87abf2cede2f1f83614d965fe4615abba271bd574951f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When I get that paradoxical little message that communicates to me that my email inbox has exceeded its capacity—and yet communicates by its claim-falsifying presence that my inbox is indeed capable of receiving at least one more message, I mean, right folks?—I know it's time to do a mailbag column. In truth, I am a savvy person and I archive my email off the server, so I never actually get that message anymore, but it's a good segue, because it SHUDDUP LET'S DO SOME EMAILS.
+
+</div>
 
 ### The Meaning of Life (Totals)
 

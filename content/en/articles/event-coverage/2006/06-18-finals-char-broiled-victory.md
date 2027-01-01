@@ -43,7 +43,11 @@ archive_source:
   sha256: d1d05d0457e19f6cd8d9649c4ceba18af4c932d44fd0f52cb996bf5f876fc4dd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Paulo Vitor, Brazil's rising star and frequent online columnist, faced Top 8 veteran Tomaharu Saito in one third of the Pro Tour-Charleston finals. Vitor was playing a [Dark Confidant](https://web.archive.org/web/20060618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant)-based Orzhov deck with a curve of powerful creatures going all the way up to [Skeletal Vampire](https://web.archive.org/web/20060618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skeletal+Vampire). Saito was armed with a black-red-white deck that also features Bob, but has all the formats best burn cards. ![](https://i.ormos.uk/21/a7/21a75391a3bb5e300780e4b6ef4b40504c91cc984720d619096f4d726e3001e5.jpg)*Paulo Vitor cast an eye to a friendly table during the finals.*
+
+</div>
 
 ### Game 1
 

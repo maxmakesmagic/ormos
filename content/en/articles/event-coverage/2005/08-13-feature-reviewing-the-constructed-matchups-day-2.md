@@ -43,7 +43,11 @@ archive_source:
   sha256: 86e0f7bc2046fa4de187e65ebf10d8b75b793bf69425c2f2634a696dea948687
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Just like Friday, we are doing top-level recaps of all the day's constructed feature matches. Once again a huge diversity of decks showed up in the feature match section, and once again… [Tooth and Nail](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail) was nowhere near the winning sides.
+
+</div>
 
 ### Round 11
 

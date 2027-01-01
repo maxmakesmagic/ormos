@@ -694,7 +694,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Something exciting is happening this weekend. But first...
+
+</div>
 
 Remember Hygglo's Tribal Wars deck based on Battlemages that I crowed about [a couple of weeks ago](/en/articles/intotheaether/2004/10-12-intotheaether-invokes-the-ultimus-principle)? Well, playing against that deck reminded me how much I love [*Planeshift's* Battlemages](https://web.archive.org/web/20041026000000/http://gatherer.wizards.com/default.asp?term=battlemage&fields=%7Cname&format=Planeshift&color=All&output=summary&sort=name&first=1) specifically and, more generally, the kicker mechanic. As people who already know my deckbuilding proclivities, I *love* utility and versatility in my **Magic** cards. Options are good. It's why, when pressed, I said that Desert Twister was my [favorite card](/en/articles/houseofcards/2002/12-05-do-the-twist) and why mechanics like Kicker, Entwine, and Cycling make me happy. 
 

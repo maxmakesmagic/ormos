@@ -1104,7 +1104,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Howdy! It seems folks have enjoyed the [beginnings of the Dark Devotion evolution](/en/articles/buildingonabudget/2005/04-18-dark-devotion-of-hunger-and-thirst). Interestingly, people seem to think this deck has farther to go than the [Ninjutsu deck](/en/articles/buildingonabudget/2005/03-21-ninjutsu-from-samurai-to-ninja) and that I have a harder task ahead of me to make a playable Ogre-Demon deck. 
+
+</div>
 
 In many ways, those people are correct. I have found myself during this experiment having a harder time with my decisions about what to add to the deck because it feels like there are *lots* of possible paths to take. 
 

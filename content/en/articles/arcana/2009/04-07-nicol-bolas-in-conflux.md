@@ -76,7 +76,11 @@ render_recovery:
   - Conflux
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Have you noticed Nicol Bolas in Conflux?
+
+</div>
 
 Wait. That's a little confusing. Obviously you've noticed that Nicol Bolas, Planeswalker is in the set *Conflux*. But how about Nicol Bolas, the character, in Conflux, the card?
 

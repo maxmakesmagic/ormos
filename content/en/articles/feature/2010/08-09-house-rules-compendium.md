@@ -68,7 +68,11 @@ archive_source:
   sha256: b979ea7b62f716bbd5a632fd9688fb598ec58b46cc7810b4e5a93d9fe5e6d06f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 *There's never been "one true way" to play **Magic**. From the very beginning, there have been numerous house rules, homebrew formats, and unique play variants that filter through the community until no one is quite sure of their origin.*
+
+</div>
 
 *The vector of transmission for many of these formats from the early days of **Magic** was the regular "House Rules" feature in* The Duelist*, the magazine that served as most players' lifeline to the wider world of **Magic** in the days before the Internet truly took wing. "House Rules" was written by* Duelist *contributors, ordinary readers (who received a free* Duelist *life counter if their submission was chosen—which may not sound like much, but they were* really *nice life counters), and even a world champion or two.*
 

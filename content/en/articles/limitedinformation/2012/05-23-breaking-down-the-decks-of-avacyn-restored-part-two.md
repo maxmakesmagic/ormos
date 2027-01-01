@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: b5661df4b167c5d89243a0d114680728cf770ac71740eedab911081956b4f893
 ---
+<div class="drop-cap">
+
 Black is unambiguously the weakest color in *Avacyn Restored* Limited. But that little fact shouldn't stop you from winning with it.
+
+</div>
 
   
 

@@ -60,7 +60,11 @@ archive_source:
   sha256: 68fd7e21ce4b0f73aa56c7fea6dcbeb77d1f17f627ff9bd4fcb0d90c4d5730fb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to "On the Mirrodin Site," where we show off some of the recent highlights from the [Mirrodin Site](https://web.archive.org/web/20140223104428/http://www.wizards.com/magic/mirrodin/).
+
+</div>
 
 The biggest development of the week was not actually on the site itself, but on the Facebook pages that represent the Mirran and Phyrexian factions. Each faction got a recruitment video designed to lure you (yes, *you!*) to its side. Go to the [Mirran Faction Page](http://www.facebook.com/pages/mirrodin-faction/111175072274346) and the [Phyrexian Faction Page](http://www.facebook.com/pages/phyrexian-faction/144426112262398) to see them.
 

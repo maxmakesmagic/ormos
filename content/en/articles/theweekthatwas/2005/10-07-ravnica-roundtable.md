@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 *Ravnica* hits the retail shelves just as my column is going live here on the East Coast of the United States. It's been two weeks since the Prerelease Tournaments, and [Release Events](https://web.archive.org/web/20051007000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/release) will be taking place in stores all over the world this weekend. Just like everyone else, the pros are eager to get their hands on the new cards and see what decks they can devise. I caught up with a handful of the game's top players and asked them to share their opinions of the new block. 
+
+</div>
 
 ### The Players
 

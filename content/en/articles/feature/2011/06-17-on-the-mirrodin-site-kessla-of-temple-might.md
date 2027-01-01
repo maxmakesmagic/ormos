@@ -68,7 +68,11 @@ archive_source:
   sha256: 8afa3cde7e7431aa365bfa9acf0d178e642302bd57b80cee76e4db70a41c292c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to "On the Mirrodin Site," where we show off highlights from the [Mirrodin Site](https://web.archive.org/web/20140223104428/http://www.wizards.com/magic/mirrodin/). For months, Mirran and Phyrexian characters have been providing [field reports](https://web.archive.org/web/20140223104428/http://www.wizards.com/magic/mirrodin/#blogs) about the progress of the war. This week, we're going to share the entire story from the final report: Kessla of Temple Might.
+
+</div>
 
 ![](https://i.ormos.uk/05/7e/057e06d3cb9e23e2cac94612eb9eecc061e28d94f4825d4c8149dd0eccc161a0.jpg)  
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: d906e102196801cbf683370c861b93537ea6ba06e9e69271ddbf6dda17f8d9d4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hi, everyone. I hope you are as excited for Modern Masters as I am. I'm even planning on heading out to [Grand Prix Las Vegas](/en/events/2013/lasvegas13/grand-prix-las-vegas-event-information) to play in the event. These days, that is a big commitment for me, as I don't make it out to many Grand Prix anymore; I'd love to be playing more, but my wife usually prefers I spend the weekends with her and our four lovely children. I don't mind saying I usually prefer that, too.
+
+</div>
 
 Today, though, I am here to announce what I think will be a very important card in Modern Masters. I have the pleasure of announcing that [Dark Confidant](https://web.archive.org/web/20130520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant) will be included in it. This is obviously a card that is near and dear to my heart. I am going to cover a bit of the history of the card and discuss the impact that it being included in Modern Masters may have.
 

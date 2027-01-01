@@ -71,7 +71,11 @@ archive_source:
   sha256: 730043fe522199dda78ac7d9a6a85f7d979a8390df6a81422800aa5f95d3c989
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features one of the five suns of Mirrodin: Daniel Ljunggren's [Black Sun's Zenith](https://web.archive.org/web/20110325000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Sun%27s+Zenith) artwork from [*Mirrodin Besieged*](https://web.archive.org/web/20110325000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/mirrodinbesieged). Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

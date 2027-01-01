@@ -68,4 +68,8 @@ render_recovery: []
 *   [French *Revised Edition* Spoiler List](https://web.archive.org/web/20080814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Revised_French.html)
 *   [Italian *Revised Edition* Spoiler List](https://web.archive.org/web/20080814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Revised_Italian.html)
 
+<div class="drop-cap">
+
 The *Revised Edition* of the basic set was released in April 1994 with 306 cards. The white-bordered set "cleaned up" several rules and graphical oversights from the previous *Unlimited* basic set.
+
+</div>

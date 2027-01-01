@@ -78,7 +78,11 @@ archive_source:
   sha256: c0a0d67e433cee7133dbe3534c97e944b8def0b2bbc915483f64437a7225739b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The first Great Designer Search was over four years ago, so I had forgotten how hard it is to cut designers as the contest continues. This Challenge in particular was extra hard for me. All four designers did an excellent job creating Intro Decks that were very fun to play. Unfortunately, only three designers get flown out to Renton, Washington, which means that I have the unfun task of eliminating one final designer. I will list each designer's name. If you click on it you will see whether they are in or out. Candidates that are in will have a green **CONTINUE PLAYING**. The candidate that is eliminated will have a red **GAME OVER**. I will then give a short summary of where I feel they stand or why they were eliminated.
+
+</div>
 
 ### Ethan Fleischer
 

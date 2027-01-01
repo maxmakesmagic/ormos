@@ -60,7 +60,11 @@ archive_source:
   sha256: 688b3e3456f269d156e88dada2970e4d47c61d0c39cb9f210e784165e3a9276d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Are you a **Magic** information junkie? Want some deck construction tips from the likes of Osyp Lebedowicz, Darwin Kastle, and Jonathan Becker? Enjoy getting that shiny, glossy, magaziney feel that you just don't get from your web browser?
+
+</div>
 
 ![](https://i.ormos.uk/93/bd/93bdc11600519db2048459e94e0522ee63e5df41508de691c87133a3c2731186.jpg)*Beckett Magic: The Gathering  
  Issue #3*

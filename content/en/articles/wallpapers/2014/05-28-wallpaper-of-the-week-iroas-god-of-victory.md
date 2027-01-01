@@ -52,7 +52,11 @@ archive_source:
   sha256: 5651725cb9d9b6833e6a8e60cc52d15425d2f6e7d889f2e961370d8652b3bcb2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Slawomir Maniak's [Iroas, God of Victory](https://web.archive.org/web/20140528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iroas%2C+God+of+Victory) from *Journey into Nyx*. Enjoy.
+
+</div>
 
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/d5/ff/d5ff861297be8092a7c8d7a24fd463389ea065cf16203b48d59e67341d39cd62.jpg"></td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Iroas, God of Victory" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Iroas%2C+God+of+Victory"></div>&#10;			</div>&#10;			</td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

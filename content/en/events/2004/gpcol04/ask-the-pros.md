@@ -78,7 +78,11 @@ render_recovery:
   - Barbed Lightning
   occurrences: 25
 ---
+<div class="drop-cap">
+
 With every new set release, the draft values of cards in the previous set change as well. *Mirrodin*/Darksteel is no different in this respect, as the new set has resulted in some serious changes in color strength, as well as delivering an entirely new mechanic to pay attention to. We asked some of the top Limited minds in attendance about their thoughts on the new set, and this is what they had to say.
+
+</div>
 
 **Mike Turian:** "The Affinity archetype is now a lot harder to get, and even when you do draft it, it is often less impressive. You don't get the extra Myr Enforcers that you used to. White has become a lot better after Darksteel, because the uncommons in White are all insane, and Razor Golem fills a nice creature hole. Because of this, White/Red has become a very solid draft archetype, though it's a little weird, because White still doesn't seem like it should be that good."
 

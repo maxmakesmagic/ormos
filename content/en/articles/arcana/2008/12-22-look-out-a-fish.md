@@ -78,7 +78,11 @@ render_recovery:
   - Noggin Whack
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Here at Magic Arcana, we have a lot of different missions. Sometimes we want to show you a preview of an upcoming product. Other times, we're giving you a deeper look at the world of **Magic**. There are even times when we announce a contest.
+
+</div>
 
 Today, though, things are simpler. There are times when you just want to look at a kithkin getting hit by a brick tied to a fish.
 

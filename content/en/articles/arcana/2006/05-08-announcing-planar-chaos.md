@@ -68,7 +68,11 @@ archive_source:
   sha256: 7f96ef0a5b62a251a449b90c32d4e18a21eefe4bde48f5600ec46f23baaa7f41
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The second set in the [*Time Spiral* Block](/en/articles/arcana/2006/03-09-announcing-time-spiral) will be called *Planar Chaos*. 
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <b>Set Name</b>&#10;    </td>&#10;    <td>&#10;      <i>Planar Chaos</i>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <b>Block</b>&#10;    </td>&#10;    <td>Set 2 of 3 in the <i>Time Spiral</i> Block</td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <b>Number of Cards</b>&#10;    </td>&#10;    <td>165</td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <b>Release Date</b>&#10;    </td>&#10;    <td>February 2, 2007</td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <b>Prerelease Events</b>&#10;    </td>&#10;    <td>January 20, 2007</td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <b>Previews start <br>on magicthegathering.com</b>&#10;    </td>&#10;    <td>January 8, 2007</td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <b>Design Team</b>&#10;    </td>&#10;    <td>Bill Rose (lead)<br> Matt Place<br> Mark Rosewater<br> Paul Sottosanti</td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <b>Development Team</b>&#10;    </td>&#10;    <td>Devin Low (lead)<br> Zvi Mowshowitz<br> Brian Schneider<br> Henry Stern<br> Mike Turian</td>&#10;  </tr>&#10;</tbody></table>
 

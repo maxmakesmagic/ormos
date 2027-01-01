@@ -60,7 +60,11 @@ archive_source:
   sha256: fbd4d1e23ce50172cc780fa50884658f767b4cadfdee52b9a79abfe8cbeaf892
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last weekend, Jacob Wilson won [Grand Prix Chicago](/en/articles/event-coverage/undated/jacob-wilson-is-first-in-the-second-city) in a Modern Jund mirror match. Tracking what happens in recent Grand Prix is a lot of fun, but if you want to prepare for Pro Tour *Gatecrash* you will need to practice both Standard and *Return to Ravnica* Booster Draft. Fortunately for you, the current PTQ season is all about *Return to Ravnica* Limited, so you have plenty of opportunities to practice! Find a PTQ near you with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#gtc). In the meantime, see what other people are putting together in this season's Limited environments with the decklists here. Enjoy! \[This Decks of the Week originally ran on November 16, 2012, and is being rerun for the Thanksgiving holiday. —Ed.\]
+
+</div>
 
 *   **Pro Tour *Gatecrash* Qualifier Season (Standard)**
 

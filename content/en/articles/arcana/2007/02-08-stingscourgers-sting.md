@@ -106,7 +106,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 With all the color-shifting going on, it's easy to miss *Planar Chaos's Time-Spiral*-like art references. Although *Planar Chaos* is built around Dominaria's alternate past, nostalgia still plays a strong part in the set as it showcases twists on familiar abilities in the guises of other colors.
+
+</div>
 
 The [Magus cycle](https://web.archive.org/web/20070208000000/http://ww2.wizards.com/gatherer/index.aspx?term=magus&Field_Name=on&Field_Rules=on&Field_Type=on&setfilter=Planar%20Chaos) recalls powerful lands from the past. Ana Battlemage and Auramancer's Guise add new cards to cycles that have gone before. Slivers recreate the effects of powerful enemy-colored gold cards of old.
 

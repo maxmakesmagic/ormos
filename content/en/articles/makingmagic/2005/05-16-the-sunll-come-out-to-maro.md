@@ -101,7 +101,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to the second week of *Saviors of Kamigawa* previews! Unlike [last week](https://web.archive.org/web/20080511103050/http://www.wizards.com/default.asp?x=mtgcom/epic/mr175), I'm not going to give up my preview card quite so early. I heartily recommend waiting to see it until you've read all that comes before it. Of course, the people I was addressing with that last sentence probably started scanning down after reading “quite so early”. I will get to it, but allow me a little set up.
+
+</div>
 
 ### A Conspiracy, I Swear
 

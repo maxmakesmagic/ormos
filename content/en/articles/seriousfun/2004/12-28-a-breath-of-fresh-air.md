@@ -184,7 +184,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 In addition to strategy, card preview, and play format articles, I do provide the occasional public service to my readers. This is one of those times.
+
+</div>
 
 Last week was summer solstice. July 4th weekend is coming up, a milestone holiday for Americans. Those of you in high school or college are well into summer break. Birds are singing, flowers are in full bloom, days are sunny and bright.
 

@@ -89,7 +89,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Matt Cavotta's **[Blood Knight](https://web.archive.org/web/20070302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Knight)** from the *Planar Chaos* set. Enjoy.
+
+</div>
 
   
 

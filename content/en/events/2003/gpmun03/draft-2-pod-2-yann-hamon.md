@@ -82,7 +82,11 @@ render_recovery:
   - Altar of Shadows
   occurrences: 27
 ---
+<div class="drop-cap">
+
 Second, First, Fourth. Those were the results, respectively, of Yann Hamon in Grand Prix London, Grand Prix Lyon (using the same format as today) and Pro Tour New Orleans. Those great finishes surely boosted Yann's confidence and now lots of players are wondering if Yann Hamon is capable of adding another great finish to his resume. But before Yann starts celebrating he'll have to get through his last draft and he doesn't have room for mistakes.
+
+</div>
 
 ### First Booster
 

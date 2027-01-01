@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 There's another Deck Pack for [**Duels of the Planeswalkers** 2013](https://web.archive.org/web/20140508181032/http://www.wizards.com/magic/digital/duelsoftheplaneswalkers.aspx)! The first pack (which was released [last month](/en/articles/arcana/2012/11-07-duels-2013s-deck-pack-2)) had a red-white deck and a green-blue deck. Or "Boros" and "Simic" if you prefer. And this month, we've got white-black (Orzhov) and red-green (Gruul). And both decks are usable in both the campaign and in multiplayer. Enjoy!
+
+</div>
 
 ![](https://i.ormos.uk/68/28/6828a197c7a0b8faffc6fd4f3e29801b45d6da9a52e9bcca289a1bcae7a58938.jpg)  
 

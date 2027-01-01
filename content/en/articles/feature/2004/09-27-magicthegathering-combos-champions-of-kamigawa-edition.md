@@ -941,7 +941,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to the next installment of [magicthegathering.combos](https://web.archive.org/web/20050131191914/http://www.wizards.com/default.asp?x=mtgcom/fullarchive,,en&amp)! This time I'll be focusing on **Champions of Kamigawa**, which has turned out to be chock full of synergies for the combo lovers out there. What a great coincidence that this is Combo Week, right? (Okay, maybe it’s not a coincidence…) These are ideas that tickle my fancy, and will come from things I've seen, read or cooked up on my own. Hopefully you'll find them fun too and maybe inspire some cool deck ideas.
+
+</div>
 
 ![magicthegathering.combos](https://i.ormos.uk/c2/ea/c2ea6d646657dda212cf881ad4bc801e0e3e6a3ce6f9dd3ce0b178d6ed44364a.jpg)
 

@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/7c/9b/7c9b5e0453d641d432428a478d248c9accf97c042466528a65113bca8558c209.jpg)*Gabriel Nassif laughs as he attempts to levitate his cards.*
 
+<div class="drop-cap">
+
 Gabriel Nassif was struggling for his first Sunday appearance in years, while Jonathan Rispal was struggling to pilot his combo deck to a high finish to do the deck justice. Jonathan has the French "Omelette aux [Lotus](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus)" creation that abuses the *Odyssey* Eggs, while Nassif is playing a control deck sporting the powerful combination of [Counterbalance](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance) and [Sensei's Divining Top](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top).
+
+</div>
 
 ### Game 1
 

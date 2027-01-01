@@ -43,7 +43,11 @@ archive_source:
   sha256: 68a3aac9ee4c8ed004db15cde3a37ca68daaa86bd3e992c969f85b30fc720625
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Everything had fallen into place for Geoffrey Siron in the Top 8 of this Pro Tour. A unique assortment of packs allowed Siron to monopolize almost all of the red at the entire table; in fact, his opponent Oiso is the only other player using any red cards at all, and it's only a slight splash. As an example of the ridiculousness, he managed to score [Ghost-Lit Raider](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost-Lit+Raider) and [Undying Flames](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undying+Flames)*out of the same pack*.
+
+</div>
 
 ![Undying Flames](https://i.ormos.uk/74/81/7481bd85849012f9c7cba471dd1ecd79e7f2ca5c90c929eb302b6cf86b071867.jpg)
 

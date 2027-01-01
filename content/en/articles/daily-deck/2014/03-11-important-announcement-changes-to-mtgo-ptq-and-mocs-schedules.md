@@ -98,7 +98,11 @@ render_recovery:
   - magiconlinefeedback@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hello everyone,
+
+</div>
 
 In February we announced an aggressive plan to restart PTQ's on **Magic Online**. While we have made forward progress, our high standard of fidelity needed to run them has not yet been reached. Therefore, we are canceling the **Magic Online** M15 PTQ season, as well as making an adjustment to the **Magic Online** Championship Series (MOCS) program that will push all season prelims and finals events to a later date (prizes and such for those events will remain the same, and QPs will continue to be awarded as normal). 
 

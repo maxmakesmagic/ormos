@@ -105,7 +105,11 @@ render_recovery:
   - Hallowed Fountain
   occurrences: 189
 ---
+<div class="drop-cap">
+
 Last week I [introduced](/en/articles/buildingonabudget/2009/09-16-little-things-matter) some new uncommon lands that will surely make their way into a lot of my future decks. This week I'd like to talk about an exciting new deck for extended. Dream Salvage is a card I've wanted to play with for a long time. Unfortunately, I never really had a chance to build a deck with it because of format constraints. Luckily for me, I've just had a "Eureka!" moment, and I now have a reason to be excited about my favorite card that has never seen any competitive play.
+
+</div>
 
 ![](https://i.ormos.uk/2e/7e/2e7ec24a04fbfd790cd6713a1da89149cd82cf0903f2fe014ef51855761575ed.jpg) 
 

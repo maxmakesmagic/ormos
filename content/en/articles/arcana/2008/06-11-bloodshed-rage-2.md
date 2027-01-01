@@ -84,7 +84,11 @@ render_recovery:
   - Bloodshed Fever
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Sometimes art descriptions are subtle. They direct the artist to put certain figures in the background and to achieve a particular ephemeral mood.
+
+</div>
 
 Other times, it's a little more direct: 
 

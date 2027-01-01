@@ -71,7 +71,11 @@ archive_source:
   sha256: e36baf7796678f6036ba0a643c2067e9f663727850c42a92993ee684d4222408
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Since 2006, Wizards of the Coast has made special holiday-themed cards. The first four (Fruitcake Elemental, Gifts Given, Evil Presents, and Season's Beatings) are [here](/en/articles/arcana/2009/12-11-wallpapers-of-the-week-holiday-cards), and last year's card (Snow Mercy) is [here](/en/articles/arcana/2010/12-17-wallpaper-of-the-week-snow-mercy). And this year's is, well, *here*.
+
+</div>
 
 ![](https://i.ormos.uk/19/f0/19f0202307d8d2c2e444fd4a3bbc5e21a2751fca007168c0560664b7fdc5dacc.jpg)
 

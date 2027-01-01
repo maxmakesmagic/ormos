@@ -84,7 +84,11 @@ archive_source:
   sha256: fbb95ba24182a8986d465b8e5619c173ab50628d1cf073903c9989ac8645ef25
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to the first week of *Gatecrash* previews. I have a design team and a new mechanic to introduce so let's skip the chatter and cut to the good stuff.
+
+</div>
 
   
 

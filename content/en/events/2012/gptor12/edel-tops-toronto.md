@@ -288,7 +288,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Congratulations to Grand Prix Toronto Champion Willy Edel!
+
+</div>
 
 Yes, Edel played Jund, making it the third Modern Grand Prix in a row won by Tarmogoyf and friends, but not looking deeper than that would be a mistake. Not only was Edel's take on Jund truly innovative—Lotus Cobra and Thundermaw Hellkite!—but the tournament was littered with a variety of archetypes. 
 

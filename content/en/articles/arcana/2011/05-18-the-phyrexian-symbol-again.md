@@ -86,7 +86,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 4
 ---
+<div class="drop-cap">
+
 The Phyrexian symbol has been around for a long time, as established in Arcanas in [2004](/en/articles/arcana/2004/02-16-the-symbol-of-phyrexia), [2005](/en/articles/arcana/2005/07-26-yawgmoths-demon-2), and [2009](/en/articles/arcana/2009/10-27-symbol-of-phyrexia). In the distant past, it tended to show up as a background element in card art, like the *Seventh Edition* version of Yawgmoth's Edict:
+
+</div>
 
 ![](https://i.ormos.uk/0a/cd/0acdfeb0ba0d585663881b4a163ff63c9b9cb7ae29287d123ca93275746dbc1b.jpg) 
 

@@ -84,7 +84,11 @@ archive_source:
   sha256: da4c65a5db9f3e8809d7b0b000808a936da9702b6c2795e47fe4fff8463ddaa9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 My dearest Klytessa—
+
+</div>
 
  
 

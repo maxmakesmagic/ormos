@@ -922,7 +922,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Mortipede" src="https://i.ormos.uk/80/e9/80e9485b0a8f76c4135c2332862982a3169c58a029a38f49c0b04e8ae0af6e2a.jpg"></a></figure>
 
+<div class="drop-cap">
+
 First of all, thanks to everyone who felt I was in need of a pep talk after last week's article. I truly wasn't feeling as defensive as I must have come across, nor was I fishing for compliments. Still, people flooded my e-mail inbox and the Message Boards with support for this article's format and my three-week evolutions. It's good to know you're all out there, and it's good to know you're enjoying the column.
+
+</div>
 
 Speaking of deckbuilding evolutions, [last week](/en/articles/buildingonabudget/2006/01-23-drafting-golgari-staring-at-insects) I decided to draft myself a Golgari deck as a starting point for a Standard deck. I ended up liking the Mortipede-Gaze of the Gorgon interaction so much that I used it as the major theme for my ensuing deck. After five games and a few card changes, here is where I left off:
 

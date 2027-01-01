@@ -85,7 +85,11 @@ render_recovery:
 ---
 ***For all the details on the upcoming* Mirrodin *Prerelease events, click [here](https://web.archive.org/web/20030913000000/http://archive.wizards.com/default.asp?x=events/magic/prereleases).*** 
 
+<div class="drop-cap">
+
 I've mentioned in [Serious Fun](/en/articles/seriousfun) before how much I like team sealed format. It's as close as tournaments get to casual play – and it gets pretty close, indeed. Entering an event as a team automatically means you have comrades on your side, and that your individual goals are not as important as the team's success. It's a completely different dynamic from duels, and it warms my heart to see so many pro players call it "the best format in **Magic**."
+
+</div>
 
 As I did for years, before I began writing for this site, I'm encouraging my fellow casual players to go to the next prerelease. But this time, there's a completely new reason: in addition to the normal sealed event and all those drafts going on the side, *team sealed* will be there.[\*](#footnote)
 

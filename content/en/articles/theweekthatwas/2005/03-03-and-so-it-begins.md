@@ -85,7 +85,11 @@ render_recovery:
   - http://www.graymatterconventions.com
   occurrences: 3
 ---
+<div class="drop-cap">
+
 It seems like it has been forever since the release of the second set in the Kamigawa block entered the Magic scene, but the reality is that this past weekend was the first time it has seen actual play in a premier event. [Grand Prix–Eindhoven](/en/events/2005/gpeind05/roux-rules-over-eindhoven) marked the debut of *Betrayers of Kamigawa* on the professional **Magic** scene and it did manage to make its presence known.
+
+</div>
 
 During the Swiss, there were various Genju of the Spires sightings as well as the Tendo Ice Bridge, but the biggest impression made by any one *Betrayers* card was the humble Shuko. This modest piece of equipment appeared in the Top 8 of the event in Kamiel Cornelissen’s take on Lucas Glavin’s GP-Boston Cephalid Breakfast/Life hybrid. 
 

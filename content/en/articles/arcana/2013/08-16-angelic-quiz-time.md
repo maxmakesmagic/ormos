@@ -82,7 +82,11 @@ render_recovery:
   - Serra Angel
   occurrences: 8
 ---
+<div class="drop-cap">
+
 Angels have been part of the **Magic** Multiverse since the earliest of days with the well-known Serra Angel. While she might be the most famous Angel in **Magic**, she’s far from the only one. Today’s quiz is all about Angels.
+
+</div>
 
   
 
@@ -101,7 +105,11 @@ This is my official disclaimer and recognition that I am purposefully ignoring t
 
   
 
+<div class="drop-cap">
+
 Q**1.** What Angel is the mythic rare Angel in ***Magic** 2014* Core Set?
+
+</div>
 
 *(Difficulty: Easy)* 
 
@@ -120,7 +128,11 @@ Q**1.** What Angel is the mythic rare Angel in ***Magic** 2014* Core Set?
 
   
 
+<div class="drop-cap">
+
 Q**2.** Which color is the only color NOT to have a monocolored Angel?
+
+</div>
 
 *(Difficulty: Easy)* 
 
@@ -137,7 +149,11 @@ Q**2.** Which color is the only color NOT to have a monocolored Angel?
 
   
 
+<div class="drop-cap">
+
 Q**3.** The term ‘seraph’ refers to a specific type of angel and it appears on seven cards in **Magic**. Six of these cards are Angel creatures, so what noncreature is the seventh "seraph" card?
+
+</div>
 
 *(Difficulty: Moderate)* 
 
@@ -153,7 +169,11 @@ Q**3.** The term ‘seraph’ refers to a specific type of angel and it appears 
 
   
 
+<div class="drop-cap">
+
 Q**4.** How many artists have illustrated Serra Angel on tournament-playable Serra Angel cards?
+
+</div>
 
 *(Difficulty: Vorthos)* 
 
@@ -183,7 +203,11 @@ Rebecca Guay illustrated a comic book about Serra Angel which included an *overs
 
   
 
+<div class="drop-cap">
+
 Q**5.** Our final question comes courtesy of my boss Mark Purvis's office. He has the following piece of art hanging on his wall and challenged me to identify it from its art. I wasn't able to do it, how about you?
+
+</div>
 
 *(Difficulty: Vorthos++)* 
 

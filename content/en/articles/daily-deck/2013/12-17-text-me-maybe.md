@@ -58,7 +58,11 @@ archive_source:
   template: drupal
   sha256: 9dc25840f906e6dcea59bb09ffe0d873a0cc4e5125daeb85db4be0e0ea79821a
 ---
+<div class="drop-cap">
+
 Welcome to **Magic Online** Week! I'm going to use this chance to talk about one of our most powerful design tools in the duel scene: blue text. I've touched on it in articles in the past, but today we're going to dive in head first. 
+
+</div>
 
 Style Matters
 

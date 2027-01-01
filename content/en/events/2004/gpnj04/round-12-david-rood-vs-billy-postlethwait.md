@@ -70,7 +70,13 @@ render_recovery:
   - Glimmervoid
   occurrences: 20
 ---
-![Billy Postlethwait](https://i.ormos.uk/67/26/67269bb7b144ec388a176dda23e61eb5060a326e7edc7ac6526af05eee1d92d5.jpg "Billy Postlethwait") This matchup of National Team alternates (David Rood is Canadian, while Postlethwait is American) featured two of the bigger deck stories this weekend. Postlethwait was playing Vial Affinity, the most popular deck in the environment and one that still manages to post strong finishes in spite of all the hate directed at it by other decks. Rood was playing a Gabriel Nassif-designed Tooth and Nail deck that splashes red only for Electrostatic Bolts. Thus far, it has served the Frenchies running it very well.
+![Billy Postlethwait](https://i.ormos.uk/67/26/67269bb7b144ec388a176dda23e61eb5060a326e7edc7ac6526af05eee1d92d5.jpg "Billy Postlethwait")
+
+<div class="drop-cap">
+
+This matchup of National Team alternates (David Rood is Canadian, while Postlethwait is American) featured two of the bigger deck stories this weekend. Postlethwait was playing Vial Affinity, the most popular deck in the environment and one that still manages to post strong finishes in spite of all the hate directed at it by other decks. Rood was playing a Gabriel Nassif-designed Tooth and Nail deck that splashes red only for Electrostatic Bolts. Thus far, it has served the Frenchies running it very well.
+
+</div>
 
 "I'm 100% Frenchie this weekend," explained Rood, a French Canadian. "I wouldn't be here if it weren't for Gabriel Nassif. He convinced me to come and gave me a decklist. I'm awful and yet I'm still 9-2, so something must be going right."
 

@@ -75,7 +75,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Ever wonder how Steve Argyle creates his cards? Us too! So it's lucky for all of us that Steve has recorded the process for a couple of cards and put them on YouTube. Let's watch together, shall we?
+
+</div>
 
 ### Yoked Plowbeast
 

@@ -51,7 +51,11 @@ archive_source:
   sha256: 38bd099d873a082c16d2b062194058395976d3c7f0965f274c71b1a155800e27
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As this article goes live it will be just a few hours before the undoubtedly massive Grand Prix Paris begins and just one week away from cracking that first pack of *Born of the Gods* for the opening draft of the eponymous Pro Tour in Valencia, Spain. Most of the teams—many of which we looked in on [last week](https://web.archive.org/web/20140214000000/https://magic.wizards.com/en/articles/archive/week-was/marvelous-team-ups-2014-02-07-0)—will already be in Spain, trying to understand the new draft format and break the radically changed Modern metagame.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/2014/twtw_wk06_286_ptbng.jpg)
 

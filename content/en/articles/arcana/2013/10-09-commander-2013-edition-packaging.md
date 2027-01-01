@@ -60,7 +60,11 @@ archive_source:
   sha256: 5d35a1cd27bda6d637db19f261a28b94ec6f58ad9bf6897ac24fbcf5c8d8da21
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Yesterday, I showed you the fifth marquee commander, Marath. Now it's time to show you all five of the boxes. We redid the packaging completely since the original *Commander* set was released and it looks awesome.
+
+</div>
 
 ![](https://i.ormos.uk/8c/ee/8ceede58f573af196e2be3c49f367c4c1d244dc3982545d2b10aa55f3c517ecb.jpg)  
 ![](https://i.ormos.uk/bf/7d/bf7d5d4fda06a6ade48d2f8142ee51453a32d116516cd6d59546a1c93c3527eb.jpg)  

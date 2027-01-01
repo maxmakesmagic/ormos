@@ -51,7 +51,11 @@ archive_source:
   sha256: 83058e61b1ca4020dde2443a81cf532dbea2ce2bce47ea914f2fb25becb96fee
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Are you going to the San Diego Comic Con this weekend and have an itch to play some **Magic**? Consider these fabulous events starting Thursday!
+
+</div>
 
   
 

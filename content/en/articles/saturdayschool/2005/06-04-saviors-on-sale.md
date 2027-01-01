@@ -79,7 +79,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to **Magic** Rules Manager John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20050604000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20050604000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 *Saviors of Kamigawa* went on sale in stores on Friday, June 3rd. And being the first weekend of release, many local stores are having [Release Events](https://web.archive.org/web/20050604000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/release). If you didn't make it to the prerelease, here's your chance to get in on some of the fun. Even if you got a chance to snag a free poster at the *Saviors* prerelease, now you can start building decks with all those cards you've been squinting over on the poster. For us, it's on to the questions!
 

@@ -60,7 +60,11 @@ archive_source:
   sha256: 759e8266b17a8861110318cc98d731d8cf91af015e46aaa0f61ae84dbc543db0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let Richard Hagon be your guide through [Pro Tour–Kyoto](https://web.archive.org/web/20160401123900/http://magic.wizards.com/en/events/coverage/nassif-greater-power), the first Pro Tour of the 2009 season. If you're not a regular reader of event coverage, this is a great starting place to learn the top players and storylines that have shaped this season. With exclusive player interviews, analysis of deckbuilding strategies, explanations of formats and the PT season, and much more, it's a cornucopia of information. 
+
+</div>
 
 **PRO TOUR–KYOTO** 
 

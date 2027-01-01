@@ -72,7 +72,11 @@ render_recovery:
   - Click here to see the playtest version
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Before **Magic** went on sale, it was playtested with cards made with clip art. We've shown them several times:
+
+</div>
 
 *   **[Alpha Playtest Cards](/en/articles/arcana/2003/05-22-alpha-playtest-cards)** (May 22, 2003)
 *   **[More Alpha Playtest Cards](/en/articles/arcana/2008/06-09-more-alpha-playtest-cards)** (June 9, 2008)

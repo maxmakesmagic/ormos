@@ -84,7 +84,11 @@ archive_source:
   sha256: 229a86db3fa4fe2b80533cd0ca6d1205bdde716069645fb3677d003940c83b91
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The interesting thing about Chaos Multiplayer is that there are plays that you can *only* get away with in Chaos Multiplayer. Let me give you a real-life example: 
+
+</div>
 
  
 

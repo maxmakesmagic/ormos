@@ -76,7 +76,11 @@ archive_source:
   sha256: f0529e7709d23d4796768a20f288f9288a359cc15ab56cddda0acc94f538ca40
 render_recovery: []
 ---
+<div class="drop-cap">
+
 While I was interviewing Brian Kibler at [Grand Prix Chicago](/en/articles/event-coverage/undated/jacob-wilson-is-first-in-the-second-city), he explained that in Modern (and in most Constructed formats, for that matter) you want to do things that are slightly slower or a lot faster than what your opponents are doing.
+
+</div>
 
 Similar principles apply in Limited.
 

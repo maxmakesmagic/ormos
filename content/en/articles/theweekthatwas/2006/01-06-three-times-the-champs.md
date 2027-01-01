@@ -82,7 +82,11 @@ deck_sources:
   captured_at: '2021-05-03 17:41:20+00'
   sha256: 51fb7e5b768c542f28de643eef4cf7f57e738ed9263596049522cde157b8b58a
 ---
+<div class="drop-cap">
+
 Happy New Year everyone! I hope you are doing a better job of sticking to your resolutions than I am. Not only is the laundry-festooned exercise bike staring at me accusingly, but after making initial plans to attend a PTQ in either Maine or Toronto I am going to be staying close to home this weekend to watch the Giants/Panthers playoff game. I will have more on the PTQ scene in a few hundred words, but first there is some exciting news to kick off the New Year.
+
+</div>
 
 ![](https://i.ormos.uk/c3/0a/c30a22f69949d166a96cce84a73dab6a2b8c90abb3bf6a19ba852f7bc7090bf9.jpg)
 

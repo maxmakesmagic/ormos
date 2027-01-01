@@ -79,7 +79,11 @@ archive_source:
   sha256: 960387120f36c19c8b2c1a9e81269c7fbb8dbe48f1d02b120a0e898a3bc4524a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's time again to eliminate a candidate. After today, there will only be five designers remaining. I will list each designer's name. If you click on it you will see whether they are in or out. Candidates that are in will have a green **CONTINUE PLAYING**. The candidate that is eliminated will have a red **GAME OVER**. I will then give a short summary of where I feel they stand or why they were eliminated.
+
+</div>
 
 ### Ethan Fleischer
 

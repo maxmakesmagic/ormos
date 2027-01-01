@@ -471,7 +471,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 **Hola y bienvenido a la Academia Magic!** Esta semana, continuaremos mirando un aspecto de la construcción de mazos conocido como la base de maná, pero esta vez enfocándolo en tierras no básicas, aceleradores y arregladores. Echa un vistazo a la [parte I](/en/articles/academy/2007/02-17-introduction-to-mana-base) si te la perdiste. 
+
+</div>
 
 ### Tierras no básicas
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: 1c0e42661ef67c3bad1931dfbbf52873ebe0a6660e96b6f0dd59239a1fa3522c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 With just one week left until we start previews for *Magic 2015* , it seemed like a good time to take one last nostalgic look back at *Magic 2014* before it's replaced by the equally, if not more, awesome newest iteration of the core set.
+
+</div>
 
 And what better way to do that than to take a look at the Ten Coolest *Magic 2014* cards, as decided by R&D long, long ago?
 

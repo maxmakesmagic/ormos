@@ -595,7 +595,11 @@ render_recovery:
   - brian@fightlikeapes.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Damn you Aaron Forsythe!
+
+</div>
 
  ![Panoptic Mirror](https://i.ormos.uk/30/5b/305be86d5736d62f371c6376e393abd11c45729c6611e48ae89fd829413ef198.jpg) 
 

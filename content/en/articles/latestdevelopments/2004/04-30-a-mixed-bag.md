@@ -1304,7 +1304,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This article is going to cover a lot of bases. Think of it as me clearing off my desk in preparation for *Fifth Dawn* previews (which start on Monday!).
+
+</div>
 
 Today's topics will be:
 

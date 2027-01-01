@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
+<div class="drop-cap">
+
 Hello and welcome to Infect Week here on **magicthegathering.com**. Last week I presented some [fun ideas for Game Day](/en/articles/buildingonabudget/2010/10-27-building-on-an-affiliation). A lot of you put together one of the decks from last week's column and played them to impressive finishes.
+
+</div>
 
 ![](https://i.ormos.uk/96/ef/96ef2cd7879e9f04b7099a653643398cd895b835414ec214be742559865fa91f.jpg)
 

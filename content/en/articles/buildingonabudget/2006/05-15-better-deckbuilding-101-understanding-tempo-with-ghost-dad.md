@@ -1880,7 +1880,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hello and welcome to tempo week here at **magicthegathering.com**! During this week, many of our writers will be discussing the concept of tempo as it pertains to **Magic**. There will be a deck built on a budget later on in this column, but a lot of what I deal with today will be the fundamentals of deckbuilding – whether budgeted or not. I might not be doing zany things with Sky Swallower and Bronze Bombshell this week, but I think that you'll find this column as rewarding as my others.
+
+</div>
 
 What is tempo? As defined by dictionary.com, [tempo](https://web.archive.org/web/20060515000000/http://wizards.com/leaving.asp?url=http://dictionary.reference.com/search?q=tempo&origin=mtgcom_daily_bb59) is “a characteristic rate or rhythm of activity; a pace.” In **Magic**, the exact definition of tempo has been murky at best. I'm going to throw my two cents into the ring and discuss my take on tempo.
 

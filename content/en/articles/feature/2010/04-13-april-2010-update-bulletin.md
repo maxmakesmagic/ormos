@@ -102,7 +102,11 @@ render_recovery:
   - Worship
   occurrences: 41
 ---
+<div class="drop-cap">
+
 Welcome, one and all, to the Mark Gottlieb Cavalcade of Minutiae and Pedanticness! Step right in to the Ruleseteria, put on your thinking cap and your straightjacket (mine is bedazzled), and fasten your safety harness by following the 39-step (and 17-substep!) Safety Harness Fastening Manual. You must be this Melviny to enter and, as always, no Vorthoses allowed. (Psst! Vorthos! I saw a minotaur eating a cheeseburger three articles over. Go check that wrongness out!)
+
+</div>
 
 It's that time of spring: The marigolds, daffodils, and Eldrazi are rising, so with a Prerelease right around the corner (I'll be at Seattle's this weekend), let's update Oracle and the Comprehensive Rulebook! The biggest functional card change this time out involves the Planar Collapse cycle from *Urza's Legacy*. (Since *Urza's Legacy* and *Urza's Destiny* are coming down the **Magic** Online pike over the next few months or so, they got the most attention this month.) In a reversion to their printed wordings, you no longer need to sacrifice them to get their effects, which probably opens up some sort of degenerate Second Chance combo with recurring bounce effects. Hooray?
 

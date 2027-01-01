@@ -312,7 +312,11 @@ render_recovery:
 
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/a0/c9/a0c9ecf231988d1b2e6d983eee83c960964beaa5c80c3c1f138f32097d763578.jpg"><br><i><a href="https://web.archive.org/web/20040728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spinal+Parasite">Spinal Parasite</a> by Cyril Van Der Haegen, <a href="https://web.archive.org/web/20040728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bringer+of+the+Green+Dawn">Bringer of the Green Dawn</a> by Jim Murray, and <a href="https://web.archive.org/web/20040728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Neurok+Stealthsuit">Neurok Stealthsuit</a> by Francis Tsai </i></td>&#10;</tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Every time a new set releases, another **Magic** artist gets his or her first artist credit. Today on Magic Arcana we take a moment to salute these arists that have begun their **Magic** art careers during the *Mirrodin* block. 
+
+</div>
 
 Got any favorites among the new recruits? [Go post](https://web.archive.org/web/20040728000000/http://boards1.wizards.com/showthread.php?s=&threadid=268155)! Think you have what it takes to be a **Magic** artist? Check out our [art submission guidelines](https://web.archive.org/web/20060726154350/http://wizards.com/default.asp?x=contactinfo/artsubmission). 
 

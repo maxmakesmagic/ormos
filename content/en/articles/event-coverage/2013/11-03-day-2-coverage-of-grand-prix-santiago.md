@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/gpsnt13/opening.jpg)
 
+<div class="drop-cap">
+
 Day 2 of Grand Prix Santiago is underway as 94 players return to fight their way through a field of Gods, Monsters, and even the occasional Hero in search of a Top 8, a trophy, and a bit of national pride.
+
+</div>
 
 Leading the field before the sun rises was Miguel Angel Romero Caro, the lone player to finish the first day 9-0. Four players were nipping at Caro's heels with records of 8-0-1—Michael Parraga, Cristian Valdivia, Gustavo Iannizzotto and Luis Gutierrez—but with six rounds still to go, it's anyone's game. That includes No. 7 ranked Willy Edel and Hall of Famer Paulo Vitor Damo da Rosa at 7-2, as well as Chilean National Champion Felipe Tapia Becerra at 8-1.
 

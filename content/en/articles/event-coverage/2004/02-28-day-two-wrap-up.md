@@ -43,7 +43,11 @@ archive_source:
   sha256: 50454826a0cd2098516f4cd15489474066e0003b5c0f5b8d12117c4c848dfa59
 render_recovery: []
 ---
+<div class="drop-cap">
+
 After sixteen rounds of *Mirrodin* Block constructed, the Top 8 is set for tomorrow. Italy will be all over the lights and cameras, as they put an amazing three players into Sunday. Luigi Sbrozzi, Raffaele Lo Moro and Stefano Fiori all played Big Red to advance to advance to the top 8, marking a milestone for the country in competitive Magic. France placed two players, Gabriel Nassif and Alexandre Peset. Anyone who follows competitive Magic knows what a great year Nassif has been having. He made the Top 8 of Pro Tour New Orleans, and today's finish gives him a second Top 8 in a Constructed Pro Tour this season. He's emerged as one of Magic's biggest stars, and could further solidify that reputation tomorrow.
+
+</div>
 
 By contrast, this Top 8 means something completely different for Peset. A French Magic website has a page that keeps track of how many PTQs people lose in a row without qualifying, and Peset had set the record at *59*. In that time, he had made the Top 8 25 times, but couldn't win. He played in day two at three different GPs and couldn't qualify that way, and played in French Nationals but lost in the Quarterfinals. Finally, he qualified for this weekend's event. It's been a long, hard road for Peset to make it to his first Pro Tour, but all the effort has been worth it. This weekend, he also played the Big Red deck, while Nassif played the much talked about TwelvePost deck that uses mana acceleration and [Tooth and Nail](https://web.archive.org/web/20040228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail) to put monsters like [Darksteel Colossus](https://web.archive.org/web/20040228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Colossus) and [Platinum Angel](https://web.archive.org/web/20040228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Angel) into play. The other European rounding out at the Top 8 is Jelger Weigersama, who is playing in front of the cameras for the second time in his career.
 

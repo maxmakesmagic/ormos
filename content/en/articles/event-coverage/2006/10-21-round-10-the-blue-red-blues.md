@@ -43,7 +43,11 @@ archive_source:
   sha256: 30d32fbe6bf2554bc399ab04183821ce9a733aeae117fe6aaf5a189a85428bb7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 At this point in the event it was still early enough that nobody was running away with it, and in fact every player at the table with these guys also had a 7-2 record coming into this draft. With a logjam like that it's important to get your wins in to make a run at the Top 8, something both of these players were surely thinking about coming into this tough match. 
+
+</div>
 
 For this one Nick had his favored blue-red again (which you can read about in a [draft piece Noah and I did](/en/articles/event-coverage/2006/10-21-draft-four-table-two-signals-in-action)).
 

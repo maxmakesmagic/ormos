@@ -101,7 +101,11 @@ render_recovery:
   - Fencing Ace
   occurrences: 29
 ---
+<div class="drop-cap">
+
 It's Gruul Week, and where would we be if that didn't mean talking about one of the most basic interactions in **Magic**: attacking and blocking. I briefly considered writing a long string of incoherent words and drawing crude diagrams, but the guild letter hit that note hard, and like all good writers, I fear retribution from my up-to-now benevolent editors for attempting to shirk my duties. So, instead, I'll be discussing some of the intricacies of the attack step, with a special eye on how it impacted the development of Gruul. 
+
+</div>
 
 ![](https://i.ormos.uk/93/c6/93c64b99747e3cb38fa2373655d3e0e6878e030ded087c52a0b54fa11b1d0be3.jpg) 
 

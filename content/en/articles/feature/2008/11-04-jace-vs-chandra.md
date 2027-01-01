@@ -85,7 +85,11 @@ render_recovery:
 ---
 [![](https://i.ormos.uk/84/ee/84eefbb0b3644c2cadde0468f833d4cd8c1c024f09c60bc0eee5a19d1aa71ca6.jpg)](https://web.archive.org/web/20081103000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/jacevschandra/productinfo)
 
+<div class="drop-cap">
+
 Two humans stand opposed. Two eyes squint and glow. The other's eyes are covered.
+
+</div>
 
 The air vibrates bluish around one. The other's hair flares and ignites. Suddenly, energies collide and catastrophes scar the landscape.
 

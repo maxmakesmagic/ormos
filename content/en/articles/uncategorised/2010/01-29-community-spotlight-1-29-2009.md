@@ -60,7 +60,11 @@ render_recovery:
 ---
 ### Magic Humor
 
+<div class="drop-cap">
+
 Back in the day," as they say, there was MiseTings.com, a purveyor of **Magic**-related humor. Not many people know this, but the *Unhinged* card Mise was nearly previewed on that site, which would have caused great confusion.
+
+</div>
 
 MiseTings has sadly fallen into disrepair, but there are two active "Fake **Magic** News" sites providing the community with big laffs. They are:
 

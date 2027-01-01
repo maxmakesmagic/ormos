@@ -365,7 +365,11 @@ render_recovery:
   - seriousfun@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Mono-black decks destroying Skullclamps.
+
+</div>
 
 Red-blue decks eliminating Oath of Druids.
 

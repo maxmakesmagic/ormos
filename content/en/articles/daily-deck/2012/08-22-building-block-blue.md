@@ -97,7 +97,11 @@ render_recovery:
   - Sword of Feast and Famine
   occurrences: 33
 ---
+<div class="drop-cap">
+
 I know only a few of you came here for strategy tips, but I am going to go ahead and give everyone a bit of a pro tip anyway: Delver of Secrets is good. Now, I understand this information might have blindsided you, but it is a true—and very secret—fact, none the less. All right, you caught me, Delver being good is nothing new. What is new, though, is finding a deck that plays Delver but differs from the normal mold we have come to expect. Of course, Delver inherently requires a similar set of cards to make it function at the highest level, so it is easy to think that all Delver is the same. There are a few structural differences you might be able to draw up, though…
+
+</div>
 
 Segue (quite poorly) to Grand Architect. This has been one of my favorite cards ever since it saw print and it has also been one of the cooler cards to build around during that time. You can play Grand Architect like more of a traditional lord, which is what Magic Online user ziguyan did for today's Daily Deck. Or, you could choose to focus more on the artifact side of the Architect, which opens up entirely new doors. From there, there are a lot of knobs to turn to end up with every blend of the two strategies you can think of.
 

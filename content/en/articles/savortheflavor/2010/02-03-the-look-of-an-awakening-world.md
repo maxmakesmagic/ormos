@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 2cb4d9ca3d8bb3f9bea863cac125b03d13d4173ffc771ca1c34161f2dcb26b86
 ---
+<div class="drop-cap">
+
 Stand back. I'm in a mood today. *Grrrrrr*. 
+
+</div>
 
   
 ![](https://i.ormos.uk/d8/35/d8353a1ac9b8dd3581eb6756053b150d10bbc3efdc6710c2a2eb50915a195010.jpg)  

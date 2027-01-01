@@ -115,7 +115,11 @@ render_recovery: []
 
 * * *
 
+<div class="drop-cap">
+
 Pavios lay awake in his dark room. Heliod had long since ridden below the horizon. Despite an exhausting day walking what surely must have been every avenue and alley of the polis of Akros in tow behind his father—who insisted on introducing Pavios to an endless list of government officials and diplomats, bankers and business people—Pavios could not sleep. He thought only of Thanasis, who lay just on the other side of the wall behind his head. He wondered if Thanasis had read the note Pavios had left for him, and found the gift he had hidden earlier, behind their adjoining houses, beneath the pile of coal Thanasis's father used in his smithing.
+
+</div>
 
 ![](https://i.ormos.uk/6d/2f/6d2f6b291da17126c79e5d7945ab70ff64f210dd97d387e19b13effa9a3d46ab.jpg)
 

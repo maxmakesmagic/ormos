@@ -84,7 +84,11 @@ render_recovery:
   - Counterspell
   occurrences: 2
 ---
+<div class="drop-cap">
+
 M**agic** is as complex and intricate a game as virtually anything else out there. Classifying and understanding the unique pieces along is a staggering mental challenge (and and incredible mental feat for those who know *every* card). Of course, this is why most of us started small: small samples of cards, a small number of colors in our deck, and small pieces of game play. When we think about **Magic** we often overlook these smaller things. And perhaps most glaringly we overlook a crucial element to making **Magic** magical: the "gathering" stapled onto the end.
+
+</div>
 
 ![](https://i.ormos.uk/b5/4d/b54df0f4251e1b3e9218f718475b9c8dcd71cfac1515ded458e4bd95b6862b3a.jpg) 
 

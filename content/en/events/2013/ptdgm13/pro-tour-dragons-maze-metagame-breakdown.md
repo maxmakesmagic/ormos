@@ -59,7 +59,11 @@ archive_source:
   sha256: c4920a5733a51a0da26e6e8281e3e17ed78dae4ea2f5edf75da6448f0f166585
 render_recovery: []
 ---
+<div class="drop-cap">
+
 S[phinx's Revelation](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) fans can rejoice, because the powerful Azorius card-drawing instant is out in force at Pro Tour *Dragon's Maze*. 
+
+</div>
 
 Out of 388 players battling at Pro Tour *Dragon's Maze*, a whopping 105 have come armed with some variation of Esper (WUB) Control, complete with a lot of [Sphinx's Revelation](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation)s in tow. 
 

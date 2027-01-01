@@ -72,7 +72,11 @@ render_recovery: []
 
 <h3 id="deck1"><img src="https://i.ormos.uk/80/88/8088597cddbeef47a348b1779e7a1006f45e29f9f8553044824fd82cbd33f332.jpg" alt="">Elvish Rage</h3>
 
+<div class="drop-cap">
+
 No spells? No problem! Smash your opponent senseless with your overwhelming horde of Elves. Every card in the "Elvish Rage" deck is either a forest or an Elf, so you'll be putting Elves into play quickly and attacking relentlessly until your opponent is history.
+
+</div>
 
 The order in which you play your Elves is important for inflicting maximum carnage. You should play [Birchlore Rangers](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birchlore+Rangers), [Elvish Pioneer](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Pioneer), and [Wirewood Channeler](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Channeler) at the first opportunity - the extra mana will help you put your entire army out much faster. Your next priority should be your large attackers, such as [Stonewood Invoker](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stonewood+Invoker) and [Elvish Warrior](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Warrior), so you can start beating up your opponent. [Wirewood Hivemaster](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Hivemaster) is also an excellent early play, because it will add Insect tokens to your attacking force. [Taunting Elf](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Taunting+Elf) delivers a knockout blow by letting all your other creatures get by unblocked.
 
@@ -100,7 +104,11 @@ Be sure to attack aggressively the moment your creatures hit the table. After al
 
 <h3 id="deck2"><img src="https://i.ormos.uk/7f/c6/7fc63b17683f22f37e533e0012f5b3a144a0345fb445635f958651bd735b4ea5.jpg" alt="">Zombies Unleashed</h3>
 
+<div class="drop-cap">
+
 The "Zombies Unleashed" deck draws on the power of the grave to send your opponents to theirs. Every card in this deck is a Zombie, a card that helps Zombies, or a card that needs Zombies to function. Together they create a lethal synergy.
+
+</div>
 
 "Zombies Unleashed" has different yet equally effective strategies for the early and late stages of a game. Early on, cheap creatures like [Festering Goblin](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Festering+Goblin) and [Withered Wretch](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Withered+Wretch) will decrease your opponent's life total quickly and steadily. Later, once both players have built up defenses, Zombies like [Skinthinner](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skinthinner) and [Corpse Harvester](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corpse+Harvester) step into the spotlight. They allow you to get more cards and take out your opponent's creatures, clearing the way for your larger army. [Infernal Caretaker](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infernal+Caretaker) restocks your Zombies quickly, and [Gempalm Polluter](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gempalm+Polluter) can deliver a knockout blow even through an army of blockers. Both [Soulless One](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulless+One) and [Ghastly Remains](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghastly+Remains) can become huge attackers thanks to the massive number of Zombies in the deck. They can often take out your opponent in just a couple of attacks.
 
@@ -128,7 +136,11 @@ As you improve the deck, you'll improve the certainty of your victories. Soon th
 
 <h3 id="deck3"><img src="https://i.ormos.uk/5f/a5/5fa52ec3d8147649558e55f8b1b8a2e7af351b4295e927d61c21e895a1786fa7.jpg" alt="">Morph Mayhem</h3>
 
+<div class="drop-cap">
+
 If you enjoy turning your opponent's brain into a puddle of goo, give the "Morph Mayhem" deck a try. Many morph creatures equals many options-options that no one else will know about until it's too late.
+
+</div>
 
 Your goal is simple: keep your opponent guessing. Always play your creatures with morph face down and attack aggressively. Wait until all blocking decisions have been made, and then decide whether or not to flip anything face up. Your success with this deck depends greatly on your bluffing skills, so show no fear during your attacks. Make your opponent afraid to block, and if he or she does, you can flip your morph creatures face up to use their special abilities.
 
@@ -156,7 +168,11 @@ Some other interesting additions to this deck from the *Onslaught* set might inc
 
 <h3 id="deck4"><img src="https://i.ormos.uk/c9/b0/c9b0f7909d881186981d17e01f81831156606fac1c32bc971e1001f0a2b3726c.jpg" alt="">Sliver Shivers</h3>
 
+<div class="drop-cap">
+
 They're back! It's been a few years, but Slivers make their long-awaited return in the *Legions* set, complete with some cool new abilities. The "Sliver Shivers" deck isn't the fastest deck on the planet, but what it lacks in speed it makes up for in strategy and great mid-game strength. Almost all of this deck's creatures can splice their abilities onto all your other creatures in play, and in some cases, even onto cards in your hand!
+
+</div>
 
 The key to winning with this deck is patience. Stall your opponent in the early game using your [Plated Sliver](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plated+Sliver)s and [Pacifism](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism)s so you can survive to the mid-game, when you can drop a [Shifting Sliver](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shifting+Sliver) and outrace your foe to victory. Racing with either [Essence Sliver](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Sliver) or [Brood Sliver](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brood+Sliver) is especially attractive, because you'll gain life or extra Slivers each time you attack.
 

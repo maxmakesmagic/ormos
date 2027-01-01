@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Some of the necromantic practitioners on *Innistrad* would put me to shame. They don't waste things. Bits of tissues, bundles of bones, and a bevy of pieces and parts become things monstrous and terrifying.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/sf/sf169_skaab.jpg)
 

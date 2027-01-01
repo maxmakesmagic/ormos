@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 626c7e6c969bdb9effead4857cf162f1967086283261efc6b137c02a1cc892ad
 ---
+<div class="drop-cap">
+
 It's round thirteen of Grand Prix–Nashville. I'm currently 10-2 and playing to 3-0 my pod against Todd Anderson. This is a very important match for both of us. Three more wins and I'll be able to draw my way into the Top 8, three wins and a loss and I'll still Top 16 and get a much needed invitation to Pro Tour–Paris. 
+
+</div>
 
 I'm playing a green-red dinosaur deck full of mana Myr, [Molder Beast](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molder+Beast)s, and [Alpha Tyrranax](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alpha+Tyrranax)es (roooooooooooar!) and Todd is playing a mid range white-red deck. I took Game 1 on the back of my many dinosaurs, and I was a ways into Game 2 when I found myself in the following, seemingly simple game state.
 

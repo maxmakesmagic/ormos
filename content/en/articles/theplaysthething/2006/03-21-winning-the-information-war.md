@@ -76,7 +76,11 @@ archive_source:
   sha256: dc169d34ef4eee67432fda7cb170fcfe6612b2e2644cc53e741f1b585c67d5d4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There are situations where it will be tough to win and then there are situations where it is impossible to win. At some point in almost every game, there comes a time when one player has effectively won the game. An important strategic point is the difference between winning the game and killing your opponent. If you kill your opponent then you've won the game, but you can win the game without killing your opponent. In this context, I'm not talking about nonviolent paths to victory like decking or [Battle of Wits](https://web.archive.org/web/20060321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+of+Wits) – those would count as killing. What I'm referring to is the scenario where a player is still playing the game and might even have a lot of time left, but has no chance to win it.
+
+</div>
 
  
 

@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I'd like to begin with a big thank you to all the people who took the trouble to e-mail me about last week's column. Your comments are much appreciated, I'm only sorry that I don't have time to reply to everybody.
+
+</div>
 
 In today's column I'm going to cover the results from [last week's draft poll](/en/articles/limitedinformation/2004/02-09-viridian-longbow-on-the-rise). The booster in question was the first of a *Mirrodin-Mirrodin-Darksteel* booster draft and all you had to do was select the card you favoured from a booster that gave numerous options. Here for reference are the possible choices:
 

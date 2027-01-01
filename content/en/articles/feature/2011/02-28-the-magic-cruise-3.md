@@ -68,7 +68,11 @@ archive_source:
   sha256: ff330321597c025640477c35e7dee0f62676ed47c1a78e51f14d50abaaef9898
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Ahhhhhh....
+
+</div>
 
 I'm on a beach. Next to me is the girl I'm marrying in a few months, and next to her are two of my **Magic** friends who work at Wizards of the Coast: Dave Guskin and Zac Hill. In the background somewhere is yet another friend, Tanya, who joined us on the trip despite having no experience with **Magic** and is currently playing beach volleyball. Where are we? Cozumel, Mexico.
 

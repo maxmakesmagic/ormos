@@ -76,7 +76,11 @@ archive_source:
   sha256: bf14384efeaa3e9ed36e019b0b22352ed6c6a6c9a5d582f9ba42151560517368
 render_recovery: []
 ---
+<div class="drop-cap">
+
 ## More Guilds, More Gold.
+
+</div>
 
 The *Gatecrash* set is the second in the *Return to Ravnica* block, the long-awaited return to the city-plane of Ravnica and its ten ancient two-color guilds. Five of those guilds were featured in the *Return to Ravnica* set. *Gatecrash* brings the remaining five guilds to the forefront—Orzhov, Dimir, Gruul, Boros, and Simic. Though the guilds rule Ravnica, they aren’t the only ones who walk its streets. The guildless of Ravnica come from all walks of life—soldiers and street urchins, peddlers and Planeswalkers— all with only one thing in common: they want nothing to do with the guilds.
 
@@ -98,7 +102,11 @@ While you draft *Gatecrash*, don't miss your chance to also [watch live coverage
 
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/84/d0/84d0beb4ed16d82c18d6fb6be9c5a399fc7a97b94b8902bb12784c2ddfc3e12b.jpg"></td>&#10;		</tr></tbody></table>
 
+<div class="drop-cap">
+
 ## *Gatecrash* Prerelease Events
+
+</div>
 
 *Gatecrash* Prerelease events start at 10:00 AM on February 8 and end at 10:00 AM on February 11. Events will consist of two parts: the *Gatecrash* Prerelease Sealed Deck Queue and the *Gatecrash* Swiss Booster Draft Queue. Both events will be available for the duration of the *Gatecrash* Prerelease.
 
@@ -130,7 +138,11 @@ Please note, the Sealed Deck Queue will be a guild experience and requires playe
 
 *ADDITIONAL PRIZES:* There will not be any additional promo cards given out for draft queue participation.
 
+<div class="drop-cap">
+
 ## *Gatecrash* Release Events
+
+</div>
 
 *Gatecrash* will be available in the **Magic Online** Store on Monday, February 11, at 10:00 AM. *Gatecrash* Release Events consist of five parts:
 

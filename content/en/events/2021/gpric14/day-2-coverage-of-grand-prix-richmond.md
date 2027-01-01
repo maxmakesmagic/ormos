@@ -60,7 +60,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/e9/41/e941a0e9de7618d1e283e3c60553ad4fdb358db9119877599763380fd5ceb2ba.jpg)
 
+<div class="drop-cap">
+
 Daylight Savings Time isn't going to stop us—we can run on little sleep. We were up late last night, and we'll be up early this morning. It ain't no thing. Richmond Virginia may be quiet on this Sunday morning, but the convention center is not. It's been bustling with judges, players, staff, and just about every **Magic**-oriented person within a couple hundred miles. The sun is just bristling over the horizon, and spells are already being slung.
+
+</div>
 
 There are quite a few undefeated players remaining: Ben Friedman, Andrew Calderon, Noah Walker, Zach Jesse, Jonathon Chappell, Patrick Dickmann, Daryl Ayers, Ian Ayal, Mario Martinez, Jeff Folinus, and William Aitken are all 9-0. Though only a few of these names are household, there are many pros lurking in the wings, still crushing dreams and aiming for that Top 8.
 

@@ -1444,7 +1444,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Last week, I ran the fifth Reject Rare Draft held at Wizards of the Coast. What the Okk is a Reject Rare Draft? It's my favorite **Magic** format of all time—a fantastical realm where Timmy, Johnny, and Spike all stand on (sorta) equal footing. For the story of the origins of the RRD, a description of how I run it here, and tales of last year's zany antics, [click here](/en/articles/houseofcards/2003/05-22-reject-rare-draft). Don't feel like reading two articles today? The quick description, then, is that Reject Rare Draft is a booster draft in which *every* card is a **Magic** rare—an *awful* **Magic** rare.
+
+</div>
 
 What's a “reject rare”? By my definition, it's any rare worth so little to its owner that it gets donated to this draft. (Every card in the draft pool was donated in advance by the participants.) But I'm inside Wizards of the Coast, where we can't sell cards or use them in tournaments—so the value that most people would ascribe to a card gets obliterated. For example, Neophyte Columnist Who Doesn't Seem To Realize Who the Funny One Is Around Here Aaron Forsythe's submissions included howlers like Forsaken City and Psychic Trance, casual favorites like Tombstone Stairwell and Draco, playable cards like Gilded Drake and Turbulent Dreams, and 40-megaton bombs like Verdant Force and Tolarian Academy. Granted, the awful cards were out in full force: Stampede, Mercenaries (the card, not the creature type), Infinite Hourglass, etc., but even a single Verdant Force is jaw-dropping.
 

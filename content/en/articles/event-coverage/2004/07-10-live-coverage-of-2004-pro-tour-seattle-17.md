@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/ff/fd/fffd64d9fb11e2ceba33fca3722d2fde06f5eb1f83a6737a088480566b9c65f6.jpg)
 
+<div class="drop-cap">
+
 For the first time since 1998, the Pro Tour has returned to the city of Seattle. Though it's been a while since the Emerald City hosted the tour, it was originally the ultimate destination for Magic competitors, as it was the location of the World Championships from 1995 to 1998. Here's a stroll down memory lane to see what past action has taken place in Seattle.
+
+</div>
 
 ### 1995 World Championships
 

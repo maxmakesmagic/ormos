@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 14
 ---
+<div class="drop-cap">
+
 This week's ReConstructed takes two very popular requests and puts them in one place: building decks on a budget and spell-heavy Izzet decks. If you like both budget decks and casting instant and sorcery spells, you've come to the right article!
+
+</div>
 
 Ever since *Theros* was released, I've received a torrent of [Spellheart Chimera](https://web.archive.org/web/20131105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellheart+Chimera) decks each week—and this week it's finally time to take a peek at one.
 

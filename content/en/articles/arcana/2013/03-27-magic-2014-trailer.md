@@ -65,7 +65,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The trailer video for [**Magic 2014—Duels of the Planeswalkers**](/en/articles/arcana/2013/03-22-announcing-magic-2014) was debuted at PAX East this past weekend; check it out!
+
+</div>
 
   
   

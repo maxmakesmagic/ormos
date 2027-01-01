@@ -73,7 +73,11 @@ render_recovery: []
 ---
 ![Trinket Mage](https://i.ormos.uk/f8/f4/f8f49a2e62b218f2a8d051b8f97ceb329c67266fc719fe8b3b002d8adddec601.jpg)
 
+<div class="drop-cap">
+
 The ["cog" theme](/en/articles/makingmagic/2004/05-24-cog-wild) of *Fifth Dawn* pertains to zero- and one-mana artifacts. [Trinket Mage](https://web.archive.org/web/20040615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinket+Mage) and [Artificer's Evolution](https://web.archive.org/web/20040615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Artificer%27s+Evolution) can search them up and [Auriok Salvagers](https://web.archive.org/web/20040615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auriok+Salvagers), [Leonin Squire](https://web.archive.org/web/20040615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Squire) and [Salvaging Station](https://web.archive.org/web/20040615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Salvaging+Station) can re-use them.
+
+</div>
 
 But keep in mind that if a card has ![X generic mana](/assets/mana/x.svg) in its mana cost, the amount is treated as zero for the purposes of determining converted mana cost. So cards with only ![X generic mana](/assets/mana/x.svg)s in their mana costs are, you guessed it, cogs.
 

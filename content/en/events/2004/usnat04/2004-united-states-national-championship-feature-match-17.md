@@ -94,7 +94,13 @@ render_recovery:
   - Etched Oracle
   occurrences: 60
 ---
-![Gerry Thompson](https://i.ormos.uk/42/61/42616bf2329283a72c15238dd1a886b52c4dcc3c771fdf6ff5086a5c41d2eeca.jpg "Gerry Thompson") Gerry Thompson sat down for the match with a comfortable 3-1-1 record. His opponent, Paul Rietzl, just won the North American Challenge last weekend and took home $2500. He was coming into this match at 3-2.
+![Gerry Thompson](https://i.ormos.uk/42/61/42616bf2329283a72c15238dd1a886b52c4dcc3c771fdf6ff5086a5c41d2eeca.jpg "Gerry Thompson")
+
+<div class="drop-cap">
+
+Gerry Thompson sat down for the match with a comfortable 3-1-1 record. His opponent, Paul Rietzl, just won the North American Challenge last weekend and took home $2500. He was coming into this match at 3-2.
+
+</div>
 
 ### Game 1
 

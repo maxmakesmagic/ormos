@@ -76,7 +76,11 @@ render_recovery:
   - Chandra
   occurrences: 2
 ---
+<div class="drop-cap">
+
 You've seen Magma Rift, right?
+
+</div>
 
   
 

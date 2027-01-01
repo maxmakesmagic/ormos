@@ -60,7 +60,11 @@ archive_source:
   sha256: b24fe5b12df4962dbe6163878e33e56bedec6ac4b4c54700c48e49937d783eaf
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As a follow-up to last month's [Phelddagrif](https://web.archive.org/web/20050318000000/https://magic.wizards.com/en/node/608306) wallpaper, this week's desktop wallpaper is Matt Cavotta's **[Questing Phelddagrif](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Questing+Phelddagrif)** from *Planeshift*. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/ad/1c/ad1cb9387c93320f2b09f9ac1887ad132b9838b78ddaa018646d30a8e6e63e9a.jpg)
 

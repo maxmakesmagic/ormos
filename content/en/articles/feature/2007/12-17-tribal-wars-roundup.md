@@ -2082,7 +2082,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/b5/ae/b5aec9a0f6d539942bc3469cde2b6de7db1247b99a7b29def4566f88ab7c0b3a.jpg)
 
+<div class="drop-cap">
+
 Eight tribes enter, one tribe leaves. That's the central concept of [Tribal Wars](/en/events/2007/tribalwars07/tribal-wars-2). From December 1 through January 3, we'll be collecting game results, card fight statistics (see below), decklists, stories, and even cookies to determine which *Lorwyn* tribe is the best.
+
+</div>
 
 How can *you* get involved? We're glad you asked. 
 

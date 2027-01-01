@@ -2016,7 +2016,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hey everyone, welcome to summer—which unofficially began on May 20 for me. Forget about that summer solstice thing in late June (for us northern-hemisphere dwellers)...I am here to talk about the summer season of **Magic**, which started in May when *Future Sight* became legal for Constructed formats (most notably Regional and National competitions). 
+
+</div>
 
 ![Future Sight](https://i.ormos.uk/d6/7d/d67d84c180ae2d912d8c3afd49fd11219f52f792b62499d0959cd7068b12e42b.jpg)
 

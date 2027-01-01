@@ -68,7 +68,11 @@ archive_source:
   sha256: dc12b9db89809022a6a9ee870124f2946b8ec8c01cb4ba51c3388f8363a20d90
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper showcases the *Shadowmoor* Fat Pack wraparound art by Adam Rex. Enjoy!
+
+</div>
 
   
 

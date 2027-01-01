@@ -111,7 +111,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Borborygmos (sound it out -- it's quite pronounceable, and actually rather fun to say), a cyclops the size of some of Ravnica's tallest towers, is the Gruul guild leader. He holds court over Gruul's motley clans and smashes foes with a maul made from a slab of masonry tangled in the roots of its tree-trunk handle.
+
+</div>
 
 ![Borborygmos art by Todd Lockwood](https://i.ormos.uk/84/a1/84a15e58021d3e2bcd8e0ed8da9450b813755bd2ff3aec176637a90491106509.jpg)  
 *Borborygmos art by Todd Lockwood*

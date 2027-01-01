@@ -810,7 +810,11 @@ render_recovery:
 
 <table><tbody><tr><td>&#10;<p>- Building on a Budget is dedicated to making decks that cost 30 tickets or less on <i><b>Magic</b> Online</i>. Weekly deck testing is done using <i><b>Magic</b> Online</i>. <br> - This week's deck is wicked-bad good. Totally, fer sure.<br> - The format? Extended. This includes 7th Edition, 8th Edition, 9th Edition, <i>Invasion</i> block, <i>Odyssey</i> Block, <i>Onslaught</i> Block, <i>Mirrodin</i> Block, Kamigawa Block, <i>Ravnica</i> Block, <i>Coldsnap</i>, <i>Time Spiral</i>, and Fred.<br> - Please don't blame me if this deck ends up all over the casual rooms.</p>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Howdy everyone, and welcome to the last new Building on a Budget article of this year! When I first took over this column from the ever-not-as-bald-as-me JMS in April of this year, I had no idea what to expect. From the highs to the lows, we had quite a rollercoaster ride, didn't we?
+
+</div>
 
 <table>&#10;<tbody><tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;                 <b>So, did we have a rollercoaster ride?</b></td>&#10;<td> </td>&#10;<td><img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td colspan="3">&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;Yes, and now I am motion sick. BLARRGHGHGHG!!!<br>I have not yet left my chair, Bleiweiss.<br>I've put my hands in the air like I just don't care.<br><div></div>&#10;&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>
 

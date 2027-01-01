@@ -90,7 +90,11 @@ render_recovery: []
 ---
 ![Designing Legends](https://i.ormos.uk/8e/73/8e73fdd3665c6d2e7619ea80d6c612c7731103459cf9fd15e4101018400e735b.jpg)
 
+<div class="drop-cap">
+
 The most obvious and important category of top-down design is when you start from some flavorful concept and then try to design a mechanic that gives life to this concept. [Extra Arms](https://web.archive.org/web/20030613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Extra+Arms) does this quite well, as do [Form of the Dragon](https://web.archive.org/web/20030613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Form+of+the+Dragon) and [Frozen Solid](https://web.archive.org/web/20030613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frozen+Solid). However, there’s a whole additional category of top-down design work that gets done for **Magic** cards: Designing Legends. Development teams often find themselves doing this design work themselves so I know a bit about it and in this week’s article I’ll look at the way we designed a few of the Legends in *Scourge*.
+
+</div>
 
 The trick to designing and developing a Legend is that you come up with a mechanic that is both cool and true to the story behind the Legend. In other words, you start from the flavor of what the Legend means to **Magic**’s storyline and then try to come up with a card that represents that. (If you’ve been reading along this week you can see immediately why I’m calling this a kind of top-down design.)
 

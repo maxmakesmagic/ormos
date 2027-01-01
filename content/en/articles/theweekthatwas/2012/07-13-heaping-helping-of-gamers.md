@@ -83,7 +83,11 @@ render_recovery:
   - info@gamershelpinggamers.org
   occurrences: 1
 ---
+<div class="drop-cap">
+
 If you have been following Jon Finkel's triumphant return to the Pro Tour scene (and if you haven't, shame on you; you are missing one of the all-time greats playing some amazing **Magic**) you have likely heard that he is donating a portion of all his winnings—a not-insubstantial amount of money after back-to-back Top 8s—to a charity called Gamers Helping Gamers. The charity, which he co-founded along with Chris Pikula, Bob Maher, Tim McKenna, and [a handful of other successful NY-area gamers](http://gamershelpinggamers.org/about.html), offers need-based scholarships to **Magic** players.
+
+</div>
 
 ![](https://i.ormos.uk/8a/c0/8ac01234ceda9fe21c194a0844a53247e193e44adf25b5137e5b4f66fd3ce07e.jpg)
 

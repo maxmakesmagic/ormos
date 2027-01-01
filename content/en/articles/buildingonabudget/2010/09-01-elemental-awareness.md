@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hello and welcome to Sequel Week here on **magicthegathering.com**. Pro Tour–Amsterdam is this [weekend](https://web.archive.org/web/20140501075412/http://www.wizards.com/Magic/Magazine/Events.aspx) and we are about to see what new Extended monstrosities have been forged in the lab by the best pros in the world. I wanted to write a series of columns about [Reveillark](https://web.archive.org/web/20100901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reveillark) decks in the new Extended. Last week I discussed the untold power of a [Merfolk deck](/en/articles/buildingonabudget/2010/08-25-larkfolk) that uses [Reveillark](https://web.archive.org/web/20100901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reveillark) as a powerhouse top-end. This week, I'd like to further explore the boundaries of [Reveillark](https://web.archive.org/web/20100901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reveillark).
+
+</div>
 
 Elementals have been a reasonably strong creature type since their tribal twilight in *Lorwyn*. Cards like [Mulldrifter](https://web.archive.org/web/20100901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter), [Shriekmaw](https://web.archive.org/web/20100901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shriekmaw), and [Reveillark](https://web.archive.org/web/20100901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reveillark) need no introduction to the world of competitive play. I hadn't really thought about casting an [Incandescent Soulstoke](https://web.archive.org/web/20100901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incandescent+Soulstoke) since 2008, but a friend of mine, Ashok, was talking about [Horde of Notions](https://web.archive.org/web/20100901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horde+of+Notions) in Extended and I started to get pretty excited.
 

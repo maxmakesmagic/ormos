@@ -68,7 +68,11 @@ archive_source:
   sha256: 6da06c7dacb9dd6e340fed84ced38f3aef18baa9c3681f1e8aace622d6920950
 render_recovery: []
 ---
+<div class="drop-cap">
+
 At [Pro Tour *Born of the Gods*](https://web.archive.org/web/20140227000000/https://magic.wizards.com/en/events/coverage/ptbngs14) , every single player in our **Magic** Top 25 Pro Rankings was in action, and the ramifications were, as expected, huge. There were four climbers, twelve fallers, seven new entries, seven who fell through the Top 25 trapdoor, and a new No. 1. That man? Jérémy Dezani of France. The [Pro Tour *Theros*](https://web.archive.org/web/20140227000000/https://magic.wizards.com/en/events/coverage/ptthr13) champion followed up with a four-round win streak at the end of Day Two to propel him to an 18th-place finish, good enough for 10 Pro Points and a lead over previous No. 1, Ben Stark, who drops to No. 2. Up to No.3, all the way from the 12th spot on the list, is season standout Owen Turtenwald. He may not have won the Pro Tour, but his never-say-die attitude saw him climb the table past multiple Pro Tour champions, World Champions, and Players of the Year. 
+
+</div>
 
 Another player who simply refused to go quietly into the night was Tom Martell. The [Pro Tour *Gatecrash*](https://web.archive.org/web/20140227000000/https://magic.wizards.com/en/events/coverage/ptgtc13) champion was in terrible trouble at 2–3, but piled on the wins down the stretch for a hugely creditable 21st-place finish in Valencia. Alexander Hayne also profited, moving to within a point of the Top 10. For the rest of last week's Top 25, however, it was either "down" or "out," as David Ochoa, Jon Stern, Raphaël Lévy, Brian Kibler, Craig Wescoe, Ari Lax, and Christian Calcano all got the axe, at least for now. 
 

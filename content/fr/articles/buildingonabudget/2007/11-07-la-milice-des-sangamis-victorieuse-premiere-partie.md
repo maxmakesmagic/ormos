@@ -590,7 +590,11 @@ render_recovery:
 
 <table><tbody><tr><td><ul>&#10;<li>Construire avec un Budget est dédié à la fabrication de decks coûtant 30 tickets ou moins sur <b>Magic Online</b>. Le test hebdomadaire des decks est réalisé en utilisant <b>Magic Online</b>.</li>&#10;<li>Le format de cette semaine ? Le Standard. Cela signifie que seules les extensions <i>Souffle Glaciaire</i>, <i>Spirale Temporelle</i>, <i>Chaos Planaire</i>, <i>Vision de l'Avenir</i>, <i>La dixième édition</i>, et <i>Lorwyn</i> sont autorisées !</li>&#10;</ul>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Bonjour à tous, et bienvenue à Construire avec un Budget ! Cette semaine, lecteurs, nous allons faire évoluer le deck à thème Milice des sangamis, en nous basant sur vos votes ! J’ai décomposé le contenu du deck [il y a une paire de semaines](/en/articles/buildingonabudget/2007/10-24-boab-unplugged-kithkin-militia) puis organisé un vote pour voir comment je devais le faire évoluer. Voici les résultats !
+
+</div>
 
 <table><tbody><tr><td colspan="3"><b> Comment est-ce que Ben devrait faire évoluer le deck Milice des sangamis ? </b></td>&#10;</tr>&#10;<tr><td>Purs sangamis, sans sous thème.</td>&#10;<td>2947</td>&#10;<td>33.8%</td>&#10;</tr>&#10;<tr><td>Sangamis et géants. Les géants aiment aider leurs minuscules amis !</td>&#10;<td>2697</td>&#10;<td>30.9%</td>&#10;</tr>&#10;<tr><td>Sangamis et soldats. Voyons quelle taille ces gars peuvent atteindre !</td>&#10;<td>2400</td>&#10;<td>27.5%</td>&#10;</tr>&#10;<tr><td>Sangamis et rebelles. Cela retirerait cependant vrrrrraiment l’essentiel du deck à thème sangami !</td>&#10;<td>679</td>&#10;<td>7.8%</td>&#10;</tr>&#10;<tr><td><b>Total</b></td>&#10;<td><b>8723</b></td>&#10;<td><b>100.0%</b></td>&#10;</tr>&#10;</tbody></table>
 

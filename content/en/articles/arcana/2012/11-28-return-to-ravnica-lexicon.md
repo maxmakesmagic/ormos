@@ -75,7 +75,11 @@ render_recovery:
   - dracogenius
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Welcome to the *Return to Ravnica* edition of the Lexicon, in which we explore the meanings of some of the more unusual words we use in the names of those cards. While many offbeat names in **Magic** (like "dracogenius") are simply made up, we often dig around dictionaries for real little-used and archaic words for inspiration.
+
+</div>
 
 * * *
 

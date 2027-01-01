@@ -76,7 +76,11 @@ archive_source:
   sha256: 4c30d0b4cbed0b1bb2bb98a0ac7a81da4058e991e61beadfb6877c0fa4200635
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Before Grixis split off from the mega-plane of Alara, things were different. White and green mana still flourished there. The land was called Vithia, a white-aligned empire of humans and other races, a land proud of its dynasty of wise and honorable monarchs. If you wanted to be part of the solution rather than the problem, you lived in Vithia. If you wanted protection from the necromancers and demons who sometimes plagued the outlying ruins and trade routes, you lived in Vithia. Good times.
+
+</div>
 
 ![](https://i.ormos.uk/68/0f/680fa49c4a05670ba1aeef78e45b03fa7626a349d7a46b09fe2d70e045129ebf.jpg)*Bant vs. Grixis – Similar to the transformation of Vithia*  
 

@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![Phimus Pan](https://i.ormos.uk/54/15/5415c0106d531907a7c8f54ab0922b1bdf827f53e47b74f7e32e5e249fa1a8ef.jpg)
 
+<div class="drop-cap">
+
 Phimus qualified for Nationals from the Southwest Regionals in New Mexico. He came into the match with four losses, and would need some crazy things to happen in order to actually make the top 8. Tony Goodson was only planning being in a single grinder on Thursday and then going home to St. Louis, since he was scheduled to work Friday, Saturday, and Sunday. However, since he currently had two losses and two draws in the main event, he was guaranteed to make the top 8 with a win.
+
+</div>
 
 Tony: "There's a good chance I will get fired if I make the final day. I'm a dealer at a casino, and they aren't too happy that I've already called off back to back days."
 

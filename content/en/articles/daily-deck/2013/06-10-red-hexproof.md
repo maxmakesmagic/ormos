@@ -100,7 +100,11 @@ render_recovery:
   - Volcanic Strength
   occurrences: 32
 ---
+<div class="drop-cap">
+
 Last month Mike Flores championed a deck designed by Anthony Lowry, which is similar to Bant Hexproof, but with Red instead of Green. Lately, I've been very impressed by Bant Hexproof, which makes me think it's worth looking into the alternatives.
+
+</div>
 
  ![Madcap Skills](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Madcap%20Skills&options=) 
 

@@ -71,7 +71,11 @@ archive_source:
   sha256: 5cc1411492644463b9cd83679a90b2f33c7cd618a55cfe8472646961aa5d8150
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hey! How about some more *Morningtide* posters?
+
+</div>
 
 As you remember from [yesterday](/en/articles/arcana/2008/01-07-morningtide-posters-1), the tribes in *Morningtide* are more class-based than race-based. And do you know what makes a neat class? Soldiers!
 

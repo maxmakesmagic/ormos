@@ -432,7 +432,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to Rakdos week here at **magicthegathering.com**! This week, I'll be kicking off the Rakdos Bloodsport *Dissension* Theme Deck evolution, and continuing it two weeks and three weeks from now. 
+
+</div>
 
 Many of you were expecting part two of my Sasaya column, but that will be coming next week. Why? Because I want to incorporate your suggestions! You see, my column is published on a Monday, but my deadlines for getting Building on a Budget to Ted are not too long after that. This usually does not give me as much time as I'd like to incorporate reader suggestions into deck evolutions. 
 

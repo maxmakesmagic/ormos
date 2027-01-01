@@ -70,7 +70,11 @@ render_recovery: []
 ---
 ## Release events, Vanguard, and lots more
 
+<div class="drop-cap">
+
 Greetings! [I am back](/en/articles/intotheaether/2005/02-15-chainmastering-the-clans) from my week-long In-N-Out Burger binge, ready to talk *Betrayers of Kamigawa*. That's right, while I wasn't looking, the new set snuck up and prepared itself for [Release Events](/en/articles/magiconline/2005/02-04-betrayers-of-kamigawa-release-events) this weekend. Soon those new flip cards, Genju, Shoals, Ninja, Patrons, and legendary permanents will be in our greedy, grubby hands! Rejoice!
+
+</div>
 
 In fact, I can think of five distinct reasons to be excited about the weekend's events...
 

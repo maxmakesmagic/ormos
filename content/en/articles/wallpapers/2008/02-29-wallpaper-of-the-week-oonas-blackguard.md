@@ -59,7 +59,11 @@ archive_source:
   sha256: 1bf4b13580e7767f37f9bc54fd7b97df2dcaca28052e1050a5e24c5e795d6c40
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Kev Walker's **[Oona's Blackguard](https://web.archive.org/web/20080229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oona%27s+Blackguard)** from the *Morningtide* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/25/64/2564ac4671e2fb9676041647bbdaed12106ce5ed6ba719766f721a08d0cf1d3e.jpg)
 

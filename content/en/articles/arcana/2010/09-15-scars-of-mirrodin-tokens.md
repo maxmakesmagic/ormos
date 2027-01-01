@@ -70,7 +70,11 @@ archive_source:
   sha256: 03f29e3c35e734a4b93bcb425eeee5b567e02da37d5c3b8b4f5aee3afcd9044f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 They say that you can get a pretty good feel for a **Magic** set by looking at its tokens. Well, nobody says that right now, but there's a chance they might start. After all, when you see a pair of tokens like this...
+
+</div>
 
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/af/52/af52eb119f302633d57adc2e6fb0993f4387b774006a9dfc04f171b77c6d8b90.jpg"></td><td><img alt="" src="https://i.ormos.uk/bb/35/bb35604f3da8228c534f83a9bd0ecae08205438ddb1169ad99e002e30723d097.jpg"></td></tr></tbody></table>
 

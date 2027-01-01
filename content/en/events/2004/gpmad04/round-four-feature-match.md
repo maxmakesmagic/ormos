@@ -81,7 +81,13 @@ render_recovery:
   - Leonin Scimitar
   occurrences: 31
 ---
-![](https://i.ormos.uk/3e/56/3e56d8f86ebf1fa927beba4c64c65f02029dbf9e0b15372ab4e2622cd4b2091a.jpg) The long wait is finally over for the three-bye players. They've enjoyed their rest and now they have to shuffle up their decks. Rosa earned his spot by ranking or Pro Tour points while Horno earned his by trial.
+![](https://i.ormos.uk/3e/56/3e56d8f86ebf1fa927beba4c64c65f02029dbf9e0b15372ab4e2622cd4b2091a.jpg)
+
+<div class="drop-cap">
+
+The long wait is finally over for the three-bye players. They've enjoyed their rest and now they have to shuffle up their decks. Rosa earned his spot by ranking or Pro Tour points while Horno earned his by trial.
+
+</div>
 
 ### Game 1
 

@@ -70,7 +70,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/23/54/23546fa4c50e6dd9f3ab2d87f4125594699bbba820bd1c2e502881ba6629c87d.png)
 
+<div class="drop-cap">
+
 Geek rules around the Wizards offices (shocking I know), so it's no surprise that we're big fans of [Felicia Day](https://twitter.com/feliciaday), [Wil Wheaton](https://twitter.com/wilw), and [Geek & Sundry](http://www.geekandsundry.com/).
+
+</div>
 
 We're super excited to announce our sponsorship of the Geek & Sundry Community party at this year's ComicCon! It's happening Friday, July 19, 2013, 8 p.m. Pacific Time into the evening! It's taking place at Jolt'n Joe’s on 4th and J Street in the Gaslamp Quarter, just a block away from the Convention Center!
 

@@ -71,7 +71,11 @@ archive_source:
   sha256: dd59e6c87b0bfcf9fdca1f6f322f974b707f1ba0154e4b5abb6147465cb02b3d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We're not ready to start previewing *Dark Ascension* cards yet. That'll start happening on Monday, January 9. However, we could probably be convinced to show you some of the art. That's not going to hurt anything, right? After all, you saw some in Monday's [feature article by Doug Beyer](/en/articles/feature/2012/01-02-in-these-desperate-times-a-backstory-update-for-dark-ascension). So have some more!
+
+</div>
 
 ![](https://i.ormos.uk/64/7d/647df06c746f77bf516a487f00babea87a84c1b99ff5c4d25198bd16c843ea31.jpg)
 

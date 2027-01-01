@@ -155,7 +155,11 @@ render_recovery:
   - latestdevelopments@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I already detailed a lot of my general opinions about nonbasic lands last August in an article called "[Tending the Land](/en/articles/latestdevelopments/2002/08-02-tending-the-land)." Even if you've already read that article, you might find it interesting to reread the section at the end (where I talk about R&D's current opinion that every block should have good dual lands, and how printing good land just makes the game more fun) now that you've seen the new *Onslaught* fetch lands. I knew they were coming when I wrote that article and I knew they were better than any dual land since the original dual lands went out of print in *Revised*. This week I'd look to talk in detail about *Onslaught*'s contribution to the world of friendly-color mana bases.
+
+</div>
 
 ![Fetch lands](https://i.ormos.uk/47/79/477976538cbd69d2a6eb8a0a88381984f8fdaaa28b6a95f654b1ecb4128d3dde.jpg)
 

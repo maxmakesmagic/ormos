@@ -79,7 +79,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to **Magic** Rules Manager John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20041211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20041211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 The year is drawing to a close, and Saturday School is almost out for winter break. The last two weeks of the year magicthegathering.com will be re-running favorite pieces from 2004. This version of Saturday School has been in session since August, so this for this column we'll having some tasty tidbits from **Magic's** past instead of a revival from the last several months. 
 

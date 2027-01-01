@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/6e/5b/6e5b830f9fe8e563777d5a8c1dff39ab7c3c634c574cebe340f60d6a54b92de1.jpg)
 
+<div class="drop-cap">
+
 Arelius Areliursarson used to be a fairly frequent visitor to the GP scene but hasn't been seen much recently. The Icelander has played on his national team twice. Tom Harle was the last English national champion before the UK national championships were devolved into their respective countries. He also made the national team back in 2000.
+
+</div>
 
 ### Game 1
 

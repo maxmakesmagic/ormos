@@ -47,7 +47,11 @@ render_recovery: []
 
 ![](https://i.ormos.uk/92/9f/929f03db23a11ad13547b8bccb2f76380a5bfbb31354d2be6fc82e68b11e0765.jpg)
 
+<div class="drop-cap">
+
 When asked, Zvi answered the titular question with a question, "How much time do you have?"
+
+</div>
 
 Zvi Mowshowitz is one the small handful of players you always expect to find near the top of the standings at a block constructed Pro Tour. In addition to winning the Invasion Block Constructed Pro Tour in Tokyo a few years back he had never failed to win money at a Block Constructed event. That is why it so startling to find Zvi milling around outside the play area looking in and wondering what happened.
 

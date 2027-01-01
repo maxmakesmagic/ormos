@@ -67,7 +67,11 @@ render_recovery:
   - Moonhold
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Mike Dringenberg's **Moonhold** from the *Eventide* set. Enjoy.
+
+</div>
 
   
 

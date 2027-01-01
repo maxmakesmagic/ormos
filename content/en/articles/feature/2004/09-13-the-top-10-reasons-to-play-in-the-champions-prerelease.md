@@ -76,7 +76,13 @@ archive_source:
   sha256: 945a4bf37c9b9c05f674b9132255e7734460fcfa398b5c3b7aa1a06523b6f6a7
 render_recovery: []
 ---
-[![Champions of Kamigawa Prerelease Tournaments](https://i.ormos.uk/e1/c4/e1c4f7655e90970e87e5dbf1e4e6fdc5f194a1fb44fa7be2775af8dae999c99f.jpg)](https://web.archive.org/web/20040913000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/prereleases) It's that time of year again! A new set is looming and this coming weekend is your first chance to dig in and play with all your new toys! And it's not just the new set – it's the new *[block](https://web.archive.org/web/20040913000000/http://archive.wizards.com/magic/displayexpansion.asp?set=chk&page=1)*! As regular readers know I usually do a Prerelease Primer to excite people about attending Prerelease weekend. Regular readers also know that those have gotten a little...let's just call them...less than fresh.
+[![Champions of Kamigawa Prerelease Tournaments](https://i.ormos.uk/e1/c4/e1c4f7655e90970e87e5dbf1e4e6fdc5f194a1fb44fa7be2775af8dae999c99f.jpg)](https://web.archive.org/web/20040913000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/prereleases)
+
+<div class="drop-cap">
+
+It's that time of year again! A new set is looming and this coming weekend is your first chance to dig in and play with all your new toys! And it's not just the new set – it's the new *[block](https://web.archive.org/web/20040913000000/http://archive.wizards.com/magic/displayexpansion.asp?set=chk&page=1)*! As regular readers know I usually do a Prerelease Primer to excite people about attending Prerelease weekend. Regular readers also know that those have gotten a little...let's just call them...less than fresh.
+
+</div>
 
 Since we are kicking off a brand new block I thought I would try a new (new for the purposes of this article series anyway) format and simply list the Top 10 reasons you should attend the *Champions of Kamigawa* Prerelease. (If you are completely new to prerelease events, you may want to read my first [Prerelease Primer](/en/articles/feature/2003/01-24-prerelease-primer) for some more specifics on what to expect when attending a prerelease.)
 

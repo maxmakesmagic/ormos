@@ -100,7 +100,11 @@ render_recovery: []
 ---
 I would like to take a moment to publicly endorse something that Anthony Alongi said in [his column](/en/articles/seriousfun/2003/12-16-type-cast) on Tuesday. The interaction between casual players and the official DCI tournament formats (especially their Banned and Restricted Lists) is a tricky one. Obviously casual players are free to decide for themselves what they want their house rules to be, but a really nice default is to allow decks that are legal in any format. In other words, it's okay to play [Chrome Mox](https://web.archive.org/web/20031220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox) in casual play as long as the rest of your deck is legal in Extended (or Standard or whatever other format you like).
 
+<div class="drop-cap">
+
 I’d like to start my discussion of Type 1 with a story. I went to Gen Con SoCal last weekend to check out the new convention, see what else is going on in the industry, and watch Grand Prix Anaheim. The Con went over quite well for year 1 of a new convention and the Grand Prix was quite interesting, but for me the real highlight of the Con came Saturday night when they auctioned off a case of *Arabian Nights*…
+
+</div>
 
 *Arabian Nights* was *Magic: The Gathering* expansion number one. It came out pretty quickly after the game debuted and it was Richard Garfield’s most intensely personal set. The original edition of *Magic* (“Alpha”) went through a lot of playtesting and many of the playtesters contributed card ideas. *Arabian Nights*, on the other hand, was all Richard. (You can read more about it by going into the **magicthegathering.com** [archives](https://web.archive.org/web/20031220000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/fullarchive) and looking up everybody’s articles from *Arabian Nights* week -- including an article from Richard himself.)
 

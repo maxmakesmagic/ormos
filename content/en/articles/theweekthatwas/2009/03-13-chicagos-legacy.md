@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 One of the random skills I have picked up over years of gaming, tournament organizing, and store ownership is the ability to predict turnout for a given **Magic** tournament. My pretournament guesses are usually close enough to win a game of horseshoes and I recently urged my former partner to up his chair count at the New Jersey PTQ (which was later won by none other than Osyp Lebedowicz) to around 240. The turnout? 244. 
+
+</div>
 
 [![Predict](https://i.ormos.uk/c5/73/c573d6f07510c0c5ca3b80637f1bf873381c1a417a276497ef7adaa88221bef7.jpg)](https://web.archive.org/web/20090313000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Predict)
 

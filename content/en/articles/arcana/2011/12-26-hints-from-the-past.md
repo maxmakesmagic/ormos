@@ -70,7 +70,11 @@ render_recovery: []
 ---
 *We're taking a two-week holiday break and will be back with new stuff on Monday, January 2, 2012. Until then, please enjoy our favorite Arcanas of 2011. This article originally ran August 25, 2011.*
 
+<div class="drop-cap">
+
 On Monday, at the end of his annual ["State of Design"](https://web.archive.org/web/20111226000000/https://magic.wizards.com/en/node/654071) article, Mark Rosewater dropped some hints about what's coming in *Innistrad*:
+
+</div>
 
 *   A card based on a silver-bordered white card
 *   A token-making sorcery which makes more creature tokens than any previous token-making spell (not counting X spells or spells that make a variable number)

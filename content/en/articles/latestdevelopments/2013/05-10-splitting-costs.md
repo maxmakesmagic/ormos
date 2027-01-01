@@ -103,7 +103,11 @@ render_recovery:
   - Tear
   occurrences: 29
 ---
+<div class="drop-cap">
+
 Mana costs are one of the more interesting, nuanced parts of **Magic** and, in my opinion, one of the most difficult parts of both design and development. The problem is that there aren't really great goalposts for what exactly one mana is worth, and even if there were, they wouldn't be that useful. Making a 1/1 with a small upside generally costs a white or green mana. Drawing a card generally costs one blue mana. Dealing 2 damage generally costs one red mana. Forcing an opponent to discard a card generally costs one black mana. If we were playing the one-mana game, things would be easy, but costs tend to get more complicated when you begin to scale cards up. 
+
+</div>
 
 ![](https://i.ormos.uk/53/49/534952c30193b8aa3addfdc5bfcd7123e2bef1674cec3f23486e25a39054e6bb.jpg)
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: fa9e04edaa156c05be320b00ec53fa6fb2b4fe3b40066dfba56bf9ee56fdaf47
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The throne room is unexpectedly silent. As always, the air is hot and dense, weighing heavily on any who would venture into the chamber. It's midday, although the light of the five suns will never reach this place far beneath the surface of Mirrodin. 
+
+</div>
 
 ![](https://i.ormos.uk/46/7d/467de458b386feb0960b74c7ceecf1883ce9c1f4fd4a447e9ce5332522325c35.jpg)  
 

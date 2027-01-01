@@ -382,7 +382,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Our play group is fortunate enough to be a comfortable size. (The night before I wrote this article, we had eleven people show up, not unusual at all for us.) Often we'll find ourselves breaking down into smaller groups – six and five, four and six, three and eight, and so on.
+
+</div>
 
 Finding a good, quick format for five players has become something of a survival tactic for us – a way for the first five players to pass time while waiting on the sixth for emperor, or something to end the night on with the last stragglers who don't want to risk a two-hour game.
 

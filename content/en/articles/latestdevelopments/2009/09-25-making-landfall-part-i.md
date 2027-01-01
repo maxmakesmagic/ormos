@@ -88,7 +88,11 @@ render_recovery:
   - Air Elemental
   occurrences: 8
 ---
+<div class="drop-cap">
+
 Welcome to the last day of *Zendikar* previews. My preview card today has a landfall ability, but as I looked through the *Zendikar* file, I realized that there was far too much material in it for only one article about the landfall mechanic. Furthermore, the site's official Landfall Week is not far away. To handle this, I've decided to split one landfall article between those two weeks. Today I'll tackle some cards that are already on the visual spoiler, and in two weeks we'll have a look at some cards that aren't officially public yet. 
+
+</div>
 
 ### Rampaging Baloths
 

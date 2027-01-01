@@ -423,7 +423,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to +1/+1 Counter Week! No, really. It's +1/+1 Counter Week. And I’m happy as a clam (when the metaphor people were looking for the happiest animal they could find, the clam was the best they could do?) because I love +1/+1 counters. I'll go so far as to say that the +1/+1 counter is the best counter in existence for the purposes of **Magic** design. So much so that it has pretty much obsoleted every other power/toughness altering counter. And today is a column dedicated all to this special little counter.
+
+</div>
 
 Longtime readers with good memories might remember that there was a previous "Making **Magic**" column about counters and tokens. ([+1/+1 For the Road](/en/articles/makingmagic/2005/09-26-1-1-for-the-road); it was the column where I let a glass bead be the guest author.) Today's column is narrower than that as it is focusing on a specific type of counter. Luckily, the +1/+1 counter has a lot of history, and I thought I'd use today's column to explain why the +1/+1 counter is such a great tool of design and talk a little about how it came to obsolete all the counters similar to it. 
 

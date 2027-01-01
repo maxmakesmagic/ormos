@@ -112,7 +112,11 @@ render_recovery:
   reason: The archived link runs JavaScript. The preview kept its text.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Let's take a trip back in time, shall we? All the way back to the time of *Judgment*, and the card Grizzly Fate:
+
+</div>
 
 ![](https://i.ormos.uk/95/5d/955dd85ac9302cce11aa522d61c54ece33445cd9f61f2ba196792c5a0216a960.jpg) 
 

@@ -97,7 +97,11 @@ vs.
 
   
 
+<div class="drop-cap">
+
 Going into this tournament, Reid Duke is the No. 5 player in the Top 25 Pro Rankings, with a number of high finishes to his name, including a second place at the 2013 **Magic** World Championship. Standing in his way this round is Jimmy Hartman whose path to the Pro Tour included winning a Pro Tour Qualifier early in the season. While the match-up here may have some parallel to the David vs. Goliath battle, both players had won the first round of the draft and were just as eager to continue that streak. 
+
+</div>
 
 ![](http://www.wizards.com/mtg/images/daily/events/ptths13/r2_duke_hartman.jpg) 
 

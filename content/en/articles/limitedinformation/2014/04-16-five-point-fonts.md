@@ -85,7 +85,11 @@ render_recovery:
   - Divination
   occurrences: 9
 ---
+<div class="drop-cap">
+
 Ever since the first preview cards from *Theros*, we have known that enchantments matter in this world. This has expressed itself in different ways, but as we have continued down the hero's path, we have seen it more and more often. Enchantments are traditionally the most difficult type of permanent to deal with in Limited. In this block, we have been given many enchantment-destruction tools. 
+
+</div>
 
 But lately, we have seen a new mechanic—[constellation](/en/articles/feature/2014/04-07-mechanics-of-journey-into-nyx#anchor1)—that rewards us for playing enchantments in a new way. When an enchantment enters the battlefield on our side of the table, we get a bonus of some sort. While there are plenty of good cards with "enchantment" in the type line, there's always room for more. 
 

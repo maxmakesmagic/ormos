@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-ast week I examined some of the overlooked cards from *Zendikar*. The two cards that really stuck out for me were Conqueror's Pledge and Luminarch Ascension. This week I'd like to build a deck that utilizes the power of Conqueror's Pledge. After a small amount of testing the card has proven itself to be very powerful. With the rotation of the *Lorwyn* Kithkin, I was able to trade for a play set ofHonor of the Pure quite easily last weekend. I had already drafted enough *Zendikar* to have a play set of Conqueror's Pledge. I brought home the cards and went through the commons and uncommons I had at home with the intention of building a budget White Weenie deck. I'll start by going over the cards I considered.
+<div class="drop-cap">
+
+Last week I examined some of the overlooked cards from *Zendikar*. The two cards that really stuck out for me were Conqueror's Pledge and Luminarch Ascension. This week I'd like to build a deck that utilizes the power of Conqueror's Pledge. After a small amount of testing the card has proven itself to be very powerful. With the rotation of the *Lorwyn* Kithkin, I was able to trade for a play set ofHonor of the Pure quite easily last weekend. I had already drafted enough *Zendikar* to have a play set of Conqueror's Pledge. I brought home the cards and went through the commons and uncommons I had at home with the intention of building a budget White Weenie deck. I'll start by going over the cards I considered.
+
+</div>
 
 ![](https://i.ormos.uk/1d/3a/1d3a5def574a4d6f7bf96f88cb923755b6bc00ffac81de0da7172d6e8e74b788.jpg)
 

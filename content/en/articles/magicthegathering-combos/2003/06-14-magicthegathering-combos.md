@@ -191,7 +191,11 @@ render_recovery:
   - editor@wizards.com
   occurrences: 2
 ---
+<div class="drop-cap">
+
 MagicTheGathering.Combos is a feature reminiscent of “Picks and Tricks” from the old *Duelist* magazine. Its goal is to present uses for cards you may not have thought of in ways that will encourage deckbuilding. Most experienced players will have thought of most of these already, but who knows; maybe one will surprise you.
+
+</div>
 
 This installment will focus on combos involving cards from the recent *Scourge* expansion. Everyone should be familiar with [Scornful Egotist + Torrent of Fire](/en/articles/latestdevelopments/2003/05-16-little-man-big-tricks) by now, and [Pemmin's Aura + Wirewood Channeler](/en/articles/learningcurve/2003/06-04-name-that-combo) has gotten lots of press as well. So here are some new ones. Some of these were inspired by games from either the Future Future League or “real life” **Magic**, others have simply come up in conversation or email, and the rest are out of my notebook. Enjoy!
 

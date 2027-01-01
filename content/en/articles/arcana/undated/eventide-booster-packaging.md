@@ -61,7 +61,11 @@ archive_source:
   sha256: d2a59dc74dd11a17d8b8c0d5b74337396a7febec4ab14c6494f22095ceee317e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We were going to dance around the subject a little and maybe build things up a bit, but then we noticed that the headline for today's arcana clearly reads "*Eventide* Booster Packaging". So there's probably not much mystery about what we're going to be looking at. So let's get it on!
+
+</div>
 
 ![](https://i.ormos.uk/1b/0a/1b0ae04337a3ee9b9b98ba44c2f08069bd2aaaad6f865c8859bf12006f435e01.jpg)
 

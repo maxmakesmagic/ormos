@@ -80,7 +80,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 9
 ---
+<div class="drop-cap">
+
 It's important, in today's Zombie-heavy environment, to know the difference between Zombies. It's no good being prepared for an *Innistrad* Zombie when you're actually facing a *Homelands* Zombie. So! Let's see how well you're prepared for the inevitable future when you'll be faced with a bunch of Zombies from different **Magic** sets!
+
+</div>
 
   
 

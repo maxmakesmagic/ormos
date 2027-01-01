@@ -52,7 +52,11 @@ archive_source:
   sha256: 1f798739d388b24d585ed5edf19038b171b9dc8d18340621d369a699a48ff64f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There are cards in **Magic** that refer to other cards. Cards like, for example, [Arachnus Spinner](https://web.archive.org/web/20110816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arachnus+Spinner):
+
+</div>
 
 ![Arachnus Spinner](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arachnus+Spinner)
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: 472518501e0f47f5543c68a7188fdae806dd5b3c01d6f61999007c759ddc1d07
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When I was initially conferring with our esteemed editor on what turned into the subject matter of this article, I had sent Scott Johns a lengthy list of ideas to which he exuberantly (and paraphrasedly) replied: “That is so Timmy!” I've been labeled many things during my **Magic**-playing career: Laura, Laur, Mrs. Mills, LAM, LAMe, Lambchop, Arena Queen, la\_mills, even Viking Chic. Not once have I ever been referred to as Timmy. In fact, I almost considered this an insult. I don't play with the big spells and big effects that are attributed to the “power gamer”. I'd much rather generate a horde of tiny squirrels or design decks based on elementary two-card combos, like Angel of Despair + Kiki-Jiki, Mirror Breaker or Hatching Plans + Read the Runes.
+
+</div>
 
 There must be an explanation for why Scott should bestow upon me what I considered such an awkward label, so I decided to probe further. I searched through the **magicthegathering.com**'s archives and managed to unearth Mark Rosewater's [original](/en/articles/makingmagic/2002/03-11-timmy-johnny-and-spike-3)[article](/en/articles/makingmagic/2002/03-11-timmy-johnny-and-spike-2) explaining the mythical characters of Timmy, Johnny and Spike. Right there, in the black-and-white phosphorescent glow of my computer screen, was the familiar explanation of Timmy:
 

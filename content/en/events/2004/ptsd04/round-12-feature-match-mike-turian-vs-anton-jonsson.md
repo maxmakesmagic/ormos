@@ -368,7 +368,11 @@ render_recovery:
 
 ![Michael Turian](https://i.ormos.uk/b2/26/b226a164b7b94b8a2d67723192d09c3ea94c5b0da95b14ec59d884e5c9ec6804.jpg)
 
+<div class="drop-cap">
+
 This is Mike Turian's last Pro Tour. Don't even try to tell him to stick around for Worlds. He's having none of it. He's even going to be *in* Seattle for the Pro Tour, but won't be competing. He's currently working on going out with a bang, sitting at a very strong 10-2 record. Sitting opposite him is the mighty Anton Jonsson, who would be due for another Top 8 if he hadn't just gotten one at Pro Tour - Amsterdam.
+
+</div>
 
 ### Game 1
 

@@ -51,7 +51,11 @@ archive_source:
   sha256: 7ce82f1d94cfc52bdab436ee120d946afa0bfa78cadc5782f2a252803114f81e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Second, First, Fourth. Those were the results, respectively, of Yann Hamon in Grand Prix London, Grand Prix Lyon (using the same format as today) and Pro Tour New Orleans. Those great finishes surely boosted Yann's confidence and now lots of players are wondering if Yann Hamon is capable of adding another great finish to his resume. But before Yann starts celebrating he'll have to get through his last draft and he doesn't have room for mistakes.
+
+</div>
 
 ### First Booster
 

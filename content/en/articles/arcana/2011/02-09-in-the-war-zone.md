@@ -71,7 +71,11 @@ archive_source:
   sha256: 47af91399d629ee6d6cb250ca47713e628f81ce2e0174e4f9fa9364d7f1b197d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Have you taken a good look at [Contested War Zone](https://web.archive.org/web/20110209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contested+War+Zone) from *Mirrodin Besieged*? If you haven't, here's your chance!
+
+</div>
 
 ![Contested War Zone](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Contested+War+Zone)
 

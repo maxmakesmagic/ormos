@@ -76,7 +76,11 @@ archive_source:
   sha256: b6b31d656b3133d4523a76d1fe6dd198e4977a18e2ad96781288aefb8b2d27ee
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There's a new feature coming to the core set this July.
+
+</div>
 
 ![](https://i.ormos.uk/ff/3a/ff3a917b619b2b52f885cf7574021522ee41cdd52c66b729915931143b46d6bf.jpg)  
 

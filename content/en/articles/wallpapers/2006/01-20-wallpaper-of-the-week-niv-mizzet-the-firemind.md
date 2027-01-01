@@ -59,7 +59,11 @@ archive_source:
   sha256: 06e9c15cabc8277c40b409306bb5534ee5798fc2b4cb28c8fcc95fe51bb3d4c7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Todd Lockwood's **[Niv-Mizzet, the Firemind](https://web.archive.org/web/20060120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Niv-Mizzet%2C+the+Firemind)** from the *Guildpact* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/eb/cb/ebcb4c46e466b8b4479b3fa861de77646e66b6390a748ae66e339e11727d340a.jpg)
 

@@ -124,7 +124,11 @@ render_recovery:
   - Domri Rade
   occurrences: 167
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research, DailyMTG.com's exclusive **Magic Online** column. Today, I've got some exciting stuff to share with you. First, we'll be taking a look at the latest preview card from *Dragon's Maze*. Next, we'll be taking a look at the new version of The Aristocrats that has been shaking up the state of Standard over the last week and a half. 
+
+</div>
 
 Inexpensive creatures that generate card advantage have been a huge part of Constructed **Magic** since the very beginning. Cards like Ophidian and Hypnotic Specter were winning tournaments before many players were born. Creatures have improved dramatically since the old days, but cheap dudes that draw cards are still some of the most powerful critters in Constructed play. Dark Confidant is the most obvious example of this. Sure, it's just a 2/1 for two mana that has the potential to deal you a ton of damage, but I can barely remember a game where I let my opponent untap with a Dark Confidant and won. 
 

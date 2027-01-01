@@ -146,7 +146,11 @@ render_recovery:
   - Time Stretch
   occurrences: 129
 ---
+<div class="drop-cap">
+
 I've played in two Prereleases and heard stories from lots of other people, and a few themes have emerged. The most consistent of these: cascade is super fun. Several people told me at the Prerelease that they were playing cascade cards even though they weren't sure if they were any good—cascading was just too much fun not to do. (As it turns out, many of them are also very good.)
+
+</div>
 
 ### The Best ... So Far
 

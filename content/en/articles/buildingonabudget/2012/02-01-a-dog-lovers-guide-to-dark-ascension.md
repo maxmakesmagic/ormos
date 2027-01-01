@@ -81,7 +81,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Last weekend, I played Sealed Deck at the Dark Ascension prerelease. I like to take notes on the more deceptively powerful cards, though, and try to find their applications for Constructed.
+
+</div>
 
 The first card that really jumped out at me was [Pyreheart Wolf](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyreheart+Wolf). A 1/1 for three mana might not seem impressive, but the card makes it very easy to attack freely for a couple turns. My Round-1 opponent played [Pyreheart Wolf](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyreheart+Wolf) after a [Darkthicket Wolf](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darkthicket+Wolf) in the first three turns. On the fourth turn, my opponent attacked.
 

@@ -60,7 +60,11 @@ archive_source:
   sha256: 7396a5625db026c9d0cd85d707b1f29c4a52c701925cbafcb95ae606877886a2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 B*etrayers of Kamigawa's* **[Tendo Ice Bridge](https://web.archive.org/web/20050331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tendo+Ice+Bridge)** depicts a literal bridge of ice spanning two walls of Kamigawa's Tendo Peaks.
+
+</div>
 
 ![Tendo Ice Bridge](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tendo+Ice+Bridge)
 

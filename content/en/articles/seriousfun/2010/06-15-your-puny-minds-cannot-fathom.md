@@ -170,7 +170,11 @@ render_recovery:
   - Teysa, Orzhov Scion
   occurrences: 95
 ---
+<div class="drop-cap">
+
 Every so often there comes a time when whatever I'm playing in **Magic** becomes passé—boring. It's not that the idea of whipping out one of my go-to decks isn't appealing or cracking some packs for Draft or Sealed doesn't seem intriguing, it's that I have a gnawing hunger for something a little *different*.
+
+</div>
 
 Usually, to add a little spice to the everyday ordinary I make a little **Magic** sundae with all of my favorite [way-to-play-toppings](/en/articles/seriousfun/2010/03-23-the-greatest-game-yet-to-be-played), piled high. Even then, after enjoying the delicious flavors I crave so often I sometimes pine for a fresh taste: a new, exciting way to ignite my **Magic** palate.
 

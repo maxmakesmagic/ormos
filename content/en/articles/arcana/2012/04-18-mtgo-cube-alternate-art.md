@@ -71,7 +71,11 @@ archive_source:
   sha256: 6196bdca697aafb678f8442ec836f175db8a8ffecc66f5d574083eec84798500
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When the [**Magic Online** Cube](/en/articles/arcana/2012/03-13-magic-online-cube) went live, it contained a number of brand new illustrations for classic cards. And it's time to look at them! Well, some of them, anyway.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/953_oldmanofthesea.jpg)
 

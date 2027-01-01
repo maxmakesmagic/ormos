@@ -156,7 +156,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 [Last week's article](/en/articles/theplaysthething/2006/01-24-around-or-through), brought me enough mail to make me worry that I had made a mistake. While the position I examined wasn't especially complicated, it forced you to consider a lot of possibilities and made it difficult to draw any easy conclusions. While I received a wide variety of questions, there was one suggestion in particular that I didn't adequately consider: Casting the second Paladin en-Vec and then passing the turn without attacking. For now I'm only going to consider the question of whether to attack with the Paladin. 
+
+</div>
 
 Is that a good idea?
 

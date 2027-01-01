@@ -73,7 +73,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Previews of *Eventide* continue today with our final video! In order to be ready for the *Eventide* [Prerelease](/en/articles/event-coverage/undated/magic-the-gathering-prereleases-3) on July 12 and 13, sit back, put your feet up (not in front of the screen), and enjoy... Chroma!
+
+</div>
 
 ### A Planeswalker’s Primer for *Eventide*: Retrace
 

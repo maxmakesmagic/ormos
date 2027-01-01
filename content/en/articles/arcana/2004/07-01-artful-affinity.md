@@ -88,7 +88,11 @@ render_recovery:
   - Gilded Lotus
   occurrences: 1
 ---
+<div class="drop-cap">
+
 [Blinkmoth Infusion](https://web.archive.org/web/20040701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinkmoth+Infusion) untaps all your artifacts at great expense -- unless you have a ton of them. The affinity for artifacts ability is actually depicted in Alan Pollack's art of [Blinkmoth Infusion](https://web.archive.org/web/20040701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinkmoth+Infusion), in the form of small artifacts shown on pedestals behind the magical light shining down on the main artifact in the center.
+
+</div>
 
 And what is that main artifact in the center? [Gilded Lotus](https://web.archive.org/web/20040701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilded+Lotus) -- a very sensible artifact to untap.
 

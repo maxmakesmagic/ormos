@@ -62,7 +62,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 Good news!
+
+</div>
 
 [Duel Decks: Elves vs. Goblins](https://web.archive.org/web/20080513034441/http://www.wizards.com/default.asp?x=magic/expansion/elvesvsgoblins) will be available in the **Magic Online** Store on Monday, November 19th, just three days after its paper release date!
 

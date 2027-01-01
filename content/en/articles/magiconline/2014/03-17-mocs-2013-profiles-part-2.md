@@ -444,7 +444,11 @@ render_recovery:
   - Viper's Kiss
   occurrences: 407
 ---
+<div class="drop-cap">
+
 Last week, [we met our first four participants](/en/articles/feature/2014/03-10-mocs-2013-profiles-part-1) in the **Magic Online** Championship. Our next six hail from three separate continents and five separate countries. We want you to get to know our participants a bit better, so without further ado, here are Bruno, Bing, Anssi, Hannes, Seth, and Lars! 
+
+</div>
 
  
 

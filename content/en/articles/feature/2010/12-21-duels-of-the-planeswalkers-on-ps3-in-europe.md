@@ -76,7 +76,11 @@ archive_source:
   sha256: a1718c9b94726a482f5a66807eb2363476d1b1019dfac6bc4ec05bd616fc7810
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Everything about this announcement has [been said already](/en/articles/arcana/2010/11-23-duels-of-the-planeswalkers-on-ps3), except for this: **[Duels of the Planeswalkers](https://web.archive.org/web/20101221000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=Magic/Digital/DuelsOfThePlaneswalkers.aspx)** is coming to the Playstation 3 in Europe and the Asia-Pacific region! It will be available on Wednesday, December 22.
+
+</div>
 
 So if you've been waiting in your European, Asian, or Pacific home, looking mournfully at your Playstation 3, waiting for **Duels of the Planeswalkers**, you don't have to wait very much longer at all! In fact, you only have to wait until Wednesday, December 22!
 

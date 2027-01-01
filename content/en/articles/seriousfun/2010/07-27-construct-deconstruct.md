@@ -108,7 +108,11 @@ render_recovery:
   - Bribery
   occurrences: 39
 ---
+<div class="drop-cap">
+
 Welcome to a week I've been hoping for since I was invited onboard the SS DailyMTG.com: \[CENSORED\] Week! Oh, wait, that's *next* week (despite how awesome the idea of an actual Censored Week sounds I'm not sure something so provocative is possible).
+
+</div>
 
 So what does that have to do with *this* week, other than apparently bringing out the more mischievous side of my mind? I actually have three distinct, yet interrelated, topics for today—each of which is something I feel everyone can have a part of.
 

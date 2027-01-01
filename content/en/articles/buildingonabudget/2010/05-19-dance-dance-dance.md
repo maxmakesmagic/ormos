@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome back to Building on a Budget. This week I'd like to explore the possibility of a Standard Enchantress deck. [Kor Spiritdancer](https://web.archive.org/web/20100519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Spiritdancer) makes a whole new archetype possible. [Spreading Seas](https://web.archive.org/web/20100519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spreading+Seas), an aura, is arguably the most well positioned card in Standard these days. Decks packing a full count of [Spreading Seas](https://web.archive.org/web/20100519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spreading+Seas) get a huge percentage of wins off the [Spreading Seas](https://web.archive.org/web/20100519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spreading+Seas) alone. I've found it to be very difficult to lose games to Jund where I win the die roll and have a [Spreading Seas](https://web.archive.org/web/20100519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spreading+Seas) in my opening hand. That may seem like a rare occurrence, but it comes up surprisingly often. [Spreading Seas](https://web.archive.org/web/20100519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spreading+Seas) also does an excellent job at turning off manlands in the late-game.
+
+</div>
 
 ![](https://i.ormos.uk/8d/1b/8d1bc528b792ad522988aa545c43d19af4118368a9efd5e4efb4450922f1c349.jpg)
 

@@ -66,7 +66,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 One of the reasons that Legacy is awesome is that there are multiple manaless or near-manaless decks that see play, with this being the newest one. Dredge is the most-played manaless deck, and one- or two-land [Goblin Charbelcher](https://web.archive.org/web/20131104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Charbelcher) makes the rounds as well, but Oops, All Spells! is definitely the coolest. With the release of *Gatecrash*, two specific cards provided enough incentive to play zero lands, and both are members of the Dimir guild.
+
+</div>
 
 [Undercity Informer](https://web.archive.org/web/20131104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undercity+Informer) and [Balustrade Spy](https://web.archive.org/web/20131104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balustrade+Spy) will mill your entire deck, assuming you have declined to add any lands, which may not sound great, but is actually an instant win. You end up with four [Narcomoeba](https://web.archive.org/web/20131104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcomoeba)s in play, which lets you then flashback [Cabal Therapy](https://web.archive.org/web/20131104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) to make sure the coast is clear, and then flashback [Dread Return](https://web.archive.org/web/20131104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dread+Return) on [Angel of Glory's Rise](https://web.archive.org/web/20131104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Glory%27s+Rise). The Angel brings back [Azami, Lady of Scrolls](https://web.archive.org/web/20131104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azami%2C+Lady+of+Scrolls) (of Commander fame) and [Laboratory Maniac](https://web.archive.org/web/20131104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Laboratory+Maniac), after which you tap Azami and win the game. You even have extra [Cabal Therapy](https://web.archive.org/web/20131104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy)s in case you need to put a combo piece you've drawn into the graveyard, or if your opponent has multiple relevant spells.
 

@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Last week I wrote about a combo deck that focused on [Myr Galvanizer](https://web.archive.org/web/20101006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Galvanizer)'s interaction with [Splinter Twin](https://web.archive.org/web/20101006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin). There seemed to be quite a bit of confusion in the forums in reference to some of the things I said. Most of the confusion surrounded a statement I made about [Doom Blade](https://web.archive.org/web/20101006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) being the only non-burn instant-speed removal spell left in Standard. Many readers were confused by this statement. My point was that [Doom Blade](https://web.archive.org/web/20101006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) would probably be the only non-burn instant speed removal that saw any serious play. It seems far-fetched to me that players would opt to play instant speed removal that doesn't deal with [Baneslayer Angel](https://web.archive.org/web/20101006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel) and the [Titans](https://web.archive.org/web/20101006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&name=+%5Btitan%5D&set=%5B%22Magic+2011%22%5D) when they could easily play a sorcery that could actually deal with the bombs. 
+
+</div>
 
 This week I'd like to talk about a new deck that takes advantage of an underestimated enchantment from *Zendikar*. I'm not entirely sure of this deck's origin. I saw different versions of the deck being passed around on Facebook; Mostly by Pat Chapin, so I assume this came from that particular think-tank. Most of those versions played green for creatures like [Birds of Paradise](https://web.archive.org/web/20101006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) and [Fauna Shaman](https://web.archive.org/web/20101006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fauna+Shaman). Personally, I feel that a mono-white version of the deck could fare very well in the new Standard. 
 

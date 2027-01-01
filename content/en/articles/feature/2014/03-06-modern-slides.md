@@ -60,7 +60,11 @@ archive_source:
   sha256: b80d08dd0146da1565e8cb007cd2df66cb4b907eead00fef3c15b27a45987351
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Just two weeks ago I was in sunny Valencia for [Pro Tour *Born of the Gods*](https://web.archive.org/web/20140306000000/https://magic.wizards.com/en/events/coverage/mclaren-weaves-victory-valencia), I can remember it like it was just... a few weeks ago. At the Pro Tour we got a look at Modern and the many competitive archetypes and decks that make up the format, with Shaun McLaren winning it all with his RWU Control deck.
+
+</div>
 
 Well, just a few days from now, Modern will again be in the spotlight at [Grand Prix Richmond](http://www.magicgp.com/). With over 3,000 players registered it's already set to be the largest Constructed **Magic** event ever!
 

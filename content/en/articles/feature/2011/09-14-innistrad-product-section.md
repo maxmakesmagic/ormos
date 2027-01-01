@@ -71,7 +71,11 @@ archive_source:
   sha256: 2073af88355394462b474dbb0b52ca57ff9bac48fdf6db8aa4d5bfa0e8eb40cc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's Wednesday! And that means that the [*Innistrad* Product Section](https://web.archive.org/web/20110914000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/innistrad) has an update! It's got all the *Innistrad* cards that have been officially previewed, and there's more coming every day! And there's an update about the World of Innistrad! And there's another preview card that comes with its own wallpaper!
+
+</div>
 
 The [*Innistrad* Product Section](https://web.archive.org/web/20110914000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/innistrad): do it today!
 

@@ -422,7 +422,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 A long time ago, I remember my first real flying beating: it was on the back of a Serendib Efreet/Clone deck. In retrospect the deck was pretty bad, but it was leagues ahead of where I was in the game at that point. Arabian Nights had already been out for a little bit and before that I had thought that the drawbacks for the cheap blue fliers were too much to make them worth playing. Of course, at that time, most of the people I played **Magic** with had this curious habit of playing a lot of their spells. If you played a counterspell deck, well, you played every countering spell card you owned. We weren't very good, and so this “Painful flier” deck was pretty good against us.
+
+</div>
 
 ![](https://i.ormos.uk/05/a8/05a8953946f00d15ccd53f9871187e232da0238035ac1fbd320762f78f04ffca.jpg)*Arabians* was really the beginning of Blue's long history of undercosted high-powered fliers. A lot of these cards come with some kind of small (read, *major*) hitch, but that didn't keep them from seeing play. Take Serendib Djinn, for example – a 5/6 flier for a mere four mana. One playgroup I know nicknamed the Djinn “the needy girlfriend”. It seemed to them that the Djinn was just like Mike D's girlfriend - “Fish again?” she'd whine, and hit him. The thing about the Djinn, even if it hits you for three damage because you fed it fish, somehow it would still do such an incredible amount of damage so fast, it didn't really matter.
 

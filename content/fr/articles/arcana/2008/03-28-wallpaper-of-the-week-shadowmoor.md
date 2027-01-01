@@ -63,7 +63,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 Retrouvez dans ce fond d'écran tout le style de Sombrelande avec les illustrations de Jim Murray, Izzy, Matt Cavotta et rk post. 
+
+</div>
 
   
 

@@ -76,7 +76,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Kathleen, Graham, and Cameron team up to face Xenagos in the epic conclusion to the Hero's Path! 
+
+</div>
 
   
 

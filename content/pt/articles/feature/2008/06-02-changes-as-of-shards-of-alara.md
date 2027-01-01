@@ -63,7 +63,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 A partir da coleção *Fragmentos de Alara*, que será lançada em 3 de outubro de 2008, a Wizards of the Coast estará introduzindo uma série de mudanças ao jogo de estampas ilustradas **Magic: the Gathering** e seus produtos publicados. Abaixo está uma lista abrangente das mudanças que estão sendo feitas. 
+
+</div>
 
 ### Mudanças no produto de estampas ilustradas
 

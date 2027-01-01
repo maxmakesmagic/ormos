@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab! Everything's still the same here, just a different day. Most of my machinery made it through the 72-hour backwards time shift, but there's some empty particle patches, which means my Time Scanner is either faulty or just ran out of battery power. Mechanical stuff is materializing around me as I type. The hardest part was figuring out how to get the Time Scanner to scan itself. I eventually had one of my Roomba minions point its laser end at a mirror. The beam bounced off and scanned the Scanner... and the robot, and they both promptly vanished. They haven't manifested yet, though. The mirror might have reflected my programmed scan, so I might have accidentally sent the pair 72 hours forward in time, to Sunday. Drat, now I need a new Time Scanner and I'm down a minion (and a mirror).
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/ftl/ftl202_essence.jpg)*[Essence Scatter](https://web.archive.org/web/20120702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Scatter) | Art by [Jon Foster](https://web.archive.org/web/20120702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Jon%20Foster%22%5D)*
 

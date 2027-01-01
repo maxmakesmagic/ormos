@@ -73,7 +73,11 @@ Follow the tournament as it happened at the [Sideboard Online](https://web.archi
 *   [Matt Linde, Semifinalist](https://web.archive.org/web/20080814000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_champdeck1999_themedeck#deck3 "Click to view 'Golgari Deathcreep'.")
 *   [Jakub Slemr, Quarterfinalist](https://web.archive.org/web/20080814000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_champdeck1999_themedeck#deck4 "Click to view 'Golgari Deathcreep'.")
 
+<div class="drop-cap">
+
 The *1999 World Championship* decks offer you the chance to examine and play with the best **Magic** decks in the world today. Each deck contains some of the most powerful cards in the Standard environment, and the expert strategies that will keep you on the cutting edge of competitive play.
+
+</div>
 
 ### Famous Players
 

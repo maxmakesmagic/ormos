@@ -78,7 +78,13 @@ render_recovery:
   - Thoughtcast
   occurrences: 34
 ---
-![](https://i.ormos.uk/88/2a/882ae57b9f740540e060c239143103b2f3fa0e9635b06dbde438d21aa534ddd5.jpg) Toronto player JingPeng Zhang was playing an unorthodox March of the Machines deck with Obliterates. His deck featured counter magic, mass removal, card drawing, and Darksteel Pendants. To support all the different colors (Wrath, Obliterate, Condescend) he had to run Grand Coliseums and *Mirrodin*'s Cores. The only card that mattered for him in this match-up was March of the Machines. It could single-handedly wipe out all of Murray's mana while giving himself an army of indestructible Pendants and Ingots.
+![](https://i.ormos.uk/88/2a/882ae57b9f740540e060c239143103b2f3fa0e9635b06dbde438d21aa534ddd5.jpg)
+
+<div class="drop-cap">
+
+Toronto player JingPeng Zhang was playing an unorthodox March of the Machines deck with Obliterates. His deck featured counter magic, mass removal, card drawing, and Darksteel Pendants. To support all the different colors (Wrath, Obliterate, Condescend) he had to run Grand Coliseums and *Mirrodin*'s Cores. The only card that mattered for him in this match-up was March of the Machines. It could single-handedly wipe out all of Murray's mana while giving himself an army of indestructible Pendants and Ingots.
+
+</div>
 
 Murray had faced down more than his share of artifact hatred all weekend long and the 2001 Canadian National team member (and 2004 member for that matter) had the extra advantage of playing with a handful of non-artifact lands to fight through a March and Mana Leaks to keep it off the table.
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: 10e51a22a60e673f1727b75fb8300c8c94701f846af55ff1655fdcbbf663ff90
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There were 285 cards in *Limited Edition Alpha*, the first **Magic: The Gathering** core set. Only 250 of those cards were reprinted in *Revised*. And only 211 of *those* cards were in *Fourth Edition*. With each core set, the number of cards that had been in every core set went down. Here are the numbers so far:
+
+</div>
 
 > ***Alpha*** : [285](https://web.archive.org/web/20120613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&set=%5B%22Limited+Edition+Alpha%22%5D&type=+!%5B%22Basic%22%5D)  
 > ***Revised***: [250](/en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-32)  

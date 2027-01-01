@@ -71,7 +71,11 @@ archive_source:
   sha256: 1792a5b0c233cc71eda056f31b1ef24b977a44d0c0630bcea269bc0d2ac6a285
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Ryan Yee's Moonmist, from [*Innistrad*](https://web.archive.org/web/20110902000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/innistrad). Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

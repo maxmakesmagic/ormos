@@ -68,7 +68,11 @@ archive_source:
   sha256: 7339a612d521e73da95e8e46cacca885006b296f74785877c3a3394a9fe007c1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 On Monday, February 23 at 9:00 am PST, *Conflux* goes on sale in the Magic Online store.
+
+</div>
 
 NOTE: *Conflux* becomes legal in ALL Constructed formats the day it goes on sale (February 23). All casual rooms, constructed queues, and Premier Events will use *Conflux* starting on February 23. 
 

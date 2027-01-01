@@ -84,7 +84,11 @@ render_recovery:
   - Here
   occurrences: 11
 ---
+<div class="drop-cap">
+
 So I had this crazy idea of doing a column with director's commentary of a previous article. The perfect choice seemed to be [80,000 Words](/en/articles/makingmagic/2006/08-07-80-000-words-2), my eighty-picture photo tour of Wizards as it had very few words (the least of any article I've ever done). If all this sounds unfamiliar to you, that's because you missed [my column from two weeks ago](/en/articles/makingmagic/2008/11-24-80-000-words-with-directors-commentary-3) where I did part I of my director's commentary article. (Seriously, read it first if you haven't already.) Why did I break it up into two parts? Well, apparently the old dictum is true—pictures get much more done than words.
+
+</div>
 
 When last we left our tour, I was just about to take you all to the best floor in the building, floor 3. Why is floor 3 the best floor? If you don't know the answer to that you just haven't been reading long enough to figure out how large my ego actually is. Yes, floor 3 is the home of R&D. What floor could be more compelling than that? If nothing else, I have a lot more to say about floor 3 than any of the other three floors. But enough of my chatting without pictures. Onward!
 

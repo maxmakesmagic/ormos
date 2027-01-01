@@ -86,7 +86,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/38/55/3855da6d6662fecf9e15bd6fc433abe7c9ae97c4575e028cff4ac757bf92a531.jpg)
 
+<div class="drop-cap">
+
 For many years I considered Armao's Pizza on Euclid Avenue to be the best pie around. At that time I was a straight up extra-cheese and pepperoni guy, and Armao's was super-generous with the mozzarella. It was the finest. Then the store next door caught on fire and the entire building burned to the ground. I thought for sure Armao's would resurface, the Pizzeria of Bogardan. But it never did. I was really bummed out, because my favorite pie was no more. Other places just could not compete with the mounds of mozz that Papa Armao slung on his pies. It was a long time before this pizzaphile was willing to declare a new fave.
+
+</div>
 
 But it happened. Unbeknownst to me, I was secretly not a cheese man (pizza-ly speaking.) I was a pineapple man. “What? How can this be? Pineapple isn't even on the Official Registry of Toppings!” That's right. Somewhere down the road I had myself a slice of bacon, cinnamon and pineapple pizza (sometimes known as a Hawaiian pizza.) My Italian forefathers turned over in their graves. But there it is.
 

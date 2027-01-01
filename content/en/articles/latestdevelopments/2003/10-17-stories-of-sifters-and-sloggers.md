@@ -309,7 +309,11 @@ render_recovery:
   - latestdevelopments@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 This week I would like to continue my tour of decks you will *not* see at [States](https://web.archive.org/web/20090601214343/https://www.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/champs) next weekend. I don't mean to give you the impression that we make the cards worse every time we find a good way to use them. In fact, we tweak numbers to make cards *more* powerful at least as often as we tweak numbers to make them worse. However, I've discovered over the years that people seem to enjoy hearing how broken things might have been, so that's what this article is about.
+
+</div>
 
 [Last week](/en/articles/latestdevelopments/2003/10-10-future-future-mirrodin) I talked about a Mindslaver deck that was designed to monopolize all the turns in a game. Well, that wasn't the only deck we built for that purpose. (The FFL was quite weird and different when we were testing *Mirrodin* – the open-ended nature of design, especially all the engine cards, had us testing quite a weird assortment of decks. It was quite a lot of fun, actually.)
 

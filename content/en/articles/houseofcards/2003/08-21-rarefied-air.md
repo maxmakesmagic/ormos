@@ -668,7 +668,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 As is often the case, I've blindly stumbled into a theme this week. I have two themes, in fact: one intentional, one accidental. My intention this week was to highlight some of the very clever decks that I've encountered in the course of my own goofy deck crusading. The bizarre side effect is that each deck has 8 billion rares.
+
+</div>
 
 I'll get complaints for that. I know it. The point of this column (besides being an outlet for subliminal anti-McDonalds propaganda—go back eight weeks and read every 53rd letter of the column) is to present interesting casual decks that you, gentle reader, can try out yourself. When one of these decks contains Decrees of Justice, Eternal Dragons, Wraths of God, and Riptide Replicators (and one of them does), it's not particularly accessible for most players to reproduce. Oops. I'd suggest that these decks be something to aspire to, but then the message boards will be flooded with people accusing me of \*gasp\* trying to promote the sale of **Magic** cards, almost as if I \*double gasp\* work for Wizards of the Coast. So instead, let me present these decks for entertainment purposes only, kind of like a psychic hotline. Madame Zenda said that doing so would lead me to true love and financial security.
 

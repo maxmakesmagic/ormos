@@ -135,7 +135,11 @@ render_recovery:
 ---
  ![Baku Altar](https://i.ormos.uk/01/80/0180e4cecffe85d44a80a9055a7eed31a7b27a14ec6a2febb2d2e5ca20b6d639.jpg) 
 
+<div class="drop-cap">
+
 The art description for that *Betrayers of Kamigawa* spirit-generating artifact, **Baku Altar**, calls for a "*mikoshi*" or "palanquin shrine" shaped like a *baku*. 
+
+</div>
 
 The *baku* are composite creatures from Japanese mythology: sometimes they sport the head of an elephant and the body of a lion. As you know, the baku in *Betrayers of Kamigawa* (Blademane Baku, Petalmane Baku, Quillmane Baku, Skullmane Baku, Waxmane Baku) are a cycle of spirits that gain abilities as you use Arcane magic. 
 

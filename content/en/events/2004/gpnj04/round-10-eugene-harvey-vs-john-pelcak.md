@@ -69,7 +69,11 @@ render_recovery:
   - Isochron Scepter
   occurrences: 16
 ---
+<div class="drop-cap">
+
 Eugene Harvey is playing Vial Affinity and started day one out with a 9-0 record. Eugene is a former U.S. National Champion and this TOGIT member has had great success with the winning deck from Grand Prix: Orlando. He is playing against John Pelcak, who is also 9-0 and in second place overall. He is playing a Red/Green deck with a lot of artifact spot removal built to deal with the vast number of Affinity decks played in this format. John is a player from the Minnesota and recently finished seventh at Pro Tour: Seattle with his teammates Tim Aten, and Rookie of the Year competitor Gadiel Szleifer.
+
+</div>
 
 ### Game 1
 

@@ -61,7 +61,11 @@ render_recovery: []
 ---
 ### Gabriel Nassif vs. Luis Scott-Vargas
 
+<div class="drop-cap">
+
 So the last time I sat at the end of a feature match table between these two, there was $40,000 on the line, and it took a miracle called-shot [Cruel Ultimatum](https://web.archive.org/web/20100220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Ultimatum) from Nassif to take down Scott-Vargas's Black-White Tokens deck. With both players sitting atop the standings at undefeated here in San Diego, this round may be a preview—albeit a draft-flavored one—of another Finals battle royale to come. 
+
+</div>
 
 ### Game 1
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: c4cab6de7c91654ba5c8e818361d7981411a065f854b71b9df2b15d992b68eb9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I get a lot of email from readers asking me questions about the thought process that goes into card design. Sometimes readers inquire as to the thinking behind certain policy decisions. Sometimes I make something up but mostly I just send back a virtual shrug and explain that I am a lowly freelance writer without a window into the inner workings of Wizards.
+
+</div>
 
 That is not to say that I don’t wonder about said thought processes myself. I have been particularly intrigued with the machinations of designing an artifact set like *Mirrodin*. I imagine there are three basic components that you need to consider. The first component is obviously the artifacts themselves. We have already seen two twists on traditional artifacts with the previews of the [artifact lands](/en/articles/latestdevelopments/2003/09-05-when-artifacts-arent-spells) and [equipment](https://web.archive.org/web/20030917000000/http://archive.wizards.com/default.asp?x=mtgcom/feature/171).
 

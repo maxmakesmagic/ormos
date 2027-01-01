@@ -81,7 +81,11 @@ It's just getting to nine and this is the only the start of round seven. Survivi
 
 ### Game 1
 
+<div class="drop-cap">
+
 Lacroix won the coin toss and chose to make Canu go first. He got what he hoped as Canu was forced to mulligan. The first couple of turns were fairly uneventful as both players ramped up with myrs. Canu used his to drop another Myr and Empyrial Plate. Lacroix matched rares as the near invincible Troll Ascetic put in an appearance.
+
+</div>
 
 With five mane available Canu dropped a Skyhunter Cub and another piece of equipment - a Mask of Memory. Lacroix smashed with the Ascetic and added an Enforcer.
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: dc9781a832d43251cb9f466250babb76881b6dcbff54896b2be18f0e906a2c24
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Not long after getting home from [Pro Tour–Kobe](/en/articles/event-coverage/undated/merkels-time-is-now-2) I received an instant message from Greg Weiss (of Elemental Bidding fame):
+
+</div>
 
 > *Greg: I am really glad I woke up to watch the finals of the Pro Tour. Otherwise I might have been upset about the winner.*
 

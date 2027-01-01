@@ -71,7 +71,13 @@ render_recovery:
   - Vulshok Berserker
   occurrences: 18
 ---
-![](https://i.ormos.uk/b3/88/b38827577acaf47af01034cfa8f71a241a5e7582ef1b488f073e34f04bc24f7b.jpg) That one of these two players will be playing under the Sunday spotlight should come as no surprise. Budde is only the best player ever, and Mike Turian is called one of the greatest Limited minds in history. The problem is, this is the last round, and only one of these players can earn the points necessary to make the Top 8. Two men enter, one man leaves. Bust a deal, face the wheel.
+![](https://i.ormos.uk/b3/88/b38827577acaf47af01034cfa8f71a241a5e7582ef1b488f073e34f04bc24f7b.jpg)
+
+<div class="drop-cap">
+
+That one of these two players will be playing under the Sunday spotlight should come as no surprise. Budde is only the best player ever, and Mike Turian is called one of the greatest Limited minds in history. The problem is, this is the last round, and only one of these players can earn the points necessary to make the Top 8. Two men enter, one man leaves. Bust a deal, face the wheel.
+
+</div>
 
 Budde was first on the board with Soldier Replica, while Turian Raised the Alarm and made a Wizard Replica. Soon he had Viridian Longbow shooting down Budde's men. Budde put the kaibosh on that and hoped to get his Vulshok Gauntlets working, but before he could do any real damage, Rustspore Ram took them down.
 

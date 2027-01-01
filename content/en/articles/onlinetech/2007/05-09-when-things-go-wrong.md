@@ -1176,7 +1176,11 @@ render_recovery:
   - Magus of the Disk
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I own exactly one computer: my trustworthy laptop. It has been a good pal; it has accompanied me in many journeys, allowing me to write articles even when I'm away to participate in a **Magic** tournament somewhere in the far side of the world. But that all changed when I arrived in [Stockholm](/en/events/2007/gpsto07/enter-the-russians) last Friday. Happy with the free wireless Internet, I opened up my laptop and pressed the 'on' button. Nothing happened. I tried again, but once again to no avail. I didn't even get a strange error message on the screen. Not even a single one of the indicator lights blinked. My laptop was dead as a stone. Not the best start for the weekend.
+
+</div>
 
 On Saturday, I received a weak Sealed Deck pool and went 1-3 drop. I also made a couple play mistakes that didn't help my record. And now it's Sunday. Right now I am typing this on Ruud Warmenhoven's laptop. After tossing out my roommate Roel van Heeswijk's laptop, which didn't have Excel and couldn't run **Magic Online** for some reason (as if I hadn't already had enough setbacks this weekend), Ruud offered some hope. Thanks man! 
 

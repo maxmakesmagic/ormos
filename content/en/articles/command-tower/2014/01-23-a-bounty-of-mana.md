@@ -105,7 +105,11 @@ render_recovery:
   - Counterspell
   occurrences: 42
 ---
+<div class="drop-cap">
+
 There are far too many artifacts that generate mana available in Commander to cover in just one article.
+
+</div>
 
 ![](https://i.ormos.uk/9a/14/9a14c713fc6f0bf3b3a8e76638f33b6e956c587279de265f2eb055b3a5eed113.jpg)
 

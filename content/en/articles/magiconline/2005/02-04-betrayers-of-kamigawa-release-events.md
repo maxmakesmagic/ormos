@@ -69,7 +69,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Monday, February 28 9:00 am PST, *Betrayers of Kamigawa* goes on sale in the MTG:O store.
+
+</div>
 
 NOTE: *Betrayers of Kamigawa* becomes legal in ALL Constructed formats the day it goes on sale (February 28). All casual rooms and constructed queues will use *Betrayers of Kamigawa* starting on February 28. Constructed Premier events will not run until March 8 and will use *Betrayers of Kamigawa* starting on that date.
 

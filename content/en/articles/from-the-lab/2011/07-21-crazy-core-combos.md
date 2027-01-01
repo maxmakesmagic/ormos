@@ -175,7 +175,11 @@ render_recovery:
   - Scepter of Empires
   occurrences: 146
 ---
+<div class="drop-cap">
+
 Excuse that blight of a title. When the dog days of summer get to me like they are currently, I tend to be irritable and bored. Oh sorry, I'm supposed to fall into my usual programming and welcome everyone back to the column. My bad. I enjoy breaking in and out of this **Magic**al Matrix. You would too, if you were the One. (PS: Flying is awesome.)
+
+</div>
 
 Welcome back to the Lab, ladies and gents. This week it appears to be none other than Core Set Week—an apt choice, considering ***Magic** 2012* was unleashed to the public quite recently.
 

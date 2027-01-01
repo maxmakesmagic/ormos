@@ -84,7 +84,11 @@ archive_source:
   sha256: 4374da015df94bb628dfc879ffb1434b32997e9bf9031d654220ad5b6fe80aaf
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Quick quiz: In a mono-white deck with all [Plains](https://web.archive.org/web/20080704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains), what's the difference between a pair of 4/4 creatures costing ![4 generic mana](/assets/mana/colorless4.svg)![Green or white mana](/assets/mana/green-white.svg) and the same pair of creatures costing ![Green or white mana](/assets/mana/green-white.svg)![Green or white mana](/assets/mana/green-white.svg)![Green or white mana](/assets/mana/green-white.svg)![Green or white mana](/assets/mana/green-white.svg)![Green or white mana](/assets/mana/green-white.svg)? Up until *Eventide*, the answer was: "Nothing." Then add *Eventide* and its ability word "chroma" to the mix. Now the answer is: "The pair of ![Green or white mana](/assets/mana/green-white.svg)![Green or white mana](/assets/mana/green-white.svg)![Green or white mana](/assets/mana/green-white.svg)![Green or white mana](/assets/mana/green-white.svg)![Green or white mana](/assets/mana/green-white.svg) creatures just became 9/9s."
+
+</div>
 
 You've seen chroma previewed [on video](/en/articles/arcana/2008/07-01-eventide-video-2-chroma) and in [Kelly's article](/en/articles/seriousfun/2008/07-01-the-crux-of-the-matter). One thing to notice is that chroma is incredibly open-ended. Sometimes it counts mana symbols on the board. Sometimes it counts mana symbols in your hand. Sometimes it counts mana symbols in your library. Chroma can appear on sorceries, creatures, enchantments, or any card type at all.
 

@@ -92,7 +92,11 @@ archive_source:
   sha256: bc14a0982b80eab7e72e392e54128b792a18c8e744fe62f24b6f37f1e1e1bbd1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Gates Week, where we'll be talking about the common dual land cycle from the *Return to Ravnica* block. I already explained how they got designed during [*Return to Ravnica* previews](https://web.archive.org/web/20130520000000/https://magic.wizards.com/en/node/656361), so I decided to use this theme week to explore them from a different context. I often use this column to look at large holistic macro issues, but sometimes I like to do the opposite and give all the details I can on a very small micro issue. That issue today: the design of the common dual lands.
+
+</div>
 
 ### Promised Lands
 

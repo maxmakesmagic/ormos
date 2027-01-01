@@ -71,6 +71,10 @@ archive_source:
   sha256: 74bb335f440dfa7eae7360055c0b9b4a2a85c1c788522ae863dc3957bb44bf6a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 M*asters Edition II* is live on **Magic Online**! And the FAQ is live [right here](https://media.ormos.uk/30/6c/306c3a325491a7067e4af5bc82bff382d70b9b09f11236d74ac299a287c376ca.txt).
+
+</div>
 
 Enjoy!

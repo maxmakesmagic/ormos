@@ -204,7 +204,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 One part of the card creation process that falls under the watchful eye of development teams, almost by default, is how the final versions of cards will actually look. That is partly because of timing--these issues tend to come to a head during editing and typesetting, during which development is still tuning power level; but mainly because development's role at its core is figuring out the *presentation* of upcoming **Magic** releases. We are constantly trying to perfect the play experience, which goes far beyond card text and rules changes and mana costs. Do themes come through? Does the set make sense? Do the cards communicate exactly what we want them to? These are all questions development tries to answer. So while we're not the ones writing reminder text for new keywords, or coming up with rules changes to accommodate the upcoming set, or designing card frame overhauls like the one for *Eighth Edition*, or coming up with new frames altogether for things like the *Champions of Kamigawa* flip cards, we are the pains-in-the-butt that get to scrutinize them all. We have to look at each change or new idea through the eyes of players to determine how well it will all work.
+
+</div>
 
 Don't get me wrong, design thinks about these things as well for sure. In fact, design is usually responsible for brainstorming many of the wacky ideas that are then tuned and implemented by the art team, the templating team, and so on. One big issue that the *Ravnica* design team faced was making sure that players would understand what *Ravnica* was about just from looking at cards. But would they? The overarching structure of the set--"the guild model"--would only be apparent from looking at the set as a whole, not necessarily from opening a few booster packs. The keywords had no thematic connection, and you may not even immediately realize that only four multicolored pairs are represented. We talked long and hard about different ways to give the set a "feel" that would come through even in a small sample size.
 

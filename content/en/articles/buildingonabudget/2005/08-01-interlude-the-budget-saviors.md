@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Today is all about lists. 
+
+</div>
 
 The first list concerns the name of my modified Spirit Flames deck, which I finished up [last week](/en/articles/buildingonabudget/2005/07-25-spirit-flames-hana-kami-freedom). You all came up with a lot of creative ways on the Message Boards to boil the deck's essence down to a short, catchy name. Of the many suggestions, I had five clear favorites. Keep in mind that in some cases I didn't take the exact name suggested so much as the spirit (heh, I'm so punny) behind it:
 

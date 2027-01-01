@@ -84,7 +84,11 @@ archive_source:
   sha256: e677449a5edfcdd529acbb55058807d3bc6b9755bc2287983fb691de4d67d268
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I'm not going to be talking about Demons this week (There are only a handful of Demon cards in existence, and I believe the rest of our writers have said every interesting thing there is to say about them...), but I will be talking development. But first...
+
+</div>
 
 ### Magic R&D Intern Position Available
 

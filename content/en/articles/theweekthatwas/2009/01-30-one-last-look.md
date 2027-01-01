@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: e969edaa7b7915d9264f7fd959665726442a62c745b8ab7a25d83c96043b5c64
 ---
+<div class="drop-cap">
+
 If you are like me you have been checking the *Conflux*[Visual Spoiler](https://web.archive.org/web/20090130000000/https://magic.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/conflux/spoiler) on a daily basis for the past few weeks to get your brain around the new cards that we will all be playing with at the [Prerelease](https://web.archive.org/web/20090130000000/https://magic.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prereleases) this weekend. I don't know about you but I have never been able to get my head around a list of cards quite the same way as I can with that tantalizing visual buffet of cards that have been previewed on this site, different magazines, blogs, columns, and the mysterious "various sources."
+
+</div>
 
 Goldflinger
 

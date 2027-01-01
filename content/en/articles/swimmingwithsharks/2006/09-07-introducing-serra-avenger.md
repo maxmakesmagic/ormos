@@ -80,7 +80,11 @@ archive_source:
   sha256: 8f60e08f8a5c0989014ea3ecdefa39692cad7239dd93681425e4a82164731b5f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In **Magic** there are a very few really iconic Fantastic Creatures. [Vesuvan Doppelganger](https://web.archive.org/web/20060907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vesuvan+Doppelganger) is on the back of some tee shirts, and [Hurloon Minotaur](https://web.archive.org/web/20060907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hurloon+Minotaur) somehow became the poster boy (bull) of the 1990s, but among the tournament caliber Fantastic Creatures, one veteran of Alpha flies head and shoulders (and cleavage, and wings of light, and sword of faith) above all others: [Serra Angel](https://web.archive.org/web/20060907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Angel).
+
+</div>
 
 ![Serra Angel](https://i.ormos.uk/cd/6d/cd6d32cd30e69749858b0124e1d46d5ab1cb4c92df3e4a93f8c8b98068973f33.jpg)
 

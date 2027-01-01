@@ -149,7 +149,11 @@ render_recovery:
   - Day of Judgment
   occurrences: 123
 ---
+<div class="drop-cap">
+
 Welcome to another edition of From the Lab! I should start off by mentioning that the results of the Build-Around Contest will not be announced this week. I'm very sorry about this, but rest assured that they will be here in approximately two weeks (leaving room for a scheduled theme week.) The reason for this is I just haven't cobbled together the best of the best yet. I have loved what I've read thus far, so no worries, you all definitely made my contest-loving (and results-reading) side happy. 
+
+</div>
 
 So what shall we expect today, on yet another auspicious non-theme week at From the Lab? There are so many themes riddled throughout *Scars of Mirrodin*, after all, so I could focus on one of those (effectively creating my own theme week. Ha!) The problem with this is I run the risk of short-changing myself when that theme becomes an actual theme week down the road (Negative Ha: Ah!)
 

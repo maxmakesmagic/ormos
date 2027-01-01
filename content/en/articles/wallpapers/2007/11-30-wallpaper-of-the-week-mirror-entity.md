@@ -59,7 +59,11 @@ archive_source:
   sha256: 84ba591bb1126f9ec8afafd82834b53658b3458fa820a45cf5e0c720044bac67
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Zoltan Boros & Gabor Szikszai's **[Mirror Entity](https://web.archive.org/web/20071130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Entity)** from the *Lorwyn* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/a0/c2/a0c2c3434d73eed5ecc5687891f6d5518cd02192dd3de9ce152b2f02689c2538.jpg)
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: 1b58b132fd2166165bbe610903f8de2fbee5751f0cbedc046e5cc3fa8e8c6222
 render_recovery: []
 ---
+<div class="drop-cap">
+
 T*he meek shall inherit the Earth. But not Dominaria.*
+
+</div>
 
 Play with a favorite classic block and compete for great prizes!
 

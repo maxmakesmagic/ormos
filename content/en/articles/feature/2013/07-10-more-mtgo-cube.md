@@ -62,7 +62,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/7b/4d/7b4dd8c13d52367e43a57812eba469a60ef08c8087691006e66ba65d1d59c921.jpg)
 
+<div class="drop-cap">
+
 Ever since Cube hit **Magic Online**, it's been a hit. We've iterated on the card list a few times with some sweeping changes during *Gatecrash* and now it's coming back with just a few updates from *Dragon's Maze*.
+
+</div>
 
 Starting when **Magic Online** returns from downtime on July 17, 2013, you'll be able to join **Magic Online** Cube events. For the prize payout, players will receive *Rize of the Eldrazi* booster packs!
 

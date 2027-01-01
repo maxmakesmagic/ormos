@@ -48,7 +48,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/4f/b1/4fb139104f583421b5e5acca268d89ef4e236fdfe61ece9bce9bf13ff0436e8b.jpg)
 
+<div class="drop-cap">
+
 Congratulations to Grand Prix Toronto Champion Willy Edel!
+
+</div>
 
 Yes, Edel played Jund, making it the third Modern Grand Prix in a row won by [Tarmogoyf](https://web.archive.org/web/20170803151836/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) and friends, but not looking deeper than that would be a mistake. Not only was Edel's take on Jund truly innovative—[Lotus Cobra](https://web.archive.org/web/20170803151836/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Cobra) and [Thundermaw Hellkite](https://web.archive.org/web/20170803151836/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundermaw+Hellkite)!—but the tournament was littered with a variety of archetypes.
 

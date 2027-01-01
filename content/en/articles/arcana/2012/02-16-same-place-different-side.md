@@ -88,7 +88,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 6
 ---
+<div class="drop-cap">
+
 When *Innistrad* introduced double-faced cards to **Magic**, we did [an arcana](/en/articles/arcana/2011/09-21-the-two-sides) that showed how some of the cards showed exactly the same location on each side. *Dark Ascension* doesn't have as many precse images like that, but it does have Huntmaster of the Fells, who moonlights (ha!) as a Ravager.
+
+</div>
 
 ![](https://i.ormos.uk/11/90/119054ab474c59f16a63e735f377e5ad37bb89de401a2d204fef9667428a6035.jpg) 
 

@@ -74,7 +74,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Not all Commander questions come directly to me.
+
+</div>
 
   
   

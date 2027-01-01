@@ -108,7 +108,11 @@ render_recovery:
   - Trostani, Selesnya's Voice
   occurrences: 48
 ---
+<div class="drop-cap">
+
 We've seen dedicated Miracle decks before, most notably in [Pro Tour *Avacyn Restored*](/en/events/2012/ptavr12/angels-carry-hayne-to-miraculous-victory), but also in Legacy. They've always been WU Control decks. Today's deck uses the X spell miracles, Entreat the Angels and Bonfire of the Damned, to go over other midrange decks, sporting a healthy three different Keyrunes (on top of the ubiquitous Farseek) to build up to large miracles in a hurry. 
+
+</div>
 
  ![Terminus](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Terminus&options=) 
 

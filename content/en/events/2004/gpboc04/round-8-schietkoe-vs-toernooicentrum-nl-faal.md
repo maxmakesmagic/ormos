@@ -81,7 +81,11 @@ render_recovery:
   - Spikeshot Goblin
   occurrences: 35
 ---
+<div class="drop-cap">
+
 Last year Grand Prix Amsterdam was a bit of a disappointment for the Dutch as they managed to put only one player, Kamiel Cornelissen as part of a predominantly US team, into the top 4. This year the rosters have changed and the Dutch teams have really stormed the tournament. In the last round the Schietkoe team of former World Champion Tom van de Logt and the lesser known Cornelissens are taking on the Toernooicentrum.nl/faal team of experienced Dutch player Bram Snepvangers, Ruud Warmenhoeven and Didier Deurloo for the honour of going into the draft day tomorrow with an 8-0 record.
+
+</div>
 
 I followed the seat B clash of Tom van de Logt vs Bram Snepvangers.
 

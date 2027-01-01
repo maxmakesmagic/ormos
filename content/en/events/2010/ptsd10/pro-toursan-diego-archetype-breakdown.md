@@ -63,7 +63,11 @@ render_recovery: []
 
   
 
+<div class="drop-cap">
+
 There were two questions on everyone's mind as the **Magic** world prepared for Pro Tour–San Diego: what would the impact of *Worldwake* be on Standard, and what was the Allies deck the Japanese were rumored to be brewing? We've patiently toiled through all the data from 413 contestants this weekend to bring you the cold hard numbers.
+
+</div>
 
 The Allies deck, it turned out, was either a ruse or a mis-classification. At Grand Prix–Oakland, a number of card dealers mentioned that numerous Japanese players had been scooping up various Ally cards from both *Worldwake* and *Zendikar*. That led to rampant speculation that players from the country, famous both for wacky decks and top Pro Tour talent, had come up with a strategy no one else was even talking about. Either the Japanese have pulled off the greatest ruse in Pro Tour history or they abandoned the idea altogether, because no Ally decks sat down to battle in San Diego.
 

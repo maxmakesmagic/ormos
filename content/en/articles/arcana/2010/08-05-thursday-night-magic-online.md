@@ -70,7 +70,11 @@ archive_source:
   sha256: 04cb929cf6ecd6f3a62eace0931b8b77b12915f2985f4ba1bf68fb9d9576b750
 render_recovery: []
 ---
+<div class="drop-cap">
+
 So. Thursday, right? What a drag. It's a whole day until Friday Night **Magic**. What to do, what to do ...
+
+</div>
 
 Well, guess what? You could be playing **Magic** right now! Probably! Depending on when you read this!
 

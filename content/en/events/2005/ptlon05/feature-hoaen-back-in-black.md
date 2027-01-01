@@ -79,7 +79,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/71/88/7188e1a7d8beaa1c2614c2a472624a6e0e8f87860e7de3776379772fbc892b05.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Rich looked to continue his winning ways after starting 3-0.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 For Friday's second draft, Richard Hoaen found himself at table number two, having won his previous table. His competition to do the same included a few names that might make that task a little trickier.
+
+</div>
 
 To his direct right sat Tsuyoshi Fujita, the man who first showed how formidable Japanese magic players could be by leading a charge that so many have followed. Feeding Fujita sat Eugene Harvey, former U.S. National Champion and the man whose play skill warps testing with such regularity that it has been named the "Eugene Harvey Effect." Tough crowd. The good thing about having such good players feeding him though is that it means that signals should be all the clearer, and the chances of getting in a nasty fight for colours is diminished.
 

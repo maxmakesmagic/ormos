@@ -68,7 +68,11 @@ archive_source:
   sha256: 3de05227f12cf8c3596ee952e3ec64a3f8b28e179a4374f2bd14716d59bfd276
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There were a lot of questions coming into this weekend. With Modern mixed up thanks to the banning of a certain Shaman and the return of one nasty Nacatl and the most bitter of blossoms, no one was quite sure what the weekend would bring.
+
+</div>
 
 Modern, once thought stagnant, was suddenly and irrevocably, incredibly intriguing.
 

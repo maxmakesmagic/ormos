@@ -295,7 +295,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Nameless Inversion" src="https://i.ormos.uk/21/86/2186325f1a41153fc8b0ca4c4d0dc3a34dfe2edbcb3a90ea40113a8720c28c95.jpg"></a></figure>
 
+<div class="drop-cap">
+
 Let's get right down to it. What's the flavor of the tribal type? This:
+
+</div>
 
 Nothin'.
 

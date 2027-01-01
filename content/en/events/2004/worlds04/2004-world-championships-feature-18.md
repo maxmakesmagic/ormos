@@ -93,7 +93,13 @@ render_recovery:
   - Crystal Shard
   occurrences: 38
 ---
-![](https://i.ormos.uk/fe/0e/fe0e9c1b03c02419c40997bbac9be95e70881dacb332f59d4b3e0e85b4e4a754.jpg) The Brockafellers ran over the competition during Pro Tour-Boston. While they didn't have as much success in Seattle, two of the Brockafellers were in good position to make a run to become World Champion going into the first draft of the day.
+![](https://i.ormos.uk/fe/0e/fe0e9c1b03c02419c40997bbac9be95e70881dacb332f59d4b3e0e85b4e4a754.jpg)
+
+<div class="drop-cap">
+
+The Brockafellers ran over the competition during Pro Tour-Boston. While they didn't have as much success in Seattle, two of the Brockafellers were in good position to make a run to become World Champion going into the first draft of the day.
+
+</div>
 
 William "Huey" Jensen and Brock Parker both played Goblins during the Standard portion of Worlds to a 5-1 record. Starting the Limited portion, they both ended up in the same pod sitting right next to each other. Even though they are drafting individually for this event, whenever teammates sit next to one another it is a large advantage for both players. Pro players often refer to this situation as the "Fix." Players aren't allowed to communicate during the draft, but being best friends means that you often know how the other person will draft.
 

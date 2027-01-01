@@ -43,7 +43,11 @@ archive_source:
   sha256: 6194caa18216b8b7f7146c19d919d2eb73527a48e08ef48caa4ac4e26bc3c7bd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Round 4 yesterday gave us our first glimpse into *Journey into Nyx* Block Constructed, and there were as many surprises as there were met expectations. 
+
+</div>
 
 Green, black, and white were played roughly equally, each being played in just over 200 decks in the field. Blue and red checked in at about half of that amount. This lines up very well with the general consensus about the various power levels of the cards in the format. Considering the number of players that keyed in on [Sylvan Caryatid](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid) and [Courser of Kruphix](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) as being essential to success in the format, I almost expected to see a larger number for green, but the other two big colors had a lot going for them as well. Black aggressive decks were the most-played decks in the format on **Magic Online** coming into the event, so it was no real surprise that it was as well-represented as it was. In addition, many top players pointed to the power of black removal at both slowing the aggressive decks and disrupting the synergistic decks. As for white, that can really be summed up in one word: Elspeth. 
 

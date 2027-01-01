@@ -86,7 +86,11 @@ archive_source:
   sha256: 5d62f2f0fb50e688aee5dfb969cb1b014dd885b23a391c8d998693fc47a7eb64
 render_recovery: []
 ---
+<div class="drop-cap">
+
 M**agic Online**'s upcoming expansion, *Vintage Masters*, introduces the [Power Nine](/en/articles/arcana/2003/10-15-the-power-nine-2) at a special rarity. So how often will you see one of the Power Nine in your booster pack?
+
+</div>
 
 To answer this, we need to start out by understanding the size and rarity distribution of *Vintage Masters*. Here's the breakdown by quantity at each rarity: 
 

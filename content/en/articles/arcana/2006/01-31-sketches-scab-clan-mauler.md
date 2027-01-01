@@ -76,7 +76,11 @@ archive_source:
   sha256: da99e2b60818381ac32b127d367963bcaf4b3beeff4f56c14bade6e4c10c2245
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to another edition of [Sketches](https://web.archive.org/web/20060131000000/http://archive.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:)! It's Gruul Week on magicthegathering.com, so we take this chance to look at a dynamic piece of art on an aggressive bloodthirst creature, [Scab-Clan Mauler](https://web.archive.org/web/20060131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scab-Clan+Mauler). But first, some background on the artist, Liam Sharp.
+
+</div>
 
 [Skarrgan Pit-Skulk](https://web.archive.org/web/20060131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Skarrgan%2BPit-Skulk)
 

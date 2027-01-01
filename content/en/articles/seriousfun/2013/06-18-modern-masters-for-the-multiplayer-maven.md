@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Much has been said about *Modern Masters* and what it offers to Modern players and Draft enthusiasts. In fact, by the time you read this, I'll have had a chance to draft a box of *Modern Masters* with my kitchen-table crew! I'm looking forward to the opportunity, since everyone I've talked to has given *Modern Masters* good reviews as a set to be drafted. 
+
+</div>
 
 This is not to say that *Modern Masters* offers nothing for the casual player! Many of us were playing **Magic** when these cards were first played. This is an opportunity for us to fill out our collections with cards we missed the first time, or perhaps that fourth copy of a card that just makes your deck hum. For the other newer players, this is a chance to open "New to You!" cards. Many of the cards in *Modern Masters* are great around the kitchen tables as well! 
 

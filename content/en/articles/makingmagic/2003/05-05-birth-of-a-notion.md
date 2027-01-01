@@ -124,7 +124,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 My column last week taught me two important things. One, more people like [Trogdor](https://web.archive.org/web/20030505000000/http://www.wizards.com/leaving.asp?url=http://www.homestarrunner.com/sbemail58.html&origin=mtgcom_daily_mr70) than I would have guessed and two, when you hide the [preview of the card](https://web.archive.org/web/20030505000000/http://www.wizards.com/leaving.asp?url=/global/images/mtgcom_daily_mr69_pic1_en.jpg&origin=mtgcom_daily_mr70), you get a few nasty letters. So this week, let me start off by showing the preview card. Here you go:
+
+</div>
 
 <figure class="card-frame"><a><img alt="Noble Templar" src="https://i.ormos.uk/b6/06/b606819483d5bc7ee2a44d6d1c637d50ea54076ce0e5d29bc9151687a092fb1a.jpg"></a></figure>
 

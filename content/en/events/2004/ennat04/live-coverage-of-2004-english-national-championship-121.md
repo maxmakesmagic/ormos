@@ -75,7 +75,11 @@ render_recovery:
   - Shrapnel Blast
   occurrences: 27
 ---
+<div class="drop-cap">
+
 The names might not be familiar but both Paul Willis and Steve Easton have played on the Pro Tour and had money finishes. Willis made money in PT Kobe while Easton finished 28th at a Pro Tour a long time ago. Both players have been playing a long time. Easton was even buying boosters back when Unlimited was around!
+
+</div>
 
 Willis is running Affinity while Easton is proof that rumours of Tooth and Nail's demise are unfounded.
 

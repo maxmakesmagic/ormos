@@ -76,7 +76,11 @@ archive_source:
   sha256: 0d0c67eaf97a4a45c4a5200ab453b150a1694776d07a0888c7c60700eabb95fb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to ***Magic** 2010* previews!
+
+</div>
 
 The 2010 core set is unique in **Magic**'s history. Unlike most previous core sets, it contains new cards as well as reprints, and that means that every card is hand-picked—not just to fill some role in Standard or Limited, but to take a top-down fantasy concept and execute on it.
 

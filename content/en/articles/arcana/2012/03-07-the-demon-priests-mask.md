@@ -70,7 +70,11 @@ archive_source:
   sha256: 59a95cfeb251d57ab47ceff5d435049adad82c2a6d446ac76eaf335a3dc1c734
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let's say you're wondering how to dress like a priest devoted to a demon on Innistrad. It doesn't matter why. It's probably for an upcoming convention or something. So here's [Skirsdag Flayer](https://web.archive.org/web/20120307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skirsdag+Flayer) from *Dark Ascension*.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/923_skirsdagflayer.jpg)
 

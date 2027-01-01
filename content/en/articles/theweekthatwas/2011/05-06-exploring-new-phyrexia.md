@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 More than any set in recent memory, the impending release of *New Phyrexia* has the deckbuilding part of my brain firing on all synapses. I wrote [last week](/en/articles/theweekthatwas/2011/04-29-getting-to-the-core-of-commander-or-cheating-to-jin) about [Jin-Gitaxias, Core Augur](https://web.archive.org/web/20110506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jin-Gitaxias%2C+Core+Augur) and its potential home in my Commander deck, but I am also champing at the bit to see exactly which of these cards will shine in the new Standard format.
+
+</div>
 
 ![](https://i.ormos.uk/61/64/61648ed6dcc8545170050e16690357bbf3b9d19c1dcbbf7d47b46e22fbbb4924.jpg)
 

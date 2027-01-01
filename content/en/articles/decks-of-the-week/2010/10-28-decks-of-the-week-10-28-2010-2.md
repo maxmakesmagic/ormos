@@ -52,7 +52,11 @@ archive_source:
   sha256: 6e54bd3bae6f22e622122a5e2d0ca65f42cd9a1bbedfebce7eb6de7a59bb2105
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Do you have your deck list ready for *Scars of Mirrodin* Game Day this weekend? The new set is now on **Magic Online**, so check out the Standard events below for deck list ideas and then head to a local WPN location for [Game Day](https://web.archive.org/web/20101028000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/gameday-facts). If drafting is more your style, you can see winning strategies from Grand Prix–Toronto as well as a half-dozen qualifiers for Pro Tour–Paris.
+
+</div>
 
 *   **Grand Prix–Toronto (Scars of Mirrodin Booster Draft)**
     *   [Top 8](https://web.archive.org/web/20101028000000/https://magic.wizards.com/en/events/coverage/hometown-hero-seizes-initiative)

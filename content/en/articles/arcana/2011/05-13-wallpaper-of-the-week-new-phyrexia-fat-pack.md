@@ -71,7 +71,11 @@ archive_source:
   sha256: 1e39660c85019d4902b370808932a27ac9b59d0792837c0d98fcf61f0cf60c26
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features the artwork that Jason Chan created especially for the *New Phyrexia* Fat Pack. Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

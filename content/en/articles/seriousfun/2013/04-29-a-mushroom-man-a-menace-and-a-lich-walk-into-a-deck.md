@@ -67,7 +67,11 @@ render_recovery:
   - Реестр колоды
   occurrences: 1
 ---
+<div class="drop-cap">
+
 These are the times I hate the most in the **Magic** calendar. You know, the weeks between the Prerelease and the actual release? That time when you know all the cards but can't get your hands on them? Sure, I love the Prerelease,[1](#0)and it was pretty sweet to have seen my spoiler cards before anyone else (neener neener neeeener!), but it just isn't the same! I want the cards—all the cards! 
+
+</div>
 
 ![](https://i.ormos.uk/5c/36/5c36a37cc735e404440f44a04d44ff0afd42fb597289cae855882854078a1960.jpg)
 

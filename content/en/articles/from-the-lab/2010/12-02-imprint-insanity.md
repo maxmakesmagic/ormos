@@ -162,7 +162,11 @@ render_recovery:
   - Rampant Growth
   occurrences: 161
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab! I hope my absence last week didn't especially jar anyone; I was a little preoccupied with numerous heaping plates of food. Delicious, delicious food. To make up for it, I've got an equal heaping of imprint deliciousness to discuss today. Imprint has always been a flexible and interesting mechanic in my eyes, and thus I was extremely pleased to see it return in *Scars of Mirrodin*. Some previous imprint cards have impressed me so much that they have actually imprinted themselves permanently on my brain! For example, Soul Foundry, Isochron Scepter, and the mighty Spellweaver Helix are all near the forefront of my list of crazy busted cards. 
+
+</div>
 
 ![](https://i.ormos.uk/6e/df/6edf002ae08c1faff59c98951daaac6e63e10317fa37fc16c5df3adf3312f1b8.jpg)
 

@@ -686,7 +686,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Things are starting to wind down here, but before I go I wanted to catch you up on some interesting decks from the tournament that were either mentioned in Feature Match coverage or in the blog but never listed out. There was one Standard deck in particular that stood out, although I don't think it was mentioned in the Day 1 coverage but seemed to warrant two minutes of my life spent typing it up.
+
+</div>
 
 Sam Gomersall 's Krark-Clan Desire carried him to a 4-2 record Day 1 and caught the attention of more than a few people watching it in action.
 

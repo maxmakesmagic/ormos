@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 86484ec9af24bc93aa2f162c1234a307bd8aff1bfd5ac28d99cb98ee3cc3099e
 ---
+<div class="drop-cap">
+
 I love to read feedback from readers. Regardless of whether it's strictly favorable or not, the things you say are things that give me pause to stop, reconsider, and rethink things. There was an entire week devoted to this idea earlier this year but it's something that's always worth mentioning again.
+
+</div>
 
 I bring it up here because while the vast majority of the emails I received last week were submissions for the End of 2010 Deck Contest (check out the end of [last week's article](/en/articles/seriousfun/2010/11-16-third-eye-blind) for information) there were a few peppered in that are fairly common responses in the abstract. One of the most common of these generalized questions is "Why didn't/don't you talk about multiplayer strategy in regards to \[some topic or card of the week\]?"
 

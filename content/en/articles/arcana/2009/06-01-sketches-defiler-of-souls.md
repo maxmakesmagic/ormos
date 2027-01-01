@@ -78,7 +78,11 @@ archive_source:
   sha256: d3f8294af30c94cad2b4268652b86a2e490c22b3af9aeaadd88d287101051fd4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to another edition of Sketches! Today we look at the process behind illustrating everyone's favorite soul-defiler, [Defiler of Souls](https://web.archive.org/web/20090601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Defiler+of+Souls)!
+
+</div>
 
 ### Artist Portfolio
 

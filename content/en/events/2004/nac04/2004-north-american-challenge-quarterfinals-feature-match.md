@@ -522,7 +522,11 @@ render_recovery:
 
 <table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/nac04/aBruce.jpg"><br><i>Jacob Bruce</i></td></tr></tbody></table>
 
+<div class="drop-cap">
+
 This game was all about mana denial as Jacob Bruce used a second turn Smother to remove his opponent's Birds of Paradise to see him miss a second land drop.
+
+</div>
 
 "I knew it! I read it in your eyes," boasted a satisfied Bruce. He played out a Rotlung Reanimator and then used a Death Cloud for one to destroy one of his opponent's now two lands, and a Vine Trellis – setting him back to one mana yet again. Bruce himself did not suffer as much, as his Rotlung Reanimator left a 2/2 Zombie in its wake. 
 

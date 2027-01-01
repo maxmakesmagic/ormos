@@ -84,7 +84,11 @@ archive_source:
   sha256: 8c5ac34e6678309ec087c5dc1b4944fb64feb8eda3263fde53a213ca0b45034d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Before I jump into today's topic, I want to quickly follow up from [last week](/en/articles/makingmagic/2007/02-12-when-the-going-gets-bluff). Due to some technical issues, my reveal of which story was fake ended up in my thread rather than in the article itself. As such, I'm guessing some of you don't yet know which story was pulling your leg. Let me start by clearing things up.
+
+</div>
 
 ![Truth_or_Tale](https://i.ormos.uk/17/6b/176b5eeb79973b509392a21476dd973333c9574b4c63563b6939fef83ad4fc27.jpg)
 

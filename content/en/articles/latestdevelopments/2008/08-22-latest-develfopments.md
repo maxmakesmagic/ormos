@@ -460,7 +460,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 With all of the Noggles, Gwyllions, and Pucas in *Eventide*, the Elves of *Eventide* are few in number, but each one makes quite an impact, like a Twinblade Slasher with a savage gleam in his eye and two Forests untapped. That prompts the question: Why is the percentage of Elves in *Eventide* lower than the percentage in *Shadowmoor*?
+
+</div>
 
 The answer lies in the Great Aurora that separates Lorwyn from Shadowmoor. Before the Aurora, in the world of Lorwyn, Elves were a black-green race, whose natural beauty was matched only by their cruelty. But after the giant shift in the world, when the plane became Shadowmoor, the Elves were reborn as a green-white race who serve as the heroes of the story rather than the villains. 
 

@@ -89,7 +89,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Last year, I gave a speech in my daughter Rachel's class. Her teacher was interested in having parents talk about what they did and it turned out that one of their assignments (for the American Revolution) was to make a game. So I came in and talked about the basics of game design. That talk turned into a two-part column called "Ten Things Every Game Needs" ([combined here](https://web.archive.org/web/20120604000000/https://magic.wizards.com/en/node/654461)).
+
+</div>
 
 This year, I did another speaking engagement at Rachel's school (this time at her new middle school). It was Career Day and I was one of forty parents who volunteered to come and talk about their careers. As my last column based on one of my speeches to Rachel's class went well, I figured I'd try it again.
 

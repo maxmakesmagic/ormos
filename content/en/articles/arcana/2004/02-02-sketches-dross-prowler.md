@@ -119,7 +119,11 @@ render_recovery:
   - Heartseeker
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome to another edition of [Sketches](https://web.archive.org/web/20080520181337/http://www.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:). This week we take an look at the creation of *Mirrodin's* **[Dross Prowler](https://web.archive.org/web/20040202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dross+Prowler)** by Mike Sutfin.
+
+</div>
 
 ### 1\. Art Description
 

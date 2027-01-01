@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab! My **Magic**al center of gravity has been jumping around lately, but I've officially re-aligned myself on the plane of Mirrodin. Today marks the first day that I get to fully dive into the new set, under this week's chosen theme of Proliferate. *Scars of Mirrodin* excites me for a bunch of reasons, and proliferate commands a fair bit of those reasons.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/ftl/ftl111_engine.jpg)  
 

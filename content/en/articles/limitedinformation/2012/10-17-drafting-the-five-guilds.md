@@ -84,7 +84,11 @@ archive_source:
   sha256: dd8ecf59b56379ef5a167f01dc94d9b93e416cc724f3af5934cc8622f97d5463
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Pro Tour *Return to Ravnica* begins this Friday in Seattle. The constructed format for this Pro Tour is Modern, (a format which was recently featured at the [2012 Players Championship](https://web.archive.org/web/20121017000000/https://magic.wizards.com/en/events/coverage/watanabe-wins-magic-players-championship)) and the limited format is *Return to Ravnica* Booster Draft. 
+
+</div>
 
 And while only a few hundred of the world's best players have earned the right to compete at Pro Tour *Return to Ravnica*– everyone can follow along from home as top players from every corner of the globe compete for their share of $233,500 dollars in prizes, Pro Points, and the right to call themselves a Pro Tour Champion. 
 

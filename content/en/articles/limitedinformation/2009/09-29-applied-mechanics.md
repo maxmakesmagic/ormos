@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I'm very excited about *Zendikar* Limited. While there are certain mechanically driven themes that are worth pursuing, it seems like pretty much every color combination has something cool going for it.
+
+</div>
 
 Blue-green is best suited to take advantage of landfall, red-white appears to have the tools for the best single-mindedly aggressive strategy, green-white looks like a great color combination to reliably take advantage of Allies, a black-green mana ramp deck that can reliably kick up [Heartstabber Mosquito](https://web.archive.org/web/20090929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartstabber+Mosquito)s *and* support a bunch of cool splash cards is probably going to end up being quite popular, a blue-black deck filled with evasion and removal looks like the kind of deck that I'd really like to draft, there's another blue-green deck that looks to clog up the ground with big green guys and go to the air with its blue ones ....
 

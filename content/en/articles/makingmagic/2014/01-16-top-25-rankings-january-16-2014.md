@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 2497b8ab8fda8286cccc93de366c70e3a21d0d4a32d519190b92b57a72815ae5
 ---
+<div class="drop-cap">
+
 Grand Prix Prague got 2014 rolling, and there was a significant shake-up in the **Magic** Top 25 Pro Rankings—a shake-up that looked extremely unlikely halfway through Day One of [the Grand Prix](/en/events/2013/gppra14/hrvatskas-horvat-crowned-master-of-modern-in-prague). 
+
+</div>
 
 The man at the center of the action was [Pro Tour *Theros*](/en/events/2013/ptths13/dezani-proclaims-allez-les-bleus-at-pro-tour) champion Jérémy Dezani of France. As the fates decreed, he started his campaign with a finals rematch from Dublin against teammate Pierre Dagen. Dezani lost that one, and two rounds later found himself with two losses, staring down imminent elimination from the tournament. He fought back, climbing to 6–2, before facing another Pro Tour champion, Italy's [Samuele Estratti](/en/events/2011/ptphi11/estratti-starts-modern-revolution-in-philly), with the winner making Day Two, and the loser going home. 
 

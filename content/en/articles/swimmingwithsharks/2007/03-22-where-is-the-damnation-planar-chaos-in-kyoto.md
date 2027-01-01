@@ -1335,7 +1335,11 @@ render_recovery:
 
 ![Dralnu, Lich Lord, with a big red X in front of him.](https://i.ormos.uk/3c/de/3cde732d7d157b7269e55d7b707c5386c349474e10a7a583b31e6f209813153a.jpg)
 
+<div class="drop-cap">
+
 Before proceeding with the content of this article proper, I just want to stress how jealous I am of the Japanese for [Grand Prix – Kyoto](/en/events/2007/gpkyo07/amateur-wins-in-kyoto). I know that the last Two-Headed Giant Grand Prix broke the floorboards with its attendance, and we East Coasters have got that format for Boston... But I love me a Standard.
+
+</div>
 
 So... Kyoto... Standard Grand Prix. This event was an eye-opener with great lists and surprising consequences for the *standard* Magic: The Gathering format, Standard. While there were two decks similar to what Frank himself posted in [last week's Online Tech](/en/articles/onlinetech/2007/03-14-musings-on-the-new-standard), the well known Standard archetypes, Dralnu du Louvre (called "the best deck in Standard"), Dragonstorm (World Championships winner winner), Boros (four undefeated Day One decks at Worlds), Mono-Green Aggro (recent MTGO darling)... Not a one showed up in the Top 8 of Grand Prix Kyoto. 
 

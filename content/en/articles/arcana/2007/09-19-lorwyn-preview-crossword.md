@@ -68,7 +68,11 @@ archive_source:
   sha256: d2f88bf7431068fc448e16a0c3de47dfbc8ae40c213af222c9e9d82be1330b67
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's a *Lorwyn* Preview Crossword!
+
+</div>
 
 *Mark L. Gottlieb*
 

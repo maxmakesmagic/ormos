@@ -62,7 +62,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/4d/ec/4dece220f0c88a5b5d84824ef646f2eef69b7245e2dd63e4e770ae758c89e3e8.jpg)
 
+<div class="drop-cap">
+
 Don't miss a minute of action from the [2007 **Magic** World Championships](/en/articles/event-coverage/undated/historic-wins-for-peleg-swiss-at-worlds-2). Let Richard Hagon and Ben Coleman be your guides through the crowning moments of the 2007 Pro Tour season. If you're not a regular reader of event coverage, this is a great starting place to learn the top players and storylines that have shaped this season. With exclusive player interviews, analysis of deckbuilding strategies, explanations of formats and the PT season, and much more, it's a cornucopia of information. 
+
+</div>
 
 New podcasts are posted here throughout the tournament. You can also get the podcasts delivered directly to your computer by subscribing to the **Magic** Podcast via iTunes (information below).
 

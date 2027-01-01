@@ -112,7 +112,11 @@ render_recovery:
   - Angelic Accord
   occurrences: 47
 ---
+<div class="drop-cap">
+
 M***agic** 2014* Core Set is proving itself to be an exciting Draft format. Core Set Limited carries with it the stigma of being simpler than regular sets. People often assume that since it's aimed at newer players as an entryway for **Magic** that it can't be as dynamic and interesting. As we have seen in the past (starting with ***Magic** 2010*) it is in fact possible to create a dynamic Limited environment using the core set toolbox. ***Magic** 2014* was the next in line, and now that we have had some time to play it, I wanted to check in and see what has happened in the format. 
+
+</div>
 
 ### Play or Draw?
 

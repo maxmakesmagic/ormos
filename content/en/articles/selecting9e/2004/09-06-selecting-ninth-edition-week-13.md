@@ -62,7 +62,11 @@ archive_source:
   sha256: 92a1df49dfdc96dbc44d7b3bcfea338c1e553e054554fff1176b76655404d2e1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This is it, the final week of voting! We’ve got one card vote left, plus the finalists for the flavor text competition. But before we get to that let’s see the results from last week’s voting. In the card vote, it was [Gratuitous Violence](https://web.archive.org/web/20040906000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gratuitous+Violence) and [Furnace of Rath](https://web.archive.org/web/20040906000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Furnace+of+Rath).
+
+</div>
 
 ![](https://i.ormos.uk/96/a2/96a2b9fb3d7a2b77797c7347281c84310c1d0f9385e83412ca3de4a99f37f69f.jpg)  
 **[Furnace of Rath](https://web.archive.org/web/20040906000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Furnace+of+Rath) wins it!**  

@@ -70,7 +70,11 @@ archive_source:
   sha256: 0d02b36d8011c5e53e36a3b06ddc7144d0feceb5203848650c3c38e7012d2c76
 render_recovery: []
 ---
-H ave you played **Duels of the Planeswalkers 2013**? It's a lot of fun, even if you're already an experienced **Magic** player! It's available on PC via Steam®, iPad®, Xbox LIVE®, and PlayStation® Network.
+<div class="drop-cap">
+
+Have you played **Duels of the Planeswalkers 2013**? It's a lot of fun, even if you're already an experienced **Magic** player! It's available on PC via Steam®, iPad®, Xbox LIVE®, and PlayStation® Network.
+
+</div>
 
 But that's not what we're here to talk about today! All the great gameplay in **Duels of the Planeswalkers 2013** is just the setup. Today, we're talking about the expansion! It's full of cards from the original *Ravnica: City of Guilds* block, so there aren't any preview cards from *Return to Ravnica*.
 

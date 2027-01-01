@@ -43,7 +43,11 @@ archive_source:
   sha256: 53c5a4c081d6b12a099772ccb2489ed6e0138949bebd38734a06d3b02559e6c4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Day One started with an intra-country grudge match between two of the Japanese teams here today. On one side is team I's, whom we're told is the same title of a particularly violent Japanese manga. Opposing them is team Vanilla Ice, lovingly named after one of the great musical geniuses of our time.
+
+</div>
 
 Vanilla Ice / I's
 

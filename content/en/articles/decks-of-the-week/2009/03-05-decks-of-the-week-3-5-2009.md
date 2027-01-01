@@ -69,7 +69,11 @@ archive_source:
   sha256: 2283bf3a2914fe5df766d54ef3f505012681e1c01bb9e16e984eda8250a30275
 render_recovery: []
 ---
+<div class="drop-cap">
+
 G[abriel Nassif is the Pro Tour–Kyoto champion](https://web.archive.org/web/20160401123900/http://magic.wizards.com/en/events/coverage/nassif-greater-power)! He bested a field through Standard and *Shards of Alara/Conflux* draft. Want to see what he was playing? We have you covered. Also, make sure to check out the rest of the Top 8 deck lists, the top Standard lists from the weekend, deck lists from tournaments held in Public Events, and more! And stay tuned for next week when we bring you *all* the Standard deck lists from Pro Tour-Kyoto.
+
+</div>
 
 That's not all, of course. PTQ results for Honolulu keep pouring right in, and we have more than a half dozen this week. What archetypes are taking the top slots? Are specific decks trending upwards or down in popularity? To find out, start checking the links below! And, if you're interested in finding out where a PTQ for Honolulu near you can be found, check out [the official PTQ schedule](https://web.archive.org/web/20090305000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/honolulu09-qualifiers).
 

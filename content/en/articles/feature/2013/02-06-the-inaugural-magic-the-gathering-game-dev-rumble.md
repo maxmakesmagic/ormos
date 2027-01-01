@@ -68,7 +68,11 @@ archive_source:
   sha256: ecb01a8fc22bda50c5b7511eeb06f832a3c694493203e504a4161bfc159c61a6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Did you hear about the Inaugural **Magic: The Gathering** Game Dev Rumble? It was great! Teams from a variety of Seattle-area game dev houses came to Wizards of the Coast and played **Magic**!
+
+</div>
 
 First, the competitors:
 

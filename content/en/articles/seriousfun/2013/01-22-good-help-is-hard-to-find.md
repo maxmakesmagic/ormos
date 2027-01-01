@@ -84,7 +84,11 @@ render_recovery:
   - Civic Saber
   occurrences: 18
 ---
+<div class="drop-cap">
+
 I get. I can't wait, either. I know you're anxious, excited, and ready. I am too. The [*Gatecrash* Prerelease](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) events are this weekend, and I know where I'll be heading to play. [I'm sure you do, too](https://web.archive.org/web/20130122000000/http://locator.wizards.com/). There's plenty of awesome in *Gatecrash*. 
+
+</div>
 
 ![](https://i.ormos.uk/dd/36/dd3629eed79a86f533c0dff87066b1bb8b0b4b269d8ea8b5f21445fefb5763ef.jpg)
 

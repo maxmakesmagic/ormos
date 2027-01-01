@@ -443,7 +443,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 When I signed off last week's column I had intended to bring you a post-game report from my local 10th Anniversary Global Celebration event this week. Unfortunately I was unable to attend, but on the positive side, Aaron asked all of us to sift through our store of **Magic** memories and share our favorites to commemorate **Magic**'s double-digit birthday. 
+
+</div>
 
 I have had the good fortune to experience **Magic** in a variety of ways. I have been a tournament organizer, store owner, writer, reporter, player and collector in my nine-odd years with the game. My memories jumble together and it is difficult to narrow down my favorites but I will give it a try.
 

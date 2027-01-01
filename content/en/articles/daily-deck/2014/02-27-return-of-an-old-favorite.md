@@ -106,7 +106,11 @@ render_recovery:
   - Vendilion Clique
   occurrences: 53
 ---
+<div class="drop-cap">
+
 Who doesn't love a good WU Control deck?
+
+</div>
 
  ![Sun Titan](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Sun%20Titan&options=) 
 

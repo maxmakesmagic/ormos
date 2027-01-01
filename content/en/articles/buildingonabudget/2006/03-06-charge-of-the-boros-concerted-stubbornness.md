@@ -1034,7 +1034,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Concerted Effort" src="https://i.ormos.uk/0e/e5/0ee5f3050844b000e6499d4b731d6068d8b16b4e3d6821dab3db5659030705c3.jpg"></a></figure>
 
+<div class="drop-cap">
+
 I suffer from what I've commonly called “rogue-itis.” That is, when building decks I tend to gravitate to the deck ideas I've never seen before, or where I think I can break new ground. If there's a card that everyone else has dismissed as junk, I want to build a deck around it. If I've never seen anyone succeed with a Standard Blue Weenie deck, I'll try it out. Rogue-itis works the other way, too; if a deck is popular, I almost immediately lose interest in its key cards. I let others chase the chase rares (except [rare multi-lands](/en/articles/buildingonabudget/2006/01-02-interlude-investing-in-real-estate)). Once my own deck is tuned and winning, I tend to want to move on to new, different, deck ideas.
+
+</div>
 
 I've spent some time contemplating the implications of my affliction and have come to very few conclusions. It's weird: I don't always root for the underdog in sporting events, I don't poo-poo current fashion trends, and I didn't name my son “Banana.” So far, I haven't seen that my rogue-itis plays itself out anywhere else in life other than **Magic**. To compensate, I suppose, I have pretty extreme rogue-itis when it comes to my favorite card game.
 

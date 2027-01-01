@@ -74,7 +74,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/32/be/32bef7e619ae0ee933507f255d2342f9671552e4a1b9c7721c3f097b76bb18f3.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Raphael Levy's lifetime record against Gadiel Szleifer is 0-5 headed into this mirror match.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Pro Tour hall of famer Raphael Levy has been on something of a Constructed run this season already. With two Extended Grand Prix in consecutive weeks, he has crept right up in the player of the year rankings, after a finish in Geneva that saw him going 2-1 in every draft he played. However, it was with a slight grimace that he sat down opposite Pro Tour-Philadelphia winner Gadiel Szleifer in round 1 of Pro Tour-Yokohama. He is lifetime 0-5 against Gadiel, including a few matches in early rounds and a rather confusing match between the Frenchman and the American in Swedish Nationals. 
+
+</div>
 
 The grimace may also be because Levy had gotten his list from the team including Gadiel and Julien Nujiten just a few days before the tournament. Nobody likes the mirror.
 

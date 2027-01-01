@@ -998,7 +998,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Control: A subject near and dear to every supervillain's heart. Control, simply put, is power. Control is usurping someone else's free will and replacing it with your own will. If I tell you to give me your lunch money or I'll punch you in the face, that's control. If I put you in a cage, that's control. If I implant a Brain-O-Cise neuron override chip in the base of your neck, that's control.
+
+</div>
 
 Need for control has its roots in insecurity. Confident people think the world is humming along smoothly enough and they can take care of their personal slice of the pie. That'd be enough to keep themselves happy, so why not let everyone else go about their business? It's the insecure people that fear the future. They fear that others are coming to get them, or are destroying the environment, or are decaying the moral fabric of society. Those other folks need to be stopped. Their decisions aren't as wise as your decisions would be. You need control over them. You need to tell them what to do or they'll screw it up. You need to regulate them via money, or force, or suspension of their freedoms, or guilt… or of the *threat* of any of those things. Fear is the motivation behind grabbing control, and fear is the primary means towards keeping control.
 

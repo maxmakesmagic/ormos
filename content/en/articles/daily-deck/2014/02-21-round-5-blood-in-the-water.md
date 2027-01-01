@@ -95,7 +95,11 @@ Kai Budde
 
   
 
+<div class="drop-cap">
+
 Perhaps the biggest story coming into this Pro Tour was what the recent changes to the Modern banned list were going to do to the format. This match featured two of the biggest beneficiaries of the changes, as well as gave us a firsthand glance at the return of one of the biggest enchantments of **Magic**'spast. With the unbanning of [Bitterblossom](https://web.archive.org/web/20140221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom), the viability of Faeries in Modern became a hot button topic. Faeries spent a long time dominating every format in which the pieces existed, so it was little surprise when one of the biggest pieces of the deck, [Bitterblossom](https://web.archive.org/web/20140221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom), was banned in Modern. With its reinstatement, most of the players in the tournament shied away from the fae, opting for more tested and true decks. Still, the deck had been doing fairly well on **Magic Online** in the days leading up to the tournament, giving Alex Sittner a bit more peace of mind about his choice for the weekend. 
+
+</div>
 
 On the other side of the table, one of the most decorated players in **Magic**'s storied history was playing another major beneficiary of the changes, notably the banning of [Deathrite Shaman](https://web.archive.org/web/20140221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman). Kai Budde's UR Storm deck was very difficult to play successfully in the era of [Deathrite Shaman](https://web.archive.org/web/20140221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman). The ability to eat sorcery cards and instants at instant speed made getting [Pyromancer Ascension](https://web.archive.org/web/20140221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer+Ascension) online a labor, and many players simply decided it wasn't worth the effort. Budde's teammate and eternal rival Jon Finkel has been a proponent of Storm for years now, and convinced Budde that the post-Shaman world was ripe for Storm to succeed. 
 

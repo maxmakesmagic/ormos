@@ -318,7 +318,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 I'll tell you, when *Betrayers* came out with no zuberas, I began to feel a bit…well, betrayed. After all, with a full cycle of five zuberas in *Champions*, this new creature type had some interesting potential. But of course, Wizards can't follow up on every "interesting" start, and so zuberas (whom so many fondly call "zebras") looked like they would die off completely.
+
+</div>
 
 Well, not quite yet.
 

@@ -73,7 +73,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/5e/cb/5ecb145b4cd3459eb86badbf217480f00306753220cd9577f3d88c52c8a8db25.jpg)
 
+<div class="drop-cap">
+
 Hi everyone! Thanks for taking the time out of your busy schedules to come read about **Magic Online**. This month is a pretty special one for us here at Wizards, as **Magic Online** turns ten years old..
+
+</div>
 
 We've got some [great events planned](https://web.archive.org/web/20120621000000/http://archive.wizards.com/http//www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/06122012d) for you all to celebrate our 10th anniversary, but first I wanted to say thank you to all our fans throughout the years, without whom of course none of this would be possible. Who knew that when we launched **Magic Online** all those years ago, we would be standing here 10 years later.
 

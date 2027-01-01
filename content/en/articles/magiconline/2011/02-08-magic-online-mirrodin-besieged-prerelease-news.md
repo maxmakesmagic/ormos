@@ -68,7 +68,11 @@ archive_source:
   sha256: c1d1ea675660c72c2643c0610c3fbd87df05a1acdf2ec60c35a5b9ac9e4f9bb2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The Phyrexian assault on the metallic plane of Mirrodin intensifies. The Mirran resistance rallies to survive and overcome. Both sides bring the full might of their arsenals to bear. As the fate of one world hangs in the balance, **Magic** players in our world get to enjoy all the wicked weapons this war has to offer.
+
+</div>
 
 Use **Magic Online** War Marks to show your allegiance, starting with the *Mirrodin Besieged* Prerelease Sealed Swiss Flights! Each flight will have two entry options, either 30 Event Tickets and a Mirran War Mark or 30 Event Tickets and a Phyrexian War Mark. The entry option you choose determines which side you are affiliated with and will drastically change which cards you get…so choose wisely!
 

@@ -136,7 +136,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Adventurers' Guildhouse" src="https://i.ormos.uk/50/f8/50f817a6df9455a4c127bde6cc8991bb4e7eb01a2bb8b35235eab2387b15c4ab.jpg"></a></figure>
 
+<div class="drop-cap">
+
 So, maybe the cycle of *Legends* lands that grant banding abilities to certain-colored legends aren't exactly the most powerful cards in the game. They're even "hosed" by another banding-related land from that same set -- Tolaria -- just in case! 
+
+</div>
 
 But they are highly flavorful, and they have cool art. Check out some great old-school fantasy art from some unappreciated banding-era cards. Wouldn't your Adun Oakenshield feel right at home in one of these places, banding with his buddies Hunding Gjornersen and Ramirez DePietro? 
 

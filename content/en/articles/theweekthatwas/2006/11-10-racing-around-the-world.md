@@ -76,7 +76,11 @@ archive_source:
   sha256: ccbe34f7cb5c1af8ab046f7119a2af3382e0b4ab34d3848066c9efd3a670bddb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The 2006 season is winding down and there are only three events remaining for those jockeying for position in the Player of the Year and Rookie of the Year races (not to mention players trying to claw their way up a level in the Players Club). With only 10 points separating first and fifth in the [Player of the Year standings](/en/articles/event-coverage/undated/2006-player-of-the-year-race), it is shaping up to be a photo finish in Paris. Everything culminates in the World Championships, but that event will be previewed in a future column that will include some really big news – really big. 
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <p>&#10;        <b>PLAYER OF THE YEAR RACE</b>&#10;      </p>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>1. Shota Yasooka</td>&#10;          <td>53</td>&#10;        </tr>&#10;        <tr>&#10;          <td>2. Shuhei Nakamura</td>&#10;          <td>49</td>&#10;        </tr>&#10;        <tr>&#10;          <td>3. Tomoharu Saito</td>&#10;          <td>45</td>&#10;        </tr>&#10;        <tr>&#10;          <td>4. Takuya Osawa</td>&#10;          <td>44</td>&#10;        </tr>&#10;        <tr>&#10;          <td>5. Kenji Tsumura</td>&#10;          <td>43</td>&#10;        </tr>&#10;        <tr>&#10;          <td>6. Mark Herberholz</td>&#10;          <td>40</td>&#10;        </tr>&#10;        <tr>&#10;          <td>7. Olivier Ruel*</td>&#10;          <td>38</td>&#10;        </tr>&#10;        <tr>&#10;          <td>8. Jelger Wiegersma</td>&#10;          <td>37</td>&#10;        </tr>&#10;        <tr>&#10;          <td>9. Willy Edel</td>&#10;          <td>36</td>&#10;        </tr>&#10;        <tr>&#10;          <td>10. David Brucker</td>&#10;          <td>36</td>&#10;        </tr>&#10;      </tbody></table>&#10;      <p>*Comes off suspension Feb. 2, 2007</p>&#10;      <p>&#10;        <a href="/en/articles/event-coverage/undated/2006-player-of-the-year-race">Complete Player of the Year standings</a>&#10;      </p>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

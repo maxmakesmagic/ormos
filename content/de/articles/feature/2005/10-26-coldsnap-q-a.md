@@ -63,7 +63,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 Langsam aber sicher stellt sich heraus, dass der WotC Umzug mehr Geschichten ans Tageslicht befördert als [ein riesiger Drache, der den Verkehr aufhält](/en/articles/arcana/2005/10-17-the-wotc-dragon-moves). Während ich bei R&D packen half, räumte ich einen Ablageschrank in Richard Garfields altem Büro (jetzt ein R&D Konferenzraum, auch bekannt als „The Danger Room“) aus. Der Schrank sah aus, als hätte er schon den letzten, zehn Jahre zurückliegenden Wizards-Umzug mitmachen müssen. Darin fand ich einen Haufen alter Ordner und einer davon war kryptisch mit „Rock & Roll“ betitelt. Neugierig blies ich den Staub vom Deckel und riskierte einen Blick hinein. Ich hatte ja keine Ahnung, was ich da gerade entdeckt hatte... 
+
+</div>
 
 Ich habe fünf Jahre für R&D gearbeitet, also wusste ich von den Gerüchten. Rosewater erzählte einmal davon, jedoch glaubte ihm niemand. Als ich mich aber durch den Ordner las, fielen mir Wörter wie „Kjeldoran“ oder „Wiitigo“ auf und ich begann zu verstehen, dass ich gerade eines der großen ungelösten Research & Development Geheimnisse gelüftet hatte. In meinen Händen lag die verschollene *Ice Age* Erweiterung!
 

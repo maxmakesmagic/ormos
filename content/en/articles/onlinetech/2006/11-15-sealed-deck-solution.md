@@ -862,7 +862,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 [Last week](/en/articles/onlinetech/2006/11-08-tips-and-tricks-momir-basic-and-leagues) I left you with a league Sealed Deck pool, and I promised I would show my build today, and my thought process behind making it. The first thing I did was to remove the unplayable cards such as Clockspinning. Then I sorted the cards by color and put the multicolor cards in between their respective colors, in order to get a good overview:
+
+</div>
 
 ![](http://www.wizards.com/magic/images/mtgcom/fcpics/features/fk14-sealed-step-1.jpg)
 

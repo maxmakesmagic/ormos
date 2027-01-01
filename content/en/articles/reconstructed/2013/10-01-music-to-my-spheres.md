@@ -238,7 +238,11 @@ render_recovery:
   - Dragon Mantle
   occurrences: 354
 ---
+<div class="drop-cap">
+
 Welcome to Enchantment Week!
+
+</div>
 
   
   

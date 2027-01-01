@@ -242,7 +242,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Well of Lost Dreams" src="https://i.ormos.uk/65/42/654260faab531f093049c809a7ed1db05314bb852dd4b7c1bfb3d1cc2e2ea8fd.jpg"></a></figure>
 
+<div class="drop-cap">
+
 Since *Darksteel* came out, many people have eyed Well of Lost Dreams and wondered what things might come of it. The card seems so breakable, so full of untapped power. Gaining life is easy, and this makes drawing cards easy too. However, we have yet to see any deck really abuse the Well.
+
+</div>
 
 This deck cannot lay claim to abusing the Well of Lost Dreams as much as I had dreamed, but it certainly puts the card to good use. Those of you who are familiar with basic card advantage theory will recognize that when you draw a whole bunch of extra cards and your opponent does not, you will likely win no matter what those cards are, as long as they do something reasonably useful.
 

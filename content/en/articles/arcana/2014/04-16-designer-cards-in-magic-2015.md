@@ -75,7 +75,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 In our PAX East panel one of the things we announced was the designer cards that will appear in ***Magic** 2015*. We did it with the help of our friend George Fan, a game designer behind *Plants vs. Zombies*!
+
+</div>
 
   
 

@@ -84,7 +84,11 @@ render_recovery:
   - Hypnotic Specter
   occurrences: 2
 ---
+<div class="drop-cap">
+
 The fat pack just got fatter.
+
+</div>
 
 The *Ninth Edition* fat pack sports a brand spanking new format for the fat pack, stuffed inside a box big enough that it might as well read "WIDE LOAD" on the side:
 

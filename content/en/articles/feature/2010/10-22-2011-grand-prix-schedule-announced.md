@@ -88,7 +88,11 @@ render_recovery: []
 ---
 ![Grand Prix](https://i.ormos.uk/41/ec/41eca202de4e516b06754ce34fd4d4dcf551260fd3dedaf603f6585fafc3bbf2.jpg)
 
+<div class="drop-cap">
+
 Wizards of the Coast is excited to announce the 2011 Grand Prix schedule, featuring 20 events across 13 different countries.
+
+</div>
 
 The first combined Grand Prix and Pro Tour at **Magic** Weekend Paris highlights the season, along with a return to China and Latin America and events in always-popular Kobe, Singapore, Amsterdam, Montreal, and San Diego. Formats will include six Standard, three Extended, two Legacy, and nine Sealed Deck / Booster Draft Grand Prix next year.
 

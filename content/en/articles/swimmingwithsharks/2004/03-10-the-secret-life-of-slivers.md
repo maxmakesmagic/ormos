@@ -741,7 +741,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 For this week I'll be changing things up a bit by taking a look back in competitive **Magic's** history. In preparation for this article I poked about a fair bit on the web. When you do a search for “slivers” in regards to **Magic** you get back a dizzying array of information. Slivers are like bigamists who lead two separate lives. Day in a and day out they are married to the casual player, but they've also found their way into high profile tournament decks as well. 
+
+</div>
 
 To this day they remain so popular to the bulk of the **Magic** playing audience that even common slivers from the Rath cycle sell for one to two dollars. I have seen Crystalline Slivers go for upwards of five bucks. Sliver Queen is approaching forty-dollars on some sites. 
 

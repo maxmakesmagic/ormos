@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ## Ben Lundquist vs. Luis Scott-Vargas
 
+<div class="drop-cap">
+
 This Limited round features two faces all too familiar with U.S. Nationals means. Ben Lundquist and Luis Scott-Vargas finished second and third at U.S. Nationals last year, and, along with Paul Cheon, went on to take Team USA to a 13th-place finish at Worlds 2006.
+
+</div>
 
 The two players commented on the quality of each other's decks before the match began. "My deck has a bunch of fives and sixes. Kinda mediocre," Luis lamented. "Yours has a bunch of sevens and eights, but you've definitely got some twos, too."
 

@@ -154,7 +154,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 At first glance, Skred seems like an odd choice for a red card. Since when does red use snow to kill things? Well, red has never purely relied on fire to get its point across.
+
+</div>
 
 Sure, there are plenty of burn spells that actually burn; cards like Blazing Salvo, Flame Jet, and, of course, Fireball, are staples of red's approach to damage. But electricity, in the form of Shock, various forms of Lightning (Arc, Jagged, Barbed, Bolt, etc.) has always been around.
 

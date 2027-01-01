@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 She tiptoed into his ward, which stank of sterilized air. The squashy dimness of the room was comforting; she was more than glad to get away from the blistering white sheen of the hospital's maze-like corridors. A patch of light bloomed from the window at the room's far side.
+
+</div>
 
 "Kendra?" wheezed a voice from the bed.
 

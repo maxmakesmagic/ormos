@@ -70,7 +70,11 @@ archive_source:
   sha256: 4ee1f8fb057cbe01ac96b0fa8bc4d393357c67fed77752da27281233cadec6a6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let's say you suddenly gain the ability to turn invisible. Naturally, the first thing you do is sneak into R&D so you can watch them playtest upcoming sets, right? It's every **Magic** player's dream to get behind the scenes and learn what's coming up!
+
+</div>
 
 Well, maybe. Because it turns out that R&D doesn't always use stickers for its playtests. When making constructed decks, some people like to take ... shortcuts. For example, check out these three ***Magic** 2011* playtest cards.
 

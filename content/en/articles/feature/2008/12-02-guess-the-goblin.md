@@ -60,7 +60,11 @@ archive_source:
   sha256: 91616d52bc16e93757bd6184ef418b79cc12b0b0d61a381e0562d920265926e1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Jund Week wouldn't be Jund Week if we didn't take a look at the cornerstone of the Jund food chain: the lowly goblin!
+
+</div>
 
 Goblins are all over the multiverse, and their appearance changes from plane to plane. How many of these goblins from **Magic's** past and present can you identify?
 

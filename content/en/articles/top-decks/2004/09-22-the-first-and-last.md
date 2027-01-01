@@ -661,7 +661,13 @@ render_recovery:
   - Mind Warp
   occurrences: 1
 ---
-![](https://www.wizards.com/global/images/mtgcom_daily_mf8_copy_picMain_en.jpg) Every single **Magic** player fell in love with the game the exact same way, including you. Don't bother shaking your head. Don't think to yourself "Every single one? That's not possible," because it is. Every single player -- even Limited specialists who love to draft almost to the exclusion of all other formats -- fell in love with the game the same way as every Timmy who loves giant monsters, even if they express their love in different ways today.
+![](https://www.wizards.com/global/images/mtgcom_daily_mf8_copy_picMain_en.jpg)
+
+<div class="drop-cap">
+
+Every single **Magic** player fell in love with the game the exact same way, including you. Don't bother shaking your head. Don't think to yourself "Every single one? That's not possible," because it is. Every single player -- even Limited specialists who love to draft almost to the exclusion of all other formats -- fell in love with the game the same way as every Timmy who loves giant monsters, even if they express their love in different ways today.
+
+</div>
 
 Once upon a time, you, and every player in your circle, saw a card and added it up with another card, and a light bulb went on somewhere upstairs. Then, the words "wouldn't this be good with..." formed in your head, and it was all over. You were hooked, you went down to the local wand store, purchased an ID card, registered yourself in the Fraternal Order of Spellcasters, and stuffed packs and packs of boosters into the pockets of your brand new robe on the way out. Even if you today prefer to draft, once upon a time, you were dreaming of decks that weren't directly contingent on what you opened. The reason you were so inclined is that you saw a natural synergy in the cards that made you want to explore this fascinating game. 
 

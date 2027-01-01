@@ -432,7 +432,11 @@ render_recovery:
 
 ![Anton Jonsson](https://i.ormos.uk/13/a9/13a97bf3b50f7c79b9f8544944b1c2348424823cfcf16da678cdc62be1e7e99f.jpg)
 
+<div class="drop-cap">
+
 The conversation at the table shifted to the Invitational right away. Specifically, Osyp was telling stories about the press training the players had to go through, and how rigid Kai Budde was through most if it.
+
+</div>
 
 Osyp- "You should have seen Kai during the press training. One of the questions was. 'Do you enjoy the fantasy aspect of the game?' (shifts into mock German accent) 'I don't care for it.'" 
 

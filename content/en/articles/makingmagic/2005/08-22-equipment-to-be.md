@@ -76,7 +76,13 @@ archive_source:
   sha256: ff3eb9ec56ac4a588691b1c3fd36d533a55457c7f798da9b5a263325bf050300
 render_recovery: []
 ---
-[Nightmare Lash](https://web.archive.org/web/20050822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nightmare%2BLash)Welcome to Equipment Week! This week we'll be exploring the oh-so-popular (and occasionally oh-so-broken) artifact subtype that's been sweeping the globe since *Mirrodin's* debut. And as “Making **Magic**” is the design column, it seems only natural that I write an article about the design of equipment. I was the lead designer of *Mirrodin* after all. This should be easy.
+[Nightmare Lash](https://web.archive.org/web/20050822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nightmare%2BLash)
+
+<div class="drop-cap">
+
+Welcome to Equipment Week! This week we'll be exploring the oh-so-popular (and occasionally oh-so-broken) artifact subtype that's been sweeping the globe since *Mirrodin's* debut. And as “Making **Magic**” is the design column, it seems only natural that I write an article about the design of equipment. I was the lead designer of *Mirrodin* after all. This should be easy.
+
+</div>
 
 What? [I already did it](/en/articles/makingmagic/2003/09-08-equip-of-the-iceberg)? Man, is Scott reading my old columns to find theme week topics? What's next time, [Girls and **Magic** Design Mistakes Week](/en/articles/makingmagic/2005/03-07-topical-blend-1-to-err-is-human)? Perhaps [Diary of a Common Artifact Week](/en/articles/makingmagic/2003/10-20-dear-diary)? How about [Correspondence With a Zombie Week](/en/articles/makingmagic/2003/03-03-i-cc-dead-people)? Come to think of it, I don't think we've done a [Fifty Fifty Word Links of A Fifty Word Article Week](/en/articles/makingmagic/2004/10-14-elegance) yet. You know what, bring it on Scott! Bring it on!
 

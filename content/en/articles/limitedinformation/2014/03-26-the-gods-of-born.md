@@ -76,7 +76,11 @@ archive_source:
   sha256: 0040c04feb75a0810bf92bc25dc0b2a0a12e5bbfb91ae708881f27d9c4fa3215
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Similar to the cycle of Fated cards we discussed [a couple of weeks ago](/en/articles/limitedinformation/2014/03-12-fate-unraveled), the Gods in *Born of the Gods* occupy an awkward but fascinating spot on the Limited spectrum. We are going to take some time to discuss each of the Gods, individually, from a Limited perspective, but we will also use them as a launching point for some key card-evaluation insights as well. 
+
+</div>
 
 The first factor that should be mentioned is that all five of the Gods in the set are mythic rares. For Constructed, this doesn't really matter much, but for Limited it means that we have just one pack in which to find a God peeking out from behind the uncommons at the back of the booster. Simply put, you won't see them often. So when you do get the opportunity to first-pick a God, you should jump all over it, right?
 

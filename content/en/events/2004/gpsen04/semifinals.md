@@ -84,7 +84,13 @@ render_recovery:
   - Wall of Blood
   occurrences: 41
 ---
-![](https://i.ormos.uk/8b/01/8b018cb5656d4ef019da73832fba14145d4c559837209e56a9c43f7a98f9e7c7.jpg) Yusuke Sasaki has served his one year suspension, and now he's back with a vengeance. He made Top 8 at Grand Prix Shizuoka back in the fall, and now has another Grand Prix Top 8 for the season. With two more match wins, he'll be able to do one better and win the whole thing.
+![](https://i.ormos.uk/8b/01/8b018cb5656d4ef019da73832fba14145d4c559837209e56a9c43f7a98f9e7c7.jpg)
+
+<div class="drop-cap">
+
+Yusuke Sasaki has served his one year suspension, and now he's back with a vengeance. He made Top 8 at Grand Prix Shizuoka back in the fall, and now has another Grand Prix Top 8 for the season. With two more match wins, he'll be able to do one better and win the whole thing.
+
+</div>
 
 ### Game 1
 

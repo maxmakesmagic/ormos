@@ -52,7 +52,11 @@ archive_source:
   sha256: e312c9b2bfa39459e3bab4b0e0229083593140482111de9b31683fb3978f70dc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Fifteen rounds have come and gone, and the Pro Tour - Amsterdam Top 8 have been decided! The first to be virtually assured a spot was Anton Jonsson, whose 11-0 performance blew the rest of the competition away. Then he was joined by Olivier Ruel, Osamu Fujita of Japan and hometown hero Kamiel Cornelissen, finally back on the winning side of things. They drew with each other in the fourth round. No doubt a comfortable feeling.
+
+</div>
 
 Meanwhile, elsewhere was turmiol. The rest of the first pod, Osyp Lebedowicz, Kai Budde, Mike Turian and Nicolai Herzog were struggling. Kai needed just a win and a draw and he wasn't confident he could make it. Osyp had to endure cries of "Best deck ever!" while he himself couldn't muster confidence. He dropped his first match to put his back against the wall. Turian needed to win both his final matches.
 

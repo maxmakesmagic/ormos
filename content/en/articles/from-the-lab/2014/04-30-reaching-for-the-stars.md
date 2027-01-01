@@ -66,7 +66,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Welcome to the lab, everyone! It's Constellation Week here on DailyMTG, so I've cooked up a pair of decks that takes the mechanic to new heights. Constellation triggers whenever an enchantment enters the battlefield. Most of the effects are fairly mundane, so they're not great as one of the cogs of an infinite combo. However, they do work rather well as kill conditions.
+
+</div>
 
 If you can get an enchantment to enter the battlefield an arbitrarily large number of times, you can use the plethora of constellation triggers to kill your opponent. Whether you're boosting power and toughness, milling cards, or dealing direct damage, you can win the game on the spot.
 

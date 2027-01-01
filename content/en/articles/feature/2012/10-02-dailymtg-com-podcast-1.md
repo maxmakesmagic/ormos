@@ -60,7 +60,11 @@ archive_source:
   sha256: b3ffb1675800003d594e59bc1e119c176b1354d4dd5a50ccc1182ae39f1e8bcf
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This is the first episode of what will be a biweekly audio podcast here on DailyMTG.com. Ask Wizards will alternate weeks in this slot! In this episode, the three hosts of the podcast introduce themselves and talk about both *Return to Ravnica* and what to expect from future episodes of the DailyMTG.com Podcast!
+
+</div>
 
 [**Episode 1**](https://media.ormos.uk/ee/27/ee278ef8ac0a23ed07b99e1d91312fb1107fe82a17b68fe48496c288f49a5ba5.mp3): Trick, Tifa, and Mike gather for the first time to launch a new podcast for DailyMTG.com. They introduce themselves, then dive into *Return to Ravnica*, **Magic**, stories from their Prerelease, and looking at how *Return to Ravnica* might change their beloved formats and decks. (20.8 MB)
 

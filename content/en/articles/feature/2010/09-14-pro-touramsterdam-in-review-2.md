@@ -92,7 +92,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The 2010 **Magic** Pro Tour season continued in [Amsterdam](/en/events/2010/ptams10/rietzl-sweeps-to-victory-in-amsterdam), and now it's time to see how things shook out. The third Pro Tour of the season showcased the new Extended format in its debut performance at the Pro Tour level. With Extended now reduced from a sprawling seven sets to a more manageable four—and two more major archetypes sent packing with the bannings of Hypergenesis and Sword of the Meek—the format was rife with opportunities and uncertainties. Was there a dominant archetype? How varied was the field? Paul Jordan crunched the numbers for all the major deck archetypes. If you're looking for the hard numbers on what beat what, you won't want to miss it.
+
+</div>
 
 *   **[Feature: Pro Tour–Amsterdam Metagame Analysis](/en/articles/feature/2010/09-14-pro-touramsterdam-metagame-breakdown)**
 

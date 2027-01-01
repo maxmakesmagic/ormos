@@ -68,7 +68,11 @@ render_recovery: []
 
 ### Updates
 
+<div class="drop-cap">
+
 Last Thursday we moved new code over from the test server to the live server. Along with the new league code, we put in bug fixes that had been waiting for testing to finish. I'm still working on getting a comprehensive list of fixes from the dev team, and will post it as soon as I can. However, one fix that did go in was for the changing avatars bug . Now that we've got that working, we're hoping to get the avatars out to players who got into the *Darksteel* release leagues that crashed. It sounds like we'll be getting those out sometime this week and I'll get a note up when it happens.
+
+</div>
 
 We've encountered two major bugs since bringing the live server back up on Thursday. As reported by Randy, we began receiving reports Thursday afternoon that some players' cards were disappearing. Specifically, cards that had been opened after the update were gone from players' collections after they logged off and back on again. As it turned out, the cards were in memory but not being written to the card database.
 

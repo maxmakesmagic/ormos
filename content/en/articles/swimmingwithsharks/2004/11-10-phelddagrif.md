@@ -614,7 +614,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Phelddagrif" src="https://i.ormos.uk/de/a5/dea5879c97669ea7ab8144893242cfe8a0f99f3be324258cfc7cac27fb788885.jpg"></a></figure>
 
+<div class="drop-cap">
+
 You might not have known this, but the original card Phelddagrif from *Alliances* is an anagram for **Magic's** creator. Rearrange the letters that make up the name of that goofy purple hippo, and you get:
+
+</div>
 
 “Garfield PhD”
 

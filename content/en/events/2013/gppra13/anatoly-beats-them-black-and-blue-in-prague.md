@@ -231,7 +231,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Saturday morning saw 1505 players open their boosters and build their decks with hopes of taking home the trophy. Pro players from all over the world included american Sam Black along with the very elite of European players. The Rule was that blue was the color to be in, but would it be true? And would anyone be able to balance out the act of the popular ***Magic** 2014* limited format? 
+
+</div>
 
 204 players made it through to the draft portion, and two drafts later the top 8 cracked open the final boosters for the weekend, starting play well after sundown. In the end it was a final between Red/Green Slivers and Blue/Black control, a strong contender for the best deck of the format. Italian gentleman Marco Cammilluzzi fought valiantly, but finally it was Russian Anatoly Chuhwichov who rode his Air Servant to victory. 
 
@@ -921,7 +925,11 @@ Ravenous Rats—they hungry
     *by Olle Råde*
   
 
+<div class="drop-cap">
+
 All day Raphaël Lévy has been tearing up his opponents with decks that has been something quite out of the ordinary. Where a lot of the other top players aim at drafting Blue with card draw like Divination and Opportunity, Lévy named Fortify as the most underrated card in the format and favors decks like Green/White and Red/White with a lot of small creatures, token makers in Molten Birth and Hive Stirrings and Fortify to finish his opponents. 
+
+</div>
 
 For the top 8 draft he was seated between Kai Mokrusch and Eliott Boussadi and the trouble began already in the first pack, where the two best cards were both green. Lévy chose Rumbling Baloth over a Krosan Tusker, then second picked a Master of Diversion, looking like he might end up in Green/White, like his first draft deck of the day. 
 
@@ -1010,7 +1018,11 @@ Claustrophobia
     *by Tobi Henke*
   
 
+<div class="drop-cap">
+
 In the first quarter final match to finish, Kai Mokrusch and his red-white Sliver deck faced Amit Cohen's green-white deck, beatdown with a small lifegain theme. 
+
+</div>
 
 In the first game, Mokrusch quickly assembled Blur Sliver, Sentinel Sliver, and Bonescythe Sliver and simply crushed Cohen, who had to work with Path of Bravery and a lonely Griffin Sentinel for way too long. Mokrusch even took much longer than necessary because he was playing around a Briarpack Alpha Cohen didn't have. 
 
@@ -1077,7 +1089,11 @@ In game 3, Jůza has the very blue start of turn three Divination and turn four 
     *by Olle Råde*
   
 
+<div class="drop-cap">
+
 The semi finals in Prague saw two classic match-ups in Hungary against Italy and Russia vs Germany. Almost like a World Cup in football from the 1950s or 1990s. This time however, the players weren't named Ferenc Puskás or Egisto Pandolfini, but Balazs Varady against Marco Cammilluzzi and Kai Mokrusch versus Anatoly Chuhwichov. 
+
+</div>
 
 The Mokrusch–Chuhwichov match was first to start, and first to finish. In game one Anatoly's Blue/Black deck had all the answers to the threats that Kai's Red/White deck could present. Blur Sliver? Essence Scatter. Scourge of Valkas? Time Ebb. Scourge of Valkas again? Claustrophobia. Meanwhile the Russian assembled an armored undead minotaur vampire threat of his own by casting a Haunted Plate Mail, followed by Undead Minotaur, suiting up the minotaur and enchanting it with Mark of the Vampire. 1-0 Russia. 
 
@@ -1108,7 +1124,11 @@ The last game turned out to be almost as exciting as the first two, at least if 
     *by Tobi Henke*
   
 
+<div class="drop-cap">
+
 This was it. 1,505 players had entered the tournament yesterday morning, only two remained now. Russia's Anatoly Chuhwichov was playing in his second Top 8, whereas Marco Cammilluzzi from Italy, a long-time veteran of the Grand Prix circuit was playing in his third. It was the first final appearance for both, the first time the champion's trophy was literally within arm's reach. 
+
+</div>
 
 Chuhwichov had drafted blue-black featuring Jace, Memory Adept and lots and lots of evasion creatures. Cammilluzzi had made it through the quarters and semis with a very solid red-green deck which, during deck construction, he had actually called "nothing special." 
 
@@ -1149,7 +1169,11 @@ Howl of the Night Pack threatened lethal damage on the very next turn, but Chuhw
     *by Tobi Henke*
   
 
+<div class="drop-cap">
+
 These were the cards that shaped the tournament, that sparked discussions and were most debated, that won games and matches, and turned Grand Prix Prague into an event to remember... 
+
+</div>
 
   
 

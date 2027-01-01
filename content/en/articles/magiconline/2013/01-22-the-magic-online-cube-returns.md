@@ -68,7 +68,11 @@ archive_source:
   sha256: 3b0add5d26d58effac564ae3faf8337f8fb4773a4f537d20146bbee906dc8d3b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The **Magic Online** Cube has been updated and returns to action after the downtime on January 30. To ensure the Cube continues to evolve and tests your drafting skills, nineteen cards have been added to the Cube, including cards from *Return to Ravnica* such as [Dreadbore](https://web.archive.org/web/20130122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreadbore) and [Jace, Architect of Thought](https://web.archive.org/web/20130122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought). For those of you who paid close attention during the 2012 Community Cup, you may notice this is the same Cube used in that event.
+
+</div>
 
 When you have had your fill of Cube, or just want to mix it up, *Zendikar* Block Drafts Queues will be available in the Limited Queues room. The single elimination Cube queues also include *Zendikar* Block boosters in their prizes.
 

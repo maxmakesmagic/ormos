@@ -43,7 +43,11 @@ archive_source:
   sha256: 45e59b881f0fdb4519dee2b778465278327117e1d217a61e8929c42293f7460b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Raaala Pumba is a group of young Brazilian players who have surprised many with their outstanding performance here this weekend. Lead by Paulo Vitor, who is coming off a string of near-misses finishes at the last two Pro Tours, they have taken down some very big names on their way to a Sunday appearance. ![](https://i.ormos.uk/b9/1b/b91b7d27b46c29ffa43178c21caacaddbe1985a5165151340b5bb2536099aa5b.jpg)*Chris and Gadiel consult, part of the freedom allowed in Team Constructed.*
+
+</div>
 
 Sitting across from the Brazilian squad is perhaps the best young crop of American players in years. Gadiel Szleifer finds himself in his third Pro Tour Top 8 at the ripe old age of 17, and is flanked by longtime teammate John Pelcak on his left, and Chris "StarWarsKid" McDaniel on his right, a replacement for former :B team leader Tim Aten. 
 

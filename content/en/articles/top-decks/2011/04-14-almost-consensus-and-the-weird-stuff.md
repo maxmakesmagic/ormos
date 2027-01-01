@@ -187,7 +187,11 @@ render_recovery:
   - Arid Mesa
   occurrences: 410
 ---
+<div class="drop-cap">
+
 It's been a while since we could say something like this, but the Top 8 of [Grand Prix Dallas](/en/events/2011/gpdal11/shiels-stands-alone-in-dallas) gives us a pretty clear idea of the best cards in Standard:
+
+</div>
 
 > *   Eight decks
 > *   32 copies of Jace, the Mind Sculptor

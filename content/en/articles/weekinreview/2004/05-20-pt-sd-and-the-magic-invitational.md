@@ -1218,7 +1218,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/d4/f7/d4f7356642697a887ce0b47db1902002fb4e5c77a01b6838eb124c23823253a8.jpg)
 
+<div class="drop-cap">
+
 This Pro Tour began with the ending of an era. 
+
+</div>
 
 Up until recently, there were several players who competed in every single Pro Tour since the inception of this tournament series. As of Pro Tour: Kobe, this impressive accomplishment belonged only to a single competitor – Darwin Kastle. Unfortunately though, Kastle was not qualified for San Diego. Nevertheless, he traveled to California in order to play in the Last Chance Qualifier, and although he won several rounds, he was unable to make it into the top 4. Thus, this was the first Pro Tour without Darwin, and the event that broke an amazing streak.
 

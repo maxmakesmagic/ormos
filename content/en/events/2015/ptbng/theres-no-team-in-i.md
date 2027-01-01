@@ -51,7 +51,11 @@ archive_source:
   sha256: 57e0f170ba28f48b356015aff94313fb42d8d21f4374dead4437ee7b24b6321e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The big focus this weekend, outside the cards and decks themselves, have been the rise of the super teams, the large testing groups that bring varieties of expertise to bear and share.
+
+</div>
 
 But then there's the flip side to that, the lone wolves braving the Pro Tour. They're out there and, against apparently surmountable odds, several of them are thriving. They're typically players who have qualified through PTQs or a Grand Prix Top 4/Top 8, but, so far, the lack of a team hasn't necessarily stood in the way of their success.
 

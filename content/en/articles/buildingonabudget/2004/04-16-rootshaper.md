@@ -287,7 +287,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 With [last week's article](/en/articles/buildingonabudget/2004/04-09-scorpion-foundry) I seemed to have hit a chord with the readers. Perhaps listening to the scores of emails that the readers send in paid off. This week's article is written in the same vein as last week's, but with one exception – the combo is more viable in tournament play, and is a little more complex to pull off. Call it the next level of Dross Scorpion combos. The best way to make a combo deck better is to take out the highest casting cost cards and make your engine cards as cheap to play as possible. The reason why a deck like Scorpion Foundry can only really be used in casual play is because it has lots of combo pieces that cost 4 mana. This deck, on the other hand, uses pieces with much lower casting costs.
+
+</div>
 
 ![](https://i.ormos.uk/8d/33/8d336be8a309fcd29e0b5d65a92bfeea26291c1a4e61b44aa96000932af373b9.jpg)
 

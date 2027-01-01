@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 You're playing in a 3 *Shards of Alara* / 3 *Alara Reborn* Sealed Deck event, and you've built the following deck.
+
+</div>
 
   
 

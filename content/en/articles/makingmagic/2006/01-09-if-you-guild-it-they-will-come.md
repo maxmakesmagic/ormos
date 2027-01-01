@@ -86,7 +86,11 @@ render_recovery: []
 ---
 [![](https://i.ormos.uk/b0/17/b017d9eece1419e3c38fe62217f0f8bef472583db07c412fea7ba1ad4a1552ec.jpg)](https://web.archive.org/web/20060109000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/guildpact/home)
 
-Welcometo *Guildpact* Preview Week (followed next week by Another *Guildpact* Preview Week followed, of course, by *Guildpact* Previews Are Over But We Just Can't Stop Talking About *Guildpact* Week). But before I begin the column, complete with a shiny new preview card, I wanted to make a few comments about my last article. That is, my last original article, not counting the last three weeks of "The Best of Making **Magic** 2005." I'm talking about ["Topical Blend #2: Mark Admits He's %#@$ Insane."](/en/articles/makingmagic/2005/12-12-topical-blend-2)
+<div class="drop-cap">
+
+Welcome to *Guildpact* Preview Week (followed next week by Another *Guildpact* Preview Week followed, of course, by *Guildpact* Previews Are Over But We Just Can't Stop Talking About *Guildpact* Week). But before I begin the column, complete with a shiny new preview card, I wanted to make a few comments about my last article. That is, my last original article, not counting the last three weeks of "The Best of Making **Magic** 2005." I'm talking about ["Topical Blend #2: Mark Admits He's %#@$ Insane."](/en/articles/makingmagic/2005/12-12-topical-blend-2)
+
+</div>
 
 I was combining the "Pros & Cons of Adding a Sixth Color to **Magic**" and "Mark Rosewater Is %#@$ Insane." The second topic was referring to a popular recurring thread on a humor web site (and yes, I realized that not everyone who voted for the topic understood that is what it meant so I also took steps to make the article a little extra insane – as you will soon see, it succeeded in that task). As such, the article was [written as a thread](https://web.archive.org/web/20060109000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/mb/mr206) on said web site talking about, and occasionally quoting, the supposed article I wrote. Here's where I lost a bunch of readers. The thread was the "article." I wrote everything in it. The only glimpse at the "real" article was in the posts where readers pasted in sections from it.
 

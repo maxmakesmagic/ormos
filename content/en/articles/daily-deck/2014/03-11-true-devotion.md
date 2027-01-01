@@ -88,7 +88,11 @@ render_recovery:
   - Revoke Existence
   occurrences: 29
 ---
+<div class="drop-cap">
+
 Mono-Blue Devotion is dead.
+
+</div>
 
   
 

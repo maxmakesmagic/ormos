@@ -71,7 +71,11 @@ render_recovery:
   - Mountain
   occurrences: 23
 ---
+<div class="drop-cap">
+
 With Bob Maher up one format to none, the Magic Invitational Finals moved to *Mirrodin* Block Constructed. Both players were packing that pile of Arc-Sloggers, Pulse of the Forges, and Fireballs knows as Big Red. Maher's version splashed green for extra artifact removal, although I wonder how necessary that is. The deck was already good against affinity, and the changes make it worse in the mirror match according to the pundits.
+
+</div>
 
 ### Game 1
 

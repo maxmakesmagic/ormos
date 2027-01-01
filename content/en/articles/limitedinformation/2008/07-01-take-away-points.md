@@ -1022,7 +1022,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 E*ventide* is coming. And soon.
+
+</div>
 
   
 

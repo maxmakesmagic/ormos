@@ -43,7 +43,11 @@ archive_source:
   sha256: 61c92de381345ff4d09f56751fd5cd871dff26c3280a1ff3413acc3b6bbfc4d4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 After starting out 9-0, Sweden's Anton Jonsson made it into the Top 8 by the skin of his teeth, but he managed to dispatch Masashiro Kuroda in the quarterfinals 3-1 to give him his third semifinals berth in the last three Limited tournaments. Teenage Malaysian sensation Terry Soh also roughed up quarterfinals opponent Frank Karsten 3-1, setting up this blue-red vs. black-red matchup. Soh's deck doesn't have any spectacular creatures, but it is removal heavy, something most Limited players prefer if given the choice between lots of removal and bombs. Jonsson's deck is a few cards short of spectacular as well, but he's played solid blue-red decks like this all weekend long and has done very well with it, so there's little reason to expect otherwise here. ![](https://i.ormos.uk/9a/ec/9aece1cf8637efe835b50d9a85889b62815c1619dd79fac1e11cb8c80bea49b6.jpg)*Jonsson and Soh had both made Top 8s before.*
+
+</div>
 
 ### Game 1
 

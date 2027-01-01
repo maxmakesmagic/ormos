@@ -108,7 +108,11 @@ Two brothers began a war, and now it's coming to an end. If you know Magic, you 
 *   [![Swoop](https://i.ormos.uk/74/c6/74c61a0c68d587da8995e3c8c9c70443e71de232258414fbb9c4d5a069b9c460.jpg)Swoop](/en/articles/feature/2008/08-18-apocalypse-theme-decks#deck3 "Click to view 'Swoop'.")
 *   [![Whirlpool](https://i.ormos.uk/86/47/8647d0705525f5ad8d0b126109d2c8a1aee51b830a4a647412524c84e0164707.jpg)Whirlpool](/en/articles/feature/2008/08-18-apocalypse-theme-decks#deck4%22 "Click to view 'Whirlpool'.")
 
+<div class="drop-cap">
+
 T**his is it.**
+
+</div>
 
 It's all hitting the fan. And the fan's hitting back. The Signs of Apocalypse are here.
 

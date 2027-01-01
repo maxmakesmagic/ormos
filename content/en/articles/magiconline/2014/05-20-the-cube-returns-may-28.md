@@ -52,7 +52,11 @@ archive_source:
   sha256: e78d81f52e390c2d6c72f481c7edcab142ea8c48c6582b606bf52f18b99c629d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The Cube returns once again on May 28!
+
+</div>
 
 For new players, and as a refresher for others, a Cube is a special selection of 720 single **Magic** cards with no duplicates, which is assembled by R&D. At the end of this article, you will find a [full Cube card list](#cardlist). These cards are randomly divided into Cube booster packs that are used to run Draft and Sealed events in **Magic Online**.
 

@@ -60,7 +60,7 @@ render_recovery:
   - Skullclamp
   occurrences: 2
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      After two days of competition and sixteen marathon rounds of swiss, Jeff Garza is the 2004 JSS Champion! Garza, who piloted a unique mono-green Tooth and Nail deck sporting the <a>Urzatron</a> and zero copies of <a>Skullclamp</a>, takes home some impressive bragging rights as well as a $20,000 scholarship. Joining him in the top 8 are the following players: </td>&#10;    <td>&#10;      <img alt="Jeff Garza" src="https://i.ormos.uk/25/7c/257ce9f146dfd5d76d7a3e98126d9d20413e47fcbecb69eade72ef03e1e310c6.jpg" title="Jeff Garza">&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr class="illustrated-row">&#10;    <td>&#10;      <p class="drop-cap">After two days of competition and sixteen marathon rounds of swiss, Jeff Garza is the 2004 JSS Champion! Garza, who piloted a unique mono-green Tooth and Nail deck sporting the <a>Urzatron</a> and zero copies of <a>Skullclamp</a>, takes home some impressive bragging rights as well as a $20,000 scholarship. Joining him in the top 8 are the following players: </p></td>&#10;    <td>&#10;      <img alt="Jeff Garza" src="https://i.ormos.uk/25/7c/257ce9f146dfd5d76d7a3e98126d9d20413e47fcbecb69eade72ef03e1e310c6.jpg" title="Jeff Garza">&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 

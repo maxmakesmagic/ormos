@@ -1150,7 +1150,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Ihsan's Shade" src="https://i.ormos.uk/01/78/0178a4bdef8c93f4ef15fd4e34e5a08d15417e71576843574a94fc82c2a09729.jpg"></a></figure>
 
+<div class="drop-cap">
+
 Let's dial it back ten years. 1997. The Cleveland Indians blow it in game seven of the World Series instead of game seven of the measly ALCS (more of a heartbreaker, less embarrassing). *Buffy the Vampire Slayer* is a brand spanking, unproven, mid-season replacement on the fledgling television network the WB, and *Titanic*—easily the worst movie in the history of cinema [\*](#footnote1)—is crowned as the biggest moneymaker of all time, and ironically, Best Picture. The Dojo... sorry, The *Magic* Dojo is not only the best, but basically the *only* **Magic** strategy site... despite being only a few short months young. And when you hit the local PTQ... Baby, it's the Wild West out there.
+
+</div>
 
 What are you playing? Black-Red Disruption with three Ihsan's Shades to kill. Do you sideboard out your Hypnotic Specters against White Weenie? Do you *tell* the White Weenie player you are taking them out to see if he sides out his Swords to Plowshares? Necro? That's cheesy. Necro sucks! How can that deck win? I am playing a red deck—(sorry, this is 1997, two years before Red Deck Wins)—*burn* deck. What did you lose lose to last round? Blue-White Millstone? No... Blue-White Icy Manipulator / Blinking Spirit kill; he kept tapping my Ihsan's Shade!
 

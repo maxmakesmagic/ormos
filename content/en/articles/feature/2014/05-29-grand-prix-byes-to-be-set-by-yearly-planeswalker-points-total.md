@@ -78,7 +78,11 @@ archive_source:
   sha256: f69058285c40f150dc28320eb653c0c173aef0c77fc53705177f0a3382db7456
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Effective August 30, 2014, Grand Prix byes determined by Planeswalker Points will use points from the Planeswalker Points Yearly Award Seasons to award byes, rather than the Seasonal Award Seasons.
+
+</div>
 
 This change will allow players to earn points at their own pace and keep their byes longer, rather than feeling the need to "grind" to reach their goal and then restart every three months. Needing to know the exact cut-off dates for the Seasonal Award Seasons also led to confusion among players about how many byes they may have from one week to the next.
 

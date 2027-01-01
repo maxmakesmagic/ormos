@@ -131,7 +131,11 @@ render_recovery:
   - seriousfun@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I got my shot at building new-style sliver decks when *Legions* came out, so we'll be spending this day's column meeting the needs of Sliver Week in a totally different way.
+
+</div>
 
 We'll be turning *all* of your creatures into slivers.
 

@@ -99,7 +99,11 @@ render_recovery:
 
 *By Scott Johns* 
 
+<div class="drop-cap">
+
 After 18 rounds of individual competition it's the French flag currently atop the leader board. Coming into round 1 of the team competition, France is making good on the hype that put them heavily favored to win the whole thing. In their first draft of the day, they were paired up against the Dutch, another team that many felt could walk away with the trophy. It was an exciting way to kick off the day, giving a look at how well the French players could draft as a team and potentially providing a preview of what could end up being the final match tomorrow as well.
+
+</div>
 
 Coming into the draft, the French players had a rough plan of putting white on the left, blue in the center, and green on the right (probably with red, to maximize the number of chances for Vulshok Sorcerer). The Dutch plan going in was to put black on the right, white in the middle (probably with blue) and have a rainbow green deck on the left, allowing them to more easily keep bombs from getting over to the French and setting up the chance for a great sunburst deck in that seat as well. 
 
@@ -136,7 +140,11 @@ Over the course of the draft, the Dutch plan looked like the better one, and com
 
 *by Mike Turian*
 
+<div class="drop-cap">
+
 Olivier Ruel wanted to bet a dollar that he wouldn't say anything stupid during the first game. Jeroen Remie knows a good bet when he hears one and quickly accepted.
+
+</div>
 
 Ruel finished in 27th place in the individual event while Remie placed in the Top 128. Day 4 isn't about individual performance though -- it is all about winning for your country. Neither country has ever won a World Team Championships. Coming into today the teams are first and second so this could be their best opportunity.
 
@@ -167,7 +175,11 @@ Remie took the match and the dollar. Ultimate victory!
 
 *by Gary Wise*
 
+<div class="drop-cap">
+
 To use a baseball metaphor appropriate to the locale, does pressure apply itself to Barry Bonds-like greatness or to that entity's support system? Is it more important that the great man carry his team, or that their support system provides the opportunity to do so? When I asked Rogier Maaten and Alexander Peset this question, the answers were telling.
+
+</div>
 
 Maaten, teamed with Pro Tour-Seattle champion Jeroen Remie and individual Top 8 finisher Julien Nuijten, feels nothing. If he loses, no one will notice. Julien's proven himself unstoppable this week, Jeroen's a star…what does it matter what the other guy does? Does it matter that he won one of the most prestigious National Championships in 2003? No. What have you done for me lately? If you want a name, you've got to earn it on the big stage.
 

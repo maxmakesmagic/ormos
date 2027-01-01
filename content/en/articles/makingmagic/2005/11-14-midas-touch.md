@@ -84,7 +84,11 @@ archive_source:
   sha256: 800e41b428f6e91a55cf75960007f75a4ef0d84c8ec9a71a5a4264ae1a2622c3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As *Ravnica* is a gold block and "Making **Magic**" is a design column, it seemed inevitable that sometime this block I'd write a column about designing multi-color cards. And who am I to fight the inevitable? I'm a pacifist at heart. I don't even like fighting. Especially fights where I'm guaranteed to lose. And the inevitable? He'd kick my… well, this is a family column (okay, that's not exactly true – although anyone who has a family where every member plays drop me a line) so let's just say I'd lose badly. But enough of me getting pummeled by an intangible concept, let's get on with the topic of the day – designing multi-color cards.
+
+</div>
 
 Let me start by stating that today's column is focusing on the design of what I call traditional multi-color cards. That is, cards that have two different colored mana symbols in their mana cost and come in a lovely gold frame. There are other examples of multi-color cards (hybrid cards, split cards, a [Shyft](https://web.archive.org/web/20051114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shyft) that's chosen a "combination of colors", a card that's been targeted by a hyper [Prismatic Lace](https://web.archive.org/web/20051114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prismatic+Lace), etc.). I'm not talking about them today. (C'mon, you know we're going to do Hybrid Week eventually. We got twenty-five theme weeks a year. We're going to do everything eventually. I'm not looking forward to staying on topic during [Eager Cadet](https://web.archive.org/web/20051114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eager+Cadet) Week.)
 

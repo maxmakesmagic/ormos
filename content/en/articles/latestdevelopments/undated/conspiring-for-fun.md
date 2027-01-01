@@ -64,7 +64,11 @@ render_recovery:
   - Scourge of the Throne
   occurrences: 8
 ---
+<div class="drop-cap">
+
 Conspiracy Draft is a new way to draft **Magic**. New things are hard, so we put a lot of time into making *Conspiracy* (the set) as fun as possible, which meant that we had to work against some of the conventions of multiplayer games—that they were long, drawn-out affairs that came down to a lot of haymakers. 
+
+</div>
 
 Not that I am against haymakers, or how multiplayer games generally work. The normal setup works well for Commander, but translating that straight to a more "normal" Limited format causes some problems. One of the reasons that Commander works is that starting at 40 life and having a 100-card deck (including your commander in the command zone) means there is always stuff going on, and people have time to get to the meat of their decks.
 

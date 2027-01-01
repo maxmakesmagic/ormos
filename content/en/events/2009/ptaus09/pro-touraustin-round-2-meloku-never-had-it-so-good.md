@@ -124,7 +124,11 @@ render_recovery:
 ---
 **Zack Hall (Hexmage Depths) vs. Gabriel Nassif (Burnwillow Control)** 
 
+<div class="drop-cap">
+
 Zack Hall is quietly becoming a Pro Tour fixture. With just seven PTs under his belt since Yokohama, he has moneyed consistently, and even posted a pair of Top 32 finishes. He's hoping to extend his streak this weekend, and is banking on his tweaked version of the Vampire Hexmage / Dark Depths deck to give him the boost he needs into the top tiers. 
+
+</div>
 
 Sitting across from him this round was Gabriel Nassif, the erstwhile Yellowhat. Shocking no one, he's piloting a strange control brew packed with synergy.
 

@@ -63,7 +63,11 @@ archive_source:
   sha256: d7d56e41bbbc612fed46e8b86d8112c28e4ac9e394098dd38aecdb82c5bf06e5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Greg Staples's art of [Judge Unworthy](https://web.archive.org/web/20070521000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Judge+Unworthy) was originally commissioned for a card in "Snap," the set that later became *Time Spiral*. Greg Staples's piece was commissioned for a Phyrexian shadow creature, but the needs of the cards changed and there was nowhere for the finished piece to go.
+
+</div>
 
 [![Judge Unworthy](https://i.ormos.uk/61/db/61dbac97916ec6e52882493e7f98bd97f2dbae1b1f9c49022d2dab677ff6d6f6.jpg)](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Judge%2BUnworthy) *All dressed up and nowhere to go!  
  Art by Greg Staples*

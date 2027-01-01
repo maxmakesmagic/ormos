@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 9
 ---
+<div class="drop-cap">
+
 This week on Top Decks, we will talk about a couple of different tournaments... and give mad props (up to and including mad props given by other props-granting entities or Pro Tour Champions) as we examine the further development of *Avacyn Restored* in both small and Standard format sizes.
+
+</div>
 
 First up, [Grand Prix Anaheim](https://web.archive.org/web/20120531000000/https://magic.wizards.com/en/events/coverage/x-marcs-spot) and *Innistrad* Block Constructed. Let's look at how the Top 8 shook out; or, these are the archetypes to which we will apply mad props:
 

@@ -65,7 +65,11 @@ render_recovery: []
 
 * * *
 
+<div class="drop-cap">
+
 How does it feel to cast [Rakdos's Return](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos%27s+Return) to discard your opponent's entire hand after they've missed several land drops? Hall of Famer Gabriel Nassif humbly summed it as "pretty good" on his way to a split win over three fast games against Martin Jůza.
+
+</div>
 
 Both veteran players of the Pro Tour, Jůza and Nassif know the value in winning early rounds of a Pro Tour. Better tiebreakers come through victories on Day One, and each had set out to do that with aggressive decks.
 

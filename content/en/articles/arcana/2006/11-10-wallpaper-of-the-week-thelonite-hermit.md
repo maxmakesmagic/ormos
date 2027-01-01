@@ -89,7 +89,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Chippy's **[Thelonite Hermit](https://web.archive.org/web/20061110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thelonite+Hermit)** from the *Time Spiral* set. Enjoy.
+
+</div>
 
   
 

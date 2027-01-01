@@ -204,7 +204,11 @@ render_recovery:
   - Ghost Quarter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Pro Tour–Austin gave us enough story lines to keep the casual fan talking all week, or Brian David-Marshall talking all month. The Player of the Year race is hotly contested, with the top names not backing down. Several Hall of Famers were seen at the top tables, as well as playing the role of evil mastermind behind some of the event's most successful decks. Speeding tickets were avoided, cowboys were seen, and in the end Brian Kibler proclaimed to all who would listen (or who would read his Facebook profile, or follow him on Twitter) that he is back for good. While Kibler is busy trying to make a case for the Hall of Fame following this Pro Tour win, we will content ourselves with examining the deck he used to get there.
+
+</div>
 
 The split-format nature of the Pro Tour can lead to decks making the Top 8 that maybe did not quite earn that honor. In this case, the Rubin Zoo deck piloted by Kibler and others was a clear earner. Kibler went 12-1 in Constructed, supporting his 0-3 in the second draft. While his deck was designed to demolish other Zoo variants, he didn't only stop on those all weekend. Brian faced a number of decks that were fairly representative of the general metagame.
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: b1d6bbffbc5573ff97b08de48e0fa8d68d41393ee6ee6d0cbc55442839ad525d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 After a draft marked by tons of fliers and only a few playable rares, grizzled veteran Quentin Martin faced down talented newcomer Christian Hüttenberger. After about 15 Pro Tours, Martin has been on an incredible run recently, storming the Top 8 in four of the last five Premiere limited events he has played, including Grand Prix-Bologna, Grand Prix-Nottingham, Grand Prix-Cardiff, and now the big game: Pro Tour-Prague.
+
+</div>
 
 His first lifetime Pro Tour Top 8 shows the payoff of his steady climb to the top. Hüttenberger represents the exact opposite, playing in his first individual Pro Tour of all time. Following a single team PT performance, Hüttenberger has gotten all the way to the Top 8 his first time out. The stage is set for a battle of battle-hardened experience vs. sudden new talent.
 

@@ -568,7 +568,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Mark Rosewater [says](/en/articles/makingmagic/2004/07-19-seeing-red) that Red is about freedom. Poppycock. Don't believe his lies! For the *real* story on Red, read [this week's feature article](/en/articles/feature/2004/07-19-why-red-is-simply-the-best-color) by Dan Paskins. Here is a man that knows what Red is about. Red is about burning people in the face. Red is about smashing their things to bits. Red is about being able to be the naughty five-year old with no one there to tell you to pick up your toys. Red is being a kindergartner on a school bus and giving another kid a bloody nose. (I did that once. No, really, I did.)
+
+</div>
 
 In tournament **Magic**, I suppose I've managed to acquire some kind of reputation (at least in some circles) as being a big lover of Red. I suppose that there are a lot of reasons for that. I've written about Red decks so many times and had some of my best tournament finishes with Red decks, it only makes sense.
 

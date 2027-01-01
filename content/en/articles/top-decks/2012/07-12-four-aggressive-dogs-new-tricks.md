@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 8
 ---
+<div class="drop-cap">
+
 One of the fun things you can do when a new set comes out is to figure out where brand spanking new (or returning) cards can be utilized to reinvigorate forgotten strategies or elevate existing decks to the next level. This year's core set, ***Magic** 2013* brings with it a number of tools that can do just that.
+
+</div>
 
 But where?
 

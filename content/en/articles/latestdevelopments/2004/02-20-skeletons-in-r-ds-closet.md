@@ -333,7 +333,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Having access to R&D's **Magic** database gives me the feeling of a kid in a toy store. (I would have said, “candy store,” but our corporate overlords make toys. So toys it is.) Normally I use the database to peruse cards in development, reading and making comments as I go through. Each time through a set, I learn a little more about how the other developers feel about certain cards, and add my own opinions where I think something has been done well or could be improved.
+
+</div>
 
 It's a good system. That is, as long as we bother to use it.
 

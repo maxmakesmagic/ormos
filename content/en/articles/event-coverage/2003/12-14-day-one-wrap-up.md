@@ -43,7 +43,11 @@ archive_source:
   sha256: 7a6c9557e2e01862c41b046a19d2b838c9ea75ca7fb21dec90bbb3ea8170927a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Day one has drawn to an end and a quick perusal of the final standings shows that of the Top 16 players only six were using cards that are soon to be banned. Ben Stark was sitting atop the standings with a Tinker deck and Mike Abraham was just fractions behind him with a Hermit deck. They were the only 8-0 players so don't go getting any ideas that the bannings were a mistake - Tinker and Hermit Druid are flat-out busted!
+
+</div>
 
 That beeping sound you hear is Ben Rubin backing up his Dump Truck all over the meta-game. The one time world-beater turned casual player went 7-0-1 with his PT Junk-esque creation. The remaining undefeated player was Brainburst columnist Steve Jarvis who was smiling right along with the Psychatogs that guided him toward victory.
 

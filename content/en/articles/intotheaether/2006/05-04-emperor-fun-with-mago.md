@@ -1774,7 +1774,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Radiate" src="https://i.ormos.uk/7d/49/7d49759ba80738be45cea4113d5136771a424a1ade137310b2bb47507cb0b782.jpg"></a></figure>
 
+<div class="drop-cap">
+
 I was really looking forward to Days of Emperor Fun II this past weekend. My minivan's transmission went belly up and, facing a rather large hit in order to get it rebuilt, I really needed to have some fun. Thankfully, Saturday night there were plenty of other players looking for the same thing. The 2/2/all Standard format seemed to shake things up a bit and led to quite a bit more interaction than the more typically played 1/1/1 format seems to bring. I managed to get in about a half-dozen emperor games and by-and-large enjoyed them all.
+
+</div>
 
 I decided this would be a good time to try out an Ink-Treader Nephilim deck. I used to have some fun around the game shop tables in multiplayer games with Radiate and Fire // Ice (using the Ice side of course), and I was itching to try the newest incarnation of it. Electrolyze made the update complete, nicely playing the role of Fire // Ice. When searching for another cantrip effect, I ran across Wildsize, which fit perfectly by being able to help my flankers in the middle of combat if necessary.
 

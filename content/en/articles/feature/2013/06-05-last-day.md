@@ -86,7 +86,11 @@ render_recovery: []
 ---
 ![Notion Thief](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Notion+Thief)
 
+<div class="drop-cap">
+
 Hearth Fountain Academic was one of the most exclusive schools in Ravnica, respected for the breadth and quality of its curriculum, and unique in that it was tuition-free. Scholarships were available to all children, of any species or station, and awarded to only the brightest minds of each generation. HFA wasn't a prep school for the guilds; acclaim was earned with hard work, not zealotry, and if students weren't dedicated, they didn't last.
+
+</div>
 
 But this was the Last Day before summer break and, as usual, the kids got a little crazy.
 

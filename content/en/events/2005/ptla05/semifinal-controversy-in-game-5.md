@@ -324,7 +324,11 @@ render_recovery:
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/d8/cd/d8cd9b3151471e0b8f21b0e7b123fc4abff46b3e6c7fea9752fcc2a54614a48d.jpg"><br><i>The stage was set for one of these newcomers to make the finals.</i></td></tr></tbody></table>
 
+<div class="drop-cap">
+
 Billy Moreno sent back his first hand and said, "Two Chrome Mox, no creatures." Chris responded with a grin and a wry "sounds like a keeper." Billy's second hand was little better, having all blue spells and a single Forest.
+
+</div>
 
 Billy played a Blue-green splash black Madness deck. The deck relied on quick creature damage from Basking Rootwalla, Wild Mongrel and Psychatog, all the while trying to use its permission to keep his opponent on his back foot.
 

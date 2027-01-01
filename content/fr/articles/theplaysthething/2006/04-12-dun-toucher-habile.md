@@ -102,7 +102,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 **Magic** ne serait pas **Magic** sans un sentiment grisant de danger. De temps à autre, une carte devrait avoir suffisamment de potentiel pour que vous décidiez sur un coup de tête de sortir, d'en acheter quatre exemplaires et de rompre avec les formats habituels. C'est probablement prévu dans les règles, mais il y a toujours une chance que personne ne s'en soit encore rendu compte et que, si vous vous pressez, vous puissiez être celui qui le prouve. 
+
+</div>
 
 C'est le cas aujourd'hui. C'est le cas de cette carte :
 

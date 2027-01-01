@@ -66,7 +66,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Since this column began, I have had more requests for one particular topic than any other. Week in and week out I'm asked the same questions: *How do I build a sideboard? How do I sideboard?* 
+
+</div>
 
 While many players don't even really think about their sideboard, leaving it as the last piece of the deck they want to build, it is actually just as important as your main deck. Consider this: You will end up playing more games in a tournament post-sideboard than you will play games pre-sideboard. (Well, unless you win every single game you play... in which case you'll merely end up playing the *same number* of pre- and post-sideboard games.) The best decks often have some of the best sideboards.
 

@@ -62,7 +62,11 @@ render_recovery: []
 ---
 ![Illusionary Forces](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Illusionary+Forces)
 
+<div class="drop-cap">
+
 Cumulative upkeep, last seen in the *Weatherlight* set, has spent nine long years on the bench. Its return in *Coldsnap* heralds a new age of cumulative upkeep trickiness not seen before in **Magic**: what if cumulative upkeep were not just a necessary cost, but also a way of keeping track of unique new effects? To see these new *Coldsnap* twists in action, we must first investigate the concept of the age counter.
+
+</div>
 
 From the [Comprehensive Rules](https://web.archive.org/web/20060710000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer): 
 

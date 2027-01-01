@@ -43,7 +43,11 @@ archive_source:
   sha256: 8f181cd6fbe7350ba14a4064d3fad787e4d986c41c722e9537b6a95c7ca47629
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Jan Holland was an unexpected player with an even more unexpected deck. The German player came to the New York area to visit with a friend and decided to play in the conveniently scheduled Grand Prix here in "lovely" nearby Elizabeth, NJ. His deck was a cog deck with [Auriok Salvagers](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auriok+Salvagers), Spellbombs, [March of the Machines](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=March+of+the+Machines), and [Trinket Mage](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinket+Mage)s to search up tasty [Engineered Explosives](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engineered+Explosives).
+
+</div>
 
 Brian Kibler is practically a fixture of Grand Prix Top 8s and the same can be said of his deck. This was his ninth such appearance for Kibler and he was piloting one of FIVE Vial Affinity decks in the Top 8 of this tournament. He was not sure what to make of the match up. "I can tell you seventy cards in any other player's deck in this tournament. I had no idea what he was playing until they showed us the deck lists. I can honestly say I have never tested against [Trinket Mage](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinket+Mage)." He did concede, "I have tested with it--a little. But never against it."
 

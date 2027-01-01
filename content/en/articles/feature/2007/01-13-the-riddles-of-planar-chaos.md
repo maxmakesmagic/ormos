@@ -62,7 +62,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/aa/3e/aa3ece7d0be68bfd7be553b1061b3c340d511404cb3c5d0e1444979198b9de1c.jpg)
 
+<div class="drop-cap">
+
 In case you didn't listen to the enhanced podcast in iTunes, here are the images referenced by Brady Dommermuth, as well as the preview card.
+
+</div>
 
 Illustration No. 1.
 

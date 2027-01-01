@@ -78,7 +78,11 @@ archive_source:
   sha256: 4a1cf80ad13faabf1b72c8da1be3c6cebacfb0656779e8481cb3169b4a89e076
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The event coverage spotlight shines on four locations this weekend. The coverage staff has scattered across the globe to bring you the latest infomation, deck tech, strategies, and much more from the national championships in the United States, France, and Italy, as well as the Summer Series Grand Prix in Kobe and the Vintage Championship at Magic Weekend.
+
+</div>
 
 Congratulations to the four new national champions, who will be representing their countries at the Magic World Championships on December 8-11 in Memphis.
 

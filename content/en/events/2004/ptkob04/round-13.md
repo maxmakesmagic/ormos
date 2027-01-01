@@ -78,7 +78,13 @@ render_recovery:
   - Oxidize
   occurrences: 52
 ---
-![](https://i.ormos.uk/65/72/6572acc4ae0a9ce0b20a9d0f3127ea5bb57b0b5252e360dda5ed6f50396245be.jpg) Argh, Cloudpost. I don't know what to keep." - Rickard Österberg
+![](https://i.ormos.uk/65/72/6572acc4ae0a9ce0b20a9d0f3127ea5bb57b0b5252e360dda5ed6f50396245be.jpg)
+
+<div class="drop-cap">
+
+Argh, Cloudpost. I don't know what to keep." - Rickard Österberg
+
+</div>
 
 Certainly nobody had Darksteel Colossus on their list of cards to watch out for, but France's Gabriel Nassif is hardly one to play by the rules. Taking advantage of the presence of Reap and Sow and Sylvan Scrying to maximize Cloudpost, he designed a truly heinous Tooth and Nail deck. His cadre of playtesters tweaked it to perfection, and now it's taking the tournament by storm. Norway's Rickard Österberg is piloting Big Red, and didn't much care for his chances.
 

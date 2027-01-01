@@ -767,7 +767,11 @@ render_recovery:
 
 ![Fog](https://i.ormos.uk/a8/83/a88367aa96438c9b3e1e8df7f5a82549a9cb056c31351673c44eece7b8465b2e.jpg)
 
+<div class="drop-cap">
+
 Such a basic concept, this Fog card.
+
+</div>
 
 "Prevent all combat damage that would be dealt this turn."
 

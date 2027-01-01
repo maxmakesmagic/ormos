@@ -154,7 +154,11 @@ render_recovery:
 
  
 
+<div class="drop-cap">
+
 M*odern Masters* is unlike any other draft format we've ever seen. There are virtually no unplayable cards, the power level of the set as a whole is quite high, and, if you ask Limited guru Ben Stark, it's simply one of the best formats of all time.
+
+</div>
 
 But that's exactly why it's tricky.
 
@@ -230,7 +234,11 @@ In that way, drafting *Modern Masters* is very much drafting a deck full of syne
 
  
 
-A fter rattling off a 9-0 Day 1 performance, there was simply no way we weren't following Sam Black's draft. One of the consensus best deck builders in the world, Sam's skills were especially applicable in a draft format that often leaves players with decks that resemble constructed powerhouses of the past.
+<div class="drop-cap">
+
+After rattling off a 9-0 Day 1 performance, there was simply no way we weren't following Sam Black's draft. One of the consensus best deck builders in the world, Sam's skills were especially applicable in a draft format that often leaves players with decks that resemble constructed powerhouses of the past.
+
+</div>
 
 In Sam's case, however, he's put together a powerful Artifacts concoction that looks unlike pretty much anything you've ever seen.
 
@@ -345,7 +353,11 @@ And the fact that he could call the deck Affinity Storm? Even better.
 
  
 
+<div class="drop-cap">
+
 T[romp the Domains](https://web.archive.org/web/20130623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tromp+the+Domains) and [Divinity of Pride](https://web.archive.org/web/20130623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divinity+of+Pride) are obvious bombs, but it was the lowly [Amrou Scout](https://web.archive.org/web/20130623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amrou+Scout) that made the biggest impact in Melissa DeTora's 2-1 victory over Jonathan Woodward.
+
+</div>
 
 "It won me the game," DeTora said of her lone [Amrou Scout](https://web.archive.org/web/20130623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amrou+Scout) after winning the final game of the match. While her deck and Woodwards each contained a fair number of bombs, it was the ability to find the perfect threats that pushed DeTora to victory. BW Rebels is the most successful deck in *Modern Masters*, according to our **Magic Online** data, and it's because of this exact fact. The deck never runs out of threats, and it is incredibly versatile.
 
@@ -533,7 +545,11 @@ Here's what she ended up with:
 
  
 
-W hat looked like an elimination round for Sam Black and Melissa DeTora ended with the pair of pros both very much alive for the Top 8—and very much needing to win three straight to do so.
+<div class="drop-cap">
+
+What looked like an elimination round for Sam Black and Melissa DeTora ended with the pair of pros both very much alive for the Top 8—and very much needing to win three straight to do so.
+
+</div>
 
 At 10-1 coming into the 12th round, DeTora and Black both couldn't afford a loss and still have a realistic shot at making the Top 8. One or two players at X-2 will likely make the final draft table, but not many. As such, this was a virtual elimination round for both of them.
 
@@ -579,7 +595,11 @@ That put both players needed a 3-0 to make the Top 8. Any less wouldn't be good 
 
  
 
-W elcome to Las Vegas, where you can hit up a five-dollar seafood buffet, get married by Elvis, and then head over to the Cashman Center to play in the largest card tournament ever held, Grand Prix Las Vegas!
+<div class="drop-cap">
+
+Welcome to Las Vegas, where you can hit up a five-dollar seafood buffet, get married by Elvis, and then head over to the Cashman Center to play in the largest card tournament ever held, Grand Prix Las Vegas!
+
+</div>
 
 ![](https://i.ormos.uk/6b/bf/6bbf8bc294b8665a1860c26a27a624edcf3e325cd41a6936521cd3fd49367c4b.jpg)  
 *Here are the 160 men and women responsible for making sure that this even is even happening this weekend.*
@@ -737,7 +757,11 @@ W elcome to Las Vegas, where you can hit up a five-dollar seafood buffet, get ma
 
  
 
-S teve Cahill dominated a virtual mirror match on his way to being the last man standing undefeated at Grand Prix Las Vegas.
+<div class="drop-cap">
+
+Steve Cahill dominated a virtual mirror match on his way to being the last man standing undefeated at Grand Prix Las Vegas.
+
+</div>
 
 How does it feel to be the last man standing in the Swiss of the largest tournament ever?
 
@@ -781,7 +805,11 @@ And it looks like he'll get another opportunity to do just that in the Top 8 ass
 
  
 
-P ower has a number of meanings in **Magic**, and both of them were important in Neal Oliver's 2-1 victory over Daniel Samson.
+<div class="drop-cap">
+
+Power has a number of meanings in **Magic**, and both of them were important in Neal Oliver's 2-1 victory over Daniel Samson.
+
+</div>
 
 Both players came into this round with one loss, putting them one more away from a hope and a prayer becoming their only path to the Top 8. Both Samson's RW Giants deck and Oliver's UB Faeries deck had ways to increase the printed power of the creatures held within, but it was ultimately the most powerful card between the two decks, [Meloku the Clouded Mirror](https://web.archive.org/web/20130623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meloku+the+Clouded+Mirror) , that proved that some power doesn't need enhancing.
 
@@ -809,7 +837,11 @@ While the first two games were about power, the physical characteristic of the c
 
  
 
+<div class="drop-cap">
+
 I was watching some **Magic** earlier, as ya do, when I came across this gem of a play. Allow me to set the stage...
+
+</div>
 
 Floridian Chris Fennell, noted Limited master, was in a pinch. His Draft deck was one of the most bonkers piles of cards I've ever seen. I'm talking a monoblue monstrosity with five [Esperzoa](https://web.archive.org/web/20130623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Esperzoa) s, three [Etherium Sculptor](https://web.archive.org/web/20130623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etherium+Sculptor) s, double [Myr Enforcer](https://web.archive.org/web/20130623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer) , double [Frogmite](https://web.archive.org/web/20130623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite) , [Faerie Mechanist](https://web.archive.org/web/20130623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faerie+Mechanist) , [Vedalken Shackles](https://web.archive.org/web/20130623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Shackles) ... Basically sleeved-up vomit.
 

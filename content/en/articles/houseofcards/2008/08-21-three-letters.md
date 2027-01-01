@@ -845,7 +845,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hi, all. Welcome to Elf Week! Can you think of a better time to dip into the old mailbag? I can, but that would mean I'd have to rewrite the previous sentence. Never look back!
+
+</div>
 
 > Dear Chris,
 > 

@@ -383,7 +383,11 @@ render_recovery:
   - Wild Pair
   occurrences: 439
 ---
+<div class="drop-cap">
+
 Our journey is just beginning.
+
+</div>
 
   
   

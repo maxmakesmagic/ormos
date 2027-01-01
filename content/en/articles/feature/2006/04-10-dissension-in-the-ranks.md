@@ -76,7 +76,11 @@ archive_source:
   sha256: adbc5c712073ed8b977107075533e83405eb560f8d06e673f026e6040da399ad
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Too many cooks spoil the broth, so it's natural that too many guilds spoil the world. With ten powerful forces trying to take control of Ravnica, *something* has to give. The *Dissension* set may be our last look into this plane for a while, but it's anyone's guess what condition the world will be left in by the end. We complete **Magic**'s latest block with the last three Ravnica guilds, and they can't be any more different: one is composed of biologists with a twist, the second is a cold set of lawmakers, and the third is a bunch of partiers whose favorite favors are ice picks and whips. With a group like this running around, things are sure to get heated.
+
+</div>
 
 ![Dissension art](https://i.ormos.uk/ed/63/ed63e6f6ec91954422cae70a3ebd7aa44efa7ae7b9a01639a453bf900d8502d8.jpg) Before we get into the guilds, let's take a quick look at one of Ravnica's main oddities: its afterlife. The line between life and death on this plane is very thin indeed, and not just because of the activities of the Golgari and Orzhov. The dead tend to linger, even without any apparent intervention from the living. Thus, even in death, some poor souls cannot escape the power of the guilds, as the Orzhov and Dimir like to corral "loose" ghosts and use them for their own ends.
 

@@ -94,7 +94,11 @@ render_recovery:
   - Shinewend
   occurrences: 3
 ---
+<div class="drop-cap">
+
 When the art for a new set comes in, it sometimes gets shuffled around. That's especially possible when you're dealing with elementals, which (on Lorwyn, at least) are strange hybrids of surreal and animal elements that represents the "living magic" of an idea, thought, or dream. Here's the original art description for Reveillark:
+
+</div>
 
 > *This creature is an elemental, which on Lorwyn means it's a strange hybrid of surreal and animal elements that represents the "living magic" of an idea, thought, or dream. This elemental consists of the body of a large lamb-like creature with three sets of huge butterfly wings (three wings on each side of the body) and a featureless face. It must have some elements of intangibility, surreality, like it might be a hallucination.*
 

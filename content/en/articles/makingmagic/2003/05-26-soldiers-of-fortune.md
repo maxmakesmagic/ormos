@@ -88,7 +88,11 @@ render_recovery: []
 ---
 ![Soldier Token](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soldier+Token)
 
-Welcometo Soldier Week. This week we'll be tipping our hat to the army of fighters that have proliferated throughout the game. While doing research for this column (yes, I actually do research), I realized that there were a lot of interesting little tidbits. This set off Trivia Mark.
+<div class="drop-cap">
+
+Welcome to Soldier Week. This week we'll be tipping our hat to the army of fighters that have proliferated throughout the game. While doing research for this column (yes, I actually do research), I realized that there were a lot of interesting little tidbits. This set off Trivia Mark.
+
+</div>
 
 Who is Trivia Mark you ask? Well, I'm sort of R&D's answer to Sybil. Tucked inside my head are a variety of different personalities. This might explain how my column goes from goofy goblin jokes one week to deep insight in some philosophy of the game. Anyway, Trivia Mark is the part of me that's fascinating by all the interesting little tidbits of the game. Trivia Mark runs a daily trivia column over on the [Sideboard](https://web.archive.org/web/20030526000000/https://magic.wizards.com/en/articles/archive/event-coverage/3rd4th-place-playoff-rob-nadebaum-vs-daniel-clifton-2015-07-22) called "[Question Mark](https://web.archive.org/web/20030526000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/qmark)". He also does live trivia game shows at every Pro Tour.
 

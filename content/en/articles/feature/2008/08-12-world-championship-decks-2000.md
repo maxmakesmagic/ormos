@@ -74,7 +74,11 @@ Janosch Kühn](http://magic.wizards.com/en/articles/archive/world-champion-deck-
 [![Tom van de Logt](https://i.ormos.uk/ad/0a/ad0aef9c4b0c2820e0866349032cd83b839cc748af7367aff705ccc4c7a58ab7.jpg)  
 Tom van de Logt](http://magic.wizards.com/en/articles/archive/world-champion-deck-2000-theme-decks-2008-08-19#deck4 "Click to view 'Tom van de Logt'.")  
 
+<div class="drop-cap">
+
 The world's best professional **Magic: The Gathering** players competed for a share of more than $250,000 in cash prizes at the 2000 World Championships, held August 2-6 in Brussels, Belgium.
+
+</div>
 
 The fierce competition featured both individual matches and an international team tournaments that showcased teams from more than 40 countries.
 

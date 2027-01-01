@@ -68,7 +68,11 @@ archive_source:
   sha256: 1435a5b723489ebd4070b8a393636e2c51ab744ce79bb43fb8f232a0039e488a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Second-guessing yourself is important. If you don't second-guess yourself, you won't learn what you did wrong and how you can avoid making the same mistake in the future. What many players forget is that the right play is not necessarily the one that would have won the game. People have a natural tendency to let the outcome of the game taint their outlook on their decisions. Mistakes that don't matter are disregarded, while weeks later you're still beating yourself up over correct decisions that turned out to lose you the game. In the tournament where I made my first Pro Tour top eight, I only remember one mistake – because that's the one that might have knocked me out.
+
+</div>
 
 With that in mind, here's today's first situation submitted by Jason Allen:
 

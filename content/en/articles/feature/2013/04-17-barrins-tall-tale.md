@@ -78,7 +78,11 @@ render_recovery: []
 ---
 *There he was again.*
 
+<div class="drop-cap">
+
 Barrin Grevik wondered why that strange man in the hooded cloak had taken such an interest in the cornerstone with the odd etching that marked the edge of his shop and the intersecting alley off of Tin Street.
+
+</div>
 
 Barrin remembered seeing the strange symbols carved into that stone as a young child, when he accompanied his grandfather to the market to sell their floor coverings, brasswork, and craft-goods. The Greviks had been market people for generations and had run the same spot on Tin Street for as long as the family could remember.
 

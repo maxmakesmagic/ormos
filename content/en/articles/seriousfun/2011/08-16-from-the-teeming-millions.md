@@ -84,7 +84,11 @@ render_recovery:
   - Karn Liberated
   occurrences: 2
 ---
+<div class="drop-cap">
+
 As advertised previously, it's Feedback Week! Before diving into your question extravaganza, I did want to touch on [last week's](/en/articles/seriousfun/2011/04-19-cheap-date) Pauper Commander event:
+
+</div>
 
 *Thank you!* 
 

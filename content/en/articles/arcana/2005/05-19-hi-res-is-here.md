@@ -62,7 +62,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 With **Magic** fans tuning in to the **Magic** Pro Tour live [webcasts](/en/events/2004/webcast/magic-the-gathering-webcast-schedule) and downloading the [video archives](/en/events/2005/webcastarchive/webcast-video-archive) by the thousands, we knew we had to do more to satisfy the cravings. [Pro Tour-Philadelphia](/en/events/2005/ptphi05/szleifer-seizes-sunday) had the debut of BitTorrent files as an alternative download method, as well as the archived video of past Pro Tour finals available in Sony PSP format.
+
+</div>
 
 But that's not enough. To see the best players in all their glory, you need a bigger picture. So without further ado, we present the five-game finals between Gadiel Szleifer and Kenji Tsumura at a mammoth 640x480 display!
 

@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Congratulations to Javier Dominguez, champion of Grand Prix Paris 2014!
+
+</div>
 
 <section class="archive-deck" data-deck id="javier_dominguez_top__grand_prix_paris_">
 <h2>Javier Dominguez (Top 8) Grand Prix Paris 2014</h2>

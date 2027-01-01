@@ -76,7 +76,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Jer discovers the perils of his "Take Another Turn" deck while Alex plays his mono-black 100-card singleton deck, Graham drafts Theros block, and Kathleen works on the cube for her Lady Planeswalker Society. 
+
+</div>
 
 Talk about this series on Twitter with the [#FridayNightsMTG](#) hashtag and be sure to follow [@loadingreadyrun!](#)
 

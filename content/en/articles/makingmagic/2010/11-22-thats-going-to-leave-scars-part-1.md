@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 76be18fa4999d109ecc7efcc28f2008c2639f5be3e6aa82811dc8385655c3ab1
 ---
+<div class="drop-cap">
+
 Traditionally the first non-theme week after previews, I write my "cards" article where I go through the latest set and tell a whole bunch of little stories about individual cards. Due to the [Great Designer Search 2](/en/articles/greatdesignersearch2/2010/11-17-gds2-episode-1-contestants-submissions-2), I haven't had the chance to write this article yet for *Scars of Mirrodin*. Today I will right that wrong (or is that write that wrong?).
+
+</div>
 
 ![](https://i.ormos.uk/75/d6/75d64f3e6ecda562a0706ce24fdc4a669e1e4e2d20d4df1986d4e3021e3cd123.jpg)![](https://i.ormos.uk/de/0d/de0d9df12bcf18e34b250abba3eb0b55254bf01799e0e11ac46fa6fb84960bd9.jpg)
 

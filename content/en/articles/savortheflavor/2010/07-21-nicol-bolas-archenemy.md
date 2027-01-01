@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Welcome to Multiplayer Week! Finally, a week that has more than one player in it.
+
+</div>
 
 Nicol Bolas knows all about being an [*Archenemy*](https://web.archive.org/web/20100721000000/https://magic.wizards.com/en/node/642781). Even before we saw him reemerge last year in [Nicol Bolas, Planeswalker](https://web.archive.org/web/20100721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nicol%2BBolas%252C%2BPlaneswalker) card form, the draco-villain had millennia of devious schemes and world-spanning plots under his belt (although he dislikes his reptilian waist being referred to as a "belt").
 

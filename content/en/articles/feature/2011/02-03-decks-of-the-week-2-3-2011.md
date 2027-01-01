@@ -68,7 +68,11 @@ archive_source:
   sha256: 441bb90075a43b47037457fef3ad18dc83df5eb5eeba90dc59766bbbfd5e0568
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's the calm before the new Standard storm hits the **Magic** tournament world. *Mirrodin Besieged* becomes legal to play on Friday and there will be a ton of major tournament action immediately showcasing the new set. The Star City Games Open Series hits Indianapolis this weekend for a taste of the new Standard environment, and then the top players from around the world gather for [Pro Tour Paris](https://web.archive.org/web/20110203000000/http://archive.wizards.com/Magic/tcg/events.aspx?x=mtg/event/magicweekend/paris11) February 10-13. Standard will be on full display in Paris, including the [2010 Player of the Year Showdown](/en/articles/feature/2011/01-21-player-of-the-year-showdown-set-for-paris) between Brad Nelson and Guillaume Matignon. All of this Standard excitement will come to **Magic Online** on February 21 when *Mirrodin Besieged* hits the digital shelves.
+
+</div>
 
 *   **Pro Tour Nagoya Qualifier Season (Extended)**
 

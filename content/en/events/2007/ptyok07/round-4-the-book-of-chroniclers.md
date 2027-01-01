@@ -75,7 +75,11 @@ render_recovery:
   - Mystical Teachings
   occurrences: 29
 ---
+<div class="drop-cap">
+
 The D stands for Deadly!" -Luis Daniel Scott-Vargas
+
+</div>
 
 This round saw a battle of the 3-0s, blue-based control both. U.S. National team member Luis Scott-Vargas came to the tournament with a deck also being played by 3-0 teammate Paul Cheon one feature match over. Opposing this American's rampage is Masahiko Morita. Widely considered excellent, Morita also has the dubious title of "the best Japanese player that doesn't make a Japanese Top 8." A mouthy nickname, and it doesn't particular bode well for the local in this match. Scott-Vargas and Morita exchanged pleasantries but, with the language barrier looming, settled into a quiet match.
 

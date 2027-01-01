@@ -78,7 +78,11 @@ render_recovery:
   - Sorin, Lord of Innistrad
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Hello folks!
+
+</div>
 
   
   

@@ -68,7 +68,11 @@ archive_source:
   sha256: 9609f0ff61f4cf282a2deefe32d2b6776bf0dfba5fa66462874a6ac8c52a6d91
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We're sure you're eager to see some *Alara Reborn* cards. But we're not quite ready to show them to you. We are, however, ready to show you the booster packs. You know, so you know what to look for when the *Alara Reborn* jones hits.
+
+</div>
 
 ![Alara Reborn Booster Pack](https://i.ormos.uk/bc/ac/bcac3a7b22b976eef8a13feb0b7b2bf26e6e9d9c2128ae684324c3f8f28474cc.jpg "Alara Reborn Booster Pack") 
 

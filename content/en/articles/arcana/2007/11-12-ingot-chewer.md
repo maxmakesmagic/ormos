@@ -79,7 +79,11 @@ render_recovery:
   - Darksteel Ingot
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Lorwyn's [Ingot Chewer](https://web.archive.org/web/20071112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ingot+Chewer) is a "greater elemental," an ethereal manifestation of an idea or daydream of Lorwyn in the form of a surreal combination of animal elements. [Ingot Chewer](https://web.archive.org/web/20071112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ingot+Chewer) has some characteristics of an enormous mole rat, including blunt claws that is uses to dig through Lorwyn's crust in search of metal morsels (ingots) to devour.
+
+</div>
 
 Originally [Ingot Chewer](https://web.archive.org/web/20071112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ingot+Chewer) was going to be named "Ingot Smasher." But there was a problem with that name.
 

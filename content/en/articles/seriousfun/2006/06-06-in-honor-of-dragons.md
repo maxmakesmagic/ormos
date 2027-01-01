@@ -238,7 +238,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Even though it's not Dragon Week here at **magicthegathering.com**, today I am in a dragon mood. I'd like to celebrate that mood by passing on three **Magic**-related stories about dragons. The first is a tale of woe, comeuppance, and humiliation. The second is a tale of new hope in a strange land. The third is a tale of wondrous glory with all the comforts of home. Dragons are fickle creatures – did you expect anything different?
+
+</div>
 
 ### Dragon Tale #1: The Girlfriend Was Much Gentler
 

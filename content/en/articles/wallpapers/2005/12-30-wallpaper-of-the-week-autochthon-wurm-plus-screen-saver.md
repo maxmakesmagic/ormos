@@ -61,7 +61,11 @@ render_recovery: []
 ---
 ***Magicthegathering.com** is running "best of" content during the holidays, and will return with new content January 4, 2006. This Magic Arcana originally ran October 7, 2005.*
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Michael Phillippi's **[Autochthon Wurm](https://web.archive.org/web/20051230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Autochthon+Wurm)** from *Ravnica: City of Guilds*. But first...
+
+</div>
 
 ### Screen Saver
 

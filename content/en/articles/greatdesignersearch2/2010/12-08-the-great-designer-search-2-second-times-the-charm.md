@@ -78,7 +78,11 @@ archive_source:
   sha256: 09767bf7449560023b14ca7887407d828508bf48de692ae31a5415c89bfebe4f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Episode #3 of The Great Designer Search 2. Last episode ([here](/en/articles/greatdesignersearch2/2010/11-24-gds2-episode-2-common-ground)), the judges reviewed the first design challenge and I eliminated the first designer, Jay Treat. Then we gave the remaining seven candidates the second [Design Challenge](https://web.archive.org/web/20101208000000/https://magic.wizards.com/en/articles/archive/gds2-episode-2-design-challenge-second-times-charm-2010-11-24-0). Today we're going to be judging the second Design Challenge and I will be eliminating a designer from the Top 7.
+
+</div>
 
 Let me start by introducing you all to this week's panel of judges. Note that the color box they will be appearing in will be the one used throughout today's judging. Our first judge is myself.
 

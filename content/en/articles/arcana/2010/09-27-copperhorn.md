@@ -87,7 +87,11 @@ render_recovery:
   - Copperhorn Scout
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Do you remember [Copperhoof Vorrac](https://web.archive.org/web/20100927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Copperhoof+Vorrac)? It was one of the three [Vorrac-related cards](https://web.archive.org/web/20100927000000/http://gatherer.wizards.com/pages/search/default.aspx?name=+[%22vorrac%22]) in *Mirrodin*.
+
+</div>
 
  ![Copperhoof Vorrac](https://i.ormos.uk/49/c6/49c66872a6ebe72b9af2486eda498b000145cf560584eef5b88114553c262b4b.jpg) 
 

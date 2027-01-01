@@ -80,7 +80,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/dd/c4/ddc436d911d1e411020ae8f91a6cde349ab68f0be56dd2d03a0d7e9d7bfd1659.jpg)
 
+<div class="drop-cap">
+
 Tomoharu was a bundle of energy at the beginning of this first round on Saturday morning. He was undefeated, a perfect 7-0, and raring to continue the beats. Opposing Tomoharu was America's own Mark Herberholz. By contrast to Tomoharu's boundless enthusiasm, Mark seemed very lethargic as he sat in his chair, slowly shuffling his deck. Late night, Mark?
+
+</div>
 
 Saito: "Good luck!"  
  Herberolz: "…Yeah."

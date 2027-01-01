@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 9fe48733152ebb02f18c5cd63cb1a79fceaba534821774a89aa22b0d6f9d21b3
 ---
+<div class="drop-cap">
+
 It's Mirrodin Week, which for this flavor-oriented writer means it's time to set my crosshairs on the cultures, history, and art of the plane of Mirrodin as a whole, beyond the temporal boundaries of set or block. Of course, there's plenty to read on the flavor of this world already. You might, for example, want to check out these articles dedicated to this metallic plane:
+
+</div>
 
 > *   [Mirrodin Image](https://web.archive.org/web/20110323000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtgcom/feature/174), Rei Nakazawa's kickoff of the Mirrodin backstory, and its follow-up articles for the rest of the block: [Shedding Light on Darksteel](/en/articles/feature/2004/01-13-shedding-light-on-darksteel) and [The Breaking Fifth Dawn](/en/articles/feature/2004/05-03-the-breaking-fifth-dawn)
 > *   [Moreover: Doing Sequels Right](/en/articles/savortheflavor/2010/09-01-moreover-doing-sequels-right), on the motivations for returning to the Mirrodin setting

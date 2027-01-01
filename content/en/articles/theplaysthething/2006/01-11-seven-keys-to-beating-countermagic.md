@@ -80,7 +80,11 @@ archive_source:
   sha256: 997ec57eadd76ffe490863fcf82b4863f9b1f02616bf5af9e7e817115a3858ed
 render_recovery: []
 ---
+<div class="drop-cap">
+
 [Last week](/en/articles/theplaysthething/2006/01-04-heres-your-chance) I looked at relatively elementary situations where players faced decks whose main strategy was centered around countering your spells. Normally I would take such a topic and talk about it in the abstract, then offer examples. In this case, the examples came first and now I'm going to talk about these situations in the abstract, as I think they'll be more useful now that we've set the stage. Ready for some principles?
+
+</div>
 
 ### What Counters Does Your Opponent Have?
 

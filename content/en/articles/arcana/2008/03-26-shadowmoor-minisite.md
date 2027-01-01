@@ -79,7 +79,11 @@ archive_source:
   sha256: 672eac461cfb02a90ff0c736d59b64425bbe1443cd013df1e616bccc2293ad2f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We're almost ready to start previewing *Shadowmoor* cards (on Monday, March 31, in fact!). But what to do until then? Well, why not stop by the brand new [*Shadowmoor* Minisite](https://web.archive.org/web/20080326000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/shadowmoor/home)?
+
+</div>
 
 You can read about the world of *Shadowmoor*, solve a *Shadowmoor* puzzle (and get a *Shadowmoor* wallpaper!), read about the details of the set, or check in to see what cards have been previewed. All in one convenient place!
 

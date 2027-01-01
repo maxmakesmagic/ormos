@@ -88,7 +88,11 @@ render_recovery:
   - Vigean Hydropon
   occurrences: 49
 ---
+<div class="drop-cap">
+
 Draft Table 1, source of mystery, intrigue, and more than a few good cries at great hopes gone awry. Six of the players seated here have posted undefeated records, and all are safe for Day 2, so all that's really riding on this are three matches and a very good chance at a spot in the Top 8, should you manage to 3-0 this table.
+
+</div>
 
 In order to bring you something new and different, dashingly handsome Englishman Tim Willoughby and I decided to break the draft table in half and try to show you how the colors played out in the third full block draft of the day. Since I am older and wiser, I get to kick off this party with my analysis of the action from my vantage point while standing behind Frank Karsten (who, for the record, had not lost a game in the tournament yet). Once I've told my side of the story, Timmy will fill you in on what he saw behind Justin Gary.
 

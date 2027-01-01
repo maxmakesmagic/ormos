@@ -77,7 +77,11 @@ render_recovery:
   - Primal Surge
   occurrences: 3
 ---
+<div class="drop-cap">
+
 As you might have noticed there is an unintentional mini-theme to today. Both Gavin Verhey and Adam Styborski were seized by their writing muses and forced to write about Primal Surge. For that reason we're going to further the mini-theme and look at Primal Surge's art description, sketch and final art! 
+
+</div>
 
 **Color:** Green spell  
 **Location:** "Gothic" forest  

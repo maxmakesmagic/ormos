@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/7f/08/7f0853b556cad0b3570a92f3d2a88dd7f1e4ab002bad040698976aa1bc133cb1.jpg)
 
+<div class="drop-cap">
+
 With over half the players in this Grand Prix coming to the event from outside Hong Kong's borders it was a United Nations of Magic players at the convention center. While there were players from as far off as Europe and the United States the majority of the players came from Asian countries.
+
+</div>
 
 Akira Asahara was one of twenty-four Japanese players in attendance. Long considered one of his country's most inventive and respected constructed deck builders, Asahara found himself with only two byes for this event. His deck was a red-black powerhouse with abundant removal for the creature race and a [Pentavus](https://web.archive.org/web/20040306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pentavus) to cross the finish line.
 

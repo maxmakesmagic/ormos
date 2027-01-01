@@ -731,7 +731,11 @@ render_recovery:
   - Volrath's Stronghold
   occurrences: 799
 ---
+<div class="drop-cap">
+
 If you've been following Command Tower for the past few months you may have noticed something strange. Most articles and columns that focus on specific formats prominently feature decklists. It makes plenty of sense to share a decklist when you're talking about the features, matchups, interactions within, key cards of, and next developments for a deck. 
+
+</div>
 
 For Commander, things are a little different.
 

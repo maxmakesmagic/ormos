@@ -59,7 +59,11 @@ render_recovery:
 ---
 **Update 1/14/2014:** For the latest information on MOCS events, [visit the January 14 **Magic Online** Announcements](https://web.archive.org/web/20121213000000/http://community.wizards.com/content/blog/4023421). 
 
+<div class="drop-cap">
+
 Are you good enough to defeat some of the best players in **Magic** and be crowned the 2013 **Magic Online** Champion? The 2013 **Magic Online** Championship Series is full of fun, prizes, and of course, the ultimate goal to claim one of the sixteen invitations to the 2013 **Magic Online** Championship where you will battle for your share of a prize pool of $116,000 USD. 
+
+</div>
 
 The sixteen 2013 **Magic Online** Championship finalists will include: 
 

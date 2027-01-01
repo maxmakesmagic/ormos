@@ -60,6 +60,10 @@ archive_source:
   sha256: 93c3b258d25e7fb9b56e7766fc6196c65a8b9ada151e7fdd094213e4b5c9079a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The gods of *Theros* have a divine gift for the mortal realm! The next *Journey into Nyx* booster pack you open may be filled with the entire pantheon of the Mythic Rare gods from throughout the *Theros* block.
+
+</div>
 
 If you’re playing in a Limited tournament and open a booster pack with all 15 of the *Theros* gods, be sure to bring it to the attention of a Judge or the Tournament Organizer. They may ask you to set aside those cards and open a different booster pack to use in the event.

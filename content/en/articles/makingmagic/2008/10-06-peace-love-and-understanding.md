@@ -84,7 +84,11 @@ archive_source:
   sha256: a14127c5deaf5afa1e492cb4edfbc8cdb4c3bbd0458d31a8f6522c0e7e76b1f2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Bant Week! This week we'll be exploring the green-white-blue shard. For this and each of the following shard theme weeks (oops, did I just give away four whole theme weeks?) I've decided to write a third series looking at color pie philosophies. My first series talked about the philosophies of each individual color ([white](/en/articles/makingmagic/2003/02-03-the-great-white-way-2), [blue](/en/articles/makingmagic/2003/08-11-true-blue), [black](/en/articles/makingmagic/2004/02-02-in-the-black), [red](/en/articles/makingmagic/2004/07-19-seeing-red), [green](/en/articles/makingmagic/2002/10-21-its-not-easy-being-green), and [artifacts](/en/articles/makingmagic/2005/02-28-just-the-artifacts-maam) – check them out). My second series talked about the color philosophy of all ten two-color pairings ([Selesnya](/en/articles/makingmagic/2005/10-03-group-think), [Golgari](/en/articles/makingmagic/2005/10-24-life-and-death), [Dimir](/en/articles/makingmagic/2005/11-07-pretty-sneaky-sis), [Boros](/en/articles/makingmagic/2005/12-05-disorderly-conduct), [Gruul](/en/articles/makingmagic/2006/01-30-aaaargh), [Izzet](/en/articles/makingmagic/2006/02-27-creative-differences), [Orzhov](/en/articles/makingmagic/2006/03-27-playing-by-their-own-rules), [Azorius](/en/articles/makingmagic/2006/05-01-slow-and-steady), [Rakdos](/en/articles/makingmagic/2006/08-14-hedonism-with-attitude), and [Simic](/en/articles/makingmagic/2006/05-22-improving-upon-nature) – check them out).
+
+</div>
 
 ![Obelisk of Bant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Obelisk+of+Bant)
 

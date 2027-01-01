@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/a8/10/a810b0ad871172b190748ab61bbf421201c3f5b8c3eb900214e7bfb212f23b5d.jpg)
 
+<div class="drop-cap">
+
 Round 4 and the stars come out. Kai Budde ran Goblins to a disappointing finish in the German nationals and wasn't about to make the same mistake here. Today he's with arguably the best deck in the field - Ravager Affinity. Pascoli's hard work on the *Onslaught* block paid off with a semi-final finish at London last year. Today he's running with the popular Elf and Nail deck.
+
+</div>
 
 ### Game 1
 

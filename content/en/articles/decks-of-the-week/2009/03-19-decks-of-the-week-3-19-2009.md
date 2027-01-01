@@ -67,7 +67,11 @@ archive_source:
   sha256: 23a756e3ece8730e4d79f1d27ea428e26c47b7c9573fcd52cf584a5ad97b85d3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last week Decks of the Week highlighted the recent Grand Prix–Chicago; this week, we look to Grand Prix–Hanover! Lino Burgold took the top prize for the Extended event playing Elves. The lil' green tribe has been somewhat quiet on the PTQ circuit for Honolulu this season after storming Pro Tour–Berlin, but Lino didn't let that stop him from taking the title. You can read more about Grand Prix–Hanover [in the official event coverage](https://web.archive.org/web/20090319000000/https://magic.wizards.com/en/events/coverage/hometown-hero-takes-gold). (And make sure to check out the Top 8 deck lists below...)
+
+</div>
 
 The weekend warriors continue their solemn march to Pro Tour Qualifier victory! This week we have ten more locales to bring you results from, including two from Japan. Are the decks winning in Boston the same as the ones in Chicago or Wichita? Read on to find out. Of course, if you're looking for a PTQ for Honolulu near you, check out [the official PTQ schedule](https://web.archive.org/web/20090319000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/honolulu09-qualifiers).
 

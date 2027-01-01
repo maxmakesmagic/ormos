@@ -111,7 +111,11 @@ render_recovery:
   - Unstable Mutation
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I get a decent amount of reader mail from my column, but most of it is either complimentary (which I like), or well-thought-out complaints (which I don't mind). Rarely do I get what I would consider inflammatory email (and I don't want any, thankyouverymuch), but certain other members of this department get them somewhat regularly. Maybe the dulcet tones of my typing lull you all into complacency, but I have never received anything like this:
+
+</div>
 
 > Dear Mark Gottlieb, this question may sound a little harsh, but since I love what R&D has been doing with the most recent set please don't take this as anything but an inquiring question.
 > 

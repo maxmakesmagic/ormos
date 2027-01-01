@@ -92,7 +92,11 @@ archive_source:
   sha256: 85ae299976cad0f2c1bbb30dc5e627fef2793c8e3324ae1bb9dd707f4c06be9f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I've been part of some interesting departmental discussions over the past year about lands—specifically about basic lands and their role in the game's big picture.
+
+</div>
 
 What would go wrong if we decided to print the following card?
 

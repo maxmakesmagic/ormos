@@ -43,7 +43,11 @@ archive_source:
   sha256: 3b86c613a03afec3bf3571d54dde85da29e579a07e699b9d7dbe9a935e166d42
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It all comes down to this. The weeks of preparation, fifteen rounds of swiss, five drafts, all of it is just prologue to this, the final draft to determine the champion of Pro Tour - Amsterdam. And you can watch it all, live!
+
+</div>
 
 That's right, just tune in to our Live Streaming Webcast and see all of Sunday's action unfold as it happens! Watch the final Rochester, every controversial pick and hate draft. Then stay tuned for all the elimination action! See a champion crowned!
 

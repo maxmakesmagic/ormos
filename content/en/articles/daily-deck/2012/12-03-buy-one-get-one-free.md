@@ -109,7 +109,11 @@ render_recovery:
   - Zealous Conscripts
   occurrences: 45
 ---
+<div class="drop-cap">
+
 Normally here at Daily Decks, we get to feature cool new decklists on the scene made by fellow players and deck builders. With such a large and active community, there is usually plenty of ideas to talk about and showcase. Today is a little different for us, though, and it quite frankly feels a little weird, but cool new lists are not to be hidden from the world! Today, rather than showing off someone else's brew, we are going to get to the nitty-gritty on one of my own lists, which I was fortunate enough to pilot to a Top 8 finish at [Grand Prix San Antonio](/en/events/2012/gpsan12/lytles-zombies-big-in-texas). 
+
+</div>
 
  ![Unburial Rites](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Unburial%20Rites&options=) 
 

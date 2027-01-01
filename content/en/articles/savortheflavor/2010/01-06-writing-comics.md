@@ -85,7 +85,11 @@ archive_source:
 ---
 [![](https://i.ormos.uk/3a/18/3a1828825e0eea32c275f6b2ab56aef09dfb5343e5edbc0aece8e4f9a6ad1036.jpg)](https://web.archive.org/web/20100106000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/357)
 
+<div class="drop-cap">
+
 As you might have seen in [yesterday's Arcana](https://web.archive.org/web/20100106000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/357), *Path of the Planeswalker* is in bookstores and many game stores this week. It's a bound compilation of seven "issues" of the [**Magic** web comics](https://web.archive.org/web/20100106000000/https://magic.wizards.com/Magic/Multiverse/planeswalkers.aspx?x=mtg/multiverse/webcomics/main) that have run on **magicthegathering.com** over the last year, plus some new illustrations and an exclusive "issue" that has never run on the web (note that that issue has story implications for *Worldwake* and beyond).
+
+</div>
 
 Why did we print *Path of the Planeswalker* as a bound compilation of the planeswalker web comics? The answer is twofold:
 

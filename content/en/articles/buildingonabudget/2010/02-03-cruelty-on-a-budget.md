@@ -111,7 +111,11 @@ render_recovery:
   - Broodmate Dragon
   occurrences: 166
 ---
+<div class="drop-cap">
+
 Ihope everyone had a chance to visit their local Prerelease this past weekend. I had a great time in Philadelphia. I met a lot of awesome people and got to play with some fun new cards. Learning about new cards through Limited is one of the best ways to assess their value in Constructed. I opened two Pilgrim's Eye in my Sealed pool and was very impressed with the card throughout the day. I believe a colorless Borderland Ranger may find its way into a lot of my future budget Standard decks.
+
+</div>
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Pilgrim's Eye" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Pilgrim%27s%20Eye&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Treasure Hunt" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Treasure%20Hunt&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 

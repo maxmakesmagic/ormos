@@ -99,7 +99,13 @@ render_recovery:
   - Grove of the Burnwillows
   occurrences: 11
 ---
-![Magma Jet](https://i.ormos.uk/36/b8/36b8a9a2f63926b39a66c15b698506e07c925ec61cfb95aeb88cfa8439580f85.jpg) Scry Week, eh? There are very few cards in existence with this mechanic—exactly nine each in *Fifth Dawn* and *Future Sight*—and, seeing as Mssrs. [Rosewater](/en/articles/makingmagic/2007/05-14-the-scrying-game), [Martin](/en/articles/limitedinformation/2007/05-15-the-old-college-scry), and [Flores](/en/articles/swimmingwithsharks/2007/05-17-if-at-first-you-dont-td-scry-scry-again) each went over *every single* Future Sight *card with scry* in great detail already, there isn't all that much for me—the guy who invented the mechanic in the first place—to talk about.
+![Magma Jet](https://i.ormos.uk/36/b8/36b8a9a2f63926b39a66c15b698506e07c925ec61cfb95aeb88cfa8439580f85.jpg)
+
+<div class="drop-cap">
+
+Scry Week, eh? There are very few cards in existence with this mechanic—exactly nine each in *Fifth Dawn* and *Future Sight*—and, seeing as Mssrs. [Rosewater](/en/articles/makingmagic/2007/05-14-the-scrying-game), [Martin](/en/articles/limitedinformation/2007/05-15-the-old-college-scry), and [Flores](/en/articles/swimmingwithsharks/2007/05-17-if-at-first-you-dont-td-scry-scry-again) each went over *every single* Future Sight *card with scry* in great detail already, there isn't all that much for me—the guy who invented the mechanic in the first place—to talk about.
+
+</div>
 
 Go back and read Mark's [Scry Me a River](/en/articles/makingmagic/2004/05-17-scry-me-a-river) column from the *Fifth Dawn* preview weeks if you haven't done so recently—it presents a lot of good background information about the mechanic's design and development (as does my follow-up column [Red Can Do This?](/en/articles/latestdevelopments/2004/07-23-red-can-do-this) which details the difficulties faced in getting Magma Jet in particular printed). The most relevant section of Mark's old article to today's discussion is the last bit about why scry was keyworded. I guess back when *Fifth Dawn* was being previewed there was some amount of complaining on the boards that we would make such a lame keyword; hopefully by now people have come around on how useful it is and accept it as a decent keyworded mechanic.
 

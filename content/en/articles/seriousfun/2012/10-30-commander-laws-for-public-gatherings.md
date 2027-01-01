@@ -214,7 +214,11 @@ render_recovery:
   - Isperia
   occurrences: 155
 ---
+<div class="drop-cap">
+
 Let's start with the obvious. It's Azorius Week, an ode to joy for pontification, bureaucracy, declarations, and [*Robert's Rules of Order*](http://en.wikipedia.org/wiki/robert%27s_rules_of_order). The lawmakers of *Ravnica* have an agenda: making all of Ravnica as discrete and orderly as an agenda. 
+
+</div>
 
 I'm sure they're all members of *Ravnica*'s Tautology Club, too.
 

@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 12
 ---
+<div class="drop-cap">
+
 Let's fast forward to about a month from now. 
+
+</div>
 
 You're playing in a tournament. Could be an [FNM](https://web.archive.org/web/20130409000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=events/magic/fnm). Could be a **Magic Online** Daily Event. Could even be a Standard Grand Prix. Doesn't matter. You've forgotten. Your mind is too busy toiling with is the situation. 
 

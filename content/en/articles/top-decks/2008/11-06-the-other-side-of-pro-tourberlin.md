@@ -100,7 +100,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Let's dial it back a week.
+
+</div>
 
 The column, [Expect the Unexpected Tomorrow](https://web.archive.org/web/20081106000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/td/10)...
 

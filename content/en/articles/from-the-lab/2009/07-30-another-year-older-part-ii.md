@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 8
 ---
+<div class="drop-cap">
+
 Hey all, and welcome back to the lab! As the title can tell you, the second half of the results for the Birthday Contest will be revealed today! Once again, for those just dropping in on this fun Johnny activity, the skinny on the contest itself can be found in [this link](https://web.archive.org/web/20090730000000/https://magic.wizards.com/magic/magazine/article.aspx?x=mtg/daily/ftl/41). Meanwhile, the first half of these fun results appeared two weeks ago; just follow [this link](https://web.archive.org/web/20090730000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ftl/47) to find them.
+
+</div>
 
 ![](https://i.ormos.uk/32/b1/32b1c855d915d6f1b544874579d0e8608510e6b1059231ff64a976f1bb68b9ba.jpg)  
 

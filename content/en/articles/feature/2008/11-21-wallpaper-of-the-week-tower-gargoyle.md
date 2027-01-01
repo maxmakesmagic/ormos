@@ -60,7 +60,11 @@ archive_source:
   sha256: e1a89515e2ecfb1ae9f2150302a74dcbce104a31aace89a99f9666ef58ddfc7f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Matt Cavotta's **[Tower Gargoyle](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tower+Gargoyle)** from the *Shards of Alara* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/a4/b5/a4b51eebc383ad930c1ac0ac1ced78f07fd9e23685d48738553254a6a5c76506.jpg)
 

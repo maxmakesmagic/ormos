@@ -233,7 +233,11 @@ render_recovery:
   - Liliana Vess
   occurrences: 173
 ---
+<div class="drop-cap">
+
 Commander, aside from just being a lot of fun to play for about a million other reasons, is also a format that allows a lot of boundary stretching. I know a ton of local playgroups that have their own house rules ranging from multiple commanders to Pauper-only decks to having to bring multiple decks and battle it out. The last is a variation where, when you get knocked out your first time, you tag back in with your second deck. If you get knocked out a second time, you're dead.But this format brings up a ton of interesting strategies, including pandering to the crowd with your second deck to try to live as long as possible. Jules Robins recently wrote a two-part series on a pair of Commander decks that might be perfect for just that.
+
+</div>
 
  ![Iname, Death Aspect](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Iname,%20Death%20Aspect&options=) 
 

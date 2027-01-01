@@ -680,7 +680,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The *Shadowmoor* [Prerelease](/en/articles/event-coverage/undated/magic-the-gathering-prereleases-3) is just days away, and I can't wait. *Shadowmoor* is a new large set that will take us away from the tribe-centered format of *Lorwyn* Limited and into a brand new hybrid-filled format. While I'm excited about *Shadowmoor*, I'm a little bit sad that I won't be cracking many more *Lorwyn* (or *Morningtide*) packs after this Friday.
+
+</div>
 
 One thing to keep in mind when you open up your Sealed Deck at the Prerelease is that *Shadowmoor*'s hybrid-heavy nature is going to make color decisions even more difficult than usual. There is absolutely no precedent for how to build a hybrid-heavy Sealed Deck.
 

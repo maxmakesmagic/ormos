@@ -60,7 +60,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Things became a little more tense this round. Both teams had started the tournament well, but only one group was going to be able to claim 4-0 status. On the one side was Average Homeboys, a rather potent collection of European Pro Tour elite. Opposing them is team Two-Headed Giant, a harsh dig at third member Mike Flores. The pairings:
+
+</div>
 
 A: Raphael Levy vs. Michael J. Flores  
  B: Jelger Wiegersma vs. Steve Sadin  

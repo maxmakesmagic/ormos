@@ -168,7 +168,11 @@ render_recovery:
   - Cloudthresher
   occurrences: 152
 ---
+<div class="drop-cap">
+
 Yo hey! Welcome to the first Top Decks featuring the all-new, all-mana-inclusive Alara. To celebrate the collisions of Naya, Bant, Esper, Grixis, and Jund, we are going to talk about today's all-new cards with an eye to both the future ... and the past. What do we know from previous—ahem—*top decks* that can give us a window into the impending successes that these super collisions can promise tomorrow?
+
+</div>
 
 ### Not Quite Linear – Cascade in Constructed
 

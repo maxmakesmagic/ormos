@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 9226575fe1b11f239d693492ddfd2d06cfbfdc3abf374de9f449ef846381533e
 ---
+<div class="drop-cap">
+
 Things are not going well for our heroes, the humans of Innistrad, because—I mean, it's the second set of the block. Things *never* seem to be going well for the heroes around this time of year.
+
+</div>
 
   
 ![](https://i.ormos.uk/20/96/2096fc675da46d38dfe3145fd86467a5b111418b2f5a309571dc1a481d7d74d3.jpg)

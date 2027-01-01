@@ -61,7 +61,11 @@ render_recovery:
 ![](https://i.ormos.uk/ed/f2/edf27b44b902e74957d08a057859f429f339980eef000c4a35155332a858c101.jpg)  
   
 
+<div class="drop-cap">
+
 Day One of Grand Prix Paris 2014 is in the books. And what a day it was! We saw amazing **Magic** being played by some of the world's best and brightest, and we saw the Legacy format at its best. 1,587 hopefuls entered the tournament but only 186 of them managed to escape the first nine rounds with scores of 7-2 or better.
+
+</div>
 
 Among them, Hall of Famer Paulo Vitor Damo da Rosa, Kasper Euser, Maxime Gilles, Philipp Schönegger, and Gregorio Soriente lead the field overnight with unblemished records of 9-0. Close behind in the standings, however, are players like Andreas Ganz, Elias Klocker, and Carlos Moral, all on 8-1, and 7-2s like Joel Larsson, Alexandre Darras, Pierre Dagen, (25) Christian Calcano, Marijn Lybaert, and Jan van der Vegt certainly can't be discounted either. It's going to be an interesting day tomorrow, when the players race to the finish line, when the Top 8 will be decided, and when, finally, a new champion will be crowned.
 

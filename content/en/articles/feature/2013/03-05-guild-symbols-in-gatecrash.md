@@ -60,7 +60,11 @@ archive_source:
   sha256: ebbd39029a296118756f6bbb58e2f46fbf48d40fb772baaef173d1255e06b172
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The city-plane of Ravnica is full of guilds. And it's also full of guild symbols. And from that it follows that *Gatecrash*, being set on Ravnica, has guild symbols in card art.
+
+</div>
 
 Sometimes, the symbol is prominent, in the fashion of the Boros [Truefire Paladin](https://web.archive.org/web/20130305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Truefire+Paladin).
 

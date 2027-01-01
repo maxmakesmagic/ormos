@@ -120,7 +120,11 @@ render_recovery:
   - here
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab, during a truly unique week in the history of Magical card previews. Sure, we had *Planechase* and *Archenemy* paving the way for fresh and fun formats for multiplayer... but did those releases have their own preview weeks? ***Magic: The Gathering** Commander* stands alone in that respect, being the first product release to feature brand-new, exclusive cards without being a traditional expansion. And I thought core set preview weeks rocked my world two years ago. (Those are coming up next month, by the way.)
+
+</div>
 
 Now normally this is where I set up my preview card by talking about Commander as a format, just to illuminate it for readers who might not be in the know (a subsection I try to accommodate always). I'm a famed (somehow) Johnny of sorts, and you're all probably waiting with baited breath for me to unveil my own twisted Commander deck skeletons.
 

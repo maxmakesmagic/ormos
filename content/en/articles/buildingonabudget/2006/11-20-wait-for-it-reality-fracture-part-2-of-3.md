@@ -656,7 +656,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <p>-Building on a Budget is dedicated to making decks that cost 30 tickets or less on <b>Magic</b> Online. Weekly deck testing is done using <b>Magic</b> Online.<br> -This week's deck continues the evolution of the Reality Fracture theme deck from <i>Time Spiral</i>. Assume the cost of a theme deck is 12 tickets.<br> -Theme deck evolutions will always focus on Standard. The legal sets right now are <i>Ninth Edition</i>, <i>Ravnica</i>, <i>Guildpact</i>, <i>Dissension</i>, <i>Coldsnap</i>, and <i>Time Spiral</i>.<br> -Happy Thanksgiving! </p>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Hello everyone, and welcome back to Building on a Budget! I'm going to continue evolving the Reality Fracture deck from [last week's article](/en/articles/buildingonabudget/2006/11-13-the-evolution-of-fractured-crusading-sliver-fungus-part-1-of-3). But before we get to the blue-red mix, I have a breaking news story for you!
+
+</div>
 
 ### \*\*\*\*POLLGATE '06\*\*\*\*
 

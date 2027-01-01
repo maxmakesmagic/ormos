@@ -60,7 +60,11 @@ archive_source:
   sha256: 1d96149f329951b30ebbabddf2c804d17966a05386cc1e187c5b4c67333c33b7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We're back from our winter break here at DailyMTG, so it's time to show you some decks! December saw the conclusion of the Pro Tour *Gatecrash* PTQ season, with the one in Seattle breaking the North American record for in-store PTQ attendance with 320 attendees. Find a PTQ near you with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#gtc). Who knows? Maybe the one you attend will set the new record. Enjoy! 
+
+</div>
 
 *   **Pro Tour *Dragon's Maze* Qualifier Season (Modern)**
 

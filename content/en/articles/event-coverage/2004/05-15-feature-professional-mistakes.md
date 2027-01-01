@@ -43,7 +43,11 @@ archive_source:
   sha256: 7c02d21e7c2ece8f8ad3710e2670ae802bfb855e3f1b9e8fd6b56dadd4304aa5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Everyone knows that Magic is a complex game. But when you're sitting at home, reading coverage about a Pro Tour that you failed to qualify for, it's easy to get down on yourself and think that the pros must be so much better than you. Well, okay, they probably are much better than you. That's why they're here.
+
+</div>
 
 But I'm here to make you feel better, because the pros are far from perfect. In fact, the idea of a "perfect game" used to be a popular debate topic of Team CMU. Given the huge number of decisions that a player needs to make in a given game of Magic, is it even possible to make every single one of them correctly? Maybe, but certainly not consistently.
 

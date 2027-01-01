@@ -79,7 +79,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to **Magic** Rules Manager John Carter. Can't find the answer to your question somewhere else? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20040918000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 [![](https://i.ormos.uk/da/a2/daa28866f5bdd99d7c3d040c3c720881e1e679b2fed5c4a37b0ad38721f91553.jpg)](https://web.archive.org/web/20040918000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/prereleases)*Champions of Kamigawa's* prerelease is September 18th and 19th, so if you're reading this Saturday morning, just print it out, and head to the [nearest prerelease event](https://web.archive.org/web/20040918000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/prereleases). Better yet, grab some buddies so you can drive while they read (or vice versa—just don't try both). Are we there yet? Are we? Good. Don't forget to snag one of those nifty prerelease promotional foils. Like I mentioned last week, *Urza's Saga* (the first prerelease with a promo) had a dragon promo, too.
 

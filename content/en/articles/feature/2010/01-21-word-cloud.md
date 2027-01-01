@@ -60,7 +60,11 @@ archive_source:
   sha256: b38c92ab0c0673e265aff290f5901beaa1fc8dd44bdd1db83a493bfaf7d665fe
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Wanna see something cool?
+
+</div>
 
 ![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/arcana/369_r9ivli6hzk.jpg)
 

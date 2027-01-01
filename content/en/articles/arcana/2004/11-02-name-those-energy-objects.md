@@ -71,7 +71,11 @@ archive_source:
   sha256: 266a85e678735f9b9dba35d7024013498b9528cbc725636f41f0111fcf82000e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We mentioned a while back that the art of spirit creatures in Kamigawa Block often features [energy objects](/en/articles/arcana/2004/09-07-kami-energy-objects) as a visual cue to the creature's spirit-ness.
+
+</div>
 
 Well, by now, you're probably a spirit expert. Can you name these spirits just by looking at magnified pictures of their "energy objects"? Tune in tomorrow (or check the message board link at the bottom of the page) for the answers.
 

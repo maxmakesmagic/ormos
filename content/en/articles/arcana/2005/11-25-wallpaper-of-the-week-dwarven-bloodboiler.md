@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is *Judgment's* **Dwarven Bloodboiler** by Arnie Swekel. Enjoy.
+
+</div>
 
   
 

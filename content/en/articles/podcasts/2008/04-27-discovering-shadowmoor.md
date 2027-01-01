@@ -75,7 +75,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The [*Shadowmoor* Launch Parties](/en/articles/event-coverage/undated/magic-the-gathering-launch-parties-4) are coming this weekend! To get you prepared for *Shadowmoor*'s dark intrigue, take a step back in time to the set's Prerelease weekend for nearly 90 minutes of audio coverage, from first glance to lasting impressions.
+
+</div>
 
 Join Rich Hagon at [The Games Club](https://web.archive.org/web/20080427000000/http://www.wizards.com/leaving.asp?url=http://www.thegamesclub.org&origin=mtgcom_podcast_26) in central London (UK) as he brings you the sights, sounds, and smells of the *Shadowmoor* Prerelease weekend. With hundreds of players, long-time artist Greg Staples, coverage veteran Tim Willoughby, an army of judges and nearly 300 shiny new cards, there’s something here for everyone. From Timmy to Johnny, from Spike to Silkbind Faerie, and across the formats, this is the story of the *Shadowmoor* prerelease 2008.
 

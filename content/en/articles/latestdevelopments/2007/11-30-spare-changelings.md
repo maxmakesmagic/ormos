@@ -100,7 +100,11 @@ archive_source:
   sha256: 82ce05579cfa253f7b5f10b65bd387c2c16cd058fd6f2e6ed6b748a8f80c773e
 render_recovery: []
 ---
-hanksgiving replaced my article during last Friday's Changeling Week with plates of delicious turkey. And [the week before that](/en/articles/latestdevelopments/2007/11-16-your-wish-is-my-command) I swapped writing Latest Developments with writing the [Feature Article on Elves vs. Goblins](/en/articles/feature/2007/11-19-pointy-ears-vs-pointy-teeth) instead. But I couldn't let all those little Brushwagg Hippo Dreadnoughts wriggle away without attention just because Thanksgiving fell on Changeling Week. So today I'm going to take you through the ways we developed the twenty Mercenary Hellion Wraiths handed off from the *Lorwyn* design team into the nineteen Graveborn Kraken Assassins we published. The changes we made fall into four main categories: basic changeling creatures, changeling spells, champion changelings, and the changeling rares.
+<div class="drop-cap">
+
+Thanksgiving replaced my article during last Friday's Changeling Week with plates of delicious turkey. And [the week before that](/en/articles/latestdevelopments/2007/11-16-your-wish-is-my-command) I swapped writing Latest Developments with writing the [Feature Article on Elves vs. Goblins](/en/articles/feature/2007/11-19-pointy-ears-vs-pointy-teeth) instead. But I couldn't let all those little Brushwagg Hippo Dreadnoughts wriggle away without attention just because Thanksgiving fell on Changeling Week. So today I'm going to take you through the ways we developed the twenty Mercenary Hellion Wraiths handed off from the *Lorwyn* design team into the nineteen Graveborn Kraken Assassins we published. The changes we made fall into four main categories: basic changeling creatures, changeling spells, champion changelings, and the changeling rares.
+
+</div>
 
 ### Friends with Benefits
 

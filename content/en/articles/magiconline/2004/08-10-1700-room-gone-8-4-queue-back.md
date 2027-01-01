@@ -62,7 +62,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 We here at Wizards of the Coast are always studying Magic Online and looking for ways to make it better. Given the constraints of our version 3.0 efforts we can't add a lot of new functionality, but one thing we can fiddle around with is the way we run tournaments and award prizes. For example, when the game debuted, all 8-person tournaments (aka "the queues") gave away 8 booster packs for first place and 4 booster packs for second. Not quite a year into the game's existence we ran an experiment by introducing a "casual friendly" queue with a flatter prize payout: 4-3-2-2. At first, only one of these queues existed (the current block booster draft queue). However, it turned out that this queue was so much more popular than the 8-4 queue of the same format that we learned something about what our customers wanted. The majority of you seemed to prefer to have a greater chance to win something instead of a smaller chance to win a lot. We didn't initially intend to switch all the queues over to 4-3-2-2, but the results of this experiment led us to consider doing exactly that.
+
+</div>
 
 It was at about this point that the coding work was done and we were ready to introduce the 1700 Room to the game. The idea behind the 1700 Room was to give highly rated players a "frequent flier lounge" where they could hang out, chat, and find games against other highly rated players. Our thought was to reward players for doing well and thus make online ratings more meaningful. In addition, we know Magic is more fun when you play against someone with approximately the same skill level as you, so we wanted to create an environment where the game's best players could find a challenge. In fact, our first thought was to have an 1800 Room, but we quickly discovered that there were not enough 1800+ rated players to give us the "critical mass" we needed to have the draft queues fire regularly. 
 

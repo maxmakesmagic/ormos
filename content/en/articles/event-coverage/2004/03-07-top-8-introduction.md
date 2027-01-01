@@ -43,7 +43,11 @@ archive_source:
   sha256: 40798bbb093248c0a33905996f8e47ed6648ed0043ceb83493eaf015acc52ae3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Fourteen rounds are in the books and eight tired competitors huddled around a table for one final draft to determine the winner of Grand Prix Hong Kong.
+
+</div>
 
 Last year's Rookie of the Year winner, Masashi Oiso went on a 12-1-1 tear to sit atop the standings when the Swiss rounds came to a close. For all the talk of the visiting pros at this Grand Prix, Oiso was only joined at the final draft by two other "name" players--Gabe Walls and Olivier Ruel.
 

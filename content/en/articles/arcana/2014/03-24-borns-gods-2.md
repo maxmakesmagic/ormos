@@ -60,7 +60,11 @@ archive_source:
   sha256: 64160098889d99ac16eea9ce3f0785bb84b6504835b9f5a5afea6b4a520dc357
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's God Week here at DailyMTG, so let's look at the [Gods of *Born of the Gods*](https://web.archive.org/web/20140324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?sort=cn+&output=spoiler&method=visual&set=%5B%22Born%20of%20the%20Gods%22%5D&subtype=%5B%22God%22%5D) ! 
+
+</div>
 
 [Ephara, God of the Polis wallpaper.](/en/articles/wallpapers/2014/01-15-wallpaper-of-the-week-ephara-god-of-the-polis)
 

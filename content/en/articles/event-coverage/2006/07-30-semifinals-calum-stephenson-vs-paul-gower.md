@@ -43,7 +43,11 @@ archive_source:
   sha256: 4738d6dc48c92aeb97f9cd74ba3bcf6580b40b6ae7f39f3b0fdf9fd861a75242
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Damn these [Grozoth](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grozoth)-ic fingers!' lamented Calum as he deftly failed to shuffle his deck with a great deal of finesse.
+
+</div>
 
 He had successfully taken down Stuart Wright in the quarter finals, and now faced Paul Gower, a Cambridge player who is, up to this point, undefeated in Standard on the weekend. 
 

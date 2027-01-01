@@ -107,7 +107,11 @@ render_recovery:
 ---
 [![](https://i.ormos.uk/1b/8c/1b8cb54d4c5439678601e553bf61e013a8353300b942a2feaa5011e5657135e9.jpg)](/en/events/2010/washingtondc10/grand-prixwashington-d-c-event-information)
 
+<div class="drop-cap">
+
 While this past weekend was Grand Prix–DC—a whirlwind adventure for the many, many players who came to throw down and have fun—my stories, pictures, and amazing tales to share will have to wait until next week when I've had a chance to recover and recollect completely. However, this doesn't mean I've forgotten about the reason I'm here every week: writing for the fantastically diverse array of reader-players like yourself. If you didn't stop by yesterday this week is Rebound Week—a week dedicated to the neat mechanic in *Rise of the Eldrazi*. It's featured on cards like Staggershock and Consuming Vapors, Survival Cache and Prey's Vengeance, but more importantly it's a mechanic that lets something hit twice. You touch on it the first time then, a turn later, you're back at it again. 
+
+</div>
 
 Like a habit that you just can't quit, rebound is a required effect if the spell resolves: you exile it then run it out again. While I would love to get into the gritty details about the ways this is an amazing thing to happen, it reminds me of something subtly similar—reading and responding to your feedback. Repeating a look at something can be uniquely useful, especially after your intended target (in my case, *you*) has had a chance to respond. 
 

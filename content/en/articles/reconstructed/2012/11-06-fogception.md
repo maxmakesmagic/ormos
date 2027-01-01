@@ -304,7 +304,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Have a strange sense of *déjà vu* while reading that? No, it's not just you. 
+
+</div>
 
   
   

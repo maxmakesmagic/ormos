@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 11
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research! Last weekend, more than 4,300 players showed up in Richmond, Virginia, with dreams of winning [the largest Constructed Grand Prix thus far](/en/events/2014/gprich14/liu-shatters-the-richmond-record). Perhaps more impressively, we weren't playing Block Constructed or Standard, we were playing Modern. [The most recent Pro Tour](/en/events/2014/ptbng14/mclaren-weaves-victory-in-valencia) had the community electrified with excitement over the format. Today, we'll be taking a look at what happened in Richmond. It's hard to digest the sheer volume of information available from an event that large, but we're not going to find a more complete snapshot of Modern as a format. 
+
+</div>
 
 We knew that Grand Prix Richmond would be diverse, but the scale of variety is quite daunting when we're dealing with over 4,000 players. We'll start by taking a big-picture look at the Modern format as it panned out in Richmond. Looking back on the Grand Prix, the first thing we notice about the Top 8 is the ever-comforting "skill game" revelation. With over 4,300 players in the mix, Luis Scott-Vargas, Ben Friedman, Jamie Parke, and Josh McClain managed to break into the Top 8 of the event. It's easy to get discouraged with competitive **Magic** when we're subject to bad draws or unlucky matchups, but, in our heart of hearts, we can rest comfortably with the knowledge that the better players will enjoy better results in the long run. 
 

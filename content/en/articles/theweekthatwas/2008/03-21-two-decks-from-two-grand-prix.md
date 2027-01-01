@@ -690,7 +690,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 There were a few moments on the Friday night before the [Grand Prix in Philadelphia](/en/events/2008/gpphi08/gerard-fabiano-wins-grand-prixphiladelphia) where I had an ominous feeling about the event. I took the train from New York to Philly and hopped in a cab when I reached the 30th Street Station. I gave the driver the address of my hotel expecting a quick ride to somewhere near the Convention Center. When he hopped on the expressway my New York cab hackles went up and I more or less implied that the driver was attempting to cheat me.
+
+</div>
 
 "I have been to the Convention Center before," I told him as the meter ticked past the $15 mark. "And this is not remotely close to the way I remember going."
 

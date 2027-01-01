@@ -76,7 +76,11 @@ archive_source:
   sha256: f99c90cc5dece1fafd2a39055c403ed3a2d596b2acc190ddc1ce4770eec46829
 render_recovery: []
 ---
+<div class="drop-cap">
+
 *Innistrad* is a graveyard set at its mechanical heart. A quick [Gatherer](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Default.aspx) search reveals that 69 of *Innistrad*'s 249 cards that aren't basic lands have "graveyard" in the text box, and only 27 of those have the flashback mechanic. Another 17 contain the word "dies" and 9 contain "died," and until only recently both of those categories would have showed up in the "graveyard" search. That is quite a lot of cards.
+
+</div>
 
 As developers, we know that the graveyard is a dangerous place to mine for design space. There are several reasons for this, and most of them came up in some way or another during *Innistrad* development. I'll run through some of them today as I go down the list of cards that raised them.
 

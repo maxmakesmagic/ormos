@@ -79,7 +79,11 @@ archive_source:
   sha256: 395ca17ccee46c8dee2981d5b5ef92bdae72a32d0eea1f54cc87c29a78f712fd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 T minus two days till the *Ravnica* prerelease! 
+
+</div>
 
 After three weeks of *Ravnica* previews, you're already familiar with the hybrid mana symbols on such cards as [Selesnya Guildmage](/en/articles/makingmagic/2005/09-05-city-planning-part-i).
 

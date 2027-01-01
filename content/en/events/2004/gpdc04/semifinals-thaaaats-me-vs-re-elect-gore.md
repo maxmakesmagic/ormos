@@ -94,7 +94,13 @@ render_recovery:
   - Myr Enforcer
   occurrences: 46
 ---
-![](https://i.ormos.uk/9c/59/9c597252d456e2250b3cd413235f17ee4119b4b7723f610cd76fa0abd9f3054f.jpg) Talking to the two teams prior to the match provided two very different opinions of the match-ups. While both teams agreed that Brian Kibler was the overwhelming favorite against Bill Stead they each thought the opposite wing match was going to determine the winner.
+![](https://i.ormos.uk/9c/59/9c597252d456e2250b3cd413235f17ee4119b4b7723f610cd76fa0abd9f3054f.jpg)
+
+<div class="drop-cap">
+
+Talking to the two teams prior to the match provided two very different opinions of the match-ups. While both teams agreed that Brian Kibler was the overwhelming favorite against Bill Stead they each thought the opposite wing match was going to determine the winner.
+
+</div>
 
 Re-Elect Gore felt that Eric Froehlich's deck was awful beyond compare. Eric called it the worst deck he has ever drafted in his life. They believed there was almost a zero chance of him beating Charles Gindy. Gindy was focused on the Megatog in Eric's deck and gave it more credit than it was due in the match-up.
 

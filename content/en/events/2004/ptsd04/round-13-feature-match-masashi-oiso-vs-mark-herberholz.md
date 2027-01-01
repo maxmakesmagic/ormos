@@ -432,7 +432,11 @@ render_recovery:
 
 ![Mark Herberholz](https://i.ormos.uk/8c/25/8c25c9ab739d6f6897c0f34a6ee7722d51c4961ce7f7b11ecc290b35fe6124c2.jpg)
 
+<div class="drop-cap">
+
 You might have heard people mention Mark Herberholz. A player from Ann Arbor, Herberholz was weaned on the skills of Pat Chapin and Eric "Danger" Taylor. This is definitely his breakout performance, as he's sitting pretty at 11-2. His opponent Masashi Oiso hasn't slowed down since picking up the Rookie of the Year title last season. Herberholz has every reason to be nervous.
+
+</div>
 
 "I'd also like to say that RIW Hobbies made it possible for me to be here." - Mark Herberholz
 

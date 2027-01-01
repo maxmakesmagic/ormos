@@ -76,7 +76,11 @@ archive_source:
   sha256: da1158f955f58ccd7028c68c070e4d1c82faa20a4d4cc6b6fced38e66c07dd9a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let me set the stage.
+
+</div>
 
 [Grand Prix–Seattle/Tacoma](/en/articles/event-coverage/2009/05-30-grand-prix-seattle-tacoma-day-1-archive). Over eleven hundred players vie for Grand Prix glory, wielding the latest Standard tech in their quest to be the best. The stakes are high, the competition is tough, and the tone is dead serious ...
 

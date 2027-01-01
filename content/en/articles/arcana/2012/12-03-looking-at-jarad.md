@@ -76,7 +76,11 @@ render_recovery:
   - Jarad's Orders
   occurrences: 9
 ---
+<div class="drop-cap">
+
 What does the leader of the Golgari look like? You know, Jarad? The elf lich? Well, he can be seen on his *Return to Ravnica* card looking like this:
+
+</div>
 
  ![Jarad, Golgari Lich Lord](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Jarad,%20Golgari%20Lich%20Lord&options=) 
 

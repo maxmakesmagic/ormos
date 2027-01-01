@@ -71,7 +71,11 @@ archive_source:
   sha256: d5cad30464c85cfb74c33388ce02394b35850b8fabe3daf7b07ccb32765f9f85
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features a faithful hound: David Rapoza's [Dross Ripper](https://web.archive.org/web/20110318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dross+Ripper) artwork from [*Mirrodin Besieged*](https://web.archive.org/web/20110318000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/mirrodinbesieged). Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

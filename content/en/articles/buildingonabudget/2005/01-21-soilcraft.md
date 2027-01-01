@@ -216,7 +216,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The [*Betrayers* Prerelease](https://web.archive.org/web/20050403211035/http://www.wizards.com/default.asp?x=events/magic/prereleases) is on the horizon…don't miss it! Where else are you going to have the chance to attack with cool Ninjas so soon? 
+
+</div>
 
 Today's deck is quite a powerhouse in budget and Standard. If you are looking for a cheap and powerful FNM deck, or just want to play in some ***Magic** Online* eight person tourneys, this deck will fill your needs. The deck in question is the G/R Spiritcraft deck, a deck that utilizes a lot of the new cards from *Champions* in a synergistic manner to cause mass destruction (well, a lot of damage at the very least). It really all comes down to two cards in particular: Soilshaper and Kodama of the South Tree. These cards are great, especially in conjunction. Let's get right to the list so you can see all the cool interactions:
 

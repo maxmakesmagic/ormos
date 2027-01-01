@@ -65,4 +65,8 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Wizards of the Coast is having a video contest for people going to Pro Tour–Austin! You can read the rules [here](/en/events/2009/austin09-videocontest/magic-the-gathering-pro-touraustin-video-contest-official-rules), but wouldn't you rather watch Kelly Digges tell you about the contest personally? Of course you would. Take it away, Kelly!
+
+</div>

@@ -101,7 +101,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Grab some opaque sleeves and get ready for some full moon action! *Innistrad* introduced double-faced cards to the **Magic** universe. The Werewolves in particular involve a new and exciting level of game play, encouraging opponents to not cast spells like [Ponder](https://web.archive.org/web/20111026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder) on turn one. Today, I'd like to push the transformation mechanic to its limits and play as many Werewolves as I possibly can.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/boab/boab166_rise.jpg)
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: 58f3d5ccfee4913dc9d35d2646b25f883e8fc51ed302c0dd4968fed2a2b38f09
 render_recovery: []
 ---
+<div class="drop-cap">
+
 These guys have faced each other once before, at Pro Tour - Hawaii, where Osyp took down the win. As they shuffled up for this one, I asked about their record from the first round. Osyp was quick with his response: "Yeah, we both lost first round. But I don't know who he lost to. I lost to Tiago Chan, and the rest of our table is awful!"
+
+</div>
 
 ![](https://i.ormos.uk/3b/8f/3b8f5c7b8c66e503b3a386813d9bdf3e3ca5e64aa42e916b38e6ab186f43984b.jpg)*Osyp Lebedowicz and Shuu Komuro square off, while Scott chews on his laptop.*
 

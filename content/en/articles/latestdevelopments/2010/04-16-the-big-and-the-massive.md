@@ -190,7 +190,13 @@ render_recovery:
   - Emrakul's Hatcher
   occurrences: 1
 ---
-![](https://i.ormos.uk/7c/b4/7cb4e3fe0bafb0efa8bbba03e2b0c690ea709d4edc0c9f6000dd8cbb808685d8.jpg) The *Rise of the Eldrazi* Prerelease is this weekend. We've been telling you about the set for three weeks now, and tomorrow is your first chance to finally get the cards in your hands. 
+![](https://i.ormos.uk/7c/b4/7cb4e3fe0bafb0efa8bbba03e2b0c690ea709d4edc0c9f6000dd8cbb808685d8.jpg)
+
+<div class="drop-cap">
+
+The *Rise of the Eldrazi* Prerelease is this weekend. We've been telling you about the set for three weeks now, and tomorrow is your first chance to finally get the cards in your hands.
+
+</div>
 
 Truthfully, I'm as excited about this as many of you are. **Magic** developers have to work far into the future. Between the end of our work and the time you can get the cards, tons of things happen: art arrives in the mail, flavor text is written, card names are tweaked, card wordings are changed slightly, card text is translated and typeset, and cards are printed. These things all take time. Because of this, it's been so long since I played *Rise of the Eldrazi* Limited that going back to it feels fresh to me all over again.
 

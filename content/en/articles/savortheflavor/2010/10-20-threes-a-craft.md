@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: bcdd658b21d751dd05d29eaab30ba57a10a5fc625d03853a9e95c97337f7170d
 ---
+<div class="drop-cap">
+
 Artifice has a negative connotation in our culture. People associate the word *artifice* with naughty stuff like deception, cunning, and trickery. For that matter, *cunning* has a negative connotation. So does *craft*, even. If you are a crafty person, you are *up* to something. Creators are to be feared, for they are mysterious and smarter than us, and so let us throw rocks at their heads. 
+
+</div>
 
 That is the attitude here. But not on Mirrodin.
 

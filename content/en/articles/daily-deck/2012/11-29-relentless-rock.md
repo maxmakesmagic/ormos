@@ -100,7 +100,11 @@ render_recovery:
   - Tree of Redemption
   occurrences: 39
 ---
+<div class="drop-cap">
+
 One of the staple decks across formats at any given time is The Rock. Its name was derived from a Phyrexian Plaguelord/Deranged Hermit deck from back in the day, but these days, that title is given to any black-green midrange deck looking to out-attrition the opponent through a series of small-value plays. The deck often plays undercosted fatties, discard spells, removal, and some source of incremental card advantage. In older formats, Dark Confidant or even Garruk Wildspeaker provided that card advantage, but Eric Field saw a chance to capture much of the same in Standard. 
+
+</div>
 
  ![Sever the Bloodline](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Sever%20the%20Bloodline&options=) 
 

@@ -102,7 +102,11 @@ render_recovery:
   - Cockatrice
   occurrences: 26
 ---
-H Hello again! I'm here in full accordance with the official Latest Developments schedule and associated writing roster to talk about everyone's favorite rule-abiding yet fun-loving[**1**](#1) guild, Azorius, and its premier mechanic, detain. 
+<div class="drop-cap">
+
+Hello again! I'm here in full accordance with the official Latest Developments schedule and associated writing roster to talk about everyone's favorite rule-abiding yet fun-loving[**1**](#1) guild, Azorius, and its premier mechanic, detain.
+
+</div>
 
 ![](https://i.ormos.uk/0a/4f/0a4ffdb7920d91b70e2036e5f78008ff0c0b30246ac4ee004c141235f2ffc511.jpg) 
 

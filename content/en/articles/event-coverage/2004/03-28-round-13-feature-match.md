@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/8f/84/8f849ac1583e087683b9d730f745007f874ef8fea3be040b6d7bf163f8ce3e0b.jpg)
 
+<div class="drop-cap">
+
 Janpiam was born Dutch but grew up in Germany, and now lives in England. Adam is an Australian who's also moved to England - he's been here for a year now. Kamman needs one win in the next two rounds to make top-eight, while Adam must win this round
+
+</div>
 
 ### Game 1
 

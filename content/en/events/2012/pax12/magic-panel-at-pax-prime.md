@@ -56,6 +56,10 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 PAX Prime is happening in Seattle, WA. Along with the **Magic** Players Championship, and the *Return to Ravnica* event, we have a panel from our **Magic** R&D Creative team
+
+</div>
 
 The panel features: Brady Dommermuth, Jeremy Jarvis, Richard Whitters, Adam Lee and Doug Beyer.

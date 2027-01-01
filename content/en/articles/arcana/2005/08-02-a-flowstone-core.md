@@ -105,7 +105,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 *Ninth Edition* is an opportunity not only for new players to learn **Magic**, but also for old-schoolers to enjoy its history. You'll find elements from many planes and timelines in this Core Set, from the antiquated elves of Llanowar to the wise counsel of the moonfolk of Kamigawa, from the solemn wastes of Adarkar to Otarian transformation spells.
+
+</div>
 
 One such flavor journey is a series of red cards related to flowstone. Flowstone in geology is the accumulation of calcite deposited by centuries of dripping water. [Flowstone in **Magic**](https://web.archive.org/web/20050802000000/http://gatherer.wizards.com/?first=1&last=100&term=flowstone&Field_Name=on&Field_Rules=on&Field_Type=on&Field_Flavor=on&setfilter=Allsets&colorfilter=All&typefilter=All&output=summary&sort=name&x=41&y=29) is a *much* more active substance -- magically animated stone that has attacked, afflicted and allied with mages across three planes.
 

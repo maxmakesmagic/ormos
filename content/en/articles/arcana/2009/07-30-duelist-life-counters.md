@@ -71,7 +71,11 @@ archive_source:
   sha256: 72b6024a674ca63362985f9823cae5916663c638e5d71f5e311f5a853cbc1a74
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let's say it's 1995. You're reading your new copy of *The Duelist* (issue #7), and you run across this ad.
+
+</div>
 
 ![](https://i.ormos.uk/e8/85/e88528c1949fe3125cb4cc2b861a0adaf443673832098e06b502543065b4ae39.jpg)  
 

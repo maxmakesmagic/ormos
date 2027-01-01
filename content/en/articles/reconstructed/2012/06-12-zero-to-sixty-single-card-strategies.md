@@ -120,7 +120,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Synergy is the crux of most successful creature-based **Magic** decks. Whether it's the synergy between Llanowar Elves and Elvish Archdruid or Stoneforge Mystic and Batterskull, the additional value eked out by positive interactions goes a long way over the course of a deck's life cycle.
+
+</div>
 
 Sure, there are cards like Bloodbraid Elf, Lingering Souls, and Cryptic Command that scream at you with more raw power than a monster truck on Super Sunday. But most often, these cards supplement more synergistic strategies. Even Lingering Souls can pair up (though not in the soulbond sense) with Drogskol Captain.
 

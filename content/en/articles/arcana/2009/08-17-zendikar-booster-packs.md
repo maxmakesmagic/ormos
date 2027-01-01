@@ -60,7 +60,11 @@ archive_source:
   sha256: 0cd758799ea1f1bbc0a3cda4ae578ac7b9894088036c928ded1e9658b87662aa
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's time to take a look at the *Zendikar* booster packs, don't you think?
+
+</div>
 
 First up, we have someone who might look familiar if you've played *Duels of the Planeswalkers*.
 

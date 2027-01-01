@@ -71,7 +71,11 @@ archive_source:
   sha256: 3033ef780f813dcbefd0335e10fa3ec2692f388ac2830b931c1f019a57521379
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Here's [Into the Void](https://web.archive.org/web/20120612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Into+the+Void) from *Avacyn Restored*.
+
+</div>
 
 ![Into the Void](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Into+the+Void)
 

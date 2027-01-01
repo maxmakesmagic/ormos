@@ -109,7 +109,11 @@ render_recovery:
   - Zanikev Locust
   occurrences: 63
 ---
+<div class="drop-cap">
+
 Successfully navigating your way through a booster draft can be difficult. You need to start your journey off right, and you need to be prepared to avoid (or at the very least be aware of) the many hazards that will inevitably present themselves to you along the way. If all goes completely according to plan, you will be able to build a fantastic deck around your first few picks. But if you go down a road that leads you toward a dead end or a huge traffic jam, you're going to need to be able to make a turn that will take you back on the path toward a good deck. 
+
+</div>
 
 ![](https://i.ormos.uk/ec/05/ec057ed64e20393539fe098127abb17389c05044b6a8e6dd2a89623fd306aac0.jpg) 
 

@@ -65,7 +65,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The [LoadingReadyRun](http://loadingreadyrun.com/) crew brings us their latest episode of Friday Nights! And special thanks to [Rob Alexander](https://web.archive.org/web/20130816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Rob+Alexander%22]) for his appearance in the episode. 
+
+</div>
 
 Talk about this series on Twitter with the [#FridayNightsMTG](https://twitter.com/search?q=%23fridaynightsmtg) hashtag and be sure to follow [@loadingreadyrun!](https://twitter.com/loadingreadyrun)
 

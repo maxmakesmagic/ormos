@@ -82,7 +82,11 @@ render_recovery:
   - Seal of Doom
   occurrences: 71
 ---
+<div class="drop-cap">
+
 For two first-time Top 8ers, this would be a classic East meets West, aggro meets control matchup. Takuya Osawa's base Gruul deck squared off against Joe Crosby's base Azorius blue/black/white build with a spot in the semifinals on the line.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/b5/4f/b54fb9f4691e66515344756a22d47f6ba8c8714d20a401343fbad8a122ed0a10.jpg"></div><div><i>Longtime player Joe Crosby was in his first Pro Tour Top 8.</i></div></td></tr></tbody></table>
 

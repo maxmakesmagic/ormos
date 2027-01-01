@@ -106,7 +106,11 @@ render_recovery:
   - Ultimate Price
   occurrences: 46
 ---
+<div class="drop-cap">
+
 Sometimes, I get hung up on trying to make a card or interaction work. At the moment, it's Gyre Sage with Prime Speaker Zegana. 
+
+</div>
 
   
 

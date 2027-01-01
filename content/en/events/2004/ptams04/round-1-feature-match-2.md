@@ -84,7 +84,13 @@ render_recovery:
   - Predator's Strike
   occurrences: 50
 ---
-![](https://i.ormos.uk/b0/40/b0402df78a860d65a5200a08dcb4ec46074e15838dd3535da32eac4fe3a38d72.jpg) Reigning World Champion Daniel Zink sat down to his first round match against dragonmaster Brian Kibler (snug in his custom Battle School hoodie) under the watchful gaze of Zink's uncannily identical brother Sebastian. Both he and Kibler had drafted white, but Kibler's deck was predominantly green, while Zink went into red.
+![](https://i.ormos.uk/b0/40/b0402df78a860d65a5200a08dcb4ec46074e15838dd3535da32eac4fe3a38d72.jpg)
+
+<div class="drop-cap">
+
+Reigning World Champion Daniel Zink sat down to his first round match against dragonmaster Brian Kibler (snug in his custom Battle School hoodie) under the watchful gaze of Zink's uncannily identical brother Sebastian. Both he and Kibler had drafted white, but Kibler's deck was predominantly green, while Zink went into red.
+
+</div>
 
 Kibler kicked things off with an Auriok Transfixer that was ambushed by Zink's Raise the Alarm. Zink then Shattered Kibler's Gold Myr and swung in with a hasty Vulshok Berserker. Kibler's Viridian Joiner let him speed into a Fangren Hunter, stopping Zink's assault.
 

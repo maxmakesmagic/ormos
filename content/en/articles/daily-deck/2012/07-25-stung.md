@@ -103,7 +103,11 @@ render_recovery:
   - Witchbane Orb
   occurrences: 38
 ---
+<div class="drop-cap">
+
 So, recently, we have had quite a few decks emerge that take poison in a different direction. Of course, they all want to bring you from 0 to 10 poison counters in one way or another, but there have been many differences as well. The speed of the attack. The method of evasion. Swarm or solo. But we have most certainly not seen it all yet, and with *Scars of Mirrodin* only having a few months left in Standard, we will have to see if this surge continues—much like today's list! In the last couple weeks, we looked at a [mono-black list](/en/articles/daily-deck/2012/07-06-back-in-mono-black), as well as an [infect list](/en/articles/daily-deck/2012/07-09-wild-ones),so I thought a combination of the two would be appropriate!
+
+</div>
 
  ![Phyrexian Crusader](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Phyrexian%20Crusader&options=) 
 

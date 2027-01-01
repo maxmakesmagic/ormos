@@ -84,7 +84,11 @@ archive_source:
   sha256: a071a4bfff46909f08bdb6791a3cb2044e2444c10f9e674ac91ee7f6a6251d81
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Maia picked her way through the ruined building with bare and careful feet. They were already covered in soot, but she could wash them off in the stream. It was her sandals she couldn't get dirty, along with her tunic. She'd only made that mistake once, and mother had sent her to bed without dinner and forbidden her from going back.
+
+</div>
 
 She ducked under a creaking beam and stepped into the forge itself. The stone anvil still sat in its familiar place.
 

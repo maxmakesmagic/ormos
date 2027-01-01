@@ -76,7 +76,11 @@ render_recovery:
   - Chrome Mox
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Do you want one of *these*?
+
+</div>
 
   
 

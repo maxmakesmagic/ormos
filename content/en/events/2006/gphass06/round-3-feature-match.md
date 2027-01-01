@@ -62,7 +62,11 @@ render_recovery:
   - Cerulean Sphinx
   occurrences: 14
 ---
+<div class="drop-cap">
+
 These two players know each other very well. They are both French, and have played a lot of Pro Tours and Grand Prix together.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/0b/0b/0b0b44f3d06c3fb18b4bd38352fd2436ba5ea22a3f3b64fab71c03db3005434d.jpg"></div><div><i>Magic: Bringing the world closer together at 10 a.m. on a Saturday</i></div></td></tr></tbody></table>
 

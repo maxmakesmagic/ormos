@@ -71,7 +71,11 @@ archive_source:
   sha256: d29292fab69963d55918d2ed33a1da9901b56a63ceb557f295838afb1e0e1e35
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's Common Week wallpaper features a common. How's that for keeping to the theme? It's James Ryman's [Banishment Decree](https://web.archive.org/web/20110422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banishment+Decree) artwork from *Mirrodin Besieged*. Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

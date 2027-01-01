@@ -104,7 +104,11 @@ render_recovery:
   - Tormod's Crypt
   occurrences: 44
 ---
+<div class="drop-cap">
+
 Thanks to excellent researcher Gerry Thompson for pointing me to today's deck. "Mono-Brown" is an old name for decks that play almost entirely artifacts, since the old artifact border was brown. Perhaps now I should call it "Mono-Silver." 
+
+</div>
 
  ![Kuldotha Forgemaster](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Kuldotha%20Forgemaster&options=) 
 

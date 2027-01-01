@@ -104,7 +104,11 @@ render_recovery:
 
 ### Two Games in One
 
+<div class="drop-cap">
+
 I have a theory. I believe that **Magic** is actually two different games: "competitive **Magic**" and "fun **Magic**." "Competitive **Magic**" has the goal of creating fine-tuned battle decks; the ultimate success in this game is to create a deck that never loses. "Fun **Magic**," on the other hand, has the goal of having a good time, and the number of wins and losses is inconsequential; the ultimate success in fun **Magic** is to create a deck that is always enjoyable to play.
+
+</div>
 
 Too often, we attempt to play one game with the tools of the other. This ends up being either boring (trying to play a "fun" game with a narrow, "competitive" deck) or disappointing (having a "fun" deck crushed in "competitive" play).
 

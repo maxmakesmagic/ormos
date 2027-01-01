@@ -84,7 +84,13 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://i.ormos.uk/9e/9f/9e9f97d017416bca2546a0dc61751ede14ddc86929bee51fc9de14b9fd85437f.jpg)*It's here!*Finally, the day I have been waiting for has arrived! Even though *Fifth Dawn* has been out for paper cards for a short while now, the online versions of the cards are only now ready for play. So for all of you paper card slingers who were wondering why no *Fifth Dawn* was being included in my decks, now you know why! This column is primarily for the ***Magic** Online* players (hence the price of the deck in tickets), even though the decks can also be made for regular play. I have a lot of cool decks in store for the next few weeks that I have been saving up for the release, so stay tuned. 
+![](https://i.ormos.uk/9e/9f/9e9f97d017416bca2546a0dc61751ede14ddc86929bee51fc9de14b9fd85437f.jpg)*It's here!*
+
+<div class="drop-cap">
+
+Finally, the day I have been waiting for has arrived! Even though *Fifth Dawn* has been out for paper cards for a short while now, the online versions of the cards are only now ready for play. So for all of you paper card slingers who were wondering why no *Fifth Dawn* was being included in my decks, now you know why! This column is primarily for the ***Magic** Online* players (hence the price of the deck in tickets), even though the decks can also be made for regular play. I have a lot of cool decks in store for the next few weeks that I have been saving up for the release, so stay tuned.
+
+</div>
 
 The first deck I would like to talk about makes use of one of *Fifth Dawn's* interesting themes: Baubles. Now there have already been several thematic articles about baubles (also known as “cogs” by the R&D types) and their various uses, but I wanted to make a deck that used all those cool things in-game.
 

@@ -60,7 +60,11 @@ archive_source:
   sha256: 3b93ac7d6f0fb36cd6b10a3baeb8495382bdcaca616bb4fa82634a5c28d98c86
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There are three awesome images on *Dragon's Maze* booster packs. And you should already know all three! First is:
+
+</div>
 
 ![](https://i.ormos.uk/3d/ae/3daec3fc67106a1d506bce2f7676b4ce4855ace4fd02b8e1d83bf9c382941223.jpg) 
 

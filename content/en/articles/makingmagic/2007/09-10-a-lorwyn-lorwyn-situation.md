@@ -85,7 +85,11 @@ archive_source:
 render_recovery: []
 display_title: A <i>Lorwyn </i>/ <i>Lorwyn</i> Situation
 ---
+<div class="drop-cap">
+
 Welcome to *Lorwyn* Preview Week 1! It's time to start spilling some of our secrets. Those of you who have read Making Magic during previous preview weeks know that I have two types of preview columns. First is the one where I lead up to my preview card and then show it at the end of the column. Second is the one where I start off with the preview card and let it speak for itself. Today is the second type of column. No set-up I could write can beat the visceral impact of just seeing this card. It communicates tribal. It communicates the environment. It communicates "Wow!" So let's start this column off on the best possible foot. 
+
+</div>
 
 Click here to see what I'm talking about. 
 

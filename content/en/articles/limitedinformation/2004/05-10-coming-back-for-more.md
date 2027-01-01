@@ -76,7 +76,11 @@ archive_source:
   sha256: 7dd8a5d634ad2e61fce447e2d2f81138726680025af5ad8737358f289f619536
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Like the vast majority of readers, I absolutely love the period just before a new set is released. Every **Magic** set released these days brings new themes and mechanics and I'm always first in line to see what Wizards have cooked up for us to play with. Being focused on Limited rather than Constructed gives me a much broader perspective as there are always many more interesting Limited cards than Constructed ones and you can pretty much guarantee any new Mechanic will impact the Limited formats in a significant way.
+
+</div>
 
 I'd normally be clicking on this very website first thing every morning to see what new card is being shown off but this time around I'm in the rather privileged position of actually writing a preview article! As regular readers will be aware, I'm not actually a Wizards of the Coast employee so I haven't been involved in testing or developing the set at all. The perspective I'll be giving you is just like your own – that of a player. Fortunately Wizards have let me have a pretty funky card to show off today and I'm certain it's one that will be a high pick in drafts featuring *Fifth Dawn*.
 

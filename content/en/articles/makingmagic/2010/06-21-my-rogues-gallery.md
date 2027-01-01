@@ -84,7 +84,11 @@ archive_source:
   sha256: 9dc8f01fbc02457fad80655055a125e83e1d5185716d1d3f8e257aaa5e8c5744
 render_recovery: []
 ---
+<div class="drop-cap">
+
 [Last week](/en/articles/makingmagic/2010/06-14-from-the-heart) was *Archenemy* Week in honor of our new multiplayer product where one player takes on many with the help of new scheme cards. This week, though, is Archenemy Week. Okay, it's not exactly a theme week as much as it's a topic near and dear to my heart that I've chosen to use as a theme for my column this week.
+
+</div>
 
 I am a huge comic book fan. You might know this if you followed me around every Wednesday at lunch. (By the way, you know who you are—stop!) Wednesday, for those not in the know, is new comics day. New movies start on Friday. New videos come out on Tuesday. New comics always come out on Wednesday. The way you can tell I'm hooked is that I'm always there when the comic shop opens on Wednesday to get my comics.
 

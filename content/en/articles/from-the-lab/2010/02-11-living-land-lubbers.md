@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Welcome back to the Lab! Today it is my task to deliver some kooky ideas concerning lands that attack. I like this theme week not only because it means I can fully dive into *Worldwake*, but because it's flexible enough to apply to the attacking lands of sets past.
+
+</div>
 
 I also want to try to use lands in proactive ways other than attacking. *Worldwake* itself has shown us that you can not only animate lands ([Crusher Zendikon](https://web.archive.org/web/20100211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crusher+Zendikon)) but make them indestructible ([Terra Eternal](https://web.archive.org/web/20100211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terra+Eternal)), play them more quickly ([Explore](https://web.archive.org/web/20100211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Explore)), get a lot of them in your hand ([Treasure Hunt](https://web.archive.org/web/20100211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Hunt)), and more. As long as lands are involved in the process, I'll be content.
 

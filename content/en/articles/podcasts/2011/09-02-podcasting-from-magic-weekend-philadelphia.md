@@ -60,7 +60,11 @@ archive_source:
   sha256: 7ef68cf9c7daf59fe3fb8db1d04862fd87437e3a0e9dba884f0529065d2e8559
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let Pro Tour Statisician Richard Hagon be your guide through [**Magic** Weekend Philadelphia](/en/events/2011/ptphi11/estratti-starts-modern-revolution-in-philly), home of the third Pro Tour of the 2011 season. If you're not a regular reader of event coverage, this is a great starting place to learn the top players and storylines that have shaped this season. With exclusive player interviews, analysis of deckbuilding strategies, explanations of the new Modern format and the PT season, and much more, it's a cornucopia of information. 
+
+</div>
 
 **MAGIC WEEKEND PHILADELPHIA** 
 

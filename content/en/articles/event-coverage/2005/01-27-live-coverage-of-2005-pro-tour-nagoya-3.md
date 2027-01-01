@@ -43,7 +43,11 @@ archive_source:
   sha256: 8b6b87050e93b7354574bdcf1252a8c3e22da39316425c9e0e0b01317d8cc863
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We all know about the effect Wizards of the Coast R&D has on Constructed environments when they release new sets. The FFL (Future Future League) is the breaking ground for new cards in Standard and Block where cards that are too powerful get nerfed, while other cards are enhanced to balance the environment, but how does Limited develop? We sat down with R&D members Paul Sottosanti and Randy Buehler to get some insight into how the *Champions* Limited environment developed and what we can expect from *Betrayers of Kamigawa*.
+
+</div>
 
 **Question: We all know how Constructed formats develop, but take us behind the scenes as to how Limited develops.**
 

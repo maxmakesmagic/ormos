@@ -111,7 +111,11 @@ render_recovery:
   - Nimble Mongoose
   occurrences: 44
 ---
+<div class="drop-cap">
+
 As I said last week, this will be the final edition of Top Decks. If we had gone two more weeks, it would have been nine years. Nine! Years! *The punks.* Can I *say* "punks"? It's my last Top Decks. I'm saying "punks" *at least* three times.
+
+</div>
 
 /mic drop
 

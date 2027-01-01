@@ -60,7 +60,11 @@ render_recovery:
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/gpkl14/day1_closing.jpg)
 
+<div class="drop-cap">
+
 Day 1 of Grand Prix Kuala Lumpur has come to a close! Yes, folks, it's that time when the vanquished are banished out of the air-conditioned comfort of the Pyramid Mall and into the disgustingly temperate Friday Night Air. Of the thousand-plus players that started the weekend, only a relative handful -128 all told- can't go too wild in enjoying the fantastic food, hospitality and nightlife that KL has to offer.
+
+</div>
 
 While the unfortunates nurse their wounds over steaming and spicy bowls of food and perhaps a frosty beverage, our stalwarts are heading home to an early night in preparation for tomorrow's *Theros* draft. Leading the pack are our undefeated players; Jack Teo, Shouta Yasooka and Yusuka Iwasaki have all gone 9-0, heading into Day 2 with a perfect record. There are 125 players nipping at their heels, though, and *Theros* draft is a mature format, with few surprises left in it. How will players gain an edge over their opponents to eke out that precious Top 8 slot? Which strategies will reign supreme? Tune in tomorrow to find out!
 

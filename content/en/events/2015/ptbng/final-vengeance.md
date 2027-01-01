@@ -55,7 +55,11 @@ render_recovery: []
 
 ## Shaun McLaren (W/U/R Control) vs. Jacob Wilson (Melira-Pod)
 
+<div class="drop-cap">
+
 There is much that could be said about the air about the final table of a Pro Tour. Under the hot lights, surrounded by judges and cameras, knowing that everyone in the **Magic** world is going to dissect and scrutinize your every move, it can be nerve rattling. Add to that the fact that this event's Top 8 is sequestered in a back room, far from the ambient noise of the spectators, and there is clearly a heightened sense of tension.
+
+</div>
 
 Despite all of this, the room felt calmer that it had at any point of the Top 8 so far, right when the most was on the line. Part of the reason for this has to be the fact that Shaun McLaren and Jacob Wilson have a very friendly relationship. It's reminiscent of when Pierre Dagen and Jeremy Dezani played each other in the Finals of Pro Tour *Theros*. You could tell that they were both at ease, and the jokes began to come out.
 

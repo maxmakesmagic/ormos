@@ -76,7 +76,11 @@ archive_source:
   sha256: c3a1445cbe9e977d564ab65b316dd38b3e6e354ec056cc7d02cc38b94ba38d7d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Multiplayer is an animal worth wrestling. There's no other way in **Magic** to play with several friends simultaneously. Whether it's tall stacks of cards in Commander or forty fancy-picked cards constituting a Draft deck, multiplayer is where good plans shine brightest.
+
+</div>
 
 And since so many of you are excited for the Izzet to return I decided to take this week to speak from their perspective, mixing the intelligence of engineered action with the passion of blowing things up. If we're going to "turn it up to eleven," I hope we've put in the work required to keep it from taking us out with it (which will happen from time to time when we first test things).
 

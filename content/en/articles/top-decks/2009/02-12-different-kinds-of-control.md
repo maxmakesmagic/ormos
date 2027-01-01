@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 In honor of Domain Week, I thought I'd open this one up with arguably the most successful "Domain" deck\* as played by arguably the most successful **Magic** player.
+
+</div>
 
 (\*All due respect to Kai's fellow Hall of Fame member Raphael Levy and his domain-based Gaea's Might Get There.)
 

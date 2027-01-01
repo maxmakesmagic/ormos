@@ -73,7 +73,11 @@ render_recovery: []
 ---
 *Happy holidays! This Arcana originally ran on February 17, 2004. Magicthegathering.com will return with new content on January 4th, 2005.*
 
+<div class="drop-cap">
+
 This little gem is a three-stage concept sketch from the *Odyssey* style guide. In the style guide it is presented without caption or explanation, and we felt that that was part of its charm. Click the buttons below the image to see what happens.
+
+</div>
 
 ![](https://i.ormos.uk/66/79/6679dfae664fbfe21c321ec0492ad3861a9e27eac8eb7dafcd4b17b75b548b99.jpg)
 

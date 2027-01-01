@@ -86,7 +86,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Just after the start of Round 3 of [Pro Tour–San Diego](/en/articles/event-coverage/undated/sliver-kids-stun-san-diego-2), I came across an ebullient Jacob Van Lunen loitering near the retail booth. I assumed the Pro Tour rookie was looking down the barrel of a game loss for missing the start of the round but little did I know he had just made history.
+
+</div>
 
 <table><tbody><tr><td>&#10;			<div>&#10;			<h3>Semifinals</h3>&#10;			</div>&#10;			&#10;&#10;			<div><a href="https://media.ormos.uk/10/12/1012796a480d32314ff0c455c51de19c870bcf87496833ab7540ec234b4bc222.mp4">Download (31.7 MB zip)</a></div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<h3>Finals and Awards Ceremony</h3>&#10;			</div>&#10;			&#10;&#10;			<div><a href="https://media.ormos.uk/aa/3b/aa3bb7b0d4cf20459da9a94ffcab6e1e4729e728388e704e35a4faebf0bcfbb4.mp4">Download (26.9 MB zip)</a></div>&#10;			</td>&#10;		</tr></tbody></table>
 

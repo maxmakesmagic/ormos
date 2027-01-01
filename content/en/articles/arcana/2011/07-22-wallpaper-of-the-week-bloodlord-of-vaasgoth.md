@@ -71,7 +71,11 @@ archive_source:
   sha256: 617c7477525495123df59545b77a9c6b2a26754151646488515917e9110efb53
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Greg Staples's vampiric warrior (or war-like vampire) [Bloodlord of Vaasgoth](https://web.archive.org/web/20110722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodlord+of+Vaasgoth) from the [***Magic** 2012* Core Set](https://web.archive.org/web/20110722000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/magic2012). Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

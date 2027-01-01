@@ -76,7 +76,11 @@ archive_source:
   sha256: 2ddfdd25e616a139de04e4dcaecdd83e5ae93b306967f5db3f695c99a30b60e6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When I saw this week's preview card, I thought immediately of a song I loved back from a few years ago, even though it got limited radio play. "Careful with That Mic" was a wonderful spot of refreshment from the corporate rock that was withering the airwaves (and has dominated since, oases like System of a Down notwithstanding). It slammed pretentiousness, overbuilt images, and style over substance.
+
+</div>
 
 So does this. *Uh ha ha, ha ha!*
 

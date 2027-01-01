@@ -76,7 +76,11 @@ archive_source:
   sha256: cf6cb9186ece3ffd09153a614440b162fbd996b4353061e3fda8e7fe2fa564e4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's a big week on Selecting *Tenth Edition*. The contentious green creature vote is in, and this week also marks the beginning of the artist sketch competitions, plus the third block for basic land art. Let's roll!
+
+</div>
 
 [Last Week's](/en/articles/selecting10e/2006/06-28-selecting-tenth-edition-week-3) card vs. card vote inspired some passionate support for all three beefy beaters on the boards. In the end, it was the Troll that emerged from the fight still standing, collecting more votes than the other two cards combined and plenty more!
 

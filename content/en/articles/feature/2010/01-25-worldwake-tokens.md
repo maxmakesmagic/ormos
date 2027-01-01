@@ -60,7 +60,11 @@ archive_source:
   sha256: 0641a684b19163c4b2786a948fb237a3c37448bd819c6cf7aadce4f0eead442f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As you may already be aware, *Worldwake* Prereleases are this weekend. That means this is a pretty good time to show the *Worldwake*-specific tokens, right? We hope you said "Right!" because that's what's happening. It's a little too late to change it now.
+
+</div>
 
 Some of these tokens are made by *Worldwake* cards that are already on the [Visual Spoiler](https://web.archive.org/web/20100125000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/worldwake/spoiler), so this can also double as a guessing game. Hooray!
 

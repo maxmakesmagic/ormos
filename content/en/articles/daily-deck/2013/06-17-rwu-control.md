@@ -108,7 +108,11 @@ render_recovery:
   - Terminus
   occurrences: 49
 ---
+<div class="drop-cap">
+
 While Standard is currently an extremely diverse format, it has fallen into a similar position as Modern—with so many decks to choose from, players have little incentive to build anything new. While the format is far from "solved" in that there are many decks that do well, it is very well "explored" in that we can presume based on how rarely new decks emerge that the best decks are fairly well known.
+
+</div>
 
  ![Think Twice](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Think%20Twice&options=) 
 

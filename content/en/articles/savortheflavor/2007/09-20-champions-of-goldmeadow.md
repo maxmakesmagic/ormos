@@ -109,7 +109,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The wind that ambles through Goldmeadow mixes the smells of spring wheat and oiled battle-leather. Goldmeadow is one of the smaller clachans; its few buildings are ringed with farms. But for every farmer and springjack shepherd tending the fields, there's a soldier in training for the peasant militia. Sometimes they're even one and the same. After all, there's not that much difference between threshing your wheat at harvest-time and chopping at pesky boggarts out to raid your cellar pantries.
+
+</div>
 
 Today we're talking kithkin. 
 

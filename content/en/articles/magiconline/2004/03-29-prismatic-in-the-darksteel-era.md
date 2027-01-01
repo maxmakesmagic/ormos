@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ## Mirrodin block's new toys
 
+<div class="drop-cap">
+
 Prismatic is a **Magic** format involving gigantic, five-color, 250-card decks. It's one of the casual formats available to you in ***Magic*** *Online*, and it's a blast. In this article I'll be reviewing the rules of Prismatic, discussing what kinds of cards are good choices to keep in mind for your own Prismatic deck, and lastly, taking a look at the gems the *Mirrodin* block has offered the format. I hope you'll stick around for a rainbowriffic ride.
+
+</div>
 
 ### A Prismatic Re-Primer
 

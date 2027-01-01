@@ -52,7 +52,11 @@ archive_source:
   sha256: 30a76027edc706a1d52f139a42c85479110604bc64bec6d050918ff9a567350c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Lucas Graciano's [Grenzo, Dungeon Warden](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grenzo%2C+Dungeon+Warden) from *Conspiracy*. Enjoy.
+
+</div>
 
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/e6/f2/e6f2a9b3af668cd35166befe0f70b35f04dd7322edbbaba6bb5815c9ff83a808.jpg"></td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Grenzo, Dungeon Warden" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Grenzo%2C+Dungeon+Warden"></div>&#10;			</div>&#10;			</td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

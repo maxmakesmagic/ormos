@@ -43,7 +43,11 @@ archive_source:
   sha256: 86db988e5f9899b206fc17b46e9a9cc59d39e9c61da306b96e9864c2118db41b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 A Jacksonville player who made a U.S. Nationals Top 8 appearance in 1998, Andrew Pacifico hasn't been heard of much since. He was seen last year in Seattle trying to grind into the Pro Tour with good friend Ken Krouner, but was knocked out of the competition in the Top 4, just missing out on the main event. This year they had a bit more luck in running the gauntlet, winning an LCQ slot and then becoming the first Last Chance players ever to appear in a Pro Tour Sunday. ![](https://i.ormos.uk/79/9d/799d7cec0d0a51e1c52ee4066e8fa673d1d66a23c37400f80420c439c6938061.jpg)*David Rood made a worthwhile trip to Atlanta.*
+
+</div>
 
 This particular composition of We Add almost didn't happen. Pacifico and Don Smith were always a lock to play together, having been friends for about a decade, but Adam Chambers was a slightly different story. Chambers was always planning to come down and play, but when Terry Soh decided to try and put together a team at the last minute, he asked this reporter for help.
 

@@ -71,7 +71,11 @@ archive_source:
   sha256: f0e0fb1dd084533ac6c3749bb1e9f5cf7bf602c0ed45369b4d75af7f36051bbb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Some of the basic lands in ***Magic** 2013* feature art that's been seen before. Like this Mountain art that first appeared in ***Magic** 2010*:
+
+</div>
 
 [![191403](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=191403)](https://web.archive.org/web/20120710000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=191403) ***Magic** 2010*
 

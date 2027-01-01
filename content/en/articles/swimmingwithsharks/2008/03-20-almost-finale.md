@@ -1021,7 +1021,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The [Pro Tour–Hollywood](/en/events/2008/hollywood08/pro-tourhollywood-2008)-feeding PTQ season is not *officially* over (there are maybe one or two weeks of qualifier tournaments peppering the schedules hither and thither) but this past weekend has essentially capped it off with a gigantic double Grand Prix whiz bang sendoff. Top players and relative unknowns shared Sunday spotlight space in [Philadelphia](/en/events/2008/gpphi08/gerard-fabiano-wins-grand-prixphiladelphia) and [Vienna](/en/events/2008/gpvie08/polish-level-blue-polishes-off-dredge) both, with surprising new and old faces—and decks—jockeying for that last bit of premiere event daylight. When the dust cleared in Grand Prix half a world apart, we saw two Top 8s that couldn't have been more different:
+
+</div>
 
 **Philadephia:**
 

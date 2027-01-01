@@ -543,7 +543,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Howdy, folks, and welcome to X Week! As my fellow columnists have no doubt discussed, the letter X has a number of important uses. It's great for describing groups of mutant superheroes, for example. Everyone's heard of the X-Men. The B-Men? Not so much. The letter X also comes in handy when you are short on time and you need to summarize your movie collection. If you need to mark a spot for some reason, you wouldn't consider using any other letter. X also happens to be the Roman numeral for ten. Coincidentally, the *Tenth Edition* of **Magic**'s Core Set was recently released, so this is the wacky angle I'm going to pursue for my column this week.
+
+</div>
 
 In [his feature article on Monday](/en/articles/feature/2007/07-23-the-making-of-number-ten), Aaron Forsythe talked about how one of the main goals of the *Tenth Edition* design squad was "to bring back cool, unexpected cards for people to get excited about." Since these "Wow!" and/or "What the heck?" cards are my favourite part of every Core Set, I'm going to take this opportunity to build a few decks around them. To restrict myself even further, because that is the thing to do these days, I'm only going to use three cards that aren't in *Tenth Edition*.
 

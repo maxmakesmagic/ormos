@@ -78,8 +78,14 @@ archive_source:
   sha256: 7397149b2403cfab23614051e6f3b90b386abf55a939173678a9c56ba33f2289
 render_recovery: []
 ---
-[![Experiment Kraj](https://i.ormos.uk/de/d6/ded6f6b3675c006d7e719aa40e1a1cc825d99c96c6f4c362101b221206ded49d.jpg)](/en/articles/makingmagic/2006/04-10-seeds-of-dissension)T*his is a legendary Simic aberration, a huge shapeshifting mass of stuff that takes on the attributes of whatever other creatures are nearby. It's up to you to decide what this monstrosity looks like, but it's at least 20 feet tall. Think of jellyfish, dermoid cysts, bioluminescence, giant microorganisms, slimy marine plants ... this should be one giant, bizarre, amorphous ooze-shifter thing.*  
+[![Experiment Kraj](https://i.ormos.uk/de/d6/ded6f6b3675c006d7e719aa40e1a1cc825d99c96c6f4c362101b221206ded49d.jpg)](/en/articles/makingmagic/2006/04-10-seeds-of-dissension)
+
+<div class="drop-cap">
+
+T*his is a legendary Simic aberration, a huge shapeshifting mass of stuff that takes on the attributes of whatever other creatures are nearby. It's up to you to decide what this monstrosity looks like, but it's at least 20 feet tall. Think of jellyfish, dermoid cysts, bioluminescence, giant microorganisms, slimy marine plants ... this should be one giant, bizarre, amorphous ooze-shifter thing.*\
  --from the art description of Experiment Kraj 
+
+</div>
 
 Yesterday, [Mark Rosewater previewed *Dissension's* Experiment Kraj](/en/articles/makingmagic/2006/04-10-seeds-of-dissension), a legendary Simic monstrosity capable of "evolving" the strengths and abilities of other creatures. **Magic** artist top-gun Mark Tedin was aimed at the task of illustrating the thing. 
 

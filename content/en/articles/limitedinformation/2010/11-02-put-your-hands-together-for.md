@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Just a couple of days ago, Martin Juza rose to the top of the 1800+ player Grand Prix–Bochum to take home his second Grand Prix title in as many months. 
+
+</div>
 
   
 

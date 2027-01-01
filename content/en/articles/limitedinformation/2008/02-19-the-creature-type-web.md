@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hello! You're probably asking yourself who the heck this Guskin guy is, but fear not, reader: I'm your first guest writer. Known as "Guuuuuskiiiiiin!" to many here at Wizards, I'm pretty much a draft-a-holic and avid fan of all sorts of Limited formats. Back when I was out in the world, I was a competitive PTQ player about once monthly and a casual drafter with college and work friends most evenings and weekends. Now that I work for Wizards, I tend to draft about three times a week on average (it used to be once a week, but now we have the technology of Cubes and Winston to get one-on-one drafts going all the time.) You might be interested to know that I also have two degrees in physics. Currently, I work as a web developer here at Wizards, but whenever the word "draft" reaches my ears, I still perk up and start salivating. So when I was asked to write an article on Limited, I happily accepted. This is my bread and butter!
+
+</div>
 
 ### Oh What a Tangled Web We Draft
 

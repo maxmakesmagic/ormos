@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/95/89/9589e7bf4936760a8a5630acef2d24a92d7f2abc47037968cf09a3661b480bdd.jpg)
 
+<div class="drop-cap">
+
 Ce match voit l'affrontement de Sacha Bakht et David Rood. David et l'unique joueur québécois dans les rondes éliminatoires. Dave a eu du succès dans le Pro Tour en Équipe et a fait un top 8 au championnat national en 2002. Sacha Bakht est le gagnant des régionaux en Ontario et membre de l'équipe DGE. Ces deux joueurs ont choisi Affinity pour ce tournoi, un match miroir que est vu et revu depuis longtemps.
+
+</div>
 
 ### Première Partie
 

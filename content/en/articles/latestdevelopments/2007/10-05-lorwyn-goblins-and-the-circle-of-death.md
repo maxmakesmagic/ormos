@@ -490,7 +490,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 They're ugly. They're nasty. They're rude. They're hoodlums, mobs, exiles, and stinkdrinkers. They forage, caterwaul, chase sprites, make wigs out of spiders, and kidnap goats. They launch fodder, harass with hornets, sling porcupine quills, and vault on each other's faces. They're *Lorwyn*'s Goblins, and today I'll show you how we developed their themes.
+
+</div>
 
 ### A Brief History of Goblins
 

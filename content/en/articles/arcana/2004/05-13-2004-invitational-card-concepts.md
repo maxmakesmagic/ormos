@@ -127,7 +127,11 @@ render_recovery:
   - Swamp Mosquito
   occurrences: 1
 ---
+<div class="drop-cap">
+
 One of the rarest ways to win a game of **Magic** is to give your opponent ten poison counters but not if Bob Maher has anything to say about it.
+
+</div>
 
 Every year the winner of the Invitational gets to submit a card concept to R&D for a future set. With Maher 10-0 at the time this article was written, it's looking as if poison counters might make a return to a future set!
 

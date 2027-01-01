@@ -75,7 +75,11 @@ archive_source:
   sha256: 0e756ee49e3dbcf54cbdb1281df5c3e5e1b479f0436a274075f325885c931dab
 render_recovery: []
 ---
+<div class="drop-cap">
+
 What happens when you combine fantasy art with the classics? Somehow, even though Rembrandt and [Shivan Dragon](https://web.archive.org/web/20030410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Dragon) don't seem to be a likely combination, it works for Donato Giancola. Many players have noticed his work, which stands out among his contemporaries due to what Donato calls his "classical-abstract-realist" style. If you've ever looked closely at the original [sisays ring](https://web.archive.org/web/20030410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=sisays%2Bring), original [moss diamond](https://web.archive.org/web/20030410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=moss%2Bdiamond), or [Glory](https://web.archive.org/web/20030410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glory), it's hard not to admire Giancola's style.
+
+</div>
 
 Like many **Magic: The Gathering** artists, Giancola's interest in art began in his childhood, when he immersed himself in fantasy genres, using his own creativity along the way. "Although there are milestones in my art career, I can't really say exactly when I 'began' drawing and painting in a serious manner. My childhood is peppered with memories of making models, toys, drawing tanks, spaceships, and almost anything in the afternoons, reading and copying drawings from comics, painting lead figurines for **Dungeons & Dragons**, creating maps and loads of art for roleplaying, producing art projects for school." He tried a different career but looked back to art when he felt that his abilities and talents weren't being used to their full potential. "Art was a passion, yet always a hobby. My formal training came late. I began my college career at UVM majoring in electrical engineering, but it wasn't until my second year at the University of Vermont that I withdrew from this career path, frustrated with the creativity missing from the classes, subjects, and assignments. I still remember the day I dropped out of three engineering classes midsemester. I shocked my friends, my family, and even myself. Do not try this without proper adult supervision. It could screw up your life!"
 

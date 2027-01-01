@@ -123,7 +123,11 @@ render_recovery:
   - Clone
   occurrences: 160
 ---
+<div class="drop-cap">
+
 After a short archeological break, it's time to get back to the Fun-Off. If you have no idea what I'm talking about, I recommend reading [Part 1](/en/articles/makingmagic/2010/03-01-fun-off-part-1). For those unwilling or unable to click links, here in a nutshell is what I'm doing: I asked my Twitter followers (I'm thinking of adopting the nickname "tweeps," as "followers" sounds a bit awkward) to send me the card that they found the most fun in all of Magic. I took the first thirty-two answers (and I literally mean the first thirty-two answers, that's why some cards that seem like they don't fit got in and some obvious choices got left out) and have set up a face-off between them, playing out much like a single-elimination tournament. I am doing this to demonstrate a tool to help understand how you feel about a topic. It's all in Part I if you want more info.
+
+</div>
 
 When last we left, here's where our standings were:
 

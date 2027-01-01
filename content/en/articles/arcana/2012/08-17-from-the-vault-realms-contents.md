@@ -60,7 +60,11 @@ archive_source:
   sha256: 3ae01d1c14d8de44867fed76cfaff4f4800ecf28bc6e51cee50960f353dc1377
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Okay, enough dancing around. You want to know about *From the Vault: Realms*? Here's what you need to know. *From the Vault: Realms* is a collection of fifteen premium foil lands from the history of **Magic**. It's got an extremely limited print run and features new art, cards that have never been in foil before and cards that have never been in the modern card frame.
+
+</div>
 
 > **Release Date**: August 31, 2012  
 > **MSRP**: $34.99  

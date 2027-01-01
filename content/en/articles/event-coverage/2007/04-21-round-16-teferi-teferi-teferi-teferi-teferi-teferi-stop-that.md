@@ -43,7 +43,11 @@ archive_source:
   sha256: 7bcc06d93acf64e6d7a9add5410983748c20486e60fb72952ae7f2e12ec0dd04
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Fighting for ninth?"
+
+</div>
 
 This was the question posed by Amiel Tenenbaum as he went to sit down opposite Masahiko Morita in the final round of Pro Tour–Yokohama. Amiel has been in the last round feature matches before in this situation, and got his ninth-place spot each time. Morita has the most Pro Points in the history of the game without a Pro Tour Top 8, and he would be anxiously chasing it here.
 

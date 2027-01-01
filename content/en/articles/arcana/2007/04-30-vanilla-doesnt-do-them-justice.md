@@ -115,7 +115,11 @@ render_recovery:
 
 <table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/d2/a8/d2a8edcd37e08f26e9bfe4a0bd0e9dbd1e50e030448b5c595dfde98394339074.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/81/b2/81b25d31d57a840febf1bb928dad7785877d538d27c202b2fb513d5c36250610.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/82/8e/828e1b258c45956b4dfcf7c845615fe5438d3a5abfe41924eac2dd17ac3f17d5.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/4e/02/4e02de799db0661d48c6bebe0236ce19450e235fa0ffd78cdb1020e005094477.jpg"></td>&#10;<td><a><img alt="Grizzly Bears" src="https://i.ormos.uk/41/c0/41c056cd9e3ef1f9f3f865e73520468c9546df0e1eab5fe8aae65a856a7b4d1b.jpg"></a></td>&#10;<td><img alt="" src="https://i.ormos.uk/1f/2e/1f2e15ffa4ff562b309115825209450a9a30f64b72b9f0981a43a3dbd04b7cb7.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/33/54/3354a42c7b89603c538b1b981942e781012db4791e3e0f368b48f79a18d13c9e.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/86/12/861268c55a3cfea18fe45f2a7dac904d3c36f5df336597d7ce7ebcceae513637.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/55/d0/55d0c7b06f91c98f072bf91c089463e4a2aace798bb3ac296634446b51616c7e.jpg"></td>&#10;</tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 So-called "Vanilla" creatures have no abilities—their mechanical identity comes essentially down to their cost, power, and toughness. *Future Sight* hasn't forgotten these loveable Core Set-style monsters, nor will the future of **Magic**. "Vanilla" creatures are great for the game, not just as learning tools and Core Set staples—they make an impact on the board without cluttering the mind, they showcase power/cost ratios across the colors, and they provide vast space for involved flavor text.
+
+</div>
 
 They can do something else, too. If you drop that potential for flavor text, they become amazing, broad canvases for full-frame art. Today we take a look at the art of *Future Sight's* ability-free creatures—creatures that are so gorgeous and full of flavor, that "vanilla" doesn't begin to do them justice. *(Click the small images below to see high-resolution art from the cycle.)*
 

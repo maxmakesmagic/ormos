@@ -61,7 +61,11 @@ render_recovery: []
 ---
 ## Martin Juza vs. Samuele Estratti
 
+<div class="drop-cap">
+
 I got paired down?" Martin Juza asked no one in particular as he sat down for his Round 10 feature match.
+
+</div>
 
 "It's good for you I think," responded his opponent, Samuele Estratti of Italy. "My deck is terrible. Beyond terrible."
 

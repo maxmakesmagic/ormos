@@ -68,7 +68,11 @@ archive_source:
   sha256: 6107205e36b37c54bcbcd3b20f102963e0f8b072b65ec710f78b7e0694f066b1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hi! I'm a **Magic** card.
+
+</div>
 
 ![](https://i.ormos.uk/4a/ae/4aae686be8a64d9342eeb36bb55cb3877e139b1e30f047a4b27709faccb3e3cd.jpg)  
 

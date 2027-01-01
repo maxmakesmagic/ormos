@@ -43,7 +43,11 @@ archive_source:
   sha256: 6058e7e056e4a1a65a30c757559a20e9ed0387cab10bd1cafa384d2e214dfffc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Both teams entered the round undefeated at 5-0. They emerged victorious from the first half of the top-seeded draft pod. In the previous round, Hall of Famer Dave Humpherys and New York **Magic** staple Steve Sadin's opponents tried to slow down Sadin's [Giant Dustwasp](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Dustwasp) by enchanting it with [Leaden Fists](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leaden+Fists). Sadin calmly re-enchanted his [Giant Dustwasp](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Dustwasp) with [Second Wind](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Second+Wind) and untapped the flying insect to attack at 6/6… courtesy of his opponent's [Leaden Fists](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leaden+Fists). Quite a nasty counterattack. 
+
+</div>
 
 ![](https://i.ormos.uk/7f/99/7f9987bd86ca006766c171f0162c1f2bc792c973676484a01ddb6b3d89a618ca.jpg)*Chris Lachmann and Jacob van Lunen focused intently on Slivers during the draft.*
 

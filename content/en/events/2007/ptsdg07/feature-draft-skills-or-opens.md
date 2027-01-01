@@ -104,7 +104,11 @@ render_recovery:
   - Tolarian Sentinel
   occurrences: 110
 ---
+<div class="drop-cap">
+
 Is Two-Headed Giant a format about a team's skills, or simply a team's opens? That is a question many pundits have loudly asked, arguing that the format features decks which are too broken because each team gets "twelve first picks" (referencing the fact that each team takes two cards from each of six packs that they open).
+
+</div>
 
 ![](https://i.ormos.uk/2a/6d/2a6d795e2ff52c376c02f24718d59befc7a821b00b96cda7875caf2792e4ac1c.jpg) 
 

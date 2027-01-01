@@ -76,7 +76,11 @@ archive_source:
   sha256: 81984aa5d519e52cc20e1e52d2ca820e5177dd954dacede16f7e834b5e5279d1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As I write this article [the **Magic** Invitational](https://web.archive.org/web/20050524000000/https://magic.wizards.com/en/events/coverage/soh-rides-online-skills-victory) is taking place and the *Saviours of Kamigawa* pre-release is just a few days away. Unfortunately that means no *Saviours* coverage here today. Given that, I thought I'd take this opportunity to take one last look at a *Champions* draft as there's still plenty we can learn about how a deck progresses and is built through-out a draft, regardless of the sets that are used.
+
+</div>
 
 Just as before, it's a *Champion-Champions-Betrayers* booster draft from ***Magic** Online's* 8-4 Queue. After the last draft walkthrough article I did I had quite a few players ask me to list all of the picks from each pack so they could see all of the cards I was dismissing. This obviously isn't an unreasonable request so I've added all of them now. If you just want to see which pick I made from each pack that's the one high-lighted in Bold text. The down side is that this article ends up being a lot longer and I'm not sure how much of an issue that is with all of you, so please take a moment at the end to drop into the forums and let me know what you think of this format.
 

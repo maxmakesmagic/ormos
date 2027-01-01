@@ -100,7 +100,11 @@ render_recovery:
   - Drain Life
   occurrences: 50
 ---
+<div class="drop-cap">
+
 We have worked our way through some of the draft archetypes available to us in *Gatecrash*. Since *Gatecrash* was designed using a guild system, the viable decks are more obvious than usual. The gold cards in the set strongly influence the available archetypes. 
+
+</div>
 
 In a non-guild-based set, you can choose essentially any color pair available as a starting point. The goal is to figure out which colors work well together, have the deepest set of commons, the best removal, etc. The guild system pushes us in more specific directions.
 

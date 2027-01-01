@@ -233,7 +233,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Fabien Li is your Grand Prix Kuala Lumpur champion! Taking a break from the UR archetype that served him well all weekend, Fabien battled through a top 8 swath of RB Minotaurs, WB mid-range and BG control piloting UW evasive tempo. 
+
+</div>
 
 He was well served by the combination of Wingsteed Rider and Hopeful Eidolon, as well as a Wavecrash Triton that worked overtime to keep all his opponents' creatures tapped down. In a nail-biting finale, Fabien threated lethal three times off Evangel of Heliod before finally taking the game, match and tournament with Celestial Archon. 
 

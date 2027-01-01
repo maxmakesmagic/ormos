@@ -88,7 +88,11 @@ render_recovery: []
   
   
 
+<div class="drop-cap">
+
 Hi! I'm Patrick Buckland. I'm the CEO and owner of [Stainless Games](http://www.stainlessgames.com/home/go/), the developer of **Duels of the Planewalkers**. We're a games developer from the UK with over 40 staff, but I like to keep hands-on, so I was Lead Programmer and Project Director on **Duels**. **Duels** will be available for download via Xbox LIVE Arcade on the [Duels of the Planeswalkers](https://web.archive.org/web/20140502041849/http://www.wizards.com/magic/Digital/DuelsOfThePlaneswalkers.aspx) page starting sometime Wednesday morning.
+
+</div>
 
 I've been playing **Magic** for nearly ten years and have 30,000 cards, all catalogued and filed like the obsessive person I am. So when the opportunity to develop a **Magic**-based Xbox 360 Live Arcade game came up, I bit both of Wizards' arms off up to the elbows.
 

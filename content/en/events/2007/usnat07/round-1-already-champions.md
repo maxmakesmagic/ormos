@@ -75,7 +75,11 @@ render_recovery:
   - Glare of Subdual
   occurrences: 81
 ---
+<div class="drop-cap">
+
 Little introduction was necessary for the two players in the first feature match: Gadiel Szleifer and Mike Hron. Szleifer, a Homewood, Illinois native, is as famous for his sometimes brash attitude as he is for his dominating performances on the Pro Tour, including a championship in Philadelphia. Hron, on the other hand, is known for his drafting skills rather than his tongue, having raised the championship trophy at Pro Tour Kobe this year, the first time an American had done so at an individual Limited event since 2001.
+
+</div>
 
 ### Game 1
 

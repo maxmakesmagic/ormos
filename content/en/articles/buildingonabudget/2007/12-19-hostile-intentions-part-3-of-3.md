@@ -304,7 +304,11 @@ render_recovery:
   - Battle of Wits
   occurrences: 435
 ---
+<div class="drop-cap">
+
 Hello everyone, and welcome to the last Building on a Budget column of this year. It's only fitting that this column wraps up one of the most popular series that we've done together this year—the Deckbuilding challenge, in which I give you a list of cards with ticket values, and you give me a deck back that totals 30 tickets or less! The most recent contest was centered around Hostility, and here was the winning decklist:
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h2>Rallius Hostility 1</h2>

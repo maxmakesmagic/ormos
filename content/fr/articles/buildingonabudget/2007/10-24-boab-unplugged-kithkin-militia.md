@@ -927,7 +927,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Bienvenus à Construire avec un Budget : déconnecté ! Cette semaine, nous prendrons un peu de recul par rapport à **Magic Online**, et jetterons un œil au deck à thème Milice des sangamis. En allant du bas à encore plus bas (pigé ? les sangamis sont petits ! Ha ha ha !), je vais déconstruire les p’tits gars capables, et voir ce qui fait tourner leur deck. Puis, comme nous aurons du temps mort en abondance, *vous*, le lecteur, voterez pour dire comment nous allons procéder à l’évolution de ce deck une fois que *Lorwyn* sera disponible en ligne — ce qui, d’après ce que suggèrent nos sources internes, coïncidera joliment avec la future Semaine des sangamis !
+
+</div>
 
 Les sangamis forment une tribu pleine de potentiel. Ils ont beaucoup de bonnes créatures weenies, et plein d’autres créatures qui aident à se développer symbiotiquement par dessus leurs autres créatures. Le deck à thème Milice des sangamis exhibe beaucoup des forces de la tribu sangami. Jetons un œil au contenu du deck, carte par carte. 
 

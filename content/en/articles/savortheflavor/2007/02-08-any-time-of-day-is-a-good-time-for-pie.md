@@ -80,7 +80,11 @@ archive_source:
   sha256: 5807a3bb8ef5de85b228c37f2eb27be4aea11a617f4ec2d005e14bd083e84782
 render_recovery: []
 ---
+<div class="drop-cap">
+
 A*ny time of day is a good time for pie.* That is wisdom, folks. Some of you may recognize this as one of the many pearls of wisdom delivered in the movie Pulp Fiction. It is being delivered again today – as there has never been a better time for pie than in the wake of *Planar Chaos*.
+
+</div>
 
 The whole concept of the color pie is a part of **Magic** flavor as much as it is a part of Magic mechanics. “Color,” at its very root, is a character trait for every **Magic** card, whether it’s a “character” or not. While most color pie talk centers around which mechanics are allotted to which colors, there is definitely a link between what those mechanics are and how they are represented creatively in each of the five colors. For example, direct damage is represented differently across the five colors – lightning or fire in Red, combat tactics in White, natural defenses in Green, psionic attack in Blue, and vampiric consumption in Black. 
 

@@ -671,7 +671,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 A science experiment for us all: 
+
+</div>
 
 In our best laboratory, with our finest material, what can we make with an Ancient Ooze? 
 

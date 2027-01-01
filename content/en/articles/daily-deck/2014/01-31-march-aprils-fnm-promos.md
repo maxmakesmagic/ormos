@@ -58,7 +58,11 @@ archive_source:
   template: drupal
   sha256: 35974c8377d9990772e2ad14486851d49bd4d36aedd0eaeca1e7364c9e6b95d0
 ---
+<div class="drop-cap">
+
 Well because of the holidays I've fallen a little behind on showing you all the upcoming Friday Night **Magic** promos, so it's high time I catch up! As always, here's what you already should have known:
+
+</div>
 
 January 2014
 

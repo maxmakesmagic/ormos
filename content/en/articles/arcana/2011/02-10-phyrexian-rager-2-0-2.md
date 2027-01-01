@@ -75,7 +75,11 @@ render_recovery:
   - Phyrexian Rager
   occurrences: 5
 ---
-Hhere's the art description that was given to [Stephan Martiniere](https://web.archive.org/web/20110210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+[%22Stephan+Martiniere%22]) for Phyrexian Rager.
+<div class="drop-cap">
+
+Here's the art description that was given to [Stephan Martiniere](https://web.archive.org/web/20110210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+[%22Stephan+Martiniere%22]) for Phyrexian Rager.
+
+</div>
 
   
 

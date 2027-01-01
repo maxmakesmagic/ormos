@@ -524,7 +524,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 We seem to have gotten into a sweet range of chronological territory for all Johnnies looking forward to *Eighth Edition*. This week's card previews come from the time of *Tempest* block and *Urza* block, with the *Portal* sets thrown in as well. We lose Opposition from this era, but that card was always too cruelly efficient to be truly fun. What we get in return, though, is a cavalcade of comborifficness. For example:
+
+</div>
 
 *   **Death Pits of Rath** turns Goblin Sharpshooter into a Hyper-Visara
 *   **Intruder Alarm** has infinite combo written all over it

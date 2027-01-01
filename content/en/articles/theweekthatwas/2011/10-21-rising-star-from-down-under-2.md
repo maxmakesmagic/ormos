@@ -74,7 +74,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Once upon a time there was a young **Magic** player from Brazil who could easily qualify for Pro Tours, but the cost of traveling just about anywhere from his homeland was prohibitive for an unproven Pro Tour competitor. Eventually airfare was added into the prize pool for PTQs and the young **Magic** player was able to see how he would fare on the game's biggest stage. As it turns out, he fared pretty well, with a staggering seven Pro Tour Top 8s in a relatively short window of competition. Even before he was racking up those Top 8 finishes he was posting deep run into Day Two after deep run into Day Two. I am, of course, talking about Paulo Vitor Damo da Rosa.
+
+</div>
 
 Once upon a time there was a young **Magic** player from Australia who could easily qualify for Pro Tours, but the cost of traveling just about anywhere from his homeland was prohibitive for an unproven Pro Tour competitor. Eventually airfare was added into the prize pool for PTQs and the young **Magic** player was able to see how he would fare on the game's biggest stage. As it turns out, he fared pretty well himself, with a Top 8 and multiple Top 16 finishes after finishing Top 50 in his Pro Tour debut.
 

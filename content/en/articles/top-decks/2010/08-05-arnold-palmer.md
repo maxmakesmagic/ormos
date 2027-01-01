@@ -293,7 +293,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It's half iced tea.
+
+</div>
 
   
 

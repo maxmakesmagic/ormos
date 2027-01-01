@@ -80,7 +80,11 @@ archive_source:
   sha256: d92151f690807e6629bb698734327763d0e72323edb59df1cc3ffcd1ba848908
 render_recovery: []
 ---
+<div class="drop-cap">
+
 *Today, for the final scene of Olivier's Corner, I'll try and give you tips for one of my favorite formats: Sealed Deck, to help you prepare for future events, including PTQs for Kobe.*
+
+</div>
 
 ### A random format?
 

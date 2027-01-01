@@ -122,7 +122,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Every set I always like to have a column or two to share stories about individual cards or cycles. Usually when it's a set I lead, I have more stories which means this series of stories is going to be a two-parter. As I started to write this I realized I had one small problem: You're just seeing the full set today. To solve this, I am going to tell stories in Part 1 about cards that had already been previewed and then in Part 2 I'll tell stories about the rest of the cards. If this sounds good, read on. If not, perhaps I can interest you in perusing the [complete Card Image Gallery](/en/articles/feature/2011/09-19-innistrad-card-image-gallery).
+
+</div>
 
 ![](https://i.ormos.uk/ec/72/ec7205ea2d43dfad0e81885cf2837ab6d93ed38b1057fdddf4ef36c326bc2208.jpg)![](https://i.ormos.uk/7a/cf/7acff059eaa64b58ddbbd3c187bdc6c32da576f61f5d94770736a813ffdcb947.jpg)
 

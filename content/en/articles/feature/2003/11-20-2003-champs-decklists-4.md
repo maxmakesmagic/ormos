@@ -60,7 +60,11 @@ archive_source:
   sha256: bd69e54475b7334f6728adc442a1374d44deb54761ab20c4479a6ce39d58c9a1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 What's good in Standard?
+
+</div>
 
 When *Odyssey* Block rotated out, it took with it [Psychatog](https://web.archive.org/web/20031120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) and all the Madness and Threshold cards that have defined the format for almost two years. It can be tricky to calculate a metagame from scratch, but that's where States comes in. These 479 decks cover a number of different archetypes, but they all have one thing in common: they took someone to the Top 8 of a big tournament.
 

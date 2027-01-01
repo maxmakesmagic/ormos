@@ -97,7 +97,11 @@ render_recovery:
   - Fade into Antiquity
   occurrences: 28
 ---
+<div class="drop-cap">
+
 Welcome to Enchantment Week! Enchantments hold a fascinating and quirky position for us, Limited enthusiasts. Some of the most powerful spells of all time have been enchantments and, likewise, some of the worst Limited cards are also enchantments. We're going to talk about enchantments from a big-picture perspective this week, then drill down into some *Theros*-specific goodness a little later. 
+
+</div>
 
 Join me, won't you?
 

@@ -58,7 +58,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 This was a audible feature match, as No. 20 Ranked Player Makihito Mihara conceded to Kentarou Yamamoto and his Mono-Black Devotion deck. That puts both players at 36 points going into Round 15. This was a blessing for coverage, because who doesn't like looking at (5) Reid Duke?
+
+</div>
 
 "I'm nervous," Paul Rietzl declared to Reid Duke from across the feature match area. Rietzl was playing in another battle, but could see Reid from where he sat. "You nervous?" Duke nodded his head. It was getting late in the rounds and most players under the spotlight were sitting at 30 points, a full six behind the clear leader Makihito Mihara and his Colossal Gruul. To finish in the Top 8, 30-pointers would have to win the rest of their matches, and even then hopes might rest on a tiebreaker. This was bad news for the fifth-ranked player in the world, and many of his StarCityGames teammates, including Rietzl.
 

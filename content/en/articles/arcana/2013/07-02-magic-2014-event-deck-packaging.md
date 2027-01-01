@@ -60,7 +60,11 @@ archive_source:
   sha256: 00b73a6ba93c6f87f1f412518c61e5ded17db3253949ea5c2b1cf40024e53de2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Surprising no one, there is indeed an Event Deck for ***Magic** 2014—Core Set*. Now if that didn't surprise, you, maybe this will. The packaging? It has Chandra on it.
+
+</div>
 
 ![](https://i.ormos.uk/ba/cd/bacdd2f085ffb8bac8b75bfe07914da2f062d7d3da64408a1f5e497b0f7182a6.jpg) 
 

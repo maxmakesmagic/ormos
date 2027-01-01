@@ -88,7 +88,11 @@ render_recovery:
 
 *This article originally ran on August 6, 2009.*
 
+<div class="drop-cap">
+
 Paper versus plastic.
+
+</div>
 
 Pepsi versus Coke.
 

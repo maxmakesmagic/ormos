@@ -84,7 +84,11 @@ archive_source:
   sha256: be9b28c8748c8e58eedd8309ca61d87fae7b4c034d0ca9544fd16c2c785f494f
 render_recovery: []
 ---
-Welcometo Banned and Restricted Week! This week we’ll be looking at a number of the cards that R&D possibly might have goofed up on. For my column, I thought I start of the week by explaining Wizards’ philosophy behind bannings and restrictions and answer a number of other often-asked questions. Since this won’t take up my entire column, I’m also going to talk about the design of some banned/restricted cards. And finally, a plea for help that has nothing to do with the topic at hand.
+<div class="drop-cap">
+
+Welcome to Banned and Restricted Week! This week we’ll be looking at a number of the cards that R&D possibly might have goofed up on. For my column, I thought I start of the week by explaining Wizards’ philosophy behind bannings and restrictions and answer a number of other often-asked questions. Since this won’t take up my entire column, I’m also going to talk about the design of some banned/restricted cards. And finally, a plea for help that has nothing to do with the topic at hand.
+
+</div>
 
 ### Everything You Wanted To Know About Banning And Restricting Cards But Were Afraid To Ask
 

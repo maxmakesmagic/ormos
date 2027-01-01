@@ -88,7 +88,11 @@ archive_source:
   sha256: c0969a3f1846b44b273a3335d245964413e10bca2f3edba297fcc9f050200d99
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Your Red Decks Wins players will tend to fall into two camps. There are those that will spend four or even eight main deck slots on three-mana land destruction (usually with some kind of an upside... say the 2 damage of a [Molten Rain](https://web.archive.org/web/20080403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molten+Rain) or the flexibility of killing a [Platinum Angel](https://web.archive.org/web/20080403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Angel), as with [Pillage](https://web.archive.org/web/20080403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pillage)), versus those who would rather just forget about it and play a set of [Volcanic Hammer](https://web.archive.org/web/20080403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Hammer)s there, maybe a couple of guys, a couple of [Shock](https://web.archive.org/web/20080403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)s. Both camps have top players and red deck designers among their adherents, and both camps have compelling reasons why they would—or would not—go in a particular direction regarding these [Stone Rain](https://web.archive.org/web/20080403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Rain)s.
+
+</div>
 
 One side favors speed and consistency. After all, you don't want to draw a [Pillage](https://web.archive.org/web/20080403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pillage) after a long stretch of topdeck attrition, nor when the opponent is on 2 or 3 life near the end of the middle turns, where your chances to win are waning but not gone altogether. They have fewer blowouts and worse middle turns, but probably win more gray area games that can go either way.
 

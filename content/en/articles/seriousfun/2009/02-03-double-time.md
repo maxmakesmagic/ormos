@@ -143,7 +143,11 @@ render_recovery:
   - Hellkite Overlord
   occurrences: 123
 ---
+<div class="drop-cap">
+
 There's no time like Prerelease time. Whether you've been following previews religiously or just headed out to see the new set cold, there's nothing else quite like seeing the new cards up close and personal for the first time. Of course, you can get that moment whenever you first open the set; the neat thing about the Prerelease is that you get to do that with other people who are in the same boat.
+
+</div>
 
 Unlike some **magicthegathering.com** authors (such as Limited Information author Steve Sadin, who's also [covering the Prerelease](/en/articles/limitedinformation/2009/02-03-forging-ahead) today), I'm a Wizards of the Coast employee. As I mentioned [last time](/en/articles/seriousfun/2008/09-30-keeping-busy), this means that I can't actually compete in the Prerelease. Big frowns.
 

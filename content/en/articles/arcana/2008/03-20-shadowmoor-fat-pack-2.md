@@ -76,7 +76,11 @@ archive_source:
   sha256: c3ea03a9df4cd548be094bd40f7028760c0aee7ddf893e4e153459671321dfa8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We're getting close to the *Shadowmoor* previews. Keep watching the skies! No, wait. Watch this website instead. That sounds like a more promising idea. For it is by watching this website that you get to see things like the *Shadowmoor* Fat Pack:
+
+</div>
 
 ![Shadowmoor Fat Pack](https://i.ormos.uk/f0/5b/f05bb867760ff4bbe7d98327d0a679b13c066740b1d58434017f0a512414a9bf.jpg)
 

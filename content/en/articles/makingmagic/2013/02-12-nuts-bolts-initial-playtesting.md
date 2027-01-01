@@ -84,7 +84,11 @@ archive_source:
   sha256: 72a324b3611d5cb0d5c02be7ae30f7a03b6120ddd3e89b9f57e1593e75994494
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Four years ago, I started a little series called Nuts & Bolts. The idea was that I would give a behind-the-scenes look at the technical side of making a design. [My first article was about card codes](/en/articles/makingmagic/2009/01-12-nuts-bolts-card-codes), the means R&D uses to keep track of all the cards in a file. That was followed up by [an article talking about design skeletons](/en/articles/makingmagic/2010/02-15-nuts-bolts-design-skeleton), the tool a **Magic** designer uses to plan out the structure of his or her set. The year after that, I talked about [filling in your design skeleton](/en/articles/makingmagic/2011/02-28-nuts-bolts-filling-in-the-design-skeleton), starting with the commons. Last year, I talked about [how to fill in the all the other rarities](/en/articles/makingmagic/2012/02-27-nuts-and-bolts-higher-rarities). Today, I am going to go to the next step. And as *Gatecrash* is fresh on everyone's minds, I thought I would use the set as my example today in what the next step is. (I'm also trying hard to make this article relevant for those who aren't eager to design their own **Magic** sets.)
+
+</div>
 
 ![](https://i.ormos.uk/f5/bd/f5bd055911d997bd0be38f87e293e8f4ea8c77ea7ea8126cd73162e210e64646.jpg)
 

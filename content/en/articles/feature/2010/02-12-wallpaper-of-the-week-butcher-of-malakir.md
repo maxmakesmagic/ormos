@@ -60,7 +60,11 @@ archive_source:
   sha256: 611e8fcd0d4510b35babcc42c06021b69464ed6b5bf3055e2bc21993597d24e2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Jason Chan's [Butcher of Malakir](https://web.archive.org/web/20100212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Butcher+of+Malakir) art from *Worldwake*. Enjoy.
+
+</div>
 
 ![Butcher of Malakir](https://i.ormos.uk/a0/a3/a0a393362578f55a24e9067b42697dd546204973a9d43d34fb0cca0932535200.jpg)
 

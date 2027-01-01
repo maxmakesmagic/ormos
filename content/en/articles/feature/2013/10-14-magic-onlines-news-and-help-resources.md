@@ -72,7 +72,11 @@ render_recovery: []
 
 [Download **Magic Online**](https://web.archive.org/web/20131014000000/https://accounts.onlinegaming.wizards.com/)
 
+<div class="drop-cap">
+
 There's a lot of news and information about **Magic Online** each week. There are new event schedules, regular updates, streaming videos, new set releases and more. You can keep up with all things **Magic Online** using this list of key information sources to stay in-the-know!
+
+</div>
 
 In this article:
 

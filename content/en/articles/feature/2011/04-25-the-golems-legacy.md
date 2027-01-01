@@ -76,7 +76,11 @@ archive_source:
   sha256: 9338cebd6da7fdee8688e4d7e4fcd7e19cd9cf14f506c90a4314bbdb607a3ecf
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We often look to the past in order to predict the future. But sometimes, one has to glimpse what is to come in order to understand what went before. Karn's future, and the future of the plane now known as New Phyrexia, hold secrets that shine light on ancient events. So it is with the future that we begin.
+
+</div>
 
 ![](https://i.ormos.uk/3d/1d/3d1d195eb97e80ce72f79364b6d3f74f14a35004c35cb642781a082679cd2dfc.png)
 

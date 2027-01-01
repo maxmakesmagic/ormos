@@ -79,7 +79,11 @@ render_recovery:
 ---
 *aka "How players with limited card pools can win multiplayer games."* 
 
+<div class="drop-cap">
+
 Players new to **Magic** really face an uphill battle in casual games. A new player can be an unknown quantity in games, and many players want to eliminate the unknown. This leaves many new players fighting for their lives early in many games. 
+
+</div>
 
 [![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/sf/sf253_fighttothedeath.jpg)](https://web.archive.org/web/20130625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=179562)  
 

@@ -209,7 +209,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 As you might be aware, 2005 was a landmark year for fans of **Magic** and its Pro Tour. It gave us the first class of the Pro Tour Hall of Fame. To the surprise of no one, legendary deck designer, Limited specialist, loner, and teammate Jon Finkel was a nearly unanimous inductee into that inaugural class (and truth be told, the only surprising thing was that Jon did not acquire every possible vote). Of the many privileges heaped upon Hall of Fame inductees, perhaps the most coveted is the automatic qualifications for every conceivable event, forever... but in Jon’s case, it was no secret that at the time of his induction, this player who was at one time the most driven Constructed brainstormer and networked professional player on the planet had not really seen cards in maybe two or three sets! Sure, he still had a reputation for being able to show up for a Team Grand Prix and easily help his teammates into a Top 4 finish... but in 2005, at a time when *Ravnica: City of Guilds* was the most recent set, Finkel had skipped all of Kamigawa.
+
+</div>
 
 You might think that it was the automatic invitations to every Pro Tour that would reinvigorate Finkel, but it was something else entirely... a couple of unopened boxes of *Ravnica: City of Guilds*. As Finkel was largely inactive as a tournament player, he had nothing to do with these *Ravnica* cards (cracking packs for Temple Gardens wasn’t going to get him anywhere). So he had no other choice but to invite a couple of old friends over for a draft.
 

@@ -59,7 +59,11 @@ archive_source:
   sha256: e8e61c8c73ec9e98826450574dd50b497ef26df4fd0742644a846deb5e031ba4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is a *Ravnica* basic **[Swamp](https://web.archive.org/web/20051118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp)** by Anthony S. Waters. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/2d/5d/2d5daf3c9e90d6b883eca73d797dba9ec1328eaade809058026c0c7814f5215b.jpg)
 

@@ -99,7 +99,11 @@ render_recovery:
   - Rolling Temblor
   occurrences: 40
 ---
+<div class="drop-cap">
+
 Last weekend, while there was a Modern Grand Prix happening [in the North](/en/events/2012/gptor12/edel-tops-toronto), over [in the East](/en/events/2012/gpnag12/okitas-glorious-rise-in-nagoya), Standard was on display. While Standard continues to have showings by things like Zombies and Reanimator, new tricks keep being added to its bag, keeping Standard players on their toes. We have talked about various"Nightshade Peddler decks before here on Daily Decks, but nothing quite like this. 
+
+</div>
 
  ![Izzet Staticaster](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Izzet%20Staticaster&options=) 
 

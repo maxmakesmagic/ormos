@@ -54,7 +54,11 @@ render_recovery: []
 ---
 ![Lightning Greaves](https://i.ormos.uk/70/92/7092c5139b3afa706298d11f37203dbf350cd97926b60965d39ef7bab4f7f234.jpg)
 
+<div class="drop-cap">
+
 Immunity to "summoning sickness" can mean more for your friendly neighborhood monster than just attacking immediately. It can also mean performing some neat tapping tricks on that turn, which could pay off for you, the tap-happy wizard, big-time.
+
+</div>
 
 Cards like [Battle Rampart](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+Rampart), [Reckless Charge](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reckless+Charge), and more recently, [Dragon Breath](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Breath), have granted haste before. But since *Mirrodin's* **[Lightning Greaves](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Greaves)** grant haste so conveniently and cheaply, some haste-a-licious creature combos suddenly became more appealing. Plus the Greaves' untargetability benefit protects your utility tapper from creature removal. Here's a list of a few (80+) creatures with cool tap abilities in the current Standard environment (*Onslaught* block, *Eighth Edition* and *Mirrodin*). Finding other combinations outside of Standard is left as an exercise for the reader. Happy deckbuilding!
 

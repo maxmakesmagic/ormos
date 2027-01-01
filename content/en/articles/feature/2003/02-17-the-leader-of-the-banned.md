@@ -76,7 +76,11 @@ archive_source:
   sha256: 12a27a387b1fb38537394265b1c884c826ad480cf5b15f7b5f816c9bdee5754b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I had a deck that could win in one turn about 90 percent of the time," recalls founder and former Wizards of the Coast President Peter Adkison, recalling the early days of **Magic**. "It had [Black Lotus](https://web.archive.org/web/20030217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus)es, [Mox Sapphire](https://web.archive.org/web/20030217000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mox%2BSapphire)es, [Time Walk](https://web.archive.org/web/20030217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Walk)s, [Ancestral Recall](https://web.archive.org/web/20030217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Recall)s, [Timetwister](https://web.archive.org/web/20030217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timetwister)s, and [Juggernaut](https://web.archive.org/web/20030217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juggernaut)s. Dave Howell ran a 'tournament' where any deck was allowed, and several people showed up with one-turn killer decks. The winner was the deck that could do its one-turn kill the most times in a row." The winner, Adkison says, achieved this goal some 80 times.
+
+</div>
 
 This sort of high-powered, unstoppable deck was a potential source of frustration for tournament players back in early 1994. From the very beginning, **Magic** tournaments had operated under the loose umbrella of a simple banned list, one that covered all the ante cards. But when Steve Bishop of the Duelists Convocation proposed a new direction for bans and limits based on these sorts of decks (initially, according to original **Magic** developer Skaff Elias of Wizards R&D, Bishop suggested a limit on the number of each type of card in any deck), the topic became one requiring immediate resolution.
 

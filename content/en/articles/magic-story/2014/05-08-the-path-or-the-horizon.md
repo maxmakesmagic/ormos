@@ -99,7 +99,11 @@ archive_source:
   sha256: e7513c2cc5fa74a6ab608aee7db1bb315c1f6f804e88e02b61140483b97aac33
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Zosimos walked along the dirt path that meandered around the border of the ancient woods and welcomed the cool of the shade from the tall trees. The sun was bright against the blue sky as he breathed in the fresh air, thick with the smell of spring blossoms.
+
+</div>
 
 Then a thought crept into his awareness like a Nessian asp. It slithered around his mind and began to tighten its coils.
 

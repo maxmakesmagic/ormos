@@ -109,7 +109,11 @@ render_recovery:
   - Splinterfright
   occurrences: 56
 ---
+<div class="drop-cap">
+
 I often joke that the job of **Magic** design is to choose the ways in which a **Magic** set will be different from every other **Magic** set, and development's job is to make it the same as every other **Magic** set in every other way. While this is a bit dramatic, it has some truth to it. When you come to a new **Magic** set, there are a certain number of things you expect. You expect good art. You expect cool Constructed cards. You expect the games to play out in ways that are at least a little similar to the rest of the games of **Magic** you have played. If we don't match those expectations, the set will feel jarring.
+
+</div>
 
 One of those things that we want to be true about every **Magic** set is that the set is fun to play in Limited. Not just once, either—over and over again. Our most invested players draft each **Magic** set many, many times, and **Magic Online** makes it even easier for players to get their draft count for a format into high double digits. How do we know that? The developers were all once people who did that. We wouldn't want ourselves to run out of things to find, and we don't want the people who draft a ton now to run out either.
 

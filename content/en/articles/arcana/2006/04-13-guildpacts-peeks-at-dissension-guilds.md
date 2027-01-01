@@ -78,7 +78,11 @@ archive_source:
   sha256: 21fc5b2f1dde48e8939eaff3e752df03a2e9fcffc6bdca2a7140ff7ffd75ca0c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Just before the release of *Guildpact*, we [scanned *Ravnica* cards](/en/articles/arcana/2005/11-15-evidence-of-the-other-guilds) for subtle references to future guilds. Today we take another stroll down Flavor Lane on a scouting mission for clues about the upcoming guilds of *Dissension*. 
+
+</div>
 
 ![Azorius](https://i.ormos.uk/3c/d4/3cd42c6cd9520b2e3216830b0a5c5cac1e91bb635c0f2e6c5cde128f59341e9d.jpg)
 

@@ -85,7 +85,13 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://i.ormos.uk/80/29/802995de24c536763c8dc7631cfb237d5d122ef45996be1039f6c209345ebef7.jpg)*Not that great, really.*The danger of discussing what the “good” cards are from the most recent set release is that you inevitably look like a chump. **Magic** history is lined with riotously wrong predictions from experienced players who missed the format-shattering power of [Psychatog](https://web.archive.org/web/20061010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog), complained that both [Donate](https://web.archive.org/web/20061010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Donate) and [Necropotence](https://web.archive.org/web/20061010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence) were junk rares, and called [Morphling](https://web.archive.org/web/20061010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morphling) “a bit expensive for what it does.”
+![](https://i.ormos.uk/80/29/802995de24c536763c8dc7631cfb237d5d122ef45996be1039f6c209345ebef7.jpg)*Not that great, really.*
+
+<div class="drop-cap">
+
+The danger of discussing what the “good” cards are from the most recent set release is that you inevitably look like a chump. **Magic** history is lined with riotously wrong predictions from experienced players who missed the format-shattering power of [Psychatog](https://web.archive.org/web/20061010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog), complained that both [Donate](https://web.archive.org/web/20061010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Donate) and [Necropotence](https://web.archive.org/web/20061010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence) were junk rares, and called [Morphling](https://web.archive.org/web/20061010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morphling) “a bit expensive for what it does.”
+
+</div>
 
 If you’re a newer player who doesn’t know what those cards do… Count yourself lucky. The rest of you can stop shuddering now.
 

@@ -44,7 +44,11 @@ archive_source:
   sha256: 713e785d4a6cc8258ec528bd44a330f92edd29e60cd37efd66097f1053aa280b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 While Neil Reeves and Antonino De Rosa had locked up their national team slots the third position was still up for grabs. Veteran Jon Sonne and his blue Urzatron deck managed to beat Alex Lieberman in the mirror(ish) match in the quarters, but Neil Reeves and his Vedalken Shackles proved to much for Sonne's Urzatron to handle in the semis.
+
+</div>
 
 Mike Patnik, one of the "other" guys from the CMU crew, has also been playing for years, but seems to consistently fly just under the radar. Patnik took out fellow under-the-radar dweller Chris Manning and his Green-Black Death Cloud deck in the quarters, thanks in part to Manning's fickle Divining Top, but the humble Sun Droplets in De Rosa's sideboard – and the fact that he drew 700 of them – proved to be insurmountable to Patnik's (not so) tiny white men.
 

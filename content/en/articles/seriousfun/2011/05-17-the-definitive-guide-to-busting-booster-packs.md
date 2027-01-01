@@ -76,7 +76,11 @@ archive_source:
   sha256: e37392e86cc3f9c52af30d61b7aee27a0cd6df1c0ef6723f8229f59ae6b39503
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Was it fun? What it everything you have ever hoped for? When did it hit you that the moment was over, and there was little left to claim?
+
+</div>
 
 No, I'm not talking about the *New Phyrexia* Prerelease Events and Launch Parties—I *know* those were an absolute hoot based on the two entire weekends of fun I saw—but simply opening a booster pack. *Pop!* *Snap!* *Tear!* Your fresh, new cards are already in hand. Done. *Fin*.
 

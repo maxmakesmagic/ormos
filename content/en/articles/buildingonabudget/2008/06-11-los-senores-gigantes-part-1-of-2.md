@@ -597,7 +597,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Hello everyone, and welcome back to Building on a Budget, the **magicthegathering.com** column dedicated to building decks that cost 30 tickets or less! A few weeks ago, I wrote an article highlighting a [good cross-section of underutilized budget cards](/en/articles/buildingonabudget/2008/04-16-boab-unplugged-budget-cards-to-think-about-part-1). One recurring theme was that Giants, as a tribe, were just being flat-out ignored.
+
+</div>
 
 Giants are primarily a red-white tribe, so any Giant deck we build is going to be red, white or red-white. Usually, rare dual lands are out of the price range of a budget deck. Not so for Giants! Ancient Amphitheater usually trades for half a ticket online, so you can get a full playset for the steal of just 2 tickets. To put this in perspective: a single Gilt-Leaf Palace or Wanderwine Hub will run you *more* than an entire playset of the Giant land!
 

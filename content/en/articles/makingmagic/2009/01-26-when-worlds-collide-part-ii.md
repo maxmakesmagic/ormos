@@ -83,7 +83,11 @@ archive_source:
   template: contentful
   sha256: e30eda362fd38bee541cc4dd36e08f68a0eb33dfa1fd96032034ec934cf07f1b
 ---
+<div class="drop-cap">
+
 Welcome to *Conflux* Previews, Week 2 (of 2). Last week, I introduced you to the *Conflux* design team and showed off our very first preview card—Bloodhall Ooze. If you haven't had a chance to read [Part I](https://web.archive.org/web/20090126000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/22), I recommend you do so as Part II assumes you have. Today I am going to finish walking you through the overview of *Conflux* design as well as show off another preview card. As with last week, I'm going to wait until the card is germane to the topic at hand before I let you all see it.
+
+</div>
 
 ![](https://i.ormos.uk/d2/95/d295edf5252bc4b5b26ee67a96e261c006bc863eea40d1953c179265574fa7b2.jpg)  
 

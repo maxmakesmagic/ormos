@@ -60,7 +60,11 @@ archive_source:
   sha256: 18474efaa6b5d5ff49c53114919ce73118555df4fb98956525b0acca9b8f285d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Steve Argyle's [Liliana's Caress](https://web.archive.org/web/20100716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%27s+Caress) artwork from *[**Magic** 2011](https://web.archive.org/web/20100716000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/magic2011)*. Enjoy.
+
+</div>
 
 ![Liliana's Caress](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/495_thumb.jpg)
 

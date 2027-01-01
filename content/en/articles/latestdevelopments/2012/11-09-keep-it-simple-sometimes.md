@@ -68,7 +68,11 @@ archive_source:
   sha256: 0732c9ba6139d108202f0847eb5569cd36ea9a5c863f76baaafba87eeb5fec00
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Ravnica is the ultimate cityscape: an urban sprawl that stretches across the entire plane. And as we're all aware, proper planning can have a huge impact on the quality of life in any burgeoning megalopolis. Logically gridded streets and thoughtfully directed traffic flow can turn the daily krovod commute from an interminable and frustrating grind to a meditative and relaxing ritual. The mindful inclusion of town squares and open spaces give rise to bustling bazaars and festivals that channel and infuse the agitated kinetics of daily urban living into a joyful striving.
+
+</div>
 
 Or vice versa.
 

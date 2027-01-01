@@ -114,7 +114,11 @@ render_recovery:
   - Ghost Quarter
   occurrences: 57
 ---
+<div class="drop-cap">
+
 Hello, and welcome back to the second week of *Innistrad* previews. While I normally introduce the development team at the beginning of a set's previews, the story I told last week was just too big to leave any room for that.
+
+</div>
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/d8/fe/d8fede23469f76535601331c8b191376be6ebda15fc8245166777557471d4c8a.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Erik Lauer, Mark Gottlieb, David Humpherys, Tom LaPille, Adam Lee, and Ken Nagle.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 

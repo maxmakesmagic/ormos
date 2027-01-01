@@ -71,7 +71,11 @@ render_recovery:
   - Mogis's Marauder
   occurrences: 10
 ---
+<div class="drop-cap">
+
 Hopefully you've been paying attention to *Theros*! Below are five details from *Theros* cards. Can you identify what cards they come from?
+
+</div>
 
   
 

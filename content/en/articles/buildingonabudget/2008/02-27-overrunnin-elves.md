@@ -816,7 +816,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hello everyone, and welcome back to Building on a Budget. Just a couple of weeks until *Morningtide* is released online—and I know that you're as excited about that as I am! In the meanwhile, I was taking a look around my file of criminally underused cards to see which cards would be interesting to build a deck around. That's when I hit upon Overrun.
+
+</div>
 
 Once upon a time, long long ago, I evolved [the Fun with Fungus theme deck](/en/articles/buildingonabudget/2007/01-22-fun-with-fungus-part-2-of-2). One of the additions I made to the deck was Coat of Arms. Coat of Arms gave me a way to leverage large quantities of creatures of one type into huge amounts of damage.
 

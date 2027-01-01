@@ -52,7 +52,11 @@ archive_source:
   sha256: c0fab698816e7b6ff7fd82d2b6970d127b2e875d28f24b3110c2d8591e0967ec
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Mark Winters's [Akroan Skyguard](https://web.archive.org/web/20140319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroan+Skyguard) from *Born of the Gods*. Enjoy.
+
+</div>
 
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/15/5f/155fd9bc659b292a4d0c5049d13971b8d655a010586eef02e060e66ca0833e70.jpg"></td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Akroan Skyguard" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Akroan+Skyguard"></div>&#10;			</div>&#10;			</td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

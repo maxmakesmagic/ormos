@@ -93,7 +93,11 @@ archive_source:
 ---
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Servant+of+Nefarox)](https://web.archive.org/web/20120808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Servant+of+Nefarox)
 
+<div class="drop-cap">
+
 The pebble was a hazy green, like the eye of a dead fish. Like the eyes of the girl in the village yesterday.
+
+</div>
 
 "Runt," the green-eye girl had said. At first, Lia had no idea who the girl was talking about. And then she saw those fishy eyes looking straight into her own. "Worthless runt."
 

@@ -109,7 +109,11 @@ Kentarou Yamamoto
 
  
 
+<div class="drop-cap">
+
 Throughout the previous two days, 420 players had been eliminated in sixteen rounds of Standard and **Theros** Booster Draft, and now only eight remained to compete in the single-elimination playoff rounds, again using their Standard decks to vie for the title of Pro Tour champion. In this quarterfinal pairing, Sam Black from the United States met Japan's Kentarou Yamamoto.
+
+</div>
 
 While Twitter yesterday called Yamamoto "Japan's potential next big thing," Yamamoto has actually been around for quite a while, even making it as far as the finals of Pro Tour San Diego in 2007. Black likewise has one previous Top 8 to his name, courtesy of Pro Tour Philadelphia two years ago, and several good finishes at various Pro Tours and Grand Prix events has him at No. 25 in the Top Pro Rankings.
 

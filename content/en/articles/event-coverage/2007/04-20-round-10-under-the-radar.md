@@ -43,7 +43,11 @@ archive_source:
   sha256: 0f2820157916fa59a7c397f260c48b09d8318f4d32401b1840fccd2b6b9078de
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Chilean native José Luis Echeverria Paredes has found himself as the lone undefeated player coming into Round 10; not bad at all for his third Pro Tour. American Pro Tour champion Mark Herberholz was the man tapped for this round to wrest José from his perch. Mark was sitting on a very healthy 24 points and knew full well that he was in direct contention for the Top 8. A win here would bring the distinction that much closer for either competitor.
+
+</div>
 
 ### Game 1
 

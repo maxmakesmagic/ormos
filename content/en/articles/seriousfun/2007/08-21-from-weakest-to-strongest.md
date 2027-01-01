@@ -84,7 +84,11 @@ archive_source:
   sha256: 1cc98b3ce97ca352dba29b0c95d31a77a8c72c2ffb45d25ccab13fcf5535f322
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I'll just say it now: *tribes are awesome in multiplayer*. To a large extent, good multiplayer decks are about synergy—and tribal themes offer an automatic synergy that almost anyone can take advantage of.
+
+</div>
 
 Plus, I gotta admit that I love playing a deck with a theme other than "It wins." Sure, you can say that your Dralnu Du Louvre deck won the game, but what's the theme? "Cards that kick your butt." Compare that to the Timmy-tastic thrill of "I'm whuppin' ya with *Kobolds*!" and you'll see the difference. 
 

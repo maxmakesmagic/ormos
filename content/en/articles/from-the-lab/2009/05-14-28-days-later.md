@@ -150,7 +150,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 W*ith a thwack of his spear, the last of his enemies crumpled beneath him. He reversed the shaft's polarity so the spearhead was facing the fallen foe. Bob swept down for the kill, and then halted. The mangy goblin was out cold, courtesy of the swelling egg on its temple. If he killed it, it could easily be reanimated as a zombie, undoing his effort. Better to leave it alive. Besides, Bob reckoned, it was only a goblin. He likened them to certain enemy characters in a video game he had played in his old life: slow, slippery, and above all else, stupid. With a grunt, he stepped over the small body and continued charging alongside the Nacatl, grunting a Nayan battle hymn.*
+
+</div>
 
 ![](https://i.ormos.uk/43/06/4306e49cf1076a90fe7b60b57ac2fb4cec9b60c95c58b632e40d30e93e471542.jpg)
 

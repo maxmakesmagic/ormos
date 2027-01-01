@@ -156,7 +156,11 @@ render_recovery:
   - Garruk Wildspeaker
   occurrences: 89
 ---
+<div class="drop-cap">
+
 Yesterday, we took a look at [a cool new Standard brew](/en/articles/daily-deck/2012/11-07-seance-rite-on) that takes advantage of Séance to generate tokens of the dead, giving them second life, if only for a turn. Well, that deck also contains Trostani, Selesnya's Voice, allowing you to populate tokens created by Séance. While Trostani might be showing up a little in Standard, there is definitely one format we know she is going to be a hit in: Commander. 
+
+</div>
 
  ![Trostani, Selesnya's Voice](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Trostani,%20Selesnya%27s%20Voice&options=) 
 

@@ -189,7 +189,11 @@ render_recovery:
   - Rakdos Keyrune
   occurrences: 252
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research, DailyMTG.com's exclusive [**Magic Online**](https://web.archive.org/web/20140217125411/http://www.wizards.com/Magic/Digital/MagicOnline.aspx?x=mtg/digital/magiconline/download) column. [Last week](/en/articles/perilous-research/2013/06-20-a-shifting-standard), we looked at the Standard format and discussed some of the changes we were beginning to see in major archetypes. Many of the points we discussed last week are becoming truer than even I might have imagined. 
+
+</div>
 
 The Standard format is more about a board presence than it has been since last year. Sphinx's Revelation decks, especially those without Farseek, are finding themselves outpaced by the smaller decks. In fact, aggressive red-green decks were outperforming every other archetype in Daily Events until this past weekend. 
 

@@ -59,7 +59,11 @@ archive_source:
   sha256: 02d3fb1379135f113a4d0c9a992bb68a6d8762076f4a9bba06254b0707dae776
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Greg Staples's **[Colossus of Sardia](https://web.archive.org/web/20070907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Colossus+of+Sardia)** from the *Tenth Edition* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/88/45/88457e5b88d793954b7b3c1bc79c8d7c6660207222100cf00fe2c418343c8d1f.jpg)
 

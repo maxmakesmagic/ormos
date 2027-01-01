@@ -160,7 +160,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/3b/13/3b130ceb373971ee16664c86130bdaa36fe6798918c3f39fc05a4bcb6d63fbb2.jpg)
 
+<div class="drop-cap">
+
 Later today we start rolling out Deck Pack 3 for ***Magic** 2014—Duels of the Planeswalkers* across all platforms and regions. As is usual this will roll out with an update to the game and once you are updated you will be able to purchase the new Deck Pack in your copy of the game.
+
+</div>
 
 The update will roll out at some time during the day listed below, based on your platform and region:
 

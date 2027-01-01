@@ -69,7 +69,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/11/6b/116bb1f0440d3a7e75228cc0cba33f12c7aaab478ba219f5e84bec4ddd4778dc.jpg)
 
+<div class="drop-cap">
+
 The Phyrexian servant’s mouth-scythes vibrate in a mockery of organic life. "The Grand Evolution has begun," it rasps. "Our portals have pierced Dominaria’s planar boundaries, opening the way for our invasion. The biologicals’ flesh is ripe for phyresis—it begs for the etching benevolence of the Father of Machines."
+
+</div>
 
 "What do I have at my disposal?" you ask.
 
@@ -164,7 +168,11 @@ The Phyrexian servant’s mouth-scythes vibrate in a mockery of organic life. "T
 
 ![](https://i.ormos.uk/c1/55/c155dac6534dd6d76f2530d0ca6596e9e9759c6f68eec8a05a454c7d6ffb195c.jpg)
 
+<div class="drop-cap">
+
 There’s too much blood. We’re losing her," you murmur, holding your patient’s limp hand.
+
+</div>
 
 "I’m afraid I’ve more bad news, Chief," says your lieutenant. "The Phyrexians are breaking through the line. More warships have been spilling out of those portals all night. And there’s one more thing—"
 

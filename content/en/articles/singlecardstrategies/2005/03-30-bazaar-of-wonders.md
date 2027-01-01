@@ -680,7 +680,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Form of the Dragon is always the card I think of first when I think of flavor. Here's a card that makes *you* into a Dragon. Island Sanctuary was another flavorful card – you would sit in seclusion on your private island sanctuary (losing out on some knowledge), and only fliers or swimmers could get at you.
+
+</div>
 
 Bazaar of Wonders holds the same kind of flavorful goodness and packs in with it a really cool idea. When you're in the Bazaar, you live in a world of uniqueness. Nothing can exist in this world unless there is nothing else like it. In terms of card design, this card really stands out in the creativity department. My hat is off to whoever made this little gem.
 

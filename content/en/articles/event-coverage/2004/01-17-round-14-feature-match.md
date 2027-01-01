@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/0b/27/0b2778c966cb78e7411d854f7239aa69a782cb2469fda9a46b055715474f7302.jpg)
 
+<div class="drop-cap">
+
 Osyp led with AEther and [Necrogen Spellbomb](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necrogen+Spellbomb)s, followed by [Nuisance Engine](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nuisance+Engine). Mike, on the other hand, led with a curve of [Leonin Skyhunter](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Skyhunter) and [Vulshok Battlegear](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulshok+Battlegear). Osyp's turn four play, [Neurok Spy](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Neurok+Spy), traded with a [Vulshok Berserker](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulshok+Berserker). Osyp sacrificed his [Necrogen Spellbomb](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necrogen+Spellbomb) and passes the turn, then fell to fourteen from the attack. Mike played [Steel Wall](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Wall) and equips it with Longbow. Osyp made a Pest token at end of turn.
+
+</div>
 
 He then untapped and [Domineer](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domineer)ed the [Steel Wall](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Wall). How embarrassing.
 

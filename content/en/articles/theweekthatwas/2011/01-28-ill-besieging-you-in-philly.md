@@ -240,7 +240,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;&#10;&#10;&#10;&#10;&#10;<div id="storelocatorsearchbox837686078">&#10;    <img src="https://i.ormos.uk/89/88/89880afc17b67cf3336e773b09744e5cc870cac0995abb1caf6595d812315413.png">&#10;    <div>Find a Prerelease Near You!</div>&#10;    <div>Find a Prerelease Near You!</div>&#10;    <img src="https://i.ormos.uk/aa/2d/aa2d856b8b1852be77c7f1ab5a2a8d77bb1a0a6905da307d9b4e020d21db0d65.png">&#10;    <div id="storelocatorinput837686078">&#10;        &#10;        <div id="storelocatorsearchbutton837686078"></div>&#10;    </div>&#10;</div>&#10;&#10;&#10;&#10;<div>&#10;&#10;</div></td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Buried under almost twenty inches of snow it would be easy to succumb to cabin (co-op?) fever. Fortunately I have ample food supplies, a wife who looks nothing like Shelley Duval, and the full *Mirrodin Besieged* [Visual Spoiler](https://web.archive.org/web/20110510072723/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/mirrodinbesieged/spoiler) to keep me sane. I am going to be in Philadelphia this Saturday as a guest of my old business partners at [Gray Matter Conventions](http://www.graymatterconventions.com/MirrodinBesieged/pa.html) for the *Mirrodin Besieged* [Prerelease](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments). I am going to be the gunslinger and if you beat me with your Sealed Deck—or a Standard, Extended, or Commander deck—you can win a booster pack. (It also means I will be having a pastrami sandwich from Reading Market Terminal—something you can sample yourself when you come to **Magic** Weekend in Philly this fall!)
+
+</div>
 
 So I have been listening to the sounds of snow shovels and thinking about what cards from *Mirrodin Besieged* I am hoping to open, I can add to my Constructed decks, and what might be able to earn a precious slot in my Commander deck. 
 

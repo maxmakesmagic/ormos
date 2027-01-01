@@ -79,7 +79,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to **Magic** Rules Manager John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20050129000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20050129000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 The *Betrayers of Kamigawa* prereleases were last weekend, and the in-store Release Events are this weekend. But what better place is there to be during the *Kamigawa* block than in Japan? This weekend is also a Pro Tour weekend, and **Magic's** finest have assembled in [Nagoya, Japan](https://web.archive.org/web/20050129000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/nagoya05/facts) for the chance to Rochester draft for more than $200,000. I'll be judging at PT Nagoya and plan to have a few PT tidbits for next week's column. Let's get started:
 

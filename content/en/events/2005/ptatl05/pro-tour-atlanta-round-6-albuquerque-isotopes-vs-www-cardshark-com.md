@@ -78,7 +78,11 @@ render_recovery:
   - Gutwrencher Oni
   occurrences: 24
 ---
+<div class="drop-cap">
+
 Albuquerque Isotopes, or the team formerly known as "Make Fetch Happen" (they changed their name this year because it was no longer hip), finished 10th at Pro Tour-Seattle, but find themselves sitting on the bubble in this final round of Day 1, needing one more victory to secure a spot in Day 2.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/e5/b5/e5b58326cbb5961ae5b0b1d9969cae9c4dfb0dcbaefdce630ce5eff4de165ca7.jpg"></div><div><i>Mike Thompson, left, and Kai Budde each faced elimination.</i></div></td></tr></tbody></table>
 

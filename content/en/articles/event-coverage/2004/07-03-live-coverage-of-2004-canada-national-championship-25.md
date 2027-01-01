@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/d7/01/d7019207c792df8e963083f3688838a5c8515764bcc8c1a31ba17668d781e98d.jpg)
 
+<div class="drop-cap">
+
 Ontario Regional Champion Sacha Bakht and Montreal's Guillaume Belanger sat down in the Feature Match area at 8-3. They consulted the pairings and standings, and Belanger was convinced that a draw would put them both in Top 8. Bakht was not confident in his tiebreakers, and forced a playoff.
+
+</div>
 
 Bakht opened with [Seat of the Synod](https://web.archive.org/web/20040703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seat+of+the+Synod) and [Ornithopter](https://web.archive.org/web/20040703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter), then [Darksteel Citadel](https://web.archive.org/web/20040703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Citadel) and [Cranial Plating](https://web.archive.org/web/20040703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating). Belanger meanwhile showed mountain, island, [Darksteel Citadel](https://web.archive.org/web/20040703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Citadel) and [Darksteel Ingot](https://web.archive.org/web/20040703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Ingot), a board that indicated [Obliterate](https://web.archive.org/web/20040703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obliterate). Bakht dropped a second Plating, [Glimmervoid](https://web.archive.org/web/20040703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimmervoid), and [Frogmite](https://web.archive.org/web/20040703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite) before hitting for six. Belanger mopped up with [Pyroclasm](https://web.archive.org/web/20040703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm).
 

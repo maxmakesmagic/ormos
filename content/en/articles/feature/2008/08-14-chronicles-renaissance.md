@@ -67,10 +67,18 @@ render_recovery: []
 *   [Spoiler List](https://media.ormos.uk/62/bd/62bd754e92c9a3bd3f2c26741abd72aa89efe588093ca5d8f81fbac9b9eb9160.txt)
 *   [Checklist](https://media.ormos.uk/50/14/5014fe4528c81c3b01a4644370f50f6f05a757c249f5d48ac0262b22d10ff6b7.txt)
 
+<div class="drop-cap">
+
 C***hronicles***
+
+</div>
 
 Released in July 1995, this 125-card set was created in an effort to satisfy players' demand for out-of-print cards. Over half of the cards were from *Legends*, but the set also included cards from *Arabian Nights*, *Antiquities*, and *The Dark*.
 
+<div class="drop-cap">
+
 R***enaissance***
+
+</div>
 
 When *Fourth Edition* was released, a good number of cards were rotated in and out of the base game. In non-English editions, many cards would be released in white-bordered "reprint" format before ever appearing in the black-bordered "original printing" format. This series was an attempt to correct the situation by making black-bordered versions available in those languages.

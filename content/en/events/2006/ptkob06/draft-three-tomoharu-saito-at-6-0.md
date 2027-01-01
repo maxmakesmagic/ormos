@@ -84,7 +84,11 @@ render_recovery:
   - Ashcoat Bear
   occurrences: 36
 ---
+<div class="drop-cap">
+
 Tomoharu Saito entered his third draft with a perfect 6-0 record and started the second half of competition with a strong chance at Sunday, and the slap-slap-slap of Mr. Saito striking himself told the world he knew it. A big finish here would all but guarantee Day Three play.
+
+</div>
 
 ### Pack 1
 

@@ -100,7 +100,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td>T<i>ime Spiral</i>’s Thick-Skinned Goblin removes the drawback from echo creatures. But it also has a protection from red ability that keeps it around when it comes time to pay <a>Subterranean Shambler</a>’s echo cost. That protection from red ability helped tie it to another goblin with activated pro-red: <a>Keeper of Kookus</a>.</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Thick-Skinned Goblin" src="https://i.ormos.uk/74/98/7498235828932a43df8462a4d42df6e59f5248bd49810cfd20fefcd441584bb3.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr class="illustrated-row"><td><p class="drop-cap">T<i>ime Spiral</i>’s Thick-Skinned Goblin removes the drawback from echo creatures. But it also has a protection from red ability that keeps it around when it comes time to pay <a>Subterranean Shambler</a>’s echo cost. That protection from red ability helped tie it to another goblin with activated pro-red: <a>Keeper of Kookus</a>.</p></td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Thick-Skinned Goblin" src="https://i.ormos.uk/74/98/7498235828932a43df8462a4d42df6e59f5248bd49810cfd20fefcd441584bb3.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
   
 

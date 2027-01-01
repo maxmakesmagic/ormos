@@ -172,7 +172,11 @@ render_recovery:
   - Viridian Shaman
   occurrences: 105
 ---
+<div class="drop-cap">
+
 We are one week away from a weekend that will feature coverage of U.S. Nationals, U.K. Nationals, and German Nationals. The American tournament will be taking place in Minneapolis, Minnesota and there will be a whole gaggle of dailymtg.com columnists heading there for the weekend—although hopefully most of us will not have to write anything while we are there.
+
+</div>
 
 ![](https://i.ormos.uk/af/e3/afe3c54f4b54a3cfec6f862b4d8c44faf9e719834ae9c0078ac377e7132f5cc9.jpg)
 

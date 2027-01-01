@@ -196,7 +196,11 @@ render_recovery:
   - Dreadbore
   occurrences: 187
 ---
+<div class="drop-cap">
+
 It's Fated Week, and I want to talk a bit about how we manipulate Fate—by battling Standard decks in the Future Future League. The [Future Future League](/en/articles/latestdevelopments/2013/06-14-days-of-future-future) is our internal league where we test cards for future Block and Standard. Our goal isn't to break the metagame—if our handful of developers were able to solve the metagame in the time the set was in the FFL, then the people in the real world would do it in a matter of weeks—instead, we want to provide a large number of strategies that are about even in power, and allow for room in the metagame to shift as certain decks gain or lose popularity. This means our main job is to try out as many cards and combinations of cards as possible, and to give the overall strategies enough to make things interesting—not to pinpoint balance everything against each other. We do this by building decks, playing them against each other, finding out what (if anything) we want to change, and playing some more. 
+
+</div>
 
 ![](https://i.ormos.uk/67/a1/67a1df48002f433cfe7367a3ac66dfa8f64d9c46c858dd02d1d1590e7ba68b9a.jpg) 
 

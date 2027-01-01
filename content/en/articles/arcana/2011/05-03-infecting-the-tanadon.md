@@ -71,7 +71,11 @@ render_recovery:
   - Previous
   occurrences: 8
 ---
+<div class="drop-cap">
+
 The *New Phyrexia* card [Thundering Tanadon](https://web.archive.org/web/20110503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundering+Tanadon) shows a Mirran beast that has been fully Phyrexian-ized:
+
+</div>
 
 ![](https://i.ormos.uk/95/0c/950ca8ebb5e9939f943e843088f70ea5ffe35d5cd94686c1f79d8cd2a27034e5.jpg)
 

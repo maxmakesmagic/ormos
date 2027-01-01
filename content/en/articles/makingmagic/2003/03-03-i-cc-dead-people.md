@@ -84,7 +84,11 @@ archive_source:
   sha256: 9a51c6bf31ab5c4e71c23283419bfb2c3e9f7fac3deef1668d4abb691427220a
 render_recovery: []
 ---
-Welcometo Zombie Week. This week we'll be exploring the zombie. Mindless brain eaters or misunderstood undead Americans? Let's take a closer look.
+<div class="drop-cap">
+
+Welcome to Zombie Week. This week we'll be exploring the zombie. Mindless brain eaters or misunderstood undead Americans? Let's take a closer look.
+
+</div>
 
 ### They Won't Let It Die
 

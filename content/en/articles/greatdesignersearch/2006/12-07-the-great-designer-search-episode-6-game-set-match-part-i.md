@@ -68,7 +68,11 @@ archive_source:
   sha256: 2088d8922dd88369919edfe2f6d99279fc7524bb80fb37ae31f43ffb831f3f27
 render_recovery: []
 ---
+<div class="drop-cap">
+
 After many weeks, we’re finally coming into the home stretch. At the end of this challenge, we’ll be down to the Final Three that will be flown to Wizards of the Coast for a formal interview. Who will that be? Before we can find that out, we need to first take a look at this week’s Design Challenge (#5 for those who are counting). Here is what we sent the applicants:
+
+</div>
 
 > Dear Applicants,
 > 

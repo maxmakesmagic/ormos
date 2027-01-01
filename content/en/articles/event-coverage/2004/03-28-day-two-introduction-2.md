@@ -43,7 +43,11 @@ archive_source:
   sha256: 4078e58c17ac5b4f5cf036784b60f70e14dd42836e2dc6388e8deabe79b68aa1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to day two of Grand Prix Birmingham!
+
+</div>
 
 The format today is 6 rounds of *Mirrodin*-*Mirrodin*-Darksteel Booster draft cutting to a top 8 eight draft. 63 players managed to survive the 8 rounds of sealed deck, pop concert in the next hall and the switch to British Summer Time (we all lost an hour) to return today at 9am.
 

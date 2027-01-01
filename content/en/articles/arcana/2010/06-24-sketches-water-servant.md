@@ -70,7 +70,11 @@ archive_source:
   sha256: 4e085c4efdd75a707590780bb58e5c508642893ef7bb81991b3f9d4c96408846
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to another edition of Sketches! Since it's ***Magic** 2011* season, let's take a look at a brand new card, okay? Great! Say hello to Water Servant!
+
+</div>
 
   
   

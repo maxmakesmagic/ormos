@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 7
 ---
+<div class="drop-cap">
+
 So you are looking for a Standard deck to play at FNM tonight or perhaps in a local tournament over the weekend? Don't know what to play with ***Magic** 2010* and *Shards of Alara* block—and all its Jundy baggage—rotating out and *Scars of Mirrodin* entering into the mix? Having a hard time seeing the forests for all the [Primeval Titan](https://web.archive.org/web/20101015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan)s that towered over all the other decks [during one week](/en/articles/top-decks/2010/10-07-tales-from-the-opening-bell) of the new format? 
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw112_act2.jpg)  
 

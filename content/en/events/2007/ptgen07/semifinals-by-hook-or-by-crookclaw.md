@@ -89,7 +89,11 @@ render_recovery:
 ---
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptgen07/SF_Osawa_Kurihara.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Takuya Osawa and Shingo Kurihara are both eager for a chance at the top.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
+<div class="drop-cap">
+
 Takuya Osawa is poised to do what no Japanese player has done before - win two Limited Pro Tours. He was only the second to win one at all, following Shu Komoro. While he cannot match Nicolai Herzog's back-to-back victories, getting two trophies within 12 months certainly sets him right at the top in terms of recent Limited performances. First, though, he has to beat countryman and team-mate Shingo Kurihara, who dispatched Erwin Tormos in the quarterfinals, and then face either Mike Hron or Kenji Tsumura in the finals.
+
+</div>
 
 This road will not be easy. Shingo has a controlling blue/white deck sporting a happy amount of slivers. Takuya, meanwhile, was fortunate enough to pick up a suspend and removal-heavy blue/black deck, whose highlights include *three* copies of every spelling bee's worst nightmare - Phthisis. 
 

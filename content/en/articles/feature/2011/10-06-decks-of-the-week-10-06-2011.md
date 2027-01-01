@@ -68,7 +68,11 @@ archive_source:
   sha256: c8e78c8da6a746e32c7ff6aebabd117a2bf5432fb881c4fb0354e4ea94bfb85b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The darkness of *Innistrad* has descended upon **Magic** players around the world. Do you have a new deck idea yet? Whether you're in your secret laboratory putting the final touches to your masterpiece or digging through past metagames looking for deck ideas you can bring back from the dead, here are a few key *Innistrad* dates to keep in mind:
+
+</div>
 
 *   [**Magic Online** *Innistrad* Prerelease Events](/en/articles/magiconline/2011/09-27-magic-online-innistrad-prerelease-events): October 13-15
 *   *Innistrad* on Sale in **Magic Online**: October 17

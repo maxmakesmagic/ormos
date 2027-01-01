@@ -1104,7 +1104,11 @@ render_recovery:
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/52/18/521829dc7d2b95998317dca8d2a838ad4de6a2a8d7ae7963a006e8d116f76d05.jpg"><br><i>Justin Ziran</i></td></tr></tbody></table>
 
+<div class="drop-cap">
+
 We all know what you've been waiting for, so without any delay let's jump right into some *MTGO III* News from ***Magic** Online's* producer Brian Lindley and ***Magic** Online* Brand Manager Justin Ziran.
+
+</div>
 
 ***ITA**: It's been a while since we've heard news here about* **Magic** Online *III. What's the current status?*  
 **Justin Ziran**: We just wrapped up internal testing and are busy incorporating feedback from the team. 

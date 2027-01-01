@@ -79,7 +79,11 @@ archive_source:
   sha256: 05bfa7231cb324f067103b2b3f3fd6330b9bab7d9351cca27513e233c17141fc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Here are more of those *Ninth Edition* sneak peeks.
+
+</div>
 
 The *Ninth Edition* of **Magic's** Core Set features five pre-constructed theme decks, one for each color. 
 

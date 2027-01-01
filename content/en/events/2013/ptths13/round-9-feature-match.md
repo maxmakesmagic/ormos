@@ -107,7 +107,11 @@ vs.
 
   
 
+<div class="drop-cap">
+
 It has been impossible at this stage in the tournament to walk through the top tables and not trip over one of the top players in the game. The top of the standings is absolutely oozing with talent. Among this massive block of impressive resumes are a mind-boggling nine Hall of Famers, from the three recent inductees to members of the inaugural Hall of Fame class. Matching up this round is one of the many Hall of Famer mirror matches we've been privy to over the course of this weekend, this time between Rob Dougherty and Kai Budde.
+
+</div>
 
 Their decks were a perfect illustration of the spectrum of possibilities within *Theros* Limited. Dougherty's UW Heroic deck had a ridiculous three copies of Favored Hoplite, as well as more than enough methods of turning his heroic creatures on. Heroic is one of the most misunderstood archetypes in the format, often thought as blazing fast due to the generally low cost of many of the key components, but it is in actuality far more of a midgame strategy than anything else. The commitments to the board certainly hit the table early, but it's not until turns four or five that the deck really kicks it into high gear. 
 

@@ -109,7 +109,11 @@ render_recovery:
   - Traitorous Instinct
   occurrences: 38
 ---
+<div class="drop-cap">
+
 As a whole, Team [ChannelFireball](http://store.channelfireball.com/landing) was fairly devoted to red at [Pro Tour *Theros*](/en/events/2013/ptths13/dezani-proclaims-allez-les-bleus-at-pro-tour). We had Stormbreath Dragons and Purphoroses aplenty, and were ready and willing to battle against Esper. Unfortunately, Esper was less represented than we predicted, Master of Waves and Doom Blade showed up in greater quantities than we'd hoped, and our tireless devotion was not rewarded as well as it could have been. 
+
+</div>
 
  ![Purphoros, God of the Forge](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Purphoros,%20God%20of%20the%20Forge&options=) 
 

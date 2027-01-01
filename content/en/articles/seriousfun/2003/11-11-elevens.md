@@ -76,7 +76,11 @@ archive_source:
   sha256: 57298befdb6e1e733c07f39bcb64f09f29424f84d46bb0526a65885a50363696
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I'm still sifting through the reader ideas for Serious Fun columns. If you still have something to say, feel free to take it to the message boards. There have been some good ideas there already.
+
+</div>
 
 One theme that is coming out loud and clear is the desire to hear about new formats. I'm torn on this topic, for a couple of reasons:
 

@@ -84,7 +84,11 @@ archive_source:
   sha256: 524b3f9488bec0c67cb08fc42ec1e4b466f976f33c04c1c4bea572019d41fe75
 render_recovery: []
 ---
-Welcometo Week One of the *Coldsnap* Previews! Join us this week as we explore the “lost set” of the *Ice Age* block. I'm even going to preview a pretty good card. But not yet. This one requires a little set-up, so expect it near the end of the column. I've now lost a section of the audience that just had to scroll down. I've already come to terms that many of them won't be coming back. They've just used me for my preview. (Yes, by the way, columns go up in traffic during preview weeks.)
+<div class="drop-cap">
+
+Welcome to Week One of the *Coldsnap* Previews! Join us this week as we explore the “lost set” of the *Ice Age* block. I'm even going to preview a pretty good card. But not yet. This one requires a little set-up, so expect it near the end of the column. I've now lost a section of the audience that just had to scroll down. I've already come to terms that many of them won't be coming back. They've just used me for my preview. (Yes, by the way, columns go up in traffic during preview weeks.)
+
+</div>
 
 I don't feel so bad though, because they're going to run into something that's going to confuse the bajeebees out of them. You see, the preview card has a little mana symbol that they've never seen before. It looks something like this:
 

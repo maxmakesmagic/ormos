@@ -43,7 +43,11 @@ archive_source:
   sha256: 40093bf88905441476b25d0ee99bde99f18c5d57412b323f1efc6fc2117ca7b1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The term "rogue" is bandied about in every Constructed format, but being rogue in Extended probably gives you a greater advantage than in any other Pro Tour format. Playing a deck that your opponents not only haven't prepared for, but also don't immediately understand, can give you an enormous edge in a match, particularly when the format is a fast one. It clearly pays to do the extra work and find a good deck that players haven't prepared for, but the question this weekend is: Is it better to play a rogue deck that might not be as good as the rest of the decks in the field just to get an element of surprise?
+
+</div>
 
 We talked to some of the more adventuresome players this weekend, and see how they came up with their new creations, what the decks are good against, and to ask them why they bucked the conventional wisdom to play a deck that is decidedly rogue.
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: b07e93f0739f34d2d7be6b4fa2fdcf4f155c7f1cc3e6cd419bd3782608ab6250
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Both of these players were 6-0 coming into the second day of competition, along with Alexandre Peset. Olivier was unhappy with his deck as he showed it to me before the match, " My neighbour was white-red too ". There is indeed a lot of filler in there, but he has a Warhammer and a [Beacon of Destruction](https://web.archive.org/web/20040718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beacon+of+Destruction) as stand-out cards. Franck's deck is a fairly solid black-white affair.
+
+</div>
 
 ### Game 1
 

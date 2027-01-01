@@ -76,7 +76,11 @@ archive_source:
   sha256: babe48ee917aed6d0dd5d9ac294474092a0c49c4c33d00fb4ba157bf9b91f259
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Draft Week! This week we'll be talking about one of the most fun ways to play **Magic** – drafting! But before I jump into this week's column I wanted to make a quick comment about last week's column. From time to time I'll write a column that evokes a strong emotional response from my readers. Last week's article (“[Topical Blend #1 – To Err Is Human](/en/articles/makingmagic/2005/03-07-topical-blend-1-to-err-is-human)”) was one such column. I got an amazing amount of responses, almost all of them positive and quite a number of them very personal. Thank you. Last week's column was obviously a very personal one for me and I'm happy that it evoked the response that it did. I will be doing a Topical Blend #2 but not until later this year.
+
+</div>
 
 But enough with my love life, let's talk about drafting. And since I write the **Magic** design column, I guess I should use my column today to ask the age-old question - How do you design cards for draft? Which I guess leads to the question – *Do* you design cards for draft? Which leads to – If you do, do different types of drafts require different types of cards? Which ultimately forces the question – What kind of cards lend themselves better to drafts? Which forces a hand-raising by the question – Will the questions ever stop? For the love of trading card games, can't the questions stop?!
 

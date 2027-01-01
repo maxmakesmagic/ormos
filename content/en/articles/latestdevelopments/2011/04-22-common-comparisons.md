@@ -76,7 +76,11 @@ archive_source:
   sha256: 2f70875ebcaab303826efda9bcc6784f21d5300669d90714186c1dbaca7c3768
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Although they are not the cards that get the most time in the spotlight, commons are the bread and butter of **Magic**. The majority of all printed **Magic** cards are commons, and they form the bulk of both most players' collections and of cards played in Limited.
+
+</div>
 
 Mark Rosewater spent the first part of [his article this week](/en/articles/makingmagic/2011/04-18-common-knowledge) talking about what commons do from a design perspective. While everything he said is true, there's a lot more nuance to the purposes that commons serve once a set enters development. It should also not surprise you that some commons do those jobs better than others. Today, I'll bring up several pairs of cards and compare their execution on the jobs they do.
 

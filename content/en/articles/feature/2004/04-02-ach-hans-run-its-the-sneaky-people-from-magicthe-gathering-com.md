@@ -68,7 +68,11 @@ archive_source:
   sha256: e605c20bc402a2919550a6b14140a6c12eeb50375e5c2cc557bcca79a778bad2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I hope you all had fun [yesterday](/en/articles/feature/2004/04-01-ach-hans-run-its-unhinged). But that begs the question, what about *Unhinged*? Is it real or is it not real? Before we answer that question (and I swear I'll answer it in my column on Monday), we wanted to ask all of you two quick questions.
+
+</div>
 
 ### Question 1
 

@@ -60,7 +60,11 @@ archive_source:
   sha256: d43179f1c9f4aad388789ecb6f5b8377067d72664c70f6a1d6683815836e1f51
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Anthony Francisco's **[Tezzeret the Seeker](https://web.archive.org/web/20090109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tezzeret+the+Seeker)** from the *Shards of Alara* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/80/7a/807a4f72d0713f587b115c3e0eddb0936cee339aa03d39cbbf321a167d466f32.jpg)
 

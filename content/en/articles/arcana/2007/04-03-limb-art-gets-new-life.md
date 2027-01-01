@@ -79,7 +79,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Jim Nelson's art for a green *Planar Chaos* card shows two woody hands reaching up out of the devastated earth. Here's the art description that Jim saw when sketching and painting the piece:
+
+</div>
 
 > *Color: Green*  
 > *Location: forest remains*  

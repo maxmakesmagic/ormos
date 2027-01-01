@@ -63,6 +63,10 @@ archive_source:
   sha256: 38e94b1d40b5085b7b046c02d4c37ba22d7fc0d56813c927eab3a9541dcf2f45
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Sometimes, artists include references to their previous work in their art. For [Mass Polymorph](https://web.archive.org/web/20100720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mass+Polymorph), Christopher Moeller outdid himself. This is what would happen if you were playing an all-Moeller deck and cast [Mass Polymorph](https://web.archive.org/web/20100720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mass+Polymorph) with nine creatures out.Mouse over the art to see what's going on. And if you ever pull this off in real life, we're pretty sure you'll be showered with gold coins and get to advance directly to the bonus level.
+
+</div>
 
 ![Mass Polymorph by Christopher Moeller](/flash/090f9353ef1b97b76cf6b95dafb8f0309dc8abf9d1322821e27203784fc4eddc)

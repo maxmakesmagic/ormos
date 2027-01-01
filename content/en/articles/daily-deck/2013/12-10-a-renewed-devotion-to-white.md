@@ -96,7 +96,11 @@ render_recovery:
   - Thoughtseize
   occurrences: 33
 ---
+<div class="drop-cap">
+
 Even though [Grand Prix Albuquerque](/en/events/2013/gpabq13/owen-runs-it-back) featured a full seven devotion decks in the Top 8, devotion to white was nowhere to be found. That angers Heliod, and he demands tribute, or at the very least a little recognition here and there. Luckily, Dennis Bogdanov has a list that's sufficiently devoted to the God of the Sun, and Heliod rewarded Dennis with a [Grand Prix Trial win](/en/events/2013/gpabq13/grand-prix-albuquerque-2013-day-1-coverage#1) as payment. 
+
+</div>
 
  ![Heliod, God of the Sun](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Heliod,%20God%20of%20the%20Sun&options=) 
 

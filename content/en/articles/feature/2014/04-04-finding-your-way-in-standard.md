@@ -75,7 +75,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It's been a while since we've seen a brand-new archetype in Standard, but Ari Lax recently piloted this version of BG "Dredge" to a Top 16 finish at [Grand Prix Cincinnati](/en/articles/event-coverage/undated/boggemes-breaks-through-in-bearcat-country). Similar decks had been doing well on **Magic Online** and Ari decided to show the world that it was the real deal. 
+
+</div>
 
 ![Satyr Wayfinder](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Satyr+Wayfinder)
 

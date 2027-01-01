@@ -62,7 +62,11 @@ render_recovery: []
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;&#10;&#10;&#10;&#10;&#10;<div id="storelocatorsearchbox1431836669">&#10;    <img src="https://i.ormos.uk/af/57/af57d7a176f275259faad92b786738ae17daf76cf04b0801c0f393156b5df703.png">&#10;    <div>Find a Prerelease Near You!</div>&#10;    <div>Find a Prerelease Near You!</div>&#10;    <img src="https://i.ormos.uk/aa/2d/aa2d856b8b1852be77c7f1ab5a2a8d77bb1a0a6905da307d9b4e020d21db0d65.png">&#10;    <div id="storelocatorinput1431836669">&#10;        &#10;        <div id="storelocatorsearchbutton1431836669"></div>&#10;    </div>&#10;</div>&#10;&#10;&#10;&#10;<div>&#10;&#10;</div></td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Worldwide *Innistrad* Prereleases are this coming weekend, and if you're going to set out into a world full of monsters lurking in the darkness, you'll want to be ready.
+
+</div>
 
 Luckily for you, weary traveler, we've got you covered. The whole set is now visible in the official [Card Image Gallery](https://web.archive.org/web/20140217222036/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/innistrad/cig), and we have many other resources for about the set, the world, and the rules.
 

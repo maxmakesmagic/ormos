@@ -917,7 +917,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to Limbo Week, the only week of the year where lowering the bar is a sign of success! This is one of those weeks between official previews and the actual release of the set where the columnists play party games on a carnival cruise ship as we drift through the first circle of Hell. You'd think after having been through this several times before that I would be used to it, but I'm not. It's still pretty terrifying and, fortunately, not the least bit true.
+
+</div>
 
 Since I love being trapped in a lie, the question becomes, "What do I do now that I've painted myself into a corner with this shamelessly stolen mock theme week?" The answer that I've decided on is, "Dip into the old mailbag!" It's been a while (forever), since I've done that, seeing as I don't even have a mailbag. It's old-fashioned and inefficient filing system, if you ask me. As a modern man, hep to all of the latest developments in written communication, all of my mail is safely stored on the Internet somewhere. After shuffling through that undisclosed location and thereby taking the pulse of the lay-Johnny, I've discovered that there is one *Morningtide* card on readers' minds more than any other: Maralen of the Mornsong.
 

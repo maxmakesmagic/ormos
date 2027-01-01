@@ -71,7 +71,11 @@ archive_source:
   sha256: d64868fce64101d904de14237272bbfb823b15b30a660a0e17692a0adb898034
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's time for the final [*Eventide* minisite](https://web.archive.org/web/20080709000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/eventide/home) update.
+
+</div>
 
 There's a new weekly puzzles and wallpaper, a new flavor piece by Doug Beyer, and, of course, the constantly updated Visual Spoiler with all the officially previewed cards so far. That includes cards that have been previewed in magazines, so there might be cards in there *right now* that you haven't seen. And it all exists in *nine different languages*! Exciting!
 

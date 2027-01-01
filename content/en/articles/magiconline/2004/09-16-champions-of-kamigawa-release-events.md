@@ -77,7 +77,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Monday, October 25 9:00 am PST, *Championships of Kamigawa* goes on sale in the MTG:O store.
+
+</div>
 
 NOTE: *Champions of Kamigawa* becomes legal in ALL Constructed formats the day it goes on sale (October 25). All casual rooms and constructed queues will use *Champions of Kamigawa* starting on October 25. Constructed Premier events will not run until November 2 and will use *Champions of Kamigawa* starting on that date.
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: 4f6bf817f2f41b89993bf48126296edd88a8ebd62c0cb9148905e91aba256f5e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to the week *before* the first *Mirrodin Beseiged* preview week! Yes, I know the pain of there being no card to ogle and share is daunting. I promise: *the awesome* is coming.
+
+</div>
 
 So what do we do in the meantime? Perhaps a quick draft or two isn't something you're keen on with the latest set just around the corner. Maybe building more decks with *Scars of Mirrodin* isn't very exciting at the moment. You might even think there isn't any way to fill the time with something that provides nigh endless amusement.
 

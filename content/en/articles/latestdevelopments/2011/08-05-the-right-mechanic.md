@@ -80,7 +80,11 @@ render_recovery: []
 
  
 
+<div class="drop-cap">
+
 It's three o'clock on a Wednesday afternoon. It's a cloudy day early in the year, so it's already starting to get dark outside. We've got a Future Future League tournament in a half hour, and everyone's building sideboards. Everything smells like sharpie fumes.
+
+</div>
 
  
 

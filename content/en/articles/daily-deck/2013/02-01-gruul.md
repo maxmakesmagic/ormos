@@ -86,7 +86,11 @@ render_recovery:
   - Wolfir Silverheart
   occurrences: 34
 ---
+<div class="drop-cap">
+
 The final guild of the week is Gruul. Like [Simic](/en/articles/daily-deck/2013/01-31-simic), Gruul is all about making huge creatures, but Gruul has a plan for its huge creatures—it wants to attack. 
+
+</div>
 
  ![Domri Rade](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Domri%20Rade&options=) 
 

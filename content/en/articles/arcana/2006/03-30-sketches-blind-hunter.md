@@ -60,7 +60,11 @@ archive_source:
   sha256: 1ada693c339e11fa2788da981a2ee83e527b360b1a37c96b744449bc1932f605
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to another edition of [Sketches](https://web.archive.org/web/20060330000000/http://archive.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:)! It's Orzhov Week on magicthegathering.com, so we take this chance to look at a creature that both serves as an example of the haunt mechanic and that shows off the Orzhov's "bleeder" strategy, **[Blind Hunter](https://web.archive.org/web/20060330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blind+Hunter)**. But first, some background on the artist, Warren Mahy.
+
+</div>
 
 [Exhumer Thrull](https://web.archive.org/web/20060330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Exhumer%2BThrull)
 

@@ -86,7 +86,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Welcome to the second *New Phyrexia* Preview Week! We're quickly approaching our formal introduction to the new face of Mirrodin at this weekend's [Prerelease Events](https://web.archive.org/web/20110503000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/prerelease-facts), and the anticipation I have is approaching a fevered pitch. I'd be worried that it's actually a budding Phyrexian infection, but since I'm already a convert it can mean only one thing: game time.
+
+</div>
 
 ![](https://i.ormos.uk/5f/5b/5f5b64422c8407dc2ff84e5492801b2675ac769fb9e4ef019e3344d914203451.jpg)
 

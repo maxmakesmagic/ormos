@@ -622,7 +622,11 @@ render_recovery:
 ---
 ### Why all the other colors want to be green
 
+<div class="drop-cap">
+
 Every couple of expansions, I come up with a Multiplayer Card [Hall of Fame](https://web.archive.org/web/20021022000000/http://www.wizards.com/leaving.asp?url=http://www.starcitygames.com/php/news/archive.php?Article=Anthony%20Alongi&origin=mtgcom_daily_aa43) that lists the best cards for group play in every color. As I prepare the next Hall of Fame, I'm finding that green comes out looking the rosiest.
+
+</div>
 
 Why is this? Personal bias? No. I like black and blue a bit more than I like green, and I like red just as much. Recent power cards? Perhaps. Genesis and the new Kamahl are both rabid beatings in multiplayer. Peer pressure? Quite possibly. Based on emails I've received, I'd say I have maybe a total of three readers who don't like green.
 

@@ -99,7 +99,11 @@ render_recovery:
 
  ![Dauthi Slayer](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Dauthi%20Slayer&options=) 
 
+<div class="drop-cap">
+
 Let's review what shadow cards—specifically the cards printed with the mechanic in *Tempest* block—have going against them in R&D terms:
+
+</div>
 
 *   They remove interactivity by taking blocking out of the game.
 *   They makes the game too fast because shadow was costed as if it were *neutral* or a *drawback*, when in actuality the ability is very much a positive most of the time.

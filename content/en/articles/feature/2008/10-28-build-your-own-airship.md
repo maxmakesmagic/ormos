@@ -60,7 +60,11 @@ archive_source:
   sha256: 52417edabfdb860c98d518b4bde7f8044b149c835393993fbce7166ba20d4c66
 render_recovery: []
 ---
+<div class="drop-cap">
+
 If we had to pick one question that we're asked more than any other, it would be "How can I build my own version of [Predator, Flagship](https://web.archive.org/web/20081028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Predator%2C+Flagship) or [Skyship Weatherlight](https://web.archive.org/web/20081028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyship+Weatherlight)?"
+
+</div>
 
 <table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Predator, Flagship" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Predator%2C+Flagship"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Skyship Weatherlight" src="https://i.ormos.uk/9d/eb/9deba254980e7476380b9ff6363162828befc46eb93973b242e327ac9f459100.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 

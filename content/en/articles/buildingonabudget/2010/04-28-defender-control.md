@@ -121,7 +121,11 @@ render_recovery:
   - Banefire
   occurrences: 128
 ---
+<div class="drop-cap">
+
 Last week we [explored the possibility](/en/articles/buildingonabudget/2010/04-21-sovereigns-of-found-conscription) of a white-blue Eldrazi Conscription deck. This week I'd like to take a look at a fun new deck made possible with the inclusion of *Rise of the Eldrazi*. Walls—in more recent times, creatures with defender—have, historically, not been the most exciting cards around. That all changed with the release of *Rise of the Eldrazi*, though. Now there are enough exceptionally powerful defenders to give your aggressive opponents anuerisms.
+
+</div>
 
 A defender deck may have some issues with control decks, but any matchup where your opponent plans on attacking you with creatures should be a cakewalk. Vent Sentinel provides us with an excellent win condition. Perimeter Captain makes attacking very hard for our opponents. Wall of Reverence gives us breathing room. Rage Nimbus chows down on every two power creature your opponent has. And Wall of Omens ... is Wall of Omens, which is pretty impressive.
 

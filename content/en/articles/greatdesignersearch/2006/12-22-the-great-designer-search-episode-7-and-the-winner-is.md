@@ -76,7 +76,11 @@ archive_source:
   sha256: c86de2a4881be6bee2cd4ff2e9114dc7e1ba82e3ecd00997dda161f286d771cb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 And then there were three.
+
+</div>
 
 On Monday, December 18, the Final Three (Graeme Hopkins, Alexis Janson and Kenneth Nagle) were all flown out to Renton Washington for their interviews. 
 

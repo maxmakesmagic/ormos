@@ -135,7 +135,11 @@ render_recovery:
   - Mirari
   occurrences: 1
 ---
+<div class="drop-cap">
+
  Kamahl was not the only character to undergo a transformation in the *Odyssey* block storyline. 
+
+</div>
 
 Kamahl's mentor, the dwarf weaponsmaster **Balthor**, had a bit of a change of heart as well.
 

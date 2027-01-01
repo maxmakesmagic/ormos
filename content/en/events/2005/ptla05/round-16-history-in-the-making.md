@@ -69,7 +69,11 @@ render_recovery:
   - Engineered Plague
   occurrences: 32
 ---
+<div class="drop-cap">
+
 Raphael Levy and Chih-Hsang Chang were in the same situation, the phrase "Win and In" would best describe what the two players needed. Both had 33 points and top tiebreakers going into the round. While only a few 36-point players would be making the Top 8, both of them were virtually assured of a Top 8 finish with a win in this, the final round.
+
+</div>
 
 Had the match been determined solely on paper, Levy would win hands down. The Frenchman has 238 lifetime Pro Points. A Top 8 here would put him tied with Bob Maher, Jr. at sixth on that list. Already this weekend he had passed Kamiel Cornelissen, Ben Rubin, Justin Gary and Gary Wise … not a list to scoff at for sure.
 

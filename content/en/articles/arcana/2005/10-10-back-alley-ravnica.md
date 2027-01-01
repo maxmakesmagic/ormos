@@ -87,7 +87,11 @@ render_recovery:
   - Undercity Shade
   occurrences: 9
 ---
+<div class="drop-cap">
+
 Although **magicthegathering.com** is fresh off of Selesnya Week, don't make the mistake of thinking that everyone in Ravnica is dedicated to the peace and protection of their community.
+
+</div>
 
 In its dimly-lit alleys and its macabre undercity stairways, Ravnica is a city of desperation, crime, and dark agendas. Take a look at some of the card art that showcases Ravnica's darker side.
 

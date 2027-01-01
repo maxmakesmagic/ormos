@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/85/1a/851aea32c71c2978ab6e114ec9e92b84250565eedcfa9dcfea2055f64f9d4826.jpg)
 
+<div class="drop-cap">
+
 With both players on 5-1-1 and both needing a win to advance to day two, this promised to be an adrenaline-pumping, jaw-dropping action-fest between these two British superstars. Craig Stevenson of team Leeds is a frequent Pro-Tour attendee, and top-eighted *Odyssey* Block Constructed GP London last year. Simon Marshall-Unit is a rising English contender with a good record in a several previous events, and is looking to punch through to day two and make a name for himself at a major international event.
+
+</div>
 
 ### Game 1
 

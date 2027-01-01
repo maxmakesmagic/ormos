@@ -94,7 +94,11 @@ render_recovery:
 ---
 This was my first column at **magicthegathering.com**. It had to accomplish several things: Introduce readers to me and to a new format, make that format practical, and then use it to get in a good take-home lesson. I knew going in that Scott and I were trying to do a lot but I felt I could pull it off. It is by no means perfect but I think that things got off to an excellent start.
 
+<div class="drop-cap">
+
 For those who do not know me, allow me to introduce myself. My name is Zvi Mowshowitz, and for about seven years I was a professional **Magic** player and writer, writing for various websites including Sideboard and **magicthegathering.com**, and most recently for StarCityGames.com. I love **Magic**, and I especially like breaking the game down and finding out what makes it tick. In the past, I've asked big questions that tended to be aimed at constructed players trying to get a leg up on the competition for next week: What deck should you play and why? What makes this format tick? Those questions help for next week, but that's all they do. What they don't do is actually the most critical factor: they don't make you a better **Magic** player.
+
+</div>
 
 The goal of this column is to make you a better **Magic** player. You need to know what deck to play and how to build it, but the most valuable thing you can learn about **Magic** is how to play it well. No matter what anyone says about how often one deck beats another or how well their draft went, most **Magic** matches come down to the play over the board and that's what this column will tackle. The only good way to become a good **Magic** player is to analyze games of **Magic**. Ask what the correct play is and consider all the angles, and do that every time you play a game where there is an interesting position. For this column, I'll be analyzing board positions to illustrate strategic principles of **Magic** play, choosing the best examples from both my experience and that of others. While there's a certain structure to how I'll be going about this, don't feel that that's all I'll be doing. "Getting better at playing **Magic**" is a wide space to write about, and I'll be taking many different angles and approaches at it over time.
 

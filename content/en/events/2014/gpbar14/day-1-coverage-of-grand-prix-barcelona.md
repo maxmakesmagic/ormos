@@ -309,7 +309,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 It was a great first day here at Grand Prix Barcelona. Long, but great. 539 teams, or a total of 1,617 players, had registered on Friday evening, and just 42 teams escaped the carnage of the first nine rounds with records of 7-2 or better. Those 42 teams will return tomorrow for another five rounds, followed by the Top 4 playoffs for the best and most fortunate of them.
+
+</div>
 
 We already took an in-depth look at *Born of the Gods*/*Theros* Team Sealed today, and all of this information will again come in handy tomorrow, because the format then is going to be more of the same. That is, until the top-four teams sit down for Team Booster Draft at the very end of the day. 
 

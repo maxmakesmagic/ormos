@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 July is finally here!
+
+</div>
 
 I have been waiting impatiently since before the *Scourge* prerelease. The last two weeks were particularly rough. I was in Montreal and San Diego providing online coverage for the respective Nationals tournaments and I didn't know if could stand to look at another pre-*Scourge* Standard decklist. There was nothing wrong with any of the decks; I just wanted to see something different. ([Japanese Nationals](/en/articles/event-coverage/2003/06-19-live-coverage-of-2003-japan-national-championships), on the other hand, did sport a high finish from a combo deck with [Leery Fogbeast](https://web.archive.org/web/20030702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leery+Fogbeast).) 
 

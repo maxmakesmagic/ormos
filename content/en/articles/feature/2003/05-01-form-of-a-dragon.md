@@ -77,7 +77,11 @@ archive_source:
   sha256: 8c8326d5cf974ebde9f0e4efa91bac4e670035d03cadcf0ccd9ab52498af04cd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 One of the things I find so fascinating about the ****Magic**** game is its mutability. It's right there in the Golden Rule of ****Magic****: When the cards contradict the rules, the cards win. That ability to shift the boundaries of the game on the fly keeps things exciting. You can never be sure of what will happen in a given game. You'll show up to some matches ready for a gunfight, and it'll turn out that the order of the day is tea and tiddlywinks. 
+
+</div>
 
 The card that really brings this point home for me is [Meddling Mage](https://web.archive.org/web/20030501000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage). Two mana and suddenly whatever future mischief your opponent was chuckling about gets the bum's rush. If your opponent wants to unfold that master plan, he or she will have to dispatch Mr. Pikula. Rule-breaking cards like this are all over the place. [Exploration](https://web.archive.org/web/20030501000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exploration) breaks the one-land-per-turn rule. [Crumbling Sanctuary](https://web.archive.org/web/20030501000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crumbling+Sanctuary) swaps damage for decking while still leaving the door open to the Misfits-inspired [Last Caress](https://web.archive.org/web/20030501000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Caress) and other loss of life cards. If you want to get really arcane, you can look to something like [Zur's Weirding](https://web.archive.org/web/20030501000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zur%27s+Weirding) that takes the right to draw a card every turn and turns it into some sort of tough-guy competition. I'd be remiss if I didn't briefly mention alternate victory conditions, à la [Battle of Wits](https://web.archive.org/web/20030501000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+of+Wits). 
 

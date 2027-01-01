@@ -71,7 +71,11 @@ archive_source:
   sha256: 34f04ae5731f94f7226ddbf3242ad22c236bfd9c37f4523fd89ea1ba3bffa978
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The creation of a card is a dynamic and interdependent process. Sometimes a card's art gets [swapped](/en/articles/arcana/2003/03-14-art-from-the-crypt) when the card concept is revised and the art is no longer appropriate. Sometimes a card gets a new creature type based on a new mechanic or a catchy name. Sometimes flavor text gets changed when the art comes in.
+
+</div>
 
 The original art description for *Guildpact's* **[Souls of the Faultless](https://web.archive.org/web/20060314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Souls+of+the+Faultless)** was this:
 

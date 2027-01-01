@@ -60,7 +60,11 @@ archive_source:
   sha256: 9c93c5b01130f1ca66d67252f6e938c6a08925ec305039a8107bf1f558eaf7b6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to the Draft Viewer! Today, we've got the draft from the **Magic Online** Live Series, played in person at PAX! The complete coverage is [here](https://web.archive.org/web/20090909000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtg/eventcoverage/mol2009pax), or you can dive straight into the Draft Viewer. Enjoy.
+
+</div>
 
 [![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/activity/act273_ss.jpg)](https://web.archive.org/web/20090909000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=mol2009pax)
 

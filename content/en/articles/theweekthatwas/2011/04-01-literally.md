@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Being on the Pro Tour coverage team means I get to have a hand in naming decks as they rise to the surface of the standings over the course of a tournament. Personally, I have always been of the school that prefers a more whimsical deck name, but of late there has been an increasing shift toward more literal ones. Just look at deck names from recent events and the trend is pretty evident. There is little question about what you are going to be looking at when you click on a link to a utilitarian name like Red-Green [Valakut](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut) in Standard, Blue-Black Faeries in Extended, and Merfolk in Legacy.
+
+</div>
 
 ![](https://i.ormos.uk/12/72/1272ab9fa588127326f4c54a1960f534c43a9d24e00830db6adfee31933c0ad8.jpg)
 

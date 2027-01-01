@@ -60,7 +60,11 @@ archive_source:
   sha256: 05c6f634947d7b36bb68ed7fe2449485ad59f0b17c5a22d5fe79f12f578587bc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Chippy's **Master Transmuter** from the upcoming *Conflux* set (as seen on the [*Conflux* Product Section](https://web.archive.org/web/20131127111300/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/conflux)). Enjoy.
+
+</div>
 
   
 

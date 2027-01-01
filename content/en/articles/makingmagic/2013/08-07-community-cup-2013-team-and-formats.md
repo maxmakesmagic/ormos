@@ -113,7 +113,11 @@ render_recovery:
   - Follow @FFTR_Keya
   occurrences: 1
 ---
+<div class="drop-cap">
+
 If you watched the second day of the [2013 **Magic** World Championship](/en/events/2013/wc13/youth-served-in-a-flash) or pay any attention to the Internet, you may have caught the announcement of the 2013 **Magic Online** Community Cup team. If you missed the announcement or want to learn more about the community team, I have good news for you! Here's an in-depth look at the competitors who will be flown to Seattle during PAX Prime and put to the ultimate test versus the Wizards Team. 
+
+</div>
 
 Dozens of players were nominated by the community to participate in this year's [**Magic Online** Community Cup](/en/articles/feature/2013/06-14-community-cup-2013-announcement) at PAX. From all the potentials, the following individuals have been selected by Wizards of the Coast to represent the community. Many of you will recognize the faces you see below, but I've interrogated all of them just in case you don't! 
 

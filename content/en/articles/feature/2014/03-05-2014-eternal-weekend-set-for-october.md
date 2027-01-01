@@ -71,7 +71,11 @@ archive_source:
   sha256: eeaa527c694e398f62f2aa3523a6e962195f3f7584b52e68ebdae8e710a3d2e6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Legacy and Vintage players, mark your calendars. The 2014 Eternal Weekend is scheduled for October 24–26 in Philadelphia.
+
+</div>
 
 Top Deck Games will once again be running Eternal Weekend. The Legacy Championship will be on Saturday, October 25, and the Vintage Championship will be on Sunday, October 26. Each event features more than $10,000 in prizes.
 

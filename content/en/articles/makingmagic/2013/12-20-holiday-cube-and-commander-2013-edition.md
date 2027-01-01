@@ -81,7 +81,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 2
 ---
+<div class="drop-cap">
+
  **Magic Online** has two awesome new offerings available to players: the [2013 Holiday Cube](/en/articles/feature/2013/12-08-2013-holiday-cube-and-commander-2013) and *Commander* (2013 Edition) card sets. The Holiday Cube started this past Wednesday, December 18, while the new Commander sets go on sale Friday, December 20, at 10:00 a.m.! 
+
+</div>
 
 The Holiday Cube—or Cube format in general—and Commander may be new to you. Or maybe you know of them but haven't tried them yet. These formats are great fun, and they are terrific ways to throw a little variety into your **Magic** gaming. 
 

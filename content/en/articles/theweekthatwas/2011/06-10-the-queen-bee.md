@@ -76,7 +76,11 @@ archive_source:
   sha256: 90e6d1125d776b382f5728bee3fa55e08b4ac042b10af1b11e8a7a99b211a432
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There are a lot of proud parents here in Nagoya, Japan this weekend. Many of the people involved in the creation of the ***Magic: The Gathering** Commander* decks that will be released on June 17 are on site for **Magic** Weekend Nagoya to continue the unveiling of this much-anticipated new product release.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw146_proudParent.jpg)  
 

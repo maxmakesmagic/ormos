@@ -62,7 +62,11 @@ render_recovery: []
 ---
 *We're taking a two-week holiday break and will be back with new stuff on Monday, January 3, 2011. Until then, please enjoy our favorite Arcanas of 2010. This article originally ran August 10, 2010.*
 
+<div class="drop-cap">
+
 Say, have you been wondering about [Barony Vampire](https://web.archive.org/web/20101229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barony+Vampire)? Wondering where she could be, who she is with, and all that sort of thing? Wondering, specifically, what this Barony is?
+
+</div>
 
 ![Barony Vampire](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Barony+Vampire)
 

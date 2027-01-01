@@ -60,7 +60,11 @@ archive_source:
   sha256: 0cd3508e578f6ad35cf12ef555ef9ebc7e7d0c39a803ddeceaca4a97b8ea2d68
 render_recovery: []
 ---
+<div class="drop-cap">
+
 With *Theros* going on sale today, we wanted to also let you know about some new shirts that are available on [MTGMerch.com](http://www.mtgmerch.com/).
+
+</div>
 
 [![](https://i.ormos.uk/44/1d/441d8050a0183a500b8c2da6033ea862ed84529f4e85e6bd48a0e172db9d9e6f.jpg)](http://www.mtgmerch.com/hsb-theros-5-character-tee.html)
 

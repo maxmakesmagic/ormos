@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 The one "problem" you have as a limited writer when a new main set comes about is that you suddenly have 300+ new cards to talk about. It's not too bad if you write about constructed as there are usually only a few dozen or so cards in a new set that will have a major impact on constructed. A lot more beyond that are playable but certainly less than half the set will see serious constructed play. 
+
+</div>
 
 In limited you often have to utilise cards that you wouldn't dream of playing in your constructed decks. I've never had articles on this site with endless lists of card ratings, as I firmly believe cards can only be truly evaluated in the context of the deck you are drafting. I can certainly talk about the colours in general terms but there obviously needs to be some structure to that conversation. As this set is 'The City of Guilds' and this week is Selesnya Week that seems as good a place as any to start. Most of the limited matches you're going to play over the coming months are going to be focused on one guild against another so I think it makes sense to structure the first round of articles around them too.
 

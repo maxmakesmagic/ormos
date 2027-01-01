@@ -89,7 +89,11 @@ render_recovery:
   - Vigean Hydropon
   occurrences: 7
 ---
+<div class="drop-cap">
+
 When we print a mechanic for the first time, we like to do simple implementations of it. The biggest reason is that it takes time for players to get comfortable with a new mechanic. Starting out with complicated cards using a mechanic gives a player no time to internalize how the mechanic works, and makes it hard for them to process everything. There is also a secret reason that we like to start simple. **Magic**'s designers and developers are also human, and need time to get comfortable with unfamiliar new cards. Therefore, starting out simple serves the same purpose for us: we get to know the basics of the mechanic well, which lets us design and develop more correctly.
+
+</div>
 
 Take, for example, the cycle of landfall creatures in *Zendikar*.
 

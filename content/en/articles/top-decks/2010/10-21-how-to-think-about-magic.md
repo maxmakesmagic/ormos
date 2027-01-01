@@ -74,7 +74,11 @@ archive_source:
   template: drupal
   sha256: 430782a1396756d38af49c1d8378fe08d3be450022ee712e9df5e83c08720bf0
 ---
+<div class="drop-cap">
+
 So what are your interests outside of **Magic**?"
+
+</div>
 
   
 

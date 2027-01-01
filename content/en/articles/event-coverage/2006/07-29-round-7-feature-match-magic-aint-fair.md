@@ -43,7 +43,11 @@ archive_source:
   sha256: b4c6480c47a39c2209334026cadcf647a88f4f7a4b03b705a42df0f280ff3d88
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There is one round left of day one of English Nationals, and it is the first of the *Coldsnap* draft portion of the event. While players have fair amounts of experience with much of the rest of the event's various formats, it's safe to say that a fair few might be a little less well prepared for the cold than might be considered prudent.
+
+</div>
 
 Stuart Wright is not among these people. I cannot quite imagine him as a boyscout, but he definitely seems to take their motto of 'Be Prepared' seriously. The result in both his draft and constructed play are clear. He is currently at 5-1, and the rumour buzzing around is that his *Coldsnap* deck is likely to continue the trend. 
 

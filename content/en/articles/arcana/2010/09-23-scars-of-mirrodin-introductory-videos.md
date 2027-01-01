@@ -70,7 +70,11 @@ archive_source:
   sha256: 0debec8cc8d39291ebfaadb0d01d1fa469ae0c266268d6e1b4b8c7e629a810fb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 If you don't know by now that *Scars of Mirrodin* is having its prerelease this weekend, we haven't done our job. Although at this point, you'd have to have flagrantly skipped the first sentence of this paragraph, so it's at least partly your own fault.
+
+</div>
 
 But let's say you don't feel entirely ready for the prerelease. Well, there's some preparation you could do. For example, Tim Willoughby wrote a helpful [Prerelease Primer](/en/articles/feature/2010/09-20-scars-of-mirrodin-prerelease-primer) to tell you what you can expect at a prerelease. And the [*Scars of Mirrodin* product site](https://web.archive.org/web/20100923000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/scarsofmirrodin) includes a complete [Visual Spoiler](https://web.archive.org/web/20100923000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/scarsofmirrodin/spoiler) of the set.
 

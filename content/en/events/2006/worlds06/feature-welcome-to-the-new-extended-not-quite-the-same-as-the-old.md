@@ -110,7 +110,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Greetings and welcome to my Constructed Pro Tour headache - the new format metagame breakdown. BDM took care of the [Standard breakdown](/en/articles/swimmingwithsharks/2006/11-30-swimming-in-the-seine) in extensive style on **Magic**thegathering.com earlier in the event, and we will hopefully deliver something similar to what he concocted once we have final standings for the Extended portion of the event on Saturday. In the meantime, however, what I can do is tell you that in the World of Extended, there are a helluva lot of people wearing rose-colored glasses.
+
+</div>
 
 Here's the major archetype breakdown and percentages:
 

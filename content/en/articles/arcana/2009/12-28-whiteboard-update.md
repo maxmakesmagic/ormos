@@ -73,7 +73,11 @@ render_recovery: []
 ---
 *This article originally ran on March 4, 2009.*
 
+<div class="drop-cap">
+
 Hey, let's check in with the R&D whiteboard!
+
+</div>
 
 ![](https://i.ormos.uk/de/db/dedb50052058056b8581be17f62641c8aa5390761f4eaef476197992bc398954.jpg)\
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: d068832ce8b3cb76edc9495b558a20e180c73cc97a48aa19761289c09a186b2e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Each game of **Magic** is a story. It starts out small, introducing a place, be it a mountain, an island, or a forest. Eventually an antagonist appears, and conflict ensues, building to a climax. Inevitably, the situation is resolved, and you shuffle up your deck for another story.
+
+</div>
 
 For *Theros*, the newest magic set, we took inspiration from some of our culture's oldest stories, the mythology of the ancient Greeks. These stories are surprisingly understandable; they defined the template that Western storytelling has followed ever since. Many other ancient cultures had stories, but they seem bizarre to our sensibilities; the motivations are obscure, the actions strange. Not so with the Greeks.
 

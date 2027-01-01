@@ -67,7 +67,11 @@ render_recovery:
   - Simic Sky Swallower
   occurrences: 25
 ---
+<div class="drop-cap">
+
 Finally some coverage!" Das Hopper Nikolas Nygaard decided that my appearance at the table was a good time to express his displeasure at not having been featured before now. Nygaard and teammate Rasmus Sibast had more teams fall through than Jack Bauer had kills in *24* last season, which is to say the two lads from northern Europe had some trouble finding teammates that stuck. Just as they were about to give up on the whole thing, Australian ex-pat Oliver Oks arrived, giving them the requisite number of levels to qualify for Charleston.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/3a/e3/3ae38c22c7171d10fac92c1538dbed1d6e94f748a9b017b875888683b2b9175b.jpg"></div><div><i>Nygaard finally found a team, and is sitting near the top of the standings.</i></div></td></tr></tbody></table>
 

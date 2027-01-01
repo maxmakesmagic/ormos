@@ -270,7 +270,11 @@ render_recovery:
   - Swords to Plowshares
   occurrences: 485
 ---
+<div class="drop-cap">
+
 As is only appropriate for the present “Wizard” theme, last weekend saw innumerable battles between innumerable wizards. It was [Champs in North America](/en/events/2006/champsmap06/2006-champs-standard-map) and around much of the rest of the world, a thousand brawls in an untested format, the first clicking dominoes that will set the stage for Standard for the rest of 2006 and the 2007 Championship Season.
+
+</div>
 
 My numbers, bereft of Adepts and subject to more and later reports from Tournament Organizers, will not be as accurate on the counts as the MTGO popularity tallies of my colleague Fanatic [Frank Karsten](https://web.archive.org/web/20130718182827/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/authorarchive), but that said, the following *should* give you an idea as to the viability and variability of the present Standard:
 

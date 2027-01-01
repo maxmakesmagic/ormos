@@ -80,7 +80,11 @@ render_recovery: []
 
 *This article originally appeared on May 17th, 2004.*
 
+<div class="drop-cap">
+
 Monday has rolled around once again and that means time for some Limited Information. No *Fifth Dawn* preview for you today, I'm afraid. Mark Rosewater actually designed the set so it only seems fair that he gets the daily preview card! Pop over and have [a look at his column](/en/articles/makingmagic/2004/05-17-scry-me-a-river) if you want to see something *Fifth Dawn* related; I'm going to cover a topic that I think I've received the most requests for since I started this column. This week I'm going to talk about signaling in draft: what it is, how to recognize it and why you should use it.
+
+</div>
 
 ### What is signaling?
 

@@ -57,7 +57,11 @@ render_recovery: []
 **Warning!**  
  This is a reprint of an article from 1995. This means that the rules have all changed since these answers were written, and at least one question would be answered in the opposite way if it were answered today! This is being presented solely as an entertainment, not as a guide to the current rules.
 
+<div class="drop-cap">
+
 At the 1995 U.S. National and World Magic Championships. competitors vied with the best of the best. Now these players *know* the rules, inside and out...or do they? Judges received quite a few questions, especially in the sealed-deck events in which players were often using unfamiliar cards. These are some of the questions from Sealed Deck and Type II play—how many can you answer correctly?
+
+</div>
 
 ### QUESTIONS
 

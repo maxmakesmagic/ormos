@@ -68,7 +68,11 @@ archive_source:
   sha256: c42134d78a1ba7c4f93a1f8319d0d2f5ad10cf6d6c7b06dffaf74ac7f6951a99
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Pro Tour–Berlin featured the public debut of a much-anticipated product: the *Duels of the Planeswalkers* game for XBOX and PC!
+
+</div>
 
 ![](https://i.ormos.uk/5e/00/5e00d102a1dc164fe9ea251674ff7bbcab85fd9b6c3e2de9a0d7a0e122b91817.jpg)*Players at Pro Tour–Berlin try out the new game*  
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: 0e78a9a6dd03995df08d026f86489b741be360b6778f249e09cf3520e57a98b5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Ten years ago, **MagicTheGathering.com** was born.
+
+</div>
 
 I remember the moment vividly—which is odd, in a sense. How many websites can you actually recall having launched? Facebook? YouTube? I certainly can't remember Google, even though I've been an avid Internet user since the early-mid nineties. But **MagicTheGathering.com**—I was sitting at a desk in the Lausanne Collegiate School library trying to do some work, diverting myself with **Magic** content while letting an idea brew. Then suddenly Mark Rosewater started talking, and my attention was seized.
 

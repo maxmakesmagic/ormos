@@ -66,7 +66,11 @@ render_recovery: []
 
 <h3 id="deck1">White Heat</h3>
 
+<div class="drop-cap">
+
 White Heat is a variant on the white "weenie" deck, chock full of cheap white creatures but supported by plenty of red-hot direct damage.
+
+</div>
 
 ### Basic Deck List
 
@@ -92,7 +96,11 @@ White Heat is a variant on the white "weenie" deck, chock full of cheap white cr
 
 <h3 id="deck2">Groundbreaker</h3>
 
+<div class="drop-cap">
+
 Groundbreaker is a classic land-destruction deck, with added creature removal to take on low-mana, fast horde decks.
+
+</div>
 
 ### Basic Deck List
 
@@ -118,7 +126,11 @@ Groundbreaker is a classic land-destruction deck, with added creature removal to
 
 <h3 id="deck3">Widowmaker</h3>
 
+<div class="drop-cap">
+
 Groundbreaker is a classic land-destruction deck, with added creature removal to take on low-mana, fast horde decks.
+
+</div>
 
 ### Basic Deck List
 
@@ -144,7 +156,11 @@ Groundbreaker is a classic land-destruction deck, with added creature removal to
 
 <h3 id="deck4">Dominator</h3>
 
+<div class="drop-cap">
+
 Groundbreaker is a classic land-destruction deck, with added creature removal to take on low-mana, fast horde decks.
+
+</div>
 
 ### Basic Deck List
 

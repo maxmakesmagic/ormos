@@ -69,7 +69,11 @@ archive_source:
   sha256: 3549e809d063b43851e9cab88c909b590ba2f133122de0c026d98f8780c66ae3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Do you have questions about **Magic**? We here at Wizards want to answer them! Send us your questions about design, development, art, the website, and anything else about **Magic**, and if we get enough interesting ones, we'll post our answers in an upcoming feature article.
+
+</div>
 
 You can submit your questions [here](https://web.archive.org/web/20110801000000/http://www.wizards.com/company/emailtoauthor.asp?author=Wizards%20of%20the%20Coast&headline=Ask%20Wizards), using the "Respond via Email" link below, or on our Twitter feed (@[dailymtg](http://twitter.com/#!/dailymtg)).
 

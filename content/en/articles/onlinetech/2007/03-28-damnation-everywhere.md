@@ -1052,7 +1052,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The***Magic** Online* Standard players have now had a week to incorporate the Grand Prix Kyoto results, and combined with well-attended IPA Qualifier tournaments we have quite a few interesting metagame changes and new decks to digest. After I cover Standard I will also shortly talk about *Time Spiral* Block Constructed.
+
+</div>
 
 In the following table I have listed the 20 most popular Standard decks as seen in the ***Magic** Online* Premier Event last week. Click on a deck to find a decklist and short explanation in my [deck-o-pedia](https://web.archive.org/web/20070328000000/http://boards1.wizards.com/showthread.php?p=10550307) forum thread. 
 

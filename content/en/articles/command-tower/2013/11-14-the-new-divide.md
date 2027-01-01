@@ -75,7 +75,11 @@ archive_source:
   sha256: 88a9c35f491bcf9ce0dad0b07947e1f806a0dd4722f58db432913068bf44a3c8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 All good things come to an end.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/ct/ct273_finaljudgement.jpg)
 

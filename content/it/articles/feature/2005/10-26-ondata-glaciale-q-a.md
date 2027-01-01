@@ -62,7 +62,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 Ci sono molte più storie sul trasferimento della WotC nei nuovi locali dall’altra parte della strada che non riguardano solo e semplicemente [un enorme Drago che blocca il traffico](/en/articles/arcana/2005/10-17-the-wotc-dragon-moves). Mentre aiutavo ad imballare il materiale dell’ R&D ho svuotato uno schedario nel vecchio ufficio di Richard Garfield (che ora è diventato una stanza conferenza dell’ R&D nota come “Stanza del pericolo”). Sembrava che lo schedario fosse rimasto intatto dall’ ultimo trasloco di Wizards avvenuto 10 anni prima e, al suo interno, ho ritrovato un plico di vecchie cartelle, l’ ultima delle quali era misteriosamente intitolata “Rock & Roll”. Da buon curioso ho tolto la polvere e sbirciato all’interno. Non avevo assolutamente idea di ciò che stavo per scoprire.
+
+</div>
 
 Ho lavorato in R&D per più di cinque anni, per cui avevo già sentito delle voci in proposito: Marc Rosewater aveva blaterato per anni su questa cosa ma, come per la maggior parte delle cose che dice, nessuno gli aveva mai dato credito. Non appena ho iniziato a leggere i fogli all’interno ho trovato parole come “Kjeldoran" e "Wiitigo" ed ho realizzato che, probabilmente, avevo risolto uno dei grandi misteri insoluti dell’ R&D. Si, nelle mie mani avevo l’ ultima espansione del blocco *Ice Age*!
 

@@ -108,7 +108,11 @@ render_recovery:
   - latestdevelopments@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 When R&D did the exercise a couple of years ago of re-examining the “color pie,” we did it in two separate stages. First, the flavor experts debated and clarified exactly what each color stood for, and how they related to each other. Mark did an excellent job [on Monday](/en/articles/makingmagic/2004/02-02-in-the-black) of showing off the results of that process by introducing you to the philosophy behind the color black and the flavor that black cards are intended to have[\*](#footnote). The second stage of our color pie discussion was to look at all of **Magic’s** mechanics and examine the way they were divided up between the five colors. The two big goals for that second stage were 1) to make sure that each color had its fair share of mechanics and 2) to make sure that each color’s mechanics were consistent with the newly clarified flavor pie. In this article I’d like to look at how black’s mechanics look now that that conversation is over.
+
+</div>
 
 We started out by adding up all the mechanics that each color had accumulated over the previous history of the game and examining how evenly they were divided. There’s no really precise metric that you can use for counting up mechanics, of course. Some mechanics are simply a lot bigger than others so what we tried to do was figure out how many cards we thought was appropriate for each mechanic in an average block. The real point of this exercise, after all, is to make sure that we can continue to design new **Magic** cards in the future and that means each color should have about the same amount of potential to draw from.
 

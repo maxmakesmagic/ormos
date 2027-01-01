@@ -91,7 +91,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <p>&#10;        <b>Prereleases Rescheduled</b>&#10;        <br> Due to the expected landfall of Hurricane Rita this weekend, Wizards of the Coast has rescheduled prereleases in Houston and San Antonio. The Houston prerelease has been rescheduled from September 24 to October 1 at Houston's Ramada Plaza Hotel (7611 Katy Freeway) and October 2 at Strikezone (10904 Scarsdale #245 in Houston). The San Antonio event has been rescheduled from September 24 to October 1 and will be held at the Crossroads Mall Convention Center in San Antonio.</p>&#10;      <p>For more information, <a href="https://web.archive.org/web/20090604163737/https://www.wizards.com/Magic/Magazine/Article.aspx?x=company/pr/20050922a">click here</a>.</p>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Saturday is the big day. The [Prerelease](https://web.archive.org/web/20121104163509/http://www.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/prereleases) will finally be here and players all over the world will be lining up for the new set. However, there will be some notable exceptions. Road Warrior Olivier Ruel, who actually made a point of playing in a Prerelease on a trip to Japan earlier this year, will be missing his first Prerelease in recent memory. 
+
+</div>
 
 Also among the missing are some pretty high-profile, hardcore gamers. Joining Olivier on the back of the milk carton are Jeroen Remie, Osyp Lebedowicz, Sam Gomersall, Kai Budde, Masashi Oiso, and a host of the game's biggest names. Prerelease tournaments are obviously not designed with the Pro player in mind, but many of them look forward to playing with the new cards for the first time as much as any other player.
 

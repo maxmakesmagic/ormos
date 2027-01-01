@@ -63,7 +63,11 @@ archive_source:
   sha256: 0564cf07b4fda12e7d18ea9840ac1737fda0fe8bb2f1bd79fa9727b1703afde1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 So you've seen the complete [*New Phyrexia* Card Image Gallery](https://web.archive.org/web/20110428000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/newphyrexia/spoiler). But that's a lot of cards to take in all at once. Maybe you'd like to see some sort of video presentation that introduces elements of *New Phyrexia* in a more user-friendly fashion?
+
+</div>
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
 

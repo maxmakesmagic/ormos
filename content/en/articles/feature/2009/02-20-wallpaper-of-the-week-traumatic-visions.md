@@ -60,7 +60,11 @@ archive_source:
   sha256: 1dd2e4ebf67fc260b4acd39a3c08bede3397f88f359819f77e0d3535d00702d0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Cyril Van Der Haegen's **[Traumatic Visions](https://web.archive.org/web/20090220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traumatic+Visions)** from the *Conflux* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/f7/48/f7488d9ddd76084c58571f26f8f453280caf301b5dbb213be28c3314ad2cc11c.jpg)
 

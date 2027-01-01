@@ -93,7 +93,11 @@ reprint_of:
 
 *This article originally appeared on February 22, 2006*
 
+<div class="drop-cap">
+
 If hard work is the song, I am a verse. Yes, I am a verse to hard work. (If you think that pun was forced, just wait 'til next week.) Sloth is the sin that makes you slow and eat the leaves of trees and lie in bed all day. And I'm full of it. Full of sloth, I mean. With this job, I try to use all the short cuts I can. This week I did not want to type up the decklists. Too long. Too much work. Sure, some cards with long names are fun to play (and fun to say), but they take six years to type (at least the way I do it). My hands start to cramp up. I get the sweats. I don't have time for this, so long names *Out*, short names *In*. 
+
+</div>
 
 “How short can I go?” you ask. Spud Webb short? Tom Cruise short? Here's how short: I plan to build some decks with cards whose names have only one *syllable*. That's right: *one*. If I get to two, you'll know that I've gone too far. Five would, of course, be right out. Sounds like a fun game, does it not? If the cards are there, this could be neat.
 

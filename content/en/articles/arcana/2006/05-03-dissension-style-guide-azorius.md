@@ -86,7 +86,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The Azorius Senate combines Blue's respect for knowledge with White's devotion to order. The result is an intricate hierarchy founded on principles of law and the power of planning. Today we take a look at *Dissension's* style guide to see how the style of the Azorius expresses these values visually.
+
+</div>
 
 *A style guide is a document of text and reference illustrations used to guide artists who work on a **Magic** set. Anthony Waters, Dan Scott, Greg Staples, Jim Nelson, Kev Walker, Martina Pilcerova, Matt Cavotta, Matt Wilson, and Tomas Giorello all worked as concept illustrators for Dissension.*
 

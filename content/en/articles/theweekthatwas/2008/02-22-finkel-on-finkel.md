@@ -84,7 +84,11 @@ archive_source:
   sha256: 6808fc93c9b2c64cd1aabbb4ce086625ec0b30bbf04c2fed4b06c63862fac9dd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In the days before Kuala Lumpur, I sent an email to Jon Finkel about how Olivier Ruel was closing in on his career Pro Point total. Jon's reply?
+
+</div>
 
 "I guess I will just have to win this Pro Tour then."
 

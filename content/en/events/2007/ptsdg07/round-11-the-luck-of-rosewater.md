@@ -94,7 +94,11 @@ render_recovery:
   - Spiketail Drakeling
   occurrences: 79
 ---
+<div class="drop-cap">
+
 James Hustad and Gaudenis Vidugiris hail from Madison, Wisconsin and had tested the format with Pro Tour-Geneva champion Mike Hron. While not as famous as their compatriot, both have previous Pro Tour experience. Their opponents for this round, Masami Kaneko and Genki Taru, have plenty of Pro Tour experience as well with 12 appearances between them. While not as famous as some of their other compatriots (like Kenji Tsumura, sitting elsewhere in the feature match area), with 24 points going into the round they're threatening to be the next breakout stars from the land of the rising sun.
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/62/06/6206df005b63a9597470848b34077b224d1be103139e8473f98c5efa01131df8.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Time will tell how the luck of Rosewater the Rat fares for Vidugiris and Hustad.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

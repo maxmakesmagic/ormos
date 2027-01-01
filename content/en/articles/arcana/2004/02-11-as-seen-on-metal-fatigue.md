@@ -105,7 +105,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The art of the *Darksteel* card [Metal Fatigue](https://web.archive.org/web/20040211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metal+Fatigue) features many artifact creatures feeling down in the dumps, having been sapped of their power by the force of the spell. Many *Mirrodin* artifact creatures are recognizable in the art.
+
+</div>
 
 ![Metal Fatigue](https://i.ormos.uk/dd/95/dd954815b894d1e39dc29ec28e07c738f27983974821ced6907b4f8c5cd01019.jpg)
 

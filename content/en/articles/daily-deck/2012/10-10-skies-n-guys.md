@@ -98,7 +98,11 @@ render_recovery:
   - Tamiyo, the Moon Sage
   occurrences: 34
 ---
+<div class="drop-cap">
+
 Ravnica has returned to the Standard scene and it is already making big waves. While initial speculation had decks like Jund or Green-Blue Zombies potentially being powerful in the new metagame, thus far we have seen a little bit of every guild popping up. Last week, we checked out [a Standard Selesnya deck](/en/articles/daily-deck/2012/10-05-green-white-big-kid), but what about the Azorius? With many of the key components of Delver rotating, white-blue decks that fall on the aggressive side seem to have an uncertain future, but Andrew Jessup still felt confident in our favorite lawmakers. 
+
+</div>
 
  ![Geist of Saint Traft](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Geist%20of%20Saint%20Traft&options=) 
 

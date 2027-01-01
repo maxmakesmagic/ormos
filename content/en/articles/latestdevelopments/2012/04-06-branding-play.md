@@ -84,7 +84,11 @@ archive_source:
   sha256: f639e7980f9da8f40826db349c80f96c30f2feb218ee49d9902227ed745a4170
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hope you've been enjoying [Helvault](https://web.archive.org/web/20120406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helvault) Week!
+
+</div>
 
 There are unfortunately only so many things I can say about [a three-mana artifact that kills stuff every turn](https://web.archive.org/web/20120406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helvault). I mean, it has pretty sweet-looking art, and there are some *really* scary creepers lurking in there, but that's hardly an article...
 

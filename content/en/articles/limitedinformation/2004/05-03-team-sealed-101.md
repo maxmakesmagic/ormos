@@ -76,7 +76,11 @@ archive_source:
   sha256: 0aff486c4ae0d37aa959c04b19e92d899849e1d166f3d323e01379e0817a74e7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Monday has rolled around again so that means another Limited Information column for your perusal. As I mentioned last week I'm going to discuss the team sealed format a little this week. For those that have played the format before I suggest you skip ahead to the card listing I've included a little later in the article as I'm going to start off with a brief introduction to the format for those who have never played it before.
+
+</div>
 
 There are numerous DCI sanctioned team formats but by far the most common is the one I'll be discussing today. This is a limited format (obviously, otherwise I wouldn't be discussing it here!) and it involves teams of three players.
 

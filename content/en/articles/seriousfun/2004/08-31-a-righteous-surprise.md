@@ -76,7 +76,11 @@ archive_source:
   sha256: a40097b05e1992c8fa7090688f1a56d8c6804386bfb230b713a6a1b4fd09c388
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Sometimes, you just know you're on the right side of a fight.
+
+</div>
 
 At those times, it doesn't matter if your opponent has the glorious [Akroma, Angel of Wrath](https://web.archive.org/web/20040831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%2C+Angel+of+Wrath) and you have a measly [Bay Falcon](https://web.archive.org/web/20040831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bay+Falcon). It doesn't matter if you're facing down a trio of trampling 6/6 wurms with a few meager squirrel tokens. In fact, it doesn't even really matter if you're not involved in the fight at all.
 

@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Last week I hinted at a Darksteel deck that I had in the works, and then this week Bennie Smith mentioned part of the combo in [his article](/en/articles/feature/2004/03-15-magicthe-gathering-combos). Originally this deck was part of the CMU-Togit testing gauntlet for Pro Tour Kobe. While the deck was not good enough to stand up to the Pro Tour, it was one of the coolest decks we had in terms of using the new mechanics in interesting ways.
+
+</div>
 
 Also, it says “I win.”
 

@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 As promised, I've got my latest build of [Master Transmuter](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+Transmuter) sleeved up and ready to go. 
+
+</div>
 
 [Master Transmuter](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+Transmuter) is one of the most powerful creatures in Extended. Unfortunately, Faeries has prevented this deck from achieving competitiveness. *Mirrodin Besieged* does a good job of changing that, though. Faerie decks will, and I say this with almost 100% certainty, play [Go for the Throat](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Go+for+the+Throat) as their removal spell of choice. To them, [Go for the Throat](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Go+for+the+Throat) is a strict upgrade to [Doom Blade](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade). Cards like [Putrid Leech](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrid+Leech), [Demigod of Revenge](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demigod+of+Revenge), and [Doran, the Siege Tower](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doran%2C+the+Siege+Tower) are all of higher priority than cards like [Master Transmuter](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+Transmuter) and [Platinum Emperion](https://web.archive.org/web/20110210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Emperion) to any tournament savvy player. 
 

@@ -90,7 +90,13 @@ render_recovery:
   - Incite War
   occurrences: 76
 ---
-![](https://i.ormos.uk/7c/0c/7c0caa55c76f73a4561b37f25d05bb355eaa05638a15bcc4b4201c5d9dbc21bb.jpg) As Farid and Nicolai passed passed each other after the draft, Farid muttered, "So lucky!" The Norweigen's draft had started strong with Molder Slug, and he followed it up with Icy Manipulator, Spikeshot Goblin, two Electrostatic Bolts, and Solemn Simulacrum. His seven-drops - two Trolls of Tel-Jilad and a Wormskin Forager - also promised to be powerful in the green-on-green matchup.
+![](https://i.ormos.uk/7c/0c/7c0caa55c76f73a4561b37f25d05bb355eaa05638a15bcc4b4201c5d9dbc21bb.jpg)
+
+<div class="drop-cap">
+
+As Farid and Nicolai passed passed each other after the draft, Farid muttered, "So lucky!" The Norweigen's draft had started strong with Molder Slug, and he followed it up with Icy Manipulator, Spikeshot Goblin, two Electrostatic Bolts, and Solemn Simulacrum. His seven-drops - two Trolls of Tel-Jilad and a Wormskin Forager - also promised to be powerful in the green-on-green matchup.
+
+</div>
 
 Farid, on the other hand, didn't have much firepower to bring to the battle. To win, Farid would need to rely on his Living Hive, Slith Ascendant, Arrests, and the combat tricks Soul Nova and Awe Strike. His two Viridian Shamans, while powerful, were probably worse in this matchup than they would be anywhere else.
 

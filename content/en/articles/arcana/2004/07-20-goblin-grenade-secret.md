@@ -87,7 +87,11 @@ render_recovery:
   - Goblin Grenade
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Riddle time: 
+
+</div>
 
 This goblin (pictured on [Goblin Grenade](https://web.archive.org/web/20040720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Grenade) from *Fallen Empires*) has named his spear. Can you tell from the art what his spear's name is? 
 

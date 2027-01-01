@@ -60,6 +60,10 @@ archive_source:
   sha256: 781ae899add7e426807b6b1fc9cbfdaa438c2446160a4f7c20728031d40c6255
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's time to return to the adventures of [Koth of the Hammer](https://web.archive.org/web/20110113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Koth+of+the+Hammer); [Venser, the Sojourner](https://web.archive.org/web/20110113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Venser%2C+the+Sojourner); and [Elspeth Tirel](https://web.archive.org/web/20110113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth+Tirel)! Venser and Koth are trekking through the Mephidross, while Elspeth has an encounter with one of the Vulshok. Follow all the action in [Scarred, Part II](https://web.archive.org/web/20110113000000/https://magic.wizards.com/en/node/626381)!
+
+</div>
 
 [![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/features/feature125comic_thumb.jpg)](https://web.archive.org/web/20110113000000/https://magic.wizards.com/en/node/626381)

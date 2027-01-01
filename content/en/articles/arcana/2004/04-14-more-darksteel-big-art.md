@@ -86,7 +86,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 As you may have read, **Magic** art is sometimes illustrated longer or taller than the dimensions of a card's art box, so it must be cropped for the purposes of fitting on the card. Take, for example, *Darksteel's* Pristine Angel by Scott M. Fischer:
+
+</div>
 
 ![Pristine Angel sketch](https://i.ormos.uk/29/2b/292ba13aaf9dd12b07422d973a7b437f7cddc4e7979af9af15b1b1b04d6655a3.jpg)
 

@@ -64,7 +64,11 @@ render_recovery: []
 
 [![The Meeting by Alex Smith](https://i.ormos.uk/3f/10/3f10388ad732b2c01af17743918507969a76b12f7bede9c676e9db8abf3d175f.jpg)](https://web.archive.org/web/20080415035815/http://www.wizards.com/default.asp?x=magic/sok/kirin)
 
+<div class="drop-cap">
+
 Ready for the next *Saviors of Kamigawa* legend vignette? 
+
+</div>
 
 This week's story is "[The Meeting](https://web.archive.org/web/20080415035815/http://www.wizards.com/default.asp?x=magic/sok/kirin)" by Alex Smith, the tale of a girl's vision and the kirin who inspired it. Enjoy!
 

@@ -77,7 +77,11 @@ render_recovery:
   - Venser
   occurrences: 4
 ---
+<div class="drop-cap">
+
 With each new **Magic** set we get to show off a handful of new tokens that we're printing. Usually this is four or maybe five new tokens. For *Modern Masters* we are creating a slew of tokens to support the cards, some of which are token cards that are being made for the first time ever!
+
+</div>
 
 ![](https://i.ormos.uk/fe/48/fe4877ed2637e82c20cb263519b2bc2933f9d778454a738d8892b31f13ff1157.png) 
 

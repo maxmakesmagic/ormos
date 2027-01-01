@@ -59,7 +59,11 @@ archive_source:
   sha256: e82635e458811b72228aeb23822a2b79f6d93eca6969d8f5c2081aa16f9e814c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Shelly Wan's **[Sage of Fables](https://web.archive.org/web/20080307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sage+of+Fables)** from the *Morningtide* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/f9/4b/f94b9ee9960098bb63682e6383f972d4a3e7c634ede9755030d33ee3e2c38915.jpg)
 

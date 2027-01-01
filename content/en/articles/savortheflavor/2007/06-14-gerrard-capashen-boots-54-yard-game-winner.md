@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ## A look at some great art with a Coalition kicker.
 
+<div class="drop-cap">
+
 It is Kicker Week, and it is only fitting that we pay homage to one of the most potent boots ever to bop a pigskin-[Gary Anderson](http://en.wikipedia.org/wiki/Gary_Anderson). In the course of his career, he played for 5 teams and kicked more field goals than any other player in history. He's also the only kicker to record a perfect season. If we're going to be talking "kicker," how can we not talk about Gary Anderson?
+
+</div>
 
 Actually, it would be easy-because that's not the kind of kicker that interests us here at Taste the Magic (though I will admit, I am a big fan of the "Gridiron"). No, the kicker that interests us is the extra helping of magical "oomph" that mages can infuse into their spells to amp up their power. Now that I think about it, it is quite possible that Gary Anderson is a wizard himself-a pelotamancer, who paid an extra ![Blue mana](/assets/mana/blue.svg) for concentration and ![Green mana](/assets/mana/green.svg) for strength to kicker himself into the record books. But still, that's not what we're interested in. We're not interested in football players who played for five teams, we're interested in five teams who came together to play as one.
 

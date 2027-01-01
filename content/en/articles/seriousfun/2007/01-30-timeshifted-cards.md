@@ -442,7 +442,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 It is appropriate that we discuss the Timeshifted cards this week - for, insofar as I can tell, I am **Magic**thegathering.com's only Timeshifted *author*. 
+
+</div>
 
 But let me explain. 
 

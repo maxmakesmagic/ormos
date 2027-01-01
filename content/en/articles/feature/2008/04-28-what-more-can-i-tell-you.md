@@ -76,7 +76,11 @@ archive_source:
   sha256: 727013bcf569ca0c981f7e785f82509fedae9f009b6235f5a6671b93709bfe82
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Over Thanksgiving weekend back in 2006, a friend of mine from Portland, Oregon was in town to visit some family for the holiday. Dan and I have known each other for a couple of years through the forums at StarCityGames.com, and ever since I moved to the Seattle area he and I have gotten together every few months to cram in a marathon day of **Magic** games and deck building. At that point, *Time Spiral* and its array of new takes on old mechanics was still fresh, and speculation was running high as to what the next set would bring.
+
+</div>
 
 Dan was fairly certain that hybrid mana would be back in *Planar Chaos*.
 

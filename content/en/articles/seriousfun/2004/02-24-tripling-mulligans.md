@@ -76,7 +76,11 @@ archive_source:
   sha256: 057d303b06d73a8c2acbca7cc0ec8a6176964d41a15542e4fe6ef497c298069b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 At first blush, it may not seem like a column named “Serious Fun” would have a lot to say about mulligans. But there are two things wrong with that idea:
+
+</div>
 
 1) I have something to say about everything.  
  2) “Mulligans” is a way easier theme than “banding”.

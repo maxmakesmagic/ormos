@@ -103,7 +103,11 @@ render_recovery:
   - Shizo, Death's Storehouse
   occurrences: 1
 ---
+<div class="drop-cap">
+
 B*etrayers of Kamigawa's* **[Stir the Grave](https://web.archive.org/web/20050510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stir+the+Grave)**, a reanimation spell found in Gadiel Szleifer's winning [Pro Tour Philadelphia deck](/en/events/2005/ptphi05/decklists-the-top-8-decks), depicts a typical, zombie-filled reanimation scene:
+
+</div>
 
 ![Stir the Grave art by Jim Nelson](https://i.ormos.uk/a4/d3/a4d38b65287f6df28f2711b6eec588b5857a30dd0f24e642e45f3f746a5e105f.jpg)
 

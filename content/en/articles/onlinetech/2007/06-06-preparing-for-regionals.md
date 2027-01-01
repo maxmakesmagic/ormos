@@ -75,7 +75,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Hello and welcome to Online Tech! The talk of the week is the U.S. Regionals that will be held next weekend. We don't have Regionals in the Netherlands, so I'm not going to play. However, the Standard format with *Future Sight* seemed like a perfect interesting topic this week, appealing not only to the many people who will go to Regionals, but also to the many people who want to play Standard events on **Magic Online**. *Future Sight* was released online last week and the release events have commenced. But I dove into the Tournament Practice room to play Standard. I just pretended that I would actually be going to Regionals, and tried to find a good deck with the same passion as if I would actually be going to play next weekend. This article is written from that perspective, and it will report my playtesting, my eventual (imaginary) card and deck choices, and my thought processes. I show how I would be tackling this if I would be truly playing in Regionals next weekend. This article is not so much a Regionals primer. I do not show a general road map of all the viable decks. Rather, I assume a relatively deep knowledge of the format and I will focus mainly on final card choices and how *I* would build the top tier decks.
+
+</div>
 
 ### Delineating the Decks to Test and the Methodology
 

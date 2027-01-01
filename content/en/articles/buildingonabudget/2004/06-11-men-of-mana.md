@@ -86,7 +86,11 @@ render_recovery:
 ---
 ![Manakin](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Manakin)
 
+<div class="drop-cap">
+
 When *Mirrodin* came out I was ecstatic to see that there was a whole cycle of cards similar to one of my favorite cards – *Manakin*. These creatures looked really cool and they all produced different colors of mana. Naturally I joked about building decks full of Myr, but for Myr Week I actually got the chance to do just that. The trick to using Myr effectively is having many 4 casting cost spells in the deck since that's the casting cost that the Myr accelerate you toward best. However, things change a bit when you have an overwhelming number of Myr, because of the potential to become simply flooded with mana. So one of the most important keys to utilizing a deck filled with Myr is having a great outlet for all that mana.
+
+</div>
 
 Attack you for one.
 

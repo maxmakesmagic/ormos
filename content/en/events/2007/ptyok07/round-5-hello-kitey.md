@@ -86,7 +86,11 @@ render_recovery:
   - Blood Knight
   occurrences: 53
 ---
+<div class="drop-cap">
+
 In this Round 5 battle of past Pro Tour winner Shuu Komuro and past World Champion Julien Nuijten, it was Nuijten who won the die roll and was able to start. He is one of many pros running mono-red today, in reaction to the white weenie decks that were much hailed as being the big deck in the format. His opponent, Shuu Komuro, had a deck all about gaining card advantage through big spells like Damnation, then winning with big beaters like Bogardan Hellkite.
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/da/a8/daa863c4db491ac281c522878434177b99688e6c58469537d10407ca830b5794.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Julien Nuijten and Shuu Komuro are no strangers to the Feature Match area.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

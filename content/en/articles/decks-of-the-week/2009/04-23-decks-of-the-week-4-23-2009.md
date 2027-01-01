@@ -70,7 +70,11 @@ archive_source:
   sha256: b4ae84ccd7db702f5fc5ebd486b82662aa5a489f4710dd659484517aad09b388
 render_recovery: []
 ---
+<div class="drop-cap">
+
 While the Pro Tour Qualifier season featuring the Extended format may have come to a close, there was one final premier-level event waiting to be played: Grand Prix–Kobe! Former Player of the Year Tomoharu Saito managed to take the title, making it back-to-back Grand Prix championships for the Japanese star. His deck of choice? The tried and true Zoo list he used to win just a few weeks earlier! Check out the Top 8 lists below, or [read the full Grand Prix–Kobe coverage](/en/events/2009/gpkob09/saitos-back-to-back).
+
+</div>
 
 Naturally there's still plenty of **Magic** deck lists going around. You'll find plenty of Premier Event Top 8s featuring all your favorite formats. What's big in Standard? And how about in *Shards of Alara* Block Constructed? Pro Tour–Honolulu, just around the bend, features that format prominently and will certainly be informed by what the denizens of **Magic Online** have managed to come up with!
 

@@ -94,7 +94,11 @@ archive_source:
 *"Why do guards always look surprised when we bash them?" asked Ruric.  
 "I think they expect a bribe," said Thar.*
 
+<div class="drop-cap">
+
 Ruric swatted away a volley of flaming arrows with a ham fist. "You said this would be easy."
+
+</div>
 
   
   

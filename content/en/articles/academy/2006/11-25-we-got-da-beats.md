@@ -95,7 +95,11 @@ render_recovery: []
 
 *This column is written for players that can at least muddle their way through a game of Magic. If you're completely new to the game and don't know how to play at all, we recommend starting with [playmagic.com](http://playmagic.com/) and then returning to Magic Academy. Once you know the basics of getting through a game we'll take it from there!*
 
+<div class="drop-cap">
+
 Greetings once again, my friends. Welcome to another informative installment of Magic Academy. The last two weeks have been spent teaching you how to find advantageous blocks, and in some ways they are prerequisites for this week's lesson, which will teach you the basics on how to attack. If you haven't read both the [guidelines article](https://web.archive.org/web/20061125000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/academy/5) and the [practical examples article](https://web.archive.org/web/20061125000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/academy/6), I recommend you do so before we proceed, though if you are an old hand, what I have to say from here out should seem pretty natural to you.
+
+</div>
 
 Last week we discussed how the defender has a major advantage in **Magic** because they get to choose who blocks where and which creatures do not get blocked at all. The player on offense only gets to choose which creatures are making the attacks, but in doing so they do have one key advantage - they get to choose when to create the confrontation. In picking the timing, the attacking player gets to exploit an opponent's disadvantages to the maximum, often turning a slow start or a poorly prepared board into a bloodbath. Today's lesson will teach you how to see when the advantage is yours, and explain how to demolish opponents through effective aggression. Many new players either tend to attack too much or too little, so hopefully between this week's article and next week's practical examples, we'll be able to help you find a middle ground when it comes to beating down.
 

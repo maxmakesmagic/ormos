@@ -76,7 +76,11 @@ archive_source:
   sha256: 5b3848e7d13598286eaf3e5911dffc2944f89f76e8fc7fb4f87edc670c1a9e59
 render_recovery: []
 ---
+<div class="drop-cap">
+
 If you were at the **Magic** panel at San Diego Comic Con this weekend, you already know this. But if you weren't, you may be interested to know that **Magic**'s February 2013 set, code-named "Line," is called *Gatecrash*.
+
+</div>
 
   
 

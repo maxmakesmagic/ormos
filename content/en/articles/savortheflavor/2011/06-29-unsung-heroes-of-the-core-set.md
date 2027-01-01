@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 3fb4b5e6f0c3b148633fa54e0dd5f009318a09e4e9d1da3dc575fcfe074771e8
 ---
+<div class="drop-cap">
+
 Ever since two Junes ago, when ***Magic** 2010* parachuted into the center of our Gaming Reality, flavor has been reigning master of the Core Set. As you're a person who has been known to enjoy *la saveur* from time to time, this may please you. You appreciate the evocative aroma of a freshly baked [Phylactery Lich](https://web.archive.org/web/20110629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phylactery+Lich). You dip your biscotti into a hot cup of [Ancient Hellkite](https://web.archive.org/web/20110629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Hellkite). You nod, eyes closed, at the melty mouth-feel of an exquisitely prepared [Mitotic Slime](https://web.archive.org/web/20110629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mitotic+Slime). *Fabulous*.
+
+</div>
 
 ![](https://i.ormos.uk/3a/a1/3aa170159f387ca7ee5ebf5cd7a1cd6ede0bdb5bcf8a671325bb1885e7bebbe5.jpg)  
 

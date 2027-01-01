@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Zoltan Boros & Gabor Szikszai's **Mirror Entity** from the *Lorwyn* set. Enjoy.
+
+</div>
 
   
 

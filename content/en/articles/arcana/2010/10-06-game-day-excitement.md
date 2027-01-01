@@ -94,7 +94,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;&#10;&#10;&#10;&#10;&#10;<div id="storelocatorsearchbox611334550">&#10;    <img src="https://i.ormos.uk/c9/e4/c9e41ee7d109d164834d47223df87b017e93a0965ad3d739cbd986da58a03fab.png">&#10;    <div>Find a Game Day Near You!</div>&#10;    <div>Find a Game Day Near You!</div>&#10;    <img src="https://i.ormos.uk/aa/2d/aa2d856b8b1852be77c7f1ab5a2a8d77bb1a0a6905da307d9b4e020d21db0d65.png">&#10;    <div id="storelocatorinput611334550">&#10;        &#10;        <div id="storelocatorsearchbutton611334550"></div>&#10;    </div>&#10;</div>&#10;&#10;&#10;&#10;<div>&#10;&#10;</div></td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 The *Scars of Mirrodin* Game Day on October 30-31 is going to be a little different from usual. There's [information here](/en/events/2009/gameday-facts/world-wide-game-day) on what's happening, but let's work through it slowly.
+
+</div>
 
 > All participants receive an exclusive Memnite promo card (while supplies last). The top 8 players each receive an exclusive full-art Tempered Steel promo card. The cards are awarded to the Top 8 players even if the tournament cuts only to the top 4.
 

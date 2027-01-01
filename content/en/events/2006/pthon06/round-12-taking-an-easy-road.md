@@ -72,7 +72,11 @@ render_recovery:
   - Sudden Impact
   occurrences: 15
 ---
+<div class="drop-cap">
+
 I've been flaky in this position before," lamented Craig Jones. The Brit was atop the standings again, just as he was at PT-Los Angeles several months ago. Jones collapsed in that event, however, and failed to make the Top 8 despite his 8-0 start.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/ee/58/ee5897e754b71e0f0387bc537afb40b6c2a1b14933b6a3da6ab3e8d87de3c2a8.jpg"></div><div><i>The mean look won't help you against the Zoo, Antoine</i></div></td></tr></tbody></table>
 

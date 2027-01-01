@@ -99,7 +99,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Up soon is [Pro Tour *Avacyn Restored*](/en/events/2012/avacynrestored12/pro-tour-avacyn-restored-event-information), coming to you from beautiful Barcelona, Spain.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/td/td193_logo.jpg)
 

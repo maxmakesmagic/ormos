@@ -169,7 +169,11 @@ render_recovery:
   - Brainstorm
   occurrences: 274
 ---
+<div class="drop-cap">
+
 What a great time to be playing tournament **Magic**!
+
+</div>
 
   
 

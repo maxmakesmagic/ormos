@@ -97,7 +97,11 @@ render_recovery:
   - Fathom Mage
   occurrences: 12
 ---
+<div class="drop-cap">
+
 Welcome to Simic Week. This is the seventh installment of the *Return to Ravnica* block guild theme weeks. (In case you missed them, here's [Selesnya](/en/articles/makingmagic/2012/10-01-designing-for-selesnya), [Azorius](/en/articles/makingmagic/2012/10-29-designing-for-azorius), [Izzet](/en/articles/makingmagic/2012/11-12-designing-for-izzet), [Golgari](/en/articles/makingmagic/2012/11-26-designing-for-golgari), [Rakdos](/en/articles/makingmagic/2012/12-10-designing-for-rakdos), and [Boros](/en/articles/makingmagic/2013/02-04-designing-for-boros)). If you're a huge fan of guild theme weeks or mega-cycle articles, [I also did ten columns](https://web.archive.org/web/20131105013418/http://www.wizards.com/magic/magazine/features.aspx?tag=color%20pie) when the original Ravnica block came out where I talk about the philosophy of each guild seen through the lenses of its two colors. This time around, instead of talking philosophy, I'm talking card design. How do we design green and blue cards in general and Simic cards, specifically? 
+
+</div>
 
 For each article in this series, I'm asking the same four questions and then I'm examining the design of the guild mechanic from both *Ravnica* block and from *Return to Ravnica* block. With that out of the way, let's start talking Simic. 
 

@@ -218,7 +218,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hello, this is roving Grand Prix reporter Craig Jones here and I'm about to fill you in on the most important match of the day.
+
+</div>
 
 No, it is not Japan vs. the United States. This is far more important than that. It's England versus Scotland. This is a grudge match folks and be warned, it might not be pretty.
 

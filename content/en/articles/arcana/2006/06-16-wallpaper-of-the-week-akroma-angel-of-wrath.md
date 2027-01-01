@@ -89,7 +89,11 @@ render_recovery:
 ---
 * * *
 
-T this week's desktop wallpaper is Ron Spears' **[Akroma, Angel of Wrath](https://web.archive.org/web/20060616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%2C+Angel+of+Wrath)** from the *Legions* set. Enjoy.
+<div class="drop-cap">
+
+This week's desktop wallpaper is Ron Spears' **[Akroma, Angel of Wrath](https://web.archive.org/web/20060616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%2C+Angel+of+Wrath)** from the *Legions* set. Enjoy.
+
+</div>
 
   
 

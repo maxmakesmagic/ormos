@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
+<div class="drop-cap">
+
 Today I am going to talk about some of the most powerful **Magic** cards that have ever been printed and why you can’t play with them! That’s not entirely true—you can play with a single copy of some of these cards.
+
+</div>
 
 All of the cards I am focusing on today are either banned in the Extended format or Restricted in the Type 1 format. It is impossible to talk about Banned and Restricted cards without talking about DCI sanctioned play so please keep in mind that this does not pertain to casual play. In fact, if you would like to drive a group of casual players crazy you might want to take a closer look at some of these cards.
 

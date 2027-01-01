@@ -112,7 +112,11 @@ render_recovery:
   - Biomass Mutation
   occurrences: 126
 ---
+<div class="drop-cap">
+
 Welcome back to the Lab, ladies and gentlemen and other various beings! Today, we'll be taking a look at some engines. Not the internal combustion kind, of course. I'm talking about combo engines. Many of the best combo decks are built around these engines—combinations of cards that feed off each other to create a cycle, usually with some sort of game-winning output. These engines can often be built in a number of different ways, since the engine parts, individual cards that convert one resource into another, are often interchangeable. The only requirements are that you can continually generate fuel on one end and that you can effectively utilize the output on the other.
+
+</div>
 
 ![](https://i.ormos.uk/00/b7/00b7ace61fced762a2bdafe20e28e1cee41b0cbcc43474c05c1a3ed7c1520d1b.jpg) 
 

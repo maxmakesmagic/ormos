@@ -68,7 +68,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 What kind of **Magic** player are you? What’s your style? Whether you’re devoted to red, have a penchant for non-English cards, or are attracted to certain card illustrations, chances are the aesthetic of your game matters to you. There’s no "right" way to do it. It’s a matter of taste. 
+
+</div>
 
   
 

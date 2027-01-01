@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: fb5c8051c985bda20055c2ccfa4b695fdc8fdd9bd1d7f8f10e4587b4bb093d22
 ---
+<div class="drop-cap">
+
 There are few people who have not heard about the devastation that [Typhoon Haiyan](http://en.wikipedia.org/wiki/Typhoon_Haiyan) wrought upon the Philippines November 8, leaving thousands without homes and in need of aid. I had the chance to speak to Wella Anne Ladera, a judge who lives and works in the Philippines, about a charity event that took place on November 16 that started in the Philippines judge community and [Neutral Ground](http://neutralgrounds.net/v2/), a chain of game stores located in the Philippines, and spread throughout the entire **Magic** community in the Philippines. 
+
+</div>
 
 The idea for the event started in the Facebook group for the Philippines judge community, when Wella asked about whether there were plans for creating a charity event for raising funds for the disaster relief effort already in motion. When she found out nothing was being planned, she took it upon herself to get an event in motion. Wella even went as far as donating her time to coordinating the event and adding recently acquired judge foils as prize. From that suggestion, the community came together and a larger event began to form, where other judges and community members began donating items to this growing event. They were able to raise over 50,000 pesos (about $1,000 USD) in product and prizes to put up for the event.
 

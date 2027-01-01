@@ -117,7 +117,11 @@ render_recovery: []
 ---
 *Every sea is different, but all of them are connected.*
 
+<div class="drop-cap">
+
 Oh, there were the usual variations. Temperature. Salinity. Pressure. She knew them, as any merfolk did, by instinct. A landbound oceanographer might spend a lifetime learning to measure what a merfolk knew in infancy.
+
+</div>
 
 *Just another way they're inferior, really.*
 

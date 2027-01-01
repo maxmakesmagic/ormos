@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Bob's eyes twitched. Then they twitched again. His carefully tucked in shirt that he had methodically picked out that morning was unfortunately stained with dirt, grass, and – yep, some coffee there on the left. The grimy wrinkles of the shirt smoothed out as he shifted, slowly coming to terms with his current state, which if you could guess, was pretty darn unenviable.
+
+</div>
 
 Bob then stood up and rubbed his head. Even if he had attempted to simultaneously pat his stomach at that point for some reason, it wouldn't have worsened his situation. Unbeknownst to him, instead of the comfortable accounting office that he thought he was in, Bob was deep in the intimidating jungles of Naya.
 

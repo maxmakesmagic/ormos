@@ -70,7 +70,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/a0/34/a034f8079473d545914fe3e93184377c754014dc150127734b2b3eb56e0309fc.jpg)
 
+<div class="drop-cap">
+
 When I was a kid, **Magic** design was my dream job. I scribbled ideas for cards and keywords in notebooks and on napkins. I made elaborate predictions of varying accuracy about upcoming sets based on clues in current ones. Later, I read Mark Rosewater's articles religiously, and carefully noted his design advice.
+
+</div>
 
 Years later, when I finally got a job at Wizards, it was as an editor rather than a designer, and my official role is editor of Daily MTG. I was still close enough to the process to submit cards to fill holes in sets. I always knew that getting onto a design team was a possibility, but even from inside the building, it seemed like a distant one.
 

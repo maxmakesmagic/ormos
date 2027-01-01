@@ -84,7 +84,13 @@ render_recovery:
   - Decklist
   occurrences: 10
 ---
-[![Regionals](https://i.ormos.uk/d2/7f/d27f5368c08878c0274dd30aef983092bec46c30e5c324c47337fb83c4ca4941.gif)](https://web.archive.org/web/20070608000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/regionals)This is such an exciting time to be playing **Magic** right now. There are just so many questions that need answering. And what better way is there to find those answers than to play **Magic**? That's just what happened last Saturday at Neutral Ground in New York. I can't remember the last time I saw so many **Magic** players playing so many different formats that were all relevant to upcoming events. Here is a sampling of what was going on.
+[![Regionals](https://i.ormos.uk/d2/7f/d27f5368c08878c0274dd30aef983092bec46c30e5c324c47337fb83c4ca4941.gif)](https://web.archive.org/web/20070608000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/regionals)
+
+<div class="drop-cap">
+
+This is such an exciting time to be playing **Magic** right now. There are just so many questions that need answering. And what better way is there to find those answers than to play **Magic**? That's just what happened last Saturday at Neutral Ground in New York. I can't remember the last time I saw so many **Magic** players playing so many different formats that were all relevant to upcoming events. Here is a sampling of what was going on.
+
+</div>
 
 There was a Grand Prix Montreal Trial with close to 30 players participating. The format was *Time Spiral* Block Constructed and for many of the players it was their first opportunity to test out the new cards *Future Sight* threw into the equation. Despite the success of Mark Herberholz and Guilluame Wafo-Tapa with [Mystical Teachings](https://web.archive.org/web/20070608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Teachings)-fueled control decks, the vast majority of the field opted for green-red, green-blue, or some combination of them both. Yet when the dust settled, the only player in the tournament playing a Teachings deck was the only player left standing.
 

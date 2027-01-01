@@ -1133,7 +1133,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Talk about your close poll results! Check this out...
+
+</div>
 
   
 

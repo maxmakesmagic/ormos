@@ -87,7 +87,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/8a/7d/8a7d808e3c6a7e39009438fa31d504d8a727982e53e19941aab58dd9e1682a62.jpg)
 
+<div class="drop-cap">
+
 Hello there, folks, and welcome back to From the Lab. As always, I'm here to attempt to please the Johnny sections of your brains. Personally, my Johnny section, once the dominant power in my Magical cranium, has been pushed by an energized Vorthos armada, which can't help but drool over the current state of flavor that has come with the giant wave of *Alara Reborn* previews. The fact that I think of my brain as a giant Risk board with different **Magic** player psychographics battling for supremacy is probably evidence of this Vorthos insurgence. Or madness.
+
+</div>
 
 Seriously though, *Alara Reborn*, in both gameplay and setting, has me all atwitter. (Though, sadly, not a-[Twitter](http://twitter.com/dailymtg): for now, we'll leave the humorous pseudo-blog posts and double secret preview cards to Kelly Digges and Monty Ashley!) Before you start getting annoyed with this introduction and scroll down to unveil the latest craziness from the last set in the *Shards of Alara* Block, I should warn you: scrolling will ...probably not have any effect on your health at all. Also, I don't have a preview card today. However, my new column neighbor Mike Flores is previewing a saucy little one that even has my mind whirring. Also, [the insanity that is Time Sieve](https://web.archive.org/web/20090423000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ftl/34) received lots of extra feedback from readers, so I'll take a paragraph to splash some more combos onto the turn-taking trinket.
 

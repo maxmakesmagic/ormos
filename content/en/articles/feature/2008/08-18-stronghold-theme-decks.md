@@ -93,7 +93,11 @@ render_recovery: []
 
 <h3 id="deck1"><img src="https://i.ormos.uk/cd/6c/cd6c8ae519b2e9d6304571f2923facbc9732125a90364925057daca071ecfb3b.jpg" alt="">Call of the Kor</h3>
 
+<div class="drop-cap">
+
 The "Call of the Kor" deck introduces the Kor race and exploits its damage-redirection abilities. This unique white and black deck allows players to keep white Kor creatures in play by redirecting damage to other creatures. 
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h4>Call of the Kor (60)</h4>
@@ -140,7 +144,11 @@ The "Call of the Kor" deck introduces the Kor race and exploits its damage-redir
 
 <h3 id="deck2"><img src="https://i.ormos.uk/29/05/29054718841d3c22e634f4f6422aabdc50dc38c7eb317d190fa3816fad54e230.jpg" alt="">The Spikes</h3>
 
+<div class="drop-cap">
+
 The Spikes deck introduces new creatures that sling +1/+1 counters from card to card, giving a player more control over the battlefield. As a starting point for more sophisticated decks using Spike creatures, this green and red deck is sure to be popular around gaming tables. 
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h4>The Spikes (60)</h4>
@@ -186,7 +194,11 @@ The Spikes deck introduces new creatures that sling +1/+1 counters from card to 
 
 <h3 id="deck3"><img src="https://i.ormos.uk/27/fe/27fe76b8702580a26f5015b671ccbd9055cd4e2869e202829fe3e8b8466c4861.jpg" alt="">Migraine</h3>
 
+<div class="drop-cap">
+
 The "Migraine" deck features an array of fast creatures coupled with discard combinations to gain card advantage. This mono-black deck is geared toward the more experienced player, using a subtle design and potent theme. 
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h4>Migraine (60)</h4>
@@ -228,7 +240,11 @@ The "Migraine" deck features an array of fast creatures coupled with discard com
 
 <h3 id="deck4"><img src="https://i.ormos.uk/0d/fb/0dfb888c31cc4529354e03f65cadf800ae17d3fb0af7a060661b0c22c6de69b0.jpg" alt="">The Sparkler</h3>
 
+<div class="drop-cap">
+
 The Sparkler deck combines buyback direct damage with counterspells, bringing a lethal edge to the standard control deck. This red and blue deck will be a "sure-fire" hit with both veteran and new players alike. 
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h4>The Sparkler (60)</h4>

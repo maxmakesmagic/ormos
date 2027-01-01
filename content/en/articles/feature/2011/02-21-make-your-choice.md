@@ -77,7 +77,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/05/bf/05bf610cd0a2ab4d43defc5b93607a1616ac4b157ed76aaf5d0732dda2c7d827.jpg)
 
+<div class="drop-cap">
+
 I*t's time for you to pick a side.*
+
+</div>
 
 *Not that any of us have a choice, really. Not since* they *came.*
 
@@ -152,7 +156,11 @@ Sure, it's just a card game. In some ways, right and wrong don't enter into it. 
 
 ![](https://i.ormos.uk/c8/65/c8651c9b92fd01f768658209793a5c99839eadd91da94cc6dc73628ccba658e0.jpg)
 
+<div class="drop-cap">
+
 I*t's time for you to pick a side.*
+
+</div>
 
 *Not that you have a choice, really. Not in the long run.*
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: 311bdf6927f3577acdc7804849c0e86a2bde508271eb061a6dad8166f8eedfc6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Anton Jonsson is notorious for being a hardcore Magic Online drafter, and so far the practice seems to have paid off, as he's the only undefeated player in the tournament. If he can continue to ride the momentum, he'll be in his third Pro Tour Top 8 tomorrow. It will be a bit harder to remain without a loss at this table, which contains some of the world's best.
+
+</div>
 
 Jonathan Cassidy  
  Mike Turian  

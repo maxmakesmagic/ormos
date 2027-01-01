@@ -105,7 +105,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 At its crux, I believe game design is about three things: understanding structure, understanding interconnectivity and, most importantly, understanding people. Today's column digs into an issue that deals with the last one. If you want to understand humans, you have to first understand how we all work. 
+
+</div>
 
 I spend a lot of time in my column talking about psychology. (If you haven't read my [column](https://web.archive.org/web/20100809000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/mr11b) on the psychographic profiles, "Timmy, Johnny, and Spike" I urge you to do so.) I think it's crucial for a game designer to understand how the players think. It's also important, though, to understand how they function. That is why I've chosen today to talk about memory. What does memory have to do with game design? Keep reading.
 

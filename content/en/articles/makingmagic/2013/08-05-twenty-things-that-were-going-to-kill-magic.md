@@ -97,7 +97,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome to 20th Anniversary Week, as we celebrate **Magic**'s big two-oh. As one of the game's historians and the guy who most often gets the mail, I thought I'd use my column to examine some of the bigger changes **Magic** has gone through and how, with each change, there was always the worry that this new thing was going to be the thing that finally killed the game. My plan is to go chronologically.
+
+</div>
 
 ![](https://i.ormos.uk/17/66/1766009ba8e17d6d80ea8a6bc4f3eccea1231920a666ba44e7639440e983a6ec.jpg)  
 

@@ -84,7 +84,11 @@ archive_source:
   sha256: e335aa71623b00590bfbabc0bfb8a4fc98e370860c11b83f70f0ef2cfbe1d204
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hey! This is Steve Sadin and this week I'll be your host for Limited Information.
+
+</div>
 
 For those of you who don't already know me, I'm a New York–based student and **Magic** player. I started playing **Magic** eight years ago and I haven't looked back since. A few weeks after the *Invasion* prerelease I decided to start playing in tournaments regularly. And I do mean regularly. During my first two years of tournament **Magic** I went to 45 of 48 Grudge Match qualifiers (a weekly tournament series very similar to City Champs) Needless to say, I was hooked. 
 

@@ -47,7 +47,11 @@ render_recovery: []
 
 ![Angel Luis Perez Del Pozo](https://i.ormos.uk/af/25/af259379fa8778649b61a4156dc05ce5a9f48e6ff14a0cc733ff8a45ee54bc64.jpg)
 
+<div class="drop-cap">
+
 Round twelve saw a pairing between the top two players in the standings--a grizzled veteran in the midst of the Player of the Year Race and an amateur player who acquired his first Pro Points at the start of play on Friday. Largely on the basis of having won Pro Tour Amsterdam Norway's Nicolai Herzog is tied for third place in the player of the year race--or should we say, "was tied"? Since Kai could be seen prowling the sidelines with a press badge around his neck it is safe to say that Nicolai would be putting a little distance between himself and the German. Both Gabriel Nassif and Rickard Osterberg had fallen back in the standings as well so there was a chance he could pass the two players ahead of him with another Top 8 performance this weekend.
+
+</div>
 
 Nicolai had won his Amsterdam Top 8 table with a green-red monstrosity that featured [Molder Slug](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molder+Slug) and abundant removal. His deck in the fourth draft this weekend was the talk of the tournament. It also featured [Molder Slug](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molder+Slug). It also had the still-undervalued [Panoptic Mirror](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Panoptic+Mirror) along with [Grab the Reins](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grab+the+Reins), [One Dozen Eyes](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=One+Dozen+Eyes), [Barbed Lightning](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barbed+Lightning), and [Electrostatic Bolt](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrostatic+Bolt) to imprint on it. He was 2-0 in his pod and 10-1 overall to this point and a victory this round would almost ensure him of a Top 8 berth. "My deck has proven to be as good as advertised."
 

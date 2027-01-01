@@ -68,7 +68,11 @@ archive_source:
   sha256: 9527471658be0fc50fe18835a49f607c463c99c739249f78653816d15d09a395
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to the latest edition of the **Magic** Top 25 Pro Rankings. The capital city of Santiago, in Chile, was the scene for [the latest Grand Prix](https://web.archive.org/web/20131107000000/https://magic.wizards.com/en/events/coverage/chilean-navas-shows-madcap-skills), where No. 7-ranked Willy Edel looked to work his way up the leaderboard. His 7–2 record on Day One was enough to take him through to Sunday play, and although large Grand Prix can have several hundred Day Two entrants, Edel began Sunday in Santiago in 43rd place. 
+
+</div>
 
 There was a good chance that somebody would make the Top 8 with a 12–3 record, and Edel completed his side of the bargain with a 5–1 Day Two record. Unfortunately, it wasn't enough, and he had to be content with 12th place, netting him 3 Pro Points. This brings him much closer to the two Japanese powerhouses ahead of him in the rankings, Yuuya Watanabe and Shuhei Nakamura.
 

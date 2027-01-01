@@ -68,7 +68,11 @@ archive_source:
   sha256: a9e40094b8ee3a8c2872e88640b1829d300027dcf85bd4aadeae07db3e774681
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The *Avacyn Restored* Event Decks won't be out for a few weeks, but that doesn't mean you can't look at them now. You can look at them... and you can *dream*. We can't take that away from you!
+
+</div>
 
   
 

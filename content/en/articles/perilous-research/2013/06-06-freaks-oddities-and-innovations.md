@@ -201,7 +201,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hello and welcome back to Perilous Research, DailyMTG.com's exclusive **Magic Online** column. The last eight or nine months have been [a hectic time for Standard](https://web.archive.org/web/20130703185029/http://www.wizards.com/magic/magazine/features.aspx?tag=standard%20deck%20compendium). The format seems to change every few weeks. It can be difficult at times to pinpoint the moment of a format shift. Luckily, I've been watching **Magic Online** event results like a hawk and I'm here to give you the scoop. 
+
+</div>
 
 ![](https://i.ormos.uk/c5/9e/c59ef815acac7ba9f552b8c2affd568bb09c9355f3100c4841138280ba6582b0.jpg)
 

@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 So we were sitting around talking about our preview schedule and when we should show certain things, and we got to talking about the theme decks. We [showed the boxes](/en/articles/arcana/2008/06-18-eventide-theme-decks) already, but when should we show the decklists? And then someone came up with this idea: what if we did it *before the Prerelease*? That way most of the cards are just mysterious names that could mean almost anything, and people can come back and look at the lists once the set's fully out there!
+
+</div>
 
 "That sounds great!" we all said, and we broke for lunch. So here we go!
 

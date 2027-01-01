@@ -83,7 +83,11 @@ render_recovery:
   - Gemini Engine
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Let's take a look at Soliton, a 3/4 Artifact Creature from *Scars of Mirrodin*.
+
+</div>
 
   
 

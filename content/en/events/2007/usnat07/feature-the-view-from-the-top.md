@@ -54,7 +54,11 @@ render_recovery:
   - Dark Confidant
   occurrences: 5
 ---
+<div class="drop-cap">
+
 As the second wave of Standard rears its head, I noticed something that I thought was rather interesting. While wandering around the top tables, I came to the sudden realization that this Standard format is rather wide open. In fact, as of Round 12, none of the decks being played made up more than 1/7 of the field. Sure, there were six decks being played that were green, blue, and white, but calling them the same deck is like calling Skies and Stasis the same deck because they both have Islands.
+
+</div>
 
 As I watched the games unfold, I remembered back to the last few years and the major decks represented in the Standard portion of the event. Last year, you had a plethora of decks to choose from. Izzetron, Solar Flare, Snakes, Zoo, Heartbeat, and even Glare were all viable options for the Standard rounds. The previous year had Tooth and Nail, Jushi man, Red Deck Wins, Tron, and even White Weenie. Again, another wide open format.
 

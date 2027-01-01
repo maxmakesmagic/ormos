@@ -74,7 +74,11 @@ render_recovery: []
 
 [Download **Magic Online**](https://web.archive.org/web/20131021000000/https://accounts.onlinegaming.wizards.com/)
 
+<div class="drop-cap">
+
 We are extremely excited to announce the forthcoming **Magic Online**-only set, *Vintage Masters.* We want to share with you what *Vintage Masters* is and the goals of the set, when it will be released, and what you'll find in the set. We think you'll be equally excited!
+
+</div>
 
 ![](https://i.ormos.uk/f9/14/f9140bab86c95f61bdc5e570201c814ecf5f9ac1f04b31bff5d6f5d886e2596c.jpg)
 

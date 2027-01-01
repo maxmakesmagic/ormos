@@ -70,7 +70,11 @@ archive_source:
   sha256: 27a39c230a7b0437690f2b9932c71b5241a6c9457841246f401c2663dddf65ab
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Aleksi Briclot's Vraska the Unseen from [*Return to Ravnica*](https://web.archive.org/web/20120905000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/returntoravnica). You can learn more about Vraska the Unseen (including what the card does) in [today's Uncharted Realms](/en/articles/seriousfun/2012/09-05-the-shadows-of-prahv-part-2). Enjoy.
+
+</div>
 
 [![Vraska the Unseen](https://i.ormos.uk/b4/89/b4899f68f9b687278b849a31e2261e047e9e08ec474348fe373eec2966ade6df.jpg)](https://i.ormos.uk/58/42/584229bf8ae5076d71c5089f03811259e9fe8ad4d73ad78eee59e2b7f548080e.jpg)
 

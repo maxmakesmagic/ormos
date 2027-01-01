@@ -994,7 +994,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hello everyone, and welcome to the Building on a Budget Round Robin extravaganza! As you all know, Building on a Budget is dedicated to building decks that cost 30 tickets or less using **Magic Online**. For the next three weeks, I won't just be evolving one deck—I'll be evolving several! And it won't just be any deck, oh no—it'll be the very decks that I'm testing against!
+
+</div>
 
 Haven't you ever played against someone and seen a deck that was so cool you thought to yourself, "Man, that's a really cool deck—I want to try that!"? Well, that's what the Building on a Budget Round Robin extravaganza (or BoaB Round Robin, for short) is all about! Every tenth game or so, I will switch off decks to use one from one of my previous set of opponents—and then make changes necessary to budgetize the deck, or give it my own personal touch! What better way to get things started than with a reader suggestion?
 

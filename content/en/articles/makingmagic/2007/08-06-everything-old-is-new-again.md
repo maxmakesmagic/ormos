@@ -84,7 +84,11 @@ archive_source:
   sha256: e12bc0ebd4dc227d48cdcdf58ca5b9f5bff2fd837073559f73a8791312eff800
 render_recovery: []
 ---
-Welcometo Old Favorites Week! This week we'll be exploring **Magic**'s tendency to bring back popular things from the past be they cards, mechanics, themes, etc. As "Making **Magic**" is the design column, I'm going to be exploring why design chooses to use something old rather than make something new.
+<div class="drop-cap">
+
+Welcome to Old Favorites Week! This week we'll be exploring **Magic**'s tendency to bring back popular things from the past be they cards, mechanics, themes, etc. As "Making **Magic**" is the design column, I'm going to be exploring why design chooses to use something old rather than make something new.
+
+</div>
 
 But before I get to that juicy topic let me make a quick aside. [Last week](/en/articles/makingmagic/2007/07-30-whats-the-problem) my teaser for this week was: "Join me next week when the onslaught begins." What in the world does that have to do with old favorites? Nothing. But as I like to give you behind-the-scenes glimpses, I thought I'd show you what happened.
 

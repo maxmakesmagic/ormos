@@ -48,7 +48,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/73/a6/73a6a02571886f37761a18513f7a5e689dd16ccd24c98add4cf7f13eb7b38eac.jpg)
 
+<div class="drop-cap">
+
 After battling his way through fifteen rounds of *Return to Ravnica* Limited action, the 2012 Pro Tour Paris champion and team ChannelFireball member found himself in an incredible star-studded Top 8 that featured six Grand Prix champions and two teammates. Ben Stark stuck to his strategy of choice for *Return to Ravnica* Limited, drafting a powerful Golgari deck that featured the highlight cards of the green-black guild, including [Korozda Guildmage](https://web.archive.org/web/20220702213145/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Korozda+Guildmage), [Grisly Salvage](https://web.archive.org/web/20220702213145/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grisly+Salvage), and plenty of creatures with scavenge.
+
+</div>
 
 After battling his way through teammate Tom Martell in the quarter finals and Brian Demars in the semi finals, Ben Stark clashed against Chris Fennell, who played through the entire weekend without a single loss (including the Grand Prix Trial that he won on Friday). There, Ben Stark finally ended Fennell's winning streak, earning himself his first Grand Prix title.
 

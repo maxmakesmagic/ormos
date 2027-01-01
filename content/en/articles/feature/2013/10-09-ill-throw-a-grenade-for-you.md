@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 When I first started playing in PTQs, back in the days of *Onslaught* Block Constructed, Goblins was definitely the boogeyman. The Goblin tribe was the fastest and most resilient of them all, and figuring out how to beat a tide of [Goblin Piledriver](https://web.archive.org/web/20131009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Piledriver)s, [Goblin Warchief](https://web.archive.org/web/20131009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Warchief)s, and [Siege-Gang Commander](https://web.archive.org/web/20131009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege-Gang+Commander)s was first and foremost on everyone's list, both in Block and Standard. It's been some time since Goblins was so feared, and even in Legacy it's not the Tier 1 staple it used to be. 
+
+</div>
 
 ![Goblin Grenade](https://i.ormos.uk/c4/8e/c48eddb797c5cfa699025ffd978eeb060fa5de0ec19a3f08c29910a429215c8b.jpg)
 

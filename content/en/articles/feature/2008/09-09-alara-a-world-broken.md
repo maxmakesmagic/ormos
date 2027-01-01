@@ -76,7 +76,11 @@ archive_source:
   sha256: 239d0ddd503db71b50a9d21c7a1599b79ec8d5909b8b179a927ec7d7c8f64944
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to the official *Shards of Alara* previews on *magicthegathering.com*! I know my fellow R&D members and columnists have been busting at the seams, stuffed so full of secrets that our raggedy coverings could barely hold it all in.
+
+</div>
 
 Now we can finally unleash it all. Feels good.
 

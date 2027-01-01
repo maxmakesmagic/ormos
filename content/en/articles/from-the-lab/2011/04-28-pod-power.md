@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab. As should be evident by now, the **Magic** community has been thrust into the horrific and splendid world of *New Phyrexia*. Such a gruesome and attention-grabbing plane should naturally be filled with gruesome and awesome cards. The fully revealed [Card Image Gallery](https://web.archive.org/web/20140523205939/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/newphyrexia/spoiler) certainly attests to this. Upon reading, scanning, downloading, and salivating over the cards, I admit I am filled with awe. And grue, I suppose.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/ftl/ftl140_enslave.jpg)  
 

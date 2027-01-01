@@ -70,7 +70,11 @@ archive_source:
   sha256: 9f56e42845bf8ad95c0a60995d293c09b7e4e4d63853473cef5ec9e4e00327f9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 From time to time, we like to use Arcana to just highlight an element of **Magic** that's cool. Today, for example, we'd like to draw your attention to [Tomb Hex](https://web.archive.org/web/20100323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tomb+Hex).
+
+</div>
 
 ![Tomb Hex](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tomb+Hex)
 

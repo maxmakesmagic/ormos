@@ -99,7 +99,11 @@ render_recovery:
   - Viridian Corrupter
   occurrences: 33
 ---
+<div class="drop-cap">
+
 I don't know about you, but big spells excite me. Sure, they might not always be the most reliable of things, but when you finally get to cast them, big things happen. Cruel Ultimatum might be the poster child for expensive tournament staples, but plenty of others have succeeded. Genesis Wave has seen moderate play in the past few years. Enduring Ideal was a tournament-winning deck in old Extended. Even Obliterate has seen its fair share of success. That said, none of those cost ten!
+
+</div>
 
  ![Primal Surge](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Primal%20Surge&options=) 
 

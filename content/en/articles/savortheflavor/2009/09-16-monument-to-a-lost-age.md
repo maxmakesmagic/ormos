@@ -103,7 +103,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Pebbles tend to roll the wrong way around here. It's how you know you're getting close. There's an anticipation in the air, an electric sense of dread in your stomach, and absolutely no sound except for the muffled coursing of blood through the veins of your ears, and those pebbles grinding and crawling their way up the jagged granite slopes of Akoum.
+
+</div>
 
 ![](https://i.ormos.uk/a2/8e/a28ef8d46c4e1496c97cf547e10a90cba8145ff20cd8745b5e0269bf55ebbda1.jpg) 
 

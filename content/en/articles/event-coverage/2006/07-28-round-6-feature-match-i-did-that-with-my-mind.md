@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ## Osyp Lebedowicz vs. Michael McGee
 
+<div class="drop-cap">
+
 Mike McGee, one of the most physically unassuming players at U.S. Nationals, sat down across from the one and only Joe Black, who brought not only his love of Friggorid to the table, but his overpowering personality, top-notch game face and *Legions* of screaming fans. Osyp knew he would likely need at least one of the above to give him the edge … which one would be determined by the road hazard that is one Michael McGee.
+
+</div>
 
 ![](https://i.ormos.uk/89/2f/892f295c9547dfeb84466ce77455e773a412c3f67065aa2229b461c1ca7aaf8b.jpg)*Osyp and Mike battled at top speed for most of the match.*
 

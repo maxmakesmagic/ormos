@@ -498,7 +498,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Do you remember the final scene of *Invasion of the Body Snatchers* (1978), when . . .
+
+</div>
 
 Darn. We don't do movie spoilers on this site anymore, do we? (Man, when I get my hands on Rosewater . . .) 
 

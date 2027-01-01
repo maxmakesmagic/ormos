@@ -262,7 +262,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Vintage specialist and reigning Vintage World Champion Steve Menendian is bouncing in his seat before the beginning of his feature match, a bundle of nervous energy under the Pro Tour lights. Appearing on the Pro Tour for the first time under special disposition after his R&D entry into next week's Invitational, Steve's already enjoying his unexpected Valencia stopover, while Japanese veteran Tsuyoshi Fujita seems to be taking the feature match pressure a little more in stride.
+
+</div>
 
 "This is so cool. Win, lose, or draw this is just going to be the coolest. I'm so excited!" Menendian enthuses. "I'm not even supposed to be here today."
 

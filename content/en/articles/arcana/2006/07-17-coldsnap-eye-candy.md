@@ -78,7 +78,11 @@ archive_source:
   sha256: 622221d3ac430847899c80ffc09227c8fd4ec610051fcbd4181fa9a381b9552b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's Snow Week on **magicthegathering.com**. We've taken a look at snowy art of *Ice Age* ([Let it “Snow”](/en/articles/arcana/2003/12-17-let-it-snow)) and pics of WotC's old building under a rare Seattle dusting of the [white stuff](/en/articles/arcana/2004/01-08-snow-covered-wotc), but today it's a straight-up party in your optic nerve: it's all *Coldsnap* art, and lots of it.
+
+</div>
 
 ![adarkar_valkyrie_640](https://i.ormos.uk/f4/54/f454b15296b1e00650a3480f4a8452dff38a7e2332b010ff388b42cb308180f9.jpg)  
 *Adarkar Valkyrie by Jeremy Jarvis*

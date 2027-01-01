@@ -46,7 +46,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/cc/86/cc86b71c9e63832138da3bba319710c52a97f7c09d51ad2c6d1f1d3f32d37154.jpg)
 
-N eal Oliver's weekend started much like the other 4,499 players who signed up to be a part of Grand Prix Las Vegas.
+<div class="drop-cap">
+
+Neal Oliver's weekend started much like the other 4,499 players who signed up to be a part of Grand Prix Las Vegas.
+
+</div>
 
 It ended , however, with Oliver hosting the historic trophy as the last man standing in the largest **Magic** tournament ever held.
 
@@ -949,7 +953,11 @@ Standings
 
  
 
-O liver Neal figured out just how to do what only one other person all weekend could do.
+<div class="drop-cap">
+
+Oliver Neal figured out just how to do what only one other person all weekend could do.
+
+</div>
 
 Beat Steve Cahill's Affinity deck.
 
@@ -989,7 +997,11 @@ It certainly wasn't. And it meant Oliver was on his way to the Top 4 of Grand Pr
 
  
 
-C oming into his first Grand Prix Top 8 appearance , Madison Jones was unsure how to feel about his deck or playing on such a big stage.
+<div class="drop-cap">
+
+Coming into his first Grand Prix Top 8 appearance , Madison Jones was unsure how to feel about his deck or playing on such a big stage.
+
+</div>
 
 "I'm more nervous than excited," the first-time Grand Prix Top 8er said while taking his seat.
 
@@ -1035,7 +1047,11 @@ It turns out, fortunately for him, it does quite a lot.
 
  
 
-A s good as it feels when that perfect card hits at the perfect time, Dusty Ochoa must be feeling really good right now.
+<div class="drop-cap">
+
+As good as it feels when that perfect card hits at the perfect time, Dusty Ochoa must be feeling really good right now.
+
+</div>
 
 Ochoa was able to overcome an incredibly well-timed [Death Cloud](https://web.archive.org/web/20220926155933/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Cloud) for 5 in the final game of a very close match to defeat Jeff Psyhos 2-1. Thanks to the sheer size of this tournament, Psyhos still ends up with a qualification for Pro Tour Theros, even though this loss sends him home in the Quarterfinals.
 
@@ -1067,7 +1083,11 @@ The other two games had their own perfect moments, as well, though less pronounc
 
  
 
+<div class="drop-cap">
+
 I can't help but feel sympathy when I see a person mulligan in every game of a Grand Prix elimination match. Lance Hartbarger may change how I feel about that.
+
+</div>
 
 Hartbarger's three-color [Thallid](https://web.archive.org/web/20220926155933/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thallid) deck was forced to mulligan in each of the three games he played in his Quarterfinals match, but it didn't stop him from putting together the cards he needed to win the match. In the end, it was Justin Nguyen and his BW Rebels deck that I felt sorry for, as he ended Game 3 with a pair of [Amrou Scout](https://web.archive.org/web/20220926155933/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amrou+Scout) s in play, but only three [Plains](https://web.archive.org/web/20220926155933/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains) behind them.
 
@@ -1101,7 +1121,11 @@ After an exciting couple of games to begin, the last game was fairly anticlimact
 
  
 
-I f you ever questioned why cards like [Mothdust Changeling](https://web.archive.org/web/20220926155933/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mothdust+Changeling) are in *Modern Masters*, question no more.
+<div class="drop-cap">
+
+If you ever questioned why cards like [Mothdust Changeling](https://web.archive.org/web/20220926155933/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mothdust+Changeling) are in *Modern Masters*, question no more.
+
+</div>
 
 On the strength of [Bonesplitter](https://web.archive.org/web/20220926155933/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonesplitter) , [Blinkmoth Nexus](https://web.archive.org/web/20220926155933/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinkmoth+Nexus) , and [Mothdust Changeling](https://web.archive.org/web/20220926155933/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mothdust+Changeling) , Neal Oliver managed to win an incredibly thrilling race in to close out his three-game Semifinals match against Dusty Ochoa's three-color green deck.
 
@@ -1133,7 +1157,11 @@ With Ochoa at 10, Oliver put his racing boots on overdrive. The [Pyrite Spellbom
 
  
 
-E ven though the heat was much stronger here in Las Vegas while the sun was still up, the biggest sweat of the weekend came during this match.
+<div class="drop-cap">
+
+Even though the heat was much stronger here in Las Vegas while the sun was still up, the biggest sweat of the weekend came during this match.
+
+</div>
 
 Always tantalizingly close to putting together his [Pestermite](https://web.archive.org/web/20220926155933/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestermite) / [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20220926155933/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker) , combo, Madison Jones managed to cobble together the cards he needed to win despite never making "infinity [Pestermite](https://web.archive.org/web/20220926155933/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestermite) s."
 
@@ -1175,7 +1203,11 @@ In a flurry, he removed the Finks with [Erratic Mutation](https://web.archive.or
 
  
 
-A fter a weekend dominated by big spells, powerful creatures, and the best cards the last 10 years have to offer, it was a flurry of flying [Bonesplitter](https://web.archive.org/web/20220926155933/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonesplitter) -wielding Faeries that ultimately pushed Neal Oliver over the top against Madison Jonas, leaving Oliver as the champion of the largest Grand Prix ever held.
+<div class="drop-cap">
+
+After a weekend dominated by big spells, powerful creatures, and the best cards the last 10 years have to offer, it was a flurry of flying [Bonesplitter](https://web.archive.org/web/20220926155933/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonesplitter) -wielding Faeries that ultimately pushed Neal Oliver over the top against Madison Jonas, leaving Oliver as the champion of the largest Grand Prix ever held.
+
+</div>
 
 Oliver, who nearly dropped after starting the tournament 0-1 with zero byes, rattled off 17 rounds without losing again
 

@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 When I saw Trick's email explaining that this week was Devotion Week, I felt a little guilty. I hadn't done a weekly devotion in years, let alone the daily devotions that were expected during my religious upbringing. Daily devotions, ugly uniforms, and nuns wielding metre sticks[\*](#*) are all powerful memories of my Catholic school upbringing. And now my guilt over abandoning my daily devotions is rising up. Thanks for the reminder, Trick! 
+
+</div>
 
 This week's theme wasn't meant to send us down Memory Lane to the days of cold classrooms and soccer at recess. I'm pretty sure Trick wanted us to focus on **Magic**. Rather than tell you about my experiences with [Pious Kitsune](https://web.archive.org/web/20131203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pious+Kitsune)[1](#1) and [Bloodthirsty Ogre](https://web.archive.org/web/20131203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodthirsty+Ogre),[2](#2) I thought I would focus on the devotion theme in *Theros*, and more specifically, on the fellow with devotion that shines in multiplayer variants. Whether you are playing Two-Headed Giant, Commander, or a basic multiplayer game, the [Gray Merchant of Asphodel](https://web.archive.org/web/20131203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Merchant+of+Asphodel) is a card you need to consider. 
 

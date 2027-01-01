@@ -78,7 +78,11 @@ render_recovery:
   - Stoneforge Mystic
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Here's the art description for Stoneforge Mystic that was given to Mike Bierek:
+
+</div>
 
   
 

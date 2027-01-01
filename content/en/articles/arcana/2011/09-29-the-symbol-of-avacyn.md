@@ -79,7 +79,11 @@ render_recovery:
   - Elder of Laurels
   occurrences: 6
 ---
+<div class="drop-cap">
+
 This is the Symbol of Avacyn:
+
+</div>
 
   
 

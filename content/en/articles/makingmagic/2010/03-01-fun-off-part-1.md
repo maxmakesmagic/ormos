@@ -128,7 +128,13 @@ render_recovery:
   - Damnation
   occurrences: 160
 ---
-![](https://i.ormos.uk/ba/a1/baa12b4aa8b8705ada966e3531a57f30b56275ecbac553f6c3362a9305df1a6a.jpg) The topic of today's column? Fun. I spent some time thinking about how to talk about fun and realized I should do it in a fun manner. (My article [Elegance](/en/articles/makingmagic/2004/10-18-elegance-66) already tried being an article that wasn't what it was preaching—check out my column [An Elegant Response](/en/articles/makingmagic/2004/11-01-an-elegant-response) to see what I was up to.) As I've explained before (in An Elegant Response no less) I tend to write down ideas for columns and then wait for the right place to use them. The technique I'm going to demonstrate today was one of those things I wanted to show off but I didn't know the topic. When I was trying to think of something fun to do, this idea popped up.
+![](https://i.ormos.uk/ba/a1/baa12b4aa8b8705ada966e3531a57f30b56275ecbac553f6c3362a9305df1a6a.jpg)
+
+<div class="drop-cap">
+
+The topic of today's column? Fun. I spent some time thinking about how to talk about fun and realized I should do it in a fun manner. (My article [Elegance](/en/articles/makingmagic/2004/10-18-elegance-66) already tried being an article that wasn't what it was preaching—check out my column [An Elegant Response](/en/articles/makingmagic/2004/11-01-an-elegant-response) to see what I was up to.) As I've explained before (in An Elegant Response no less) I tend to write down ideas for columns and then wait for the right place to use them. The technique I'm going to demonstrate today was one of those things I wanted to show off but I didn't know the topic. When I was trying to think of something fun to do, this idea popped up.
+
+</div>
 
 So what am I up to today? I'm going to talk about fun but I'm going to do so using a cool tool called a face-off. The idea of a face-off is this. Things are hard to judge in isolation. For example, imagine I took a person and photographed them against a white background. Then I ask you whether they are tall. It would be hard to answer. Now, I photograph two people against a white background and ask you who is taller. Much easier.
 

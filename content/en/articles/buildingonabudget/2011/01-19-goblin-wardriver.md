@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Welcome to the first week of *Mirrodin Besieged* previews on **MagicTheGathering.com**. *Mirrodin Besieged* is already shaping up to be one of the most exciting sets in quite a long time, judging by the rapidly expanding [Visual Spoiler](https://web.archive.org/web/20130701194030/https://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/mirrodinbesieged/spoiler). Hero of Bladehold provides a minimum of 7 power the first time it swings, that's pretty impressive for four mana. Now think about curving a [Spectral Procession](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectral+Procession) into it. Thrun, the Last Troll may be the extra push that my [Rage Forger](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rage+Forger) deck needed to succeed in Extended. (Anyone else notice that guy was a Shaman?) Glissa, the Traitor will let me win every creature attrition war by looping [Executioner's Capsule](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Executioner%27s+Capsule). The preview season has only just begun and there's already a whole new world of strategic options for every type of deck-builder. 
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/boab/boab126_2Cards1.jpg)  
 

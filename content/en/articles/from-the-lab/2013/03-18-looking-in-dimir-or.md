@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Hey, how did you get in here? Never mind, just go away. I'm working on some very secret projects today, and I can't have you snooping around the Lab. Go on, leave. Get out. Shoo. There's nothing to see here.
+
+</div>
 
 All right, now that that's taken care of... wait, you're still here? I thought I told you to go away. \*Sigh\* I'm not going to get rid of you, am I? Well then, I guess I might as well show you my latest projects. You can't tell anyone, though. The guild of shadows would be very unhappy if word got out about my little experiments.
 

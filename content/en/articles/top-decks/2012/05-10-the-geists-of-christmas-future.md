@@ -190,7 +190,11 @@ render_recovery:
   - Host of Herons
   occurrences: 271
 ---
+<div class="drop-cap">
+
 Last week [here on Top Decks](/en/articles/top-decks/2012/05-03-the-geists-of-christmas-past-and-present), we looked at some of the existing archetypes of the *Innistrad*-*Dark Ascension* two-thirds iteration of *Innistrad* Block... the so-called "Geists of Christmas Past and Present."
+
+</div>
 
 ![](https://i.ormos.uk/e1/a0/e1a05b52b1d7f9155ea431e7d44b702f02d30a6e48b2759fda2916e1c1ee6def.jpg)
 

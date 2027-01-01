@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 17
 ---
+<div class="drop-cap">
+
 Your mission was to send me brand new post-*Theros* Standard decks to critique—and you all certainly did not disappoint! There were some quite impressive decks sent along, and the one I ended up choosing *really* caught my eye as unique and interesting. I'm excited to show it off!
+
+</div>
 
 But first, a brief lesson on Chimeras.
 

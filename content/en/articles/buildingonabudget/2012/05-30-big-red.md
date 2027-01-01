@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Last week, I made a budget alternative to the powerful Dunkpod deck that went undefeated on the first day of [Grand Prix Minneapolis](https://web.archive.org/web/20120530000000/http://magic.wizards.com/en/events/coverage/calcano-triumphant-aberrant-delver-deck). This powerful new archetype, designed by Leif Torgerson, approaches the Standard metagame from a unique angle. The deck has a lot of powerful synergy and it's likely to produce more impressive results in the coming weeks. Torgerson gave the deck to a few of his friends, one of whom won a qualifier on Friday night and another, Chris Schafer, managed to [post a 9–0 finish](/en/articles/event-coverage/2012/05-19-grand-prix-minneapolis-day-2-coverage) in the first day of competition.
+
+</div>
 
 ![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/images/magic/daily/boab/boab197_tum.jpg)
 

@@ -63,7 +63,11 @@ archive_source:
   sha256: a966908ba891790607309922f22e71b49f976f39cff39823e4da0862ed6a5c09
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features David Rapoza's [Angelic Skirmisher](https://web.archive.org/web/20130313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angelic+Skirmisher) from *Gatecrash*. Enjoy.
+
+</div>
 
 <table><tbody><tr><td><a href="https://i.ormos.uk/c8/91/c89127b2b89d793e6c3d80afe2fde4d36167060dc455bc1d650b594c9b843e0a.jpg"><img alt="Angelic Skirmisher" src="https://i.ormos.uk/2c/1c/2c1cc9d056be814a9363e89dea6032da15acf650ffb56890db1de29e2eb73a41.jpg"></a></td>&#10;			<td> </td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

@@ -506,7 +506,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/3d/46/3d46035246c5687a62760c6d1eb8d1f15a0d990ccd26f596802d906a897698c3.jpg)
 
+<div class="drop-cap">
+
 It doesn't seem like all that long ago that I started going to **Magic** tournaments in earnest. I had gotten my first taste of the PTQs back in 1996, and I was a bit hooked. I wanted more. In one auspicious event back in early 1997 there was a big PTQ in far off Minneapolis, and no one wanted to go. Spurred on by my good friend Kevin, I decided to take a Greyhound to the event and I negotiated the city buses to Dreamers.
+
+</div>
 
 It was an auspicious event for many reasons. One of the biggest and brightest was beginning a deck collaboration with soon-to-be genius Brian Kowal. Kowal and I would make a lot of decks together and separately, but it was the feedback and advice that we gave each other that would help shape a lot of each of our most successful decks. Also exciting for me that weekend was getting within a stone's throw of Top 8 with my mono-green control deck, Green Machine.
 

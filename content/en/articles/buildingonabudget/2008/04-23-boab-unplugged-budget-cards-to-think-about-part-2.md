@@ -84,7 +84,11 @@ archive_source:
   sha256: e3623589e452c3d3da4848c8bba26a29352d7808b72b6980c6551b3ef1f474f3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello everyone, and welcome back to Building on a Budget! We're currently in intermission for the Building on a Budget Round Robin, which will resume in two weeks (hooray for **Magic Online** **III**!). In [last week's article](/en/articles/buildingonabudget/2008/04-16-boab-unplugged-budget-cards-to-think-about-part-1), I went over some cards that I had *thought* about using in decks over the past couple of years, but had not found time to either include or build around. In this week's article, I take a look at cards from *Time Spiral*, *Coldsnap*, and *Tenth Edition*, and give my thoughts on each!
+
+</div>
 
 ### *Time Spiral*
 

@@ -67,7 +67,11 @@ render_recovery:
   - Hedron Crab
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Jesper Ejsing's Hedron Crab art from *Zendikar*. Enjoy.
+
+</div>
 
   
   

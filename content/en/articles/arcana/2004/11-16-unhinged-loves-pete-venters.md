@@ -110,7 +110,11 @@ render_recovery:
   - Pete Venters
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Here's the art for an upcoming *[Unhinged](https://web.archive.org/web/20090615195504/http://www.wizards.com/Magic/TCG/Article.aspx?x=magic/expansion/unh)* card illustrated by Pete Venters. As you might realize, it's full of elements from other **Magic** cards -- cards that were *also* illustrated by Pete Venters.
+
+</div>
 
 ![Lots of art by Pete Venters](https://i.ormos.uk/9b/7d/9b7d33cb5cdc91fa96f52878e3ff0ef930ca83d8fc2a55d89af6c3d83f4b7416.jpg)\
  *Art by Pete Venters -- Like, lots of it*

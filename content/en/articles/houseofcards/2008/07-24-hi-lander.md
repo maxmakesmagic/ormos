@@ -1198,7 +1198,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 There comes a time in every young man’s life when he asks, “Mom, have I gone through puberty yet?” And if your family is anything like my family, she’ll answer with a laugh. “Of course you have! And now that you’re a man, you have special new tasks around the house.” Then she stabbed me through the eye with a baking roller. So began one man’s journey into the Australian Outback. A lifelong obsession with wombats was born out of terrible fear and fury. Rabies shots ensued. It was all that, and a bag of chips.
+
+</div>
 
 This has absolutely nothing to do with anything. I’m just tapping the words, so you don’t have to!
 

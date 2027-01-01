@@ -67,7 +67,11 @@ archive_source:
   sha256: 4944c6cb6e08b47c4d7630fde8846b556100333ca039da13632eb73ff7b1c7c3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The early-summer Premier Event schedule came to a close last weekend at [Grand Prix–Manila](https://web.archive.org/web/20100617000000/https://magic.wizards.com/en/events/coverage/nakada-emerges-unscathed-manila), which was won by Naoki Nakada of Japan with an [Eldrazi Conscription](https://web.archive.org/web/20100617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Conscription+) Bant deck that defeated Taufik Indrakesuma's [Polymorph](https://web.archive.org/web/20100617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polymorph+) deck despite Taufik landing [Emrakul, the Aeons Torn](https://web.archive.org/web/20100617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn) in play in all three games. Check out the Top 32 Standard lists below, along with lists from nine Pro Tour–Amsterdam qualifiers, six National Qualifiers from Japan, and the usual horde of **Magic Online** decks. There are plenty of Standard options to choose from as you continue to prepare for National Qualifiers and National Championships over the next three months.
+
+</div>
 
 *   **Grand Prix–Manila (Standard)**
 

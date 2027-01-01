@@ -76,7 +76,11 @@ archive_source:
   sha256: 29e3b8d0fa0db90efea1130553705b4592649bcfc059c8ec446316e9063a18a9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello! My R&D title is now experience designer, so I thought I would spend an article on the idea of development from that perspective. What does an experience designer do, you may ask? I spend the vast bulk of my time (and some of the time of other developers, designers, editors, creative writers, artists, marketers, production specialists, sales/trade reps, and many more!) working to provide in-store experiences like:
+
+</div>
 
 *   The *Return to Ravnica*/*Gatecrash* Prerelease Packs;
 *   The slightly-different-but-still-awesome *Dragon's Maze* Prerelease Packs, along with the Implicit Maze–running activity;

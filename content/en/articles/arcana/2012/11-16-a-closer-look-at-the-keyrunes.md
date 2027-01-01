@@ -68,7 +68,11 @@ archive_source:
   sha256: 295a621efdad727f17809d364fbc66e44aa5fe9f17f348cfff6c80b0429c5706
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The five keyrunes are literally emblematic of their guilds. Let's learn more about them, through the magic of art descriptions and finished art!
+
+</div>
 
 ### Azorius
 

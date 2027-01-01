@@ -71,7 +71,11 @@ archive_source:
   sha256: 7933c351c972cfa12457e76d7bb393e5e5fbc09573f540d2ab1a8552cfe8947e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hey! It's the Wednesday before the ***Magic** 2011* Prerelease! So how would you like to see the entire set *today*? That was a rhetorical question. It was intended as a way to seamlessly transition into the news that every card is now visible in the [***Magic** 2011* Product Section](https://web.archive.org/web/20100707000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/magic2011)!
+
+</div>
 
 Before you rush off, remember that there's also a new wallpaper. And the ***Magic** 2011* Prerelease on July 10-11. And would it kill you to eat some fruits and vegetables occasionally? Okay, now go hit the Visual Spoiler. Enjoy!
 

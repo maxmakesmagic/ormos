@@ -1358,7 +1358,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 *Coldsnap* will hit the Constructed universe later this month, a changed projected by many to transform our metagame of Guild-stamped Karoos and Kamigawa Block Dragons into a snowstorm of Scrying Sheets and a tangle Ohran Vipers for the remaining National Championships competitors... but not yet. You might expect the format, which has been essentially unchanged since the Regional Championships back in May, to remain static because of the incoming and irresistible format alteration, but the fluctuations between different National Championship Top 8s from week to week indicate that this is anything but true.
+
+</div>
 
 <table><tbody><tr><td><img alt="Ohran_Viper" src="https://i.ormos.uk/15/80/1580f2fd0ef5e0b825f11b3a3c44ed48c032422c06fbfc31fe00a61ddf7f4c39.jpg"><br><i>The shape of things to come?</i></td>&#10;</tr>&#10;</tbody></table>
 

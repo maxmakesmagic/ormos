@@ -265,7 +265,11 @@ render_recovery:
   - Ponder
   occurrences: 416
 ---
+<div class="drop-cap">
+
 This past weekend in [Chiba, Japan](/en/events/2010/worlds10/theres-no-jace-like-guillaume) gave us, perhaps, the most exciting cap to a year of professional **Magic**, ever. The crowning of Guillaume Matignon via a star-studded Top 8 was awesome ... But the weekend (and the process of making Top 8) was much more than just picking a blue-black deck. Over the course of poring over each and every letter and syllable of story and Hagon-podcast has taught me a ton. Here are the top 10 things that I took away:
+
+</div>
 
 ### 10\. The Right Number of Creatures to Play in Standard is *Six*: Three Sea Gate Oracles and Three Grave Titans
 

@@ -1095,7 +1095,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Durant les deux semaines précédentes, nous avons jeté un œil aux six premières tribus de *Lorwyn*, en les notant selon plusieurs critères : 
+
+</div>
 
 *   Stratégie : Quel est le but de la tribu en termes de jeu, et dans quelle mesure est-il approprié dans les parties en multijoueurs ?
 *   Polyvalence : La tribu est-elle limitée à cette stratégie (par exemple uniquement attaquer, ou bien chercher à bloquer l’adversaire), ou peut-elle gagner de différentes façons ?

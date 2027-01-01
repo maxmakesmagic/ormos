@@ -52,7 +52,11 @@ archive_source:
   sha256: eb15bdeacf3fecbc4420d991caa515f8be6112dec7bebe564d61432a21de7a12
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You may be familiar withe the *Mirrodin Besieged* card [Unnatural Predation](https://web.archive.org/web/20110217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unnatural+Predation). Then again, you may not. How would I know? Just to be safe, here it is.
+
+</div>
 
 ![Unnatural Predation](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Unnatural+Predation)
 

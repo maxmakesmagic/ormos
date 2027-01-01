@@ -43,7 +43,11 @@ archive_source:
   sha256: f0e4e1e550264dd326bed84458e8b43bd94cc1e48731748f7cb16d7aba1f25a7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When we got hold of our first W/U Heroic deck on Friday, Zac Hill began to effuse over how "gas" and "DI" the deck looked on paper.
+
+</div>
 
 "I honestly don't see how this deck loses to anything ever," he said without a hint of hyperbole.
 

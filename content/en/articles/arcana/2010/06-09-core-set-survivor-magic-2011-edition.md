@@ -90,7 +90,11 @@ render_recovery:
   - Click here
   occurrences: 3
 ---
+<div class="drop-cap">
+
 L[ast Friday](/en/articles/latestdevelopments/2010/06-04-core-samples), Tom LaPille asked three questions at the end of Latest Developments. Well, he technically asked four, but the last three are the ones we're talking about today:
+
+</div>
 
 *   Precisely eight cards have appeared in every core set from *Alpha* through *Magic 2010*. How many of these eight do you think will be in *Magic 2011*?
 *   Which of the eight cards are you most confident will be IN *Magic 2011*?

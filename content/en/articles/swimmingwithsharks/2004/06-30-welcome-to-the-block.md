@@ -1424,7 +1424,11 @@ render_recovery:
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/8e/61/8e6107f8a8aca845b97516a8c94a659ca16bd78823ebacfed85d708f8eb111b7.jpg"><br><i>Marco Cirigliano, 2nd place GP Zurich ‘04</i></td></tr></tbody></table>
 
+<div class="drop-cap">
+
 Last week I managed to snag the decklists from a Grand Prix Trial that was held during US Nationals weekend. It was the first glimpse inside the new block constructed format that was born from the introduction of *Fifth Dawn* and the banning of Skullclamp. It was sort of a spring training for the PTQ season that got underway this past weekend. Not only was there a Grand Prix that was held in [Zurich](/en/events/2004/gpzur04/live-coverage-of-2004-grand-prix-zurich-4) but there were PTQs and Grand Prix Trials held as well. I happened to be at Origins this past weekend, which was the site of two PTQs and I managed to grab the Top 8 decklists from both events. These lists and the Top 8 from Zurich should give you a good idea of what to expect at your local PTQs and Trials.
+
+</div>
 
 The most interesting development over the weekend was the second place deck from Grand Prix Zurich—a blue-green concoction with some countermagic and Crystal Shard. The deck plays like a block version of the green-white slide deck from Standard. It can cast Shaman every turn, Witness up anything at will, dig out all the land in the deck with Solemn Simulacrum, and ping with Triskelion all the live long day. 
 

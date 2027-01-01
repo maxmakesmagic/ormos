@@ -94,7 +94,11 @@ render_recovery:
 ---
 * * *
 
-T this week's desktop wallpaper is Stephan Martiniere's **[Island](https://web.archive.org/web/20060623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)** from the *Ravnica* set. Enjoy.
+<div class="drop-cap">
+
+This week's desktop wallpaper is Stephan Martiniere's **[Island](https://web.archive.org/web/20060623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)** from the *Ravnica* set. Enjoy.
+
+</div>
 
   
 

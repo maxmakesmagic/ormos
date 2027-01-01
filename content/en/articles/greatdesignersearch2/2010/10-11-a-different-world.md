@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: d14d50f6541b3608441d8ee71de5d424e1bcebe880bd35aff44e61e9347bbafc
 ---
+<div class="drop-cap">
+
 Last Wednesday, we started our search for the eight finalists for The Great Designer Search 2 ([GDS2](/en/articles/greatdesignersearch2/2010/10-06-the-great-designer-search-2-essay-questions)). The first test was a ten-question essay test. The next test, to be taken this week, is a fifty question multiple-choice test. Around one hundred applicants are going to advance to the third test, a design test. A big part of this test is that we're asking each applicant to give us an idea for a **Magic** world. Today's column is partly to help them understand how to build a **Magic** world and partly to let all of you get some insight into a very important aspect of **Magic** design.
+
+</div>
 
 ![](https://i.ormos.uk/5e/de/5ede02836f681b499142a989409534b5e633bdfce12af1d7a533cf9ddafea3ea.jpg)  
 

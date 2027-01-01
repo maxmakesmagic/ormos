@@ -79,7 +79,13 @@ render_recovery:
   - Skyhunter Patrol
   occurrences: 30
 ---
-![](https://i.ormos.uk/93/54/9354fd2811ec340ec4a626d4faf75ef96c46087ac895dadb1b52bb1c1079ed82.jpg) Way back in GP Florence Kai Budde dumped an unhappy Stephano Fiore out of the top 8 in the last round of the swiss. A different Italian and a different Fiori but the stakes are still high. Both players need to win out and Budde's task is going to be hard as his opponent has 3 Spikeshot Goblin. 
+![](https://i.ormos.uk/93/54/9354fd2811ec340ec4a626d4faf75ef96c46087ac895dadb1b52bb1c1079ed82.jpg)
+
+<div class="drop-cap">
+
+Way back in GP Florence Kai Budde dumped an unhappy Stephano Fiore out of the top 8 in the last round of the swiss. A different Italian and a different Fiori but the stakes are still high. Both players need to win out and Budde's task is going to be hard as his opponent has 3 Spikeshot Goblin.
+
+</div>
 
 Budde won the coin flip and elected to go first. He did nothing exciting until turn 3 when he dropped a Neurok Spy. Fiori trumped that by dropping a Shrieker with two artifact lands and a Talisman in play.
 

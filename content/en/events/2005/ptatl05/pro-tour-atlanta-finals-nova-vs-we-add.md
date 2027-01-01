@@ -77,7 +77,11 @@ render_recovery:
   - Kami of Lunacy
   occurrences: 47
 ---
+<div class="drop-cap">
+
 Honestly . . . who do you think is going to win this match?
+
+</div>
 
 Now I know what you are thinking, but just because you haven't heard of Adam Chambers before this weekend don't assume this is a slam dunk for the much more experienced -- and Kobe jersey-wearing -- Gabriel Nassif. 
 

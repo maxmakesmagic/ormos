@@ -518,7 +518,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 I hope you all had a nice relaxing holiday season and a great New Year too. I also hope that all of you ***Magic** Online* users were able to take advantage of the awesome “Nix Tix” draft queues over the festive season as I myself did. Drafting for prizes at just the bare cost of the product seems like a fine idea to me and I hope we see it come back again soon.
+
+</div>
 
 This is a tricky time for limited strategy as we're on the cusp of two different limited formats right now. *Betrayers of Kamigawa* is just around the corner and its arrival will obviously have a big impact on limited play. On top of that *Champions* has been discussed in depth for over three months now so there's always a danger of duplicating information that's already been examined in depth. 
 

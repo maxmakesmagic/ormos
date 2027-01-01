@@ -76,7 +76,11 @@ archive_source:
   sha256: 0a3d0310f6f9145c7557c4802f7d45ac49799188169360de962ccb4fff3b8dc3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 A few weeks ago, I blew through some formats your play group could try for a fresh multiplayer experience. Today, I’m going to focus on an entirely new format that grew out of one or more of those.
+
+</div>
 
 “Mercenaries” began when I started to build a “Deck of Many Things” – an independent deck throws random effects at the group, under certain conditions. I found myself using more and more creatures, like [Marble Titan](https://web.archive.org/web/20030701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Marble+Titan) and [Crater Hellion](https://web.archive.org/web/20030701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crater+Hellion), that didn’t currently reside in any deck.
 

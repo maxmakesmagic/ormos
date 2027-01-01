@@ -72,7 +72,11 @@ archive_source:
   sha256: 25de4e18092f544ce62324a7dfed41f38cf0b7239ef3ecc3d743a4358be5a83a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When Scott Johns told me this column might become available for a new writer, I was pretty excited. Not only has ***Magic** Online* been my primary outlet for the game over the past couple of years while I was living and working in Germany (which, as everyone knows, has no **Magic** scene whatsoever), it is also a place where the true spirit of the game thrives – the spirit of casual play.
+
+</div>
 
 ![](https://i.ormos.uk/e7/06/e706551e13809e4d20876b8961c015794c76b8127eed8f1087a7835df51e7c44.jpg)
 

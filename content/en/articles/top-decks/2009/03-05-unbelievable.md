@@ -215,7 +215,11 @@ render_recovery:
 ---
 [![](https://i.ormos.uk/44/37/4437799b50577e7100a8fbc2a8c23043eb3538a3b306967642bcf7df74b62216.jpg)](/en/events/2009/kyoto09/pro-tourkyoto-event-information)
 
+<div class="drop-cap">
+
 Frankly, there wasn't much about last week's [Pro Tour–Kyoto](/en/events/2009/ptkyo09/nassif-the-greater-power) that *was* believable. The whole thing—from a storyline perspective, looking at the Constructed finishes—seems like a burgeoning bundle of lies, half-truths, and tall tales borne from the massive hyperbole engines cranking and churning in the bowels of Osyp Lebedowicz's Astral Slide-producing New Jersey basement.
+
+</div>
 
 But nope.
 

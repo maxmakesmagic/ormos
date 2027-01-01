@@ -67,7 +67,11 @@ archive_source:
   sha256: 5b4edbca243921cb9179996d75a46f527f9b8a496c883020bd5c375c0975bd58
 render_recovery: []
 ---
+<div class="drop-cap">
+
  *Theros* is coming. 
+
+</div>
 
   
 

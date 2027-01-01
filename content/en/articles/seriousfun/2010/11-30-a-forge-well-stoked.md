@@ -151,7 +151,11 @@ render_recovery:
   - Summoner's Egg
   occurrences: 132
 ---
+<div class="drop-cap">
+
 When *Mirrodin* first arrived I was pretty awestruck. A bountiful abundance of artifacts, many with unique and interesting effects, occupied my mind like no other set had yet. While some of these ideas turned out to be a bit more than bargained for, in the shadow of affinity was imprint doing its own thing and not bothering anyone.
+
+</div>
 
 ![](https://i.ormos.uk/d9/c2/d9c2c98d5a3cc8fc5d2f118282a385743e46a12d089ebb6517d16c7256a8805e.jpg)
 

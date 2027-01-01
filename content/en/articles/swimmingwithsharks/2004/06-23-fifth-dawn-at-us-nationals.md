@@ -1206,7 +1206,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 I am so tired.
+
+</div>
 
 US Nationals was a blast. I had a great time hanging out with friends, watching people I like do well, and working on the brand-spanking new coverage blog. For those of you who haven't looked at [the coverage](/en/events/2004/usnat04/live-coverage-of-2004-united-states-national-championship) yet I definitely recommend doing so. In addition to the traditional coverage we normally do, the blog allowed us to cover other aspects of the event. This meant we could share funny stories, reintroduce photo journalism to the coverage, and even talk about significant side events and tournaments going on other than the main event.
 

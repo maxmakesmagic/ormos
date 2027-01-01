@@ -76,7 +76,11 @@ render_recovery:
   - Ornithopter
   occurrences: 8
 ---
+<div class="drop-cap">
+
 Hey! Let's talk Ornithopters! They've been around almost as long as **Magic**, having appeared originally in *Antiquities*, when Amy Weber provided this basic blueprint.
+
+</div>
 
 ![](https://i.ormos.uk/d7/b9/d7b9217256882f06696b6ab79ed090990df94ece9c2351bf1916c57fb49691a8.jpg) 
 

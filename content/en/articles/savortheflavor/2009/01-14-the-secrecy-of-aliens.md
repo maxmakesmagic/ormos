@@ -77,7 +77,11 @@ archive_source:
 ---
 ![](https://i.ormos.uk/dd/1a/dd1ad4ff2a198b3bef1e52766d9584b869e275df4fa3b5f3d2a18b5ba0c41363.jpg)
 
+<div class="drop-cap">
+
 Every year across the world, thousands of sightings of unidentified flying objects (UFOs) are reported. Eyewitnesses report seeing strange lights in the sky, oblong objects moving irregularly along the horizon, inexplicable radar blips, or other strange occurrences. Almost all of these cases can be explained by conventional phenomena, but many each year go unexplained. In these murkier cases, where facts are insufficient, belief often takes over. Some see coincidence, merely a set of unusual but natural circumstances made mysterious by limited observation. Some see evidence for human intervention, the results of an elaborate hoax or even a government cover-up. Others see proof of extraterrestrial life, of visitors from another world.
+
+</div>
 
 My question is: what do the *aliens* think about this?
 

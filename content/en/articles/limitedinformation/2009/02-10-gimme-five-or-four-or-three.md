@@ -76,7 +76,11 @@ archive_source:
   sha256: e4fc357c26ade042fe6a7ea65da9855c82c978ce76cd4e3fbe4f621447778222
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When I opened my Prerelease Sealed Deck, the very first *Conflux* domain card that I saw was [Worldly Counsel](https://web.archive.org/web/20090210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worldly+Counsel). 
+
+</div>
 
 ![Worldly Counsel](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Worldly+Counsel)
 

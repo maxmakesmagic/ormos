@@ -76,7 +76,11 @@ archive_source:
   sha256: f431efe272ea3eb90966a7250348a1e1a8b9de41f81a0d506a3a519f549650c1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Veteran readers of mine will appreciate that I am something of a living archive when it comes to the most essential elements of the **Magic** cultural lexicon. I was around for "mise," "tings," "gas," "DI," "inf," and innumerable other sayings and phrases that make absolutely no sense whatsoever.
+
+</div>
 
 ![](https://i.ormos.uk/30/cb/30cb2ee196a924399330fa2a47151de5ae4fe32078e842f2f744b0631e810d48.jpg)  
 

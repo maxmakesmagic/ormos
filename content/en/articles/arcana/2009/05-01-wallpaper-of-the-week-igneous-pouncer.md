@@ -67,7 +67,11 @@ render_recovery:
   - Igneous Pouncer
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Chippy's Igneous Pouncer from *Alara Reborn*. Enjoy.
+
+</div>
 
   
 

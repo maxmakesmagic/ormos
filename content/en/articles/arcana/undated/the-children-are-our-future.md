@@ -77,7 +77,11 @@ render_recovery:
   - Jace Beleren
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The other week, Wizards of the Coast participated in Take Your Children to Work Day. The children seemed to enjoy spending the day at a game company, which isn't much of a surprise, really.
+
+</div>
 
 One of their activities was to design a **Magic** card, and we think the cards they came up with are pretty interesting. Mark Rosewater took each group (8-10 years old and 11-17) and showed them twenty potential pieces of art. Once the art was picked by the group, they named the card. From there, they selected a creature type, a power and toughness, a mechanic, and flavor text. Finally, they came up with the card's mana cost, which is where Mark provided the most guidance.
 

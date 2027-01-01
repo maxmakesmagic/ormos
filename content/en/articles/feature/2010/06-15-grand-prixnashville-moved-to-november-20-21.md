@@ -71,7 +71,11 @@ archive_source:
   sha256: 972eaff71c498c4b74ff16097cf141eae7b50d4498cb85827201dcb33db38c23
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Due to water damage at the Gaylord Opryland Resort and Convention Center from during last month's flooding in Tennessee, Grand Prix–Nashville has been pushed back one week to November 20-21, 2010 to allow for repairs to be completed at the event site.
+
+</div>
 
 The Grand Prix will still take place at the Gaylord Opryland Resort and Convention Center. Registration and last-chance Grand Prix Trials will take place Friday, November 19. You will also be able to register Saturday morning before the main event begins.
 

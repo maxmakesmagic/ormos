@@ -54,7 +54,11 @@ render_recovery: []
 ---
 ![You Make the Mirage Theme Deck](https://i.ormos.uk/d1/72/d1727ae3697fa06f35f02874c5057ac6c2acf8b4a87697047451d18195855d92.jpg)
 
+<div class="drop-cap">
+
 The color pair vote went up on [October 6th](/en/articles/feature/2005/10-06-you-make-the-mirage-theme-deck), and the results are in: Red/Blue is our winner!
+
+</div>
 
 <table><thead><tr><td colspan="3"><b>Theme deck color vote </b></td>&#10;		</tr></thead><tbody><tr><td><img src="/assets/mana/red.svg" alt="Red mana"><img src="/assets/mana/blue.svg" alt="Blue mana"> Red/Blue</td>&#10;			<td>4112</td>&#10;			<td>25.7%</td>&#10;		</tr><tr><td><img src="/assets/mana/red.svg" alt="Red mana"><img src="/assets/mana/green.svg" alt="Green mana"> Red/Green</td>&#10;			<td>3635</td>&#10;			<td>22.7%</td>&#10;		</tr><tr><td><img src="/assets/mana/green.svg" alt="Green mana"><img src="/assets/mana/blue.svg" alt="Blue mana"> Green/Blue</td>&#10;			<td>3130</td>&#10;			<td>19.6%</td>&#10;		</tr><tr><td><img src="/assets/mana/white.svg" alt="White mana"><img src="/assets/mana/red.svg" alt="Red mana"> White/Red</td>&#10;			<td>2570</td>&#10;			<td>16.1%</td>&#10;		</tr><tr><td><img src="/assets/mana/white.svg" alt="White mana"><img src="/assets/mana/blue.svg" alt="Blue mana"> White/Blue</td>&#10;			<td>2551</td>&#10;			<td>15.9%</td>&#10;		</tr><tr><td><b>Total</b></td>&#10;			<td><b>15998</b></td>&#10;			<td><b>100.0%</b></td>&#10;		</tr></tbody></table>
 

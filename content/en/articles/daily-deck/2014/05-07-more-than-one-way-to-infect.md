@@ -107,7 +107,11 @@ render_recovery:
   - Pithing Needle
   occurrences: 33
 ---
+<div class="drop-cap">
+
 Infect decks have been a part of Modern since its inception. Sam Black used the currently banned Blazing Shoal to get a 10-power infect creature as early as the second turn to a semifinal appearance at [Pro Tour Philadelphia](/en/events/2011/ptphi11/estratti-starts-modern-revolution-in-philly). Ari Lax made a deep run at [Pro Tour *Return to Ravnica*](/en/events/2012/ptrtr12/cifka-savors-pro-tour-breakfast-of-champions) with a BUG version that used green pump spells to quickly assemble ten poison counters. 
+
+</div>
 
  ![Phyrexian Crusader](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Phyrexian%20Crusader&options=) 
 

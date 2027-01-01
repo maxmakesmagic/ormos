@@ -159,7 +159,11 @@ render_recovery:
   - Grizzly Bears
   occurrences: 157
 ---
+<div class="drop-cap">
+
 Salutations and welcome to unofficial Sliver Week! Or, at least, my *Premium Deck Series: Slivers* article. I've been asked to share with you a behind-the-scenes account of the **Magic** R&D process that went into creating the *Premium Deck Series: Slivers* product.
+
+</div>
 
 ![](https://i.ormos.uk/d0/72/d0725e8026e8ad6559e0be207accc93f2a80d44fee36c45543d845b9735eef3d.jpg) 
 

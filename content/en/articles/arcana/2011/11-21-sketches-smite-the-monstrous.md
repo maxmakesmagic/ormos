@@ -77,7 +77,11 @@ render_recovery:
   - Smite the Monstrous
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Welcome back to another edition of Sketches! Today we're looking at a card from *Innistrad* that presented the creative team with a number of choices: Jason Felix's Smite the Monstrous.
+
+</div>
 
 ### Artist Portfolio
 

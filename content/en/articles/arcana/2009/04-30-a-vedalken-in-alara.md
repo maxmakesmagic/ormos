@@ -83,7 +83,11 @@ render_recovery:
     card text.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Not everyone affected by the Reborning of Alara is unhappy about it. Take this woman:
+
+</div>
 
  ![Vedalken Heretic](https://i.ormos.uk/d7/3b/d73b0482f9a50931e376c18f446726667241013936982e0881aa5019c1dab901.jpg)
 

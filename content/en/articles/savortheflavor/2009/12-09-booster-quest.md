@@ -76,7 +76,11 @@ archive_source:
   sha256: e47b35bb5b9e14fe35ca684974fdb4a1d6943d486a065517ba1e101a9c63f32f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There's a certain adventurous romance to the booster pack. It's a locked chest, a hoard of arcane loot sealed up in that crinkly wrapper. While it sits there, the booster's contents remain guessed-at and hoped-for but never truly known, until its mylar hinges give way and its treasures spill out. Apropos for Zendikar, the act of opening a booster pack is a kind of journey, a voyage from anticipation to revelation, from spoilers to spoils.
+
+</div>
 
 Today we celebrate that journey with a new game: BOOSTER QUEST!
 

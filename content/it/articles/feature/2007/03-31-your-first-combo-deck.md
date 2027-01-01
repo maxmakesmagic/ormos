@@ -676,7 +676,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Savannah Lions" src="https://i.ormos.uk/6c/c2/6cc2068b4ee5375e881d453762298001e49f3087508adcd0e0c7b634ba43457b.jpg"></a></figure>
 
+<div class="drop-cap">
+
 Immagina che il tuo avversario giochi un mazzo aggro: un mazzo bianco-rosso con creature, per esempio. Gioca un Leone della Savana al primo turno e altri due Leoni al secondo turno. Ha una mano ricca di spari, mentre tu non fai nulla nei primi due turni. Non fai nulla neanche nel terzo turno. I tuoi punti vita scendono velocemente e il tuo avversario non ha dubbi sulla sua veloce vittoria.
+
+</div>
 
 Tuttavia, la sua partita finisce qui.
 

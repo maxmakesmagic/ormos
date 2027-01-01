@@ -68,7 +68,11 @@ archive_source:
   sha256: e5bfaf72bf3d87ee74190761d22f4b7147722b5e8838f145ed22fb65dca9247d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Today, we hand over Arcana to **Magic** art director Jeremy Jarvis. Take it away, JJ!
+
+</div>
 
 It's fairly well known that I vary the group of illustrators working on a new setting from the last to help visually set the tone for the new plane. Here are some names new to **Magic** with *Zendikar* to keep an eye out for:
 

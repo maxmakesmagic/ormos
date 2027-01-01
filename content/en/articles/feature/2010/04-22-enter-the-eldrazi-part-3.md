@@ -60,7 +60,11 @@ archive_source:
   sha256: 5118cccbdb90d697187a54981781a3f606862762ab4408f4b51b1127f3703a26
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Sarkhan Vol travels to Nicol Bolas's Meditation Plane in Part 3 of [Enter the Eldrazi](https://web.archive.org/web/20100801075236/http://www.wizards.com/magic/multiverse/article.aspx?x=mtgcom/feature2/87a). And we learn something about another planeswalker! (How's *that* for a vague teaser?)
+
+</div>
 
   
 

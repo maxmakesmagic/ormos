@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/46/19/4619adef6c0948f3f429a88ca1d26dfb5e27b076840a4833b333db3bec641291.jpg)
 
+<div class="drop-cap">
+
 Round seven and both of these experienced players find themselves heavily ensconced in the draw bracket. Scheurs has managed to pick up two draws so far - "Because I have to read every card." - while Lippert has one. Schreurs is an old school Dutch player and won a GP back in the early mists of time. Lippert hasn't matched that feat but has found himself in the final eight on a number of occasions.
+
+</div>
 
 Lippert won the roll and elected to start. He got the non-broken Affinity start - only a [Frogmite](https://web.archive.org/web/20040529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite) and Worker in play at the end of turn 2. A [Disciple of the Vault](https://web.archive.org/web/20040529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Vault) with the help of a [Chromatic Sphere](https://web.archive.org/web/20040529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Sphere) made things look a little better. Unfortunately Schreurs, running Elf and Nail, had got the amazing bouncing Shaman start and Lippert was losing a land a turn. By this time he had two Disciples in play so the game was not actually going too badly for him. A [Myr Enforcer](https://web.archive.org/web/20040529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer) dropped out to leave the game poised.
 

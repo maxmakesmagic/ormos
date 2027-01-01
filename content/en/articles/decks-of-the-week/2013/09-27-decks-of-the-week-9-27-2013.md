@@ -50,7 +50,11 @@ archive_source:
   sha256: ea2acc0d6e619279bd8196f0c851d53220fd827c36faaf314b6a68e3623717e1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Release weekend is always exciting for us here at Wizards of the Coast, and we hope it is for you as well. *Theros* becomes available this weekend! How will it shake up the Constructed formats? What are the best Draft and Sealed archetypes (pertinent if you're planning to attend a PTQ this season!)? Find out by checking back here each week to watch the evolving metagame! Find a PTQ near you with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#bog). Good luck; have fun! 
+
+</div>
 
 *   **Standard on Magic Online**
 

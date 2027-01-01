@@ -93,7 +93,11 @@ render_recovery:
   - Emrakul, the Aeons Torn
   occurrences: 2
 ---
+<div class="drop-cap">
+
 I*n their quest to uncover ancient treasures, Planeswalkers have awakened the Eldrazi—parasitic titans of the Æther, imprisoned on Zendikar for thousands of years. Seemingly unstoppable, these world-eaters threaten the entire Multiverse, and their very presence has changed everything you know about Zendikar. To survive, you’ll have to be at the very top of your game.* 
+
+</div>
 
 Play in a *Rise of the Eldrazi* Prerelease Event and experience this the newest set before it goes on sale. Players will also earn an Emrakul, the Aeons Torn prerelease card! 
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: 5cbf8ad3c3d14d9645e69ac89ecfc6d8b024ca2219046dc80910674880cb0cd5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Have you heard of Von Dutch? No, they aren't a famous 80s rock band, but instead a gang of super-cool magicians. Jeroen Remie, Kamiel Cornelissen and Jelger Wiegersma haven't lost a Team Limited match since Day 1 in Pro Tour-Seattle, when they lost to Shu Komuro's team, TomTom.com. Of course, Komuro wasn't yet a Pro Tour champion when his team beat Von Dutch 2-1. ![](https://i.ormos.uk/63/d8/63d8319b45dd97da0e0788747388e933986d4d5f5aae530dec238f8c9d5e6b3f.jpg)*Paul Jordan LOL played different builds in each pool.*
+
+</div>
 
 Von Dutch decided to go with a white-red deck this time to take advantage of two Hondens. They had both [Honden of Infinite Rage](https://web.archive.org/web/20050311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honden+of+Infinite+Rage) and [Honden of Cleansing Fire](https://web.archive.org/web/20050311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honden+of+Cleansing+Fire) and wanted to keep the two cards together. This left them with a green-black deck and a Blue-red deck. The previous rounds Remie had played black-red both times, Cornelissen played blue-white both times while Wiegersma played green-red and green-black.
 

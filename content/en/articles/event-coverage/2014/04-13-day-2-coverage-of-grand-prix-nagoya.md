@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/gpnag14/opening2.jpg)
 
+<div class="drop-cap">
+
 Morning has broken here at Grand Prix Nagoya, and 215 players have stumbled, bleary-eyed, back to Fukiage Hall for six more rounds of Day 2 action. After running the gauntlet of nine rounds of *Born of the Gods*/*Theros* Sealed Deck play, seven players finished without picking up a loss: Takatoshi Satou, Masaki Sugai, Koichi Arita, Yuuki Ichikawa, Ryousuke Kasuga, and Chang-Hoi Kim at a perfect 9-0 and King of the Hill Kalim Oldziey at 8-0-1. Many of the biggest names in the room fell by the wayside, as players like (9) Shuhei Nakamura and (22) Martin Juza are playing in the Super Sunday Series rather than the Grand Prix this morning. Still, there are a few big names just off the pace. Ken Yukuhiro and Tzu-Ching Kuo are just shy of the lead at 8-1, while a flock of big names, headlined by (8) Yuuya Watanabe and (15) Shi Tian Lee sit on the bubble at 7-2.
+
+</div>
 
 Today is one of the last Grand Prix to feature *Born of the Gods*/*Theros* Booster Draft on Day 2, so this will be our last chance to see how things have shaped up before the addition of *Journey into Nyx* next month. The format appears to have been more or less figured out, but there are still innovations coming out, even this far into this mature format. One of the most recent innovations that the masses appear to have latched onto are the hyperagressive red/white decks featuring [Loyal Pegasus](https://web.archive.org/web/20140413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loyal+Pegasus), [Impetuous Sunchaser](https://web.archive.org/web/20140413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Impetuous+Sunchaser), and few (if any) cards over three mana. Will there be another late innovation, or have things pretty much settled in their ways? Are there prevailing strategies in Japan that differ from those we're commonly used to seeing in other regions? There are still six rounds to figure that out before the elite eight duke it out for the title after one final draft.
 

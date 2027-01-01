@@ -68,8 +68,13 @@ archive_source:
   sha256: b21096fb1f8f64d84deeab08cac9b6cbaee0f22ba648717f6684b78d5cbfc963
 render_recovery: []
 ---
-![](https://i.ormos.uk/87/72/8772b49b82a8025f59bddc847319d46129d229691d0dcf1c9902d46d8fc0ed64.jpg)  
-It is that time again, when the days grow longer and the temperature begins to climb. While many will venture out into the blossoming spring to enjoy the sunshine, Wizards of the Coast employees will be holed up in dark of The Pit, devising decks and plotting strategies to finally win the Community Cup and finally defeat that meddling Community Team. 
+![](https://i.ormos.uk/87/72/8772b49b82a8025f59bddc847319d46129d229691d0dcf1c9902d46d8fc0ed64.jpg)
+
+<div class="drop-cap">
+
+It is that time again, when the days grow longer and the temperature begins to climb. While many will venture out into the blossoming spring to enjoy the sunshine, Wizards of the Coast employees will be holed up in dark of The Pit, devising decks and plotting strategies to finally win the Community Cup and finally defeat that meddling Community Team.
+
+</div>
 
 For those who do not know, the Community Cup is a chance for the **Magic Online** team to say thanks to a handful of dedicated community members by flying them out to our fabulous Renton headquarters and challenging them to several rounds of **Magic Online** play. In addition to the glory of defending the trophy a second time, the Community Team will be battling Wizards staff for a chance to win something for the **Magic Online** community at large -- well at least for those who participate! 
 

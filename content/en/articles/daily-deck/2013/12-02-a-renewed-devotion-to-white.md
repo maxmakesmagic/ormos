@@ -66,7 +66,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Even though [Grand Prix Albuquerque](/en/events/2013/gpabq13/owen-runs-it-back) featured a full seven devotion decks in the Top 8, devotion to white was nowhere to be found. That angers Heliod, and he demands tribute, or at the very least a little recognition here and there. Luckily, Dennis Bogdanov has a list that's sufficiently devoted to the God of the Sun, and Heliod rewarded Dennis with a [Grand Prix Trial win](https://web.archive.org/web/20131202000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpabq13/day1#1) as payment.
+
+</div>
 
 The first question to ask when looking at a devotion list is what does devotion do for you? Devotion to black mainly means that [Gray Merchant of Asphodel](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Merchant+of+Asphodel) is going to drive a hard bargain, and devotion to blue implies that Thassa will be riding in on a giant wave, but what does devotion to white mean? Heliod is solid, but certainly not the only answer. In this case, devotion to white powers up [Nykthos, Shrine to Nyx](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nykthos%2C+Shrine+to+Nyx), which then lets this deck cast [Angel of Serenity](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Serenity), activate Heliod, and drop a steady stream of smaller threats.
 

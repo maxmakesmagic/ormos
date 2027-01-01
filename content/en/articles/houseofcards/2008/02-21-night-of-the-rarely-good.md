@@ -807,7 +807,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hidey-ho, fellow magicians! It's that time of year again: the third week of February! Is there a more thrilling segment of the calendar? Besides every other week of the year, I can't think of one. February's got a little bit of everything: ice, snow, a smidgeon of forced romance, and, let's not forget, slush. It's like a nonstop party, especially if you're a polar bear in a long-term relationship. On the other hand, if you don't like cinnamon hearts and lack a thick coat of white hair, you've always got the latest **Magic** expansion.
+
+</div>
 
 *Morningtide*'s been out for long enough now that I feel comfortable attaching labels to certain cards. We all know that Chameleon Colossus, Mutavault, and Countryside Crusher are among the "chase" rares of the set. They're either nakedly powerful, a deckbuilding staple, or the flagship card in decks at all points on the casual/competitive continuum. But what about the unchased rares, the ones who spent last Thursday at home with a cup of chamomile and a tub of ice cream? Who's going to show them some love and shuffle them up? A little love is all they need and love don't cost a thing (well, maybe half a ticket). I figured that now would be a good time to take a peek at some of these under-the-radar rares and love them for what they are, warts and all.
 

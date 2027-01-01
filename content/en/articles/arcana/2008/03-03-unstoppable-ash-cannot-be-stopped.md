@@ -70,7 +70,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 It's easy to see how Unstoppable Ash got its name:
+
+</div>
 
 <figure class="card-frame"><a><img alt="Unstoppable Ash" src="https://i.ormos.uk/ad/66/ad66f516e3d99a0a11a9e952a2af42a81a917d3823f32f347eab1e7f704c8b6d.jpg"></a></figure>
 

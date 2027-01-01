@@ -670,7 +670,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to Snow Week! Where I live, we have between twenty and thirty unofficial Snow Weeks, so I figured I'd sit this one out. I was just getting over the fact that winter exists, and this whole Snow theme is just a grim reminder of those troubled times. Luckily, *Coldsnap* is shaping up to be an old-fashioned Johnny-fest, so I can't wait until I can start playing with the cards online. Literally, I can't wait. I'm going into hibernation, just like a bear. When I wake up, I'm going to be very hungry and playing with Zur the Enchanter. Just like a bear.
+
+</div>
 
 ### Winter in the City
 

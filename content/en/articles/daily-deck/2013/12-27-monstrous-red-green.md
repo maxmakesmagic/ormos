@@ -86,7 +86,11 @@ render_recovery:
 
  
 
+<div class="drop-cap">
+
 Last weekend, the StarCityGames Open in Worcester kicked off the new season of Standard. It gave us a preview of what Standard might look like, demonstrated the effectiveness of new *Theros* cards, and most importantly showed us where the wild things are. The answer to that last one is Christopher Posporelis's RG deck, as it's got no shortage of monsters. He made Top 8 with the classic strategy of Elves and Dragons, which has been a deck for as long as **Magic** has existed.
+
+</div>
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=373549)](https://web.archive.org/web/20131227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=373549)
 

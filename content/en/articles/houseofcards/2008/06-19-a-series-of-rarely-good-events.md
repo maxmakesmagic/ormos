@@ -765,7 +765,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Howdy, folks. It's summertime in my neck of the woods, which apparently means one thing: rain. For the past few weeks, Toronto has been gloomier than Lorwyn after the Aurora. Or is it before the Aurora? In any case, the sunny, storybook world I usually live in has turned into a dark and dreary place like Shadowmoor or Seattle.
+
+</div>
 
 Since I'm not exactly in a chipper mood because of the weather, I thought I would be mean and take my frustrations out on fantasy-themed game pieces by declaring that some of them, some of the rare ones, are complete rejects. *Shadowmoor* has been in the public sphere for long enough that I feel comfortable doing so. But because I'm not actually that mean, I'm going to use these cards in (hopefully) fun decks so that they may realize their true potential as pieces of cardboard. First I tear them down, then I build them back up. It'll be like *What Not to Wear*, but for Giant Shamans. Shall we?
 

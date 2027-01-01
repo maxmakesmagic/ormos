@@ -80,7 +80,11 @@ After two long days this is it. The final round. Winner makes top 8, loser makes
 
 ### Game 1
 
+<div class="drop-cap">
+
 Robert won the toss and decided to play. He kicked things off with a mulligan but he looked happy when he saw his next six. He showed his colors with a Mountain and a Forest but had no plays until turn 4 when he summoned a Tel-Jihad Exile. Yann didn't have anything going either with just an Icy Manipulator on the board. He did manage to cast two Thoughtcasts for one blue with a pair of Chromatic Spheres and an Artifact Land but all those cards didn't help him get any creatures in play. A Tel-Jihad Archers joined the Exile for Robert and the first damage of the game was dealt on turn 5.
+
+</div>
 
 On turn 6 Yann finally played an Arc Slogger that held off Robert's creatures for the next couple of turns. A Fangren Hunter for Robert and a Clockwork Vorrac for Yann couldn't manage to break the impasse and it seemed only a matter of time before Yann's extra cards from the Thoughtcasts and the mulligan were going to do Robert in. An Irradiate took care of the Archers and a Neurok Spy and a Cobalt Golem provided the extra pressure Yann was looking for. After two turns of attacking with his team the Slogger mercifully ended the life of the mana flooded Robert and the two players were on to Game 2.
 

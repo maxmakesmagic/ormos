@@ -76,7 +76,11 @@ archive_source:
   sha256: 23064e3bf44e2155cffedea8d51855f2374934fa76b00d65f05a2f7f94016ec5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 World **Magic** Cup Week? A whole week?!! And we haven't even *finished* a World **Magic** Cup yet!
+
+</div>
 
 Even though I'm writing this before my plane has even left for Indianapolis, I've got the WMC on the brain. It's mega-exciting any time something totally new happens in the **Magic** world, and I can't wait to see how our latest venture pans out. By the time this goes live, yours truly will be yammering away on a webcast along with Rich Hagon, Brian David-Marshall, Rashad Miller, Marshall Sutcliffe, and Sheldon Menery, watching some of the greatest players on the planet battle it out for more than $100,000 in prize money. You can check out the coverage [here](https://web.archive.org/web/20120817000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/webcast/home).
 

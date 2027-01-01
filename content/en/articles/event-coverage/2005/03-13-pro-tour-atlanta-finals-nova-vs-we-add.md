@@ -43,7 +43,11 @@ archive_source:
   sha256: eacf8281b8a8296b2fe5ee473f0232f0da1e9b53cabfaadb3b168409dd5560b6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Shuffle shuffle shuffle. Exchange decks. Shuffle shuffle. It is a ritual that has happened many times this weekend but these riffle shuffles have a little more snap. A lot of pride is on the line. Don Smith would join a very short list of players who won at their very first Pro Tour. Gab Tsang would show why he was the original Juggernaut on the **Magic** Pro Tour. ![](https://i.ormos.uk/d6/fd/d6fd652d9544737fef5cefafc3c42e15a3d00b49093853ef03873861eecaf347.jpg)*Smith's return to the game proved fruitful.*
+
+</div>
 
 Smith's road to the Top 4 started back in 1995 when teammate Andrew Pacifico invited him to a local tournament in Florida. Pacifico won the tournament with a deck featuring a Sol Ring and a Dragon Whelp. Pacifico would later win a J.S.S. championship while Smith's involvement in the game wavered. Sunday, 10 years later, they are teamed trying to claim the title of Pro Tour Champions. Opportunities like this are what makes the Team Pro Tour so special.
 

@@ -1385,7 +1385,13 @@ render_recovery:
 ---
 * * *
 
-[![](https://i.ormos.uk/a1/ef/a1ef0a4c1d9b5a33715a6c2c6383819d9da903528085a7c6ee1bb76789446a68.gif)](/en/events/2007/statesmap07/2007-states-champs-2)Curse Matt Wang and the day he was born. Seriously, Matt's annual birthday bash has prevented me from waking up in time for [State Championships](/en/events/2007/statesmap07/2007-states-champs-2) two years in a row. That is not to say that I had a bad time...far from it. I would just like one event or the other to move one week in either direction. My costume for the party was The Ironic Chef, which entailed a chef's outfit paired with a box of crackers and a can of cheese spread. I was counting on two things; that people would need something to eat and that they would be hazy on the precise definition of irony. (I had wanted to go as The Ironed Chef but I could not find anyone who owns an actual iron with which to burn the distinctive shape onto my chef's jacket.)
+[![](https://i.ormos.uk/a1/ef/a1ef0a4c1d9b5a33715a6c2c6383819d9da903528085a7c6ee1bb76789446a68.gif)](/en/events/2007/statesmap07/2007-states-champs-2)
+
+<div class="drop-cap">
+
+Curse Matt Wang and the day he was born. Seriously, Matt's annual birthday bash has prevented me from waking up in time for [State Championships](/en/events/2007/statesmap07/2007-states-champs-2) two years in a row. That is not to say that I had a bad time...far from it. I would just like one event or the other to move one week in either direction. My costume for the party was The Ironic Chef, which entailed a chef's outfit paired with a box of crackers and a can of cheese spread. I was counting on two things; that people would need something to eat and that they would be hazy on the precise definition of irony. (I had wanted to go as The Ironed Chef but I could not find anyone who owns an actual iron with which to burn the distinctive shape onto my chef's jacket.)
+
+</div>
 
 Had I attended States, I was going to either play the Poorlash deck Mike Flores and I had been working on or call the last minute audible into Skred Red as posted by Bill Stark over on tcgplayer.com. I was nervous about playing both decks, fearing forestwalking elves and namelessly inverted Stuffy Dolls. As it turned out the field was wide open with plenty of different decks in each Top 8. Just look at the [New York Top 8](/en/events/2007/states07/2007-states-champs-standard-5) for an example of a diverse metagame—there was only one archetype that put two decks into the elimination rounds. 
 

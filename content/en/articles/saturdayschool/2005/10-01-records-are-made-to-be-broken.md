@@ -87,7 +87,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to Level Four Judge John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20051001000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20051001000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 *Ravnica* has finally made its public debut, and what a weekend it was. Reports from all over mention huge crowds and massive demand from the community. As a longtime advocate for casual players—whom I believe are **Magic's** heart and soul—I'm glad to hear the players who are looking for a fun and relaxed event roar loud enough that Wizards could hear. As for Seattle's own prerelease, [Cascade Games](http://www.seattlemtg.com/events_Magic.htm) broke their all-time attendance record on Saturday, and if the rough reports I was taking on Sunday are to be believed, other organizers did as well.
 

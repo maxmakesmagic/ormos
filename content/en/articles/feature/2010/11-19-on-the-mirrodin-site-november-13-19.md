@@ -60,7 +60,11 @@ archive_source:
   sha256: ea1b32cf36481b88f173fb5c8d15e0270d4655b5b7c10c2dbfbde2713c540108
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to "On the Mirrodin Site," where we show off some of the recent highlights from the [Mirrodin Site](https://web.archive.org/web/20140223104428/http://www.wizards.com/magic/mirrodin/).
+
+</div>
 
 On the Phyrexia side, we've got more art for cards that don't exist. We might as well tell you that these are for cards for *Mirrodin Besieged*. This one is [Phyrexian Rebirth](/sets/scars-of-mirrodin/minisite#plains,hotspots;W8;1;).
 

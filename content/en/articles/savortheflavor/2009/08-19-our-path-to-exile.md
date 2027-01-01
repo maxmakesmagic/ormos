@@ -76,7 +76,11 @@ archive_source:
   sha256: 2498f2bfab1eb0dc794f356d0b5c54699282946c8551e055fb94a76b10dfd0a3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last December, I talked about [the flavor of **Magic**'s zones](/en/articles/savortheflavor/2008/12-10-the-flavor-of-zones). That article was a little ahead of its time, since it came out before ***Magic** 2010* introduced the terms "battlefield" and "exile." But we were putting the finishing touches on these terminology changes around that time, so zones were on my mind. If you care to reread what I said about the flavor of the removed-from-the-game-now-known-as-the-exile-zone, it's in the sidebar below.
+
+</div>
 
 ![](https://i.ormos.uk/62/7c/627c6bc8015ce53f8bd2c9893c9636e718c19f01224b4ac7f0e4363457a84551.jpg)  
 **Removed from the Game***In flavor terms, the removed-from-the-game zone is oblivion. It's a realm beyond the penetrating eye of the mind, not subject to coherent thought. Whether it's a conceptual state of being, some far-off but physically real place, or some metaphysical condition of existence failure, is something only thaumaturgically reckless mages dare contemplate. It is as far from existing as a thing can be, and yet the zone has echoes of causality that do occasionally impinge on the multiverse and those within it. When your [Dragon Fodder](https://web.archive.org/web/20090819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Fodder) ends up in the not-here of this zone, best forget about it. There's no path between you and your spell. Leaving aside some seriously freakish spellcraft, it's gone.*

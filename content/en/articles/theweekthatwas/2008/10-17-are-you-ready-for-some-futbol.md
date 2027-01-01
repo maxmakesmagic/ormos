@@ -159,7 +159,11 @@ render_recovery:
   - Wrath
   occurrences: 81
 ---
+<div class="drop-cap">
+
 Packing for Berlin is becoming increasingly difficult as players, judges, and staff are all making plans to enhance the event that requires specific gear. A couple of weeks ago I reported on Raph Levy's Hall of Fame efforts to posh up the Pro Tour by suiting up the field; I have to pack night vision goggles if I want to appreciate the plating at our [coverage dinner](https://web.archive.org/web/20081017000000/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.unsicht-bar.com/unsicht-bar-berlin-v2/en/html/home_1_idea.html&origin=); and now a good pair of sneakers is needed if I want to hang out with the judges—and hopefully some players—on Thursday before the event registration begins.
+
+</div>
 
 Hector Fuentes is a Level 3 judge hailing from Coyoacan, Mexico. He is heading to Berlin to be a part of the judge team – in the tournament and on the pitch. The 23-year-old, who is a student of politics in Mexico City, is organizing a Judge Soccer game on Thursday for the judges—and for any players that want to test their foot skills against the people who normally adjudicate their matches.
 

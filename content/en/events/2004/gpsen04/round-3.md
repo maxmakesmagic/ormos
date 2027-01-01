@@ -76,7 +76,13 @@ render_recovery:
   - Test of Faith
   occurrences: 21
 ---
-![](https://i.ormos.uk/eb/04/eb04fe48103967cd37312f15ce9f789803cb7dc65babf7899a8ea381c6ea8a87.jpg) Elegance versus thuggery? Perhaps. Tsuyoshi Fujita always looks dapper, elegant and refined in his scarf, while Masayuki Higashino looks more like the kind of guy who would start a fight with you in a bar if you so much as looked at him the wrong way. And win. Appearances aside, Fujita and Higashino have been friends since before they started playing Magic, and are on the same playtest team. Both are true veterans of the game, and Higashino even won the first Grand Prix Sendai, back in 1999.
+![](https://i.ormos.uk/eb/04/eb04fe48103967cd37312f15ce9f789803cb7dc65babf7899a8ea381c6ea8a87.jpg)
+
+<div class="drop-cap">
+
+Elegance versus thuggery? Perhaps. Tsuyoshi Fujita always looks dapper, elegant and refined in his scarf, while Masayuki Higashino looks more like the kind of guy who would start a fight with you in a bar if you so much as looked at him the wrong way. And win. Appearances aside, Fujita and Higashino have been friends since before they started playing Magic, and are on the same playtest team. Both are true veterans of the game, and Higashino even won the first Grand Prix Sendai, back in 1999.
+
+</div>
 
 ### Game 1
 

@@ -97,7 +97,11 @@ render_recovery:
   - Serra's Boon
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Several early **Magic** sets had multiple alternate art pieces for the same card. One such set was *Alliances*, in which the card [Phyrexian Boon](https://web.archive.org/web/20070328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Boon) was slated to get two collectible pieces of art. 
+
+</div>
 
 Mark Tedin elected to illustrate the two [Phyrexian Boon](https://web.archive.org/web/20070328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Boon) pieces as one continuous mural. Check it out:
 

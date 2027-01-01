@@ -84,7 +84,11 @@ archive_source:
   sha256: fb92dfea278e8f081161a22835bff623ab52e8a2b3eb9f4512866f4640bd3550
 render_recovery: []
 ---
-Onthe hundredth week of **magicthegathering.com**, I took a look back at my first hundred week's worth of columns (in a column titled, of course, “[One Hundred and Counting](/en/articles/makingmagic/2003/11-24-one-hundred-and-counting)”). I used that column as a chance to do two things. Reminisce with those readers that remembered the columns and fill in the newer readers on what columns I had done. The column was well received, enough so that I decided to do one every hundred weeks.
+<div class="drop-cap">
+
+On the hundredth week of **magicthegathering.com**, I took a look back at my first hundred week's worth of columns (in a column titled, of course, “[One Hundred and Counting](/en/articles/makingmagic/2003/11-24-one-hundred-and-counting)”). I used that column as a chance to do two things. Reminisce with those readers that remembered the columns and fill in the newer readers on what columns I had done. The column was well received, enough so that I decided to do one every hundred weeks.
+
+</div>
 
 Well, guess what? Time for part two, dealing with weeks 101 through 200. As I did last time, I will give a brief synopsis of each column and bring up any interesting tidbits surrounding it. And I will rate each one on a five point scale to clue you into which columns you might want to glance at or avoid. The scale I'm using is the same as last time. Here it is for those of you that did not read my last recap column or simply cannot remember details from something written one hundred weeks ago:
 

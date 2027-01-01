@@ -103,7 +103,11 @@ render_recovery:
   - Sundering Titan
   occurrences: 15
 ---
+<div class="drop-cap">
+
 Fall is in the air. As the seasons change, so do the **Magic** [Banned and Restricted lists](/en/articles/event-coverage/2005/09-01-september-2005-dci-banned-and-restricted-list-announcement-magic-the-gathering).
+
+</div>
 
 There wasn't quite as much hand-wringing and gnashing of teeth around the office this time around (only a few things got broken in the resulting scuffles… if anyone has a collection of Precious Moments figurines for sale, please contact Mark Gottlieb ASAP).
 

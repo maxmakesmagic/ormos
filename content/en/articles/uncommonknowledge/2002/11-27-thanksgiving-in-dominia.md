@@ -80,7 +80,11 @@ archive_source:
   sha256: aa00ee4d2c542fc94d912eb9bd56ded8c4d3d54442c1992861f946b97dee70ad
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Ah, Thanksgiving. It’s that time of year when ye olde family gathers round the crock pot to spoon out copious quantities of Beefaroni to the young’uns. Not every family shares that rich tradition, so this week I’m going to give you all a special treat: a look at Thanksgiving in Dominia.
+
+</div>
 
 People often write me emails. Here’s a random sample from my current inbox:
 

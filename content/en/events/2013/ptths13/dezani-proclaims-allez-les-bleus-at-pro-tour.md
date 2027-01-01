@@ -97,7 +97,11 @@ render_recovery:
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>SUNDAY VIDEO ARCHIVES</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  &#10;                  <ul>&#10;                    <li>&#10;                      <a href="http://www.youtube.com/watch?v=Uz7yA_YhN00">Finals (YouTube)</a>&#10;                    </li>&#10;                    <li>&#10;                      <a href="http://www.youtube.com/watch?v=IzeLm8aCzxw">Semifinals (YouTube)</a>&#10;                    </li>&#10;                    <li>&#10;                      <a href="http://www.youtube.com/watch?v=Ijo11KIXh2o">Quarterfinals (YouTube)</a>&#10;                    </li>&#10;                    <li>&#10;                      <a href="http://www.youtube.com/playlist?list=PL3rP64NRtmbitahtAE8PTCa34WHTrA1jr">Playlist: Rounds 1-16 (YouTube)</a>&#10;                    </li>&#10;                  </ul>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Maybe it should have been called Pro Tour Thassa. Rising French star Jeremy Dezani and his Mono-Blue Devotion deck filled with Thassa, God of the Sea, Master of Waves, and an army of blue creatures defeated Team Revolution teammate Pierre Dagen playing a nearly identical deck to earn the title of Pro Tour *Theros* champion. 
+
+</div>
 
 Devotion was a major theme throughout the weekend in Dublin. Both the Standard and Booster Draft formats were filled with Devotion cards thanks to the introduction of *Theros*. Dagen and Dezany showed their devotion to their team and country with masterful performances, re-asserting France as a major power in **Magic**. The weekend began with Magic's ultimate tribute to devotion—the induction of legendary players Luis Scott-Vargas, William Jensen, and Ben Stark into the **Magic** Pro Tour Hall of Fame. 
 

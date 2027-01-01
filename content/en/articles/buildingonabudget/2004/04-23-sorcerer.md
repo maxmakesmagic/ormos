@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It's almost the end of Sorcery Week, and I wanted to get a little spell slinging action in. You might be asking yourself – what is so special about sorceries? From a layman's view they seem to be one-shot spells that are worse than instants. The real power of sorceries comes in at the R&D level of the game. Since they have the restriction of only being played at certain times, sorceries end up giving you more bang for your buck over other spells. They can be more powerful at a lower mana cost because of the added restrictions. To showcase the power of sorceries, I built an entire Budget deck out of sorceries and a few mana artifacts. Get ready to sling some spells….
+
+</div>
 
 <table><tbody><tr><td><br><i>Buy time with life and card advantage…</i> </td>&#10;		</tr></tbody></table>
 

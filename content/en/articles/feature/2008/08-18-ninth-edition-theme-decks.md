@@ -73,7 +73,11 @@ render_recovery: []
 
 <h3 id="deck1"><img src="https://i.ormos.uk/63/40/6340dd5bcd1c4cf2acc4f17b461107c267c933a4fdedc54dae819b24cd3eeefc.jpg" alt="">Army of Justice</h3>
 
+<div class="drop-cap">
+
 White magic is all about taking control of combat, and that's exactly what the "Army of Justice" deck lets you do. You can lock your opponent's biggest creatures out of the battle entirely, and then pick off the leftover smaller creatures that dare to fight you. Your cheap creatures let you strike early, before your opponent's defenses are up, and then your Angels can finish the game with a powerful air attack.
+
+</div>
 
 To start the battle off on the right foot, play efficient creatures such as [Suntail Hawk](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suntail+Hawk) and [Veteran Cavalier](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran+Cavalier) to start dealing damage to your opponent right away. If you get [Glorious Anthem](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorious+Anthem) into play, it will make your entire army bigger at once. Soon your opponent will get some creatures into play as well, and that's when things start to get interesting.
 
@@ -103,7 +107,11 @@ Working together, your smaller creatures can grab control of the battle from lar
 
 <h3 id="deck2"><img src="https://i.ormos.uk/8a/8e/8a8e224bb954a287d82123044b3c2b1db59cdf28c36f8e8fb10e536be0219e3c.jpg" alt="">Lofty Heights</h3>
 
+<div class="drop-cap">
+
 Blue magic specializes in disruptive spells and flying creatures, and that's exactly what you'll find in the "Lofty Heights" deck. Blue's bag of tricks lets you take control of the game and forces your opponent to play on your terms.
+
+</div>
 
 Early in the game, your opponent will probably play some small creatures. You don't need to worry too much about them since it will be hard for attacking creatures to get through your [Horned Turtle](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horned+Turtle)s. [Puppeteer](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puppeteer) can tap a creature each turn to prevent it from attacking at all. Even better, [Rod of Ruin](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rod+of+Ruin) can zap enemy creatures off the board.
 
@@ -133,7 +141,11 @@ Blue magic focuses on thought, so it's naturally the best color at drawing extra
 
 <h3 id="deck3"><img src="https://i.ormos.uk/83/b9/83b99060a4d502a356898edd3aefebe32e2e1086da58b76ee6139da0373f8042.jpg" alt="">Dead Again</h3>
 
+<div class="drop-cap">
+
 In the "Dead Again" deck, life begins at death. The deck uses your life total and your graveyard as extra resources. It even uses your opponent's life total as a resource!
+
+</div>
 
 Black's power comes from rot and decay. Usually it's your opponent's job to take chunks out of your life total. When playing with black cards, you'll often lower it yourself in exchange for powerful effects. Some creatures, such as [Serpent Warrior](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serpent+Warrior) and [Foul Imp](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foul+Imp), cost both mana and life to play. This extra cost of life means they cost less mana than normal, so you can get them into play fast. Once there, they can start hurting your opponent instead of you.
 
@@ -163,7 +175,11 @@ All this helps you make the game last as long as possible. You're bumping off yo
 
 <h3 id="deck4"><img src="https://i.ormos.uk/7e/0a/7e0ac7506a847d6d66b8f458538ea48f4819c1fd55b4f98d6c4b12ddcd90f038.jpg" alt="">World Aflame</h3>
 
+<div class="drop-cap">
+
 The "World Aflame" deck lets you take command by destroying your opponent's lands, damaging your opponent's creatures, and controlling the ground with creatures of your own. You'll be able to wreck enough stuff on the other side of the table that your opponent shouldn't be able to put up much of a fight!
+
+</div>
 
 Red magic is all about destruction. [Stone Rain](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Rain) and [Demolish](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demolish) blow up your opponent's lands. That can be devastating. Your opponent needs lots of lands to play big creatures and spells. When the scariest creature you're facing is a puny Elf, you're in good shape.
 
@@ -193,7 +209,11 @@ Even though you're very busy destroying things, don't forget to attack with your
 
 <h3 id="deck5"><img src="https://i.ormos.uk/8d/d1/8dd1a7b6f23bf258ebcbf8d85c53031a823b44138b1e7ef173c8fd0e36f7e0ee.jpg" alt="">Custom Creatures</h3>
 
+<div class="drop-cap">
+
 The "Custom Creatures" deck lets you build giant monsters by combining creature cards with awesome enchantments. Your Elves and Wurms will gain all kinds of special abilities as you turn them into unstoppable attackers!
+
+</div>
 
 Early in the game, you'll play small creatures like [Norwood Ranger](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Norwood+Ranger)s—but they won't stay small. You'll be able to play larger and larger creatures each turn of the game. Since green creatures are usually bigger than other creatures, any creature you play will probably have more power and toughness than the one your opponent plays on the same turn.
 

@@ -103,7 +103,11 @@ render_recovery:
   - Underworld Connections
   occurrences: 43
 ---
+<div class="drop-cap">
+
 All right, so I stole a band name for the title this week, but how can you pass that up for a deck that contains both Lingering Souls and Collective Blessing? Alas, I am getting ahead of myself. 
+
+</div>
 
  ![Collective Blessing](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Collective%20Blessing&options=) 
 

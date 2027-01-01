@@ -83,7 +83,11 @@ render_recovery:
   - Decklist
   occurrences: 8
 ---
+<div class="drop-cap">
+
 I must say that I was surprised by the lack of Hulk Flash decks in the Top 8 of [Grand Prix–Columbus 2007](https://web.archive.org/web/20070524000000/https://magic.wizards.com/en/events/coverage/hulk-flash-smashes-columbus). I know that there were three copies, more than any other archetype (there were five singletons), but I thought that if the metagame made any sense that there would be eight [Flash](https://web.archive.org/web/20070524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flash) decks in the Top 8—It's *that* much better than every other deck in the format. Alas, not enough players played [Flash](https://web.archive.org/web/20070524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flash) decks, and some spiteful young men played decks that could beat [Flash](https://web.archive.org/web/20070524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flash), and the archetype that may never see the light of another DCI sanctioned tournament will have to settle for the best Swiss record and the Grand Prix win.
+
+</div>
 
 Perhaps I am getting a little ahead of myself.
 

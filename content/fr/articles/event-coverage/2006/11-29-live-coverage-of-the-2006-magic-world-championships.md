@@ -256,7 +256,11 @@ Reste qu'on ne pouvait manquer de lui demander s'il savait jouer avec les cartes
 
  
 
+<div class="drop-cap">
+
 Samedi matin, toute l'équipe s'est éparpillée dans la salle de draft à la recherche d'infos et de rumeurs.
+
+</div>
 
  
 
@@ -368,7 +372,11 @@ Observer le draft et la construction de deck est édifiant. Les Japonais sont ra
 
  
 
+<div class="drop-cap">
+
 Avant cette ronde, la France est 9ème et l'Argentine un rang derrière. Pour atteindre la finale, les deux équipes n'ont déjà plus droit au moindre faux pas.
+
+</div>
 
 Le draft a semblé plutôt tourner à l'avantage des français. Sylvain Lauriol dispose d'un jeu Blanc-Bleu très solide qu'il adapte en plus pour contrer les cartes fortes de son adversaire. Selim a drafté un jeu rouge vert agressif avec beaucoup de créatures pour peu de sorts et six slivoïdes qui se complètent à merveille. Jonathan s'est dispersé davantage, se sacrifiant pour contre-drafter à plusieurs reprises. Les deux armes principales de son jeu sont un *[Sengir Nosferatu](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sengir+Nosferatu)* ainsi qu'une *Téferi's Moat* utile pour arrêter les nombreuses créatures dotées de la peur de son adversaire direct.
 

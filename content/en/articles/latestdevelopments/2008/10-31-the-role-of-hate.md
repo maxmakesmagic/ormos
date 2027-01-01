@@ -78,7 +78,11 @@ archive_source:
 *As part of a special series, Latest Developments will be hosting a whole run of guest slots from some of the many people who work on **Magic** development. Enjoy!*  
  –Kelly Digges, **magicthegathering.com** editor 
 
+<div class="drop-cap">
+
 Colors have been hating each other since Alpha. [Black Knight](https://web.archive.org/web/20081031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Knight) and [White Knight](https://web.archive.org/web/20081031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=White+Knight) have been cruising by each other, crashing into life totals since **Magic** started. Those creatures are always useful, and even better if your opponent happens to be playing the opposite color. Even the biggest green creatures seemed to [die in terror](https://web.archive.org/web/20081031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=die+in+terror), until *Legends* brought us [Whirling Dervish](https://web.archive.org/web/20081031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirling+Dervish). 
+
+</div>
 
 But the set had far more devastating cards to show just how much these colors did not get along.
 

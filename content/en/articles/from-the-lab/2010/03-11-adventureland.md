@@ -158,7 +158,11 @@ render_recovery:
   - Convincing Mirage
   occurrences: 128
 ---
+<div class="drop-cap">
+
 Welcome back to the Lab! I like to write about kooky ways to play and think about **Magic** on Thursdays, and today's theme is especially exciting. Adventure Week is such a gloriously open-ended theme week that I originally was planning one of what I like to call my "out-there" columns. (Some examples of these would be my two-part saga of Bob from Accounting ([Part 1](/en/articles/from-the-lab/2008/11-05-bungle-in-the-jungle), [Part 2](/en/articles/from-the-lab/2009/05-14-28-days-later)), and my [Exiled Week column](/en/articles/from-the-lab/2009/08-20-seven-days-in-exile) last year, which were in fact quite adventure-themed.) I eventually decided that, after a couple weeks dedicated to my Planeswalker Contest, I really needed to sink my teeth into some *Worldwake* cards before it was too late. And by "too late," I mean the ever-advancing *Rise of the Eldrazi*, official previews for which begin March 29.
+
+</div>
 
 ![](https://i.ormos.uk/2f/d4/2fd43ad136bf63dbd6267cb0180af2ba773c94bc4c2ad0edd7c787a4ffc3eebe.jpg) 
 

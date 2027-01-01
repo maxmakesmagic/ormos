@@ -80,7 +80,11 @@ archive_source:
   sha256: da50897f99d793af04554dde611938bf9398a0d744315bb4624fa74a3f8d6ddc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There are a couple of changes this week. The first, and perhaps most obvious, is a change in format. We are breaking from the usual Swimming with Sharks to preview a card that is pretty interesting, has a lot of possibility, will generate a good deal of general interest... but will probably not see main deck play at the next PTQ. [Arcbound Ravager](https://web.archive.org/web/20040915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager) this is not -- AND THANK GOD FOR THAT! The second change represents a fundamental shift in a classic card, the most recent look at a long line of hinted changes. The last change is... well... You can start rejoicing, my legion of Timmys. Like the undocumented worker long waiting in line at INS, you've finally got your green card!
+
+</div>
 
 ![](https://i.ormos.uk/5b/7c/5b7ccc18eef07e4aa96cb804928dc4ac03f1bfc1692197fd5be564ca7895232c.jpg)
 

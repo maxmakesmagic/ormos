@@ -84,7 +84,11 @@ archive_source:
   sha256: 520369fcd0bb09ff9951501780f10a1fa03364fbc5fcddb4482600027fa72c9e
 render_recovery: []
 ---
-Welcometo Week Two of *Planar Chaos* Previews! This week I’ll continue explaining how *Planar Chaos* was designed. (I really recommend checking out [last week’s column](/en/articles/makingmagic/2007/01-08-chaos-theory) if you haven’t done so, as this week’s column builds on things I talked about.) I’ll hit a few new issues (including one that [last week’s thread](https://web.archive.org/web/20070115000000/http://boards1.wizards.com/showthread.php?t=766876) brought up). And I’ll even find time to throw in a preview card. (Why do most columnists just get one week of preview cards while I always get two? To paraphrase Mel Brook’s *History of the World, Part I* – “It’s good to be Head Designer.”)
+<div class="drop-cap">
+
+Welcome to Week Two of *Planar Chaos* Previews! This week I’ll continue explaining how *Planar Chaos* was designed. (I really recommend checking out [last week’s column](/en/articles/makingmagic/2007/01-08-chaos-theory) if you haven’t done so, as this week’s column builds on things I talked about.) I’ll hit a few new issues (including one that [last week’s thread](https://web.archive.org/web/20070115000000/http://boards1.wizards.com/showthread.php?t=766876) brought up). And I’ll even find time to throw in a preview card. (Why do most columnists just get one week of preview cards while I always get two? To paraphrase Mel Brook’s *History of the World, Part I* – “It’s good to be Head Designer.”)
+
+</div>
 
 ### Preview To A Kill
 

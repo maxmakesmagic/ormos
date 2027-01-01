@@ -965,7 +965,11 @@ render_recovery:
   - Bog Tatters
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Like many of you, I woke up bright and early on Saturday morning to get my first chance to play with *Worldwake*. Unsurprisingly, I had a great time.
+
+</div>
 
 ![](https://i.ormos.uk/c5/35/c53570c077bbb79f57d8534de5cd5147f035b8fa39bfe3136ff2263933c7fb6e.jpg) 
 

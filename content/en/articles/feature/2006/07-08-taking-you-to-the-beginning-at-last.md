@@ -86,7 +86,11 @@ render_recovery: []
 ---
 ## News from R&D and introducing our newest column!
 
+<div class="drop-cap">
+
 Today I'll be using this slot to catch you up on a number of things going on. The main one as far as the site is concerned is the latest column swap, but I'll also be mentioning some important news from R&D as well as some other more general news from the website. All set?
+
+</div>
 
 ### A Different Kind of Return to the Past
 

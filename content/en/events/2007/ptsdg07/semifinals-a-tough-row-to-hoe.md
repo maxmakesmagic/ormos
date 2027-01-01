@@ -81,7 +81,11 @@ render_recovery:
   - Slipstream Serpent
   occurrences: 25
 ---
+<div class="drop-cap">
+
 The other half of Sunday's American dream are three-time PT Top 8er Eugene "Eugenius" Harvey and his longtime TOGIT teammate John Fiorillo. Lately, however, Harvey's responsibilities away from the game have been keeping him from events, and he has suffered mediocre results in those he does make. Fiorillo has been ratcheting up his game, and this Sunday appearance leapfrogs his previous best finish.
+
+</div>
 
 The Japanese duo of Kentaro Yamamoto and Yuuta Takahashi have been taking the hard road to the Pro Tour for a while now, dominating PTQ after PTQ, and now they have the breakout performance they've been looking for. With a little luck, they would walk away Champions.
 

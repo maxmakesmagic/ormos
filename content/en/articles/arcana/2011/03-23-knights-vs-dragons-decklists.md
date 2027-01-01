@@ -148,7 +148,11 @@ render_recovery:
   - Temporary Insanity
   occurrences: 72
 ---
+<div class="drop-cap">
+
 Let's talk about *Duel Decks: Knights vs. Dragons*. It should be for sale on Friday. And when it is, it will have decks that look ... like *this*!
+
+</div>
 
   
 

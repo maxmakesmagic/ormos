@@ -70,7 +70,11 @@ archive_source:
   sha256: 8ca405a3a93957632e180fad03dee92e6a659e1fe0e0483ea60a1d69152fee30
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**, now on Wednesday! This week's wallpaper features Jack Wang's [Gem of Becoming](https://web.archive.org/web/20120711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gem+of+Becoming) from the [***Magic** 2013*](https://web.archive.org/web/20120711000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/magic2013) set. Enjoy.
+
+</div>
 
 [![Chandra's Fury](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/activity/da1013_thumb.jpg)](https://i.ormos.uk/1b/82/1b8228b62ce2ef7e6075c8d3dcf4fb91c8c17670d09b2198cdcfefa403d23c33.jpg)
 

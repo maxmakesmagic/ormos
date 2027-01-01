@@ -43,7 +43,11 @@ archive_source:
   sha256: 4dcbbc34e08c8eb69fddfa3ed5fc8a8701dd48e157a2586a6dd565b6f4ab8cd1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Finally some coverage!" Das Hopper Nikolas Nygaard decided that my appearance at the table was a good time to express his displeasure at not having been featured before now. Nygaard and teammate Rasmus Sibast had more teams fall through than Jack Bauer had kills in *24* last season, which is to say the two lads from northern Europe had some trouble finding teammates that stuck. Just as they were about to give up on the whole thing, Australian ex-pat Oliver Oks arrived, giving them the requisite number of levels to qualify for Charleston. ![](https://i.ormos.uk/3a/e3/3ae38c22c7171d10fac92c1538dbed1d6e94f748a9b017b875888683b2b9175b.jpg)*Nygaard finally found a team, and is sitting near the top of the standings.*
+
+</div>
 
 Their opponents this round feature two-thirds of the team that Top 4'd the last team Pro Tour. Kenji Tsumura may have left his Atlanta squad to replace Masashiro Kuroda on P.S. 2, but Tomoharu Saito and Tomohiro Kaji simply reloaded with one of the hottest Japanese players on the planet: Shouta Yasooka. Kaji explained while they were shuffling that he has not done that well in this tournament. "My record… 3-8." He said, shaking his head in mock remorse. "My teammates…" he noted, waving his hand at Saito and Yasooka, "8-3."
 

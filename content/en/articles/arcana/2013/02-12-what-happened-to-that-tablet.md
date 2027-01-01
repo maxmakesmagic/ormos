@@ -76,7 +76,11 @@ render_recovery:
   - Tablet of the Guilds
   occurrences: 7
 ---
+<div class="drop-cap">
+
 This is Guildscorn Ward.
+
+</div>
 
   
 

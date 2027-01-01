@@ -97,7 +97,11 @@ render_recovery:
   - Victim of Night
   occurrences: 34
 ---
+<div class="drop-cap">
+
 This weekend, *Gatecrash* releases, so it's time for everyone to look to build some new Standard decks. Ordinarily, I try to focus on a variety of formats each week, but this week, I'm going to do things a little differently. 
+
+</div>
 
 Instead of featuring primarily decks other people have had success with in a variety of formats, I'm going to build a Standard deck for each *Gatecrash* guild that focuses on pushing some element of what I see that guild is trying to do. The first objective of these decks will be to push new cards, mechanics, and synergies to explore new options, rather than to conservatively build the most reliable deck I can for the first tournaments. This is to say that these decks are likely to skew somewhat more casual in nature—they'll be fun ways to use new elements of the new guilds, not necessarily decks I'm likely to play in [Pro Tour *Gatecrash*](/en/events/2013/gatecrash13/pro-tour-gatecrash-event-information). 
 

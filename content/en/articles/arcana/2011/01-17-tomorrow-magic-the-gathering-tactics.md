@@ -70,7 +70,11 @@ archive_source:
   sha256: 559aa99c8ad4692028ff4c87af3c5c74a75cef6dd602b64c096c207d0461f163
 render_recovery: []
 ---
+<div class="drop-cap">
+
 M**agic: The Gathering–Tactics** is coming!
+
+</div>
 
 That's not the news. It's been coming for awhile. The real news is this: it's coming *tomorrow*. As you can see on [MagicTheGatheringTactics.com](http://www.magicthegatheringtactics.com/), it's coming out on January 18, 2011. And according to the dateline in the upper right of this page (the one you're reading right now), it's January 17 today. One day away!
 

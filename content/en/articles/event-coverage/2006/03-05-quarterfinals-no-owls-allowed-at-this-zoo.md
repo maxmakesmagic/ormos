@@ -43,7 +43,11 @@ archive_source:
   sha256: 83c17b2734f1e84422f3a896b596171a3184c4ed9e4b510edd48020573c5775b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 So what are you going to do if you lose?" asked Antoine Ruel. "I don't want to kill you."
+
+</div>
 
 "Bah, even if I lose, life goes on," responded Craig Jones. "I know this is heavily in my favor, but you can't take anything for granted."
 

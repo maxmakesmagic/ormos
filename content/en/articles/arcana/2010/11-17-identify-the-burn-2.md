@@ -156,7 +156,11 @@ render_recovery:
     card text.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Happy Burn Week! This is the week where we celebrate the wonders of fire. Now, some people will use the word "burn" to mean any old form of direct damage, whether it involves lightning or comets even insects. But not here in Arcana. We're only paying attention to cards that show lots and lots of fire! How many of these cards can you identify?
+
+</div>
 
   
 

@@ -120,7 +120,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 [Last week](/en/articles/arcana/2005/03-29-jedit-ojanen-comic) we saw some scans from the 1996 comic, "Legend of Jedit Ojanen," issue 1 of 2. The *Legends*-era villain Johan had summoned a pack of nasty Beasts of Bogardan to shred Jedit to ribbons.
+
+</div>
 
 <table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Johan" src="https://i.ormos.uk/04/e3/04e3e940b1eb7caea03d5c705a3a0fe4ff8e905d4298269c72f663cbc4c7a9a5.jpg"></a></figure>&#10;</td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Beasts of Bogardan" src="https://i.ormos.uk/bf/28/bf28130b66565db9bfc25171c33764c8df167e5ccb8f17ce561030846b710c33.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 

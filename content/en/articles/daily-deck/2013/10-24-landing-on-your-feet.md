@@ -114,7 +114,11 @@ render_recovery:
   - Trinisphere
   occurrences: 74
 ---
+<div class="drop-cap">
+
 For years, the Lands deck has been floating around Legacy. The first list I can remember had forty-three lands and seemed more like an absurd joke than an actual deck, although it was neither. As new toys (and lands) show up in each new set, the land count has dropped to its current thirty-six, but the core of the deck remains the same. Manabond is long gone, with Exploration, Mox Diamond, and Life from the Loam providing the main incentives to play millions of lands in your Legacy deck. 
+
+</div>
 
  ![Thespian's Stage](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Thespian%27s%20Stage&options=) 
 

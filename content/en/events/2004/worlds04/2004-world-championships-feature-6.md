@@ -942,7 +942,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Nearly 40 players chalked up perfect records in the first half of Thursday's *Mirrodin*Block Booster Draft. Heading the list was Ryo Ogura, Jonathan Sonne, Diego Ostrovich, and the all-too-familiar Gabriel Nassif.
+
+</div>
 
 Here's a complete rundown of the 3-0 players from Thursday's first draft. Listed below are decklists from a few of the prominent 3-0 players.
 

@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Although **Birds of Paradise** got benched for the *Ninth Edition* of **Magic**'s Core Set, it got a timely reprint in the coloriffic *Ravnica: City of Guilds* set.
+
+</div>
 
 Marcelo Vignali's art for the new Birds puts them in a fresh light, their plumage richly prismatic against drab Ravnican architecture:
 

@@ -106,7 +106,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome to week two of *Dark Ascension* previews. Last week, [I introduced my design team](/en/articles/feature/2012/01-09-dancing-in-the-dark-ascension-part-1) and talked about what exactly a small second set has to do in its design to follow up the large first set of a block. I then talked a bit about what we were doing with the many mechanical themes from *Innistrad*. Today, I am going to focus a little more on what new things were added to *Dark Ascension* and explain how I figured out what the set was about. Interestingly, I believe I got it a bit wrong the first time out. For those of you who are trying to avoid seeing spoilers, note that not only am I showing off a new preview card today, but I will also be showing quite a few cards previously spoiled in other places. I suggest coming back after the prerelease to read today's column if you want to avoid spoilers.
+
+</div>
 
 ### In Trouble
 

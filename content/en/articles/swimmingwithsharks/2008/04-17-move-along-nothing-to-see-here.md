@@ -88,7 +88,11 @@ archive_source:
   sha256: 6f5b3f022df36c7b5d56860ab4cb549922d91a8a241c35c3b649e775085c9c35
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You ever notice how whenever you hear a police officer say "Move along, move along, nothing to see here," in an action movie, that's exactly when there *is* something to see, something that every passerby wants to see? There is this terrible footprint splitting the concrete to a thousand thousand lazy toothpicks, or a gash in the countryside that could grow up—with a good rain—to be a fair sized tributary, left by a seventy-foot-long bat-winged tyrannosaur, spewing acid, chlorine gas, and toxic flames as he devours local municipalities whole. *Nothing to see!* There is a seventeen-car pile-up; the mutilated carcass of an antisocial alien supergenius; a baby born with eight arms, two heads, and a pair of seagull's wings. Move along, nothing to see here, nothing you haven't seen before. Stay in your homes, citizens, where it's safe.
+
+</div>
 
 And that's what Flame Javelin is, that dichotomy; on the one hand, it isn't anything we haven't seen before... On the other hand, how can you possibly look away?
 

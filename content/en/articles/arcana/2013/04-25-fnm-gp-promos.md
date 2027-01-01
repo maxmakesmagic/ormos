@@ -68,7 +68,11 @@ render_recovery:
   - All is Dust
   occurrences: 2
 ---
+<div class="drop-cap">
+
 You go to Friday Night **Magic**, right? Of course you do! And by going, you know that one of the reasons (aside from playing **Magic**) is to get the awesome FNM Promos we release each month.
+
+</div>
 
 ### May's FNM Promo
 

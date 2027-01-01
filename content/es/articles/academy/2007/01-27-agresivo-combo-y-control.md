@@ -550,7 +550,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 **Hola y bienvenido a la Academia Magic!** Hoy echaremos un vistazo a las categorías principales que se usan para clasificar los mazos de Construido. 
+
+</div>
 
 ![Catalog](https://i.ormos.uk/92/4e/924eaa626f89aaac114e17464167f432e11022cc05baa2b951f36bb6f267e67f.jpg)
 

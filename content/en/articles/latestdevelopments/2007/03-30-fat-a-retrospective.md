@@ -734,7 +734,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Fatty Week has been fascinating from my perspective, as a number of other articles have already laid the groundwork for what I want to talk about. Mark's [psychographic piece](/en/articles/makingmagic/2007/03-26-fatty-fatty-two-by-four) was excellent – I really like which creatures he chose for each player type – but it isn't one of the relevant ones. No, instead may I direct you to the works of Mr. [Mike Flores](/en/articles/swimmingwithsharks/2007/03-29-swimming-with-lipids) and Mr. [The Ferrett](/en/articles/seriousfun/2007/03-27-living-large). Both made lists, both talked about the playability of "fat" creatures in specific formats. Then, as a saucy bonus, The Ferrett threw in a database query that shows the most-played big creatures across all tournament formats.
+
+</div>
 
 If you merely glance at the charts, subheads, card images, and decklists presented in those articles (and in Mark's too, for that matter), you'll see some recurring trends: Lots of *Onslaught*-block cards. Lots of Kamigawa-block cards. Lots of *Mirrodin*-block cards. A decent number of *Time Spiral, Ravnica,* and *Invasion* cards.
 

@@ -116,7 +116,11 @@ Kelly Digges 
 
 ![](https://i.ormos.uk/23/82/2382bac91651f438c918cc9cddcf36a872ed0fe7492939f6a904a96514183093.jpg)
 
+<div class="drop-cap">
+
 In the last year or so, "card advantage" has been the catch phrase for **Magic** players. But why is it so important, and what can you do to get it? Understanding how card advantage works—the different types of card-advantage cards and the various, sometimes less obvious ways, that card advantage can be achieved—can go a long way toward improving your play strategy.
+
+</div>
 
 Let's assume for starters that in a normal game under normal circumstances the most important move you make is drawing a card. Each card drawn grants you new resources in the form of lands and spells, as well as new ways of dealing with what your opponent has put into play. With this assumption in mind, you can also equate every card destroyed or drawn beyond that one per turn with an extra turn taken, at least where draw phase is concerned. Many players recognize the restricted spell Time Walk as one of the most powerful cards in **Magic**, but comparatively few realize that players use the spell the majority of the time to accomplish little more than what can be accomplished with a Jalum Tome: a few mana are spent to get that very important extra card.
 

@@ -69,7 +69,11 @@ render_recovery:
 ---
 [![](https://i.ormos.uk/a5/2a/a52af2287e8c21a2cfcf8e934af8e7571ed3b96f0c23c9e19d37c5fc2290aa95.jpg)](/en/articles/feature/2005/07-25-ninth-edition-sortable-spoiler)
 
+<div class="drop-cap">
+
 We are smack dab in the middle of Core Set Week. I, for one, am incredibly pleased with *9th Edition*. Somewhere in the long, long past I wrote an article about a theoretical set that would include some of the cards with the most character. My set didn't include any cards that were strictly bad, though it did include some cards that were only good in narrow circumstances (my version of a “bad” card). I like my sets like a toolbox, packed full of things I can use, even if it is only every once in a while. 
+
+</div>
 
 Well, I'm not on R&D and I don't make the decisions about what gets into the sets. That said, I think *9th Edition* is probably the best Core Set we've ever seen. It has an incredible number of tools for everyone. Any set that includes [Form of the Dragon](https://web.archive.org/web/20050727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Form+of+the+Dragon), [Biorhythm](https://web.archive.org/web/20050727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Biorhythm), [Blackmail](https://web.archive.org/web/20050727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blackmail), and all of the pain lands has already got a ton going for it. It even has one of my favorite constructed cards ever, this little guy:
 

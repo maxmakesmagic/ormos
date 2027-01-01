@@ -43,7 +43,11 @@ archive_source:
   sha256: afec56647708f061a652aca62a6260a0b711a76597640617855e97d22fce3db2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Geoffrey Siron first popped up on the radar at this year's World Championships as a member of the Belgian National Team. He next appeared in the Top 8 of Pro Tour-Columbus with his Blue-green Madness deck. He has kept a low profile since then but after reeling off six straight wins on Day One he was looking good for a second Sunday appearance this weekend. ![](https://i.ormos.uk/e7/38/e7381e45bbc9ccf2d88de6cc7cdb79bb01e945c44437609f7267cd5cf716afc7.jpg)*Oiso had many a bomb, and Siron admitted he didn't like his chances.*
+
+</div>
 
 Had things taken a slightly different turn in Columbus, Siron could have easily faced off with Masashi Oiso in the semifinals - their bracket pushed through Pierre Canali and Olivier Ruel instead. Oiso was an early Player of the Year favorite with several strong Grand Prix - including a win in Boston - to go with his Top 8. He took off Pro Tour-Philadelphia due to school conflicts, although he says he would have found a way to get to Philly had he been aware of the Player's Club.
 

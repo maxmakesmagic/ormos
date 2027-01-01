@@ -76,7 +76,11 @@ archive_source:
   sha256: a1616387903b33e0ffb2774f2f6764e8cdae009e0d2eb573618e1f1c008754b5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 If you missed the Cube that the top players drafted during the [**Magic Online** Championship](https://web.archive.org/web/20140410000000/https://magic.wizards.com/en/events/coverage/dam-crowned-magic-online-champion), now is your chance to have the experience before it's gone: The **Magic Online** Cube returns April 23 through May 7.
+
+</div>
 
 For new players, and as a refresher for others, a Cube is a special selection of 720 single **Magic** cards with no duplicates, which is assembled by R&D. At the end of this article, you will find a [full Cube card list](#cardlist). These cards are randomly divided into Cube booster packs that are used to run Draft and Sealed events in **Magic Online**.
 

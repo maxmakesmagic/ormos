@@ -88,7 +88,11 @@ archive_source:
   sha256: ea85281efa4538e65e7a748bb3aaffecbf1d081b23dc6c144095682a7a9216e2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 *Shadowmoor* is all about the revelation of secrets. The eternal day/eternal night changeover. The mystery behind the Aurora revealed. The bizarre new identities of all the world's races. The emergence of strange creatures and demigods from their hiding places. 
+
+</div>
 
 Today we reveal one of the most fundamental secrets of the plane—the nature of Oona, Queen of the Fae.
 

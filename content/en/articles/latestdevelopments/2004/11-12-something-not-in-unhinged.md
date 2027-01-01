@@ -103,7 +103,11 @@ render_recovery:
 ---
 ### Before We Start…
 
+<div class="drop-cap">
+
 The results of the new name for the “Type 1.5” format is in, and the winner is **Legacy**. Get used to seeing it!
+
+</div>
 
 Here are the results:
 

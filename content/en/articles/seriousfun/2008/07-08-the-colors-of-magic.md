@@ -93,7 +93,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 What color do you play?"
+
+</div>
 
 Maybe you remember asking and being asked that question in the distant past; maybe it's everyday conversation even now. I certainly have fond memories of answering it by hauling out my "green deck," which at one point contained every green card I owned and half that many [Forest](https://web.archive.org/web/20080708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)s.
 

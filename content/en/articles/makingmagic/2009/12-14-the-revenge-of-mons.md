@@ -65,7 +65,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 17
 ---
+<div class="drop-cap">
+
 Welcome to Goblin Week #2: This Time It's Personal. We decided a while back that in its eighth year it was okay for **magicthegathering.com** to start repeating theme weeks when the topic seemed appropriate. As goblins are among the most beloved and beused (no, not actually a word... yet) creatures in the game it only seemed fair to allow a second theme for them. Remember, the last one was in October of 2002. 
+
+</div>
 
 ![](https://i.ormos.uk/67/fb/67fb4d464a9c6583f191fb8dd0db278f97f509c6d5712292c8f6cf3d7d8a9df8.jpg)  
 
@@ -2724,7 +2728,11 @@ I try every week to leave you with some insight. Here is today's lesson. You can
 
 At what point did you figure out I wasn't repeating this joke again?
 
+<div class="drop-cap">
+
 Wəl▀▄mə r▄ G▄bl*i*n Wəək #Щ: rh*i*š r*i*mə *I*r"š Pəŧš▄nÃl. Wə də▀*i*dəd Ã wh*i*lə bÃ▀k rhÃr *i*n *i*rš ə*i*ghrh yəÃŧ *i*r wÃš ▄kÃy f▄ŧ **mÃg*i*▀rhəgÃrhəŧ*i*ng.▀▄m** r▄ šrÃŧr ŧəpəÃr*i*ng rhəmə wəəkš whən rhə r▄p*i*▀ šəəməd Ãppŧ▄pŧ*i*Ãrə. Ãš g▄bl*i*nš Ãŧə Ãm▄ng rhə m▄šr bəl▄**v**əd Ãnd bəüšəd (n▄, n▄r Ã▀rüÃlly Ã w▄ŧd... yər) ▀ŧəÃrüŧəš *i*n rhə gÃmə *i*r ▄nly šəəməd fÃ*i*ŧ r▄ Ãll▄w Ã šə▀▄nd rhəmə f▄ŧ rhəm. Ŧəməmbəŧ, rhə lÃšr ▄nə wÃš *i*n ▄▀r▄bəŧ ▄f Щ00Щ. 
+
+</div>
 
 ![](https://i.ormos.uk/32/5c/325c38a6718f3bc3ea15800ee3a14ce373d84215e3bd40ae7c331a551b9c8ade.jpg)  
 

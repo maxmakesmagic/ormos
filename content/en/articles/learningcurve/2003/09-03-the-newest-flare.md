@@ -371,7 +371,11 @@ render_recovery:
 
 ### The Original
 
+<div class="drop-cap">
+
 This week's *Mirrodin* preview card can trace its lineage all the way back to GenCon '93 and the release of Alpha edition **Magic**. We'll get to the card in a bit; but first, a look at its predecessors. **Mana Flare** was the first card to double a player's mana output and has become the shorthand term for the mechanic. (For example: Vernal Bloom is "Mana Flare for Forests," Mirari's Wake is "Glorious Anthem and Mana Flare for you," etc.)
+
+</div>
 
 While Mana Flare has always been a popular card in more casual circles, it has, for the most part, never been a competitive tournament card. The reason for its varying degrees of popularity is its symmetry. Since all players are affected by Mana Flare the person who plays it is pretty popular in a multiplayer game. On the other hand, in a duel your opponent gets to take the first turn under the Mana Flare's influence and you can never really know how that will work out.
 

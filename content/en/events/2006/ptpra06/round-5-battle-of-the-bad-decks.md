@@ -78,7 +78,11 @@ render_recovery:
   - Pillory of the Sleepless
   occurrences: 58
 ---
+<div class="drop-cap">
+
 My deck is so bad."
+
+</div>
 
 "Mine is worse!"
 

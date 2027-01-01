@@ -71,7 +71,11 @@ archive_source:
   sha256: 6e554855332bd9ada0a7bbcbc69f3f418979432288957a5f0574df9266b8d365
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I met Nate Holt and Shawn Kornhauser (the "Walking the Planes" guys) at Gen Con. They seemed nice! They also seemed busy, because they were making a video. And here it is!
+
+</div>
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)[.](http://www.youtube.com/embed/SBfEMwXPRjY)
 

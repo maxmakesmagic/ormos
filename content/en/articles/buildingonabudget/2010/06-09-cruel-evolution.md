@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Standard is pretty tough to crack these days. Jund, Mythic, and White-Blue Control variants continue having success. Gerry T's Naya deck made waves the first week, but players have learned how to adapt and that deck is losing viability quickly. Next Level Bant seems very well positioned right now. I haven't had the chance to play with it yet, but the Bant deck looks like it has an incredible White-Blue match-up, a very positive Jund match-up, and at least an even match-up against Mythic. [Vengevine](https://web.archive.org/web/20100609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengevine)'s true power is being further exposed with each passing tournament. The mythic 4/3 haster is inevitability incarnate. Enough creatures either cascade or cantrip to make [Vengevine](https://web.archive.org/web/20100609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengevine) consistently jump back from the graveyard. Currently, players are adopting lists with additional copies of [Path to Exile](https://web.archive.org/web/20100609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile), [Oblivion Ring](https://web.archive.org/web/20100609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring), or [Journey to Nowhere](https://web.archive.org/web/20100609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Journey+to+Nowhere) in an effort to fight the self-reanimating monster. 
+
+</div>
 
 ![](https://i.ormos.uk/31/86/31869c4b880af2d6b9cd911ff9d2b3dd41f75ea4fb2b97614e1492678668cd4d.jpg)  
 

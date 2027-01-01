@@ -115,7 +115,11 @@ render_recovery:
   - Sorin, Lord of Innistrad
   occurrences: 58
 ---
+<div class="drop-cap">
+
 As more gold sets come out, the card Glittering Wish gets better and better. I was optimistic about this card's future before [Pro Tour *Return to Ravnica*](/en/events/2012/ptrtr12/cifka-savors-pro-tour-breakfast-of-champions), but it never really took off. *Gatecrash* and *Dragon's Maze* have offered a wide variety of additional options for the card, so now is a great time to try to take advantage, possibly at [Grand Prix Portland](/en/events/2013/portland13/grand-prix-portland-event-information) this weekend? 
+
+</div>
 
  ![Glittering Wish](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Glittering%20Wish&options=) 
 

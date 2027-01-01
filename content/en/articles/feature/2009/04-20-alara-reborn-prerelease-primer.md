@@ -76,7 +76,11 @@ archive_source:
   sha256: 2b8dcc9c70c7385bad57ac4cc286911b1523a42f6bbaa6a97c2e2066875ab90a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Multicolour sets, we thought we knew you. After *Invasion* block and *Ravnica* block, and then the novel colour reworking in *Shadowmoor* block, I thought I had got the hang of all the different ways of laying out a sealed deck around. Now, in the same way that *Legions* got us doing our creature/spell splits a little differently, *Alara Reborn* is fast approaching, with all gold, all the time.
+
+</div>
 
 ![](https://i.ormos.uk/c1/a9/c1a9087dd24f935e0daba59fff197a52ad8ac60d0ade8db66e505a8fa9df019a.jpg)
 

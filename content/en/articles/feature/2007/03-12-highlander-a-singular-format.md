@@ -1480,7 +1480,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Want to be let in on a secret? There's a little known **Magic** variant named Highlander that's fun, exciting and challenging. I stumbled across the Highlander variant of **Magic** back in 2005, learning that players in Europe had embraced the format and put up a fan site ([www.highlandermagic.info](https://web.archive.org/web/20070312000000/http://www.wizards.com/leaving.asp?url=http://www.highlandermagic.info&origin=mtgcom_feature_393)) explaining the rules. What I enjoy most about Highlander is that the variant reminds me of my play group's early multiplayer decks and you're able to use all cards from Alpha up through the most recent set (minus some banned cards, of course). Although Highlander is not a DCI-sanctioned format, it's a cross between Vintage and Legacy and loads of fun. 
+
+</div>
 
 ![](https://i.ormos.uk/d9/ac/d9acfe9f9e933e629b509afc439e505790dce4d7245fbacecf3c994c69c7666d.jpg)
 

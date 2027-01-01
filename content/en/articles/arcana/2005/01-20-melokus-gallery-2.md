@@ -60,7 +60,11 @@ archive_source:
   sha256: 3145b4d01c1954ca24e6caf3cda8a27b7a7940c95ae1f0a564b325e17062fe74
 render_recovery: []
 ---
+<div class="drop-cap">
+
 M**irror Gallery** (a *Betrayers of Kamigawa* card [previewed today](https://web.archive.org/web/20050120000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mg159) by Mark Gottlieb) depicts the interior of a grand, Soratami cloud palace. It's filled with mirrors reflecting a regal-looking moonfolk in the foreground.
+
+</div>
 
   
 *[Mirror Gallery](https://web.archive.org/web/20050120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Gallery) art by Scott M. Fischer* 

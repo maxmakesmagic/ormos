@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Welcome back, laboratorians! It's No Theme Week here on DailyMTG, which means... well, it means I started out the week with no idea what I was going to write about. But I have decks now! Two amazing decks that are very loosely tied together by the theme of types. 
+
+</div>
 
 ### Severe Brainstorm Warning
 

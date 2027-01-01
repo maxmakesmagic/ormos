@@ -74,7 +74,11 @@ render_recovery:
   - Darksteel Juggernaut
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Last week, the *Mirrodin Besieged* [Visual Spoiler](https://web.archive.org/web/20110510072723/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/mirrodinbesieged/spoiler) (which is constantly being updated, incidentally) added a card called Into the Core. Dig it:
+
+</div>
 
 ![Into the Core](https://i.ormos.uk/49/eb/49ebcda6d109b53b2566709eb93761bced2a62764fdd13d3455df3a015cc6c54.jpg "Into the Core") 
 

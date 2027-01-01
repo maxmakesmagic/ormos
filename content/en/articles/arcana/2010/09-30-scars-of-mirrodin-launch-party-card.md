@@ -69,7 +69,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;&#10;&#10;&#10;&#10;&#10;<div id="storelocatorsearchbox84564433">&#10;    <img src="https://i.ormos.uk/c9/e4/c9e41ee7d109d164834d47223df87b017e93a0965ad3d739cbd986da58a03fab.png">&#10;    <div>Find a Launch Party Near You!</div>&#10;    <div>Find a Launch Party Near You!</div>&#10;    <img src="https://i.ormos.uk/aa/2d/aa2d856b8b1852be77c7f1ab5a2a8d77bb1a0a6905da307d9b4e020d21db0d65.png">&#10;    <div id="storelocatorinput84564433">&#10;        &#10;        <div id="storelocatorsearchbutton84564433"></div>&#10;    </div>&#10;</div>&#10;&#10;&#10;&#10;<div>&#10;&#10;</div></td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 If you're getting antsy to play *Scars of Mirrodin*, then here's good news: the [Launch Parties](/en/articles/event-coverage/undated/magic-the-gathering-launch-parties-4) start this Friday and run the whole weekend!
+
+</div>
 
 Obviously, the main lure is the fun of playing **Magic**. But there's also a special promo card that you get just by showing up and playing! While supplies last, that is.
 

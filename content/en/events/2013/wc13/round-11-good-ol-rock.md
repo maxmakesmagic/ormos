@@ -107,7 +107,11 @@ vs.
 
   
 
+<div class="drop-cap">
+
 This matchup in the penultimate round of the World Championship Swiss was worth a great deal to the players involved. Sitting at 6-4, both Craig Wescoe and Josh Utter-Leyton were on the verge of making it into the Top 4 of the tournament. With a Brian Kibler loss, the winner of this match would secure a spot in the Top 4. The other would join Kibler in the viewing room to watch the Top 4 on the big screen.
+
+</div>
 
 The matchup itself was an interesting one, with Josh Utter-Leyton running a BG deck reminiscent of Jund, and Wescoe running Black-White Tokens. When Utter-Leyton commented on how nice Wescoe's list looked, Wescoe chuckled a little.
 

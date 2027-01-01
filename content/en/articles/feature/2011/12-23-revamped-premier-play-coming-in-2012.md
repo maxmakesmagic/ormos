@@ -76,7 +76,11 @@ archive_source:
   sha256: 42b99901e24023469514ac29cdb44d91148600b918daa444f607ae7a04af6d8c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Before the 2012 season begins at Grand Prix Austin in early January, Wizards of the Coast is announcing the following changes to the premier play tournament structure and Planeswalker Points system. These adjustments are a culmination of an extensive review to the changes we announced in September and November. Included in these changes are:
+
+</div>
 
 *   Modifications to Planeswalker Points multipliers and standings
 *   The debut of the World **Magic** Cup

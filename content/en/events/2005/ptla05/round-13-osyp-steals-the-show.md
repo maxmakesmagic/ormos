@@ -60,7 +60,11 @@ render_recovery:
   - Pithing Needle
   occurrences: 12
 ---
+<div class="drop-cap">
+
 Osyp Lebedowicz was playing a mono-red Goblin deck this tournament while Geoffrey Siron - last seen playing a near-mono-red draft deck while winning Pro Tour-London - was playing Golgari Madness, the Tog/Madness hybrid deck that has kept him and Craig Jones near the top of the standings for most of the tournament.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/57/e9/57e9118e575fe82bb374636ff93cb1230ce126fb0551121ca9c1812736822a82.jpg"></div><div><i>The crowd gathered to see what Osyp and Geoffrey were up to.</i></div></td></tr></tbody></table>
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: 496d73393c04b8cf6af3841ec38129a83c80951826c6acda50f6d3d897d9cb75
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The cameras, reporters, flashing lights, and crowd of onlookers all told the same story. After three grueling days of intense play we were down to one final match, a match with over *sixty thousand dollars* on the line, and that's before getting into all the side benefits like the Pro Players Club. That's a lot to play for, something any competitive **Magic** player dreams of, and right now these two guys were going to do just that. 
+
+</div>
 
 ### Game 1
 

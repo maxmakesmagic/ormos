@@ -68,7 +68,11 @@ archive_source:
   sha256: b253515111f80ccb944887bae1901c253cdc3a54cb522a6e9fa205793593a003
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Another Pro Tour is in the books, this time seeing one of the game's current and arguably all-time stars claiming his first crown. While Paulo Vitor Damo da Rosa's 40-card deck was the last one standing, it was 60-card decks that did the heavy lifting in propelling him and others to the Sunday draft table. We're going to take a look at some of the decks in the *Zendikar* Block Constructed format and how they all fared. 
+
+</div>
 
 Before we go any further, we need to first examine which decks were in people's suitcases. Rashad Miller has dug through all the deck lists and showed us the [day 1](/en/events/2010/ptsj10/feature-block-constructed-metagame-breakdown) and [day 2](/en/events/2010/ptsj10/feature-day-2-block-constructed-metagame-breakdown) metagames already. I'm using his deck characterizations in my analysis, so many thanks go out to him for making this possible. For convenience's sake, I'll simply remind you that White-Blue Control was the most played deck, followed by Devastating Red, Monument Green, Green Eldrazi, and Red-White "Koros." We'll go through each of these decks and how the field responded to them. An interesting sidenote on the metagame: only 13% of U.S. players played White-Blue, compared to 37% of Japanese players. I don't know what to make of that, but it sure is interesting. 
 

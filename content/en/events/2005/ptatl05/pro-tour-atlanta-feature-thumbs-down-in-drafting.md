@@ -134,7 +134,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Conventional draft wisdom states to never counter-draft. It just doesn't make sense, the logic claims. Well, at the Team Pro Tour throw, that logic out the window. The two most common signals that teammates send each other are "This one's for me" and "Thumbs down."
+
+</div>
 
 Thumbs down means one thing: take one for the team. Look, it is Yosei, the Morning Star and your teammate who is about to draft isn't playing white -- give Yosei the thumbs down and you won't have to worry about playing against Yosei, either. Shermans March did just that as Jon Sonne proudly showed off the white dragon in his sideboard.
 

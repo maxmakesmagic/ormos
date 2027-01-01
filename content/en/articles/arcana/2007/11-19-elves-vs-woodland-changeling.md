@@ -70,7 +70,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 In flavor terms, changelings are chameleons, instinctual shapechangers who effortlessly and involuntarily take on the forms of those around them. However, they don't always do that great a job of it—and this can get them into trouble.
+
+</div>
 
 The art of Woodland Changeling shows a changeling in mid-transformation into the form of an elf—a sensible form for a 2/2 green changeling, right?
 

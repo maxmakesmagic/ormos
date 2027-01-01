@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 7
 ---
+<div class="drop-cap">
+
 Some **Magic** players out there have a collection of thousands of cards, with access to any card they might want for their decks. I could rattle off a list of cards and—given adequate time to scrounge around closet floors—they could put it together. Deck building decisions are first scribbled down on paper, and then later brought into reality.
+
+</div>
 
 Considering how central that audience is to the game's core, it might surprise you then that a gargantuan number of **Magic** players build decks very much the opposite way. How that group builds decks might look something like this:
 

@@ -90,7 +90,11 @@ render_recovery:
   - Soulless Revival
   occurrences: 84
 ---
+<div class="drop-cap">
+
 It's difficult to imagine two nicer guys playing for a Top 8 match. Terry Soh is the 18-year-old Malaysian sensation who followed up his Worlds Top 8 with another Top 8 appearance this weekend, giving him back-to-back Top 8s for Pro Tours he's attended. He says that he learned to play **Magic** from his younger brother, who just happens to be a former Malaysian national champion. Terry was able to draft a removal-heavy red-black deck in the final Rochester draft ever, and looks to be the beatdown in this matchup.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/cc/ae/ccae1068acb6eefd07eb15ce10a2780ea49b87da7a4786b68be92bc41bbe4667.jpg"></div><div><i>Karsten ventured into his first PT Top 8.</i></div></td></tr></tbody></table>
 

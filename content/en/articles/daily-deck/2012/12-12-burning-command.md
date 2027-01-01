@@ -97,7 +97,11 @@ render_recovery:
   - Pithing Needle
   occurrences: 33
 ---
+<div class="drop-cap">
+
 We have seen a lot of interesting stuff happen in Standard over the past few weeks. Reanimator has proven to be viable and versatile—and not just sporting a single viable archetypebut, rather, many of them. Aggro decks seem to be healthy, with green-white, black-red, and mono-red all enjoying success. And control is viable, albeit tricky to master, with decks like Bant, TurboFog, or even crazier concoctions like the list that Luis Scott-Vargas and Travis Woo have been working on known as Omnidoor Thragfire. 
+
+</div>
 
  ![Reforge the Soul](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Reforge%20the%20Soul&options=) 
 

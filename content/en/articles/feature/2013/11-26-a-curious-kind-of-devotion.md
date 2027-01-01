@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I haven't featured a deck with [Karn Liberated](https://web.archive.org/web/20131126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Karn%2BLiberated) for a while, so I figured it was time to rectify that grievous oversight. Of course, this particular [Karn Liberated](https://web.archive.org/web/20131126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Karn%2BLiberated) deck only has a single copy of the most powerful of the Planeswalkers, but the rest of the deck looks pretty sweet too. 
+
+</div>
 
 ![Cloudstone Curio](https://i.ormos.uk/f8/69/f869a8798bbec894e20c357dff89fca4e6fae2122d2cb6d0608df428b0bb1519.jpg)
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: 30f1528b1d8881eafe5be30358a790b11a79e47ef1cd083c99501e5ae1b8d1d0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I'm not sure exactly what to call Glavin's deck. It somehow mixes [Life](https://web.archive.org/web/20050206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life) and Cephalid Reanimator in the same sixty-card deck. It looks amazingly difficult to play. Lucas Glavin is America's last hope to keep the trophy at home. His opponent, Masashi Oiso, Japanese superstar, is playing a quite normal [Aluren](https://web.archive.org/web/20050206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren). ![](https://i.ormos.uk/37/83/3783e6dc723e8a626ad3c6ba7c1cbbd92c1f4f785f1678a51d5b54b8dfcaf3c3.jpg)*Looking for loopholes.*
+
+</div>
 
 They somehow managed to get enough English going to settle on a prize split and got back to studying the tricky decklists like madman. How they manage to ignore the noise from the small crowd who amazingly has not defected to see the Super Bowl is beyond me. We are actually in a "race" to see if we can finish it off before the kickoff.
 

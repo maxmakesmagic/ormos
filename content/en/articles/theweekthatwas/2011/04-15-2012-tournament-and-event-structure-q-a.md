@@ -77,8 +77,12 @@ archive_source:
 ---
 > *"**Magic**: The Gathering's organized play offerings will be undergoing some changes in 2012. These modifications will affect programs at Wizards Play Network locations all the way up to the Pro Tour, providing more opportunities to play at many levels."*
 
+<div class="drop-cap">
+
 Those were the words that opened up an announcement from Wizards of the Coast regarding changes to Organized Play programs reaching from Prereleases to the Pro Tour.  
  You can read the announcement [here](/en/articles/feature/2011/04-14-changes-to-2012-tournament-and-event-structure), but the highlights were the following three items:
+
+</div>
 
 **1\. The Grand Prix schedule is going to expand greatly in 2012**—Wizards said their goal is to double the number next year, making weekends in 2012 without a Grand Prix somewhere on the planet a rare thing. That increased schedule will also provide more opportunities to expand the judge program. Additionally, the announcement said that there will be increased events for WPN stores with an expanded Grand Prix Trial program. Because of the increased number of events, the 2012 schedule would not be announced all at the same time.
 

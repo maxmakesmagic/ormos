@@ -288,7 +288,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Let's say you've just cracked open your first *Morningtide* booster. Or your fifty-first. Doesn't matter. The important thing is, you open that *Morningtide* booster, inhale the smell of fresh cardstock, and thumb through the goods.
+
+</div>
 
 Some people, of course, would flip right to the rare. But not you. (Well, okay, maybe you peeked, but bear with us.) There are fifteen cards in that pack, and you want to look at each of them in turn. Past the delightfully goofy expression on Game-Trail Changeling's big, trampling moose-face, past that awesome flavor text on Rivals' Duel, past the raw efficiency and card advantage of Latchkey Faerie, you see...
 

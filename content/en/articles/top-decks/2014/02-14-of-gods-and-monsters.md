@@ -93,7 +93,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 B*orn of the Gods* has descended into the hands of mere mortals (also known as the **Magic**-playing populace), and we actually got to see the cards in play last weekend. In particular, the [Sunday Super Series Finals](/en/events/2014/sss14/owen-smashes-first-ever-super-sunday-series) happened, and although the field was small, there was plenty of interesting stuff to look at. I don't want to overstate the impact of these decklists, seeing as how there were only three rounds of Standard, but it's a good place to start. Plus, when Makihito Mihara and Owen Turtenwald give you a sneak preview of the upcoming Standard season, you'd be foolish not to pay heed.
+
+</div>
 
 Owen won the whole shebang (thanks to an awesome *Modern Masters* draft deck plus some timely [Take Possession](https://web.archive.org/web/20140214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Take+Possession)s), and it's no surprise that he sleeved up Mono-Black for the Standard portion. He played exactly six cards from *Born of the Gods*, which happen to be four [Bile Blight](https://web.archive.org/web/20140214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bile+Blight) in the main deck and two [Drown in Sorrow](https://web.archive.org/web/20140214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drown+in+Sorrow) in the sideboard.
 

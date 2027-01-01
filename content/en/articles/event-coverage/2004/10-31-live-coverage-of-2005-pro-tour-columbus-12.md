@@ -43,7 +43,11 @@ archive_source:
   sha256: b4483309b26323e000f5fac10c914b3bb6973ca9797efc52eba517cb63323e3d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Nicholas West, playing in his first Pro Tour, has already assured himself a place in **Magic** history with his Top 8 appearance this weekend. He has also carved out a place for himself on the PTQ circuit as his Scepter Control deck is sure to be a popular choice among tournament players hungry for an exciting control deck. West took down his quarterfinal opponent in three quick games with an [Isochron Scepter](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isochron+Scepter)/[Orim's Chant](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orim%27s+Chant) lock each game. When he learned that he would facing off against Red Deck Wins he was disappointed, preferring his matchup with Reanimator. ![](https://i.ormos.uk/a8/6f/a86f650c7ff4c642e5c451f2005be92deeb6cabfd0d4408020687e9d34240386.jpg)*Shuhie Nakamura, background, and Nicholas West*
+
+</div>
 
 West's story this weekend has been about preparation. He qualified three months ago and began playtesting his deck almost immediately. As he puzzled out the metagame, he made tweaks, adjustments, and changes until he had crafted the deck had carried him through to the Top 4. His three losses in the Swiss rounds came at the hands of Top 8 competitors Geoffrey Siron, Masashi Oiso, and Pierre Canali. He felt confident playing any of them again based on what he learned from his prior experience. 
 

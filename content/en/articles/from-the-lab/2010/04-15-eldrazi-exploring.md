@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab! Today, I have good news and bad news. The bad news is I don't have a preview for *Rise of the Eldrazi* today. The good news, however, is that I don't need one; the entire set is up for your viewing pleasure in the [*Rise of the Eldrazi* product section](https://web.archive.org/web/20100415000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/riseoftheeldrazi)! I'm going to be talking about some of these newly revealed cards today, so head over to the full list if you want to keep up. If not, that's fine; I can definitely respect the feeling of opening a pack to discover the new goodies.
+
+</div>
 
 [![](https://i.ormos.uk/50/3d/503dd030209116a5de149eec4c6db9d284171ab44372bf461e621a49b59f4c3d.jpg)](https://web.archive.org/web/20100415000000/https://magic.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/riseoftheeldrazi/spoiler)  
 

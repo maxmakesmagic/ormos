@@ -1262,7 +1262,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Do you mean playing *with* ketchup?
+
+</div>
 
 This was always very confusing for me. I would just think of the little Heinz packets—okay they were probably some kind of non-Heinz generic *catsup* packets—in the cafeteria. You know, next to the little paper packages of salt or pepper for your fries? Do they still have those? 
 

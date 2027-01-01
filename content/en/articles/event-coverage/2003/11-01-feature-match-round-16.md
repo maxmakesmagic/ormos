@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![Feature Match: Höh vs. Carlsson](https://i.ormos.uk/de/fa/defa0cad2e161cfd92ddac693f8127300e7b7d9f41ef62626b0cb2b09ec52ff5.jpg)
 
+<div class="drop-cap">
+
 One of these players will get to "live the dream" in the Top 8 tomorrow. This is Ho's fourth Pro Tour, but he hasn't had any notable finishes except for a Grand Prix Top 8. This weekend is Carlsson's first Pro Tour, and it would certainly be a great accomplishment to make it to Sunday on the very first try.
+
+</div>
 
 ### Game 1
 

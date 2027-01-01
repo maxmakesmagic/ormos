@@ -84,7 +84,13 @@ render_recovery:
   - Wrath
   occurrences: 55
 ---
-![](https://i.ormos.uk/25/66/256656003b83b8b41dec14a31ffee0a4322d0c35c533c6a60566a3480abe5580.jpg) En semi final le joueur québécois David Rood jouera contre un Torontois Jingpeng Zhang dans un concours de Affinity contre UWr March of the Machines. Ces deux joueurs on réussi des fiches de 6-0 en limité et se sont qualifiés par leurs classements.
+![](https://i.ormos.uk/25/66/256656003b83b8b41dec14a31ffee0a4322d0c35c533c6a60566a3480abe5580.jpg)
+
+<div class="drop-cap">
+
+En semi final le joueur québécois David Rood jouera contre un Torontois Jingpeng Zhang dans un concours de Affinity contre UWr March of the Machines. Ces deux joueurs on réussi des fiches de 6-0 en limité et se sont qualifiés par leurs classements.
+
+</div>
 
 ### Première Partie
 

@@ -342,7 +342,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Olivier's Corner's back!  
+
+</div>
   
 *At first I'd like to apologize to the readers for having announced my column would be back on last week. Unfortunately, I had underestimated the difficulty to write it in a foreign country without a laptop. Many things have happened since my departure from Amsterdam to Prague. I almost Top 8ed at the Pro Tour, then I went immediately to LA where my brother Antoine won the 2006 Invitational.* 
 

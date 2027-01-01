@@ -76,7 +76,11 @@ archive_source:
   sha256: b94f5b0cc6848c81eb1c7a62a314765c5450b5d1b7054e35725479cef8b5a58a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Since I've spent many weeks lately discussing formats that feel more helpful to groups of four or more, I'm going to take at least a week here and pay some respect to those of you who are in groups of three.
+
+</div>
 
 Three shows up a lot – and not just in the “Cause and Effect” episode of *Star Trek: the Next Generation*. (I normally wouldn't sound like such a geek; but my daughter just discovered our Season Five DVD collection, so...whoops, just got worse, didn't it?) There are countless trios out there – pals who play for forty minutes during school lunch, groups of seven who split into tables of four and three, emerging groups who are just discovering the differences between duels and multiplayer, and struggling groups who remember the glory days of weekly Emperor games and are just hanging on until they can pick up a few new members again. It's time this column spoke to you folks specifically.
 

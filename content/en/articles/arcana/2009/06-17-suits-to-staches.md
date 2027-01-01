@@ -70,7 +70,11 @@ archive_source:
   sha256: 006b70d95abab145cc3cbbda3285ec121d74513686bd7a276bfb149eb3368d24
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In the days leading up to last year's [Pro Tour–Berlin](/en/events/2008/ptber08/lsv-elves-equals-champion), French pro Raphael Levy started a group on Facebook called "Suit Up for Berlin." Raph declared his intention to wear a suit to the tournament and encouraged other pros to join him, in the hopes of making the Pro Tour look a little more … well, professional.
+
+</div>
 
 The idea took off, and on the first day of competition in Berlin, around 80 players, along with some Wizards staff and coverage reporters, showed up in various stages of suitedness, ranging from simple sport coat ensembles to full four-button suits. 
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: d7467feea2ba02460ab6407cae9104a6313618772bb8da418dafa3ada1604003
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In the old days, all roads led to Rome. This weekend, many roads, representing many different ways to qualify for Nationals, led to Baltimore. Though they qualified in myriad ways, all 211 players in town this weekend are fighting for their chance to represent the USA at Worlds in New York. With Day 2 underway, I talked to several players about the various ways they got here.
+
+</div>
 
 Jeff Blystone won his invitation through the City Champs program, which made its American debut this year. Jeff played in the Cleveland area, usually hitting one or two tournaments per week. He said many of the players took it seriously, even though he himself did not until the final weeks, when it was obvious he was doing well. His qualification notwithstanding, Jeff said City Champs was a good program, giving himself and others a reason to play **Magic** in person more often, instead of just relying on **Magic Online**.
 

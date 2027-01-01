@@ -84,7 +84,11 @@ archive_source:
   sha256: 8ae9cbf1ef6ab9875bbe123eece1e02fdcfbb827137112e64986f7867bee38c4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As I checked into the hotel that most of the players and staff are staying at for [Pro Tour *Dragon's Maze*](/en/events/2013/dragonsmaze13/pro-tour-dragons-maze-event-information) I heard two distinctive sounds coming from behind the closed doors of a first-floor conference room. The first was the Pavlovian sound of people shuffling **Magic** cards and the second was the hearty laughter of people clearly having a great time with each other. Being the nosey parker that I am, I had to peek inside and see what was going on. 
+
+</div>
 
 Seated around the conference room table were thousands upon thousands of Pro Points, three Pro Tour Hall of Famers (and at least two people on my ballot for the coming season), four Pro Tour Champions, and a ridiculous number of Top 8s and achievements within the game. There was a time when that description could have only meant that I was talking about Team [ChannelFireball](http://www.channelfireball.com/)—which is actually who I am describing—but, amazingly, there were actually multiple rooms scattered about San Diego with similar resumes doing exactly the same thing: trying to break the *Return to Ravnica* Block Draft and Constructed formats for Pro Tour *Dragon's Maze*. 
 

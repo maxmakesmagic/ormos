@@ -81,7 +81,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The World Championships are this weekend, and the best players from across the globe will be showing up to compete in a day of Standard, a day of *Innistrad* Booster Draft, and a day of Modern before cutting to the Top 8 where the players will once again bust out their Standard decks to determine the 2011 World Champion.
+
+</div>
 
 Every player competing in Worlds understands just how crucial it is to have a good finish in the Limited portion, and consequently pro players have spent as much time as possible drafting *Innistrad* during the weeks leading up to the event.
 

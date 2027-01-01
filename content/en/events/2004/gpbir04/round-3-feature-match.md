@@ -84,7 +84,13 @@ render_recovery:
   - Yotian Soldier
   occurrences: 41
 ---
-![](https://i.ormos.uk/b7/38/b7388838eaf1829fd05a9829c35cf01296ec967d4a98cacaadcc936e0e87e30c.jpg) This match pits the current Irish national champion, Meaney, against the former English National Champion, Ben Ronaldson. Meaney is running blue-black-red while Ronaldson has a green-black-red deck with the always useful Glissa.
+![](https://i.ormos.uk/b7/38/b7388838eaf1829fd05a9829c35cf01296ec967d4a98cacaadcc936e0e87e30c.jpg)
+
+<div class="drop-cap">
+
+This match pits the current Irish national champion, Meaney, against the former English National Champion, Ben Ronaldson. Meaney is running blue-black-red while Ronaldson has a green-black-red deck with the always useful Glissa.
+
+</div>
 
 Ronaldson won the die roll and thought for a bit before deciding to draw. Meaney was forced to mulligan and started with a Arcbound Stinger and Gold Myr before petering out. Ronaldson opened with a Tanglewalker and then a glitch in his mana where he had to cast a Talisman delayed Glissa arriving for a turn. The elf bomb didn't hang around for long as a Terror sent her packing.
 

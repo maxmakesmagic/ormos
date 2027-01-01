@@ -72,7 +72,11 @@ archive_source:
   sha256: 6fbe6a264d0642dc060d170aedbdf64bfd5a3518f7492e11aeaaaf88dea50b26
 render_recovery: []
 ---
+<div class="drop-cap">
+
 With the Extended PTQ season coming up, this installment contains a few questions about complicated cards like [Gilded Drake](https://web.archive.org/web/20021123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilded+Drake) and [Academy Rector](https://web.archive.org/web/20021123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Academy+Rector).
+
+</div>
 
 Send your rules questions in to ask@wizards.com, and Rune will answer as many as he can!
 

@@ -157,7 +157,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Greetings once again, my friends. Welcome to another informative installment of Magic Academy. The last two weeks have been spent teaching you how to find advantageous blocks, and in some ways they are prerequisites for this week's lesson, which will teach you the basics on how to attack. If you haven't read both the [guidelines article](/en/articles/academy/2006/11-11-the-art-of-the-block) and the [practical examples article](/en/articles/academy/2006/11-18-wax-on-wax-off), I recommend you do so before we proceed, though if you are an old hand, what I have to say from here out should seem pretty natural to you.
+
+</div>
 
 Last week we discussed how the defender has a major advantage in **Magic** because they get to choose who blocks where and which creatures do not get blocked at all. The player on offense only gets to choose which creatures are making the attacks, but in doing so they do have one key advantage - they get to choose when to create the confrontation. In picking the timing, the attacking player gets to exploit an opponent's disadvantages to the maximum, often turning a slow start or a poorly prepared board into a bloodbath. Today's lesson will teach you how to see when the advantage is yours, and explain how to demolish opponents through effective aggression. Many new players either tend to attack too much or too little, so hopefully between this week's article and next week's practical examples, we'll be able to help you find a middle ground when it comes to beating down.
 

@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/21/02/2102b8f364314d481cdf7dc4c150d15d343e9b462589da0587d4b7879ae7cd99.jpg)
 
+<div class="drop-cap">
+
 Each of these two competitors have had tremendous success in Grand Prix competition. Ben Stark has gone on 8-0 runs in his last two events and made the Top 8 of each. Osamu has made the Top 8 of almost every Grand Prix he has played in. He only failed to make the Top 8 of Shizuoka when he chose to concede Ken'ichi Fujita and Koichiro Maki so they could make the Top 8 and qualify for this event.
+
+</div>
 
 Neither of them has played in the Top 8 of the Pro Tour and at identical 5-1 records thjey were each in good shape to make a run at it this weekend. They were each relying on busty rares-Bosh for Osamu and [Broodstar](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Broodstar) for Stark-to carry them through the draft.
 

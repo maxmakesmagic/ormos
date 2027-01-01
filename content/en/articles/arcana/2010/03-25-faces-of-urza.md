@@ -131,7 +131,11 @@ render_recovery:
   - Shower of Sparks
   occurrences: 1
 ---
+<div class="drop-cap">
+
 There was a time when Urza was the most important unseen figure in **Magic**. He had towers, hats, and cool shades. But no one knew what he looked like.
+
+</div>
 
 Eventually, of course, he made an appearance on a card: Mind Over Matter, from *Exodus*.
 

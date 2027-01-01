@@ -77,7 +77,11 @@ render_recovery:
   - here
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Today marks the final day of my *Mirrodin* Block Sealed League journey. As you'll recall from the previous two weeks, I opened a fairly abusive set of initial cards, followed by an absolutely ridiculous pack of *Mirrodin*. The booster pack of *Darksteel* brought me back to a sense of reality, and I ended the third week in eighth place out of two-hundred-fifty-six.
+
+</div>
 
 Also as a reminder, here was my eventual decklist from last week:
 

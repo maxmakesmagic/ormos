@@ -70,7 +70,11 @@ archive_source:
   sha256: 594677941fc3acf69c61c6f52fbbea3787d17b0ad784b10121d9593e10fac299
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The world is preparing for the *Zendikar* Prerelease, coming to you in just over a week! The newest **Magic** set is already shaping up to be the most exciting releases in quite some time. Of course, here at Decks of the Week, we never rest. Here are the latest decks from the digital world of **Magic Online**.
+
+</div>
 
 Enjoy!
 

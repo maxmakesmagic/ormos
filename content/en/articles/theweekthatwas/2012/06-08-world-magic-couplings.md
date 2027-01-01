@@ -86,7 +86,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/b5/0b/b50ba34516754cfc80b5dd7ef31dd39d448067c8d65d4e9659ee6865b3975e16.jpg)
 
+<div class="drop-cap">
+
 Two more pieces of the World **Magic** Cup puzzle snapped into place this past weekend as the first member of Brian Kibler's United States team and the second member of the Alexander Hayne-led Canadian squad were determined at World **Magic** Cup Qualifier events. Before we find out more about those two events I wanted to respond to some emails I have received from players all around the world asking about what it takes to be eligible to play in their local WMCQ events. You can see if you are qualified by looking at [this list](https://web.archive.org/web/20120608000000/http://archive.wizards.com/WPN/News/Article.aspx?x=2012_04_12_WMCQ).
+
+</div>
 
 The threshold of seasonal Planeswalker Points needed for eligibility in a WMCQ varies from country to country based and ranges from 50 points to 300, and here is a quick breakdown of what is needed in each country:
 

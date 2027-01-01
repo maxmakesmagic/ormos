@@ -798,7 +798,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 No fooling around this time. I'm all serious this week. <\<Puts on serious face.>> See? Serious. 
+
+</div>
 
   
 

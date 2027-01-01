@@ -68,7 +68,11 @@ archive_source:
   sha256: fb4086d56d002bca3e188a47dd5e07ba5d6f75bd4d94938c0ddad50563dbd8aa
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There's a new name on top of the **Magic** Top 25 Pro Rankings, and it completes a memorable weekend for new Hall of Famer Ben Stark. His Top 64 finish at [Pro Tour *Theros*](https://web.archive.org/web/20131017000000/https://magic.wizards.com/en/events/coverage/ptthr13) was enough to take him just ahead of reigning Player of the Year Josh Utter-Leyton. With [World Champion](https://web.archive.org/web/20131017000000/https://magic.wizards.com/en/events/coverage/woc13) Shahar Shenhar remaining in 3rd place, the top of the table is dominated by team [ChannelFireball](http://store.channelfireball.com/landing). 
+
+</div>
 
 With one exception, the rest of the Top 10 from last week remained, with Reid Duke overtaking Japan's Yuuya Watanabe for 4th place. The exception was the extraordinary performance of France's Jérémy Dezani. The [Grand Prix Lyon 2012](https://web.archive.org/web/20131017000000/https://magic.wizards.com/en/events/coverage/jund-jolts-jeremy-top) champion came to the Pro Tour as part of Team Revolution, and their mono-blue devotion deck paid off handsomely; Dezani ultimately claimed the title from compatriot and teammate Pierre Dagen. 
 

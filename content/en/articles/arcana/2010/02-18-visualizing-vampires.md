@@ -121,7 +121,11 @@ render_recovery:
     card text.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Vampires! Can you identify them on sight? Let's find out!
+
+</div>
 
   
 

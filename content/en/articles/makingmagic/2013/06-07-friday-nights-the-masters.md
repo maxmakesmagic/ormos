@@ -60,7 +60,11 @@ archive_source:
   sha256: 6d2064f78938eb4b4968139237f316ac70d3e2c465d973e8fa42310bc5ffeef4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The [LoadingReadyRun](http://loadingreadyrun.com/) crew brings us their latest episode of Friday Nights! In this episode, Graham, James, Paul, and Alex all get together to watch a replay of Pro Tour *Dragon's Maze*, while Kathleen, Jer, and Cam all face off over a box of *Modern Masters*. 
+
+</div>
 
 Talk about this series on Twitter with the [#FridayNightsMTG](https://twitter.com/search?q=%23FridayNightsMTG) hashtag and be sure to follow [@loadingreadyrun!](https://twitter.com/loadingreadyrun) 
 

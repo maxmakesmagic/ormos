@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 G[avony Township](https://web.archive.org/web/20111014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=avony+Township), [Intangible Virtue](https://web.archive.org/web/20111014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intangible+Virtue), and [Honor of the Pure](https://web.archive.org/web/20111014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honor+of+the+Pure) team up with a great big pile of tokens in Robert Smith's FNM-ready Top 16 deck from a recent StarCityGames.com Standard Open.
+
+</div>
 
 <section class="archive-deck" data-deck id="robert_smiths_green-white_township_tokens">
 <h2>Robert Smith's Green-White Township Tokens</h2>

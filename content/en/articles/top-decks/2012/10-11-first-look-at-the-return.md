@@ -210,7 +210,11 @@ render_recovery:
   - Triumph of Ferocity
   occurrences: 352
 ---
+<div class="drop-cap">
+
 This past weekend showed us our first look at Standard with *Return to Ravnica* cards... and that first outing did not disappoint. One of the hallmarks of the original *Ravnica: City of Guilds* was a prevailing "Tier-Two Metagame." That is, a format where many playable cards were of comparable level (rather than being defined by a small number of defining cards), which led to a wide variety of viable deck types. 
+
+</div>
 
 The first Top 8 from the StarCityGames Standard Open in Cincinnati might be giving us a glimpse of just such a format: a wide variety of decks doing well, from straightforward green or white aggro, to little folk playing in the graveyard, to bigger—really big, actually—folk playing in the graveyard, to pure control on the backs of some powerful Planeswalkers.
 

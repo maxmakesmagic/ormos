@@ -68,7 +68,11 @@ archive_source:
   sha256: 70f37813aa09df8ff0e9103e885bb5ee1e1bfb917182c4e6bce47d388b419e0b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 On Monday, October 19th at 9:00 am PDT, *Zendikar* goes on sale in the Magic Online store.
+
+</div>
 
 NOTE: *Zendikar* becomes legal in ALL constructed formats following the October 14 downtime. *Zendikar* block 2- and 8-player constructed queues will launch on November 6, 2009 at 9:00 am PST (1700 UTC).
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: 2a91c79b94c80ae6e07fbfbc6dca45055ef4275ee1cc1351b8fb5d2dc42a6554
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last week I went over my list of [the most underrated cards](/en/articles/limitedinformation/2009/06-09-the-ten-most-underrated-cards-in-alara-reborn) in *Alara Reborn*. The top of that list was littered with overpowered Esper cards. Esper cards that rely on you having a *lot* of artifacts.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/li/li43_esperCross.jpg)  
 

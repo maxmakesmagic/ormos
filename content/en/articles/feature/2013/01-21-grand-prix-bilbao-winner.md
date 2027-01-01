@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Congratulations to Mitchell Manders, your Grand Prix Bilbao champion. You can find complete coverage of [Grand Prix Bilbao](https://web.archive.org/web/20130121000000/https://magic.wizards.com/en/events/coverage/manders-modern-man-moment) on the official event coverage page. 
+
+</div>
 
 <section class="archive-deck" data-deck id="mitchell_manders">
 <h2>Mitchell Manders</h2>

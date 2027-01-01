@@ -632,7 +632,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 It's that time again, folks. Ah, 6:30. Er, I mean, August.
+
+</div>
 
 Depending on who you ask, we are now out of (or still in) the dog days of summer, at least in my hemisphere. These so-called "dog days" are characterized by stifling heat, stagnation, and just general unpleasantness, and got their name from Keanu Reeves's now-defunct pop-rock outfit, Dogstar, for reasons that even the mighty Wikipedia couldn't adequately explain.
 

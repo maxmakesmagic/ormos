@@ -52,7 +52,11 @@ archive_source:
   sha256: 4b6e51784bf6b789defefffb8dc179b1aa2593e222d6d4b78abcc156b122853d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Worldwide *Innistrad* Prereleases are this coming weekend, and if you're going to set out into a world full of monsters lurking in the darkness, you'll want to be ready.
+
+</div>
 
 Luckily for you, weary traveler, we've got you covered. The whole set is now visible in the official [Card Image Gallery](https://web.archive.org/web/20140217222036/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/innistrad/cig), and we have many other resources for about the set, the world, and the rules.
 

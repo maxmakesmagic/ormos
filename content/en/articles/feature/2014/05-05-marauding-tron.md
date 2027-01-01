@@ -75,7 +75,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Pauper decks generally need to solve puzzles with unique tools, given the limits of only commons despite a vast card pool. [Sage's Row Denizen](https://web.archive.org/web/20140505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sage%27s+Row+Denizen), [Nylea's Presence](https://web.archive.org/web/20140505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nylea%27s+Presence), and [Prismatic Strands](https://web.archive.org/web/20140505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prismatic+Strands) are all staples of the Pauper format, despite those cards being off the radar in nearly every other Constructed format. [Fangren Marauder](https://web.archive.org/web/20140505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fangren+Marauder) is another one of these cards, and a successful Pauper deck has been built to maximize its unique ability.
+
+</div>
 
 ![Fangren Marauder](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Fangren%20Marauder&options=)With [Cloudpost](https://web.archive.org/web/20140505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudpost) making its way onto the banned list, Pauper players have turned to the Urza lands to produce extra mana. This has resulted in a deck that has many similarities to the Modern UrzaTron decks, featuring [Chromatic Sphere](https://web.archive.org/web/20140505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Sphere), [Chromatic Star](https://web.archive.org/web/20140505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Star), and [Prophetic Prism](https://web.archive.org/web/20140505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophetic+Prism) to help cast colored spells with colorless-producing lands.
 

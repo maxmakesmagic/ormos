@@ -69,7 +69,13 @@ render_recovery:
   - Frogmite
   occurrences: 17
 ---
-![](https://i.ormos.uk/9f/6c/9f6cdcab36197054b292ff927e2e01d8c898a8cfa179a6bb3b8623b6385ab714.jpg) Al tavolo del feature match derby del comune di Roma tra il ciampinese Simone Carboni e il notissimo pro player romano Raffaele Lo Moro.
+![](https://i.ormos.uk/9f/6c/9f6cdcab36197054b292ff927e2e01d8c898a8cfa179a6bb3b8623b6385ab714.jpg)
+
+<div class="drop-cap">
+
+Al tavolo del feature match derby del comune di Roma tra il ciampinese Simone Carboni e il notissimo pro player romano Raffaele Lo Moro.
+
+</div>
 
 Prima partita - lo Moro vince il sorteggio e decide di iniziare. Entrambi tengono la mano iniziale. Il romano non ha una partenza esplosiva, ma prepara un board minaccioso con un Arcbound Ravager e due Disciple of the Vault.  
  Carboni, che gioca una variante dell'Elf and Nail molto particolare, ha una partenza esplositva dal punto di vista del mana, grazie a 2 Birds of Paradise, e alla combo Wirewood Symbiote-Wood Elf, ma nulla piu'.  

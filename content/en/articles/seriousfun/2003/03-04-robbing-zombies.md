@@ -408,7 +408,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 When you think of zombies, do you think of good team players?
+
+</div>
 
 Probably not. Even outside of **Magic**, the vision most people have of zombies are of uncooperative, bumbling bodies that can't step over each other fast enough in search of someone's brain.
 

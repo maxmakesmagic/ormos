@@ -67,7 +67,11 @@ render_recovery:
   - Exploding Borders
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Zoltan Boros & Gabor Szikszai's **Exploding Borders** from the *Conflux* set. Enjoy.
+
+</div>
 
   
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: 2f35ea35618b85cae967f754b11b3dc8558c394365492f2bbd9a718f27017c8e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Craig Jones is more often noted for his event coverage but back in 1998 he did win GP Birmingham. Tom Harle has done well at English Nationals before with a top 8 a number of times.
+
+</div>
 
 ### Game 1
 

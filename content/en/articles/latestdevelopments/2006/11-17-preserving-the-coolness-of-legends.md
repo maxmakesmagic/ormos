@@ -84,7 +84,11 @@ archive_source:
   sha256: 1ee31f4e4dcb67d2b8cccaee4884240fbc80eb96ef97e346493581e89f80cb5c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 One of the important mechanical themes to the *Kamigawa* block was legendary permanents, especially creatures - what are more commonly known as "legends." One of the catchphrases we threw around for that block's premier set - *Champions of Kamigawa* - was that it had "More Legends than *Legends*" (the old set). Not only was every rare creature - *in the entire block* - legendary, but there were a handful of uncommon legends (such as the [Brothers Yamazaki](https://web.archive.org/web/20061117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brothers+Yamazaki)), creatures that turned into legends (flip cards like [Nezumi Graverobber](https://web.archive.org/web/20061117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nezumi+Graverobber)), legendary artifacts ([Umezawa's Jitte](https://web.archive.org/web/20061117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte)), legendary enchantments (the [Honden](https://web.archive.org/web/20061117000000/http://ww2.wizards.com/gatherer/Index.aspx?term=honden&Field_Name=on&Field_Rules=on&Field_Type=on) cycle), legendary lands ([Minamo, School at Water's Edge](https://web.archive.org/web/20061117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Minamo%2C+School+at+Water%27s+Edge)), and cards that worked specifically with legends ([Time of Need](https://web.archive.org/web/20061117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+of+Need)). We certainly ran with the theme.
+
+</div>
 
 One problem with a theme like this is that it is based entirely around *a drawback*. Yes, the "legendary" supertype brings with it all sorts of flavor goodness, but it remains a drawback. No more than one of any legendary permanent can be in play at once.
 

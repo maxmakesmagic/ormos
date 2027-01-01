@@ -52,7 +52,11 @@ archive_source:
   sha256: cacff384b6df06e143ac28d499dff8ff39e0c9193e1e96293086c9f74dae8bf4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 R&D designs the Core Set (currently in its *[Ninth Edition](https://web.archive.org/web/20060308000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/expansion/9e)*) both as a learning tool for new **Magic** players and as a source of staple cards for both Constructed formats and casual play. But since it's packed with spells hailing from Alpha through (in the case of *Ninth*) *Betrayers of Kamigawa*, it's also a 350-card tour through the game's past. Take a look below at the art of some *Ninth Edition* cards (in no particular order), and enjoy a planeswalkers'-eye view of events in **Magic**'s history.
+
+</div>
 
 ### [Furnace of Rath](https://web.archive.org/web/20060308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Furnace+of+Rath)
 

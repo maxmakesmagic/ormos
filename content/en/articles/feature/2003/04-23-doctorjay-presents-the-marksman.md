@@ -86,7 +86,11 @@ render_recovery:
   - houseofcards@hotmail.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 A guy enters a bar. At one table, there's a goblin showing his machine gun to an overmuscled druid . . .
+
+</div>
 
 . . . 
 

@@ -60,7 +60,11 @@ archive_source:
   sha256: 9cc610228fcb2a1eab2240a3385a9d6a1fda761f69bd04616f5e8a8fa3c4f621
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The player with the most QP points over the course of all of the seasons of the [*Magic Online* 2009 Championship Series](/en/articles/magiconline/2009/03-10-magic-online-2009-championship-series) will be identified as the 2009 Magic Online Player of the Year. In addition to the title, the Magic Online Player of the Year will receive an invitation to the 2009 Magic Online Championship and will be pre-qualified to compete in *all* Season Championships in the 2010 Magic Online Championship Series.
+
+</div>
 
 In addition the players that earn the most QP points in the following categories will be named the 2009 Magic Online Champion for that format. The categories that will be tracked and awarded are:
 

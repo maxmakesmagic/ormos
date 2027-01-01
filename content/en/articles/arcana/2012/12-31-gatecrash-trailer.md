@@ -71,7 +71,11 @@ archive_source:
   sha256: cd9f2b49e2429dffe938510548ff72009568844bd7d2c30b42429c19f02974e4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's time to start talking *Gatecrash*!
+
+</div>
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)[.](http://www.youtube.com/embed/FUlZ-jzcaVk)
 

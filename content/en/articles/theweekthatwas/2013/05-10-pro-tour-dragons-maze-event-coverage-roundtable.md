@@ -76,7 +76,11 @@ archive_source:
   sha256: d241964ff16ee3f134097c720cc526232f25301cb443b44d21d71861eaff13b7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 With [Pro Tour *Dragon's Maze*](/en/events/2013/dragonsmaze13/pro-tour-dragons-maze-event-information) just a week away I huddled up with a handful of the members on our vast coverage team to talk about the players, cards, and strategies we will be writing and telling stories about this weekend. Joining the conversation was my Sunday boothmate and Pro Tour Statistician [Rich Hagon](https://web.archive.org/web/20130518212842/http://www.wizards.com/magic/magazine/archive.aspx?author=rich%20hagon); Sunday Newsdesk anchor [Marshall Sutcliffe](https://web.archive.org/web/20131205013458/http://www.wizards.com/magic/magazine/archive.aspx?author=Marshall%20Sutcliffe); Walking the Planes... ummm... Planeswalker [Nathan Holt](https://web.archive.org/web/20130510000000/http://www.wizards.com/magic/magazine/archive.aspx?author=nathan%20holt%20and%20shawn%20kornhauser); video commentator and [retired sheriff of Richmond](/en/articles/theweekthatwas/2006/02-10-support-your-local-sheriff)[Sheldon Menery](https://web.archive.org/web/20140420091410/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Sheldon%20Menery); text coverage beat reporter [Blake Rasmussen](https://web.archive.org/web/20130614191804/http://www.wizards.com/magic/magazine/archive.aspx?author=blake%20rasmussen); and the newest member of our team, [Adam Styborski](https://web.archive.org/web/20130626082839/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Adam%20Styborski).
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw244_bdm.jpg)
 

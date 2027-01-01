@@ -67,7 +67,11 @@ archive_source:
   sha256: fdefff34a4a936a870baeca3ee0c2b7afc909e9baab32a816e510552712e3e4f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Some of the grubs were no bigger than a coin. Pale and fleshy, they squirmed their way along the cracks in the floor. Beetles with wiry, clicking legs scurried over them, hissing at each other as they passed. Centipedes, long as a human's arm, curled in the dry ribcages of long-dead prisoners. For being in isolation, Selvala certainly didn't feel alone.
+
+</div>
 
 "Little fawn."
 

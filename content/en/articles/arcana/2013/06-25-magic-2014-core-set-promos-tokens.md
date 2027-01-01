@@ -60,7 +60,11 @@ archive_source:
   sha256: da2e1d03041e629db975eb8cda3461f6b94e5e13041cc717986081408740ef29
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The ***Magic** 2014—Core Set* preview week is just around the corner. With ***Magic** 2014—Duels of the Planeswalkers* releasing tomorrow I figure it is about time to give you the run down of what promos and tokens are coming up. Let's dive into the promo cards because there are a few surprises in there!
+
+</div>
 
 First up are the three promos in the ***Magic** 2014—Duels of the Planeswalkers* promotional booster packs. Read [the original arcana](/en/articles/arcana/2013/06-05-magic-2014-intro-packs-d14-boosters) we announced them in to learn more.
 

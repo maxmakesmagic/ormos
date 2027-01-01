@@ -76,7 +76,11 @@ archive_source:
   sha256: 9d231d5ef655c7a3a5b56feceeae0ab78d8b114e563c110f5d575b44f427741a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This is the last Week That Was for 2006 and I find myself looking back at the year that was with a unique new perspective. For the entire Pro Tour season I have had the opportunity to sit next to Randy Buehler in the webcast booth for a front row seat on the 10th anniversary Pro Tour season. I have been playing this game for a long time and have been involved as a professional spectator for going on half of a decade. Yet somehow I feel that the past 12 months of webcasting, feature match analysis, and chronicling Pro Tour history taught me more about the game than in any of the previous seasons. 
+
+</div>
 
 Rather than just run through the events of the past season as I have done in the previous years helming TWTW I have instead chosen to share some of the lessons I learned in 2006.
 

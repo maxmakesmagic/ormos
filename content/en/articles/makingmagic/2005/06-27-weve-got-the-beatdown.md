@@ -84,7 +84,11 @@ archive_source:
   sha256: f9e219f7bdefe32c44c38828b9bd723c2f468cf19b6bd76d1f3b41a50b1597f3
 render_recovery: []
 ---
-Welcometo Beatdown Week! This week we'll be exploring the strategy for players that don't want to waste time sitting around doing nothing. To quote the King of Beatdown, “There are wrong answers. There are never wrong threats.”
+<div class="drop-cap">
+
+Welcome to Beatdown Week! This week we'll be exploring the strategy for players that don't want to waste time sitting around doing nothing. To quote the King of Beatdown, “There are wrong answers. There are never wrong threats.”
+
+</div>
 
 While thinking about the theme, I thought it might be interesting to look into a little pocket of design space that overlaps with beatdown: the one drop creature with power 2 or greater. At first blush, it doesn't seem like R&D makes all that many one drops with power 2 or greater, but when you start digging into it, it's a lot more than you might realize. As I walk you through them all, I'll share some design insights and perhaps a few stories.
 

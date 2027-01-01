@@ -89,7 +89,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome to Perilous Research, DailyMTG.com's exclusive **Magic Online** column. Last weekend, 329 of the best **Magic** players in the world descended upon Montreal for [Pro Tour *Gatecrash*](/en/events/2013/ptgtc13/martell-calls-down-reckoning-at-pro-tour). The tournament was spectacular and the coverage was excellent. Be sure to check it out if you didn't have a chance to follow along with the action over the weekend. Playing on the Pro Tour is a goal of many, if not all, competitive **Magic** players. Making it to the Sunday stage at a Pro Tour is a dream for the game's most dedicated students. 
+
+</div>
 
 ![](https://i.ormos.uk/93/25/932584d69bedeee1eb188b82122f53b019950ff4e7170e1e25666d87d7b2c12c.jpg)
 

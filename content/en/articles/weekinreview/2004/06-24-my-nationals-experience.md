@@ -342,7 +342,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The road to Worlds is paved with good intentions. It is also paved with the little yellow bricks of registering your decks correctly and being able to figure out the tiebreakers.
+
+</div>
 
 For me this was the third time I attended U.S. Nationals as a competitor. It was also the first time Nationals was actually a World Championship qualifier for me. Over the last three years I've been flush with Pro points, automatically qualified for all premier events. This season however, I have not played much **Magic** at all. I still love the game, but my work, my girlfriend, and various other hobbies have managed to keep me away from casting Magical spells.
 

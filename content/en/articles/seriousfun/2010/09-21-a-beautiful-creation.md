@@ -135,7 +135,11 @@ render_recovery:
   - Ready
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Can you feel it? Are you ready? It's *almost* time—but not yet.
+
+</div>
 
   
 

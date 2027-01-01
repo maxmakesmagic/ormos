@@ -298,7 +298,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 At the start of Saturday, the coverage squad blanketed the draft floor looking for tidbits and draft stories.
+
+</div>
 
   
   

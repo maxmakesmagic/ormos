@@ -152,7 +152,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Welcome to another edition of [Sketches](https://web.archive.org/web/20080520181337/http://www.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:)! This time we take a behind the scenes look at the illustration of *Betrayers of Kamigawa's* insane blue reset button, **Sway of the Stars**. But first, some background on the artist, Randy Gallegos.
+
+</div>
 
 ![Struggle for Sanity art by Randy Gallegos](https://i.ormos.uk/aa/03/aa031ceae1d3f2f4995b0a3f9689d910ae463eb29933cb7e57ccf98e46d3c466.jpg)
 

@@ -85,7 +85,11 @@ render_recovery:
 ---
 *Editor's note: Regular columnist Scott Wills is taking a three-week break for his wedding and honeymoon. In the interim, Matthew Vienneau will be filling in on Limited Information.*
 
+<div class="drop-cap">
+
 There are few complaints more pervasive at a Limited **Magic** tournament (both in real life and online) than “I was so unlucky” or the related “they were so lucky.” Often it is said with quite a bit of vigour and may be accompanied by the ripping up of decks or the very un-sportsmanlike slinging of insults at an opponent. But “mana-screw” – not enough lands, too many lands, lands of the wrong type – are the excuses used to cover up the real problem:
+
+</div>
 
 Inferior Deck Construction.
 

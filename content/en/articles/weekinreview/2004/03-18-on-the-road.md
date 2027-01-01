@@ -70,7 +70,11 @@ render_recovery: []
 ---
 ### GAMA
 
+<div class="drop-cap">
+
 I am writing this installment of Week In Review from a hotel room in Las Vegas. Game manufacturers, store owners, and other folks who make their living in the game industry are attending a summit here called the GAMA Trade Show. Similar to Origins or Gen Con for players, this is the major convention of the year to be at for an industry insider. Game manufacturers like Wizards of the Coast take the time to meet face to face with the people who sell their games, talk about upcoming products and programs, and generally thank retailers for helping make their brands a success.
+
+</div>
 
 Wizards of the Coast is a major presence at GAMA Trade Show every year, and this time is no different. I was hoping to report some exciting **Magic** news hot off the presses at GTS, but it seems there are no major announcements for now, as WOTC is concentrating on their other product lines at this show.
 

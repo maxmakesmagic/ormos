@@ -122,7 +122,11 @@ render_recovery:
   - Vines of Vastwood
   occurrences: 76
 ---
+<div class="drop-cap">
+
 It is often tempting to look at draft picks in a vacuum and try to analyze what the statistically best pick what be regardless of the situation. This type of analysis is almost always fruitful, as it will help you better understand what cards matter in a format, how highly other people value things, what you need to do to reliably execute your desired strategy, etc.
+
+</div>
 
 But when you're talking about **Magic** out of context, there's just so much that can't be quantified. Let's take a look at some of the ways that you evaluate a pack could change depending on what you know about a given draft.
 

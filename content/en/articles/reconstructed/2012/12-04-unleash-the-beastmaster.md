@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 18
 ---
+<div class="drop-cap">
+
 In this guild-dominated world, there are still plenty of guildless citizens who plan to make their mark on Ravnica. Devotees to single colors of **Magic** still remain, despite the jeers and stares they may receive. But really, who needs multiple colors when you have one good one? 
+
+</div>
 
 If you are one of those single-color devotees, you're in luck. Today, it's time to beat down without any of those fancy "un-basical" lands so many other Planeswalkers lean on like a crutch. It's just going to be you, [Forest](https://web.archive.org/web/20121204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)s, and the untamed ferocity of the wild. 
 

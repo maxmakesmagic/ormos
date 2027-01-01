@@ -113,7 +113,11 @@ render_recovery:
   - Wild Mongrel
   occurrences: 26
 ---
+<div class="drop-cap">
+
 Where we left off last time: Our hero, me, was hooked on **Magic: The Gathering**, and enjoyed playing casually with his roommates and with the social gamers that met weekly at the Pitt Student Union. And then, one fateful afternoon, he went to a **Magic** tournament...
+
+</div>
 
 ![](https://i.ormos.uk/1b/c6/1bc6f25a9b5b59a5b75907f471f4fc3b11857fe1470e7739561d1f21c4df2cf6.jpg)
 

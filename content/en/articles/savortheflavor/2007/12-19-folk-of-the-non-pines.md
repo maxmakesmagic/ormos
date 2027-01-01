@@ -81,7 +81,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 9
 ---
+<div class="drop-cap">
+
 The treefolk are Lorwyn's most ancient race, having put down roots on the plane long before there were kithkin living in rustic clachans or elves setting up palaces and claiming to own the place. Treefolk are also the plane's longest-lived race, unless you believe what some giants say. The rings of a treefolk are its woody shrine of memories, and today we take a look at Lorwyn from the perspective of some of that seriously wise xylem and phloem. 
+
+</div>
 
 ### Species and Role
 

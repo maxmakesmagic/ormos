@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![Sudden Shock](https://i.ormos.uk/8b/73/8b73c45d32dfc7e425dc5e5746a080d18aab8fb879d55eed903bdf1eed94e5e2.jpg)
 
+<div class="drop-cap">
+
 Gone are the flavor feature matches, gone are the gimmicks, it's now down to the business matches featuring players fighting it out for a seat on Sunday. Katsuhiro Mori and Paulo Vitor Damo Da Rosa joined me at the table, and my heart sank as the Brazilian promptly offered the reigning World Champ an intentional draw. Mori declined and started the game out with a [Flooded Strand](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flooded+Strand), signaling that he was also playing the same four-color [Psychatog](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) deck as the rest of the Japanese players. Damo da Rosa quickly showed his colors as being the Other White Meat (Boros) with a turn-one [Isamaru, Hound of Konda](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isamaru%2C+Hound+of+Konda). 
+
+</div>
 
 With a frown, Mori tried for a third-turn [Psychatog](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog), only to see it fall under an end-of-turn [Sudden Shock](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Shock) from Damo da Rosa. When Damo da Rosa tried for a [Molten Rain](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molten+Rain) a turn later, Mori swatted it away with a [Counterspell](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) and clearly not liking where this was headed, asked Damo da Rosa if he still wanted a draw. Damo da Rosa was as surprised as I was, and while he happily accepted the offer, I hastily unplugged my laptop and scanned the feature match area for another match to cover. 
 

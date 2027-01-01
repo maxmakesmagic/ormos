@@ -91,7 +91,11 @@ render_recovery:
   - Hint
   occurrences: 56
 ---
+<div class="drop-cap">
+
 Between when *Ice Age* was released and the release of *Mercadian Masques*, I had what could only be called an encyclopedic knowledge of **Magic** cards. They consumed my thoughts and forced out important pieces of information like Chemistry notes and family birthdays. I could tell you what any card did, what it cost, what set is was from, and quite often the artist and some semblance of the flavor text. My roommate and I used to play a version “20 Questions” on the way to PTQs, trying to figure out which card the other was thinking of.
+
+</div>
 
 Keeping track of all the cards released since then has been impossible for me; my brain has simply filled up with cards. Many of my coworkers are the same way. “We used to know them all,” they say, “but it's too hard now.”
 

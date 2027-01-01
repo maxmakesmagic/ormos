@@ -73,7 +73,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Each of the five *Eventide* Mimics is a harmless-looking little 2/1 that suddenly becomes a 4/2 with first strike or a 4/5 with wither when your opponent least expects it. 
+
+</div>
 
 Accordingly, their art depicts monstrous, terrifying shapeshifters posing as seemingly harmless humanoids to lull their victims into a false sense of security.
 

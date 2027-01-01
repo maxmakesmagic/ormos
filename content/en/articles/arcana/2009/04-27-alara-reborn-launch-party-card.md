@@ -71,7 +71,11 @@ archive_source:
   sha256: 2621cfce7fabb4218d1b05e269a32c0d5f60660e3ff9b40e134f2f3d078fbe2e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Did you know that [*Alara Reborn* Launch Parties](/en/articles/event-coverage/undated/magic-the-gathering-prereleases-3) start on *Thursday*, not Friday? It's true! And you can thank Labor Day for that. Not the US Labor Day. The other one. Ask a European.
+
+</div>
 
 Anyway, because the Launch Parties are a day earlier than usual, we're showing you the Launch Party promo card... *right now!*
 

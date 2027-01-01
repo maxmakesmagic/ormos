@@ -706,7 +706,11 @@ render_recovery:
 
 > *"Jam-packed with ideas."*
 
+<div class="drop-cap">
+
 Those were the [very first words](/en/articles/singlecardstrategies/2002/07-05-scs-forcemage-advocate) I wrote for **magicthegathering.com**, back in 2002. My first gig here was writing the periodic Single Card Strategy feature (before its weekly run under Adrian Sullivan), so I'm thrilled at the opportunity to give it another whirl today. Back then, I was generally assigned an uncommon card that had a lot of interesting potential, and my job was to attack it from as many different directions has I could, in the hopes of inspiring deck ideas and strategies. 
+
+</div>
 
 ![](https://i.ormos.uk/9a/78/9a7875c9d743a13dbd53eff3ad1e905227d4629d15c32bf43f0126299f76483e.jpg)
 

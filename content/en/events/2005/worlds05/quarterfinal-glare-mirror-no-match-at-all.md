@@ -77,7 +77,11 @@ render_recovery:
   - Wood Elves
   occurrences: 55
 ---
+<div class="drop-cap">
+
 Katsuhiro Mori cannot be stopped. His lengthy resume speaks for himself. Among Japanese pros, Mori consistently gets props for his rapid, virtually error-free play style. This is the first time for the former Rookie of the Year to play on a Sunday at a Pro Tour.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/f8/b9/f8b9b7395f4f281be76e4ef40ba3bc5bd26b44b692ab254364958b01a0b01f9d.jpg"></div><div><i>Two of Japan's four Top 8 competitors met in the quarterfinals.</i></div></td></tr></tbody></table>
 

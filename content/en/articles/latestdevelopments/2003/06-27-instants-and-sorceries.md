@@ -277,7 +277,11 @@ render_recovery:
 ---
 ![Impulse by Bryan Talbot](https://i.ormos.uk/6a/0d/6a0dd485340470982e93aacc3429f80bd9c093af4c0b47cd7aaa26c034cab09a.jpg)
 
+<div class="drop-cap">
+
 I learned a lot about what really makes **Magic** work when I came to work for Wizards of the Coast. Before I got my job, I thought instants were just better than sorceries. Some spells, like Wrath of God, were already so powerful that they shouldn’t be instants, but I thought you could take pretty much any sorcery and make it better by turning it into an instant.
+
+</div>
 
 It is certainly true that turning a sorcery into an instant makes the card more strategically useful (and definitely more powerful), but the #1 thing I learned once I started working here and talking with all the talented people that make **Magic** work is that there’s a big difference between “more strategically useful” and “better for the game.”
 

@@ -71,7 +71,11 @@ archive_source:
   sha256: 9d7d94631f7db8d2c3ff45ca0d47a8cc7ea18f74a7a9e08631a3d12805ee81b5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Did you see the videos that Nate Holt and Shawn Kornhauser put together after Pro Tour Philadelphia and the 2011 World Championships? If you did, you remember how great they were. If you didn't, you're going to want to go find them after you watch this. Becaue Nate and Shawn made a video at [Grand Prix SeaTac](/en/events/2012/gpsea12/robert-smiths-cackling-counterpart-wins-gp-seattle) two weeks ago, and we're going to show it to you right now!
+
+</div>
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
 

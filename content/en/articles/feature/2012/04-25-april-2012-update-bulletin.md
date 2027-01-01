@@ -60,7 +60,11 @@ archive_source:
   sha256: 6578c274f208f47a556da3c45aa089375ff2ffce09612e9a885017951f1161be
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to the *Avacyn Restored* Update Bulletin, starring a new card set, a few updated Oracle wordings, and some new and/or tweaked rules. There's not a whole lot to talk about this update. In fact, there's so little I combined the usual Functional and Nonfunctional sections into a single Card Changes section. Have fun!
+
+</div>
 
 If you'd like to get in touch with me concerning future changes, you can do so in a variety of ways: (1) shouting really loudly, (2) on Twitter: ([@TabakRules](http://twitter.com/#!/tabakrules)), (3) on the forums: [WotC\_MattT](https://web.archive.org/web/20120425000000/http://community.wizards.com/matt_t), or (4) respond to this article.
 

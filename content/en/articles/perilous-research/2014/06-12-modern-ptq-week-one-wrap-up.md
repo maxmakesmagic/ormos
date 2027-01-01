@@ -82,7 +82,11 @@ render_recovery:
   - Decklist
   occurrences: 12
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research! Last weekend, thousands of players around the world attended the first weekend of Modern PTQs with dreams of qualifying for the Pro Tour. Today, we'll be taking a look at the state of the format with those PTQs in the books.
+
+</div>
 
 Raymond Perez, Jr. has been quietly honing his skills on **Magic Online** for the last few years. I had the pleasure of meeting Perez in Dublin last fall after his incredible performance at [Pro Tour *Theros*](/en/events/2013/ptths13/dezani-proclaims-allez-les-bleus-at-pro-tour). Sometimes it's clear that someone has a future in competitive **Magic**, and Perez seemed poised for greatness.
 

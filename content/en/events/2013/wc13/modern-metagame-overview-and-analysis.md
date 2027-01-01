@@ -59,7 +59,11 @@ archive_source:
   sha256: 09a541ca4b52d66301721d9a16d3c48b5bb4b9dc2c4ba815fef5e97797f9ab32
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Modern was the last format for the sixteen players in the 2013 **Magic** World Championship to play during the Swiss rounds. More importantly, it will be the format for the Top 4 Sunday playoffs. 
+
+</div>
 
 Before a big tournament, it is always a good idea to look at the results of recent Grand Prix events to get an idea of what to expect. Over the course of the last months, it appeared that the best deck in Modern was Melira Pod, an archetype that snatched wins at Grand Prix Portland and Grand Prix Kansas City. 
 

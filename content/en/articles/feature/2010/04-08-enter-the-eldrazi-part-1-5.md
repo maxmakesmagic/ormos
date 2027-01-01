@@ -60,6 +60,10 @@ archive_source:
   sha256: d4e250064d8ea95a0b1208f6ddb41997be71049dbe1a70dafe4ab0ab5db052bc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 So the [Eye of Ugin](https://web.archive.org/web/20100408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Ugin) has opened. What happens *next*? Part one of [Enter the Eldrazi](https://web.archive.org/web/20100408000000/https://magic.wizards.com/en/node/629476) has the answer!
+
+</div>
 
 [![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/features/feature85a_thumb.jpg)](https://web.archive.org/web/20100408000000/https://magic.wizards.com/en/node/629476)

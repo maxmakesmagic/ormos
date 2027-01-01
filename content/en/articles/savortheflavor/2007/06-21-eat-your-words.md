@@ -76,7 +76,11 @@ archive_source:
   sha256: e29d945907decdbf0f48f204bb157093838ad53ea580f17ebfa185397ce5f6bb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 My wife is a high school English teacher and still she often hits me with quizzical looks when I bust out **Magic** words in everyday conversation. I am not talking about jargon like "mana base" or "'tings" or "graveyard recursion." What I am talking about are regular ol' words whose meanings come straight from the dictionary. As it turns out, **Magic** provides quite a hefty boost to the [![Taiga](https://i.ormos.uk/6d/77/6d772c7d23f6c0d6538175e976c3e16c7dcbb50080a41b1230dfe4cfab1e3480.jpg)](https://web.archive.org/web/20070621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Taiga)vocabulary. I've been assimilating words from **Magic** since the old days, words like seraph, sextant, taiga, zephyr, reparations, legerdemain, ornithopter, harmattan, harbinger, and a whole bunch of other cool words. I am sure a lot of you are muttering to yourselves, "What a dope, everybody knows those words." First of all, everybody does not know them, and secondly, you probably do *because of **Magic***. I'd be willing to bet that a random sampling of **Magic** players would do better on the vocab section of the SAT than a random sampling of non-players. Because of the nature of the game, and the fact that cards need to keep plumbing the depths of language for new ways to describe guys who tap stuff and spells that do damage, we are all exposed to massive amounts of quality words. Since I started working intimately with **Magic** names and flavor text, the vocabu-lanche has been plowing me over even more.
+
+</div>
 
 ![Necropotence](https://i.ormos.uk/dc/39/dc394342f634f29ef6ee4e92f6afb6df4b43af6e67f10aedef28c6d51f7eaa77.jpg)
 

@@ -92,7 +92,11 @@ archive_source:
   sha256: af636d88e5487faf19596f4bc23967966cd81f5015a0b1a63d239c0b348e7248
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Milling Week! This week I'll be telling you everything you every possibly wanted to know about the intersection of milling and **Magic** design. Don't know what milling is? Don't worry, when I say I'll tell you everything about milling, I mean I'll start from the beginning, including what milling is. (Hint: it's **Magic** slang for an ability you're probably familiar with.) Sound good? Then let's get the Millstone rolling.
+
+</div>
 
 ### Where There's a Mill
 

@@ -59,7 +59,11 @@ archive_source:
   sha256: 00e2da540bd5d4131b6980ff0f3d07a5b5e09e27cc63aaa572e91e30e4e32324
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The Deck lists have been finalized, and the numbers have been tabulated. Here's the Pro Tour *Born of the Gods*-edition Metagame Breakdown!
+
+</div>
 
 With a total of 396 players checking in, there are an absurd 42 different archetypes represented in the field, some being run by a maverick pilot, others with the support of half a continent behind them. Before I get into breaking them down, here are the numbers:
 

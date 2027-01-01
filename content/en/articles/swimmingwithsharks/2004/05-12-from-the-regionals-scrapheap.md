@@ -763,7 +763,11 @@ render_recovery:
 ---
 ### Seething Song and Furnace Dragon: a good idea
 
+<div class="drop-cap">
+
 So I didn't play at Regionals. One of the dangers of writing about Magic is that you relate to the game more from behind a laptop than across from an opponent. I ended up covering the waning rounds of the event for the Neutral Ground website instead of playing in them. I tried to dodge losing to Arcbound Ravager and Skullclamp by playing in side drafts during the early part of the day. Inevitably, I was knocked out of one of my drafts by those very cards with a Loxodon Warhammer to boot!
+
+</div>
 
 I actually put in quite a bit of work for the tournament. I worked with a group of players that included Mike Flores, Seth Burn, Steve Sadin, Mike Clair, Jon Becker, and Josh Ravitz (I am certainly forgetting people and I apologize). The first deck that we built for the event was a collaboration between Steve Sadin and I that was inspired by the Anti-Affinity Affinity deck from the Hong Kong Regionals.
 

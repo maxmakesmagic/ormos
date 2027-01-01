@@ -635,7 +635,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Crazy times here at MTG.com! Somewhere, someone decided to cut Vorthos loose in the House of Cards. What will he do? Decklists and combos are not his cup of tea. Even Vorthos knows that there is no point in crying sour grapes. When life hands you lemons, you make lemon meringue pie! And everybody knows, anytime is a great time for pie.
+
+</div>
 
 One thing that Vorthos does not set aside when cooking up decks is his steadfast belief that **Magic** is supposed to be fun even beyond the interactions of the cards. So he has constructed some decks that are best piloted with a little ‘tude - attitude that is reflected in the cards themselves. Since we’re now about half way through the winding byways of Ravnica, Vorthos has chosen to deliver an interesting twist on some guild decks.
 

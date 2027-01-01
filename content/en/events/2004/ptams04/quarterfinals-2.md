@@ -93,7 +93,13 @@ render_recovery:
   - Mountain
   occurrences: 58
 ---
-![](https://i.ormos.uk/ab/9b/ab9be8d03374f64ffe386fd25e410bb5ae9947ff25be54605026b7fcc4a9e5fc.jpg) The new guy versus the habitual quarterfinals loser. The mysterious, often talked-about Canada with its forestland mystique versus the beatiful Sweden. Which will prevail?
+![](https://i.ormos.uk/ab/9b/ab9be8d03374f64ffe386fd25e410bb5ae9947ff25be54605026b7fcc4a9e5fc.jpg)
+
+<div class="drop-cap">
+
+The new guy versus the habitual quarterfinals loser. The mysterious, often talked-about Canada with its forestland mystique versus the beatiful Sweden. Which will prevail?
+
+</div>
 
 Aeo ended up with a Red-Black deck running a lot of good removal like Shatter, Electrostatic Bolt, and Grab the Reigns. Anton´s Blue-Red Affinity deck has plenty of removal targets in the form of Pentavus, Platinum Angel, Megatog and two Myr Enforcers. Anton drafted a Terror in order to deal with a potentially dangerous Spikeshot, but ended up not splashing it.
 

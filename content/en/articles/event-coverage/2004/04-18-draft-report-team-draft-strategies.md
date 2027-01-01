@@ -43,7 +43,11 @@ archive_source:
   sha256: ce4330ff18e54956a1bb9c0d9bd15a8c4ee433fed6b47fbfc7a9f7d196452a26
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This weekend is the first time there has been a major event using the *Mirrodin*-Darksteel team limited format. This Grand Prix should set the tone for the PTQ season as far as Team Rochester goes, so PT-hopefuls world-wide will be looking to the pros for guidance. I asked a few of the well-known teams about their draft strategies to try to get a handle on the format.
+
+</div>
 
 Your Move Games, currently running high at 9-0, employs a very open-ended strategy, just trying to get good matchups for themselves.
 

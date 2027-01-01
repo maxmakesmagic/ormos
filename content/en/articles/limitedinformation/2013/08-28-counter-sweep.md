@@ -85,7 +85,11 @@ render_recovery:
   - Planar Cleansing
   occurrences: 37
 ---
+<div class="drop-cap">
+
 Core set Limited has a tendency to shine light on subjects that remain hidden in more complex formats. It's easy for fundamental Limited concepts to get lost in the fray of color fixing, power, and complex interactions. Core set liberates us a bit and lets us concentrate on some basics for a while.
+
+</div>
 
 I like that.
 

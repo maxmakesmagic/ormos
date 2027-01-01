@@ -251,7 +251,11 @@ render_recovery:
   - Zur the Enchanter
   occurrences: 361
 ---
+<div class="drop-cap">
+
 There are some decks so universally feared, so maligned, that the mere utterance of their names cause faces to twist and fingers to twitch. Not necessarily out of power, but because of pure annoyance. They're fun to play with, but not play against. You don't want to see one played at your tournament, and you *definitely* don't want to play against it.
+
+</div>
 
 **Magician General's warning:** Today I am going to be looking at a deck that fits squarely into this category. It's been known to cause sarcastic eye-rolls, endless complaining, extreme boredom, long rounds, and—in extreme cases—even lost friends. Proceed at your own risk.
 

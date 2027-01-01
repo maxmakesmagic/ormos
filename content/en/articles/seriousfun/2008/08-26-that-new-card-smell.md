@@ -76,7 +76,13 @@ archive_source:
   sha256: 4214b63b162821a7cad90d25ac8a91e800ecd3aff9dd1f90966aa2adc831fc9e
 render_recovery: []
 ---
-![](https://i.ormos.uk/50/9f/509f898d9780415b9fbe9798ff0d2fafd9c423e2f23fcf18813fd8aae2bbefb0.jpg)I love that smell.
+![](https://i.ormos.uk/50/9f/509f898d9780415b9fbe9798ff0d2fafd9c423e2f23fcf18813fd8aae2bbefb0.jpg)
+
+<div class="drop-cap">
+
+I love that smell.
+
+</div>
 
 You know the one I mean. It's that smell that wafts out of a just-opened booster pack, clings to the flow wrap, and lingers on the cards as you fan them out.
 

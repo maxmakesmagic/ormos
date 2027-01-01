@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 It's time for this year's expansion for **Duels of the Planeswalkers** 2013—or as it is known on iPad, [***Magic** 2013*](http://itunes.apple.com/us/app/magic-2013/id502588466?mt=8). Regardless of what platform you use to play the game, you're going to be getting the first expansion starting, well, now! Keep an eye out on your gaming platform for the new expansion to be available!
+
+</div>
 
 [As we announced last week](/en/articles/arcana/2012/09-14-duels-of-the-planeswalkers-2013-expansion), there are five new decks filled with cards from *Ravnica: City of Guilds*. You get the opportunity to game with Azorius (White-Blue), Golgari (Black-Green), Izzet (Blue-Red), Rakdos (Black-Red), and Selesnya (Green-White).
 

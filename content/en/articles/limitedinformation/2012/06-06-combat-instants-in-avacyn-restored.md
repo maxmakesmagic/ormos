@@ -76,7 +76,11 @@ archive_source:
   sha256: 1d1d410868b69d95004626075ba6d008c370ac24f0bb8337ab83083b269ecc94
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There are an extremely limited number of combat-relevant instants in *Avacyn Restored*. Because of this, you can plan out your attacks and blocks with an expert level of awareness of exactly what your opponent *could* have.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/li/li198_cloud.jpg)
 

@@ -71,7 +71,11 @@ render_recovery: []
 *"People assume that time is a strict progression of cause to effect, but actually—from a nonlinear, nonsubjective viewpoint—it's more like a big ball of wibbly-wobbly... timey-wimey... stuff."*  
 *—The Doctor, "Blink"*
 
+<div class="drop-cap">
+
 The story begins like this: You crack open a pack at the ***Magic** 2012* Core Set Prerelease. You thumb past [Wring Flesh](https://web.archive.org/web/20110725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wring+Flesh) and [Rampant Growth](https://web.archive.org/web/20110725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampant+Growth), nod happily at [Incinerate](https://web.archive.org/web/20110725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incinerate), chuckle a bit at [Thran Golem](https://web.archive.org/web/20110725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thran+Golem), and finally see the stern but compassionate face of [Gideon Jura](https://web.archive.org/web/20110725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon+Jura) staring up at you from the back of the pack.
+
+</div>
 
 ![](https://i.ormos.uk/d3/fb/d3fb5082157cc4abdbe1bc888c92bb59e4740b06984e0ffafb0b64d9acfab31e.jpg)
 

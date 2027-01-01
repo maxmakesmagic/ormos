@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 You would think that working on **Magic** day in and day out would leave the denizens of Wizards headquarters somewhat jaded to Magic but after spending the past week at the office, rooting around through old pictures and video for this year's Hall of Fame ceremony, I am once again amazed to find out that this is just not the case. This weekend is the *Zendikar* Prerelease, and most of the members of R&D are being dispatched to [regional events](https://web.archive.org/web/20090925000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/prerelease-regional) as gunslingers and guests of honor and everyone has been pretty much abuzz about it all week. Everyone is proud of this set and eager to show off the fruit of their labors. R&D members who are not scattering far and wide across North America will be found here in Seattle this weekend at the Regional prerelease in town.
+
+</div>
 
 ![](https://i.ormos.uk/de/bc/debc00d52d8905cbcc633c942bd84c7dc745dbf666048837deaec15b5eeacabe.jpg)
 

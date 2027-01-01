@@ -84,7 +84,13 @@ archive_source:
   sha256: 1ef4670afbdb52cd805f556ca3d883ac050a1e260511e29b103e030dc66586a6
 render_recovery: []
 ---
-![Invasion product shot](https://i.ormos.uk/54/71/5471257d87b693a5637a949b754b736cf1cc1ab472d8bed991f6aec08668d89c.jpg)*Invasion* seems like a lifetime ago to me. I have now contributed to the development of 21 consecutive **Magic** sets, but *Invasion* was my very first. When development work for *Invasion* began I still hadn't played my last Pro Tour. I accepted a job at Wizards of the Coast in October of 1999 and when I arrived in town, my very first project was *Invasion* development (which had been running for about a month by then).
+![Invasion product shot](https://i.ormos.uk/54/71/5471257d87b693a5637a949b754b736cf1cc1ab472d8bed991f6aec08668d89c.jpg)
+
+<div class="drop-cap">
+
+*Invasion* seems like a lifetime ago to me. I have now contributed to the development of 21 consecutive **Magic** sets, but *Invasion* was my very first. When development work for *Invasion* began I still hadn't played my last Pro Tour. I accepted a job at Wizards of the Coast in October of 1999 and when I arrived in town, my very first project was *Invasion* development (which had been running for about a month by then).
+
+</div>
 
 The biggest highlight of the whole process for me was the prerelease. Watching players rip into booster packs and thumb through the cards while smiling and showing off their trophies to their friends was awesome. There had been a lot of hype leading up to that prerelease and no one was disappointed. As a fan of the game, it made me feel really good to know I had helped create that experience and those cards.
 

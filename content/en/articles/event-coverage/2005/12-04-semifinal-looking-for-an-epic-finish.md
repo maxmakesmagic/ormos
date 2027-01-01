@@ -43,7 +43,11 @@ archive_source:
   sha256: b2236f037e99d0d8519accd345ecdb77771aab63a30e480cf95312ce9e1b78aa
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Akira Asahara is still looking flash, now complete with a suit jacket to compliment his Jon Finkel-style shirt and tie - plus the added local flavor of a small, bright green juice box featuring a yellow bird and a red sun. 
+
+</div>
 
 ![](https://i.ormos.uk/b7/68/b768bf76351969032e5de5a25c8a766f0c4b25da1cdce1163f69195b4dabb782.jpg) *Asahara's fashion sense and playing ability was on display.*
 

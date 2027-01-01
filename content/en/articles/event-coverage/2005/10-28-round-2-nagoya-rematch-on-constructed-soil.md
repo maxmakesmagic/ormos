@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/70/be/70beffde0d3ae20fd0fefb687fb3c97c29d378f30d5b84547c6f2e37329bdc19.jpg)*A rematch from the finals of Pro Tour-Nagoya.*
 
+<div class="drop-cap">
+
 Anton and Shu share a moment in time. Anton had just played Mystic [Restrain](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restrain)ts on Shu's [Order](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Order) of the Sacred Bell. The aura served to keep Anton's hopes of winning Pro Tour-Nagoya alive by tapping down the 4/3 monk. Anton knew his opponent; this was the third time they had played over the weekend. He was down two games to one in the finals, but this was his fifth top eight and he had never been so close to being a Pro Tour champion.
+
+</div>
 
 From the Pro Tour-Nagoya coverage by Scott Johns:
 

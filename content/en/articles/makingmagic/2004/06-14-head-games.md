@@ -84,7 +84,11 @@ archive_source:
   sha256: 80ea7d98f52f1a3edd10132cd3571b735aeb8b333e4015739b70737cdcb81acf
 render_recovery: []
 ---
-*Thecurtain rises to show six individuals sitting around a dimly lit table. At the head of the table is STRUCTURE wearing a three-piece suit. He has a laptop open and appears to be in charge. Next to him is INSPIRATION dressed in what appears to be a stereo-typical mad scientist outfit. His hair is all mussed up and he wears glasses. Next to INSPIRATION is CURIOSITY. CURIOSITY is dressed like a painter. He is covered by paint in every imaginable color. Next to CURIOSITY is PASSION. PASSION is dressed like a character off the cover of a Harlequin Romance novel. Beside PASSION is IMITATION. IMITATION wears pieces of clothing that match the other five at the table. Finally, next to IMITATION is REBELLION. REBELLION is dressed like a teenage rebel out of a 50's movie. He clearly is upset to be sitting next to IMITATION.*
+<div class="drop-cap">
+
+*The curtain rises to show six individuals sitting around a dimly lit table. At the head of the table is STRUCTURE wearing a three-piece suit. He has a laptop open and appears to be in charge. Next to him is INSPIRATION dressed in what appears to be a stereo-typical mad scientist outfit. His hair is all mussed up and he wears glasses. Next to INSPIRATION is CURIOSITY. CURIOSITY is dressed like a painter. He is covered by paint in every imaginable color. Next to CURIOSITY is PASSION. PASSION is dressed like a character off the cover of a Harlequin Romance novel. Beside PASSION is IMITATION. IMITATION wears pieces of clothing that match the other five at the table. Finally, next to IMITATION is REBELLION. REBELLION is dressed like a teenage rebel out of a 50's movie. He clearly is upset to be sitting next to IMITATION.*
+
+</div>
 
 STRUCTURE  
 We need to settle down. Mark needs artifacts for *Fifth Dawn*.

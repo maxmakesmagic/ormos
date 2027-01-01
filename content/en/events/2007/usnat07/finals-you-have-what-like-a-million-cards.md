@@ -77,7 +77,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/84/12/8412ba1e7ea98331b48df416416c32df45f075760fc47f96f64beeb43d48d299.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Luis Scott-Vargas and Thomas Drake battle at the center of attention.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 The battle for the title was underway. One side of the table featured a seasoned veteran. A former U.S. National team member ready to step up and take the lead of the team. The other side features an amateur player looking to leave his mark on the game and prove to the world to never underestimate the underdog.
+
+</div>
 
 Luis Scott-Vargas has now made two consecutive U.S. National Teams, which is something that has never happened in the history of American **Magic**. He's running the blue-green-white OmniChord deck that relies on the powerful interactions of Chord of Calling and all of the comes-into-play effects of the creatures it runs. Thomas Drake is playing in his first professional level event and has been showing the rest of the country how it's done all weekend. He's coming in with a blue-white-red Blink-Touch deck that work on the powerful interactions of Aethermage's Touch, Momentary Blink, and many of the same creatures that Vargas's deck runs.
 

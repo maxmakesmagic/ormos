@@ -92,7 +92,11 @@ archive_source:
   sha256: de857c7e630414bb2310ab1af492cc40488da5039aa70ceca0a1ac90023eebbb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 What would you take from this pack?
+
+</div>
 
   
   

@@ -174,7 +174,11 @@ render_recovery:
   - Amulet of Quoz
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Gentlemen and ladies, start your calculators. Today's Magic Arcana takes a look at some of details of the *Ice Age* set from a numerical or factoid perspective.
+
+</div>
 
 [![Ice Age](https://i.ormos.uk/cd/68/cd68b06e0a66ef7e111c6b5bb293dc13021af79f1b9eee344377d18e478a3646.jpg "Ice Age")](https://web.archive.org/web/20080504005518/http://www.wizards.com/default.asp?x=magic/expansion/iceage)
 

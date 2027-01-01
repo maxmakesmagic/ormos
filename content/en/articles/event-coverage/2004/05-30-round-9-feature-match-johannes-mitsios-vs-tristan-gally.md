@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/d5/c4/d5c4fbd74cba957ccc1773876ab55836d005bfb01549d5c471eb480ca5a5031e.jpg)
 
+<div class="drop-cap">
+
 Sitting down at 8-0 this morning are two players coming from Germany. Johannes lives near Achen, and Tristan near Frankfort. Johannes is running blue-white control, while Tristan is playing [Tooth and Nail](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail)s with [Pyroclasm](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm) maindeck, not very helpful in this case. In the other 8-0 bracket, both players, one from Germany and one from Greece are playing Goblins.
+
+</div>
 
 ### Game 1
 

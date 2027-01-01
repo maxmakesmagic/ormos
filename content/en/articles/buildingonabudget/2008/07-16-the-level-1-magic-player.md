@@ -695,7 +695,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to my guest spot for Building on a Budget, the column where commons are frequent, rares are seldom, and mythic rares are the titanic spells that only gods on Mount Olympus can wield.
+
+</div>
 
 I've always found the column title "Building on a Budget" misleading. Most of us equate a 'budget' to "a specific plan to conserve money." However, I believe that no human on Earth has a shortage of money. That's right, both you and me are potentially as rich as the richest King of Siam.
 

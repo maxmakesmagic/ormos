@@ -60,7 +60,11 @@ archive_source:
   sha256: 0ed8dca8891c28f06f5f0a59c8bed12f7c2833277d90ace7f9fdda1238320262
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to another edition of Sketches! Today we're looking at a neat piece from *Innistrad*: Steve Prescott's Parallel Lives.
+
+</div>
 
 ### Artist Portfolio
 

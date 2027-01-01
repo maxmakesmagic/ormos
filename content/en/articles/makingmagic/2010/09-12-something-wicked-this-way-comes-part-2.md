@@ -84,7 +84,11 @@ archive_source:
   sha256: 6d3b0de6db8d0977b8c9dbbb79daaa16a2bd6578dd569c23f94bc18e6cb98d2d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to *Scars of Mirrodin* Previews, Week 2. Last week I began [my story](/en/articles/makingmagic/2010/09-05-something-wicked-this-way-comes-part-1) of the *Scars of Mirrodin* design although I didn't actually get to the *Scars of Mirrodin* part. Today's column won't have that problem. In fact, today's column starts at the very beginning. Okay, not the *very* beginning; that story will have to wait until "Action" (the third set in the *Scars* block) comes out. I can't even tell you why I can't tell you yet but trust me it's a cool story that I'll get to when the time is right. Also, before the column is done, I have another cool preview to show you, this time something from the Mirran side, a creature whose art you've possibly already seen.
+
+</div>
 
 ### Here's a Story
 

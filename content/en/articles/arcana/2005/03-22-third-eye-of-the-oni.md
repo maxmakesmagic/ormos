@@ -83,7 +83,11 @@ render_recovery: []
 > 
 > -- From the [Kamigawa Glossary](/en/articles/arcana/2004/09-14-a-kamigawa-glossary-part-1)
 
+<div class="drop-cap">
+
 You can recognize Oni and their demonic influence in Kamigawa by the presence of their third eye. Here's a demonic montage. Can you name the cards from just the eyes?
+
+</div>
 
 *Click each smaller image for the answer.*
 

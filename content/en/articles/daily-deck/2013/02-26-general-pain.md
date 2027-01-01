@@ -161,7 +161,11 @@ render_recovery:
   - Worn Powerstone
   occurrences: 92
 ---
+<div class="drop-cap">
+
 I'm featuring this deck as an apology.
+
+</div>
 
   
   

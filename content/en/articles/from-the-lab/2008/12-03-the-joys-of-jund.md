@@ -87,7 +87,11 @@ render_recovery:
 ---
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%5Bcard%5D)](https://web.archive.org/web/20081203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%5Bcard%5D)
 
+<div class="drop-cap">
+
 Hi there! If you didn't know it (probably on account of worshipping the other inferior colors), it's Red Week! Oh boy! Now I can splurge on my love for red without withdrawal! I'm getting hyperactive even as I type! I'm sure drinking those seven Red Bulls had nothing to do with it. Seriously, the drink isn't called White Bull for a reason.
+
+</div>
 
 Red is my favorite color in **Magic**, and it's an absolute travesty that it has been held back until the last of this series of theme weeks, even though salivating in earnest for today has been a [Solar Blast](https://web.archive.org/web/20081203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solar+Blast). In my opinion, red is the most badass of all the five colors. Even limiting myself to Alara, as a planeswalker there I could spray magma, resound thunder, and submerge stuff in a very volcanic fashion. 
 

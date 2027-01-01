@@ -70,7 +70,11 @@ archive_source:
   sha256: 378f7ff8bb172b1af179e86ee6cb27a9d2d31de982acf802736ab6c90f4b18bd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to another edition of Sketches! Today we find out what happens in *Rise of the Eldrazi* when the meek get consumed!
+
+</div>
 
   
 

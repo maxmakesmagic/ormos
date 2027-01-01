@@ -60,7 +60,11 @@ archive_source:
   sha256: 78d11568632518db6a76273dea912058c2c2fac88ff409f0d981652f6f0ddf26
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The judge program is an important part of **Magic**. Thousands of individuals participate in events not by shuffling the cards, but by answering rules questions, cutting match slips, and making sure events run as smoothly as possible.
+
+</div>
 
 In recognition of being a cornerstone of **Magic** communities around the world, we give judges special promo cards.
 

@@ -95,7 +95,11 @@ render_recovery: []
 
 ![Billy Idol!](https://i.ormos.uk/56/26/562604ab9a8d5af103be45b6ce374ae9dfb43abf110a51b0cb99203b19de5f45.jpg)
 
+<div class="drop-cap">
+
 Billy Idol is so Rock-n-Roll, and it has nothing to do with the fact that his music is electric guitar-based with roots in punk rock, Elvis Presley and the blues. His music is quintessentially "Rock-n-Roll," but that's not what makes him rock-n-roll. There's the irreverent personality, famously rebellious hairdo, signature fist-pumping, hotel room trashing, multiple arrests for public indecency, near-deadly motorcycle wreck, famous philandering, and all sorts of other things that have nothing to do with 4-4 beats or blazing riffs. So what does this have to do with **Magic**?
+
+</div>
 
 **Vorthos is Billy Idol. He (or she) is Magic beyond the music of the cards**.
 

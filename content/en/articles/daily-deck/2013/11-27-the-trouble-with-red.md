@@ -87,7 +87,11 @@ render_recovery:
   - Toil // Trouble
   occurrences: 34
 ---
+<div class="drop-cap">
+
 Once again, I find myself drawn to Owen's aggressive monocolor lists (although this one does have a splash of a splash). I find it very interesting just how many distinct-feeling mono-red decks can be build in this Standard environment, and I imagine that most people would be surprised at the amount of depth here. I wrote about [Tom Ross's Akroan Crusader Heroic](/en/articles/daily-deck/2013/11-11-heroic-red) deck, and Team CFB tested one for [Pro Tour *Theros*](http://www.channelfireball.com/articles/owens-a-win-trouble-with-standard/), but [the deck Owen's been working on](http://www.channelfireball.com/articles/owens-a-win-trouble-with-standard/) is remarkably different from either. 
+
+</div>
 
  ![Toil // Trouble](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Toil%20//%20Trouble&options=) 
 

@@ -84,7 +84,11 @@ render_recovery:
   - click here
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hey! Let's quit fooling around here, okay? [*From the Vault: Legends*](https://web.archive.org/web/20140428185931/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/ftvlegends/productinfo) is coming out on August 26. It's going to have fifteen legendary creatures, all in foil. Its MSRP is $34.99. *You* want to know what's going to be in it. *We* have the answers. Let's just do this!
+
+</div>
 
 ### The Announcement
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: e13b5c69b0c1c936c2c2f761a2224f4a8c4b3ae4f76774b5ebd80f907282a8c3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In the biggest Magic tournament in history with slightly over 1580 players, only one seasoned pro managed to end up at the first table after nine rounds of swiss – Raphel Levy. He got the third seat while Quentin Martin, the only other player I recognized, was sitting on his left. The whole tabled looked like this:
+
+</div>
 
 1 . Max Willenberg (Germany)  
  2. Davide Fenu (Italy)  

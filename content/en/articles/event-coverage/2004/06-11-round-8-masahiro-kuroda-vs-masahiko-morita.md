@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/aa/23/aa23dbb9bcf104c7a16df2b7d209153981608c756e4439c4e4e69956b1846c60.jpg)
 
+<div class="drop-cap">
+
 For years, Japanese players had found many appearances in Pro Tour top 8s, but had failed to bring the big trophy home. Masahiro Kuroda changed all that. As the first Japanese Pro Tour winner, a lot is expected of him today. His performance so far has been excellent. But his fortunes turned foul as he faced his fellow Team PS2 partner, Masahiko Morita, himself one of Japan's long time greats. Neither player was happy to face his teammate this early in the tournament.
+
+</div>
 
 ### Game 1
 

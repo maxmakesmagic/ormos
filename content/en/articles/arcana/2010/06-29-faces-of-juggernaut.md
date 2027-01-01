@@ -68,7 +68,11 @@ archive_source:
   sha256: 75fa4e41ed74797be1c13fcbedf92b583628daaa09c6fcfa8476aa0dc8d27c99
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As you [may have heard](https://web.archive.org/web/20100629000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/magic2011/spoiler), [Juggernaut](https://web.archive.org/web/20100629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juggernaut) is in ***Magic** 2011*. And that means this is an excellent time to take a look at the way Juggernaut technology and flavor has changed throughout the years.
+
+</div>
 
 ### In the Beginning: Alpha through Revised
 

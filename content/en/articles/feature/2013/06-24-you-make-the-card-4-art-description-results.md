@@ -70,7 +70,11 @@ archive_source:
   sha256: 43ce78862b43cd0f46e4a5dfdf7034b8092e23f25abf74d4d24a9af4b8ea0a60
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last Monday Ethan came to you with the poll asking you to pick your favorite from five art descriptions created by our creative team. The fans voted and the results are here.
+
+</div>
 
 <table><tbody><tr><td><b>Art Descriptions </b></td>&#10;			<td> </td>&#10;			<td> </td>&#10;		</tr><tr><td>Waste Not</td>&#10;			<td>8644</td>&#10;			<td>32.2%</td>&#10;		</tr><tr><td>Season of the Lich</td>&#10;			<td>7131</td>&#10;			<td>26.6%</td>&#10;		</tr><tr><td>Liliana's Wake</td>&#10;			<td>6895</td>&#10;			<td>25.7%</td>&#10;		</tr><tr><td>Necromancer's Call</td>&#10;			<td>2317</td>&#10;			<td>8.6%</td>&#10;		</tr><tr><td>Necromancy Ascendant</td>&#10;			<td>1842</td>&#10;			<td>6.9%</td>&#10;		</tr><tr><td><b>Total</b></td>&#10;			<td><b>26829</b></td>&#10;			<td><b>100.0%</b></td>&#10;		</tr></tbody></table>
 

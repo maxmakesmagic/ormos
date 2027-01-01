@@ -76,7 +76,11 @@ archive_source:
   sha256: f8a6f270fec006a868698fe19e27e1ba078c092f3a408f41c5b3f26c0dfbc79b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When you have a very powerful card that could swing the game heavily in your favor, provided your opponent doesn't have an answer, you should be actively looking for opportunities to cast that game-breaking card where your opponent is unlikely to have an answer.
+
+</div>
 
 Sometimes you should play cautiously, and wait for a time when your opponent is very unlikely to have an answer to your game-breaking card so you can win the game pretty much on the spot. 
 

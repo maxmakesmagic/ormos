@@ -64,7 +64,11 @@ render_recovery:
   - Click here!
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome back to the *Shards of Alara* Draft Viewer! Today, we've got the Top 8 draft from event 168716, another qualifier for the *Ravnica-Guildpact-Dissension* championship.As always, click the screenshots below to launch each viewer, and then use the message board link to post your thoughts and see what the rest of the readers would have done.
+
+</div>
 
 [![](https://i.ormos.uk/f4/d6/f4d64cbe5af49e75678f9f596e906c9b89c4e338f3833599f6d11ba67a4a182f.jpg)](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=ala168716) 
 

@@ -131,7 +131,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/96/e6/96e6bc4d7f0ec98d856d5681adc1a18f4fb6d9e367027a49c929d8144f80f065.jpg)
 
+<div class="drop-cap">
+
 Hi folks, and welcome to another edition of Building on a Budget. Last week I asked all of you to send me an email with your favorite card from *Conflux* and the response was overwhelming. First off, I'd like to thank all of you for your email. Most of you explained what your favorite card was and went on to give me sample deck lists using the card. That kind of enthusiasm is pretty awesome.
+
+</div>
 
 There were two cards that had people talking more than any others, though: Hellspark Elemental and Volcanic Fallout.
 

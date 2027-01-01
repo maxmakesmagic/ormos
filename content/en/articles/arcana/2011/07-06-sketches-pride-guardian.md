@@ -70,7 +70,11 @@ archive_source:
   sha256: 75b34366d412fad9ec472d948ed2d2676adf262df7cff93ad56ddd7f564e7788
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to another edition of Sketches! Today we're looking at a new entry in the core set: a leonin defender named Pride Guardian!
+
+</div>
 
 ### Artist Portfolio
 

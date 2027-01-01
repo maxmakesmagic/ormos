@@ -96,7 +96,11 @@ render_recovery:
   - Sluiceway Scorpion
   occurrences: 32
 ---
+<div class="drop-cap">
+
 With all the excitement around *Modern Masters*, it's easy to overlook the fact that the full *Return to Ravnica* Block Limited format is now in full swing. People are figuring out how many colors to run and how the mana bases work. Or they aren't and are being punished by consistent two-color decks and powerful two-color-with-a-small-splash decks. 
+
+</div>
 
 Those are the two combinations that I have had the most success with so far. Two-color decks are my favorite option. Yeah, it's tempting to just go big and draft four- or five-color decks all the time, but the truth is that it's difficult to get the mana to work in those decks. Prioritizing Guildgates goes a long way to fixing the mana issues, but it also dictates passing powerful spells that the deck needs as well. The balance can be difficult to get right.
 

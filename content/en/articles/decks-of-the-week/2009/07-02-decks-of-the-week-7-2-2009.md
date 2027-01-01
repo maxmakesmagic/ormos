@@ -70,7 +70,11 @@ archive_source:
   sha256: d2407781ccfa0853e4f5df0f5900cc65a81a635e79891ee9f29ebd5e7d643a4e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 And we're back! Preparations are going strong the world over for the impending release of ***Magic** 2010* ([make sure you check out a Prerelease near you!](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments)), but in the meanwhile we've got all the deck lists you need to keep your gaming appetite sated. PTQs? Find out the latest and greatest. Japan Regionals? The Top 8s keep rolling in! **Magic Online**? Why, we've got more Premier Event Top 8s than...well...anyway, we've got a lot of deck lists.
+
+</div>
 
 So, what are you waiting for? Start clicking!
 

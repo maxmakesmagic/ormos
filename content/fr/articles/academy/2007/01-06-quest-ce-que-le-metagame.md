@@ -84,7 +84,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Bonjour tout le monde, et re-bienvenue à Magic Academy ! J'espère que vous avez bien commencé l'année. Aujourd'hui, nous allons discuter de ce qui est communément appelé *le metagame.*
+
+</div>
 
 *Le metagame*, pour résumer, fait référence à *ce que tout le monde joue*.
 

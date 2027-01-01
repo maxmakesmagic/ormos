@@ -87,7 +87,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 B*etrayers'* creepy **Shirei, Shizo's Caretaker** is a death kami with a mission. Shirei tends the bloody battlefield of Shizo, depicted on *Champions of Kamigawa's* Shizo, Death's Storehouse.
+
+</div>
 
 <table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Shizo, Death's Storehouse" src="https://i.ormos.uk/14/30/14306fb9a513df9afeb9e94469174ae857eb7a9b4ce535097f9d91893432e253.jpg"></a></figure>&#10;<figure class="card-frame"><a><img alt="Shirei, Shizo's Caretaker" src="https://i.ormos.uk/bb/e0/bbe0f5bc742040ef2f99a8628cca34a191577dd21089e52fb641e9c356655c6a.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 

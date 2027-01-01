@@ -68,7 +68,11 @@ archive_source:
   sha256: 965e399621e702d7796d18efcf31570c5e7d2a2249627b8bc0ea4355cd376f7c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This weekend is PAX East, and [**Magic** will be there](/en/articles/arcana/2014/03-28-magic-at-pax-east-2014)!
+
+</div>
 
 So, if you're going, make sure to check out the **Magic** Booth Experience! Find us at booth #462. Here is a sneak peek of what the booth will look like:
 

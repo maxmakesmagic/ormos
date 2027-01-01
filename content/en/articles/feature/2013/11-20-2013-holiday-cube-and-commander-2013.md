@@ -64,7 +64,11 @@ render_recovery: []
 
 [Download **Magic Online**](/en/articles/magiconline/2011/10-17-download-magic-online)
 
-''Tis the season for the **Magic Online** Holiday Cube! The fun starts on Wednesday, December 18, 2013, and runs through Wednesday, January 4, 2014.
+<div class="drop-cap">
+
+'Tis the season for the **Magic Online** Holiday Cube! The fun starts on Wednesday, December 18, 2013, and runs through Wednesday, January 4, 2014.
+
+</div>
 
 Paired with this year's Holiday Cube will be the Flashback Draft [*Mercadian Masques!*](https://web.archive.org/web/20131201051030/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/mercadianmasques/productinfo)
 

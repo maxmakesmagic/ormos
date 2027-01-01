@@ -70,7 +70,11 @@ render_recovery:
   - Pernicious Deed
   occurrences: 49
 ---
+<div class="drop-cap">
+
 At Pro Tour Philadelphia Jeff Novekoff took a deck he got from a friend and battled into the Top 8 before Gadiel Szleifer took him down. For this event he said he practiced more and brought a deck of his own creation, Red Rock. The deck takes a traditional black-green Rock deck and adds red for Flametongue Kavu.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/2c/90/2c908fd2efcc25a6e364fa72584e1ec2ce5fe94ac00fd06d2c1bc5c62c1cbb05.jpg"></div><div><i>Novekoff came into the round at the top of the charts.</i></div></td></tr></tbody></table>
 

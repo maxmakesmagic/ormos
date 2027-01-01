@@ -744,7 +744,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Normally, the way changes are made to **Magic's** various Banned and Restricted lists is the way just about every other change is made at this company – lots of emails, meetings, and arguing lead to a reasonable consensus, which is then written up as an “official recommendation” to the powers that be, who then – assuming the decision is at least reasonably sane – rubber-stamp it, allowing it to be enacted.
+
+</div>
 
 That's the “normal” way, the way we like to do things when we have all the data we need weeks ahead of time. This past December 1st, however, offered some unique challenges.
 

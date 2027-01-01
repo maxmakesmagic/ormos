@@ -70,7 +70,11 @@ archive_source:
   sha256: 8991e890df20ef3829bc5720388a48caa4d981de0701c272df45b4bfa19542f9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 How was your *Zendikar* Prerelease? If you're like thousands of other **Magic** fans from around the world, it was an absolute blast as players got to take their first look at the brand new set before they can even buy it in stores. Of course, the latest and greatest from the Multiverse goes on sale this week, so you won't have to wait any longer! In the meanwhile, why not relax and take in an installment of Decks of the Week?
+
+</div>
 
 Enjoy!
 

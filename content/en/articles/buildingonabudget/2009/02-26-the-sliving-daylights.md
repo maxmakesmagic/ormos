@@ -106,7 +106,11 @@ render_recovery:
   - Secluded Steppe
   occurrences: 171
 ---
+<div class="drop-cap">
+
 I play **Magic** because it is more fun than anything else I have ever done. I have met some of my best friends through this game and had experiences that most people never will.
+
+</div>
 
 There's a rare feeling beyond fun, though. When you feel at peace with a format ... When you have solved a format so decisively that crushing people ten times better than you (with a strategy they wrote off or never looked into) is effortless ....
 

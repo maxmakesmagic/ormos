@@ -71,7 +71,11 @@ archive_source:
   sha256: ceaa4b0ad12f9959144a7e02e2eb6fc48379382c0f71515be9d056138650005b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Happy Halloween! Unless you don't celebrate Halloween, in which case, no offense, you're missing out on a lot of fun dressing up and candy. Of course, it's possible that you're reading this on a day other than Halloween, but you could still put on a mask or something.
+
+</div>
 
 Anyway! In honor of the holiday on which you're *supposed* to read this, we've got a spooky picture of a sixty-card all-foil deck ... of the dead!
 

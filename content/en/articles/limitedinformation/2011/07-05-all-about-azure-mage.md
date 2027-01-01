@@ -84,7 +84,11 @@ archive_source:
   sha256: 57f39cb5085086ca4b8779d538bd3fd371d14e09412485507115cfa777de4509
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Since the start of the game you and your opponent have been slugging it out to the point where you are both out of gas. You draw your card for the turn and it's an Azure Mage (from the [***Magic** 2012* Card Image Gallery](https://web.archive.org/web/20140613121113/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/magic2012/cig)). You cast it, draw a bunch of cards with it, and ultimately bury your opponent with your replenished hand.
+
+</div>
 
 Easy game, right?
 

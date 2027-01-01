@@ -75,7 +75,11 @@ render_recovery:
   - Varolz, the Scar-Striped
   occurrences: 3
 ---
+<div class="drop-cap">
+
 When I cracked my Prerelease pack a few weeks ago I was excited to see Varolz, the Scar-Striped amongst my rares. He ended up being an utter beast during my matches. Between sacrificing my creatures to regenerate him, and then scavenging them to make him stronger, I spent a lot of time looking at him and his art.
+
+</div>
 
  ![Varolz, the Scar-Striped](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Varolz,%20the%20Scar-Striped&options=) 
 

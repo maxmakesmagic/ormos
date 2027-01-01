@@ -47,7 +47,11 @@ render_recovery: []
 
 ![](https://i.ormos.uk/b1/be/b1be2bbe34425b7ebbf0a8a9fcb8bf1f6a1ffe3173ab7ca05d8c87b78c85a4d9.jpg)
 
+<div class="drop-cap">
+
 The lone Swiss keeping the dream alive. He doesn't have a lot of public right now but that doesn't stop him from feeling happy about this matchup. Before the Top 8, Sebastien said he wasn't afraid of any of the decks... except Bucher's. Bucher said he would rather play with Roux than Roux's quarterfinals' opponent, Timo Groth. So things are not looking good for the French.
+
+</div>
 
 ### Game 1
 

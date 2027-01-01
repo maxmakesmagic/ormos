@@ -43,7 +43,11 @@ archive_source:
   sha256: ebdbcfd6b3c83094e44a2ef0876e4c14eac0096ea6e5fd14089f5b4ea2a6545b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I cruised around the MSS Quarterfinals tables to catch the highlights. Here's a quick roundup:
+
+</div>
 
   
   

@@ -68,7 +68,11 @@ archive_source:
   sha256: 085b7d95e1b9a47b8b32b2ced3f432a8d910eec8ecc9ce60f0638804ffeba01b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 While at Worlds Week in Amsterdam, I had the opportunity to watch [seventy-one different national teams](https://web.archive.org/web/20130814000000/https://magic.wizards.com/en/events/coverage/l%C3%A9vy-du-soleil-en-france) break down their Sealed Deck card pools in both ***Magic** 2014* Core Set Team Sealed and *Return to Ravnica* Block Team Sealed. 
+
+</div>
 
 ![](https://i.ormos.uk/60/bd/60bd9f56726044db8f5ac8bf02965316886f06d4d6e8f6009ad7c6f9e6023232.jpg)
 

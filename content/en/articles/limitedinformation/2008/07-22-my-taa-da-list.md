@@ -337,7 +337,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Welcome to this week’s installment of Limited Information (big “el”, big “eye”), which features limited information (little “el”, little “eye”) about the authorship of the column. I am pretty excited to talk about my Taa-Da! list with you. You see, I draft with a regular group of guys (not to mention the occasional gal), and when you play with the same group of players winning is fine but winning with style is the best way to ice the cake. There is nothing quite like snatching victory from the Jaws of Stone (with no Mountains in play, thanks Elsewhere Flask!) and finishing with a triumphant, “Taa-da!”
+
+</div>
 
 I am going to talk about a few of my favorite Taa-da moments my group has experienced in the early days of *Eventide* drafts and some of the moments that remain to be accomplished in this Limited format—call it my Things Taa-Da List. 
 

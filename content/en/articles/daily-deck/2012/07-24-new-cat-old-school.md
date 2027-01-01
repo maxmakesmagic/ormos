@@ -104,7 +104,11 @@ render_recovery:
   - Sword of Body and Mind
   occurrences: 36
 ---
+<div class="drop-cap">
+
 If you have been following competitive **Magic** much over the past eight years or so, you know that at times, green has had it rough. It was almost not a color that mattered at certain points in our recent history, and that never felt good for the green mage. Over the past few years though, green has both caught up and surpassed many other colors in plenty of categories, cementing itself as a legitimate threat in Constructed **Magic**. In Standard, much of the green we have seen has come from red-green strategies or in Birthing Pod decks, but most green decks are a variation on one of those. With ***Magic** 2013*, we get to add mono-green to the list, and likely something similar to the list Austin Fritz played at last weekend's StarCityGames Open in St. Louis.
+
+</div>
 
  ![Ajani, Caller of the Pride](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Ajani,%20Caller%20of%20the%20Pride&options=) 
 

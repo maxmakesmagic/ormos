@@ -76,7 +76,11 @@ archive_source:
   sha256: 024c7c06451b05ae3c6f4dbc24d97631e86699b6350019997555a6b3c61a9359
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The preliminary rounds of the **Magic** Invitational will consist of fifteen matches (best two out of three) with each player facing off against every other player once. The two players with the best record at the end of the fifteen rounds will meet in the finals. The finals will consist of three matches (best two out of three games each) with the two finalists playing three of the five formats. The winner will be the first player to win matches in two formats. Order of these final matches will be predetermined but can be changed if agreed upon by the two finalists. All of the matches at this year’s Invitational will be played on ***Magic** Online*.
+
+</div>
 
 The fifteen preliminary rounds will consist of five different formats: three constructed and two limited. Each format will be used for three matches.
 

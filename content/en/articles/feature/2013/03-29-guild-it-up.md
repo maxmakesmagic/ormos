@@ -60,7 +60,11 @@ archive_source:
   sha256: 0b02ad9467132eb0d77c49b83e24bcdc171ebf2adc4b9749f1d1d922ab152a6a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Our friends over at **Dungeons & Dragons** get to have all the fun. Their alignment chart has spawned countless memes as their players use the grid to assign characters and people to their relevant alignments.
+
+</div>
 
 All the while **Magic** as stood by and let this injustice happen. Well, no longer!
 

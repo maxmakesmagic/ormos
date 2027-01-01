@@ -60,7 +60,11 @@ archive_source:
   sha256: 1b4de7cac1e9a49888d5d96456f3e1b249e06589423bbe4a10c07634e24a57ab
 render_recovery: []
 ---
+<div class="drop-cap">
+
 How well do you know *Dark Ascension* by now*?* Can you figure out what cards go with the flavor text below? Hover over each card to reveal the answer!
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/arcana/913_card01a.jpg)  
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/arcana/913_card02a.jpg)  

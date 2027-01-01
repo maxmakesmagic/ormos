@@ -83,7 +83,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
-![Name_Dropping](https://i.ormos.uk/a8/04/a8047a5dfaed5042fc2dcc2d16d863a5f190ca260ecb29d058d27ea3db48981d.jpg)Howdy, all. In case we haven't met, I'd like to introduce myself.  
+![Name_Dropping](https://i.ormos.uk/a8/04/a8047a5dfaed5042fc2dcc2d16d863a5f190ca260ecb29d058d27ea3db48981d.jpg)
+
+<div class="drop-cap">
+
+Howdy, all. In case we haven't met, I'd like to introduce myself.\
  My name is Christopher Bruce Millar (birth certificate).  
  My name is Chris Millar (article bylines).  
  My name is C-Dog (friends, especially my pirate and hiphop artist friends).  
@@ -93,6 +97,8 @@ render_recovery:
  My name is Prehistoric Bull Charmer (Anagram Council of Canada).  
  My name is The Stunning Mr. Handsome (South Renfrew Wrestling League).  
  My name is ChMi (message boards).
+
+</div>
 
 ChMi. I'll be honest: this name has been bugging me for years. Not only is it fourth- or fifth-generation nickname-technology, but it is nigh unpronounceable. At least MaRo, MaGo, and MaCa resemble actual words. “ChMi” – not so much. (Why did my name have to start with so many freakin' consonants?) A cookie goes to anyone who can find a word in the English language that contains those four letters in succession.
 

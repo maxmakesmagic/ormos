@@ -948,7 +948,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 *Lucas came roaring out of the gate with mana creatures and a turn three Gigapede. Chung enlivened the Neutral Ground cheering section when he cycled Slice and Dice to kill Lucas' Bird, Elf, and Insect. Mike Flores was beside himself and patted Chung on the back, “OMG Chung! That was an Ancestral!” Then realizing that Chung also drew a card for cycling he amended his comment, “Oh wait…It was an Opportunity!”*
+
+</div>
 
 --from the [Grudge Match Finals](/en/articles/event-coverage/2003/02-26-the-grudge-match-finals) on Sideboard.com
 

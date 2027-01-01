@@ -66,7 +66,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 There might be a lot of Mono-Blue and Mono-Black in Standard right now, but there are also plenty of hidden gems.
+
+</div>
 
 Did you ever imagine that [Molten Birth](https://web.archive.org/web/20140123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molten+Birth) was one of them? 
 

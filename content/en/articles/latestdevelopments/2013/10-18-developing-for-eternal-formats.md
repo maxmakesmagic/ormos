@@ -100,7 +100,11 @@ render_recovery:
   - Snapcaster Mage
   occurrences: 39
 ---
+<div class="drop-cap">
+
 If you have been following [the new *Commander* (2013 Edition) previews](https://web.archive.org/web/20140218124925/http://www.wizards.com/Magic/tcg/article.aspx?x=mtg/tcg/commander2013/cig), you may have seen a few cards that just might make an impact in Legacy or Vintage, namely Restore and True-Name Nemesis, but I have one more that I want to talk about today. While this card may not totally replace cards like Swords to Plowshares in the format, it certainly makes a good case for times when you might think twice about that StP. One of the awesome things that we have managed to accomplish in Standard over the past few years is to create answers that go up and down in value dependent on the metagame, getting to the point where people have interesting and important choices on how many Doom Blades vs. Hero's Downfalls to run, as an example. I think that we have created a card that will do that with Swords to Plowshares, or maybe more cards than even that. 
+
+</div>
 
 But, I'm getting ahead of myself. Let me present Unexpectedly Absent:
 

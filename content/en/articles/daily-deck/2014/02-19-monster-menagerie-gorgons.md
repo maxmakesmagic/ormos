@@ -58,7 +58,11 @@ archive_source:
   template: drupal
   sha256: 527c950221cc2bbdcc028c2b50d22114dce96589ffa0953bc70f823ac016e152
 ---
+<div class="drop-cap">
+
 Dreadful. 
+
+</div>
 
   
   

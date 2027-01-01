@@ -76,7 +76,11 @@ archive_source:
   sha256: a24e21cb9b574f3b808f49102855e1911cefb9c2db64c5ab3c76af8b08d7b2c8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Prereleases aren't like other tournaments. There is a tangible excitement—a buzz in the air—that isn't quite like any other **Magic** tournament. You get that nervous energy thing going on at a PTQ, and the massive feel that precedes a Grand Prix. But Prereleases hold the promise of the unknown.
+
+</div>
 
 ![](https://i.ormos.uk/e9/80/e980ddedeb4fd8e44f3578ae142c51ffa834388037a82be2acca2239b7084971.jpg)
 

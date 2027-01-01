@@ -68,7 +68,11 @@ archive_source:
   sha256: b75e3d48e2b4bd99959fc5273b4153b4b1babdeb81b8a78d93f255706495d6a7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You know when you have the beginnings of an idea but it isn't quite finished? You just sort of sit and chew on it for a while, looking for the missing pieces to finish it out. That's what today's Arcana was for a few weeks. 
+
+</div>
 
 For my own Facebook header I find myself often leaning towards text on images, whether humorous or inspirational. So I began wondering if there was a possibility of doing this for **Magic** using the awesome art and flavor text from cards. 
 

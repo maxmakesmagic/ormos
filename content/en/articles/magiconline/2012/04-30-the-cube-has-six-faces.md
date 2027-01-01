@@ -68,7 +68,11 @@ archive_source:
   sha256: 2575bf9d7997a05c9e9fb1725c12ab294eb7544d6bb49695f087c281b1d34258
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello, my name is [Tom](https://web.archive.org/web/20130704052608/https://www.wizards.com/Magic/Magazine/Archive.aspx?author=Tom%20Lapille). You may remember me from such sets as ***Magic** 2012* and *Dark Ascension*, or such columns as Latest Developments. Before I was a real **Magic** developer, though, I learned a lot about **Magic** development while working to popularize Cube draft. I wrote about how my work on Cube drafting got me my job [in a Latest Developments column](/en/articles/latestdevelopments/2009/06-05-a-boy-and-his-cube), and you can still find some of [my original work on Cube here](http://www.starcitygames.com/magic/misc/15205_Arcane_Teachings_Six_Sides_on_the_Cube.html). Given my past, I hope you can imagine my glee when I found out I would have the opportunity to be the lead designer on the first release of Cube draft on **Magic Online**.
+
+</div>
 
 ![](https://i.ormos.uk/4f/41/4f41d35945216c3cce71e51521e8577e04895750067993642da599071ead42a5.jpg)
 

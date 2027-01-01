@@ -83,7 +83,11 @@ render_recovery:
     substituting an additional land?
   occurrences: 7
 ---
+<div class="drop-cap">
+
 This first example comes from Lucus Trout. Your opponent is playing [Tooth and Nail](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail), and you have good evidence that he probably has four copies of [Oblivion Stone](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Stone) in his deck. In the last game, you used [Terashi's Grasp](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terashi%27s+Grasp) on his first [Oblivion Stone](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Stone). He was, to quote Lucus, ‘quite miffed' about that, but he had a second copy. It's the beginning of your third turn, and here is how things stand.
+
+</div>
 
 [![](https://i.ormos.uk/19/c8/19c835ac03c00e9d015a8d81e9e64f1fc9fa3b9056bc471aa02d6aacdbf62309.jpg)](https://web.archive.org/web/20050817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/fcpics/play/zm6_suntail-lg.jpg)
 

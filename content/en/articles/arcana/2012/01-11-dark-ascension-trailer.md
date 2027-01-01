@@ -71,7 +71,11 @@ archive_source:
   sha256: d28a557e7d77008c6958544c8db9a4590954b8dbaf815aa0f55ed3f86cba5131
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As you may have noticed, we're immersed in *Dark Ascension* previews. If you hadn't noticed, that's the explanation for all these *Dark Ascension* cards all over the place.
+
+</div>
 
 But there are other ways to preview a set. We don't *have* to show preview cards. We could, for example, make a cool animated trailer. Like this one!
 

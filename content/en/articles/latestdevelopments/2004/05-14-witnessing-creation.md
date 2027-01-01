@@ -86,7 +86,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/d2/fc/d2fc9c4d1b4aafaadcf10f1c5143a18cab6a85e6e02b7395121299e83b7b21eb.jpg)
 
+<div class="drop-cap">
+
 Greetings from the Electronics Entertainment Expo, more commonly known as E3. If you're a fan of video games, you should find a way to sneak into this event next year, because it is *awesome* in the true meaning of the word. The [**Magic** Invitational](https://web.archive.org/web/20040514000000/https://magic.wizards.com/en/events/coverage/live-coverage-2004-magic-invitational)--the centerpiece of our presence here at the event--has been going very well, so please check out the coverage when you get a chance. Granted, by the time you read this, the gang and I will have moved on to San Diego for the Pro Tour (which you can also [follow online](/en/articles/event-coverage/undated/live-coverage-of-2004-pro-tour-san-diego-2)).
+
+</div>
 
 I've met many people in the electronic entertainment industry that are big fans of **Magic**, which is always cool. We've been visited by television stations, retired players, current players, Playboy Playmates, and even a college professor that is doing research on the economics of digital objects. But enough about what I've been doing--there's a card to preview.
 

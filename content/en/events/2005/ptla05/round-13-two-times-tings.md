@@ -67,7 +67,11 @@ render_recovery:
   - Serum Visions
   occurrences: 77
 ---
+<div class="drop-cap">
+
 The field was quiet as these two warriors faced off. Both knew this was an elimination match between these two giants of the game. The winner could continue the struggle for the Top 8, while the other's chances would have to be sacrificed, like so very many lands before them.
+
+</div>
 
 ### Game 1
 

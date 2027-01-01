@@ -193,7 +193,11 @@ render_recovery:
   - Tormod's Crypt
   occurrences: 211
 ---
+<div class="drop-cap">
+
 Hello and welcome to another edition of Perilous Research. Today, we're going to be examining the final days of ***Magic** 2013* Standard, and then we're going to look at the state of Modern in anticipation of [Pro Tour *Return to Ravnica*](/en/events/2012/returntoravnica12/pro-tour-return-to-ravnica-event-information). White-Blue Delver has dominated Standard since the release of ***Magic** 2013* on **Magic Online**. In fact, over the course of this Standard season, White-Blue Delver has posted more than doubled the amount of 4–0 finishes in daily events than any other archetype. It's no secret that White-Blue Delver was the king of the jungle. The tempo menace was expected to post consistent strong results, but something very interesting happened this past week. White-Blue Delver performed terribly. It's not that people weren't playing it; the deck was the most-played archetype by a landslide. It turns out that people figured out how to beat Delver. The jig is up, all the secrets are out of the bag, and the format is now attacking from too many angles for a simple Geist of Saint Traft/Blade Splicer swap to be enough anymore.
+
+</div>
 
 ### Standard
 

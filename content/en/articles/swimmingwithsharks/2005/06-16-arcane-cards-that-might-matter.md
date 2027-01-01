@@ -80,7 +80,11 @@ archive_source:
   sha256: dbb2514e28d5d3ba3acfd5e54c60fe81c2ea689140f476d12c8216b42b01f86c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's Arcane Week, so I thought I'd switch gears a little and, rather than focusing on principles or decks, go over the cards that drive those principles and make up those decks… the Arcane cards specifically. I'm going to split the cards up into a couple of different groups, based on how the cards operate. No, I'm not going to focus on inconsistent versions of [Raze](https://web.archive.org/web/20050616000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raze); hopefully I won't miss anything important.
+
+</div>
 
 ### Cards That Do Interesting, New, or Old Stuff
 

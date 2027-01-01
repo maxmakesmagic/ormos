@@ -71,7 +71,11 @@ archive_source:
   sha256: 1c2960684e603c87c1fdb8fe990784e596b192d42e986070159496f39951d92d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 W*orldwake* is just around the corner. The product section is coming *this Wednesday*! That's so soon, it's practically here. So why not show off a couple of promo cards?
+
+</div>
 
 Here, for example, is the Prerelease card, which will be available at the [Prereleases](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) on January 30-31.
 

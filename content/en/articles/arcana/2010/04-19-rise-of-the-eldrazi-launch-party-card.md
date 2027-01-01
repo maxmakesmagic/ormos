@@ -62,7 +62,11 @@ render_recovery: []
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;&#10;&#10;&#10;&#10;&#10;<div id="storelocatorsearchbox129308347">&#10;    <img src="https://i.ormos.uk/b9/b7/b9b78267966a509e9e01b40adbf4b9c484bb89922c0f57302c736b411897560f.png">&#10;    <div>Find a Launch Party Near You!</div>&#10;    <div>Find a Launch Party Near You!</div>&#10;    <img src="https://i.ormos.uk/aa/2d/aa2d856b8b1852be77c7f1ab5a2a8d77bb1a0a6905da307d9b4e020d21db0d65.png">&#10;    <div id="storelocatorinput129308347">&#10;        &#10;        <div id="storelocatorsearchbutton129308347"></div>&#10;    </div>&#10;</div>&#10;&#10;&#10;&#10;<div>&#10;&#10;</div></td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 R*ise of the Eldrazi* had its prerelease last weekend. That means that it's going be officially on sale this Friday. And *that* means that it's [Launch Party](/en/articles/event-coverage/undated/magic-the-gathering-launch-parties-4) time! And if you play in a *Rise of the Eldrazi* Launch Party (and supplies hold out), you'll get one of these!
+
+</div>
 
   
 

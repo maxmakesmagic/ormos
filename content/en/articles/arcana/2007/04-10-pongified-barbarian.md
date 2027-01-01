@@ -70,7 +70,11 @@ archive_source:
   sha256: 20a00ecbe81c0b5210b2a437e2145dc7d0ecd9ec34bd37506b44251718b6a295
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The art of [Pongify](https://web.archive.org/web/20070410000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pongify) depicts the "after" stage of that primate-centric transformation spell. But what's the "before"? What *was* this Ape creature before being zapped by an untimely [Pongify](https://web.archive.org/web/20070410000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pongify)? We can find some clues by checking out the art.
+
+</div>
 
 ![](https://i.ormos.uk/00/f5/00f5bbc423b6fca7b6c3885182600c0700fb8dfc0ae2dab615450a6df9c424cc.jpg)*Art of Pongify by Heather Hudson*
 

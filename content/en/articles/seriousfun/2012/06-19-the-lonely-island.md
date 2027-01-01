@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Every time we get around to previewing new cards I get a little intense. It isn't that the cards are just that awesome (They are.) or that there's a dozen "Cool New Things to Do®" (There are.), but that the masterful gating of previewing cards puts me on the edge of my seat.
+
+</div>
 
 I'll share a little secret that shouldn't get me in too much trouble: *they*—those puppeteers of previews here at **DailyMTG**—don't give me access to everything. In fact, the only two cards I saw from ***Magic** 2013* going into the previews last week were precisely the two from [last week's article](/en/articles/seriousfun/2012/06-12-marvelous-freaking-drake-o-dactyls). I enter into evidence two facts, the first is that wacky blue-red token deck featuring Talrand, Sky Summoner:
 

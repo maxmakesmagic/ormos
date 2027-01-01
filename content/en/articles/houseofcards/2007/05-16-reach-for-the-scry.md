@@ -527,7 +527,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Howdy, Johnnies. It's Scry Week! I bet you didn't see *that* coming. Though I guess if you'd read any of the Monday or Tuesday columns, the theme isn't much of a revelation. Still, you might be wondering how the Johnny column is supposed to handle a mechanic like scry, which by all accounts is a certified Spike mechanic.
+
+</div>
 
 Fortunately, as [Mark wrote on Monday](/en/articles/makingmagic/2004/05-17-scry-me-a-river), scry has become more than just a "rider" on otherwise straightforward spells. Monkeying with the top and/or bottom of the library has always been profitable for the Johnny, so coming up with deck ideas was the easy part. The difficulty was in devising the article subheadings, which usually combine a random pop-culture reference with an appalling play on words. Since Mark took all the good ones (I was really set on using "Scry, the Beloved Country"), I was left with:
 

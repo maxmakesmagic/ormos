@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Caleb Durward [has been playing the Tezzeret deck](http://www.channelfireball.com/articles/legacy-weapon-my-picks-for-the-gp/) in Legacy for a long time, and he has been continually updating it while doing so. His latest iteration looks as cool as all the previous ones and includes all sorts of interesting combos and sweet one-of value cards. 
+
+</div>
 
 ![Tezzeret, Agent of Bolas](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tezzeret%2C+Agent+of+Bolas)
 

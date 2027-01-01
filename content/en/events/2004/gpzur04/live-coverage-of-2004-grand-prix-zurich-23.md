@@ -74,7 +74,13 @@ render_recovery:
   - Glimmervoid
   occurrences: 24
 ---
-![](https://i.ormos.uk/a9/6f/a96f37b3f588147de1a0b301865d9e0fe9d6651bda0f0b92ec3748dc0ff3506d.jpg) This is what you get when you have a Grand Prix in your country: the best of the Europe beats a path to your doorstep to crush you round after round. Keim is hoping to stop former French National champion from stamping his passport for day two in this round.
+![](https://i.ormos.uk/a9/6f/a96f37b3f588147de1a0b301865d9e0fe9d6651bda0f0b92ec3748dc0ff3506d.jpg)
+
+<div class="drop-cap">
+
+This is what you get when you have a Grand Prix in your country: the best of the Europe beats a path to your doorstep to crush you round after round. Keim is hoping to stop former French National champion from stamping his passport for day two in this round.
+
+</div>
 
 ### Game 1
 

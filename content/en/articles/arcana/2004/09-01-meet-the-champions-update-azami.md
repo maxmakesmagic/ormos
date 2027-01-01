@@ -75,6 +75,10 @@ render_recovery: []
 
 [![Click to read the next story](https://i.ormos.uk/28/25/2825b7cd90e885d3e0395eee4ea67db89c185bbd678ca4bc1c40a50cbccdb281.jpg)](https://web.archive.org/web/20080415035655/http://www.wizards.com/default.asp?x=magic/chk/azami)
 
+<div class="drop-cap">
+
 Ready for another story about the heroes of Kamigawa? Check out the [*Champions of Kamigawa* site](https://web.archive.org/web/20080422233625/http://www.wizards.com/magic/displayexpansion.asp?set=chk&page=1) for an update in the "Meet the Champions" area.
+
+</div>
 
 This week's story is "**[Everything](https://web.archive.org/web/20080415035655/http://www.wizards.com/default.asp?x=magic/chk/azami)**" by Gwendolyn Kestrel. It's the story of Azami, a woman so dedicated to the pursuit of knowledge that she was willing to sacrifice -- everything. Enjoy.

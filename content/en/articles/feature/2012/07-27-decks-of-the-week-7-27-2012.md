@@ -60,7 +60,11 @@ archive_source:
   sha256: f373cdee723da28f3ddbb9a54c49c9095d0793616f2215accac0c45d5675a80b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Three Grand Prix, the first since the release of ***Magic** 2013*, occurred last weekend, as did a number of [Pro Tour *Return to Ravnica*](/en/events/2012/seattle12-qualifiers/qualifiers-for-pro-tour-return-to-ravnica-in-seattle) Qualifiers across the globe. You can find out about upcoming PTQs with [this handy list](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list). Want to find out what effect ***Magic** 2013* has on the PTQ metagame? Keep checking here for the Top 8 decks from various PTQs, including those below. Good luck! 
+
+</div>
 
 *   **Pro Tour *Return to Ravnica* Qualifier Season (Standard)**
 

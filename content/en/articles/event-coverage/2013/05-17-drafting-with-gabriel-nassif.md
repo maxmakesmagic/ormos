@@ -50,7 +50,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Three [Riot Piker](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riot+Piker)s. 
+
+</div>
 
 You couldn't help but notice the triplet two-drops after Gabriel Nassif's first draft of the weekend. Many players have soundly dismissed the 2/1 first striker as virtually unplayable, a victim of its own "must attack" clause. 
 

@@ -63,7 +63,11 @@ archive_source:
   sha256: 413a61658da46aa74bc0a8b2e3bd1ec31e05d3a786920728d121ebb2aba131e9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 *Lorwyn's* tribal mechanics are based around getting benefits from creature types. The changelings help enable these mechanics by being all creature types at once.
+
+</div>
 
 There are three cards, however, that cause creatures to *lose* all their creature types, adding another dimension to tribal gameplay while still underscoring the importance of creature types.
 

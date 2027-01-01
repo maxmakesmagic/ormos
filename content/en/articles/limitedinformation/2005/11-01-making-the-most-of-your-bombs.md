@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 With *Ravnica* only just arriving on ***Magic** Online* and the *Ravnica* beta being lacking in triple *Ravnica* drafts over the last few weeks, my testing of that format has halted somewhat recently. While I've been able to get in an occasional real-life draft, the vast majority of my play normally takes place online. With *Ravnica* draft queues up and running this week I'll soon start having some draft-picks and draft walk-throughs to discuss, but for today I'm going to tackle that other limited format: sealed deck.
+
+</div>
 
 With *Ravnica* being released online there'll be a lot of sealed deck play happening this week as both the pre-release events and pre-release leagues will use this format. There's a lot to think about when constructing your *Ravnica* sealed deck and as I've only had one prior *Ravnica* sealed deck article I'm sure we could all use the practice.
 

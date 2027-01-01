@@ -68,7 +68,11 @@ archive_source:
   sha256: 32e1ac963e44611bd992a717c057654b47dd16df0153e7e3d0b776413a81a3d3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to the first hints of the summer of Standard! The new Pro Tour Qualifier Season starts this weekend with invitations to Pro Tour Philadelphia in the balance, plus 21 regional locations around North America will be hosting National Qualifiers. Both events are Standard, so tune up that deck and earn your invitation to the Pro Tour or Nationals!
+
+</div>
 
 *   **Grand Prix Dallas/Fort Worth (Standard)**
 

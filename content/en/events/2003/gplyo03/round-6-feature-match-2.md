@@ -78,7 +78,13 @@ Both players are 5-0 today and looking to make day 2 in good shape for an eventu
 
 ### Game 1
 
-![](https://i.ormos.uk/58/ce/58ce9771b70a804c89d456f3142a3434a06efe49143286bc1aa7a0c8e14c65be.jpg) Federico started out with two Leonin Scimitars and a Copper Myr to go with his Plains and Islands. He got one hit in before a Leonin Den-Guard equipped with a Bonesplitter and a Mask of Memory forced him to hold back. When he double blocked with his 3/3 Myr and a freshly summoned Lumengrid Augur, a Shatter took down both his creatures and the Den-Guard was the only creature entering the Red Zone for a while. A Goblin War Wagon further solidified Mattias' position. 
+![](https://i.ormos.uk/58/ce/58ce9771b70a804c89d456f3142a3434a06efe49143286bc1aa7a0c8e14c65be.jpg)
+
+<div class="drop-cap">
+
+Federico started out with two Leonin Scimitars and a Copper Myr to go with his Plains and Islands. He got one hit in before a Leonin Den-Guard equipped with a Bonesplitter and a Mask of Memory forced him to hold back. When he double blocked with his 3/3 Myr and a freshly summoned Lumengrid Augur, a Shatter took down both his creatures and the Den-Guard was the only creature entering the Red Zone for a while. A Goblin War Wagon further solidified Mattias' position.
+
+</div>
 
 A Domineer gave Federico a little breathing space but a Spikeshot Goblin from Mattias threatened to run away with the game. All Federico could do was moved his two Scimitars to the War Wagon to hold the fort for a while. He even decided to send it in the next turn and an absolutely devastating Soul Nova destroyed any semblance of hope Federico still had of salvaging this game. The equipped Spikeshot Goblin combined with the Den Guard and a Skyhunter Cub took the game soon afterwards.
 

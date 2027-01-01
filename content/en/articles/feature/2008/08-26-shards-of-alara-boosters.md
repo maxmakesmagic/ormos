@@ -60,7 +60,11 @@ archive_source:
   sha256: 219d91cd0024ac47b44e64a9ca73b51af70a5c02d2543a61186402d205910d2f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We're kind of busy with this whole "relaunching the entire website" thing, so there will be less exciting text than usual. You'll just have to be satisfied... with *this*!
+
+</div>
 
 ![Shards of Alara Booster Box](https://i.ormos.uk/b8/58/b8582a2c66ab0c5ced45fdb8dffca84b2836e5b24a2e597cb45f738166756f4e.jpg "Shards of Alara Booster Box") 
 

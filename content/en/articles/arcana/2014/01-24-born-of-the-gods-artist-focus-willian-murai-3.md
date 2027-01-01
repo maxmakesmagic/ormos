@@ -60,7 +60,11 @@ archive_source:
   sha256: 0a0d3856563626c37cdbc4c6dc400d9dd28e86462897d9043b8f15f5ad05cc72
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Today we unveiled the complete *Born of the Gods* set over on the [Card Image Gallery](https://web.archive.org/web/20140124000000/https://magic.wizards.com/en/node/644956), so go check it out and see what all the set has to offer. Below, I am going to take a look at four pieces done by one artist for the set.
+
+</div>
 
 When I asked Bonnie, the graphic artist who helps with DailyMTG, what artist she thought I should do an artist focus on for the Arcana she suggested Willian Murai.
 

@@ -85,7 +85,11 @@ render_recovery:
 
 All events begin at 9:00 AM PDT
 
+<div class="drop-cap">
+
 Hi all,
+
+</div>
 
 I wanted to give everyone a quick update regarding the return of Pro Tour Qualifiers and MOCS prelims & finals to **Magic Online**.
 

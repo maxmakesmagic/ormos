@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/50/c4/50c4c4f1ffea81eb38e379c2c7e588ecdf0421e33ce033acb0819bcf8705e9d7.jpg)
 
+<div class="drop-cap">
+
 If you have not already seen the announcement about the [2010 Pro Tour schedule](/en/articles/feature/2009/08-11-magic-spans-the-globe-in-2010) you should check it out the fine array of places the Pro Tour will be stopping at in 2010. Even more importantly, the announcement explicity says that there will be opportunities for players to qualify for the Pro Tour via MTGO PTQs. It is a schedule that has prompted a lot of buzz in the **Magic** community and I wanted to catch up with some of the people responsible for where we go and how we will play in 2010. DCI program manager Scott Larabee sat down with me to discuss the formats for the upcoming season before finding out a little more about how the 2010 season was constructed.
+
+</div>
 
 "The schedule this year is the same as 2009. Only the locations have changed—Standard and Draft with Standard Top 8 in San Diego, Block Constructed and Draft with a Draft Top 8 in San Juan, and Extended and Draft with an Extended Top 8 in Amsterdam," said Scott Larabee as we prepared to go to dinner at Gen Con. "Amsterdam is interesting because we have moved that event forward to the beginning of September. That was traditionally the October Pro Tour that we wanted to take place after the new block rotated in so we could have a fresh new format. But with Extended rotating every year now we decided it would be better if we were able to move that into August or September and space the three PTs and Worlds pretty evenly so that there is an event every three months—and something going on in late summer."
 

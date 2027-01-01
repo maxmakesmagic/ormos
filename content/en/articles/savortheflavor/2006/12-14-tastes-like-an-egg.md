@@ -285,7 +285,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 It's Easter Egg week, and yet it is not the week of Easter. This must mean we're hunting not the heat-hardened and bespeckled ova of chickens, but the hidden eggs of wonder that lie beneath the warm belly of **Magic** Creative. Our little egg hunt for today is going to focus on the nooks and crannies of *Time Spiral* flavor text and the tasty ovoid gems hidden therein.
+
+</div>
 
 ![Sungrass_Egg](https://i.ormos.uk/8f/73/8f734ffafcfa24baea11069e9be2fed5a8050e5c4c731804a15e3bd70e695e37.jpg)
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: 473186ac19e82fe65201898fb554019b96bc36015ec5691c5f3dafbbadb28b1a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I can't tell you how good it feels to be home for more than the time it takes to empty my valise into the washing machine and turn the cab right back around to the airport. [Grand Prix-Singapore](https://web.archive.org/web/20050325000000/https://magic.wizards.com/en/events/coverage/japanese-powerhouse-invades-singapore) was the last leg of a three-week coverage marathon that closed the door on high-level Extended tournaments until the release of *Ravnica* signals the dramatic rotation of the format that will lop off *Sixth Edition*, *Masques* block, *Tempest* block, and *Urza's* block.
+
+</div>
 
 ![](https://i.ormos.uk/93/ec/93ec4d35a9b709149836e76a2105539b2259cabe2ce2d107b99068eab49ccc99.jpg)*Iron-faced Ishida took home the trophy.*The big story on the weekend was the unprecedented number of Japanese players in attendance at the Grand Prix. There are always a fair number of attendees from Japan at any Southeast Asian Grand Prix, but it is actually a seven-hour haul from Narita Airport to Changi Airport -- a longer trip than a cross-country flight from New York to California. Thanks to low airfares and the new Japanese incentive to travel more for events, there were 35 players from Japan on Day One -- or almost 10 percent of the 372-person field.
 

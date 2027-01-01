@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
+<div class="drop-cap">
+
 I can almost hear the Online Media department guys who have been filling in for Scott Johns during his paternity leave. What I hear is them sharpening their voodoo pins.
+
+</div>
 
 [![](https://i.ormos.uk/7f/0d/7f0dfba0b8113046cd6b65f2aa1c1979d3a42af79a404fbd5111c626528826ec.jpg)](https://web.archive.org/web/20050502000000/http://archive.wizards.com/magic/displaythemedeck.asp?set=bok&decknum=1&lang=en)
 

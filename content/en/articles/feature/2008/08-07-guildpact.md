@@ -87,7 +87,11 @@ Now his mind is clear, as are his options. A disaster grows under the city's cro
 *   [![Gruul Wilding](https://i.ormos.uk/8c/54/8c544356a8e42cc3a5b189fe9b1aa60d75c4fb294acb4b66fc6a92c3c3486076.jpg)Gruul Wilding](https://web.archive.org/web/20080807000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_guildpact_themedeck#deck2 "Click to view 'Gruul Wilding'.")
 *   [![Izzet Gizmometry](https://i.ormos.uk/c4/22/c422d66c809389893e618f8054bcc7b3c21eeb370cb763a857ddd66b756f1c4d.jpg)Izzet Gizmometry](https://web.archive.org/web/20080807000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_guildpact_themedeck#deck3 "Click to view 'Charge of the Boros'.")
 
+<div class="drop-cap">
+
 *The Guildpact has kept Ravnica stable for thousands of years. But with ten guilds vying to become the dominant force on the planet, there's always a chance that things will break down.* Guildpact *continues the story of this massive city, and introduces players to three more guilds. With mad scientists, false priests, and angry anarchists running around, things will get even more interesting in both tournaments and the creative setting.* 
+
+</div>
 
 ### Famous Cards
 

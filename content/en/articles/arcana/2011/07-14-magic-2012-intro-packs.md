@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 There are five intro packs for ***Magic** 2012*. And here's what's in them!
+
+</div>
 
 ### SACRED ASSAULT
 

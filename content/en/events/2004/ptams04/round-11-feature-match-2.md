@@ -496,7 +496,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/62/e8/62e8470a2e1399c2fd87048c5d69abd80143025826ceaeb0cae68ecb3d1c70fa.jpg)
 
+<div class="drop-cap">
+
 Antonino De Rosa and Gary Wise are both part of the gigantic team that is CMU-TOGIT. Antonino recently won Grand Prix Kansas City, while Gary most recently Top 4'd Pro Tour Boston as part of Zabuton Nemonaut.
+
+</div>
 
 The subject matter of the conversation during the shuffling and die roll wasn't suitable for this family website, so we'll pretend that Gary and Antonino talked about the weather. Meanwhile, Antonino won the die roll.
 

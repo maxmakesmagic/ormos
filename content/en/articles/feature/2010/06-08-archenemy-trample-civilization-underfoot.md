@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 You've seen the *Archenemy* deck "[Assemble the Doomsday Machine](/en/articles/feature/2010/06-01-archenemy-assemble-the-doomsday-machine)." You've seen "[Bring About the Undead Apocalypse](https://web.archive.org/web/20100608000000/https://magic.wizards.com/en/articles/archive/archenemy-bring-about-undead-apocalypse-2010-06-03)." But are you ready for another deck? Are you prepared to Trample Civilization Underfoot? If you're not, you'd better *get* prepared, because ... well, you can probably guess where this is going.
+
+</div>
 
 ### Trample Civilization Underfoot
 

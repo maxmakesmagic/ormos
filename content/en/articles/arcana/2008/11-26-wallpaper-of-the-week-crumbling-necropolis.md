@@ -67,7 +67,11 @@ render_recovery:
   - Crumbling Necropolis
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Dave Kendall's **Crumbling Necropolis** from the *Shards of Alara* set. Enjoy.
+
+</div>
 
   
 

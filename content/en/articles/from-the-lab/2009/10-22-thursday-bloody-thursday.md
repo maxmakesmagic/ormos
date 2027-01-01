@@ -178,7 +178,11 @@ render_recovery:
   - Disciple of the Vault
   occurrences: 160
 ---
+<div class="drop-cap">
+
 Hey gang, and welcome back to my laboratory. This time last year, I was all pumped for Halloween, which is approaching fast and full steam ahead. Last year, Grixis Week was the creepy **Magic** tie-in theme of choice, and I appropriately decked out my laboratory with scary haunted house props to celebrate the holiday.
+
+</div>
 
 This week brings with in another scary theme related to both Halloween and the latest in **Magic** news: Vampires. Zendikar, the latest plane to spring up in the Multiverse, contains many of these bat-laced, blood-craving, and fearsomely fanged monsters. I noted the interesting middle section in the Venn diagram of my two Halloween theme weeks (Blood Tyrant, being both a Vampire and a member of Grixis) before popping *Nosferatu* into the DVD player to brush up on my vampiric knowledge.
 

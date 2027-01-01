@@ -43,7 +43,11 @@ archive_source:
   sha256: e500760a86407b58a54a27a5529787801f847914cd79ebfde6c37d8175190840
 render_recovery: []
 ---
+<div class="drop-cap">
+
 If you had to pick out the top five Limited players in the world, you would have many good options, but few would be better than either Anton Jonsson or Masashi Oiso. Each has multiple Top 8s in Limited Pro Tours, and is a consistent performer in any format with 40-card decks. ![](https://i.ormos.uk/a1/f2/a1f2bc5649c7a401e271b610a8c93d1c05b72d55c2267412ca12ebf892f4ca22.jpg)*Anton flashed a familiar face during round 3.*
+
+</div>
 
 For this draft, Masashi has a very aggressive red/white/black tempo deck which begins the beats as early as possible, and looks to continue them with efficient guys both in the air and on the ground. It punishes bad draws like few other decks in the format, and where many pros are choosing blue based decks more driven on card advantage, might be a good choice for the metagame.
 

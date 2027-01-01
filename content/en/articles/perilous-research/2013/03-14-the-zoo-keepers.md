@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 8
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research, DailyMTG.com's exclusive **Magic Online** column. [Two weeks ago](/en/articles/perilous-research/2013/02-28-the-new-zoo), I took a look at the latest wave of aggressive decks for Modern. Gruul and Naya aggro decks seemed to be taking the format by storm. I made a few predictions about the coming evolution of the Modern format. 
+
+</div>
 
 Now, two weeks later, we have a solid pool of data and we'll be able to take a look at the latest wave of Modern decks. Modern seemed defined before the rise of Zoo-style aggro. There were Jund decks, Tron Decks, midrange creature strategies, and combo decks. The new aggro decks are able to consistently end games by the fourth turn and, as a result, they pushed most combo decks out of the format. [Ancient Grudge](https://web.archive.org/web/20130314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Grudge) was an obvious sideboard choice for these base-red-green decks, so the format's old aggro flagship, Robots, quickly fell into obscurity. Today, I'm going to take a look at some of the format's major players and talk about the changes that have been made in the last week or two in attempts to stave off Gruul, Boros, Naya, and Red aggro decks. 
 

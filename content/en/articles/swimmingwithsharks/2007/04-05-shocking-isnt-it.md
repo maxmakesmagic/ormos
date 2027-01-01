@@ -82,7 +82,11 @@ render_recovery: []
 ---
 ![magma jet](https://i.ormos.uk/6d/13/6d13d968baad085fa70295d258e171f0e31d4238f2b80468d352cb6101a5625a.jpg)
 
+<div class="drop-cap">
+
 As you probably know, loyal reader, the main goal of this column is to predict or report on the trends of Constructed formats—Extended and Block Constructed PTQs, Standard for Champs and Regionals, and what have you—in order to help prepare you and other readers for the wiles and dangers that each of these tournament metagames will present. We're pretty good at that, but Constructed **Magic**—outside of ***Magic** Online* (and Frank does a more than adequate job there I think you will agree!)—is relevant in the real world only a little more than half the time. I am very lucky in that I get to do the maximum number of preview cards (*Future Sight* starts *next week!* I'm excited, too!), and once in a while I am "on-theme," giving a (Constructed) tournament Spike perspective on fatties, bluffing, or vampires. However, in the off-season (we're in the off-season right now, in case you didn't notice that PTQs are currently 40 80 cards), site manager Scott Johns has tasked me with building on the strategic foundations of my reader base.
+
+</div>
 
 [Magic Academy](https://web.archive.org/web/20070405000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive&column=MagicAcademy) is a great column, and several of my very good friends—even playtest partners—have been responsible for putting out Academy articles over the past couple of months. Any fundamentals articles I do aren't designed to compete with the work that Ted, Jeff, or any of the guest stars have produced, continue to produce. They all might be tournament Spikes in real life, but over here at Swimming With Sharks, we *write* like we are. You may have already noticed that we have been doing fundamentals articles all along. Lessons on different styles of sideboarding, how many lands to play as a baseline, when you can break the rules via cantrips, and how life gain can translate into card advantage are all intended to re-write the software of how you approach the game, as a player and as a potential deck designer, not just how you evaluate a deck in a specific metagame and select your own weapon of choice. 
 

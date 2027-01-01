@@ -66,7 +66,11 @@ render_recovery:
   - Blind Hunter
   occurrences: 20
 ---
+<div class="drop-cap">
+
 The start of this match between our reigning world champion Katsuhiro Mori and perennial fan favorite Olivier Ruel is delayed as Olivier is distracted posing for photos with his ever growing legion of fans. Mori is even displaced from his seat in the feature match area as an Olivierite insisted on getting a picture taken shaking hands across the table with his idol.
+
+</div>
 
 ### Game 1
 

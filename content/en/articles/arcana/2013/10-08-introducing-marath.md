@@ -70,7 +70,11 @@ archive_source:
   sha256: f430479e778632478c279a7e196a12e31c9485c6d12283c2bb23e101452c350f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Introducing the fifth new commander from *Commander* (2013 Edition), Marath! We will begin the week of previews for the set next week but we wanted to introduce you to five of the new commanders from the set. 
+
+</div>
 
 ![](https://i.ormos.uk/13/cc/13cc0e1ac0b72622a3d36e0f614cb486c54b367d8cfe02f5a8bfa642a0ba2179.jpg) 
 

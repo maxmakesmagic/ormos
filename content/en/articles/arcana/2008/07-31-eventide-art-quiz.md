@@ -116,7 +116,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 E*ventide* takes us deeper into the world of *Shadowmoor*, and once again, there are things lurking around the corners of the art. How many of the following images clipped from card art can you recognize?
+
+</div>
 
 <table><tbody><tr><td><a><div><img src="https://i.ormos.uk/53/5d/535d1e95fcf60aa8cd1bf117bdc8e908375666fda6567fb242657c4981a4756b.jpg"></div></a></td>&#10;<td><a><div><img src="https://i.ormos.uk/41/8e/418e6963677af53de570f89f51e39c098d461da8bc9bbd821fb63604383f7d47.jpg"></div></a></td>&#10;<td><a><div><img src="https://i.ormos.uk/05/8d/058d3c765d34cadd14337ea9179547110abb0739159cae6f11dc8fc79fe5a73e.jpg"></div></a></td>&#10;<td><a><div><img src="https://i.ormos.uk/25/cf/25cf715efa20bb63666c3c9ac86839c8fd3c5a44c290dc3e5fc1403ce6486772.jpg"></div></a></td>&#10;<td><a><div><img src="https://i.ormos.uk/fd/dd/fddd2083bdbbb6d10d3f6945029b267d15013921e2fd329d013439c6850d2cb1.jpg"></div></a></td>&#10;</tr>&#10;<tr><td colspan="5"><i>After you guess, click the images above to see the full art</i></td>&#10;</tr>&#10;</tbody></table>
 

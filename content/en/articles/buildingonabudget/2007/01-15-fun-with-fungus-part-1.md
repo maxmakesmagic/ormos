@@ -1481,7 +1481,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hey everyone! Could this be it? Could it be time for the most demanded Building on a Budget column in Building on a Budget history?
+
+</div>
 
 <table>&#10;<tbody><tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;                 <b>Is Ben really going to tinker with Fun With Fungus?</b></td>&#10;<td> </td>&#10;<td><img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td colspan="3">&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;Yes! Hallelujah!<br>Fool me once, shame on you. Fool me Twice, shame on me!<br>I skipped this poll entirely.<br><div></div>&#10;&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>
 

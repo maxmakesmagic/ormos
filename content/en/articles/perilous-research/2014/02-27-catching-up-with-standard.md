@@ -251,7 +251,11 @@ render_recovery:
   - Spark Trooper
   occurrences: 354
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research! Over the last few weeks, we've been focusing on Modern in preparation for [Pro Tour *Born of the Gods*](/en/events/2014/ptbng14/mclaren-weaves-victory-in-valencia). With the Pro Tour in the books, we can refocus on lenses on the Standard format. A lot has changed in Standard since we last visited the format. *Born of the Gods* has encouraged many strategies to shift gears or add new colors while simultaneously creating a number of new and viable strategies for the format. Today, we'll be looking at the landscape of the new Standard format by discussing decklists that have performed particularly well in recent **Magic Online** events. 
+
+</div>
 
 Many of us expected Black Devotion strategies that were already a dominant force in the Standard format to snowball in terms of strength with the release of cards like Bile Blight and Drown in Sorrow. As it turns out, this has not been the case. Black Devotion remains strong, but cards like Courser of Kruphix and hexproof creatures that punish the Black Devotion strategies for cutting Devour Flesh are quite good. 
 

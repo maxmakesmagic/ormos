@@ -87,7 +87,11 @@ render_recovery:
   - Walk the Aeons
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Jeremy Jarvis' **[Walk the Aeons](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walk+the+Aeons)** from the *Time Spiral* set. Enjoy.
+
+</div>
 
 
 

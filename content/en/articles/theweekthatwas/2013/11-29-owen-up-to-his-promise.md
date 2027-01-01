@@ -99,7 +99,11 @@ Thanks to Owen's back-to-back Grand Prix victories (this time in Albuquerque), l
 
   
 
+<div class="drop-cap">
+
 When Owen Turtenwald reached the finals of [Grand Prix Washington DC](/en/events/2013/gpwas13/turtenwald-finally-triumphant-in-d-c) this past weekend it was six and a half years after his first taste of high-level tournament success. Way back in the spring of 2007, Turtenwald reached the finals of [Grand Prix Columbus](https://web.archive.org/web/20131129000000/http://archive.wizards.com/magic/magazine/events.aspx?x=mtgevent/gpcol07/welcome)—like this past weekend, it was also a Legacy tournament—and propelled him to the Pro Tour level in Spain at [Pro Tour Valencia](https://web.archive.org/web/20131129000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/welcome). Grand Prix Washington DC also fed a Pro Tour in Valencia but Turtenwald has not needed a GP or PTQ invite in quite some time, with multiple Platinum seasons and a Player of the Year trophy coming in between those two events. 
+
+</div>
 
 ![](https://i.ormos.uk/a2/b2/a2b2cdf7961d0bcf83af7e4a464054b26c30e2b355abca1c04e6c5490578006e.jpg)
 

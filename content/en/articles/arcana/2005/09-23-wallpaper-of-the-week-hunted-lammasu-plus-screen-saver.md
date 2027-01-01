@@ -68,7 +68,11 @@ archive_source:
   sha256: 33c646130b1adfdf213f8eec4fca1652c6e1bdc9541f9e355d89fa3c06a8ecc5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Mark Zug's **[Hunted Lammasu](/en/articles/latestdevelopments/2005/09-23-ravnica-review-and-preview)** from *Ravnica* (as previewed by Aaron Forsythe today). But first...
+
+</div>
 
 ### Screen Saver
 

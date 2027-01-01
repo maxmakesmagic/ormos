@@ -82,7 +82,11 @@ render_recovery: []
 
 *Scott Johns, **magicthegathering.com** Content Manager*
 
+<div class="drop-cap">
+
 I've been having a good time with **Magic** lately. You might think that because working on **Magic** is my job that I always have a good time with it. But that's not entirely true—anything has its ups and downs, and sometimes being too close to the game drives me away for a time. But not lately.
+
+</div>
 
 Last weekend I played in a “draft marathon” at a local card shop, in which I drafted the full *Invasion* block, the full *Odyssey* block, the full *Mirrodin* block, and then *Ravnica*. Although I didn't do well enough to make the top 8 (I'm gradually losing my competitive focus), I still had a ball. At work, on top of developing the upcoming “Snap” set and starting up design for the block after *that*, I've been working on the theme decks for the upcoming *Coldsnap* expansion, which are quite a trip down memory lane. The [first-ever Legacy Grand Prix](/en/events/2005/gpphi05/a-legacy-is-established-2)—something I've been pushing for personally for a long time—was a fantastic event. I'm making arrangements to attend Worlds in Japan in a couple weeks. And my old pal John Rizzo has resurfaced over at [StarCityGames](http://www.starcitygames.com/).
 

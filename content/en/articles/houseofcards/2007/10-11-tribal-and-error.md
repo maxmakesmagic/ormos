@@ -634,7 +634,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Greetings, Johnnies and those of indeterminate orientation! Welcome to Tribal Week! For those of you keeping track of such things, this is technically the second Tribal Week we've had here at **magicthegathering.com**. The first one occurred nearly five years ago, during *Onslaught* Block. I had been calling this week Tribal Week 2: The Exhausting of the Puns, but I was rescued by the Pun Gods at the eleventh hour and given the title you see at the top of the page. Its last-minute arrival was a huge relief to this frustrated wordsmith, even though it makes no sense whatsoever.
+
+</div>
 
 It's no secret that I'm a big fan of tribal decks. I've been building decks for Standard Tribal Wars on a regular basis for a year and a half, and almost every deck I've built in last five weeks has had some tribal element. I have a feeling that I'll be building some more tribal decks after this week is through. It's just a hunch.
 

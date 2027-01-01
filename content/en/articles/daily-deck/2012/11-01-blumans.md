@@ -100,7 +100,11 @@ render_recovery:
   - War Priest of Thune
   occurrences: 35
 ---
+<div class="drop-cap">
+
 We have taken a look at quite a few different Humans strategies in the past here on Daily Decks, sometimes even WU Humans, we have not gotten to see how *Return to Ravnica* impacted the archetype. Seeing as how it is Azorius Week here at DailyMTG.com, I wanted to revisit white-blue aggro and see exactly where it stands now. With essentially 20% of *Return to Ravnica* dedicated to the guild, they had to get something new and cool, right? 
+
+</div>
 
  ![Precinct Captain](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Precinct%20Captain&options=) 
 

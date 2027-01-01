@@ -68,7 +68,11 @@ archive_source:
   sha256: 4b83ded8632f00b18d6133b02ffc01dfe667ed7b6cba5976bfa5c10c3d71f893
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Way back in January, we [announced](/en/articles/arcana/2010/01-12-announcing-archenemy) *Archenemy*, a new multiplayer product coming in June. We told you about its unique "One vs. Many" game play, allowing you to face off against as many of your friends as your kitchen table can hold. We told you about the four different game packs, each with a 60-card **Magic** deck and a 20-card deck of oversized cards, and we even [showed you the themes](/en/articles/arcana/2010/04-20-archenemy-decks) of the four decks.
+
+</div>
 
 ![](https://i.ormos.uk/12/ff/12ffbb87f2e2ec632d43420505b25194cf93a7131f87386b5b29bede3fcd419c.jpg)  
 

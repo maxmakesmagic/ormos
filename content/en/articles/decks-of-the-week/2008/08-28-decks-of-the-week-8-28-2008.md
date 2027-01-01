@@ -50,7 +50,11 @@ archive_source:
   sha256: 58829a75f1a84f5d89c59a250566efe1f42774bdcea7431cb21ad416436f8b09
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Each Thursday on the new site we’ll use this slot to show off all the new winning decks we’ve received from premier events and Pro Tour Qualifiers. And, we're happy to announce that starting very soon we’ll also be able to include **Magic Online** events in these lists as well. 
+
+</div>
 
 For this week we’ve got decks from the Vintage Championships, every deck that made Day 2 at Grand Prix–Denver, plus multiple Top 8s from Pro Tour Qualifiers. 
 

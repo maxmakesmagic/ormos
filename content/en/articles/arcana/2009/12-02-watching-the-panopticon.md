@@ -100,7 +100,11 @@ render_recovery:
   - Mirrodin's Core
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Consider the Panopticon. Here, we'll show you the card so you can consider it more easily.
+
+</div>
 
 ![](https://i.ormos.uk/ca/f0/caf0e1444d832f5886b85321351090d66596427cf52074edbc3caa255a18708c.jpg) 
 

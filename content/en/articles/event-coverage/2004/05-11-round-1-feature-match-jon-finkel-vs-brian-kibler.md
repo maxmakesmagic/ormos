@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/9a/a0/9aa00db5b0b6daea293d6cd757a557f55330b04753dc51dfd69fbf10f8e70281.jpg)
 
+<div class="drop-cap">
+
 For the Pack Draft event both of these players ended up with similar sets to build from. Finkel had PS/PS/AP/8/OD to Kibler's PS/PS/IN/8/SCG
+
+</div>
 
 ### Game 1
 

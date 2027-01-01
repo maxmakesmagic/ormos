@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 9c28aa935a023bc3c357f24719fb278f4cf572b3f001a8982bad075217f6a304
 ---
+<div class="drop-cap">
+
 Today we talk about living large—not in terms of a lifestyle of fame and bling, but in terms of *living creatures who are large*. 
+
+</div>
 
 ![](https://i.ormos.uk/ab/6d/ab6df455e9bcfc71e65969db931d4dae48a51500038259a98fb585157d3358b6.jpg)
 

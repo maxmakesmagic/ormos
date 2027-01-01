@@ -93,7 +93,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Salutations et une nouvelle fois bienvenue à notre rendez-vous hebdomadaire pour le jeu **Magic**. Dans [notre dernier article](/en/articles/academy/2006/11-04-the-dynamics-of-a-turn) , je vous ai accompagné pour un tour de jeu afin de passer en revue de nombreuses règles et de les graver dans vos têtes sans pour autant vous donner un mal de crâne carabiné. Je vous ai aussi promis que nous reviendrions sur la Phase de combat car de nombreuses actions peuvent s’y dérouler. Cette phase mérite que l’on s’y attarde et qu’on apporte bien plus d’explications que je ne pouvais le faire dans l’article précédent. Cette semaine, notre article donc sera centré sur le combat et plus particulièrement sur un sujet bien précis : le bloc.
+
+</div>
 
 J’avais initialement prévu de parler des attaques mais, à un moment donné, mon petit cerveau a réalisé que de nombreuses attaques avaient lieu uniquement quand l’adversaire n’avait pas la possibilité de bloquer efficacement. Je vais donc commencer par parler du bloc, car je constate que c’est dans ce domaine que les nouveaux joueurs font le plus d’erreurs. Les créatures sont des ressources importantes et apprendre à bloquer avec prudence leur permettra non seulement de survivre plus longtemps mais aussi de mieux résister et ainsi, de gagner plus souvent. 
 

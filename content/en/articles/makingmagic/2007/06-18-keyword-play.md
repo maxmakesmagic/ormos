@@ -99,7 +99,11 @@ render_recovery:
   - Suntail Hawk
   occurrences: 22
 ---
+<div class="drop-cap">
+
 One of the goals of *Future Sight* was to signal areas that we wanted to take the game. As the Head Designer for **Magic** (and less so the Lead Designer of *Future Sight*), this meant I had to figure out where exactly we wanted to go so that I could make sure to layer hints throughout the set. In addition, though, it meant that I had to examine some of the agendas that I was hoping to press forward during my reign as Head Designer. 
+
+</div>
 
 When I first got this job, I took inventory and began noting what things I felt needed to change. And remember that change needs to happen slowly over time, which is why I didn't try to make every change I thought up happen overnight. Also, just because I thought it up didn't automatically mean it was a good idea; part of effecting change is running your ideas through the group for feedback.
 

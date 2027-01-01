@@ -89,7 +89,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/7f/de/7fde736cd4de119f74444cbfccf0a5051acffcbbb61678d5a4b8f96e80fad890.jpg)
 
+<div class="drop-cap">
+
 Pro Tour Hawaii is just one week away, and all over the world players are fine tuning their decks for the first all-Standard Pro Tour since Chicago 2000. If the Standard format causes similar cream to rise to the Top 8 of Hawaii as it did back in Chicago, we are in for one great Pro Tour. It can be argued quite convincingly that there has never been a more star-studded elimination bracket in the ten year history of the Pro Tour; Kai Budde, Kamiel Cornelissen, Rob Dougherty, Jon Finkel, Mike Pustilnik, and Zvi Mowshowitz all have multiple Top 8s to their credit and at least one Pro Tour win on their resume. Only former JSS star Jay Elarar and dragonmaster Brian Kibler made their lone Top 8 appearance at this event, and the latter is certainly one of the game's most popular figures with two Grand Prix trophies keeping his books standing upright. 
+
+</div>
 
 Pro Tour Hawaii has a lot to live up to when held up against that legendary Day Three. Of course, Hawaii does have a leg up on Chicago in terms of location, especially when you consider that both events will have taken place in the winter. Pro Tour Hawaii is kicking off the 2006 Pro Tour season and will be the first event where Katsuhiro Mori gets to defend his World Championship title. It also means that the Top 8's from Worlds and Hawaii will be back to back Standard Top 8's.
 

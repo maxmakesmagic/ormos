@@ -71,7 +71,11 @@ archive_source:
   sha256: 8778f430aec8d7f249fe13fd111abffd47996ca1456a35603c288db0ba07f8da
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When deciding the art to feature on expansion booster packs, the **Magic** art director selects works that can visually represent the new environment of the set as well as considering iconic characters or key cards tied to new mechanics.
+
+</div>
 
 Pictured below are the three booster packs with the art selected to represent *Fifth Dawn*.
 

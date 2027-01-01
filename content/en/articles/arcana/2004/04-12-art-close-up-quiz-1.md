@@ -81,7 +81,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 How well do you know your *Mirrodin* block art?
+
+</div>
 
 For example, did you know that this little myr hangs out on the art of [Ogre Leadfoot](https://web.archive.org/web/20040412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ogre+Leadfoot)?
 

@@ -71,7 +71,11 @@ archive_source:
   sha256: 103f5d63f72d3654fcb372d4f54d97b40d704747c9ac1f1914c98d23e209f693
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The Mirrans and Phyrexians are at war! Where do your sympathies lie? Where do you stand?
+
+</div>
 
 To help you decide, the two factions have created helpful recruitment videos. These videos are conveniently located on the official Facebook pages for the Mirrans and Phyrexians.
 

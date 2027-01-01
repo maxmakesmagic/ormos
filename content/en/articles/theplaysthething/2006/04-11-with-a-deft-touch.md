@@ -80,7 +80,11 @@ archive_source:
   sha256: eda1a30d0478e6450b1ab3fdcbd851ec9460e90ac21a76155f6b4032baa59a44
 render_recovery: []
 ---
+<div class="drop-cap">
+
 **Magic** wouldn't be **Magic** without a sense of danger. Every so often, a card should have enough potential that you want to run out, buy four copies and start breaking formats. It's probably fair, but there's that chance that it isn't and if you hurry, you could be the one to prove it. 
+
+</div>
 
 This is that time. This is that card:
 

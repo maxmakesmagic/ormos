@@ -70,7 +70,11 @@ archive_source:
   sha256: 600ddd5d9c4934ab247898bc57a1244661a1cc000a960ba5219bd83ec7d371b2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**, now on Wednesday! This week's wallpaper features Chris Rahn's [Wit's End](https://web.archive.org/web/20120718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wit%27s+End) from the [***Magic** 2013*](https://web.archive.org/web/20120718000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/magic2013) set. Enjoy.
+
+</div>
 
 [![Wit's End](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/activity/da1018_thumb.jpg)](https://i.ormos.uk/87/a3/87a360e37f9068a02a2faf13891e0c80db0324edfb92a28a523005ffda3408bd.jpg)
 

@@ -60,7 +60,11 @@ archive_source:
   sha256: dab1872e67212e65d2dfa05810878d029e0fd415069c7c4dd2b6241f6bf4a79e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 More people than ever are going to Grand Prix events. And you could be one of them! Here's how:
+
+</div>
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)[.](http://www.youtube.com/embed/fiakR7NgtF0)
 

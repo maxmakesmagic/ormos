@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 7
 ---
+<div class="drop-cap">
+
 On the heels of [last week's Top Decks](/en/articles/top-decks/2012/03-22-fast-funny-fun-and-absolutely-audacious), which featured a PTQ win by the much-decorated Charles Gindy (aka thekid on **Magic Online**), I actually got to chat with the National and Pro Tour champion about the innovative deck.
+
+</div>
 
 ...and on the heels of [the previous week's column](/en/articles/top-decks/2012/03-15-channel-dumbo-drop) on Tom Martell's Legacy win with an Esper StoneBlade deck he found on Facebook, we are reminded to keep our eyes—as well as our options—open in terms of where we might identify **Magic: The Gathering** tech.
 

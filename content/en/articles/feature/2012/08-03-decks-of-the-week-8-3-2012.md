@@ -60,7 +60,11 @@ archive_source:
   sha256: d9c0564768d65b45d1a97c790f9ee5a5898ffbf6556d58ef23cd8c92a4ad8c54
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Time is running out to qualify for [Pro Tour *Return to Ravnica*](/en/events/2012/seattle12-qualifiers/qualifiers-for-pro-tour-return-to-ravnica-in-seattle) in Seattle. If you're still trying to qualify and are curious about events near you, find the information you need with [this handy list](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list)! See what effect ***Magic** 2013* is having on the PTQ circuit and figure out what kinds of decks are popular, with the Top 8 decklists from some of the recent PTQs (including those on **Magic Online**). Good luck! 
+
+</div>
 
 *   **Pro Tour *Return to Ravnica* Qualifier Season (Standard)**
 

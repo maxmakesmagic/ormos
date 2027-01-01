@@ -94,7 +94,11 @@ render_recovery:
   - Nyxborn Wolf
   occurrences: 16
 ---
+<div class="drop-cap">
+
 Bestow has been the defining mechanic of *Theros* block. At first sight, bestow was interesting to evaluate. I remember being confused about what kind of risks I was taking by bestowing a creature, only to learn that I was taking essentially no risk at all. Bestow offers risk-free Auras as well as flexible, resilient ways to use your mana during the course of a game. 
+
+</div>
 
 Oh, and it also is the glue that makes heroic possible. If bestow didn't exist, heroic decks would rely too much on actual combat tricks, making critical mass of both combat tricks and heroic creatures in the set nearly impossible. Bestow fixes this problem nicely. More than anything, though, bestow offers us value.
 

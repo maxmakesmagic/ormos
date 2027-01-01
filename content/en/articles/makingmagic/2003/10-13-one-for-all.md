@@ -84,7 +84,11 @@ archive_source:
   sha256: aced81a8ce95116222525d87f9246b43a3925f2016ac9cbeaf63d798e11bbd0b
 render_recovery: []
 ---
-Oneof the important parts of design (and R&D in general) is to keep your mind sharp. To do this, we often like to do creative exercises that make us think of **Magic** in a different light. Today's column is one such creative exercise. Be warned that today's column is a bit of a departure from my normal columns. That said, I think you'll find it to be an interesting brain stretcher.
+<div class="drop-cap">
+
+One of the important parts of design (and R&D in general) is to keep your mind sharp. To do this, we often like to do creative exercises that make us think of **Magic** in a different light. Today's column is one such creative exercise. Be warned that today's column is a bit of a departure from my normal columns. That said, I think you'll find it to be an interesting brain stretcher.
+
+</div>
 
 Okay, here we go. This exercise has a very odd deck construction:
 

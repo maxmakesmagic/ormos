@@ -83,7 +83,11 @@ render_recovery: []
 ---
 *The most current version of the **Magic** Comprehensive Rules is always available at **[www.wizards.com/magic/comprules](https://web.archive.org/web/20030708000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/comprules).***
 
+<div class="drop-cap">
+
 Whew. That was a big job. I just deleted 40 megabytes of emails (2,500 of them). That’s two years’ worth of work on the Comprehensive Rulebook and the Oracle card reference. All done. Which means I get to go work on some much more interesting stuff over the next few months.
+
+</div>
 
 The *Sixth Edition* rules system was released back in 1999, amid much public outcry (people couldn’t believe that we were getting rid of such enlightened concepts as “interrupts,” “batches,” “series,” and “Summon” spells). After four years, it’s become universally accepted, and everything’s working just fine. Now, we’re desperately hunting for any improvements we can make. There aren’t many left, but there are some.
 

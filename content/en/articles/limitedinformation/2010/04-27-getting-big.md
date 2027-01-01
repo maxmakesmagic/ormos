@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: c0f0b83e6bf67bd74d8b46851bf6b05bc8756b5b3b1712607ba341a79d431493
 ---
+<div class="drop-cap">
+
 In *Zendikar / Worldwake* Limited, the most common successful strategies tend to be very aggressive. While there is definitely an opportunity to build a good controlling deck, they are definitely the exceptions and not the rule. 
+
+</div>
 
 ![](https://i.ormos.uk/64/b6/64b638edd5496422bd3cd9988e3bad9b9e2d3e3df8109ddd134a677a5e48fb58.jpg)  
 

@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/sss14/closing.png)
 
-S ix rounds of the first-ever Sunday Super Series are in the books. Three rounds of *Born of the Gods* draft and three rounds of the first-ever look at *Born of the Gods* Standard. The additional 165 cards have shaken up both formats. The additional bestow creatures and heroic cards, and the tribute mechanic has changed the dynamic of the limited format. The refrain we've been hearing is that red is now a truly playable color—maybe [Magma Jet](https://web.archive.org/web/20140208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet) is no longer a "trap".
+<div class="drop-cap">
+
+Six rounds of the first-ever Sunday Super Series are in the books. Three rounds of *Born of the Gods* draft and three rounds of the first-ever look at *Born of the Gods* Standard. The additional 165 cards have shaken up both formats. The additional bestow creatures and heroic cards, and the tribute mechanic has changed the dynamic of the limited format. The refrain we've been hearing is that red is now a truly playable color—maybe [Magma Jet](https://web.archive.org/web/20140208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet) is no longer a "trap".
+
+</div>
 
 In Standard, Mono-Blue Devotion is not performing poorly, it's not even performing at all. It is literally absent from this format. *Born of the Gods* has been legal for less than 48 hours and the Standard format has already shifted.
 

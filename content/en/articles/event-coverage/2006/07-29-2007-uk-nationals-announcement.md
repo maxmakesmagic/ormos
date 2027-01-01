@@ -43,7 +43,11 @@ archive_source:
   sha256: e40265736fa5b85c54d75f25ed173be21a8409ee6a7f5df1d37f71d4d26ee6ee
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In 2007 Wizards of the Coast UK has decided to amalgamate the Welsh, Scottish and English Magic: The Gathering National Championships into one event - the UK Magic: The Gathering National Championships.
+
+</div>
 
 Whilst there are many arguments that can be made to justify both a UK Nationals and separate Nationals (amongst Wales, Scotland and England), we have taken this decision because we believe it is in the best interests of the Magic: The Gathering community within the UK for us to do so. 
 

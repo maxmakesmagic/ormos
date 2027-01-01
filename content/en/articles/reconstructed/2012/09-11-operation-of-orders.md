@@ -167,7 +167,11 @@ render_recovery:
   - Mutilate
   occurrences: 202
 ---
+<div class="drop-cap">
+
 Today's preview card is half of a once-banned card and half of a popular multicolored card stapled together. In tandem, the two effects can do everything from set up a board state to combo out to ensuring you have the tools to grind out your opponent. And at such a cheap price, it can be cast early enough in the game to make a huge impact.
+
+</div>
 
 What could possibly go wrong?
 

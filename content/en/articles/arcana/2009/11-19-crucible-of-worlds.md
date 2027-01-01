@@ -78,7 +78,11 @@ render_recovery:
   - Crucible of Worlds
   occurrences: 5
 ---
+<div class="drop-cap">
+
 It's Worlds Week, so we here at **Magic Arcana** Headquarters thought it would be fun to retell the story of Crucible of Worlds. Because it has "Worlds" in its title, see?
+
+</div>
 
   
 

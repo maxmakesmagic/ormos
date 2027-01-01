@@ -59,7 +59,11 @@ archive_source:
   sha256: 9f8d7fcde440a9b18c5ffe4b28253e2f0c7ff64566b9325276d2d27c0ce0a53b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Jim Murray's **[Reveillark](https://web.archive.org/web/20080222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reveillark)** from the *Morningtide* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/33/75/3375eb4975ce4f61bfd834c21db0417d396ff502fb88bc63e2e9c97dfc32db5c.jpg)
 

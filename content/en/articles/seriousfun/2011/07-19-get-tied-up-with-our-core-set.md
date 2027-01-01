@@ -107,7 +107,11 @@ render_recovery:
   - Leyline of Sanctity
   occurrences: 71
 ---
+<div class="drop-cap">
+
 Yes, you read the little window decal on the front page image correctly: it's Core Set Week. Is it shocking that an exclamation point was missing at the end of the previous sentence? Since I get a little *excited* about most things **Magic** related, am I unexcited about Core Set Week?
+
+</div>
 
 Quite the contrary, actually.
 

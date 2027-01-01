@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/a0/75/a0758611e098170572e4c30c7a385660365580ab0b54dc7036831ebfb27ae3e5.jpg)
 
+<div class="drop-cap">
+
 The beginning of this round was quite hectic. Schietkoe and Team Burkas went for the ID on table 1, securing the top 4 for both of them. This reporter was originally assigned to table 2, where the German team The Unusual Suspects was paired against the French team NPC all Stars. They were discussing a draw for a while.
+
+</div>
 
 The top of the standings at the beginning of this round was as follows:
 

@@ -688,7 +688,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Has anyone else noticed Tombstone Stairwell looks a lot like the abyssal pit that Imhotep tossed himself into at the end of [The Mummy Returns](https://web.archive.org/web/20060223000000/http://www.wizards.com/leaving.asp?url=http://www.imdb.com/title/tt0209163/&origin=mtgcom_daily_bs49) because his woman ran off? Someone in the visual effects crew was a fan of either the artist Dom! or **Magic: The Gathering**, I just know it. At any rate, after a month, dozens of deck submissions, plus several cuts, we finally have a winner in my second Deck Challenge (the [first Deck Challenge](/en/articles/intotheaether/2005/08-04-randyb-reveals-more-on-mirage) was with Greater Good)! Before announcing the winner, I'm going to go over my experiences with each deck.
+
+</div>
 
 <section class="archive-deck" data-deck id="deck__by_bobby_hunter">
 <h2>Deck #1 by Bobby Hunter</h2>

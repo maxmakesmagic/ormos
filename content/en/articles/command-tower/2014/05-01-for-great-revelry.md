@@ -457,7 +457,11 @@ render_recovery:
   - Tamiyo, the Moon Sage
   occurrences: 467
 ---
+<div class="drop-cap">
+
 It's all the rage these days to kill a God.
+
+</div>
 
   
 

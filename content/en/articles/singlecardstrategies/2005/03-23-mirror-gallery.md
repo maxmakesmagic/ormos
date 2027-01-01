@@ -69,7 +69,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It's fun to break the rules. It's fun to sneak into the kitchen in the middle of the night and reach into the cookie jar. Wizards of the Coast is especially indulgent: what we think of as the “abilities” of a card can also be thought of as a way that card let's us break the rules. Sometimes this rule breaking is incredibly blatant - witness [Stasis](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stasis) (no untap), [Relentless Rats](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relentless+Rats) ([no Four Card Limit](/en/articles/singlecardstrategies/2004/05-12-mark-rosewater-is-willard)), or Relentless Assault (two attack phases). *Betrayers of Kamigawa* introduced another blatant rule breaker to us in [Mirror Gallery](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Gallery) (no Legend rule). I know that Mark Gottlieb has already written [an excellent article](https://web.archive.org/web/20050323000000/https://magic.wizards.com/en/node/613096) on [Mirror Gallery](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Gallery) (and my feature deck this week will make use of one of his *very* cool ideas), but I'm going to re-examine the card and see what I can find hidden in it.
+
+</div>
 
 ![Mirror Gallery](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirror+Gallery)
 

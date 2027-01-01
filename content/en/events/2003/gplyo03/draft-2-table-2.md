@@ -98,7 +98,11 @@ render_recovery:
   - Spellweaver Helix
   occurrences: 58
 ---
+<div class="drop-cap">
+
 It's 2 PM here in Lyon, and the players are gearing up for the second rochester draft of the day. Table 2 features:
+
+</div>
 
 1 Alexandre Belin (Switzerland)  
  2 Sam Gomersall (England)  

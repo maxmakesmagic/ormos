@@ -67,7 +67,11 @@ archive_source:
   template: contentful
   sha256: c1d000850f8c7fd22e617dcca24af0b63f44f91baa1ab81c7b7a3dfce0dadb52
 ---
+<div class="drop-cap">
+
 Two weeks ago I did a [mailbag column](/en/articles/makingmagic/2010/07-12-know-how-part-1) where I answered questions all beginning with the word "how." Today is the second part of the article. Less recap, more questions:
+
+</div>
 
 > ![](https://i.ormos.uk/9b/57/9b576ba47bfa0ab0c9868ce5183a5b19a841f1e6d3239a1804ecfabfd4522d39.jpg)
 >

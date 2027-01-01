@@ -68,7 +68,11 @@ archive_source:
   sha256: f2bbe082d536a81085566ab9a9ec44d8db4f57ce27f8577146bfd165275c841b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last weekend, seventy-one countries across the globe ran their first of three [World **Magic** Cup Qualifiers](/en/events/2012/qualifiers/2012-world-magic-cup-qualifiers). If you missed last weekend's event in your country, don't worry! Two more qualifiers will run, on the weekends of April 20–21 and June 1–2. We're going to take a look at some of the Top 8 decks from those WMCQs, which is relevant for those of you hoping to win a Pro Tour *Theros* Qualifier… because just like the PTQ season, every WMCQ uses Standard! Find the nearest Standard PTQ to you with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#theros)! Good luck; have fun! 
+
+</div>
 
 *   **Pro Tour *Dragon's Maze* Qualifier Season (Modern)**
 

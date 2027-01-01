@@ -76,7 +76,11 @@ archive_source:
   sha256: 595172a8807a296dd3f88d566463385558084f0fd4a9abcfd0c633447abdff9b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week is Living Weapon Week on **DailyMTG.com**. While I wouldn't say that I've been dreading this, it would be fair to say that I wasn't looking forward to it. Living weapon brings up a bit of a sore spot. When I'm wearing my player hat, I love Equipment as much as the next person. As a developer, though, I have a confession to make: I'm pretty much terrified of Equipment.
+
+</div>
 
 ### Forbidden Love
 

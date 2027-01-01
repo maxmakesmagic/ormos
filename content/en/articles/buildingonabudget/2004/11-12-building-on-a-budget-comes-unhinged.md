@@ -336,7 +336,11 @@ render_recovery:
 ---
 ### Previewing Rare-B-Gone
 
+<div class="drop-cap">
+
 For those that weren't aware, for the two weeks of *Unhinged* previews we're actually doing a preview in every single column on the site (it's *Unhinged*, no rules!). Well, okay, Mark Rosewater gets two cards, but I guess that's understandable. So, for this week, I'll be taking a departure from my normal column and presenting you with some of the crazy goodness that is *Unhinged*. But, as you'll see, not so much a departure as you might think…
+
+</div>
 
 As a budget player, when you walk into your local store do you shy away from those guys that have all the rares? You know, those fellows who have Time Walks and Moxen pouring out of their binders like an avalanche of black-bordered goodness? Do their power cards frighten you? 
 

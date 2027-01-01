@@ -76,7 +76,11 @@ archive_source:
   sha256: f578d7bbbab5b630af1d169fc7fc159d4e5c1a5f68c74814db4fa9e6a707f8bc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Booster drafts can be very daunting for experienced and inexperienced **Magic** players alike. I've seen many players, particularly players who aren't very familiar with a set yet, get overwhelmed while they're drafting and begin taking cards seemingly at random rather than taking a little bit of time to critically evaluate their choices. 
+
+</div>
 
 Does this sound like something that happens to you?
 

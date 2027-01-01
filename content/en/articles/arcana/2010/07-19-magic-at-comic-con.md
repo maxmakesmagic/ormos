@@ -70,7 +70,11 @@ archive_source:
   sha256: b6fc29182bd414bf566409bfc6d851f195a28d155e9d3d8090eb8825da9f039a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Oh, hello! We didn't see you there.
+
+</div>
 
 You enjoy reading things written by Mark Rosewater, Aaron Forsythe, and other Wizards of the Coast employees. That's why you're here. But let's say you want to see them in person. Let's say you want to witness some sort of panel. And while we're arbitrarily assigning you motivations and goals, let's say that you were already planning on going to the San Diego Comic Con this year.
 

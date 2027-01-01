@@ -135,7 +135,11 @@ render_recovery:
 > 
 > *“Hard to imagine,” mused Hanna, stroking the petal, “such a lovely flower inspiring such greed.”* ([Lotus Petal](https://web.archive.org/web/20060831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Petal))
 
+<div class="drop-cap">
+
 It's not really that hard to imagine, Hanna. Powerful cards break the rules of **Magic** all the time, but way back in **Magic's** first set, [Black Lotus](https://web.archive.org/web/20060831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus) didn't just break the rules—it ripped them into little pieces like so many plucked petals.
+
+</div>
 
 R&D exercises a little more caution with mana-for-free nowadays, but that doesn't mean that **Magic** is out of the lotus trade. Oh, no. Today we take a look at the cards and art associated with this famous flower.
 

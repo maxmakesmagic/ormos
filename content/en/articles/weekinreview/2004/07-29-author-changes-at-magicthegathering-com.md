@@ -76,7 +76,11 @@ archive_source:
   sha256: 3388ad5343219aa29b4faa71aad254f54714763d408c6f23f3bdaa5ffbe2caee
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Beginning next week, Brian David-Marshall will be taking over a new version of “Week in Review”. BDM, whom many of you have read recently in our new [Pro Tour event coverage blog](/en/events/2004/gpkl04/blog-archive-day-2), has been with **magicthegathering.com** since almost the very beginning. BDM brings extensive knowledge of the Pro Tour to the new column along with first-hand experience from all Pro Tours and many Grand Prix events from around the world. In this new column BDM goes beyond the standings and results to get at the *how* and *why* of wins and losses in the world of **Magic** events, from Pro Tour stops to what's going on at your local PTQ. Additionally, here are some other elements you can expect to see in our new approach:
+
+</div>
 
 *   Player profile of the week: Get to know the players before you find yourself sitting across the table from them at the next Grand Prix!
 *   Exclusive decklists: We scour the globe to deliver a decklist no one else has seen!

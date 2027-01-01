@@ -76,7 +76,11 @@ archive_source:
   sha256: 4860c9909c87af7defba4e5d62632652b439df022776c50852a2af73167e38d1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last week, I talked a little bit about *Planechase,* how and why we designed it, and how and why we make new cards for it. Today, I want to take a step back and talk about how we develop multiplayer products generally. What's different about multiplayer from two-player **Magic?** Is it a fundamentally different experience, or a subset of the same overall game? What kinds of cards prove to be successful multiplayer designs, and what usually *doesn't* tend to work out as well?
+
+</div>
 
 ![](https://i.ormos.uk/ee/63/ee63de1dee791493d75060bd22fa1397d411178709c091056abdd237781be0a0.jpg)
 

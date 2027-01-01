@@ -93,7 +93,11 @@ Jeremy Dezani
 
  
 
+<div class="drop-cap">
+
 Jeremy Dezani asked as his opponent entered the feature-match arena, "Hall of Fame this year?". It was a question people had been asking since Friday. The No. 20 ranked player Makihito Mihara has put up stellar results this and last year, adding three Grand Prix and a Pro Tour Top 8 to his already impressive resume, including both a World Championship and a Team World Championship victory. His innovative Colossal Gruul deck, combined with his Top 8 berth, has cemented for many the idea that Mihara is indeed worthy of induction into the Hall of Fame. If he can close out this Pro Tour, he will surely convert even more to the cause. But to do that, he would first have to get through Frenchman Jeremy Dezani. And it wasn't going to be easy.
+
+</div>
 
 ![](https://i.ormos.uk/f1/ab/f1ab0df9273ed9647f025ff6e122318a7ffc79207fa84d4241ae3d342d9c0fd9.jpg)
 

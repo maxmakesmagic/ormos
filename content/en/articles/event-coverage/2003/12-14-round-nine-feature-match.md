@@ -50,7 +50,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 You never feature me! complained Ben Stark. The reality is there is little need to feature him on Day One based on his recent performances. He has been on fire of late and a good bet to make Day Two. After his Top 8 at Grand Prix: Kansas City he followed it with a high finish at Pro Tour New Orleans. Both he and Mike Abraham were the only two 8-0 players after the first day of competition. It was Ben's second straight 8-0 run at a GP. Ben was taking full advantage of his broken cards while he could and was playing a [Tinker](https://web.archive.org/web/20031214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker) deck.
+
+</div>
 
 His opponent was something of a character. Mike Abraham is basically stream of consciousness with a hat. He will often say things out of nowhere like, "Do you want to be in a rock band? I was watching Full House last night-it is cool that you guys still get Full House here-and like Jesse was playing with Jesse and the Rippers. Jesse's cool. I'd like to be in a rock band."
 

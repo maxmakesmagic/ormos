@@ -96,7 +96,11 @@ render_recovery:
 > 
 > —Arna Kennerüd, Worlds Week Watcher
 
+<div class="drop-cap">
+
 You should trust [Arna Kennerüd](https://web.archive.org/web/20130729000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&flavor=+%5bArna%5d+%5bKenner%u00fcd%5d). She's been around. She's even sighted the B.F.M., so when she tells you that Worlds Week here on DailyMTG.com is going to be huge, she's not kidding, and neither is your friendly neighborhood coverage team. You know, it's just possible, if everything runs incredibly quickly and smoothly, and every Top 8 matchup finishes in a clean sweep, that we might only be bringing you *forty hours* of live **Magic** from Amsterdam. Realistically, it's going to be closer to fifty hours. That's fifty hours of LIVE **Magic** broadcasting making its way to your PC, Mac, tablet, phone, or experimental device-of-the-future, on [Twitch.tv](http://www.twitch.tv/magic) and in Japanese on [Nico Nico](http://www.nicovideo.jp/). How on Earth are we going to fill up all those broadcast hours? 
+
+</div>
 
 ![](https://i.ormos.uk/be/55/be554a82a329c69aaa608c366f64ce25a5b9b65b6aa888af154015f741728567.jpg)
 

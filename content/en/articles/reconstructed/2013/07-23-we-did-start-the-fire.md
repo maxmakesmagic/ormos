@@ -307,7 +307,11 @@ render_recovery:
   - Riot Control
   occurrences: 405
 ---
+<div class="drop-cap">
+
 Flames. Flames everywhere. Bouncing off the walls, crackling from wood to rock to even water, dancing in front of you with their burning silhouettes doing the tango on what remains of the floor. 
+
+</div>
 
 And it's only going to flare up even more.
 

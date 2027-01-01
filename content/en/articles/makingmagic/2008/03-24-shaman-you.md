@@ -169,7 +169,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to Shaman Week! It's kind of like Wizard Week but more focused on red and green. Let me start today's column by admitting that I had no idea what I was going to write about when I sat down. My fallback for random theme weeks when I don't know what to do is type the word in question into Gatherer and start telling stories about individual cards that fall into the themed category. But I just did that last month for [Warrior Week](/en/articles/makingmagic/2008/01-28-war-rior-stories) and it didn't seem right to go back to the "well" so soon.
+
+</div>
 
 I dug in deep and decided to figure out what is the most interesting thing about Shamans that I could discuss. There really wasn't any overarching design constraints to designing Shamans that I thought would make interesting reading. There's wasn't a witty tale of how the creature type came to be. In fact, the more I dug into the topic the less I was able to latch onto. Finally, out of frustration, I said to myself, "#%\*&ing Shamans. Why couldn't they just be Wizards?!"
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: fc4d0f1bf35e2e33883a1673415f7bbe6409b1f5d29c033ac5626f69a8616fe0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's Sequel Week here at Daily MTG and Pro Tour–Amsterdam just so happens to feature some very cool sequels. The last Pro Tour in Amsterdam featured a historic Top 8 and marked the beginning of career-changing tears through *Mirrodin* Limited for Nicolai Herzog, Anton Jonsson and Mike Turian. And this Pro Tour in Amsterdam will give the pros a chance to show off the ***Magic** 2011* skills that they have built up over the last couple of months.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/li/li106_aweStrike.jpg)
 

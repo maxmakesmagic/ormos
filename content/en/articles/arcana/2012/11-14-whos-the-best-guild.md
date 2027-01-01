@@ -70,7 +70,11 @@ archive_source:
   sha256: 0539d296128ba85430df3b388500295adb5272b719571906696c00d73fbbee75
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Right now, the Izzet have the most [Planeswalker Points](https://web.archive.org/web/20130522151937/http://www.wizards.com/magic/planeswalkerpoints/guild). So that means they're the best, right?
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/1103_leaderboard.jpg)  
 

@@ -89,7 +89,11 @@ render_recovery:
 ---
 [![First 4 Figures](https://i.ormos.uk/38/3f/383f921483eafce0bec48417f72cca0dc9f00c6e2e01c005da2a629b8397ae07.jpg)](https://web.archive.org/web/20050207000000/http://www.wizards.com/leaving.asp?url=http://www.first4figures.com/magic.htm&origin=mtgcom_arcana_751)
 
+<div class="drop-cap">
+
 Wizards of the Coast is teaming up with [First 4 Figures](https://web.archive.org/web/20050207000000/http://www.wizards.com/leaving.asp?url=http://www.first4figures.com/magic.htm&origin=mtgcom_arcana_751) to bring you high-quality, collectible **Magic: The Gathering** figurines based on creatures from the world of Kamigawa.
+
+</div>
 
 Here's a behind-the-scenes look at the goods. You'll recognize **[Kodama of the North Tree](https://web.archive.org/web/20050207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama+of+the+North+Tree)** and **[Ink-Eyes, Servant of Oni](https://web.archive.org/web/20050207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ink-Eyes%2C+Servant+of+Oni)**. 
 

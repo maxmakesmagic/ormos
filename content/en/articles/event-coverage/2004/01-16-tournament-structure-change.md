@@ -43,7 +43,11 @@ archive_source:
   sha256: 0d8b4295ad7a7f545811b4818ee6499bd41fc9f2d87f3ada4a1b6dc83702b2b3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In addition to being the first Pro Tour to feature *Mirrodin* Limited, Pro Tour - Amsterdam has the distinction of being the trial run for a new Limited Pro Tour structure. It's a change that has more than a few players stroking their beards and making thoughtful faces.
+
+</div>
 
 The old way had the Tour being fourteen rounds, seven on each day, with only two drafts a day. Unfortunately, throwing a fourth round at an eight-man draft pod leads to some unsatisfactory results. Enter the new way. Start Day 1 with two drafts and six rounds of play. Then, cut all players who failed to make a 4-2 record or better. This "cut to Day 2" works similarly to the original cut that used to come after seven rounds, since all the 4-2's would just draw into Saturday.
 

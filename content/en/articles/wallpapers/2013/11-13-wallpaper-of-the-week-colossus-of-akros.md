@@ -70,7 +70,11 @@ archive_source:
   sha256: 0ae64d3e35297b1d04eb4d0c4c3786f92cdceb3185a47062ea9af1d5f2d1364e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Zack Stella's [Colossus of Akros](https://web.archive.org/web/20131113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Colossus+of+Akros) from *Theros*. Enjoy.
+
+</div>
 
 <table><tbody><tr><td><img alt="Colossus of Akros" src="https://i.ormos.uk/ca/4d/ca4d35b86bbb67ee606218561fe7277e2d965170cd9ab08170f20fe99e908bb9.jpg"></td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Colossus of Akros" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Colossus+of+Akros"></div>&#10;			</div>&#10;			</td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

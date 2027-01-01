@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/78/ae/78ae2897020567151e368665315e83b52598352f1706da95e8de0ad45cac474e.jpg)*The Netherlands came dressed for success.*
 
+<div class="drop-cap">
+
 I am picking Netherlands for being the most prepared team this year, mostly because their striking orange team shirts complete with names embroidered upon the breast. If you look snappy, you play snappy. Right now Douwe van Noordenburg is leading his teammates Bas Postema and Wessel Oomens to a potentially strong finish, as they sit in fourth place. Standing in their way in third place is Team Norway. Not nearly as coordinated in their costumes, but Nikolas Nygaard, Tommy [Hammer](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hammer) and Eivind Nitter are still clearly on top of their game just five points behind Portugal for second place, and seven from Team USA in first.
+
+</div>
 
 The draft started out with a gut punch for the Netherlands, as Nitter opened and snapped up a [Glare of Subdual](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glare+of+Subdual) from pack two, cementing himself as the Selesnya mage for Norway. Nygaard settled into Dimir with a touch of inter-clan cooperation from Golgari for one of their Rotwurms and a [Vulturous Zombie](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulturous+Zombie). [Hammer](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hammer) of course filled the team's obligatory Boros slot with an early [Thundersong Trumpeter](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundersong+Trumpeter) and many equally pint-sized friends.
 

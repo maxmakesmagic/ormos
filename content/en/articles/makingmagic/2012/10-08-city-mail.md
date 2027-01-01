@@ -84,7 +84,11 @@ archive_source:
   sha256: cc179431f5327da5c859f02770c81b3a3c07a3bdc8e260651bea57cc59e98612
 render_recovery: []
 ---
+<div class="drop-cap">
+
 From time to time, I like to do mailbag columns. A few years ago, I started focusing the mailbag columns onto certain topics. The topic, both the subject matter and the type of topic it is, changes, but the setup is usually the same. I always begin by making a tweet on [Twitter](https://twitter.com/maro254) asking for questions. Here's what I asked for this time:
+
+</div>
 
  
 

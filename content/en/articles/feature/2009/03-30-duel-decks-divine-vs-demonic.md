@@ -79,7 +79,11 @@ render_recovery: []
 *   [![Divine decklist](https://i.ormos.uk/89/ed/89ed6139a5e7fe6764d53db7a4544b0923996579e6bca1631def38be4228403f.jpg)Divine decklist](https://web.archive.org/web/20090330000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_divinevsdemonic_themedeck#deck1 "Click to view 'Divine decklist'.")
 *   [![Demonic decklist](https://i.ormos.uk/d2/be/d2be775189015c63fcfa5f05452b8fef2fd0dcc66eb19f2e2818448f1cf8a88f.jpg)Demonic decklist](https://web.archive.org/web/20090330000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_divinevsdemonic_themedeck#deck2 "Click to view 'Demonic decklist'.")
 
+<div class="drop-cap">
+
 **An endless war rages in the heavens.**
+
+</div>
 
 *The skies blacken and crackle with dark magic. Bellows of grim laughter drown out the beating of black, leathery wings. The demons have come.*
 

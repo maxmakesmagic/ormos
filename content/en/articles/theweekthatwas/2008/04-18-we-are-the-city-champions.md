@@ -92,7 +92,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 The Road to Worlds started for a gaggle of North American players this past weekend when the second season of City Champs came to a close in 35 cities. At stake? A precious berth at either U.S. or Canadian Nationals, with byes to Regionals for the rest of the Top 8. I caught up with a handful of the winners to find out about their experience, plans for Nationals, and thoughts on the current and future state of Standard.
+
+</div>
 
 ### The Guest List
 

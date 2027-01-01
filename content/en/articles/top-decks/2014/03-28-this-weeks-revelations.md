@@ -76,7 +76,11 @@ archive_source:
   template: drupal
   sha256: 54403ad6901b7b958b223317f1996984b138bf4bd167a8ff3974996d1f901ae6
 ---
+<div class="drop-cap">
+
 Well, the good news is that the deck I played in [Cincinnati](/en/articles/event-coverage/undated/boggemes-breaks-through-in-bearcat-country) was only one card off the main decklist of both decks in the finals. The bad news is that I wasn't actually in the finals myself, and in fact lost to Kyle Boggemes in the Swiss (who eventually won), although I did finish 11–4, enough for a Top 64. It was a good weekend to play Esper, and to quote Paulo Vitor, "Reaaallly?" 
+
+</div>
 
 Wait, wrong quote.
 

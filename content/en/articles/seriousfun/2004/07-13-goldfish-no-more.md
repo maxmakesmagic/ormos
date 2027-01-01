@@ -139,7 +139,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 In less than a month, my daughter Christina will turn nine years old. While she's still eight, I'd like to take a week to point to her proudly as an example of how smart and wonderful eight-year-olds can be. Yes, it's a proud papa column – inevitable, perhaps. I'm surprised I lasted this long without one.
+
+</div>
 
 Of course, her strongest talent is playing **Magic**. (Okay, I had to bend the truth a little. Sorry. Good grief, I've only been a politician for one mouse click, and I'm already lying! Better set things right.)
 

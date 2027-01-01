@@ -342,7 +342,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 I've been drafting a lot of *Shadowmoor* / *Shadowmoor* / *Eventide* lately, most recently at [U.S. Nationals in Chicago](/en/events/2008/usnat08/jacob-re-ignites-great-chicago-fire). Here are some of the things I've found.
+
+</div>
 
 ### To Serve Man
 

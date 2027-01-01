@@ -84,7 +84,11 @@ archive_source:
   sha256: a2ff80cdcc23e0284d8e42159a73c6c5cef69f8143af983d84e590d78794a3fc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I've decided to spend today's column (as well as the one two weeks from now—next week is a theme week) talking about a design principle that I've been thinking a lot about recently. Then to explain how principles like this affect every level of design from micro to macro, I'm going to explore how it impacts **Magic** design at five different levels: the card level, the mechanics level, the set level, the block level, and the meta-rules level. If that doesn't sound like your cup of tea, run away!
+
+</div>
 
 ### "Please Sir, I Want Some More."
 

@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Many of you probably know about this card [Flash](https://web.archive.org/web/20090924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flash). Or at least you have heard about the card [Flash](https://web.archive.org/web/20090924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flash) in the context of what can only be considered the finest, most powerful, and most perfectly tuned (main) deck in the history of competitive **Magic** ... Hulk Flash, as envisioned by Billy Moreno and executed by [Limited Information](https://web.archive.org/web/20090924000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?tag=Limited%20Information&description=Limited%20Information) columnist Steve Sadin (making his brief but brilliant foray into the shoes of a Constructed Grand Prix champion).
+
+</div>
 
 <table><tbody><tr><td><div><div><img alt="Flash" src="https://i.ormos.uk/68/c9/68c9b6cece0766d4758858883b46de41380754254ecef18b48a3c8bfc492e665.jpg"></div></div></td><td><div><div><img alt="Protean Hulk" src="https://i.ormos.uk/71/de/71de820d3a8dc28aac4b05e72ac4421c317473ed2883e81f8c46ef17b0ccea12.jpg"></div></div></td></tr></tbody></table>
 

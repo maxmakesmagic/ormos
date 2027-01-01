@@ -76,7 +76,11 @@ archive_source:
   sha256: 942e4f1a8ebfb89b5475f0d1afe5f0633826d07c6fcbc13371dfd3905d06ac74
 render_recovery: []
 ---
+<div class="drop-cap">
+
 On Wednesday afternoon, we, as a department, did our first draft with real *Champions of Kamigawa* cards. We had one full box to work with, so we sat twelve people around the table and passed out the packs. I drafted blue-red, and ended up going 1-2. Mark Gottlieb (yes, him) went 3-0. How. Embarrassing.
+
+</div>
 
 As we were busting open packs and ogling the new cards, Matt Place smiled and said, "This is awesome. This is why we work here—we get to draft three days early!" A fine sentiment, especially for Matt, for whom *Champions* marks the first set he worked on. But if I wanted to draft three days early, I'd just need to know a shady tournament organizer. So that's not why I work here.
 

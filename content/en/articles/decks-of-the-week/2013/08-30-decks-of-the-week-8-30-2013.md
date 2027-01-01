@@ -52,7 +52,11 @@ archive_source:
   sha256: 75237b85a8b93f4c31ce311ac258da7a184c1bb3df4dcfb559e3ed16a183e4c6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The great stories out of last weekend's [Grand Prix Oakland](https://web.archive.org/web/20130830000000/https://magic.wizards.com/en/events/coverage/he%E2%80%99s-back-jensen-shows-mastery-oakland) includes [GP Vegas](https://web.archive.org/web/20130830000000/https://magic.wizards.com/en/events/coverage/oliver-modern-master-las-vegas)-winner Neal Oliver making back-to-back finals in Limited GPs… which was overshadowed somewhat by the winner, Hall of Fame-elect William "Huey" Jensen. Across the Pacific, Malaysia's Raymond Tan tore his way through the Top 8 of [Grand Prix Kitakyūshū](https://web.archive.org/web/20130830000000/https://magic.wizards.com/en/events/coverage/tans-courage-crushes-kitakyushu) on his way to victory. Congratulations, William and Raymond! If you plan on going to a PTQ this season, you'll be interested in seeing what kinds of archetypes people drafted in Oakland. Find a PTQ near you with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#bog). Good luck; have fun!
+
+</div>
 
 *   **Grand Prix Oakland (Limited)**
     *   [Top 8 Decklists](https://web.archive.org/web/20130830000000/https://magic.wizards.com/en/events/coverage/he%E2%80%99s-back-jensen-shows-mastery-oakland)

@@ -114,7 +114,11 @@ render_recovery:
   - Woodlurker Mimic
   occurrences: 119
 ---
+<div class="drop-cap">
+
 The masses have spoken.
+
+</div>
 
 I received over three hundred e-mails begging me to write about River Kelpie, and over fifty of those included deck lists. I want to thank everybody, I didn't get to respond to all of you, but I learned a lot from those deck lists, and I got really excited about the deck.
 

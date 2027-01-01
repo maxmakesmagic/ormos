@@ -84,7 +84,11 @@ render_recovery: []
 
 *This column is written for players that can at least muddle their way through a game of **Magic**. If you're completely new to the game and don't know how to play at all, we recommend starting with [playmagic.com](http://www.playmagic.com/) and then returning to Magic Academy. Once you know the basics of getting through a game we'll take it from there!*
 
+<div class="drop-cap">
+
 Hello and welcome to Magic Academy! [Last week](/en/articles/academy/2006/12-09-getting-better-at-sealed) I left you with a *Ninth Edition* Sealed pool.
+
+</div>
 
 In case you missed it, here is what we are working with:
 

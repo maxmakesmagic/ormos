@@ -97,7 +97,11 @@ render_recovery:
   - Vault of Whispers
   occurrences: 21
 ---
+<div class="drop-cap">
+
 The Constructed-format portion of Pro Tour Philadelphia, previously scheduled to be Extended, has been changed to Modern. The new format will be used for ten rounds of Swiss play and the Top 8.
+
+</div>
 
 The Modern format consists of all **Magic** sets printed since the introduction of the modern card frame, starting with *Eighth Edition*. This includes *Eighth Edition, Ninth Edition, Tenth Edition, **Magic** 2010, **Magic** 2011, **Magic** 2012*, the *Coldsnap* expansion set, and the following blocks: *Mirrodin*, Kamigawa, *Ravnica*, *Time Spiral*, *Lorwyn*, *Shadowmoor*, *Shards of Alara*, *Zendikar*, and *Scars of Mirrodin*.
 

@@ -720,7 +720,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome back to another edition of Building on a Budget! In this week's column, I'm going to finish evolving the Gruul Wilding theme deck, and take you on a roller coaster ride filled with pathos and excitement. Part one of this article can be found [here](/en/articles/buildingonabudget/2006/04-10-gruul-the-wilding-part-1), and part two of the article can be found [here](/en/articles/buildingonabudget/2006/04-17-gruul-the-wilding-part-2). Before I get started, let me tell you a little story.
+
+</div>
 
 ![](https://i.ormos.uk/b6/eb/b6eb70c0aa0a0acbc5d11d20b8fe0842ef305a6526acc0ca3feb15aec29e930f.jpg)
 

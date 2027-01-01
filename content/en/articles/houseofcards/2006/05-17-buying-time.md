@@ -606,7 +606,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to Tempo Week! I wasn't sure what I was going to do this week. I was worried that I was going to have to build a bunch of Man-o'-War/Fallen Askari decks, but luckily, my editors had some other ideas. To switch things up a little from my usual material, I thought I'd talk about *how* I go about building decks. In particular, how I avoid getting steamrolled, even though I play with what most people think of as bad cards or \*gasp\* “bad” decks.
+
+</div>
 
 ### Using that “Wacky” Combo
 

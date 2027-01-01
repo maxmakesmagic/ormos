@@ -76,7 +76,11 @@ archive_source:
   sha256: bfd709156a2f66c7b7fc56606de82f3d35d4812081aa78a34e09ecda201a7bff
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to *Vintage Masters* Week. This week, we're going to be talking about the newest release for **Magic Online**, where players are going to have their chance to play a draft environment with cards from **Magic**'s distant past. As I wasn't on the design team for this product (the design team was Ethan Fleischer and Max McCall), I thought I'd pull back and talk about the topic from a slightly broader approach. How do you design an environment using only preexisting **Magic** cards? Cube, Duplicate Sealed, products like *Modern Masters* and *Vintage Masters*—how are the designed? Today, I am going to walk you through the basics.
+
+</div>
 
 One quick caveat. Obviously, whatever format you are building toward will have a big impact on all the decisions below. Because I'm talking in general terms, I am not going to get format-specific.
 

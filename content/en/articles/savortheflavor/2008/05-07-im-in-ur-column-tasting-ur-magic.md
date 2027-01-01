@@ -305,7 +305,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Surprise! I'm not Doug "Who’s going to write my column while I’m on vacation?" Beyer. Though it shouldn't take a Rosheen-fueled Stroke of Genius to figure that out...
+
+</div>
 
 Welcome to a very special episode of Taste the Magic: The Uncreative Edition. Why is it so uncreative? Because I am NOT part of the **Magic** creative team. I'm a proud member of **Magic** Design and Development, the awesomest teams at Wizards of the Coast! And even if they're not (which they are), we're way more awesomer than the **Magic** creative team, that's for sure.
 

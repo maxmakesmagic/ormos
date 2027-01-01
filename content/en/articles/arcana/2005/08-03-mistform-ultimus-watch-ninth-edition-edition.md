@@ -80,7 +80,11 @@ render_recovery:
 
 ![Mistform Ultimus Watch](https://i.ormos.uk/07/9e/079e25d137141a70f7f5b7282d7c1d233899caf3ea36a3d73f6a00725e8690f0.jpg "Mistform Ultimus Watch")
 
+<div class="drop-cap">
+
 Welcome again to Mistform Ultimus Watch! In this recurring sub-feature of Magic Arcana we keep track of that eponymous Wiitigo Drill-Sergeant, Mistform Ultimus, and see what creature types it has become. 
+
+</div>
 
 We haven't checked in with Mistform Ultimus since the release of *Fifth Dawn*, but we did [make a note](/en/articles/arcana/2004/09-06-mistform-ultimus-watch-the-new-legend-rule) of how Legend moved off its list of creature types since the updated template for legendary cards. Since then *Unhinged* and the entire Kamigawa block have released; Mistform Ultimus is now a Child, a Waiter, a Gamer, a Ninja, and *is no longer* a Nekrataal. 
 

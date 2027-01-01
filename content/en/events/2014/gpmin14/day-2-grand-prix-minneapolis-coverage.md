@@ -204,7 +204,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Day 2 is underway here at Grand Prix Minneapolis, and 182 players have survived the nine rounds of Day 1 with their hopes of a Top 8 alive. Six players managed to navigate yesterday's field without picking up a loss. Louis Kaplan, Taylor Laehn, Jun Young Park, Michael Swailes, and King of the Hill Barry Smith managed a perfect 9-0, while Brandon Nelson went 8-0-1. Interestingly, the six of them were all playing distinct decks, including two Pod variants, two Twin variants, Tron, and Scapeshift. This speaks not only to the variety within the Modern format, but the variety within the major archetypes themselves. 
+
+</div>
 
 Right behind these undefeated players are a slew of high-profile players, all alive and in the hunt themselves. 10th-ranked Lee Shi Tian, Luis Scott-Vargas, 15th-ranked Willy Edel, and Pro Tour *Born of the Gods* Shaun McLaren are all sitting pretty on 8-1. Hall of Famer Brian Kibler headlines a strong group of 7-2 players that include almost all of the other Team Channelfireball members in attendance, as well as many of the members of Asian superteam Team MTG Mint Card. 
 

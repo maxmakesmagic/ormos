@@ -152,7 +152,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Remember the new *Duels of the Planeswalkers* decks we [announced last month](/en/articles/arcana/2011/11-14-new-duels-of-the-planeswalkers-decks)? The ones that came out on Steam on November 16? Well, another two 60-card decks with unlockable cards are coming out on December 14! There's another pair coming on January 11, but that's so far away we can ignore them for now. If you're on PSN, the first deck pack will be available on December 20.
+
+</div>
 
 Each decklist pack will be $2.99 on Steam or 240 Microsoft Points in the United States. On other platforms and in other countries, it will probaby be close to that but not precise. You know how it is.
 

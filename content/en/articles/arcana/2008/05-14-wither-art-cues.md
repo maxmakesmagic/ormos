@@ -126,7 +126,11 @@ render_recovery:
   - Kulrath Knight
   occurrences: 2
 ---
+<div class="drop-cap">
+
 In the creepy, cruel world of Shadowmoor, some damage is worse—and decidedly more *permanent*—than usual. Mechanically, something with the wither ability deals damage to creatures in the form of -1/-1 counters. But what's the flavor of wither? We're glad you asked.
+
+</div>
 
 According to the *Shadowmoor* Style Guide, the boggart warrens have become gangs—loose, semi-nomadic, wolfpack-like social groups. The boggarts seek out new sensations relentlessly, but they also have a strong destructive urge. They hunt with rusty weapons, which have lasting effects on their victims:
 

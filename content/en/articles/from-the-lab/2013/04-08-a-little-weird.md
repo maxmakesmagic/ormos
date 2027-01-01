@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Hey, labbies! We're getting close to the release of *Dragon's Maze*, and you know what that means: Previews! I've got an awesome card to show you today, but it's also a little... Weird.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/ftl/ftl242_0_w01hqsl591.jpg)
 

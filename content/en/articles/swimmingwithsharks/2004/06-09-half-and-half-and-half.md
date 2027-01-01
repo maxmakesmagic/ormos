@@ -542,7 +542,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 So my local base of players is split into three camps. There are the players who are either qualified for US Nationals or are planning on grinding into the tournament. They are focused on the current incarnation of Standard and still have to grapple with the soon to be departed Skullclamp. The other two camps are looking forward to June 20th when Skullclamp leaves and a whole new batch of cards rotate in. 
+
+</div>
 
 One group is made up of the Friday Night **Magic** Standard crowd. They are looking forward to building new decks without the constraints of Skullclamp in the format. Wrath of God becomes a lot more attractive once it does not give your opponent a two card advantage. The other group is scrambling to figure out how they are going to get to the Pro Tour now that Skullclamp has been removed from the Block constructed equation. The decks from Kobe were supposed to serve as guideposts but without Skullclamp they find themselves standing on an unmarked road that bears little resemblance to where they expected to be at this point.
 

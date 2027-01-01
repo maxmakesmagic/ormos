@@ -62,7 +62,11 @@ render_recovery: []
 ---
 ### April 11: *Seventh Edition*
 
+<div class="drop-cap">
+
 On April 7, 2001, *[Seventh Edition](https://web.archive.org/web/20090417000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg_tcg_seventh_productinfo)* came out, bringing with it the following changes to **Magic**:
+
+</div>
 
 *   Unusually for a core set, *Seventh Edition* had a plot.This was expressed through lots of new art and carefully deployed flavor text:
 

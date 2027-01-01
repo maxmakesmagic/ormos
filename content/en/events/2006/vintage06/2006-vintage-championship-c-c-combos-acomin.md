@@ -1502,7 +1502,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/26/bf/26bfd0d7ea10c079fdb71327ec0cf877635be9f38a48ba0dc104832c6e8f4954.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Lookin' for Vintage, are ye? Step inside, if ye dare...</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 So you want some Gen Con Vintage coverage, do ye? Alright then, I'll give ye just that. However, a warning before we get started – this here coverage is not for the faint of heart. In peaceful times, Vintage players had a gentlemen's agreement that they just don't play many combo archetypes against each other. At Gen Con, that agreement was broken, and subsequently *very* broken things did happen. Blood was spilled. Women went screamin' in the streets, and children who witnessed the carnage will have nightmares for years ta come.
+
+</div>
 
 If you are the type of player who likes your Magic delivered at a leisurely pace, with lots of attackin' and blockin' and "by your leave" polite interactivity between players – well this ain't the article for you. However, if you be the type of person that likes gruesome, kill-you-before-you've-laid-your-second-land action that leaves opponents gutted with their life and blood spillin' on the floor... well maybe we've got somethin' fer ye. Strap in my friends – it's goin' ta be a rough ride. C-c-combos a-comin'!
 

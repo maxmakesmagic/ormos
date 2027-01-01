@@ -71,7 +71,11 @@ archive_source:
   sha256: 39ae79d8a6119bdc8cff87c76ae87fc2a6253d2a03a9f266254803b32f7d5043
 render_recovery: []
 ---
+<div class="drop-cap">
+
 With a new set right around the corner, some of you might be wondering how we get from *Worldwake* to *Rise of the Eldrazi*. The answer is in "Awakenings," the comic that appeared exclusively in *Path of the Planeswalker*. Exclusively, that is, until *now*!
+
+</div>
 
 So, in the interest of revealing a key plot point, here's [*Awakenings*](https://web.archive.org/web/20100311000000/http://magic.wizards.com/en/node/629371). Part 1.
 

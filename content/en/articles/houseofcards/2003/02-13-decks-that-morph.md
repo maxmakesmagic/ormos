@@ -583,7 +583,11 @@ render_recovery:
 
 <table><tbody><tr><td><img alt="Morph" src="https://i.ormos.uk/58/2e/582e8b96c53ffb7c73074750a1e6795b611a5fe55453904598a60496ebffb23c.jpg"><br><i>Fear the unknown...</i></td>&#10;</tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Every week, folks send me cool decklists to read. Before you get too excited about submitting one of your own, I’ve made it a rule not to give feedback to decklists people send me because of the time involved. But I *do* enjoy reading them, and often the decks I make in my articles are inspired by someone else’s cool idea. I consider seeing a horde of innovative decks each week a huge perk of this job.
+
+</div>
 
 One kind of deck conspicuously absent from my e-mail has been morph-based decks. Lots of folks send me tribal decks and cycling decks--*Onslaught*’s other two key mechanics--but very few people have assembled a deck that really focuses on morph.
 

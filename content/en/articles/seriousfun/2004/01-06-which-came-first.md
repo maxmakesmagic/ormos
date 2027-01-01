@@ -605,7 +605,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Most players think of multiplayer environments as being slower than typical duel environments. The decks have less raw efficiency, you’ve got more players to slog through, and you’ve also got one or two freaks who are just pulling annoying stunts for the heck of it.
+
+</div>
 
 But you also have, on rare occasions, a card designed to quicken a group’s pace a bit.
 

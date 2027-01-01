@@ -45,8 +45,12 @@ render_recovery: []
 ---
 ## Antonino De Rosa vs. Gerry Thompson
 
+<div class="drop-cap">
+
 C'mon, Gerry! I wanna make Top 8 three times in a row. Don't crush my dreams like always," I heard Ant yelling as I hurried my way to the feature match area. I knew what I was getting into. This was one of the ultimate battles of good versus evil.  
  Antonino DeRosa.
+
+</div>
 
 Good man extraordinaire. Always great for a quote and a stellar performance.
 

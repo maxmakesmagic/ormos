@@ -179,7 +179,11 @@ render_recovery:
   - editor@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Phage and Akroma are getting ready for all-out war, and that means good things for those **Magic** players who love their creatures. The *Legions* set is an army unto itself, chock full of Soldiers (and Elves and Goblins and Wizards) ready to fight for their cause. But there’s a lot going on behind the scenes—stuff that the novel may or may not tell you—for the events shaping up on Otaria are complex and mysterious. That’s what I’m here for: to guide you through the events of *Legions* and shed some light on what’s going on behind those cards you’re going to be playing with in a few short weeks.
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img alt="Akroma's Devoted by Dave Dorman" src="https://i.ormos.uk/87/c2/87c245266289be7702a85a6a652b3f7f4dd2e0602d717d1abd1832face82c09c.jpg">&#10;      <br>&#10;      <i>In Legions, all the tribes undergo disturbing changes, including the Clerics shown in the card Akroma's Devoted.</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

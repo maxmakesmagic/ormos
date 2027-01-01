@@ -84,7 +84,11 @@ archive_source:
   sha256: 6e3b9f3f208d1b59acaf80146e1119aebf215ccc006754635f503d49f4440863
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Now that you’ve taken the test and had it scored, it’s time to take a look at the answers. For each answer, I will not only tell you the correct choice, but I’ll explain why it’s the correct choice and talk about some of the pitfalls built into the question.
+
+</div>
 
 Before I begin, though, I’d like to take a moment to talk about the how the test was created. One of the necessary skills for a **Magic** intern is a decent understanding of current **Magic** design. This includes all sorts of things from the color pie to color philosophies to rarity breakdowns to basic design rules. While much of this can be taught, we didn’t want to spend the majority of the six-month internship just getting the intern up to speed.
 

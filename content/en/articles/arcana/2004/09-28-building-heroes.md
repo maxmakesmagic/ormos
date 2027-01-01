@@ -84,7 +84,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 A hero distinguishes him or herself in times of crisis. A hero rises above circumstances through fortitude or suffering, or takes advantage of circumstances to enter the halls of legend. And since *Champions of Kamigawa* is all about legends, of course there are heroes that fit this definition...
+
+</div>
 
 <figure class="card-frame"><a><img src="https://i.ormos.uk/83/f3/83f3c799f4b84cfdd707e2d31ee1e1af12769da1ce2601ab1859004521880f59.jpg"></a></figure>
 

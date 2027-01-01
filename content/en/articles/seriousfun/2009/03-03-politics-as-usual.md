@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/7d/d3/7dd397c1dedb628682b98f68bab7895752740b27dc5bcc91aca68b4b4c7863cc.jpg)
 
+<div class="drop-cap">
+
 When it comes to games, my chief concern is having fun. In two-player games, I most often have fun by winning, but I'd always rather lose a fun game than win a dull or unpleasant one. In multiplayer games (and I'm not just talking **Magic** here), fun trumps winning by a long shot, and I'm generally happy with any game in which I get to at least partially enact my plan, whatever that is. That's partly because beating five people is so much harder and less likely than beating one person. It's partly because I group multiplayer games in the "social" category rather than the "competitive" one. And it's partly because multiplayer games are so often decided by today's topic: Politics.
+
+</div>
 
 I don't mean to say that politics can't be controlled or isn't important or anything like that. But at some point in most multiplayer games, somebody is going to make a choice that's out of my control. And while obviously there are some factors they're going to weigh in making that decision, I don't know what they are (especially because I tend to play with different groups of people from week to week). People have different ways of looking at political decisions, and while I could try to predict what those are for any given person in any given game, the very thought makes my eyes glaze over. I'd rather make a good play that I'll enjoy and not worry about what arcane political strategies everyone else is pursuing.
 

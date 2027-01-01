@@ -82,7 +82,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 It's Wednesday, and that means that the [*Shadowmoor* minisite](https://web.archive.org/web/20080518030743/http://www.wizards.com/default.asp?x=magic/shadowmoor/home) has a new *Explore Shadowmoor* piece, with new *Shadowmoor* art. There's also a new puzzle, new wallpaper, and, or course, the constantly-updated Card Preview Archive.
+
+</div>
 
 [![Shadowmoor Minisite](https://i.ormos.uk/79/e8/79e87d3aff97b5b6d95ae84db52ef3f636b570a36daa1bc6025fd9fd65a2303a.jpg "Shadowmoor Minisite")](https://web.archive.org/web/20080518030743/http://www.wizards.com/default.asp?x=magic/shadowmoor/home)
 

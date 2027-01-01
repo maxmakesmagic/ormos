@@ -144,7 +144,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hello and welcome. Now, if you will, consider the lich. Lurking in the seediest alleyways of **Magic**'s spellscape, this subset of cards reek of raw power, but it's often saddled with an abrasive tendency to hurt you. The original enchantments (Lich and its *Odyssey* descendant, Nefarious Lich) affected the board much as steaming globs of black mana ought to, offering a twisted wormhole between gaining life and drawing cards. Common side-effects, however, include your opponent bouncing it back to your hand and subsequently killing you. (Donating and bouncing a Lich was always a fun game plan.)
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Lich" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Lich&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Nefarious Lich" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Nefarious%20Lich&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

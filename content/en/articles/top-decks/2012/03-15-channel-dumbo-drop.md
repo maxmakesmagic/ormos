@@ -90,7 +90,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I am overjoyed to report the victory of Tom Martell and his 1/1 Spirit tokens over some twelve hundred other players to take down Grand Prix Indianapolis.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/td/td186_tom.jpg)*GP Indianapolis Champ, Tom Martell*  
 

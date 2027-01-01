@@ -88,7 +88,11 @@ render_recovery: []
 
 [Download ****Magic Online**** ](https://web.archive.org/web/20131028000000/https://accounts.onlinegaming.wizards.com/)
 
+<div class="drop-cap">
+
 Last month I wrote about implementing *Theros* on **Magic Online**. This month I return with another insight into **Magic Online** design. There's a lot that goes on behind the scenes of **Magic Online**, and I like being able to illuminate a little of that process for you, readers. It's good to be back!
+
+</div>
 
 In today's article, I'm going to talk about context menus, the subject of my most recent design document. I'm also going to talk about the future of context menus, at least as much as I can; it's important to note that in future design much can change, and sometimes concepts and plans are set aside because more important ones come along. Part of what I want to demonstrate is that the design of digital features often extends far beyond what is finally represented on screen.
 

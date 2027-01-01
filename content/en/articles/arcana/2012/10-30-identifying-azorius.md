@@ -70,7 +70,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 10
 ---
+<div class="drop-cap">
+
 It's Azorius Week! And the Azorius Senate expects you to be very good at identifying cards from just their art. How many of these Azorius cards (from *Return to Ravnica* and *Dissension*) can you identify?
+
+</div>
 
 Click each piece of art to see what card it's from!
 

@@ -64,7 +64,11 @@ render_recovery: []
 
   
 
+<div class="drop-cap">
+
 You Make the Card 4 is in its final stretch! We've designed a card, and now we're working on its creative treatment. Two days ago we voted on the Top 8 names submitted by members of the audience. (Well, seven of them were submitted by the audience, one name was created by a member of the creative team.) Half the names remain.
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b> REVOTE </b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td> Due to a mistake in polling we are revoting on this round of the brackets. Please proceed to <a href="/en/articles/feature/2013/08-29-you-make-the-card-4-name-top-4-revote">the revote page</a> to cast your vote for this round of the bracket. </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

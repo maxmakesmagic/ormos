@@ -60,7 +60,11 @@ archive_source:
   sha256: 1a5ab6ba9b027b8fe7bb4cd319aa8df5d359a8d67f31b69645765d2795dccd1e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Pete Venters's **[Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20040924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker)** from the [*Champions of Kamigawa*](https://web.archive.org/web/20040924000000/http://archive.wizards.com/magic/displayexpansion.asp?set=chk&page=1) set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/12/10/1210131cc3166374624ff2a37598911122c321f0d18549fadb01e9112f7c8055.jpg)
 

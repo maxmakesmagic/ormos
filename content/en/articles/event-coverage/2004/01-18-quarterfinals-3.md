@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/7c/0c/7c0caa55c76f73a4561b37f25d05bb355eaa05638a15bcc4b4201c5d9dbc21bb.jpg)
 
+<div class="drop-cap">
+
 As Farid and Nicolai passed passed each other after the draft, Farid muttered, "So lucky!" The Norweigen's draft had started strong with [Molder Slug](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molder+Slug), and he followed it up with [Icy Manipulator](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icy+Manipulator), [Spikeshot Goblin](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spikeshot+Goblin), two [Electrostatic Bolt](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrostatic+Bolt)s, and [Solemn Simulacrum](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum). His seven-drops - two [Trolls of Tel-Jilad](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trolls+of+Tel-Jilad) and a Wormskin Forager - also promised to be powerful in the green-on-green matchup.
+
+</div>
 
 Farid, on the other hand, didn't have much firepower to bring to the battle. To win, Farid would need to rely on his [Living Hive](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Hive), [Slith Ascendant](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slith+Ascendant), [Arrest](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrest)s, and the combat tricks [Soul Nova](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Nova) and [Awe Strike](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awe+Strike). His two [Viridian Shaman](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Shaman)s, while powerful, were probably worse in this matchup than they would be anywhere else.
 

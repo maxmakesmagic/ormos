@@ -76,7 +76,11 @@ archive_source:
   sha256: c46164ece1022cd42cdc9fc588411070a626277f2d8da86d25ea3c6aaa14c7ca
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's Planechase Week, and I've got a couple of cards to show you guys. The first is a "phenomenon," a type of card that Planeswalkers encounter in the Blind Eternities as they 'walk between planes. The second is an actual **Magic: The Gathering** trading card you put into **Magic: The Gathering** trading card decks, and is one of my favorite cards we've released in a while. It brings up a bigger topic, though, which is: How did we decide to start printing *entirely new cards* for our multiplayer releases? And what kinds of cards do we usually want to reprint?
+
+</div>
 
 ![](https://i.ormos.uk/5b/8b/5b8b6c9d4ff326b33952e1ed208d3ab3c0fdba560c6654b8891e579faf8352eb.jpg)
 

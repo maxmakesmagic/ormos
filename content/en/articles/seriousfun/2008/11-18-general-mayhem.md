@@ -1360,7 +1360,11 @@ render_recovery:
   - Freed from the Real
   occurrences: 1
 ---
+<div class="drop-cap">
+
 When I headed to Berlin a few weeks ago to work on coverage for the Pro Tour, I made sure to bring all the essentials: clothes, phone charger, packs for drafting, computer with every card name in **Magic** in the spell-checker ... and, last but not least, a deck for Elder Dragon Highlander (EDH to its friends; Commander Singleton FFA on **MTGO**).
+
+</div>
 
 In the evenings at a Pro Tour, you can always bet on finding a dozen judges or more playing EDH in the staff hotel lobby. I finally built an EDH deck, so I wasn't about to miss an opportunity to send it into action.
 

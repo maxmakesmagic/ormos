@@ -57,7 +57,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 What makes a deck your favorite?
+
+</div>
 
   
   

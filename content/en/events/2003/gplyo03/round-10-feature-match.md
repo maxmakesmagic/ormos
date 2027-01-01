@@ -58,7 +58,11 @@ In this all French matchup, Lionel was still undefeated in the tournament while 
 
 ### Game 1
 
+<div class="drop-cap">
+
 Amiel won the toss, but had to mulligan his opening hand due to a lack of lands. He started off by making a turn two Iron Myr, following it up with a third and fourth turn Skyhunter Cub. Lionel tried to stop the beatings with a Cobalt Golem but Amiel had a Pearl Shard to make sure he could still send the white cat knights into the red zone. Lionel had a Myr Enforcer to play on his fifth turn, thanks to an Ancient Den, but Amiel played an Auriok Transfixer to deal with the big blue Myr.
+
+</div>
 
 Lionel played a Soul Foundry on his turn, imprinting it with Moriok Scavenger. Amiel didn't have an answer to it but Lionel didn't have to use the rare artifact just yet. A Pewter Golem came down for the undefeated player and he saw his Myr Enforcer tapped by Auriok Transfixer. Amiel drew his second plains and that enabled him to cast Altar's Light on the Soul Foundry, netting a nice two for one trade. 
 

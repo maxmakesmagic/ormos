@@ -54,7 +54,11 @@ render_recovery:
   - Force of Nature
   occurrences: 18
 ---
+<div class="drop-cap">
+
 Earlier, we had an opportunity to chat with **Magic** artist Daarken, and pick his brain on being a new artist in the **Magic** community. Also attending **Magic** Weekend and signing autographs galore is noted veteran artist Dan Scott. We were lucky enough to get his opinion on a variety of subjects.
+
+</div>
 
  ![Bosom_Buddy](https://i.ormos.uk/7a/63/7a63ee69a4d7f3fc2cfea2480e86692ce8c15c61466df827032b48a5987de175.jpg)
 

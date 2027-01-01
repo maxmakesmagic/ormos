@@ -96,7 +96,11 @@ render_recovery:
   - Karplusan Strider
   occurrences: 40
 ---
+<div class="drop-cap">
+
 It's getting close to the time when we start telling you in earnest about ***Magic** 2011*. From **Magic** R&D's perspective, however, doing that is impossible without talking about the legacy of ***Magic** 2010*, the first core set we made under our new model. To some degree, it was an attempt to reboot **Magic**, and to do what we now wish had been done from the beginning. We got many of those things right, but while making ***Magic** 2011*, we learned that some of the things we did in ***Magic** 2010* couldn't be done again, and we also discovered a small number of things that we still did a little wrong. Today I'll talk about a few of each of these things.
+
+</div>
 
 ![](https://i.ormos.uk/f8/24/f824a24c15c477645f189fb2cb223e9be50e39267af2fdb8bbfd9a4f8ec3ccd6.jpg) 
 

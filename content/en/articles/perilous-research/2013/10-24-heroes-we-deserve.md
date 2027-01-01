@@ -176,7 +176,11 @@ render_recovery:
   - Wear // Tear
   occurrences: 204
 ---
+<div class="drop-cap">
+
 Last weekend, [Grand Prix Louisville](/en/events/2013/gplou13/braun-duin-is-leader-of-the-pack-in-louisville) showcased the latest and most powerful strategies in Standard. **Magic** needs heroes, and there was no shortage of heroism at Kentucky's Grand Prix. A few days prior to the Grand Prix, Todd Anderson had made a new black devotion deck that he and his friends deemed the deck to play for the weekend. Five players arrived on site on Saturday morning armed with the latest dark technology. Of those five, three (Brian Braun-Duin, Brad Nelson, and Todd Anderson) found themselves in the [Top 8](/en/events/2013/gplou13/braun-duin-is-leader-of-the-pack-in-louisville#0). 
+
+</div>
 
 [![](https://i.ormos.uk/03/3e/033e6b9cbc2f6f13a7ce0f0a78205a4091b8337909ca16d996451eb7b77981c9.jpg)](https://web.archive.org/web/20131024000000/http://gatherer.wizards.com/pages/card/details.aspx?multiverseid=373541)
 

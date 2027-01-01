@@ -86,7 +86,11 @@ render_recovery:
 ---
 This article is another one that should hold well over time as it includes a lot of concepts that are difficult to master, but that can be applied equally across all limited formats. All of the themes discussed in this article can be applied to *Ravnica* block and reading about, and understanding, the more in-depth aspects of **Magic** can only help improve your game in the long run.
 
+<div class="drop-cap">
+
 After the “[Back to Basics: Sealed Deck](/en/articles/limitedinformation/2005/04-26-back-to-basics-sealed-deck)” article from two weeks ago I thought I'd try and touch on a few of the more advanced limited concepts that need to be learned before you can truly excel at this game. Some of the topics I'll be discussing are perfectly normal – things like mulliganing and sideboarding – but too often I see players not taking full advantage of these and losing games that they might otherwise have won as a result. The other thing to remember is that many of these ideas apply different to limited matches as they do to constructed. Sideboarding and mulliganing for example are two areas that are quite different between the formats. Let's kick things off with the first decision you make every single game – whether or not to play or draw.
+
+</div>
 
 ### Play or Draw?
 

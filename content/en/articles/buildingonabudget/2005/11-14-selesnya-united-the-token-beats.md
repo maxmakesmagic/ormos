@@ -953,7 +953,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to the final installment of my evolution of the Selesnya United preconstructed deck. If you're just joining me, well... You've missed a lot of game logs, a lot of changes, and endless pages of sheer masterpiece. Bad you! 
+
+</div>
 
 If you have been following along for the past two weeks, you know that I decided to hang my hopes on Emperor Crocodile, thus turning my deck into a dedicated Green/White beatdown deck. After several iterations, I left off here:
 

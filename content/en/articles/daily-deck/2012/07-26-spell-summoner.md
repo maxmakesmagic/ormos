@@ -99,7 +99,11 @@ render_recovery:
   - Steel Sabotage
   occurrences: 35
 ---
+<div class="drop-cap">
+
 Delver of Secrets is hardly a secret these days, as it has dominated Standard for months and made its presence felt in every format. So with that knowledge, it makes sense that when Delver gets involved in things, we tend to mask any potential excitement, knowing that the bad guy got another weapon. That said, when Delver finally gets some new tricks, and develops a new identity, we once again get to root for the underdog, the rogue of the group.
+
+</div>
 
  ![Delver of Secrets](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Delver%20of%20Secrets&options=) 
 

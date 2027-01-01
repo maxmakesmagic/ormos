@@ -119,7 +119,11 @@ render_recovery:
   - Watery Grave
   occurrences: 135
 ---
+<div class="drop-cap">
+
 Over the last few weeks I asked you all to send me your favorite combo card in *Born of the Gods*. I received a number of different ideas, some of which I may use in future articles, but there were two clear winners among the pile of submissions. 
+
+</div>
 
 ### What's Mine is Yours... Briefly
 

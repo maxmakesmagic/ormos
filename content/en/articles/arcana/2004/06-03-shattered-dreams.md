@@ -122,7 +122,11 @@ render_recovery:
 ---
  ![Shattered Dreams](https://i.ormos.uk/53/82/5382bfcb43f0ccde3b7a4ca2b59620df555a0fa52215a70e462ce8df30f6b227.jpg) 
 
+<div class="drop-cap">
+
  **[Shattered Dreams](https://web.archive.org/web/20040603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shattered+Dreams)** , the *Fifth Dawn* sorcery that lets you "[Duress](https://web.archive.org/web/20040603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress)" an artifact from your opponent's hand, is named appropriately. It's like a [Shatter](https://web.archive.org/web/20040603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter) (artifact removal) that affects the artifact in question while it's still in your opponent's mind (his or her hand).
+
+</div>
 
 As seen below, the art of [Shattered Dreams](https://web.archive.org/web/20040603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shattered+Dreams) depicts green-aligned hero **[Glissa Sunseeker](https://web.archive.org/web/20040603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glissa+Sunseeker)** traveling through the Mephidross Swamp, and getting hit with mind magic that causes her to drop her sword. And the sword she's carrying is the legendary **[Sword of Kaldra](https://web.archive.org/web/20040603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Kaldra)**.
 

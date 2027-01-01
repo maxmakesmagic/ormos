@@ -255,7 +255,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 No. 13 Ranked Player Tom Martell has done it again. 
+
+</div>
 
 The Pro Tour *Gatecrash* Champion put up impressive finishes in his games all weekend here at Grand Prix Sacramento, but it was his Top 8 performance that truly showed off his mastery at *Theros* Limited. Martell's black-white deck featured an impressive range of creatures and plays. While his deck could take an early game lead thanks to his solid heroic creatures, his cards were also capable of locking up a win should the game go late. 
 

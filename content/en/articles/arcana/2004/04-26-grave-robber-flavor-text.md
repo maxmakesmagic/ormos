@@ -97,7 +97,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Because of the "graveyard matters" themes of the *Odyssey* block -- including flashback, threshold, and Incarnations among others -- you would think that being a Cabal grave robber would be a good gig. But it turns out that, according to three pieces of humorous flavor text from those sets, that they had a hard time of it. 
+
+</div>
 
 First, on *Odyssey's* **[Decompose](https://web.archive.org/web/20040426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decompose)**:
 

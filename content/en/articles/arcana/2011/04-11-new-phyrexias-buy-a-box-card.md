@@ -68,7 +68,11 @@ archive_source:
   sha256: d983e8a502a9612c3f3a42e73c7cc0ef7424745e40a2220229d7e3fa5069d3ee
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You might have heard of the "buy-a-box" card that we mention each time there's a new set. It's a free alternate-art premium card that's given to the first twenty people to buy a Booster Box at participating locations. For *New Phyrexia*, that card is Surgical Extraction:
+
+</div>
 
 ![Surgical Extraction](https://i.ormos.uk/5d/dc/5ddce2969844edfde3d5f0da6a6db2cc0951fcb02be42665561d7df171bf74b6.jpg)  
 

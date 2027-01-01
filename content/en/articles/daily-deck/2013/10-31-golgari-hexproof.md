@@ -105,7 +105,11 @@ render_recovery:
   - Sylvan Caryatid
   occurrences: 40
 ---
+<div class="drop-cap">
+
 One of the main reasons I wanted to feature today's deck is that it's running Skylasher, a card that I think has the potential to be awesome in the current metagame. It ambushes many of mono-blue's small creatures, stops Nightveil Specter cold, and can't really be interacted with. It isn't the end-all be-all, because Master of Waves and Thassa can go over the top, but for two mana it's a pretty good deal. 
+
+</div>
 
  ![Gift of Orzhova](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Gift%20of%20Orzhova&options=) 
 

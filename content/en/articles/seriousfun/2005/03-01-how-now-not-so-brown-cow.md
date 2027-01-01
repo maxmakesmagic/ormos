@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ## Using artifacts in multiplayer
 
+<div class="drop-cap">
+
 Did you know there are **Magic** players who don't even know artifacts used to have brown edges?
+
+</div>
 
 Yep, it's true. They're out there, and I've met them. They've only seen the grayish border on artifacts from the past year or so, because that's how long they've been playing. And their numbers will only swell. In a post-*Mirrodin* age, it is completely possible for a new player to explore hundreds of artifacts without using anything as old-fashioned as a [Mirari](https://web.archive.org/web/20050301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari), or a [Legacy Weapon](https://web.archive.org/web/20050301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Legacy+Weapon), or (to get *really* old!) a [Cursed Scroll](https://web.archive.org/web/20050301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Scroll).
 

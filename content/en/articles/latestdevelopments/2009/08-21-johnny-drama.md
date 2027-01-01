@@ -76,7 +76,11 @@ archive_source:
   sha256: 255ddbef737f3f2e602724a72b7dfdd7539e0fb606c76206354b1cdb602c3e87
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This is Exiled Week on Daily MTG. However, I covered Exiled Week [two weeks ago](/en/articles/latestdevelopments/2009/08-07-meet-the-exiled) when I introduced From The Vault: Exiled. That week was Johnny Week, so this week I'll be covering Johnny just like I promised.
+
+</div>
 
 I can't do a better job of introducing Johnny than Mark Rosewater did, so I'll quote his seminal "[Timmy, Johnny, and Spike Revisited](/en/articles/makingmagic/2006/03-20-timmy-johnny-and-spike-revisited-4)."
 

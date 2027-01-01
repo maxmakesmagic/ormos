@@ -76,7 +76,11 @@ archive_source:
   sha256: e1533143752b0f30ef3c9bbe5e8405ff94b779df652841c06d9c6d9bf2eaaf13
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Here on **DailyMTG.com**, we often talk about different elements of design, development, and creative as though they exist in their own particular "camps." The format of our columns contributes to this, of course. We talk about design in [Making Magic](https://web.archive.org/web/20140528113309/http://www.wizards.com/Magic/Magazine/Archive.aspx?tag=Making%20Magic&description=Making%20Magic), about development in [Latest Developments](https://web.archive.org/web/20130511013048/https://www.wizards.com/Magic/Magazine/Archive.aspx?tag=Latest%20Developments&description=Latest%20Developments), and about creative in [Savor the Flavor](https://web.archive.org/web/20130511022923/https://www.wizards.com/Magic/Magazine/Archive.aspx?tag=SavortheFlavor&description=Taste%20the%20Magic), so the issues we present naturally seem to kind of be part of our respective domains.
+
+</div>
 
 ![](https://i.ormos.uk/e5/32/e532393c4d6214398265c862466acfc3559b9ca86c9a3caa7c8206758536c817.jpg)
 

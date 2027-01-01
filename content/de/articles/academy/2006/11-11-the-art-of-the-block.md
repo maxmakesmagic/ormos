@@ -153,7 +153,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Hallo und herzlich willkommen bei unserem wöchentlichen Blick in die Welt von **Magic**.[In unserem letzten Artikel](/en/articles/academy/2006/11-04-the-dynamics-of-a-turn) habe ich durch einen Spielzug geführt, damit möglichst viele Regeln, Abläufe und Timings in den Köpfen der Leser hängen bleiben, nach Möglichkeit ohne dabei Kopfschmerzen zu erzeugen. Ich hatte außerdem angekündigt, dass wir uns etwas detaillierter um die Kampfphase kümmern würden, da dort sehr viel passiert und diese Phase mehr Platz und Erläuterungen verdient hat, als ich in einem Überblicksartikel zur Verfügung habe. In dieser Woche werden wir also einen sehr kampforientierten Artikel haben, in dem es hauptsächlich um einen Teilaspekt des Kampfes geht: Das Blocken!
+
+</div>
 
 Ursprünglich wollte ich in dieser Woche eigentlich über Angriffe schreiben, aber irgendwann realisierte auch mein kleines Hirn, dass eine Vielzahl von Angriffen dann passieren, wenn der Gegner keinen guten Block machen kann. Es ist also erstmal wichtiger, einen „guten“ Block zu definieren und ihn von einem „schlechten“ Block zu unterscheiden. Zudem scheinen beim Blocken Anfänger häufiger Fehler zu machen. Kreaturen sind wertvolle Ressourcen, daher kann das Wissen, richtig zu blocken, nicht nur dafür sorgen, dass sie länger leben, sondern auch du selbst länger überlebst (und somit häufiger gewinnst). 
 

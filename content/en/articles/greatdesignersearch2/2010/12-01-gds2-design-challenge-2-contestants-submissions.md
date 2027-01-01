@@ -63,7 +63,11 @@ archive_source:
   sha256: c560bdf339ac386aa9498f4d20eb14394d1d8ed72302aa2390971cedd9ca92ff
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The seven remaining finalists of the Great Designer Search 2 got the judges' feedback on their [last week](/en/articles/greatdesignersearch2/2010/11-24-gds2-episode-2-common-ground). They were also given, concurrently with the audience, the [second Design Challenge](/en/articles/greatdesignersearch2/2010/11-24-gds2-episode-2-design-challenge-second-times-the-charm). Each designer was asked to submit a set name and "logline" (updated as appropriate) and eighteen common card designs in a single color. They're working within the constraints of the "world designs" they submitted for the initial design test, with tweaks based on the judges' feedback and design suggestions from people on the [GDS2 page](https://web.archive.org/web/20101201000000/http://community.wizards.com/magicthegathering/wiki/labs:Gds/gds2) of the **Magic** Wiki.
+
+</div>
 
 ![](https://i.ormos.uk/5e/de/5ede02836f681b499142a989409534b5e633bdfce12af1d7a533cf9ddafea3ea.jpg)
 

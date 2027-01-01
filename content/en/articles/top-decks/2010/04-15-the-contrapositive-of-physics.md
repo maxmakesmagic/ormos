@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I once had a physics professor who confidently differentiated between geniuses. "Sure," he'd say, "So and So *is* a genius ... but there are geniuses and there are *geniuses.* Like Einstein. Now there was a genius! And in all of human history there are only a handful on the order of Isaac Newton."
+
+</div>
 
 ![](https://i.ormos.uk/6e/ce/6ece4960db11ec3d9f6b5df60eb74cb66f2ac0259cd75a4c84ba819432dd26ca.jpg)  
 

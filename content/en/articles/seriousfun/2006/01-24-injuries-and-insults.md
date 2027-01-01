@@ -84,7 +84,11 @@ archive_source:
   sha256: e2e11f1564eb1813ec6be32409dbbc4d5470b2e90ecd3575cf3414f209d4567d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Most multiplayer veterans know what to expect from the average free-for-all game. On top of the strange combinations, theme decks, and horrific creatures, there is one constant.
+
+</div>
 
 Lots of creatures are going to spend time in graveyards.
 

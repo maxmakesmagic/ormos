@@ -83,7 +83,11 @@ archive_source:
   template: drupal
   sha256: 5aca5202f8cae372f48e368ff0d4f61a56d78a5ee9fcf7483651aacc2b0faa3e
 ---
+<div class="drop-cap">
+
 The ability to wield magic is not an all or nothing thing. It's not just "I am a mage" vs. "oh, woe is me, I am a mana-blind muggle." There's lots of wiggle room in there. It's also a "I have only mastered this single candle-lighting spell" thing, and a "I command an arsenal of these seventeen exotic burn spells" thing, and a "I have traveled the planes for lo, these many years and I've learned three entire magical disciplines' worth of spells" thing, on up to an "I'm [Nicol Bolas](https://web.archive.org/web/20101124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas) and I know like half the spells *in existence* and frankly I'm pretty peeved I'm not already slinging the other half too by now" thing. It's a vast continuum. There are mundane folk who possess not even a single iota of magical power, on up to reality-fraying archmages and planeswalkers who command countless mana bonds and know spells by the library-full.
+
+</div>
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nicol+Bolas%2C+Planeswalker)](https://web.archive.org/web/20101124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas%2C+Planeswalker)
 

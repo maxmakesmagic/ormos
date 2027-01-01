@@ -70,7 +70,11 @@ archive_source:
   sha256: 7376e7d29b5ff4413a948c0fe47c3b762c71c6c0a0ee6c80fbf90824bd630f36
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let's say this is what your [Planeswalker Points](http://www.planeswalkerpoints.com/) page looks like:
+
+</div>
 
   
 

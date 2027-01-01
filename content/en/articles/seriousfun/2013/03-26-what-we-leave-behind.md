@@ -76,7 +76,11 @@ archive_source:
   sha256: b715e1f66581b7f831df9f535bce4b2de8408a4eff9893b9c784abb922c940a9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Serious Fun is an oxymoron.
+
+</div>
 
  
 

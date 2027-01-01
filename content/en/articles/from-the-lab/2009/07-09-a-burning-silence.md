@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Last week I watched *The Silence of the Lambs* for probably the umpteenth time. (Don't worry, though. I spread my viewings out between months.) The film is undoubtedly one of my favorite movies of all time, and when watching it I always seem to pick up on something that I had missed in previous viewings.
+
+</div>
 
 I was mulling over today's preview card while in the midst of the film, puzzling over how best to strategize it. I mean, it's not completely groundbreaking, like last week's Hive Mind reveal, but much like *The Silence of the Lambs*, it seems to have multiple possible agendas. This is despite some relatively short card text, which appears narrow only on the surface.
 

@@ -93,7 +93,11 @@ render_recovery:
   - Broodmate Dragon
   occurrences: 20
 ---
+<div class="drop-cap">
+
 Welcome to the end of the first week of *Rise of the Eldrazi* previews. I've got a preview card today, but before I get into *Rise of the Eldrazi*, I want to give a proper farewell to what came before it. So, let's talk about...
+
+</div>
 
 ![](https://i.ormos.uk/96/c5/96c5762a53266e48b4ca49490b0c3b20658174630f101e618e932426c1473f5b.jpg) 
 

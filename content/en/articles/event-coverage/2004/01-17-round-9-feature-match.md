@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/a7/00/a7003ef78377db6fb8f966a5fc4482dfa5bb8bb7f8e626f164bf958b545edd33.jpg)
 
+<div class="drop-cap">
+
 Fujita is one of Japan's true veteran players, having been around since long before the game was even released in Japan. He's come very close to making the Top 8 of a Pro Tour on numerous occasions, and came in ninth on tiebreakers at Japanese Nationals last summer. He's in position to make a run at that elusive Top 8 once again, coming into this round with a 6-2 record. Japanese players have made the Top 8 of the last four individual Pro Tours, but it would be nice to see one of the old guard get his due. Remie made Top 8 of Worlds in Berlin back in August, and so far has a 5-2-1 record in his native country's Pro Tour.
+
+</div>
 
 ### Game 1
 

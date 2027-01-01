@@ -68,7 +68,11 @@ archive_source:
   sha256: 85d16eb62dc7799d562b564c677253f301671494ffb9be2c131fe525504b5032
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Due to the ***Magic** 2013* Prerelease last weekend, there were no [Pro Tour *Return to Ravnica*](/en/events/2012/seattle12-qualifiers/qualifiers-for-pro-tour-return-to-ravnica-in-seattle) Qualifiers for paper **Magic**. That didn't slow down **Magic Online**, though, which held another PTQ! Speaking of ***Magic** 2013*, it becomes legal in all physical tournaments starting Friday, July 13, 2012. In addition, the [**Magic Online** ***Magic** 2013* Prerelease](/en/articles/feature/2012/07-10-magic-online-magic-2013-prerelease-events) starts up on July 26. As always, you can find out about future events with [this handy PTQ list](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list). Good luck! 
+
+</div>
 
 *   **Standard on Magic Online**
 

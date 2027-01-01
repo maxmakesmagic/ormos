@@ -76,7 +76,11 @@ archive_source:
   template: drupal
   sha256: 248403b7bd38e0672c4e2a4e395613c92a50cc1de13daf8d3b421ab7aa56fdef
 ---
+<div class="drop-cap">
+
 In just a few short days, the top players from around the world [will convene in Montreal](/en/events/2013/gatecrash13/pro-tour-gatecrash-event-information). Bringing their best Standard decks to the table, these top competitors will duke it out round after round until the dust settles and there is a clear victor. New decks will come out of nowhere. Old decks will stake their claim. And the future of Standard will be shaped for everyone.
+
+</div>
 
 With all ten shocklands making practically every color combination viable, it's going to be an event to watch. Are you ready?
 

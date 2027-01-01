@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Congratulations to Igor Gorbunov, winner of Grand Prix Moscow 2014! 
+
+</div>
 
 <section class="archive-deck" data-deck id="igor_gorbunov">
 <h2>Igor Gorbunov</h2>

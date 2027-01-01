@@ -140,7 +140,11 @@ render_recovery:
   - Not of This World
   occurrences: 99
 ---
+<div class="drop-cap">
+
 Hello, and welcome back to the Lab! I hope everyone out there had an excellent experience at the *Rise of the Eldrazi* Prerelease this past weekend. I always have a radical time slinging new cards, and I know many of you Johnnies out there do as well. In my opinion, opening a pack of a new set is almost like peeking at a personalized, 14-card version of the Visual Spoiler.
+
+</div>
 
 ![](https://i.ormos.uk/5c/b7/5cb729c494ce8b3185e87600435c9208e8e82f93f0a9c7e57d15c721bac02245.jpg) 
 

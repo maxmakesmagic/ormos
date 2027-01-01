@@ -342,7 +342,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 While Day One of Pro Tour Atlanta 2005 was a battle of Sealed Decks, Saturday's competition was Team Rochester Draft, considered by many to be the most skill-testing format in all of tournament **Magic**. In Team Rochester, each of the three players on both squads drafts a deck for a single battle - a fight against the man (or in this year's tournament, one of two women) sitting directly across the table.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/60/67/60676c661e83aaef03676394615e8944973af450690251cd2cc11350dadf42c3.jpg"><br><i>Oiso, Mori and Morita knew how to help each other out.</i></td></tr></tbody></table>
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: 830624e33f8618f226312880da5495475a197aa9a52ad643cef1cf3d73852bd4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The lone American on the second day against an up-and-coming Dutch player. Calling Antonino an American isn't really fair. He is also Italian. The combination makes him quite loud. Not only is he a very competent player but he is also normally very entertaining as a Magic player.
+
+</div>
 
 Ruud would probably be more successful if he didn't live in the Netherlands since all the competition is bound to keep good players from attending as many Pro Tours as they would like. On the other hand they wouldn't be so good if they didn't have such tough opponents in every single draft or tournament. As it is Ruud Warmehoven is a well-respected player.
 

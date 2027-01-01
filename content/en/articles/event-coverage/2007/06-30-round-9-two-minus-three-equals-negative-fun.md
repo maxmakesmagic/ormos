@@ -43,7 +43,11 @@ archive_source:
   sha256: e02e6c454bf7a531c61ba2e3cbf48beb2d95cf29e9d449b5e9fa9ce4e39b6a01
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Mike and Jon sat down at the table qualified on the backs of their Level 3 Pro status. Sonne, the more famous of the duo, was a member of the 2005 U.S. Nationals team. Josh Ravitz, on the other hand, was the benefactor of a fortunate teaming with Hall of Famer Jon Finkel. Finkel's auto-Q status as one of the game's true greats means Josh gets to play on Day 2 of this Pro Tour without ever sitting down at a PTQ.
+
+</div>
 
 Finkel and Ravitz quickly won the die roll, and while shuffling Sonne's, Finkel teased him with a card count of his deck.
 

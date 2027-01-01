@@ -76,7 +76,11 @@ archive_source:
   sha256: 53ab505fae8ae8d921f23f780eac038899232a0886af409b6418a5a43629ce86
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Now that *Darksteel* has been around for a few weeks and everyone has had a chance to see some of the cards in action I think it's about time we covered a draft situation involving the shiny new set.
+
+</div>
 
 ![Barbed Lightning](https://i.ormos.uk/04/6d/046d0b999359f33f48d2556f9d586a8740ca6bfd1f4abf0f6b2eead5e3eaa59a.jpg)
 

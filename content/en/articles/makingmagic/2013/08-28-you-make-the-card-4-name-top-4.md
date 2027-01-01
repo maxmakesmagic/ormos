@@ -64,6 +64,10 @@ render_recovery: []
 
  
 
+<div class="drop-cap">
+
 You Make the Card 4 is in its final stretch! We've designed a card, and now we're working on its creative treatment. Two days ago we voted on the Top 8 names submitted by members of the audience. (Well, seven of them were submitted by the audience, one name was created by a member of the creative team.) Half the names remain.
+
+</div>
 
 **YMTC Vote #4: Name Bracket** Thanks all of you who voted! The polls are closed and we are tabulating the final results. Come back Friday, August 30, for the final vote in You Make The Card 4!

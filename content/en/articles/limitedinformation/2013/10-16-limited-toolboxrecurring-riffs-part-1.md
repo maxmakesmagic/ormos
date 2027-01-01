@@ -68,7 +68,11 @@ archive_source:
   sha256: 122001a039b1560a1ea499ac00d529e3205dd25a191cc620bd7ff55769572b9c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When I first came back to **Magic**, it was around the time of *Shadowmoor* and *Eventide*. I started chatting with my longtime friend (and now **Magic** R&D member) [Ryan Spain](https://web.archive.org/web/20130913040206/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Ryan%20Spain) almost daily about it. Drafting, Sealed Deck, new cards, old cards, and card evaluation, all of it. I remember being in awe of the fact that he just seemed to know so much about every set, even though it was freshly released.
+
+</div>
 
 As it turns out, he has an excellent mind for game design. His experience with the game also helped him come to conclusions much earlier than I could.
 

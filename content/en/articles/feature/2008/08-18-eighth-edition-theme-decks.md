@@ -67,7 +67,11 @@ render_recovery: []
 
 <h3 id="deck1"><img src="https://i.ormos.uk/00/d4/00d46eeeaad5e61eab45c42aca93fe2bdad8ff18b4bb9cd6a2d757ec3bedcb94.jpg" alt="">Expulsion</h3>
 
+<div class="drop-cap">
+
 The "Expulsion" deck is all about making your opponent discard cards. Your plan is to use your discard spells and abilities to cripple your opponents-they can't play what they can't hold on to!
+
+</div>
 
 Early in the game, play any spells you draw that make your opponent discard cards. You want to get all those cards out of your opponent's hand before he or she gets a chance to play them. Keep the pressure on, and eventually your opponent will have access to only one the card each turn.
 
@@ -99,7 +103,11 @@ Try using the fearsome [Severed Legion](https://web.archive.org/web/200808180000
 
 <h3 id="deck2"><img src="https://i.ormos.uk/94/43/9443d5c1f756c388066be64cadc89ea0aef5718eda72c31e417cc5bf8f2583b6.jpg" alt="">Heavy Hitters</h3>
 
+<div class="drop-cap">
+
 If the "Heavy Hitters" deck feels a little bulky when you pick it up, it's because the creatures inside it are really, really big. After all, what could be more fun than smacking your opponent around with humongous monsters?
+
+</div>
 
 The first thing you need to do when playing "Heavy Hitters" is to build up your mana base. With help from cards like [Elvish Pioneer](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Pioneer), [Fyndhorn Elder](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fyndhorn+Elder), [Wood Elves](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wood+Elves), and [Rampant Growth](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampant+Growth), you'll have access to more mana than most players would know what to do with. Luckily for you, "Heavy Hitters" gives you plenty of things to play using all that mana. Big, nasty things.
 
@@ -129,7 +137,11 @@ The key to winning with "Heavy Hitters" is to keep the big creatures coming. You
 
 <h3 id="deck3"><img src="https://i.ormos.uk/5b/14/5b14e4d7f0bd4f41db7c03d73e7001dd1058fbffd474e06cc95777a369c0d1b4.jpg" alt="">Life Boost</h3>
 
+<div class="drop-cap">
+
 The "Life Boost" deck lets you build your own army of Soldiers, with Angels to lead them. To win with this deck, play your small creatures as quickly as you can to deal some early damage. If your opponent manages to hold off your attackers, build a strong defense. Then you can start cautiously attacking again to get in those final points of damage.
+
+</div>
 
 Half your creatures cost only one or two mana to play, so you can get them on the table quickly. Attack with swarms of your small creatures if you can get some damage through, even if that means you lose a creature. If your casualties become too great, hold off until you have enough mana to play your bigger creatures, such as [Angel of Mercy](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Mercy). You can also make all your little creatures bigger with the enchantment [Glorious Anthem](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorious+Anthem). Giving your entire army +1/+1 makes it a force to be reckoned with.
 
@@ -157,7 +169,11 @@ What else can you do about your opponent's creatures? [Crossbow Infantry](https:
 
 <h3 id="deck4"><img src="https://i.ormos.uk/16/72/16728c9413b176e51076b3edde2c4a647452fb5b6197db457bc50735802fc594.jpg" alt="">Sky Slam</h3>
 
+<div class="drop-cap">
+
 The "Sky Slam" deck lets you take control of the game with tricky blue spells, and then your big flying creatures will really deliver a beating. You won't always attack much in the beginning of the game, but by the end, you'll be on top of the world. Blue magic is all about control. [Unsummon](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unsummon) slows your opponent down by bouncing a creature back to his or her hand. Besides preventing the creature from damaging you, this also makes your opponent waste time paying for the creature again!
+
+</div>
 
 [Mana Leak](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) and [Remove Soul](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remove+Soul) can stop your opponent's plans outright. Use [Mana Leak](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) when your opponent can't pay the extra mana. Don't waste [Remove Soul](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remove+Soul) on a tiny creature-you can be sure your opponent will try to drop a bigger threat soon enough. If a big enemy creature does manage to hit the table, you can lock it down with[Dehydration](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dehydration).
 
@@ -185,7 +201,11 @@ Once you get enough lands in play, you can drop your big threats and your big de
 
 <h3 id="deck5"><img src="https://i.ormos.uk/b5/f3/b5f35ffd6adf6abdc47a86e8d9beac7e10ca7c1b254239813a31e4694745ed87.jpg" alt="">Speed Scorch</h3>
 
+<div class="drop-cap">
+
 The "Speed Scorch" deck is chock-full of everyone's favorite little red creatures. All but one of the deck's creatures are Goblins, and the last creature is the [Goblin King](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+King)! Your mission is clear: overrun your opponent with Goblins. While your opponent tries to fend off your horde, you can use your instants and sorceries to blow things up.
+
+</div>
 
 During your first few turns, slap down Goblins as fast as you can and attack. You can play every creature in your deck with just three lands in play. Surprise your opponent with [Raging Goblin](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raging+Goblin) and [Goblin Chariot](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Chariot). Because they have haste, you'll be able to attack with them right away.
 

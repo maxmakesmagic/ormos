@@ -84,7 +84,11 @@ archive_source:
   sha256: 46232c2cbe70a094fd2b5611406e92c5e90bdc9f7e49a8cb3b829192af953da8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Two weeks ago, I started telling [the story of *Theros*'s design](/en/articles/makingmagic/2013/09-02-a-theros-by-any-other-name-part-1), but it was too big for just one week. So, last week, [I continued the story](/en/articles/makingmagic/2013/09-09-a-theros-by-any-other-name-part-2), but yet again it could not be contained by a mere two weeks' worth of columns. That means today is the third chapter in the story of *Theros*'s design. (If you haven't read the first two, you might want to do that first. Like a good trilogy, I'm not wasting valuable space recapping what you already saw.) The first week, I explained how the design was broken into three parts—gods, heroes, and monsters. (Okay, I'll guess I'll recap just a little bit.) Last week, I talked gods, so this week it's time for heroes and monsters. 
+
+</div>
 
 ![](https://i.ormos.uk/be/2d/be2d9e28b9f87f49cac2e824ebf733c3b17f86b81ecf63215f43bba72cb038fc.jpg) 
 

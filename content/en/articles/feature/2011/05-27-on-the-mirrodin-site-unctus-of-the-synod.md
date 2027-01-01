@@ -68,7 +68,11 @@ archive_source:
   sha256: 576cf86235e9650d0b855a95537bc8269b085047c1612847a42bb3a67b00ab3e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to "On the Mirrodin Site," where we show off highlights from the [Mirrodin Site](https://web.archive.org/web/20140223104428/http://www.wizards.com/magic/mirrodin/). For months, Mirran and Phyrexian characters have been providing [field reports](https://web.archive.org/web/20140223104428/http://www.wizards.com/magic/mirrodin/#blogs) about the progress of the war. This week, we're going to share the entire story from one of the reports: Unctus of the Synod.
+
+</div>
 
 ![](https://i.ormos.uk/cc/c1/ccc14ea0a2ce80a7acc47e23e72a91b6476233a2ac9aa67f6447eba7aa2a204a.jpg)  
 

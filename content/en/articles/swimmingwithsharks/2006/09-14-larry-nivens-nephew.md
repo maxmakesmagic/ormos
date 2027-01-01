@@ -1014,7 +1014,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/37/53/375354183f4740b045cf5e9b354cd174748ad98893b1003f300a4bb0621c9b75.jpg)
 
+<div class="drop-cap">
+
 Originally printed in Alpha, Nevinyrral's Disk was one of the stars of early **Magic**. Once players got past the initial distress that they might be blowing their own things up, they found more and better ways to exploit its symmetrical nature. They learned to use Nevinyrral's Disk like its Alpha contemporary, like a variation on Wrath of God, blowing “everything” up, sure, but tuning their decks and in-game boards to erase the opponent's creatures while maintaining an advantage. Later still, they learned to bias their decks around certain types of permanents, carefully *not* playing cards that were vulnerable even when the metagame dictated those cards might be good. For example, Nevinyrral's Disk became famous as a combo- or Prison-breaker, knocking down boards covered with other artifacts like they were dominoes, while the Disk's own master did not play - and therefore could not lose - a lot of non-lands.
+
+</div>
 
 Not surprisingly, this star of early **Magic** found a home in the most important and pervasive deck of the early Pro Tour.
 

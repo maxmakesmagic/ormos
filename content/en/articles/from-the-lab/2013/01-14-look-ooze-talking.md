@@ -110,7 +110,11 @@ render_recovery:
   - Woodland Cemetery
   occurrences: 101
 ---
+<div class="drop-cap">
+
 Greetings, and welcome to the Lab! I'm your host, The Mimeo—I mean... Mike Cannon. And I totally have not been absorbed into any gelatinous, dinosaur-head-wielding bodies lately, you know, in case you were wondering. 
+
+</div>
 
 \*Ahem\*
 

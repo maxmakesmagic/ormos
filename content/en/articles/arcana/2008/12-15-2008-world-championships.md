@@ -68,7 +68,11 @@ archive_source:
   sha256: c740e7a312948a6978c566de04467b3538416b4229722cf4eb06682917237c8b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It was a thrilling weekend of competition in Memphis as the best mages on the planet gathered for the [2008 **Magic** World Championships](https://web.archive.org/web/20081215000000/http://magic.wizards.com/en/wc08). When the dust settled, one man stood above the rest: Finland's Antti Malin. Playing a unique take on Standard Constructed powerhouse Faeries, he rocked his way through a Top 8 packed with some of **Magic**'s biggest names.
+
+</div>
 
 Coming into the weekend both Rookie of the Year and Player of the Year were hotly contested, and the intrigue lasted all weekend. Shuhei Nakamura had a big lead for Player of the Year coming into Worlds, but a lackluster performance the first two days had players right on his heels. One by one they fell away, but Hall of Famer Olivier Ruel was in the hunt right until the final rounds. Finishing just outside the Top 8, he had to cede the title to Nakamura.
 

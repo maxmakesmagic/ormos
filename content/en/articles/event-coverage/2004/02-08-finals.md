@@ -43,7 +43,11 @@ archive_source:
   sha256: bd7c0eecbd1758c5cb05d37d82cd6ccaca185f4ef573e352e2607e10cb91ac66
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Dave Humpherys, Upper deck Entertainment's newest Magic-culled employee, was looking to supplement his earnings a bit this tournament and get his company's logo some exposure. Ken Ho was on a roll, having taken down fellow Californian Ian Spaulding in the semifinals with his mono-black machine.
+
+</div>
 
 ### Game 1
 

@@ -348,7 +348,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to the seventh of ten weeks for Selecting *Tenth Edition* voting! With a number of important votes already behind us, last week was a double, featuring extra votes on card vs. card as well as artist sketches. This week you'll get two new votes, and then next week we'll be adding in the first round of flavor text votes as well. 
+
+</div>
 
 But first, let's get to the results! The first card vs. card vote pitted You Make The Card alumni Forgotten Ancient and Crucible of Worlds against each other. 
 

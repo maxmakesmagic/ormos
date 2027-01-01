@@ -60,7 +60,11 @@ archive_source:
   sha256: d7a7e3f81ef18d653ea80f2df542e70c2dccf3cb66ab494796f22300cc0a8102
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to You Make the Card, the series where YOU, the readers of DailyMTG.com, work together to create an actual **Magic** card, to appear in a future **Magic** set. Last week, we voted on the Top 8 rules text submissions. We'll get to the results shortly. 
+
+</div>
 
 <table>&#10;    <tbody><tr>&#10;      <td colspan="3">&#10;        <b> Consuming Contract vs.<br> Double Down </b>&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Consuming Contract</td>&#10;      <td>32310</td>&#10;      <td>61.5%</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Double Down</td>&#10;      <td>20204</td>&#10;      <td>38.5%</td>&#10;    </tr>&#10;    <tr>&#10;      <td>&#10;        <b>Total</b>&#10;      </td>&#10;      <td>&#10;        <b>52514</b>&#10;      </td>&#10;      <td>&#10;        <b>100.0%</b>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 

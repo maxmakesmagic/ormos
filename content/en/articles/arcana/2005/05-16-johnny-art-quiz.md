@@ -71,7 +71,11 @@ archive_source:
   sha256: 02456f2e3bc5d3c2167733e30303372909a86eb42c209b8f88ed2d22df4c2381
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The *Unhinged* card **[Johnny, Combo Player](https://web.archive.org/web/20050516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Johnny%2C+Combo+Player)** depicts the innovating mage flinging a whirlwind of spells. Each of the **Magic** cards in the art is a spell with hefty "[Johnny](/en/articles/makingmagic/2002/03-11-timmy-johnny-and-spike-3)-style" combo potential.
+
+</div>
 
 Ready to test your squinting powers? Identify all the cards in the art of [Johnny, Combo Player](https://web.archive.org/web/20050516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Johnny%2C+Combo+Player).
 

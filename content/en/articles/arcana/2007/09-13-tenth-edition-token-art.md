@@ -88,7 +88,11 @@ render_recovery:
   - Midnight Ritual
   occurrences: 6
 ---
+<div class="drop-cap">
+
 Way back at the beginning of the summer we showed you that [token cards](/en/articles/arcana/2007/06-18-tenth-editions-tips-tricks-tokens) would be in *Tenth Edition*. Today we take a look at the art created for of each of these tokens, and the *Tenth* cards that would generate them. If it turns out that there are token-generating cards in *Lorwyn* (and there just might be), you'll find all-new token cards in packs of *Lorwyn*.
+
+</div>
 
 ![Dragon](https://i.ormos.uk/f0/d7/f0d7761abc04d02de50c38033136a84bbd562f4f64b798324434c387dfd57151.jpg)  
  *Dragon token art by Jim Pavelec – For use with Dragon Roost* 

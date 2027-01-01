@@ -58,7 +58,11 @@ render_recovery:
   - Kuldotha Phoenix
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome back to "On the Mirrodin Site," where we show off the week's highlights from the [Mirrodin Site](https://web.archive.org/web/20100926233449/http://www.wizards.com/magic/mirrodin/). This site is going to have a lot of content, so if you fall behind, just stop by here for the scoop.
+
+</div>
 
 There's a wallpaper of Kuldotha Phoenix, which popped up in [the Mountains](/sets/scars-of-mirrodin/minisite#mountains,hotspots;R10;0;). And in [the Swamps](/sets/scars-of-mirrodin/minisite#swamps,hotspots;B4;0;), concept art of Kuldotha gave some context.
 

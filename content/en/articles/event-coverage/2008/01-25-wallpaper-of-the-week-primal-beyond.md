@@ -51,7 +51,11 @@ render_recovery:
   - Primal Beyond
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Mark Tedin's **Primal Beyond** from the *Morningtide* set. Enjoy.
+
+</div>
 
   
 

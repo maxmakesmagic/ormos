@@ -282,7 +282,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Wand of the Elements" src="https://i.ormos.uk/05/57/0557c00fd6561aa396e64f2358f7874b2356eecc58be62f354b11f4a38a4703b.jpg"></a></figure>
 
+<div class="drop-cap">
+
 I used to build a lot of Tribal decks for Building on a Budget. One deck that I always wanted to build was an elemental Tribal deck. However, this was always impossible to do because there were not quite enough elementals in any two colors to do so. A three color deck featuring creatures that usually cost at least four mana seemed out of the question. Now, I have finally figured out a way to get your elemental groove on. Sure, this deck isn't tribal legal, but if you have a hankering for using a lot of elementals, this is the deck for you.
+
+</div>
 
 This deck has exactly one card that is pivotal to elementals – Wand of the Elements. This card has a very powerful ability, letting you turn useless excess lands into fearsome fighting machines. In a way this generates a type of card advantage - 'card quality'. It is the reason why cards like Brainstorm are so powerful – it turns useless cards into useful ones, thereby generating effective cards out of nowhere. Of course, when you combine Wand of the Elements with Crucible of Worlds, then the card advantage really starts flowing! 
 

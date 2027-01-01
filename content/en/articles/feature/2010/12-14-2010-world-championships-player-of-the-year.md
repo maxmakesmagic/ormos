@@ -60,7 +60,11 @@ archive_source:
   sha256: 698be051cc4de61d23f77d0f69e658142b0d604ebee1f8debc74a1b5a4dc05e7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's a tie!
+
+</div>
 
 Before [Worlds](https://web.archive.org/web/20160325102524/http://magic.wizards.com/en/events/coverage/theres-no-jace-guillaume) this weekend, Brad Nelson was the frontrunner in the Player of the Year race. Combine a rough patch of playing on Brad's part and an amazing run for Guillaume Matignon (he did win the whole thing, after all), and the result? A tie!
 

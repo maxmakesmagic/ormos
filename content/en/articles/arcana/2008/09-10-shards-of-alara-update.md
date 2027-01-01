@@ -71,6 +71,10 @@ archive_source:
   sha256: e1f20a3c245474c90405cff3bb134191024ecf737ae3bb18bd789a2df1b4f485
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The [*Shards of Alara* product section](https://web.archive.org/web/20080910000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/tcg/products/shardsofalara) has another update! That means a new flavor piece (all about the mana of the five shards), a new puzzle, and a new wallpaper. Plus, of course, our visual spoiler! C'mon over!
+
+</div>
 
 [![Shards of Alara Minisite](https://i.ormos.uk/a0/72/a0725e66d100ef885f968ac500afa9962636c53a2bb93ceed5059b62c0cd058a.jpg)](https://web.archive.org/web/20080910000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/tcg/products/shardsofalara)

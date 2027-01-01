@@ -69,7 +69,11 @@ render_recovery:
 ---
  ![Skullclamp](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Skullclamp&options=) 
 
+<div class="drop-cap">
+
 The days of Skullclamp are almost over. There isn't yet a name to sum up this period of time where the card ruled over Standard, but it's been likened to the infamous "Necro Summer" by more than one old pro. "Skullclamp Summer" could certainly be appropriate.
+
+</div>
 
 In fact, the numbers have been staggering. Over 70% of the Regionals Top 8 decks played Skullclamps in the main deck. Never before has a card dominated Standard to that level. Of course, it helps that this time around it's colorless and only costs one mana. The only requirement? Play creatures, hopefully with one toughness.
 

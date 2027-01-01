@@ -62,7 +62,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/ab/b3/abb38b7f5f99cf32e963e3c6247e2749929868f3709b228f9ffc6457db042ee3.png)
 
+<div class="drop-cap">
+
 Today is the day! Today our latest installment in our hit video game franchise, ***Magic** 2014—Duels of the Planeswalkers* should hit the virtual shelves around the world and all platforms we provide it on!
+
+</div>
 
 Whether you're playing on your PC via Steam, or PlayStation 3, Xbox 360, iPad, or Android Tablet device, today is your day to celebrate and go purchase your copy!
 

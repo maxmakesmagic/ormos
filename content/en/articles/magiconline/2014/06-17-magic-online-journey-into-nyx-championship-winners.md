@@ -78,7 +78,11 @@ UglyCat
 
 FilippoK
 
+<div class="drop-cap">
+
 Thanks for the introductions, Iroas. Congratulations to the winners of the *Journey into Nyx* Championship! UglyCat was victorious in the Constructed Championship, while FilippoK claimed the title of Limited Champion!
+
+</div>
 
 UglyCat conquered the top eight in Constructed:
 

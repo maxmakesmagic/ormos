@@ -140,7 +140,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Back in the day, I used to write multiple mailbag columns a year. While I still read every piece of mail sent to me (and respond to the few I can), I realized that I hadn't done a traditional mailbag column in quite some time. This week I'm going to rectify this situation by doing a good old-fashioned mailbag column. On with the letters:
+
+</div>
 
 > Dear Mark Rosewater,
 > 

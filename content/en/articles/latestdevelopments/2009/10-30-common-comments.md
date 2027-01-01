@@ -76,7 +76,11 @@ archive_source:
   sha256: a809b3cab3f45767815ccf36a32b575799b9d47779844c3d44d6ed55f6050c5c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The majority of the cards that most **Magic** players interact with when they first play with a **Magic** set are commons. This experience might come from buying a few packs and adding a few cards to your existing decks, going to a Prerelease at your local store, or drafting over and over again, but no matter how you experience **Magic**, a set's commons often serve as your introduction. Here in **Magic** R&D, we understand how important the commons are to a set, and we spend lots of time talking about them. Today, I'll show you some Multiverse comments that were made about *Zendikar* commons, and talk about how they changed, or didn't change, during development.
+
+</div>
 
 ### [Spreading Seas](https://web.archive.org/web/20091030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spreading+Seas)
 

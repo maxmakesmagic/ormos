@@ -76,7 +76,11 @@ archive_source:
   sha256: b2c7b74c945d86be1f36518a5ac14649bc3b153b5ff936f446d41e1628418081
 render_recovery: []
 ---
+<div class="drop-cap">
+
 About once every six months in the Pit, there is a discussion about what makes something a game versus an activity. This conversation happens whether people want to have it or not—it's just some strange nature of working there, I guess. The gist of it comes down to this: games require meaningful decisions and activities don't. Chutes and Ladders, for instance, has no decisions that the player makes. It's just about rolling dice and seeing where that takes you—activity. Generally, if a game has been solved (such as Tic-tac-toe), it moves off of the list of games and into activities, since someone who studies it can just do the "correct" pattern and win every time. 
+
+</div>
 
 ![](https://i.ormos.uk/f1/1e/f11e3aca94ef95aa1f21750d590648735a7ae2c67c756b2dc88609bcffae6b37.jpg)
 

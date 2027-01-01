@@ -213,7 +213,11 @@ render_recovery:
   - Trostani’s Judgment
   occurrences: 147
 ---
+<div class="drop-cap">
+
 Here are the decklists for the *Return to Ravnica* Intro Packs. Seriously, *right here*!
+
+</div>
 
   
 

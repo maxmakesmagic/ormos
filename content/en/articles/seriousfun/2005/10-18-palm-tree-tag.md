@@ -316,7 +316,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 I've been trying to think of ways, beyond reader mail, that you all can participate in a Serious Fun column. Something, you know, fun. After all, it's tax day here in America, which isn't much fun for many people, even if you're getting a refund.
+
+</div>
 
 ![Mirage](https://i.ormos.uk/7d/30/7d30a81d11b0e0502af08fd8a7d512497264b7f918251b0163bcdd050e225801.jpg)
 

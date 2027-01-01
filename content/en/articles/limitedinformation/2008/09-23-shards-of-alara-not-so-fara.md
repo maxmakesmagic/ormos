@@ -105,7 +105,11 @@ render_recovery:
   - here
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The *Shards of Alara* Prerelease is just a few days away, and I'm excited. The [*Shards of Alara* Visual Spoiler](https://web.archive.org/web/20130707180244/https://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/shardsofalara/spoiler) is getting pretty big, and there are already a lot of impressive cards in it.
+
+</div>
 
 Gold cards tend to be more powerful than monocolored cards for the same mana cost. In order to play the powerful two- and three-color cards that are going to be found in *Shards of Alara*, you are going to have to bend your mana a bit more than you became used to doing in *Shadowmoor* or *Shadowmoor* / *Eventide* Limited.
 

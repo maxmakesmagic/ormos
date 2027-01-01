@@ -129,7 +129,11 @@ render_recovery:
   - Sky Diamond
   occurrences: 113
 ---
+<div class="drop-cap">
+
 Modern Week? As in, a whole theme week dedicated to the latest Spike craze? How am I supposed to truly chime in? Easy: By chiming *out.*
+
+</div>
 
 Don't get me wrong. I applaud the decision making behind the new Modern format, in which everything printed from *Eighth Edition* forward is legal (corresponding to the change to the new card face). Magic's timeline was stretching a bit too much for some tournament formats, and a change seemed to be in dire need. Using the card-face switch as the starting point and calling the resulting card pool "Modern" was an elastic solution.
 

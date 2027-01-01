@@ -105,7 +105,11 @@ render_recovery:
   - Spellskite
   occurrences: 55
 ---
+<div class="drop-cap">
+
 I haven't looked at Modern much lately, but with [Grand Prix Portland](/en/events/2013/portland13/grand-prix-portland-event-information) coming up, it's becoming a format for me to pay attention to. For the most part, the format is pretty stable, and recent **Magic Online** results feature a lot of the decks we've become accustomed to in Modern—Infect, Birthing Pod, Affinity, Jund, and the like. 
+
+</div>
 
  ![Trading Post](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Trading%20Post&options=) 
 

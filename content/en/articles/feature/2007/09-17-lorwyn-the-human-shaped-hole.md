@@ -76,7 +76,11 @@ archive_source:
   sha256: 400482c811f1417b4736d65ee18d8d8fcf11f2e2ed0907cf91ff6d3972779ae6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 April 2006. *Planar Chaos* art is coming in, the card file for *Tenth Edition* is starting to stabilize, we're neck deep in talks about the hows, whens, and wheres of planeswalkers, and it's time to flesh out the creative for *Lorwyn*, then called "Peanut." Once design, development, and creative committed to the races that would populate this new tribal block, it became obvious, based on those races, that if there was ever a time for a setting of lore and fable, this was it. This would be a departure for **Magic**. We would need a team of concept artists who were specialized and comfortable in this venue to set the tone and look of this world... to make Lorwyn resonate as a plane hailing from the consciousness of "fairytale" or "storybook," but through the **Magic** lens.
+
+</div>
 
 ### The Unusual Suspects
 

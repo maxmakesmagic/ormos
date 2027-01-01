@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Hi. I'm Kelly, and I'm addicted to deck building.
+
+</div>
 
 I only really play two kinds of **Magic**, although since they're immensely variable ways of playing, I never get bored with them. The first is Limited—Sealed Deck, Draft, and two-player Winston Draft, which is hugely variable depending on which packs you open and what comes out of them. The other is the hundred-card singleton EDH format (which you can read more about [here](/en/articles/seriousfun/2008/11-18-general-mayhem)).
 

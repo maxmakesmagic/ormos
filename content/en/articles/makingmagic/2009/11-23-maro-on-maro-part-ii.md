@@ -92,7 +92,11 @@ archive_source:
   sha256: 8768f1a446869859315d5b55ea538c33472e89f9a1d91d964454206bc31cc270
 render_recovery: []
 ---
+<div class="drop-cap">
+
 B**efore we start Part II of this interview, is there anything you'd like to say?**
+
+</div>
 
 Yes. If you haven't read [Part I of the interview](/en/articles/makingmagic/2009/11-09-maro-on-maro-part-i), I heartily suggest doing so. I'm going to answer these questions assuming you have.
 

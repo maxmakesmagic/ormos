@@ -161,7 +161,11 @@ render_recovery:
   - Falter
   occurrences: 207
 ---
+<div class="drop-cap">
+
 Welcome back, everybody! 
+
+</div>
 
   
   

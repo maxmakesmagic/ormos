@@ -76,7 +76,11 @@ archive_source:
   sha256: 97b82266600941baaa9c0659e8d2ad5bbcb08cfd4d17d20c3e2eb7e5fb6b7f72
 render_recovery: []
 ---
+<div class="drop-cap">
+
 For starters, I want to express what a privilege it is to bring you the first glimpse of **Magic’s** favorite Fire Woman, Jaya Ballard, Task Mage. I consider myself lucky, because not only is Jaya a character that has captured the imaginations of **Magic** fans for years, but because this card features artwork by yours truly. Not only do I get to show off her talents, but also my own. What a firecracker this is going to be!
+
+</div>
 
 I am sure a good number of you are wondering who she is and why I am making such a fuss. Let’s start at the beginning. Jaya Ballard is a Task Mage. This is the term for a maverick wizard who works as a hired gun. There are cryptomancer task mages and auramancer task mages and healers and diviners and countermagicians. There are Swiss Army Knife task mages who can do a little bit of everything. Jaya Ballard does one thing – burn stuff!
 

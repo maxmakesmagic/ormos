@@ -107,7 +107,11 @@ render_recovery:
   - Wax/Wane /
   occurrences: 41
 ---
+<div class="drop-cap">
+
 You've seen the *Archenemy* deck "[Assemble the Doomsday Machine](/en/articles/arcana/2010/06-01-archenemy-assemble-the-doomsday-machine)." You've seen "[Bring About the Undead Apocalypse](/en/articles/arcana/2010/06-03-archenemy-bring-about-the-undead-apocalypse)." But are you ready for another deck? Are you prepared to Trample Civilization Underfoot? If you're not, you'd better *get* prepared, because ... well, you can probably guess where this is going.
+
+</div>
 
 ### Trample Civilization Underfoot
 

@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Welcome back to Building on a Budget, Deck Doctor edition! [Last week](/en/articles/buildingonabudget/2006/06-12-deck-doctor-izzet-pinball-part-1-of-2), I took Yesterdays Fate's U/R Pinball decklist and turned it from this:
+
+</div>
 
 <section class="archive-deck" data-deck id="pinball_v">
 <h2>Pinball v1.0</h2>

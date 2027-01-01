@@ -60,7 +60,11 @@ archive_source:
   sha256: 620f044bbadbb5f2e4ba33ff8ae02915202333ae1dba0f0e86bcf9a4f23a0266
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Before **Magic** went on sale, it was playtested with cards made with clip art. We've shown them several times:
+
+</div>
 
 *   **[Alpha Playtest Cards](/en/articles/arcana/2003/05-22-alpha-playtest-cards)** (May 22, 2003)
 *   **[More Alpha Playtest Cards](/en/articles/arcana/2008/06-09-more-alpha-playtest-cards)** (June 9, 2008)

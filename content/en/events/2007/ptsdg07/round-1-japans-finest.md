@@ -94,7 +94,11 @@ render_recovery:
   - Saltfield Recluse
   occurrences: 76
 ---
+<div class="drop-cap">
+
 There was not a lot of action before the match beyond Komuro being the last person to the table. Akira Asahara and Shu Komuro have a Pro Tour win and a Top 8 at Worlds between them. Tomohiro Kaji and Tomoharu Saito won Pro Tour-Charleston as part of team Kajiharu80 with Shouta Yasooka, The players wasted no time in double-checking their decks to make sure they had the appropriate forty and began shuffling. Saito hadn't even presented before suffering one of his trademark self-inflicted concentration-inducing slaps to the face, but the play seemed to work as his team won the die roll and elected to play.
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/39/98/3998dad8c9f0eaa793e6828c8bb4a03ee72026d41edd09850372200bfda3e249.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Shu Komuro makes a play while teammate Akira Asahara looks on.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

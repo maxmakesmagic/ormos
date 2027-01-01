@@ -52,7 +52,11 @@ render_recovery: []
 ---
 ### April 18-24: Third Set Prereleases!
 
+<div class="drop-cap">
+
 As you might be aware, the [*Alara Reborn* prereleases](/en/articles/event-coverage/undated/magic-the-gathering-prereleases-3) are this weekend. And we'll be honest with you: we kind of like finding ways to bring that up. And that fits perfectly with the events of April 20, 2008; April 21, 2007; and April 23, 2006. This regular release schedule is really paying off!
+
+</div>
 
 ### April 23, 2006: *Dissension* Prerelease
 

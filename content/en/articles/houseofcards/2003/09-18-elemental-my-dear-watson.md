@@ -83,7 +83,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Freedom! Glorious, glorious freedom! Like most preview weeks, I was assigned a specific card to glorify today. That card was [Auriok Steelshaper](/en/articles/latestdevelopments/2003/09-12-white-and-artifacts). Making [Vedalken Archmage](/en/articles/houseofcards/2003/09-04-gateway-archmage) decks without being able to leak any *Mirrodin* artifacts was tough, but I was able to do it a couple of weeks ago because hundreds of other artifacts have been printed before. Making Auriok Steelshaper decks without being able to leak any *Mirrodin* Equipment would have been a wee bit tougher. *Urza's Saga* was light on Equipment cards, if I remember correctly. Luckily, Randy wanted to preview the Steelshaper himself [last week](/en/articles/latestdevelopments/2003/09-12-white-and-artifacts), and I was only too happy to accommodate. That left me in the enviable position of being able to preview any *Mirrodin* card I wanted. Here's what I chose.
+
+</div>
 
 ![Lightning Coils](https://i.ormos.uk/5e/bb/5ebb0c59fea1e3ade6e6dad6ac38a44f5b19ba437628953aa05494a42bb00f6c.jpg)
 

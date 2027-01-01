@@ -68,7 +68,11 @@ archive_source:
   sha256: 609c5f39e8af289c4fcdd8eed0d98a7bc147eb67ff73cbc3fff875fc396fecf6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The [Frag Dolls](http://www.fragdolls.com/) are coming back to **Duels of the Planeswalkers** on Saturday, June 26. And this time, they'll be playing on Steam!
+
+</div>
 
 Here's everything you need to know.
 

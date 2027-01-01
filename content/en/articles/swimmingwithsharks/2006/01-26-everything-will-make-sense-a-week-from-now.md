@@ -856,7 +856,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Before he became the producer of **magicthegathering.com**, our fearless leader Scott Johns was a professional **Magic** player, a champion of no mean ability. As a member of the Pacific Coast Legends, Scott was on the leading edge of early **Magic** strategy, while later in his career, he joined up with the innovative Mogg Squad, a team distinguished by some of the most impressive deck designers of all time, Alan Comer and Zvi Mowshowitz... not to mention a couple of World Champions. Over the years, Scott played a number of impressive decks that even today illustrate a number of **Magic's** most salient principles. 
+
+</div>
 
 <section class="archive-deck" data-deck>
 <a id="scott_johns"></a><h2>Scott Johns</h2>

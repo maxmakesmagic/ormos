@@ -60,7 +60,11 @@ archive_source:
   sha256: 2cefc903aefe0cf6bf95ccaec850298b38d6be9a7f6c569772c12eeb4bf02be7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Pro Tour Qualifiers for [Pro Tour *Return to Ravnica*](/en/articles/feature/2012/03-15-qualifiers-for-pro-tour-return-to-ravnica-in-seattle) continue! If you would like to compete in Seattle this October at the Pro Tour, [find a qualifier near you](https://web.archive.org/web/20120608000000/http://locator.wizards.com/). In addition, all across the world, invitees are competing at their nations' [World **Magic** Cup Qualifiers](/en/events/2012/qualifiers/2012-world-magic-cup-qualifiers) for a chance to represent their countries at the [World **Magic** Cup](/en/articles/event-coverage/undated/2012-world-magic-cup) in Indianapolis, Indiana, this August (at Gen Con). Check out the Top 8 decklists from some of the recent PTQs (including those on **Magic Online**) and WMC Qualifiers! 
+
+</div>
 
 *   **Pro Tour *Return to Ravnica* Qualifier Season (Standard)**
 

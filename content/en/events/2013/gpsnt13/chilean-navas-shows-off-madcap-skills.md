@@ -177,7 +177,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Just one year ago, Luis Navas was learning how to play **Magic**. Today, with his countrymen cheering and shouting and calling out his name, he can call himself a Grand Prix Champion. 
+
+</div>
 
 There was so much at stake for Navas that one has to wonder if he was too new to the high-level tournament scene—it was his first Grand Prix ever—to even feel the pressure. First he was playing for a Top 8 berth at his first major tournament. Then he was playing for an invite to the Pro Tour. By the end, he was playing for the national pride of his fellow Chileans.
 

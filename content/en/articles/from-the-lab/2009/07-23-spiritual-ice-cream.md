@@ -151,7 +151,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/cd/30/cd3049e253a924d12925c927258a56d8cfeac2a15c1a96f0ae8069795b706ffb.jpg)
 
+<div class="drop-cap">
+
 Welcome to an extra flavorful dosage of magical laboratory wackiness! Why the added zest? Simple: It's Favorite Flavor Week, a week that is dedicated to the personal Vorthos taste buds of each columnist here on **magicthegathering.com**. For those who may be confused about a potential omission of the last results of the Birthday Contest, have no fear. As I mentioned [last week](/en/articles/from-the-lab/2009/07-16-another-year-older-part-i), I'm taking this week to indulge my goober (which may or may not also be goofy) streak, but next week will contain those results.
+
+</div>
 
 So ... Favorite Flavor Week. There are a lot of angles that I could approach this theme from. In the form of the primitive imagery that I often use to simplify things, the **Magic** creative palette is as diverse as a massive, spectrum-shattering ice cream selection. 
 

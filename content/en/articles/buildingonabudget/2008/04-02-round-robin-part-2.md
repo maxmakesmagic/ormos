@@ -92,7 +92,11 @@ render_recovery:
   - Decklist
   occurrences: 7
 ---
+<div class="drop-cap">
+
 Hello everyone, and welcome back to Building on a Budget, the column dedicated to building decks for 30 tickets or less using **Magic Online**! We're in the middle of the first BoaB Round Robin tournament! I started by building a deck based upon [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20080402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker) and [Thornbite Staff](https://web.archive.org/web/20080402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thornbite+Staff) (suggested by Fernando from Brazil). After playing a few games with that deck, I jumped to tinkering with a black-white control deck coming straight from the hands of MX3SERZE. When we left off [last week](/en/articles/buildingonabudget/2008/03-26-round-robin-part-1-thornbite-goblins-black-white-control), I had just posted a 4-1 record with MX3SERZE's deck, and was about to make some changes.
+
+</div>
 
 <section class="archive-deck" data-deck id="budget_mxserze_black-white">
 <h2>Budget MX3SERZE Black-White</h2>

@@ -58,7 +58,11 @@ render_recovery:
   - Testing Manager
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Regional Judges (L3s) are the leaders of premier organized play and the judge communities in their regions. They generally operate in large areas, provinces, and countries. They are recognized as regional leaders and are respected in their communities. They mentor L1s and L2s in becoming better judges. Regional Judges are expected to have a presence in their community and on mailing lists, web forums, etc. They are expected to conduct judge reviews, be Team Leaders at major events, and provide feedback on judges to the Judge Program. 
+
+</div>
 
 Contents
 

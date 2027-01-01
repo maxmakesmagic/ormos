@@ -109,7 +109,11 @@ render_recovery:
   - Benalish Cavalry
   occurrences: 96
 ---
+<div class="drop-cap">
+
 With a reporter stationed behind each player for the Draft Viewer, they were privy to interesting tidbits (as well as a little second-guessing). Here are the top three impressions for each drafter.
+
+</div>
 
 ### Kenji Tsumura
 

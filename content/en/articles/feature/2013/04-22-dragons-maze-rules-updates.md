@@ -70,7 +70,11 @@ archive_source:
   sha256: 9533061e31b92989a0c3259f9b3968ab47655b2bfff417734c74fbef03deb01c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 With every new **Magic** set, the game's inner gears get tuned up, whether card-based rules text, comprehensive rules updates, or tournament procedure changes. These updates, combined with the introduction of a new set, creates a period of change that is daunting for new players. 
+
+</div>
 
 In the years past, these changes have been spread around the **Magic** website in an effort to reach their intended audiences, but they have never been gathered together in one place. We have worked to unify the schedule of these announcements such that we can present them as a resource in one location for easy access to players. They will still be available in their previous locations for those who already know where to look for them, but in terms of updates, you can look for a similar article to this one in the future. 
 

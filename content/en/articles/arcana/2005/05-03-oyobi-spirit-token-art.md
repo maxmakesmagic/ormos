@@ -95,7 +95,11 @@ render_recovery:
   - Chris Moeller
   occurrences: 2
 ---
+<div class="drop-cap">
+
 You may have seen **[Oyobi, Who Split the Heavens](https://web.archive.org/web/20050503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oyobi%2C+Who+Split+the+Heavens)** spitting out 3/3 flying spirits in ***Magic** Online*. There's original art for those spirit tokens that you can see in the game.
+
+</div>
 
 ![Oyobi and spirit tokens](https://i.ormos.uk/db/a8/dba8d375395b1ecf0ec2c8614bac4e36d0145547fd116b06aa51291c70fba5f4.jpg)
 

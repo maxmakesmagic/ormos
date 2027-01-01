@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 12fff221d08d6d60a06375e96fc2654180bbbf284c27dbc214a9f91e1f57fb06
 ---
+<div class="drop-cap">
+
 What up party people.
+
+</div>
 
 Err, hi. I'm Zac (here are @[my Twitter](http://twitter.com/#!/zdch) and [my email address](https://web.archive.org/web/20111111000000/http://archive.wizards.com/company/emailtoauthor.asp?author=Zac%20Hillamp;headline=The%20Modern%20Future) if the urge to holler striketh). I'm guest-spotting for Tom this week on Latest Developments. Still getting used to this "match the appropriate tone of our public-facing outreach content" thing. Might need to readjust. Let me try that again.
 

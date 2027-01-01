@@ -47,7 +47,11 @@ render_recovery: []
 
 ![](https://i.ormos.uk/2c/48/2c4822b66587ba53152dd603ab7b1ddfbddccec568d6be7f5e33eb5a4be5340f.jpg)*Thomas Kannegiesser and Denis Sinner light up the feature match area.*
 
+<div class="drop-cap">
+
 With just this round and the next left to play on the day, the fifteenth bout of feature matches of the weekend saw two natives to the Pro Tour's home country. Thomas Kannegiesser, who was entering his first feature match of the weekend, hails from Germany, as does his opponent, Denis Sinner. Within striking distance of the Top 8, either would no doubt be excited to have home field advantage under the bright lights come Sunday morning.
+
+</div>
 
 ### Game 1
 

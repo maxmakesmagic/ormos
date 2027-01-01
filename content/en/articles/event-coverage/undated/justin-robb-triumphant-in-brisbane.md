@@ -56,7 +56,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/ff/2d/ff2d111aa57ee7eca9da499ba0b33b015647f7b61f973ec42640afb04fa9cc14.jpg)
 
+<div class="drop-cap">
+
 *Local Hero Justin Robb came to Grand Prix Brisbane a relative unknown with an epic journey ahead of him\*.*
+
+</div>
 
 (\*cue epic montage music.)
 

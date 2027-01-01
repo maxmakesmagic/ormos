@@ -76,7 +76,11 @@ archive_source:
   sha256: 4abc7c79d8bcf4863f9ce8d84183690f1a9e183d89f6e09c505f76df46b7c2c5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Four continents and ten different countries highlight the premier play schedule for April through August of 2012, featuring the second Pro Tour of the season and thirteen Grand Prix.
+
+</div>
 
 The Pro Tour returns to Barcelona for the first time since 2001, when the trophy went to the legendary Kai Budde. Barcelona's Pro Tour featuring the third set in the *Innistrad* block will be held May 11-13, 2012, and the format will be *Innistrad* Block Constructed / Booster Draft with a Block Constructed Top 8. The Modern-format Pro Tour Qualifier season for Barcelona begins in late December with in-person and **Magic Online** events.
 

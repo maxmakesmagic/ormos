@@ -62,7 +62,11 @@ render_recovery:
   - Honden of Infinite Rage
   occurrences: 13
 ---
+<div class="drop-cap">
+
 Remembering our last team Pro Tour in Seattle, we often brought up how valuable being able to practice with your teammates was. The Japanese teams in particular taught that lesson to their opponents round after round, as www.shop-fireball.com2 and S.A.I. waltzed into the Sunday matches.
+
+</div>
 
 The teams that came together for this season's Pro Tour-Atlanta have paid attention. The battle between superstar-filled teams of mercenaries and teams built on friendship has been settled. Friendship has clearly won. Osyp Lebedowicz (132 Lifetime Pro Points) and Gerard Fabiano (98 Lifetime Pro Points) formed team NFC with John Fiorillo (2 Lifetime Pro Points). Anton Jonsson (150 Lifetime Pro Points) has brought his two friends from back home, Thomas Rosholm (40 Lifetime Pro Points) and Johan Sadeghpour (57 Lifetime Pro Points) to Atlanta as team The Gee-Bees.
 

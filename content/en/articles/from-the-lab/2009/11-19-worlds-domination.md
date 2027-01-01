@@ -86,7 +86,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/8a/ac/8aac9f22765c7f4bcb9c5a5fcca94ee40ca1014c7dd25ae1a5579302514085fd.jpg)
 
+<div class="drop-cap">
+
 Greetings, **Magic**al comrades, and welcome to another week in the year of our favorite trading card game. As I mentioned haphazardly in my last column, this particular week is very important to the **Magic** calendar. Why? Simple: It's the World Championships! This annual tournament is held at the end of the year, where players tackle a variety of formats following the rotation. For Standard, that means *Zendikar* will be kicking it amongst the five shards of Alara. What strategies will prove themselves to be elite? We'll just have to wait and see.
+
+</div>
 
 In the spirit of the theme week, as always, I am going to take a weird approach to Worlds Week. I'm not going to build my idea of elite Standard success, as plenty of other coverage on this lovely site will be dedicated to just that. (And if that's what you're looking for, I wonder why you checked here, but I appreciate the gesture!)
 

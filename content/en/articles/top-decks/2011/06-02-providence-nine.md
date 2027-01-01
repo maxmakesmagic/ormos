@@ -240,7 +240,11 @@ render_recovery:
   - Splinter Twin
   occurrences: 419
 ---
+<div class="drop-cap">
+
 So this week we are going to recap the Legacy Top 8 from last weekend's [Grand Prix Providence](/en/events/2011/gppro11/a-legacy-champion-descends-from-jupiter), and finish up with—in the category of "good / winning decks that aren't Caw-Blade"—another great, different, and tournament-winning Standard deck that you can run, that you might not have seen before.
+
+</div>
 
 First up, Legacy:
 

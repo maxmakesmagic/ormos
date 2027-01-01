@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Writing this lone episode of Into the Aether for Swap Week was a surprisingly difficult prospect for me. About what should I write? How can I differentiate from Swimming With Sharks? From Benny's usual column? What if his readers hate me (more than my readers hate me)?
+
+</div>
 
 At the end of the day, I am a competitive (tournament) **Magic** player and writer mostly interested in deck design, theory, and playtesting, so I decided to approach Swap Week from that perspective, if from the hazy mists of the digital realm. Luckily, I play a lot of ***Magic** Online*, so everything sort of fell into place.
 

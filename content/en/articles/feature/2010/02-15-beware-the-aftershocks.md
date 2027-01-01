@@ -60,7 +60,11 @@ archive_source:
   sha256: 70ecc4093e56abfc837a0065c164da1d1bf6d8eddb79d9b695edc929235f4470
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As you know, Zendikar is a dangerous place, what with all the deadly perils and traps and whatnot. There are a few cards which demonstrate how the land itself provides dangers to the unwary adventurer.
+
+</div>
 
 Consider [Rumbling Aftershocks](https://web.archive.org/web/20100215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rumbling+Aftershocks). Apparently it's set in a part of Zendikar where the slightest tremor can cause giant boulders to plummet down onto helpless passersby.
 

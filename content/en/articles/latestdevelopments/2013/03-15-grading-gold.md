@@ -100,7 +100,11 @@ render_recovery:
   - Coerced Confession
   occurrences: 47
 ---
+<div class="drop-cap">
+
 In wrapping up storytelling about my own take on my second development lead with *Gatecrash*, I wanted to delve more into the specifics of developing a set where multicolored cards were to be a focus. As part of telling the story of *Return to Ravnica* and *Gatecrash*, we had gold cards in abundance at common and uncommon. As someone crafting a Limited environment, this posed unusual questions. We'd made a lot of progress in making traditional sets, but these sets were nontraditional. 
+
+</div>
 
 We've been refining our craft at finding the best distribution of power across a given color at common. We've learned lessons for Limited with past sets like *Avacyn Restored*, where players found too large a gap between the best and worst cards. As you may have noticed, we've also started trying to keep truly exceptional Limited cards out of common unless they are helping tell part of the story of the set. In general, we've set the bar at less powerful than a Dark Banishing. We've intentionally tried to make some close calls, though. For example, while it had at least two cards competing for the best common card in the set, Seraph of Dawn was a nod toward the Angelic themes in *Avacyn Restored* and was intended to be high-jumping that bar. 
 

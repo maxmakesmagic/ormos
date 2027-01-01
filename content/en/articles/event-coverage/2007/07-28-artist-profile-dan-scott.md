@@ -43,7 +43,11 @@ archive_source:
   sha256: 22ae31f1c00cb31439675a2249041f76f3c07a131d32cfa94e713460a0a2c37e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Earlier, we had an opportunity to chat with **Magic** artist Daarken, and pick his brain on being a new artist in the **Magic** community. Also attending **Magic** Weekend and signing autographs galore is noted veteran artist Dan Scott. We were lucky enough to get his opinion on a variety of subjects.
+
+</div>
 
 [![Bosom_Buddy](https://i.ormos.uk/7a/63/7a63ee69a4d7f3fc2cfea2480e86692ce8c15c61466df827032b48a5987de175.jpg)](https://web.archive.org/web/20070728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bosom%2BBuddy)
 

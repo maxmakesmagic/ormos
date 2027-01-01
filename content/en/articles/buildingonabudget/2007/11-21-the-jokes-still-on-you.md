@@ -689,7 +689,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hello everyone, and welcome back to Building on a Budget! Many of you may remember my shortly evolved deck "The Joke's On You!" from [a couple of months back](/en/articles/buildingonabudget/2007/09-17-the-jokes-on-you). This week's article continues the evolution of that deck, and takes it in unexpected directions.
+
+</div>
 
 Here's the version of the deck we last saw, right before *Lorwyn* block rotated in, and *Ravnica* block rotated out:
 

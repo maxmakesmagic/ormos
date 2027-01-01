@@ -50,7 +50,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 There were plenty of teams mired in the 0-2 muck at the bottom of the standings as the second deck build of the day got under way. It is quite possible that none of them were less happy then Gwalls Soaking Wet (Eugene Harvey, Adam Horvath, Patrick Sullivan), one of several TOGIT teams playing Friday.
+
+</div>
 
 TOGIT, a New Jersey-based store that is home to Osyp Lebedowicz, Harvey, and reigning National Champion Craig Krempels (among countless others) has played host to Kai and the Dutch for the past week in preparation for this event. After non-stop playtesting Team Rochester, to say that Patrick Sullivan's team would be disappointed to not have an opportunity to put that knowledge to the test would be a gross understatement.
 

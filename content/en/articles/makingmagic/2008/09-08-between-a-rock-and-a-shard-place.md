@@ -98,7 +98,11 @@ render_recovery:
   - here
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome to *Shards of Alara* Preview Week 1! It's time to introduce you to this year's new world, except there isn't one. There's five! Yes, *Shards of Alara* as I will soon explain has not one, not two, not three, not four, but five brand spanking new worlds for you to explore, each with its own flavor and identity. How did this happen? What does it mean? What's the preview card? All will be explained shortly.
+
+</div>
 
 ### What's Your Design?
 

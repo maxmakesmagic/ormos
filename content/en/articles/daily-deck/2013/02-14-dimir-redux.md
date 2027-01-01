@@ -100,7 +100,11 @@ render_recovery:
   - Negate
   occurrences: 36
 ---
+<div class="drop-cap">
+
 Two weeks ago, I wrote about [a Dimir mill deck](/en/articles/daily-deck/2013/01-30-dimir) in Standard to use the new guild. It was just built to show off a new strategy, but after writing it, I became seriously curious about the deck's competitive potential. 
+
+</div>
 
  ![Duskmantle Guildmage](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Duskmantle%20Guildmage&options=) 
 

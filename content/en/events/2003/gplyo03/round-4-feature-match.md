@@ -90,7 +90,11 @@ Jorstedt - not quite the opponent he hoped for. He had only two byes so his deck
 
 ### Game 1
 
+<div class="drop-cap">
+
 Jorstedt won the flip, and chose to play first. His opening hand wasn't good enough for him, but settled for the six he received later on. A turn one Bonesplitter seems to provide him with a good start, but there was nothing to follow it up on his second turn. Veron on the other hand had *Mirrodin*'s Wild Mongrel - Tel-Jilad Chosen.
+
+</div>
 
  ![Skyhunter Cub](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Skyhunter%20Cub&options=) 
 

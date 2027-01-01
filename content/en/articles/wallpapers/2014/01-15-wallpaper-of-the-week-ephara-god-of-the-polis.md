@@ -63,7 +63,11 @@ archive_source:
   sha256: 1b1793d476441ba995955cc82c6d0d0876fe08aaae6aa032c4dffa7d6e7675b1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Eric Deschamps's Ephara, God of the Polis from *Born of the Gods*. Enjoy.
+
+</div>
 
 <table><tbody><tr><td><img alt="Ephara, God of the Polis" src="https://i.ormos.uk/e1/ea/e1eaad09f1b4b2f9ba8eef51f0490f81a4354e27006f008e7d9301a1eb3dc714.jpg"></td>&#10;			<td><img alt="Stocking Tiger" src="https://i.ormos.uk/18/94/189472d4bff52b6602ba1e57f50a544db242e3250eafdd83851a364c03688b50.jpg"></td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

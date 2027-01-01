@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 2e5784e605ff5c628a5cf3905b9fb3cd283abc5525e3089247706ca22403ab98
 ---
+<div class="drop-cap">
+
 I hope that you were able to make it to a *New Phyrexia* Prerelease last weekend. If you didn't get a chance to play last weekend, or if you did and you're hungry for more, don't worry—there will be [Launch Parties](https://web.archive.org/web/20110510000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/release-facts) for you to play in this weekend.
+
+</div>
 
 Me? I kept myself busy spellslinging at the New York Prerelease hosted by [Gray Matter Conventions](http://graymatterconventions.com/). I got to hang out with a bunch of old friends (some of whom I haven't seen in about five years), and I got to meet a lot of cool new people who play regularly at [Jim Hanley's Universe](http://www.jhuniverse.blogspot.com/) in Manhattan, as well as [Kings Games](http://www.kingsgames.com/) and [Twenty Sided Store](http://twentysidedstore.com/) in Brooklyn. If you're looking for a draft in New York, you will definitely be able to find one (and you probably won't even have to change trains to get there).
 

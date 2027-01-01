@@ -60,7 +60,11 @@ archive_source:
   sha256: 9dd0d6a8c27aef590aa2cc3c69f5daddd3f6a43ff8361a45fe5777b3d63ad8fa
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Ron Spears's **[Brothers Yamazaki](https://web.archive.org/web/20041008000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brothers%2BYamazaki) [Brothers Yamazaki2](https://web.archive.org/web/20041008000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brothers%2BYamazaki2)** from the [*Champions of Kamigawa*](https://web.archive.org/web/20041008000000/http://archive.wizards.com/magic/displayexpansion.asp?set=chk&page=1) set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/f0/2a/f02a6c0c211f98945a307ec41fc9b719d795d9608085fd814786867fd43df151.jpg)
 

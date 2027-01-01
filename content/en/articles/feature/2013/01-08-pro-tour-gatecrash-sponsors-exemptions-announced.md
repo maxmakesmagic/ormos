@@ -70,7 +70,11 @@ archive_source:
   sha256: 9e367437d69ce1e96026a18a40d9059420fca415fd213d0e6d5ec514413e40bd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 With Pro Tour *Gatecrash* a month away, the invitation list has been finalized for the field of players heading to Montreal to battle in the Standard and *Gatecrash* Booster Draft formats on February 15-17.
+
+</div>
 
 Wizards of the Coast is awarding Sponsor's Exemption invitations and airfare to players who showed excellence in play and positive community activity during the qualifying season but did not earn an invitation through other means. This consideration includes quantity and quality of finishes at Grand Prix events and Pro Tour Qualifiers during the qualifying season, and results from Pro Tour *Return to Ravnica*. Sponsor's Exemption invitations for Pro Tour *Gatecrash* have been awarded to Harry Corvese (United States), Pierre Dagen (France), Louis Deltour (France), Eric Froehlich (United States), and Jon Stern (Canada). At the conclusion of future qualifying seasons, Wizards of the Coast will examine the list of uninvited players and award Sponsor's Exemption invitations at its sole discretion. 
 

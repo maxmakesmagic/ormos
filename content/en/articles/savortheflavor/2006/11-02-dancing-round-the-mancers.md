@@ -76,7 +76,11 @@ archive_source:
   sha256: d6b5c87c49072fa4fc104d119c5214ae6ae4955d61c36d5d3fb5b49fb1c38144
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Paggle is a Kithkin tinymancer. A tinymancer is a wizard with expertise in little spells that do little things, or big spells that make big things little. Thus, they are called tinymancers, and tinymancers are going to be a big thing in **Magic's** future. I know this because I am a precognomancer, and precognomancers specialize in spells that tell them the future. I also see in the future that it will be explained how all mancers, even bellymancers and tacomancers, can see the future. But beware, I am also a fibulamancer – a wizard who specializes in pulling your leg.
+
+</div>
 
 No, tinymancers are not going to be a part of **Magic** any time soon, but there are plenty of other sorts of -mancers who will be, and who already are. We kooks at Wizards have seen many, many mancers come and go, so for us, the word root "mancer" is no new thing. But not everyone is a mancermancer; not everyone immediately "gets" what mancers are all about. So here, during wizard week, we're going to see what the mancy is all about, then have a look at all the cool mancers in **Magic**.
 

@@ -394,7 +394,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Lord of the Pit" src="https://i.ormos.uk/f0/4b/f04b33027e3973bff6cf3ce8949db4741d95bbb9d67a8182a33de5d36357551c.jpg"></a></figure>
 
+<div class="drop-cap">
+
 There aren't that many demons in **Magic**. Back when I first started playing, no one really owned a huge amount of cards, and so it was exciting when people played a big rare. I had seen a Shivan Dragon or two in my time, and I thought that was big, but I hadn't seen anything yet. One day, I was playing with some friends when out came the Lord of the Pit.
+
+</div>
 
 It was huge. It was awesome. It looked dark and evil. As we read the card, I remember someone swearing. That upkeep cost was pretty sinister. 7/7 Flying, Trampling goodness. All it cost you was one soul a turn.
 

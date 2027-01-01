@@ -2670,7 +2670,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 I greatly enjoy the break from theory and PTQ Top 8 analyses that usually drives forth the relentless engine of Swimming With Sharks presented with the odd theme week. This one is X Week, which editor Kelly Digges described to his typewriter-jockeying minions as "... dedicated to all things X: X spells, *Tenth Edition* (which will have just released), the letter X, the variable X, *The X-Files*..." (Who knew Mark was actually going to [title his article](/en/articles/makingmagic/2007/07-23-the-x-files) that?)
+
+</div>
 
 I often like to approach the fun theme weeks with discussions of lists of like cards. This time I went with spells that included a mana cost of "X" (you can go into [Gatherer](https://web.archive.org/web/20070726000000/http://ww2.wizards.com/gatherer/index.aspx?), input "X" in the first field, then check only "Search mana cost" in the second)... and I got back [146 cards](https://web.archive.org/web/20070726000000/http://ww2.wizards.com/gatherer/index.aspx?term=X&Field_Cost=on&setfilter=All%20sets). Now I like to read, quip, and certainly write, but not really 146 cards worth of writing. I mean who really cares about my opinion of Borrowing the East Wind (which will never see table space in front of the average Swimming With Sharks consumer) or for that matter that the cleverest thing I can say about Endless Scream is that it's more-or-less strictly better than Bloodcurdling Scream?
 

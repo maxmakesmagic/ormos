@@ -180,7 +180,13 @@ render_recovery:
   - Slith Firewalker
   occurrences: 417
 ---
-![](https://i.ormos.uk/80/62/8062a86d35a306f514a495d6d73206f0dd7ad6a9de87dcc39eb323e511a4bc18.jpg) Before we get into this week's PTQ Top 8 coverage and analysis, let us pause a moment to go over an open question from last week's [Is There Any Doubt](/en/articles/swimmingwithsharks/2004/08-18-is-there-any-doubt)?. Many readers of this column were wondering about why a card like Aether Vial is useful. To their eyes, Aether Vial doesn't necessarily make a lot of sense, especially for tapping out big beaters like Myr Enforcer, in some cases Somber Hoverguard, or even the small and relatively inexpensive Frogmite.
+![](https://i.ormos.uk/80/62/8062a86d35a306f514a495d6d73206f0dd7ad6a9de87dcc39eb323e511a4bc18.jpg)
+
+<div class="drop-cap">
+
+Before we get into this week's PTQ Top 8 coverage and analysis, let us pause a moment to go over an open question from last week's [Is There Any Doubt](/en/articles/swimmingwithsharks/2004/08-18-is-there-any-doubt)?. Many readers of this column were wondering about why a card like Aether Vial is useful. To their eyes, Aether Vial doesn't necessarily make a lot of sense, especially for tapping out big beaters like Myr Enforcer, in some cases Somber Hoverguard, or even the small and relatively inexpensive Frogmite.
+
+</div>
 
 The reason Aether Vial is so effective is that it generates a ton of speed. Playing an Aether Vial on turn one allows you to play out a Disciple of the Vault or Arcbound Worker for free on the second turn, regardless of whatever else you do. Because the Vial Affinity decks have a high concentration of 1-drops and 2-drops (typically eight or more creatures at each of these mana costs), Aether Vial can do a lot of damage, even if you are not adding additional counters. You can use Aether Vial to put creatures into play at instant speed, limiting your opponent's options and giving you more. At a recent Online Worlds Qualifier tournament, for instance, a player with two one-counter Aether Vials and one two-counter Vial attacked with his Arcbound Ravager. The opponent did the math three times. *He can't kill me... He's a couple of points short, even if both his cards in hand are relevant artifact creatures.*
 

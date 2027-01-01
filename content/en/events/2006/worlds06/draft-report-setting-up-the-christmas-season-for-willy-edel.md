@@ -286,7 +286,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Coming fresh off a finals appearance at [Pro Tour-Kobe](/en/events/2006/ptkob06/merkels-time-is-now),Willy Edel from Brazil has already proven his prowess in *Time Spiral* draft. And here in Paris, the Brazilian pro is on a roll as one of five who finished the Standard portion with a clean 6-0 record.
+
+</div>
 
 Another 6-0 player, and another big name, sat to Edel's right in the first draft: Tsuyoshi Fujita. On Edel's other side, he was feeding Shouhei Yamamoto, another Japanese player with a 5-1 record in Standard.
 

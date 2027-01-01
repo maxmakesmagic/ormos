@@ -67,7 +67,11 @@ render_recovery:
   - Dawnglare Invoker
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's wallpaper feature Steve Argyle's Dawnglare Invoker artwork from *Rise of the Eldrazi*. Enjoy.
+
+</div>
 
   
 

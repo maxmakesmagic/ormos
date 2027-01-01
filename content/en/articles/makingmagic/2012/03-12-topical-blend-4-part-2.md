@@ -67,7 +67,11 @@ render_recovery:
   - Akroma, Angel of Wrath
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Back in March of 2005, I decided I wanted to stretch my writing muscles, so I borrowed an idea from my days of running an improv troupe. I asked my readers for two list of topics they wanted me to write about, one **Magic** and one non-**Magic**. I then posted the lists and let my audience vote on them. The winning topics were My Ten Worst Designed Cards and Girls. [This column was the result](/en/articles/makingmagic/2005/03-07-topical-blend-1-to-err-is-human). (I consider "To Err Is Human" to be one of my best columns, so if you've never read it I encourage you to do so.) I went on to write two more Topical Blends. ([Here](/en/articles/makingmagic/2005/12-12-topical-blend-2) and [here](/en/articles/makingmagic/2007/08-27-topical-blend-3-sessions-2)—Note the second one lost all its layout so it's very hard to follow.)
+
+</div>
 
 ![](https://i.ormos.uk/6a/97/6a97531f02ded0e2b3aee987a5d933f195612fda18831a0f7fd6611d80e1693b.jpg) 
 

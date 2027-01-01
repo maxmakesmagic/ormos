@@ -496,7 +496,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 It was known as the Noah Melnick memorial grand melee. Noah, the undisputed master of the grand melee, had been missing in action around Neutral Ground in New York City for several months, so we decided to hold an event in his honor. Hearing about it, he reappeared out of hiding. Armed with a list of about twenty extra banned cards and a healthy amount of competition, we all set out to build our decks. I came to the table with about one hundred and twenty cards. This was back when going infinite was hard.
+
+</div>
 
 I started out with a Birds of Paradise on turn one, a Howling Mine on turn two and a Mana Flare on turn three. Soon a Library of Alexandria followed, along with additional Mines and more Flares. The four players in range of me couldn't have been happier. Alex Shvartsman was trying to kill one of them after taking down his first victim with a first turn Juzam Djinn and some backup, but it's tough to kill someone who draws four cards a turn and taps his lands for three or even more mana. He was also the only one in the zone that had any counters, so I said to him: “All I ask in return for all these extra cards and extra mana is that you not interfere on my next turn. I won't go after you until everyone else is dead.” 
 

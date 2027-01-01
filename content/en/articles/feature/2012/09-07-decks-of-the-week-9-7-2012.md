@@ -60,7 +60,11 @@ archive_source:
   sha256: c6edf8e1252499afa1d814eb40ea651aca1d28af0fc42dccee29cf051b1d88a2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Congratulations to Yuuya Watanabe, winner of the last week's inaugural [**Magic** Players Championship](https://web.archive.org/web/20120907000000/https://magic.wizards.com/en/events/coverage/watanabe-wins-magic-players-championship)!  
+
+</div>
   
  The qualifying season for Pro Tour *Gatecrash* has begun out in the world, and the first [**Magic Online** PTQ](https://web.archive.org/web/20130312031120/http://www.wizards.com/Magic/TCG/Article.aspx?x=mtg/tcg/events/ptqmtgo/gatecrash/13) is tomorrow. While we wait for results to come in, you might be interested in checking out the [*Return to Ravnica* Card Image Gallery](https://web.archive.org/web/20140218192439/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/returntoravnica/cig), which shows off some of the cards that will shake up Standard starting in October! Enjoy! 
 

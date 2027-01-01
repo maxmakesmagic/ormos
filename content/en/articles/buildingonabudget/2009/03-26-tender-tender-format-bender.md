@@ -118,7 +118,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Hello and welcome to another fun-filled edition of Building on a Budget. This week's deck is an adaption of a deck played by Ken Yukuhiro at [Pro Tour–Kyoto](/en/events/2009/ptkyo09/nassif-the-greater-power). The deck is more expensive than usual and will probably cost between 60 and 70 tickets to put together on **Magic Online**. I understand that this is a lot more than we are used to spending on a deck. The deck is still a lot less expensive than most competitive Standard decks, and its fun factor is far beyond any deck I've ever played with.
+
+</div>
 
 I've been playing this deck exclusively in Standard since I was introduced to it and I believe it to be the "best" deck in the current Standard format. I've wanted to write about it for the past few weeks and repeatedly convinced myself that Building on a Budget wasn't the right place for this deck because of its more expensive contents. I have come to believe that this deck has staying power and will be worth its investment over time. The deck is extremely competitive and, most importantly, it is the most fun deck I've ever played with in any Constructed format.
 

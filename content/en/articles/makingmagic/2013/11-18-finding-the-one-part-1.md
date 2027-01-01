@@ -94,7 +94,11 @@ render_recovery:
   - Little Girl
   occurrences: 14
 ---
+<div class="drop-cap">
+
 From time to time I like to do articles in a series I've dubbed "The Rosewater Files." These articles are my personal ones where I share some aspect of my life and tie it into some aspect of design. As a holistic thinker, I don't see these two parts of my life as separate, but rather as intertwined elements that define who I am. As such, I feel like giving you all a glimpse of one aspect of my personal life will help you better understand how I approach my designs.
+
+</div>
 
 Here is the cream of the crop of my previous Rosewater Files:
 

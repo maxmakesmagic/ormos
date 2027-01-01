@@ -52,7 +52,11 @@ archive_source:
   sha256: 450486260f2cdbe74d64abe97084566232394f91648e57a83d994b8bf7e3ec1c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 These are the guidelines for sending in play situations for my column, [The Play's The Thing](https://web.archive.org/web/20050927000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive&column=ThePlay). I appreciate everything that has been sent in and have read all your feedback, but often the situations sent in turn out to be unusable, and normally that's because there is important information missing. To make sure that players sending in scenarios have the best chance of getting chosen to be included in the column, I've put together this short list of guidelines so that you'll know exactly what you need to send in a situation and have a good chance to see it up on the site.
+
+</div>
 
 Before I get to the exact guidelines, I'll point out that the crucial factor underneath all this is that I need to know the full details of the situation to do a proper analysis, and the readers need the full details to be able to follow along and do their own analysis. In addition to making sure you have all of the information, these guidelines should help tell you if the situation you were in would be a good fit for this column.
 

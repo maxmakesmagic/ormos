@@ -85,7 +85,11 @@ render_recovery:
   - Silver Myr
   occurrences: 4
 ---
+<div class="drop-cap">
+
 S*cars of Mirrodin* previews have begun. As is tradition in Latest Developments, our first order of business today is to introduce the development team.
+
+</div>
 
   
  ![](https://i.ormos.uk/2b/09/2b094d288b20f58968d51834eb02b2ed1381ae876700918a5c14f07004174e55.jpg)

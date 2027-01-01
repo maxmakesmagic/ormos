@@ -52,7 +52,11 @@ archive_source:
   sha256: 7c5d2191c3af84902b3ffa13e2e195c490452ae6a569fd50de26fe0e1ce8b51c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Eric Deschamps's Vanquish the Foul from *Theros*. Enjoy.
+
+</div>
 
 <table><tbody><tr><td><img alt="Vanquish the Foul" src="https://i.ormos.uk/9e/27/9e27a3b5fa58e7d984953e15453632283ba8e1da5f3a1c58e57beaed66abb415.jpg"></td>&#10;			<td> </td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

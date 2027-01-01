@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab. Summer has finally sent its warm rays scattering across the nation, filling my mind with a certain joy. My physical presence, on the other hand, doesn't respond to the sun that well. Just another difference between us. Yes, us. We're torn on what to accomplish this summer. My body wants to go to a food festival; I want to go to a music festival. My body wants to get back into tip-top shape; I want to spend hours indoors with ***Magic: The Gathering** Commander* (previews for which are next week!) and ***Magic** 2012*. My body wants a girlfriend; I... okay, we don't disagree on everything.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/ftl/ftl145_noelFighting.jpg)  
 

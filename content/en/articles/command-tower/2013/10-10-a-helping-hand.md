@@ -98,7 +98,11 @@ render_recovery:
   - Scapeshift
   occurrences: 20
 ---
+<div class="drop-cap">
+
 Commander is a daunting format to enter. 
+
+</div>
 
 ![](https://i.ormos.uk/ee/11/ee1101adda89a1a1deb64df8dcb72aed855c7d70ff5a28e1ab24f17d06102237.jpg)
 

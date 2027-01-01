@@ -58,7 +58,11 @@ archive_source:
   template: drupal
   sha256: baf905ad233b67237109de742813d68baafd6fd92ef242d85788e3f948ae62b0
 ---
+<div class="drop-cap">
+
 Let's take a look at what the packaging for *Born of the Gods* looks like! You might recognize some of these faces, but you'll learn in the coming weeks about the others you don't know yet.
+
+</div>
 
   
 

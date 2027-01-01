@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Back when I still owned Neutral Ground, there was nothing sweeter than piling into a car for a road trip to New England with an eye toward stealing PTQ slots from our YMG rivals. You'll have to forgive the breach of my objective exterior if there was a huge smile on my face as Steven O'Mahoney-Schwartz (literally the first customer to walk through the doors of Neutral Ground when we opened) and Matt Wang (my partner over at Top8Magic.com and perhaps the third customer to walk through the door of NG) ran the tables at Grand Prix–Massachusetts and hoisted the first [North American Two-Headed Giant Grand Prix trophy](https://web.archive.org/web/20070406000000/https://magic.wizards.com/en/events/coverage/giants-battle-eastern-shores). 
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/magic/images/tournamentcenter/2007/oms1.jpg)*Steve O'Mahoney Schwartz and Matt Wang.*
 

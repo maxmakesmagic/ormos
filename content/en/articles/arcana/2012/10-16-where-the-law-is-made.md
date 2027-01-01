@@ -75,7 +75,11 @@ render_recovery:
   - Click here
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Let's take a look at Martial Law.
+
+</div>
 
   
 

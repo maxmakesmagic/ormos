@@ -1156,7 +1156,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The Constructed Premier events started again last week after their break during the *Tenth Edition* release tournaments. Today I will quickly cover the state of the online *Time Spiral* Block Constructed and Standard metagames before diving back into the Extended waters.
+
+</div>
 
 ### *Time Spiral* Block Constructed
 

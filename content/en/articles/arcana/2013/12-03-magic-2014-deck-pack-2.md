@@ -165,7 +165,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/6e/a6/6ea6764c9ab116020a71ba3af3bc112f62b4fdec181bd57d9a47e042115544b9.jpg)
 
+<div class="drop-cap">
+
 This week, the second deck pack for ***Magic** 2014—Duels of the Planeswalkers* rolls out across the various platforms and regions, there will be an update that you will need to apply or install before you can purchase these new decks.
+
+</div>
 
 Roll out is as follows:  
 

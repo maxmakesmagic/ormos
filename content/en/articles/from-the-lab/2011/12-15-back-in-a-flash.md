@@ -142,7 +142,11 @@ render_recovery:
   - Firebolt
   occurrences: 144
 ---
+<div class="drop-cap">
+
 Hello all and welcome back to the Lab for this final installment (as far as 2011 is concerned) of wacky decks and questionable humor. I've got to say, I'm looking forward to my upcoming break from **Magic**al mayhem. It'll be nice to relax and gear up for 2012's campaign, which should involve all sorts of awesome new additions to the massive, infinitely limbed tree that is **Magic**. I like to imagine that branches aren't actually added to it, but rather that we're all climbing it at our own paces and discovering the new ones, bit by bit.
+
+</div>
 
 Last week, I went over 2011's contributions to the grand spellscape in a bombastic awards-show-styled article that I was a bit nervous about, to be honest. Happily, I received many emails from readers who enjoyed my lists within lists and summation of the **Magic**al year from my point of view. Therefore, List-o-Mania is hereby a staple article for the end of the year! Woo! (I guess I get elated when making official-ish announcements.)
 

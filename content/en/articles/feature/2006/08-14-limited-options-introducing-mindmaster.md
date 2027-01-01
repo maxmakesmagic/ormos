@@ -68,7 +68,11 @@ archive_source:
   sha256: 0b243e0268033e384f3ac30130ae031c5ac17fc1ed1de95f0c424a02058c895b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We all do it sooner or later. Some of us think that it's normal. We may not even realize that there's an alternative. Others know what a strange and unnatural thing it is, and cringe even as we indulge our darker passions. We all give in eventually. You have, and I have, and the sooner we admit that it's a problem, the sooner we'll get through it.
+
+</div>
 
 I am talking, of course, about opening packs.
 

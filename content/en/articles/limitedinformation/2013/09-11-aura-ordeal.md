@@ -82,7 +82,11 @@ render_recovery:
   - Trostani's Judgment
   occurrences: 18
 ---
+<div class="drop-cap">
+
 While doing coverage of the [**Magic Online** Community Cup](/en/events/2013/mtgoccup13/2013-magic-online-community-cup) at PAX, I had a chance to attend a *Theros* worldbuilding panel. Normally I don't prioritize the flavor aspects of a new set—I'm usually more interested in the new cards and mechanics. But it was interesting to watch the panel and see how the interaction between the creative team and the rest of R&D helped shape some of the major concepts for *Theros*. One of the themes we have seen is enchantments. 
+
+</div>
 
 ![](https://i.ormos.uk/b1/37/b137ad2d601c4e9ef4caaa952b62ad8774838f7bd10f521374db477dfabee3bf.jpg) 
 

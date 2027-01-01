@@ -398,7 +398,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Au cours des trois dernières semaines, je vous ai parlé des grands concepts de *Sombrelande*. Aujourd’hui, je vais viser un peu moins haut. Chaque travail de conception renferme un millier d’histoires et d’anecdotes. Pour cet article, j’ai donc décidé de parcourir la liste de l’extension et de vous parler de différentes cartes, au gré de ma fantaisie.
+
+</div>
 
   
 

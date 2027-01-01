@@ -96,7 +96,11 @@ render_recovery:
   - Treetop Bracers
   occurrences: 15
 ---
+<div class="drop-cap">
+
 We've talked a lot about picking a side in the Mirran-Phyrexian war these past months. The *Mirrodin Besieged* Prerelease had you pick a side, [Game Day](/en/events/2009/gameday-facts/world-wide-game-day) and [War Leagues](/en/articles/seriousfun/2011/02-22-double-dipping) give you the opportunity to do it again, and we're now at the end of a theme week about it. When I heard that all this would be happening, though, I got to feel a little smug. You see, I picked a side months before the set came out.
+
+</div>
 
 I'm cheating a little bit, as I wasn't picking a side for the same reason. Let's start the story at about three quarters of the way through *Mirrodin Besieged* development. Lead developer Erik Lauer felt at the time that the two sides of the war didn't feel like they were pulling together as units well enough. Mike Turian and I were the two other core developers on his team, so he asked us each to pick a side, then spend a week with mini-teams we chose working on the commons and uncommons from that side to make them feel like more of a cohesive whole.
 

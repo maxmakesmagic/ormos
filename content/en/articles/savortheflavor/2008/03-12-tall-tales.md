@@ -88,7 +88,11 @@ archive_source:
   sha256: 9ad6ea2a9fa41a3d765c73e506bd33790ffd43d7e828b736c04fced1e10f2d42
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The Celts had their Fomorians. Norse people had Jötuns. The Welsh called them the Wrnach. The Bible mentions Nephilim. Jonathan Swift called them Brobdingnagians. Ultimately, it was the Greeks who supplied us with our word for them, via their word *gigantes*:
+
+</div>
 
 G I A N T S.
 

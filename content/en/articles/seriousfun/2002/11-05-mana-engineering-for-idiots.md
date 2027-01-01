@@ -76,7 +76,11 @@ archive_source:
   sha256: fc2c477876e20406e2f6eeb82e53dd0192727ec754d92b50d1fb92a4e5d838f0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 First off, today's Election Day. Get your butt out there and vote.
+
+</div>
 
 Second, don't take the article's title personally. Just because I despise infinite (or "arbitrarily large," if you're in the presence of Paul Barclay) mana engines, it doesn't mean I don't like you. Well, I suppose you're off on the wrong foot, but there's still hope for you. And that's why when Aaron assigned this week's theme, I didn't paste a whole bunch of rolled-up **Magic** cards end to end with superglue to form a delicate-but-rigorous noose and hang myself in front of my local Wizards of the Coast store. (Yes, we have one in Minnesota! At the Mall of America no less -- get your booster packs, lingerie, *and* Wisconsin cheesehead helmets, all at one convenient thousand-acre location! Just please don't tell the rest of us why.)
 

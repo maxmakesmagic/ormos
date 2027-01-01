@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/events/2014/gpsao14/sat_open.jpg)
 
+<div class="drop-cap">
+
 By the end of Saturday the roar of the crowd had quieted to a sustained rumbling. What had once been three hundred teams united by hopes of greatness were now divided into the happy 40 who made the cut to Day 2 and the remainder who would have to console themselves with their bad beat stories. Standing head and shoulders above the others is the team of Lucas Esper Berthoud, Paulo Ricardo Cortez and Walter Augusto Mechelewski Perez, the only team to put up a perfect 8-0 record. They have seven teams hot on their heels with 7-1, however, so they can't afford to rest easy.
+
+</div>
 
 Tomorrow, they will return to five more rounds of combat with fresh sealed pools. The four teams who stand atop the standings at the end of the swiss won't have any time to rest before they're thrown into team draft elimination rounds. Only one team can claim the title! Will it be the old guard or fresh faces? Will the title stay in Brazil or will a foreign team reign supreme? Tune in tomorrow to find out!
 
@@ -110,7 +114,11 @@ Tomorrow, they will return to five more rounds of combat with fresh sealed pools
 
 *by Josh Bennett*
 
+<div class="drop-cap">
+
 When your team has the two best players in your country on it, one of them a Hall of Famer and the other currently #23 in the Top 25 Player rankings, you start the tournament with a target on your back. Their third, Allison Abe, is no slouch. He's a Pro Tour semi-regular, Top 8'd the 2009 Grand Prix São Paulo, and joined Edel on Brazil's 2013 World **Magic** Cup team. They got their product and waited for the signal to begin.
+
+</div>
 
 The first order of business for our trio was cutting the unplayables from their pool while giving it a once-over. Edel flashed his teammates some good news - a [Prognostic Sphinx](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prognostic+Sphinx) next to a [Bident of Thassa](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bident+of+Thassa). Soon they were laying out the individual colors, trying to get a sense of the strenghts and weaknesses of each. Black had a standout [King Macar, the Gold-Cursed](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=King+Macar%2C+the+Gold-Cursed), but overall seemed to lack focus. Blue had a host of powerful cards but an uneven curve. Green was deep with plenty of aggressive creatures. Red had an aggressive bent but its casting costs would demand a heavy commitment to mountains. White had a thin heroic skeleton but was short on tricks.
 
@@ -137,7 +145,11 @@ Once they were done I managed to ask how they felt about their chances. "I was j
 
 *by Nate Price*
 
+<div class="drop-cap">
+
 We started things in style here in São Paulo, with the powerhouse team of Hall of Famer Paulo Vitor Damo da Rosa, 23rd ranked Willy Edel, and Edel's 2013 World **Magic** Cup teammate Allison Abe as our Kings of the Hill. Easily the most experienced team in the field, they represent three of the first names that pop into your head when you think of Brazilian **Magic**. Facing them down and looking to be the first trio to dethrone the Kings of the Hill are Daniel Pareto Gomes, Felipe Costa Rocha, and Helquer Sales de Miranda.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/events/2014/gpsao14/Rd1_table.jpg)  
 *Gomes, Rocha, and de Miranda have their work cut out for them against da Rosa, Edel, and Abe.*
@@ -213,7 +225,11 @@ With that, Gomes, Rocha, and de Miranda took over the King of the Hill spot, whi
 
 ### The Players
 
+<div class="drop-cap">
+
 It's your classic Pros-vs-Joes matchup here. Both teams are off to a 1-0 start, but Guimaraes, Weiss and Fraga are the big underdogs here. They're up against an Argentine powerhouse. You last saw Javier Luna in the Top 8 of the Sunday Super Series held at the Wizards of the Coast HQ. Sebastian Pozzo notched a GP Top 8 on home soil at GP Buenos Aires 2008. Nicolas de Nicola earned his GP Top 4 just last year at GP Santiago.
+
+</div>
 
 The deck breakdown is as follows:
 
@@ -271,7 +287,11 @@ Now that their match result was moot, Pozzo and Guimaraes shook hands and wished
 
 *by Nate Price*
 
+<div class="drop-cap">
+
 Here in Round 4, things are beginning to stratify a bit. With the lack of byes at Team Grand Prix, there isn't a massive influx of new players with perfect records to really mess around with a midday glimpse around the top tables.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/events/2014/gpsao14/Table1.jpg)  
 *Sebastian Pozzo, Javier Luna, and Nicolas De Nicola of Argentina are leading the way here in São Paulo.*
@@ -356,7 +376,11 @@ While all this had been going on, Romao had been doing his best to dance around 
 
 *by Nate Price*
 
+<div class="drop-cap">
+
 When you think of Brazilian **Magic**, the first name that leaps to mind in most cases is the Hall of Famer Paulo Vitor Damo da Rosa. It's easy to understand why. His numbers have been astronomical and his rise meteoric. He absolutely dominated the Pro Tour and Grand Prix circuit like few players before him had. He is, in every sense of the phrase, a Hall of Famer.
+
+</div>
 
 Past PV, I'm hoping that the next name that popped into your head was Willy Edel's. Edel is a bit of an enigma on the Pro Tour. He has been around seemingly forever, but he unfortunately often goes recognized as the Brazilian player who isn't PV. This belies his incredibly strong and steady performances, including six Grand Prix and four Pro Tour Top 8s and a number of other very near misses. It also fails to fully grasp just how important Edel has been to Brazilian **Magic**, and how different things would be if he had taken a different path.
 
@@ -421,7 +445,11 @@ It really is as simple as that. All he asks is that players play more and contin
 
 *by Josh Bennett*
 
+<div class="drop-cap">
+
 I managed to snag 2013 MOCS competitor Bruno Dias between rounds for a quick interview. Here's how it went down.
+
+</div>
 
 **You've been pretty busy lately. Tell me about the last few weeks.**
 
@@ -472,7 +500,11 @@ Well I just want to say, for me the best thing about **Magic** is the people inv
 
 *by Nate Price*
 
+<div class="drop-cap">
+
 This would be the first round that Tulio Jaudy, Guilherme Merjan, and Carlos dos Santos Esteves were the reigning Kings of the Hill. They had just come off of dethroning Hervas, Gaston, and Piratelli just one round ago, and they looked sharp. Jaudy had a great breakout event at Grand Prix Buenos Aires 2008 with an 18th place finish, even going on to secure himself a spot at Worlds in 2010. He most recently won a PTQ for Pro Tour *Journey into Nyx* but was unable to attend the Pro Tour. His teammates are two other very good Brazilian players who were actually pointed out by Willy Edel as players that I should keep my eye on. Facing them down this round are Nicolau Maldonado, Leonardo de Castro, and Henrique Bejgel.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/events/2014/gpsao14/Rd7_KotH.jpg)  
 *Esteves/Merjan/Jaudy on the left, Bejgel/de Castro/Maldonado on the right.* 

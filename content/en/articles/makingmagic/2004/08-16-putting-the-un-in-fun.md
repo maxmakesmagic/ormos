@@ -192,7 +192,11 @@ display_title: Putting the <i>Un</i> in Fun
 
 ![](https://i.ormos.uk/54/a8/54a80bde2976d1de88a6832c173625619a11deb3541b3a5d97f3c100ce424d18.jpg)
 
+<div class="drop-cap">
+
 Welcome to *Unglued* Week! You have no idea how long I've waited to say that. (I think my desire for *Unhinged* Week won't be quite as long a wait.) As this is a design column and I was the lead designer – well, the entire design team – for *Unglued*, it seems only appropriate to tell the story of *Unglued's* design. So just sit right back and you'll hear a tale, a tale of a fateful trip. That started… oops, sorry *Gilligan's Island* flashback. But seriously (okay, not that seriously, this is the *Unglued* design story column after all), here is how *Unglued* came to be.
+
+</div>
 
 ### Here Comes the *Un*
 

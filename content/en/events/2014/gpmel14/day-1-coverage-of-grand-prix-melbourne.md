@@ -263,7 +263,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 The Gods have spoken. 
+
+</div>
 
 Thassa, God of the Seas is making waves in the new Blue Devotion archetype that splashes white for newfound friend Ephara, God of the Polis and Detention Sphere. Newly immortalized Xenagos, God of Revels is wrecking havoc, granting his monstrous minions haste and "double strike". Erebos, God of the Dead continues to be backbreaking in the Mono-Black Devotion mirror match, switching off opposing Gray Merchant of Asphodels and even Heliod, God of the Suns and Purphoros, God of the Hammer have also made appearances. 
 

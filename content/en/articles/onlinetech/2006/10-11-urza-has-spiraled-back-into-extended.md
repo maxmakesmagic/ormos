@@ -925,7 +925,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hello, and welcome to another installment of Online Tech. Last week was an exciting one, because the preliminary events for the ***Magic** Online* World Championships qualifier were run. I was unable to shout them out in my column last week because I did not get this information in time, but fortunately Brian David-Marshall announced them last Friday and alerted the players who don’t log on to ***Magic** Online* daily to this awesome tournament. If you haven’t qualified yet, today is your last chance. You can find the event schedule [here](https://web.archive.org/web/20070320130321/http://www.wizards.com/default.asp?x=magic/magiconline/eventsmain#061005).
+
+</div>
 
 ![](https://i.ormos.uk/5e/26/5e26c943e120533bc98964e4afd77ea0c1c7cc76be9c8ea9f059d97266d710e5.jpg)
 

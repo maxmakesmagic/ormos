@@ -88,7 +88,13 @@ render_recovery:
   - Plains
   occurrences: 53
 ---
-![](https://i.ormos.uk/06/04/0604598b69ea55975577b35403c90fa203c73f9429c07a36b9cfee8dc2b8a1a4.jpg) These two players are still very much in the race. Dirk Hein is a veteran German player with some good results including a Top 8 in the Grand Prix Munich a few months ago. Emilio Campos Lopez is trying hard to defend his country in this Spanish Grand Prix.
+![](https://i.ormos.uk/06/04/0604598b69ea55975577b35403c90fa203c73f9429c07a36b9cfee8dc2b8a1a4.jpg)
+
+<div class="drop-cap">
+
+These two players are still very much in the race. Dirk Hein is a veteran German player with some good results including a Top 8 in the Grand Prix Munich a few months ago. Emilio Campos Lopez is trying hard to defend his country in this Spanish Grand Prix.
+
+</div>
 
 ### Game 1
 

@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 It is time to learn what cards are in the *Gatecrash* Intro Packs! Exciting! Each of the five *Gatecrash* Intro Packs comes with a ready-to-play sixty-card deck featuring a foil premium rare card (it's the one you can see in the pictures!), two sealed fifteen-card booster packs, a strategy insert, and a **Magic** "learn to play" guide. 
+
+</div>
 
 ### Orzhov Oppression
 

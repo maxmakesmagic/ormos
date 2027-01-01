@@ -59,7 +59,11 @@ archive_source:
   sha256: 2d34f5185ff41dea9c3a90a3b5726ad1c0539542979c84e1b8954b681c53fbce
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Steve Prescott's **[Thoughtweft Gambit](https://web.archive.org/web/20080613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtweft+Gambit)** from the *Shadowmoor* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/37/5f/375f86110e25c17a73afab56b27e330e9f3de7a57515c7d28c450bf9d1b6dced.jpg)
 

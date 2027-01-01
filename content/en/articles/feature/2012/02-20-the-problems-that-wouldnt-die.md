@@ -73,7 +73,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I've been around for the creation of many **Magic** sets. I led the development of *Dark Ascension*, ***Magic** 2012*, *Masters Edition IV*, *Archenemy*, and *Masters Edition III*. I served on the development teams for ***Magic** 2013*, *Innistrad*, *New Phyrexia*, *Mirrodin Besieged*, ***Magic** 2011*, *Worldwake*, and ***Magic** 2010*. I was part of the design teams for *Innistrad* and ***Magic** 2011*.
+
+</div>
 
 While each of the sets I listed had its own unique personality and challenges, I noticed several problems the lead developer of each of these sets faced every time. Unsurprisingly, I faced each of them during my trip through *Dark Ascension* development. Today, I'll lead you through some of them as well.
 

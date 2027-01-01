@@ -76,7 +76,11 @@ archive_source:
   sha256: 9817f0c4d831a88fc61f6338cb69564d11c3eb4fb0263cc2a014e3b217dd35fb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 [](https://web.archive.org/web/20050207000000/http://boards1.wizards.com/forumdisplay.php?s=&forumid=131)About three or four times a year I like to do a mailbag column, where I address a number of issues that have come up in e-mail sent to me. Today is a mailbag column of sorts, but with a twist (I do so love my twists after all). Today, I'm planning to look at a second place I go to get feedback, the threads to my articles. For those unfamiliar with what I'm talking about, if you scroll down to the bottom of any of my columns you'll find, next to a picture of [Merchant Scroll](https://web.archive.org/web/20050207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merchant+Scroll), the words “Discuss on the message boards.” That link takes you to a bulletin board thread (on the wizards.com bulletin boards) that discusses the column in question.
+
+</div>
 
 The threads are different from the e-mail in two important ways. First, unlike the e-mails, the message isn't intended directly for me. A writer in a thread is talking to the group. This allows them to be much less (let's call it) “friendly” in their tone. If they don't like something, there's usually nothing holding them back from saying exactly what they feel. Two, the entire board experience is very intertwined with the sense of community that has evolved around **magicthegathering.com**; topics introduced by one person can be picked up by others, and soon entire discussions have been created. That never happens in e-mail. (Okay, seldom happens.) 
 

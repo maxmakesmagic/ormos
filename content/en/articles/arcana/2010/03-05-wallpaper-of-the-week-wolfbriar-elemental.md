@@ -67,7 +67,11 @@ render_recovery:
   - Wolfbriar Elemental
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Chippy's Wolfbriar Elemental art from *Worldwake*. Enjoy.
+
+</div>
 
   
 

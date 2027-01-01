@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 11
 ---
+<div class="drop-cap">
+
 This past weekend gave us the first appearance of *Scars of Mirrodin* in heavy-fisted Constructed competition. The fur flew. Mana was Leaked. New planeswalkers appeared, and Top Decks-featured preview cards once again kicked butt.
+
+</div>
 
 But most of all, [Primeval Titan](https://web.archive.org/web/20101007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan)s rumbled through the Red Zone, turning it green with all their combat-[Cultivate](https://web.archive.org/web/20101007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cultivate)d lands.
 

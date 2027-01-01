@@ -79,7 +79,11 @@ render_recovery:
   - Sword of Vengeance
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Hello! We're kind of busy around here, what with all the [Players Championship](/en/events/2012/tpc12/watanabe-wins-magic-players-championship) and [guild-choosing in Planeswalker Points](/en/articles/feature/2012/08-31-choose-your-guild). And *Return to Ravnica* previews are going to start this weekend at PAX Prime! So today's Arcana is going to be pretty quick. Check out [Akroma's Memorial](https://web.archive.org/web/20120831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%27s+Memorial) from ***Magic** 2013* and *Future Sight*.
+
+</div>
 
 ![](https://i.ormos.uk/e1/2d/e12d4d4b30f7e07df3d7f54529bbb05a61237717acaa19f5db4aae1553eb9c2b.jpg) 
 

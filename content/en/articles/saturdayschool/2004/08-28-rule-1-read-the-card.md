@@ -76,7 +76,11 @@ archive_source:
   sha256: ec6580b6e6115852dc9c3d588749079fdf91096dd3a0edeff72104f0291c5421
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Today we're staying inside, and after our normal Q&A session we're going to say hello to a new student.
+
+</div>
 
 First I'd like to talk about [last week's column](/en/articles/saturdayschool/2004/08-21-math-q-a-and-our-first-field-trip). I asked our principal (one could say “editor”, but that doesn't fit the theme) for a message board thread starting last week. I want to hear from the class regarding how Saturday School was going as well as glean ideas that might be useful. In particular, I took a very relaxed approach to the answers (putting flavor over form) and wanted to gauge the response. Last week set a good bar, and you'll find this and later columns will retain some of the friendly banter but also have an injection of more specific rules references. Ultimately, what I'm after is helping you not only read the rulings, but also retain the information, and I'll use all sorts of devices to accomplish that goal.
 

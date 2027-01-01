@@ -79,7 +79,11 @@ archive_source:
   sha256: a4dca912cd08b001b54bcd337907dc9275109050860edf5210954eafc0d5e970
 render_recovery: []
 ---
+<div class="drop-cap">
+
 **Magic**'s May 2008 large set, code-named "Jelly" and the first set of the "Jelly / Doughnut" block, is called *Shadowmoor*.
+
+</div>
 
 ![Shadowmoor Logo](https://i.ormos.uk/0c/9d/0c9d85635bc1e736d895f5fda2b83edd89993441a31ca1a302473dcf7aa17a4b.jpg)
 

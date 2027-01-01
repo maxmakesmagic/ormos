@@ -159,7 +159,11 @@ render_recovery:
   - Armada Wurm
   occurrences: 126
 ---
+<div class="drop-cap">
+
 This past weekend, I played in the *Return to Ravnica* Prerelease at the [Compleat Strategist in Manhattan](http://www.thecompleatstrategist.com/) and I had an absolute blast. I saw friends who I haven't seen since the ***Magic** 2013* Prerelease this summer, I had to make a lot of difficult (and interesting) choices when I was building my deck, and almost every game I played was close. To top it all off, I won six packs, so now I can draft twice this week. 
+
+</div>
 
 Hopefully, those drafts will be enough to hold me over until I'm able to pick up the boxes I preordered for this weekend...
 

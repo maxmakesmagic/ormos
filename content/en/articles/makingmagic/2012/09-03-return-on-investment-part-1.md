@@ -83,7 +83,11 @@ archive_source:
   template: drupal
   sha256: 4c14699100246e572cd08bd687ee45bcdda6191856c55ae2ee4c582fc3fc1c89
 ---
+<div class="drop-cap">
+
 Welcome to the first *Return to Ravnica* Preview Week. Players have been clamoring for news about our fall set, where we return to one of our most popular worlds ever. Finally, I get to start talking about it. If you are unfamiliar with the design of the original *Ravnica*, I suggest you take a quick peek at my columns about the design of that set from seven years ago ([Part I](https://web.archive.org/web/20120903000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr192), [Part II](https://web.archive.org/web/20120903000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr193), and [Part III](/en/articles/makingmagic/2005/09-19-city-planning-part-iii)) as today's column assumes you are familiar with that block. I have lots to tell (so much so that this is going to be a multi-part column) and a preview to show off, so let's get started.
+
+</div>
 
 ![](https://i.ormos.uk/42/73/4273750d66ac18753892b7c18a402f3f7b11e646a61152bcb3dc722782fbd09f.jpg)
 

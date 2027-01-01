@@ -67,7 +67,11 @@ archive_source:
   sha256: e0e0c1abec248b8366aeeb30e7173f9658faf4e13ce288332eb8ade79ecf90d9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When I first saw [Erebos, God of the Dead](https://web.archive.org/web/20130919000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erebos%2C+God+of+the+Dead) I was stunned. 
+
+</div>
 
 ![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/ct/ct265_erebos.jpg)
 

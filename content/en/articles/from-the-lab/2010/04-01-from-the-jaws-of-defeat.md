@@ -147,7 +147,11 @@ render_recovery:
   - Degavolver
   occurrences: 104
 ---
+<div class="drop-cap">
+
 Hello and welcome to Day Four of the massive *Rise of the Eldrazi* preview period. As I explained a couple weeks ago, I love spring, and I love it even more when the annual spring **Magic** set is released. This year's spring set is, happily, not a small set but a full-blown large one, featuring all new design and mechanics and such. For more information on this separation between Rise of the Eldrazi and the other two sets in the *Zendikar* block, check out [Mark Rosewater's article](/en/articles/makingmagic/2010/03-29-on-the-rise-part-i) from a couple days ago.
+
+</div>
 
 One aspect that *Rise of the Eldrazi* shares with both *Zendikar* and *Worldwake* is, obviously, the setting. If my memory serves right, the Eldrazi themselves are mega-badasses that annihilate everything in their path, and now they've put Zendikar at the top of their "Planes to Crush" list. (And if my memory serves wrong (bad memory!) I'd recommend reading the super flavorful [feature article](/en/articles/feature/2010/03-29-the-eldrazi-arisen) from this week, written by Vorthos vigilante Doug Beyer.)
 

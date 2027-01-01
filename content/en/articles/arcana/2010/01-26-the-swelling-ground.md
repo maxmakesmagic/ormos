@@ -85,7 +85,11 @@ render_recovery:
     card text.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 In yesterday's feature article, Tim Willoughby showed off the upcoming *Worldwake* card Groundswell. Check it!
+
+</div>
 
 ![Groundswell](https://i.ormos.uk/d7/4b/d74b7377f731d6e2d81b8f4888eeb71ad5139e51d9cf5fab3ad998a683842dd4.jpg "Groundswell") 
 

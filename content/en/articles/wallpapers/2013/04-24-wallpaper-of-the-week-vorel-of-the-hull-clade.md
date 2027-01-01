@@ -70,7 +70,11 @@ archive_source:
   sha256: 91b7af0efcc99a7e417f574f57d083f158e2e8cc263530fcec6e97756f3e781c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Mike Bierek's Vorel of the Hull Clade from *Dragon's Maze*. Enjoy.
+
+</div>
 
 [![Vorel of the Hull Clade](https://i.ormos.uk/55/d6/55d6c493dfabf076ab2ec4f83ff17f0d6561e725df107dd2e8955b710b9ea8e3.jpg)](https://i.ormos.uk/68/ee/68eecf755d1c2ff0cf05574f208f1b687dee5b161e5c711166f2b7bb93b28e63.jpg)
 

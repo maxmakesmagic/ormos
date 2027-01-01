@@ -76,7 +76,11 @@ render_recovery:
   - Putrefy
   occurrences: 32
 ---
+<div class="drop-cap">
+
 Round 4 and now everybody gets to play. One of the interesting and welcome tidbits from this Grand Prix is that there are a number of Russian players present today. Denis Tagunov's profile for the Moscow 9th Edition was singled out for some mirth by the rest of the world team, but he went on to vindicate his appearance by making the quarter-finals of that event. At Hasselt he's been thrown straight into the fire though as his fourth round opponent is possibly one of the best limited players in the world: Anton Jonsson from Sweden.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/2b/70/2b705faac5b777890e022886ffd182fd4fe8a86d766d67c1920d4a6c5803ba53.jpg"></div><div><i>Denis Tagunov perfects his scowl</i></div></td></tr></tbody></table>
 

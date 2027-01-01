@@ -71,7 +71,11 @@ render_recovery:
 ---
 ## Singleton ideas for Artifact Week
 
+<div class="drop-cap">
+
 First off, sorry about constantly saying “this weekend” [last week](/en/articles/intotheaether/2005/02-22-betrayers-ink-eyes-and-wotc-elf) when talking about the *Betrayers of Kamigawa* Release Events. Sometimes writing articles in advance can really mess up a person's head. Rest assured the [Release Events](/en/articles/magiconline/2005/02-04-betrayers-of-kamigawa-release-events) really are *this* weekend. Honest.
+
+</div>
 
 One of the things I didn't touch on when focusing on the many Premiere Events, Premiere Leagues, Drafts, etc. during this weekend's fun is the fact that you also can begin playing with *Betrayers of Kamigawa* in your Constructed decks. In fact, since *Betrayers* officially went on sale yesterday for ***Magic** Online*, many of you are probably already beginning to add wicked Ninja action to your decklists.
 

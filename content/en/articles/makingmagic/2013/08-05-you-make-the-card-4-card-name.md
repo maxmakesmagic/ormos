@@ -70,7 +70,11 @@ archive_source:
   sha256: 7b8745203bb4b46fa8c25795a61a065b50b3948ba7386afef1123e54f940c3c9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to You Make the Card, the process whereby YOU, the readers of DailyMTG.com, work together to design a **Magic** card, to be printed in a future set. Last time, you all voted on which sketch you'd prefer to see turned into a finished painting. We're still waiting on Matt Stewart, the artist, to finish the final art. But we don't have to just sit around; there's work to do! 
+
+</div>
 
 ![](https://i.ormos.uk/d8/7a/d87a583742f70db68df858b09992c4e51b1c2aab209f87200d351dbf00210227.jpg)  
 

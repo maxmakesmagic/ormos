@@ -84,7 +84,11 @@ render_recovery:
   - Stoneforge Mystic
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Welcome to the end of Modern Week. This is a week that is near and dear to my heart; not only was I a central figure in getting Modern pushed out into the real world, I was the one who pitched the idea of the theme week. I have written twice before about Modern; [the first time](/en/articles/latestdevelopments/2011/05-27-a-modern-proposal) I introduced the format for use at the **Magic** Online Community Cup, and [the second time](/en/articles/latestdevelopments/2011/05-27-a-modern-proposal) I discussed the results of that and announced that the format of [Pro Tour Philadelphia](/en/events/2011/ptphi11/estratti-starts-modern-revolution-in-philly) was changed to Modern. Since then, we had the Pro Tour, and a few cards were added to the banned list. Today's article is a third update in that series.
+
+</div>
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/33/1f/331fe3fd8f05f7c2eb44236b45d73705c60eee0d3f12db4a16d6152ef7ea4640.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Pro Tour Philadelphia Champion Samuele Estratti and friends.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 

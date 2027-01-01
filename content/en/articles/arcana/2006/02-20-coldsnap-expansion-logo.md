@@ -79,7 +79,11 @@ archive_source:
   sha256: c7314df8fcfa480f7e04505b81fa76c705ca1e1542d3ba8354201e6e71bd608a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In less than four months, you'll be playing in a *Coldsnap* prerelease event -- one of the most unique experiences you'll ever have playing **Magic**. Imagine returning to a time of **Magic**'s infancy, uncovering Dominarian secrets and characters of legend once thought lost to the march of glaciers.
+
+</div>
 
 So... wanna see the expansion logo?
 

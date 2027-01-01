@@ -52,7 +52,11 @@ render_recovery: []
 ---
 ![](http://media.wizards.com/images/magic/tcg/products/mbs/ekn1rf1v32_en.jpg)
 
+<div class="drop-cap">
+
 Welcome back to "On the Mirrodin Site," where we show off some of the recent highlights from the [Mirrodin Site](https://web.archive.org/web/20110424233051/http://www.wizards.com/magic/mirrodin/).
+
+</div>
 
 This week, we'd like to draw your attention to the fact that *Mirrodin Besieged* is having its [Prerelease](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) next week. How does that relate to the Mirrodin Site? Simple: The Mirrodin Site is previewing cards from *Mirrodin Besieged*!
 

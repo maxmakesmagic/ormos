@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 18
 ---
+<div class="drop-cap">
+
 Breaking symmetry is a beautiful thing.
+
+</div>
 
  
 

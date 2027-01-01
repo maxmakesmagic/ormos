@@ -86,7 +86,11 @@ render_recovery:
 ---
 <table><tbody><tr><td>&#10;			<p> </p>&#10;&#10;			<ul><li>Building on a Budget is dedicated to making decks that cost 30 tickets or less on <b>Magic</b> Online. Weekly deck testing is done using <b>Magic</b> Online. All prices quoted in this article are taken from the <b>Magic</b> Online buyers and sellers rooms!</li>&#10;				<li>This week's deck is the third <a href="https://web.archive.org/web/20070129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+of+Wits">Battle of Wits</a> evolution. The first, starting with <i>Dissension</i>, can be found <a href="/en/articles/buildingonabudget/2006/07-03-battle-of-wits-budget-dissension-stylin"><b>here</b></a>. The second, with <i>Coldsnap</i>, was in two parts. They can be found <a href="/en/articles/buildingonabudget/2006/10-16-battle-of-wits-minus-100-degrees-part-1-of-2"><b>here</b></a> and <a href="/en/articles/buildingonabudget/2006/10-23-battle-of-wits-deep-freeze-part-2-of-2"><b>here</b></a>. You're reading the <i>Time Spiral</i> update!</li>&#10;				<li>The format? Standard. This includes 9th Edition, <i>Ravnica</i>, <i>Guildpact</i>, <i>Dissension</i>, <i>Coldsnap</i>, and <i>Time Spiral</i>.</li>&#10;				<li>243 cards of pure fun!</li>&#10;			</ul></td>&#10;		</tr></tbody></table>
 
+<div class="drop-cap">
+
 Welcome back to Building on a Budget! For those who are new to the column, welcome for the first time to the Building on a Budget [Battle of Wits](https://web.archive.org/web/20070129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+of+Wits) evolution! Each set release, I take a budget build of [Battle of Wits](https://web.archive.org/web/20070129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+of+Wits) and update it with the newest cards and technology available. There have been a lot of changes since the last iteration of the BoaB BoW Deck, especially in abbreviation tech, so let's get down to business.
+
+</div>
 
 ![Battle of Wits](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battle+of+Wits)
 

@@ -59,7 +59,11 @@ archive_source:
   sha256: 8a10ec1f66feaa5e7a5017a5ee61adcc6bfe703b7335bac379cc1f86bf0d25b3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Aleksi Briclot's **[Thoughtseize](https://web.archive.org/web/20071102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)** from the *Lorwyn* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/d5/fe/d5fe6d1c4e599ca61cd961ceb935b104c63497813b479063cc2615d1350a7a97.jpg)
 

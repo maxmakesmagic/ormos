@@ -76,7 +76,11 @@ archive_source:
   sha256: f2d093c77f9a5bab3fd9b667facf1166d5057f6ce17eb2bc58b31cba8fd923f8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I don't expect you to have heard of me. I'm Jennifer "Tifa" Meyen, founder and organizer for the [Lady Planeswalkers Society](https://www.facebook.com/groups/103040043116452/), assistant brand manager for **Magic**, and [a cohost](/en/articles/feature/2012/12-11-dailymtg-com-podcast-6) on the [DailyMTG.com Podcast](https://web.archive.org/web/20130429180828/http://www.wizards.com/Magic/magazine/Downloads.aspx?tag=podcast&description=Podcast) with [Trick Jarrett](https://web.archive.org/web/20140325203011/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Trick%20Jarrett) and Michael Robles. As I have a Creative Writing degree, I'm pretty excited for the opportunity to write my first article for you and I hope it's not the last. 
+
+</div>
 
 ![](https://i.ormos.uk/27/d4/27d42485916e32686338cdbd1ba45ebb933bf0b1ecf2eed599a9cf66a747bb42.jpg)
 

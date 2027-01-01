@@ -59,7 +59,11 @@ archive_source:
   sha256: 0841a53199582cef514772ea6e8c975d757b5b30f7e2974a69abbf21064e3ca7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Franz Vohwinkel's **[Magus of the Moon](https://web.archive.org/web/20070713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Moon)** from the *Future Sight* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/1f/6d/1f6d12fbc04d3104b544eb9778a184c0f30562da53485d941967d528976fed2f.jpg)
 

@@ -71,7 +71,11 @@ archive_source:
   sha256: 4bb677c1e7b77b7240812bb3cf7e42162cb0d48c9e2b822ba20648a92a0a1bc8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Stories are told of boosters with all rares, or all foil premium cards. But those stories are strictly rumors. Legends. Tales told by an idiot, full of sound and fury, signifying nothing.
+
+</div>
 
 Until now.
 

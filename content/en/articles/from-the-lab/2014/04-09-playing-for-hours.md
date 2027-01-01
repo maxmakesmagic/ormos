@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Hello laboratorians! We're kicking off *Journey into Nyx* previews this week, and I've got a pretty sweet one to share with you all. It's easily my favorite creature with heroic so far, taking the mechanic to a new and ridiculous level. Check out Sage of Hours.
+
+</div>
 
 ![](https://i.ormos.uk/0b/f1/0bf16dbfebac0ff8f17311921545dd0fd5f7b47a27b02aa8513a9aa9fe836cdc.jpg)
 

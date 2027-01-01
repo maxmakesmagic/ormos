@@ -132,7 +132,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to another edition of [Sketches](https://web.archive.org/web/20080520181337/http://www.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:)! Today we take a look behind the scenes of the creation of that uncastable instant from *Saviors of Kamigawa*, **Evermind**. But first, some background on the artist, Matt Thompson.
+
+</div>
 
 ![Savage Beating art by Matt Thompson](https://i.ormos.uk/c6/2f/c62f9998584dbbdda5574cacc6589b7c81f43d3888c547dfb2423192d152afe6.jpg)
 

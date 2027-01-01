@@ -84,7 +84,11 @@ archive_source:
   sha256: 45722339a1520c62d7b041855861bd8ae2547eeb7d79b1f2afa1af2efd308042
 render_recovery: []
 ---
+<div class="drop-cap">
+
 They stood in silence.
+
+</div>
 
  
 

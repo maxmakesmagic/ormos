@@ -76,7 +76,11 @@ render_recovery:
   - Talrand's Invocation
   occurrences: 9
 ---
+<div class="drop-cap">
+
 Let's talk Talrand.
+
+</div>
 
   
 

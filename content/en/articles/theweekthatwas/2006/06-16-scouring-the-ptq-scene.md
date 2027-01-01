@@ -769,7 +769,11 @@ render_recovery:
 
 <table><tbody><tr><td>&#10;<p><b>NEED A PTQ?</b><br> Do you want to earn an invitation and plane ticket to Pro Tour-Kobe? Find a Pro Tour Qualifier near you, get out and play – the season runs until August 27. </p><li><a href="/en/events/2006/kobe06/pro-tourkobe-06-qualifiers-4">North American Qualifiers</a></li>&#10;<li><a href="/es/events/2006/kobe06/pro-tourkobe-06-qualifiers">Latin American Qualifiers</a></li>&#10;<li><a href="/en/events/2006/kobe06/pro-tourkobe-06-qualifiers-2">Japan Qualifiers</a></li>&#10;<p></p>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 I was really hoping that this week's column would either be about me qualifying for Kobe or, at the very least, a story about my near miss in the final round of Swiss or Top 8. I did manage to attend the PTQ, which is better than my last attempt to qualify, but from there things took a turn for the worse.
+
+</div>
 
 I can't even blame it on the deck. I was pretty happy with the card pool I received, which featured Niv-Mizzet, Dimir Guildmage, and a couple of additional pingers. I quickly lost two rounds and was relegated to the sidelines to cheer on my Top8Magic.com intern Steven Sadin. Steve had also taken a first-round loss but never questioned that he was going to win the PTQ – and did not let himself down in that regard.
 

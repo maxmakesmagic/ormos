@@ -106,7 +106,11 @@ display_title: 'Unanswered Questions: <i>Theros</i>'
 
   
 
+<div class="drop-cap">
+
 When I was doing "[Six Hundred and Counting](/en/articles/makingmagic/2013/07-15-six-hundred-and-counting)" (every hundred columns, I look back and grade my previous hundred to allow newer readers a tool to figure out what to read in the archive), I realized that I had started a sub-column called "Unanswered Questions" that I had intended to keep up but had forgotten about. So, today, I am going to bring it back with a new installment, this one obviously all about the latest set—*Theros*. 
+
+</div>
 
 I posted the following tweet on Twitter:
 

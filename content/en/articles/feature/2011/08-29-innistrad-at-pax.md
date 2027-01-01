@@ -85,7 +85,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hundreds of excited **Magic** players got their first taste of *Innistrad* at the Ascend into Darkness party at this weekend's Penny Arcade Expo in Seattle, universally known as PAX. If you weren't among them, no worries! We'll walk through it and give you an idea what it was like. (If you *were* there, go ahead and scroll through this article looking for photos of yourself. Go on. You know you want to.)
+
+</div>
 
 ![](https://i.ormos.uk/6b/ab/6bab6899b5371636e92205b89c4a9228fedf694ed30a3fe6b237438287f88182.jpg) 
 

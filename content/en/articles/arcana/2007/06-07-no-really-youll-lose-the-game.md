@@ -73,7 +73,11 @@ render_recovery:
 ---
 <figure class="card-frame"><a><img alt="Slaughter Pact" src="https://i.ormos.uk/b2/7a/b27abbe05068aecc8554c17e078b9253786f009d69945956435f0c26664941fc.jpg"></a></figure>
 
+<div class="drop-cap">
+
 The templating team for a set is the group of people who decide how the cards should be worded. The *Future Sight* templating team had concerns about wording the [Pacts](https://web.archive.org/web/20070607000000/http://ww2.wizards.com/gatherer/index.aspx?term=pact&Field_Name=on&setfilter=Future%20Sight)—they wanted to make sure that the player appreciated the gravity of the "lose the game" drawback and remembered to pay it before moving on to that draw step. In fact, the very printing of the Pacts at all was at stake.
+
+</div>
 
 Recently, during a routine desk cleaning, Mark Rosewater happened upon this suggested wording of [Slaughter Pact](https://web.archive.org/web/20070607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slaughter+Pact). Lest snippets of wisdom like this be lost to the great Recycle Bin in the Sky (or actually, to the one next to the R&D pit at Wizards—R&D is moving desks around so there's lots of desk-cleaning going on), today we enshrine this particular Post-It gem of Mark's here in Arcana:
 

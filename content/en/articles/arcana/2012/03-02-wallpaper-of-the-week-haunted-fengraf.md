@@ -71,7 +71,11 @@ archive_source:
   sha256: 9973ef89f4a8f4752ee0d08e922efeb2e0de33caa9a81544b7ad78404c0392da
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Adam Paquette's spooky [Haunted Fengraf](https://web.archive.org/web/20120302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunted+Fengraf), from *[Dark Ascension](https://web.archive.org/web/20120302000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/darkascension)*. Enjoy.
+
+</div>
 
 <table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/6c/50/6c50f66a70aa9aa2e0ba2ef9aff75f6b886147003c28e29936c6b4032fe24233.jpg">&#10;							<img alt="Haunted Fengraf" src="https://i.ormos.uk/8c/1b/8c1b264cadb00a9f9eae76be8f2de33b9eb9b4b0c9bd40e121744194a51cf78c.jpg"></a>&#10;					</td>&#10;					<td> </td>&#10;					<td><div><div><img alt="Haunted Fengraf" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Haunted+Fengraf"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 

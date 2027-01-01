@@ -51,7 +51,11 @@ archive_source:
   sha256: 7a9b937cadcf06bf428dd9ab6456d0d3256c0bd65a430817b0da88b3cebf76c6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 M**agic: The Gathering** comes to PAX East in full force March 26-28. With the **Magic Online** Live Series, Super Friday Night **Magic**, a Grand Melee, a packed schedule of public events, and deck building seminars with Mike Turian, there's something for every **Magic** player.
+
+</div>
 
 Held in Boston, Massachusetts, PAX East is a three-day game festival for tabletop, videogame, and PC gamers.
 

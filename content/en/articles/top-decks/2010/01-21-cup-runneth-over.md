@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Last weekend I was reminiscing with Osyp Lebedowicz about the age of the Signet.
+
+</div>
 
   
 ![](https://i.ormos.uk/29/66/2966297a4d0085098e1d86327346b287e65f6e5453f7136a5b0d63e75f6a3a44.jpg)  

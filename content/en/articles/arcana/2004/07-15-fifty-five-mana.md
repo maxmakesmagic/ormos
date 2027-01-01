@@ -113,7 +113,11 @@ render_recovery:
     card text.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Back when [Aladdin's Lamp](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aladdin%27s+Lamp) was originally printed in *Arabian Nights*, "10" could not be typeset into one mana symbol. Instead, it was printed as ![5 Mana](https://i.ormos.uk/33/3c/333cbd82f68b5e306003b2955e517a94ffa7a3ea03087365c10afad540856dce.gif)![5 Mana](https://i.ormos.uk/33/3c/333cbd82f68b5e306003b2955e517a94ffa7a3ea03087365c10afad540856dce.gif).
+
+</div>
 
  ![](https://i.ormos.uk/0a/91/0a91732998580d253837230635ab35649e6205f28f745cc884329fdc55a19cd8.jpg)
 

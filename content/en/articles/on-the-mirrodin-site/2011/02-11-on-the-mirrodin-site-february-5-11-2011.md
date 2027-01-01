@@ -52,7 +52,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/ee/72/ee72aaef827110f9a28ab93e40de30a1f6bf9f473badc8b90d999bc9b47a0f8e.jpg)
 
+<div class="drop-cap">
+
 Welcome back to "On the Mirrodin Site," where we show off some of the recent highlights from the [Mirrodin Site](https://web.archive.org/web/20110523045952/http://www.wizards.com/magic/mirrodin/).
+
+</div>
 
 The Mirrodin Site continues to have daily updates. And among those updates are the occasional Field Report. On the Mirran side, both [Kessla of Temple Might](https://web.archive.org/web/20110523045952/http://www.wizards.com/magic/mirrodin/#!blog,920) and [Ria of Bladehold](https://web.archive.org/web/20110523045952/http://www.wizards.com/magic/mirrodin/#!blog,926) have updated. And for the Phyrexians, [Unctus of the Synod](https://web.archive.org/web/20110523045952/http://www.wizards.com/magic/mirrodin/#!blog,913) continues his story.
 

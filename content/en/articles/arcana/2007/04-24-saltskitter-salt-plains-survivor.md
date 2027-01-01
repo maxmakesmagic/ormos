@@ -82,7 +82,11 @@ render_recovery:
   reason: The archived link runs JavaScript. The preview kept its text.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 While*Future Sight* timeshifted cards tell the story of **Magic's** possible futures, the set's other cards tell the continuing story of a plane in recovery. Dominaria is not yet flourishing, by any means; its plains are still dusty wastes continually eroded by salt-spiked winds. But in the years since the departure of the false god Karona, some creatures have found ways to adapt, and even thrive, in these harsh conditions.
+
+</div>
 
 ![Saltskitter_640](https://i.ormos.uk/07/34/073489696d250ee1d094157cad3029b0984a0c94450081da1326696f050dd52d.jpg)\
 *Saltskitter art by Chippy*

@@ -494,7 +494,11 @@ render_recovery:
 
 ![Rule-bending cards](https://i.ormos.uk/90/d7/90d74bdd9d54504076054759f3b17eefb88bed55a8db4d57a81893cecd09cba6.jpg)
 
+<div class="drop-cap">
+
 The **Magic** game has an illustrious history of breaking its own rules. That’s one of the most fun aspects of the game: nothing is sacred and anything can change. This philosophy was immediately established in Alpha when a seemingly crucial rule like “You lose the game if you have 0 life" was smacked around by Lich. Stasis said untap steps didn’t exist, which is tough because players usually need those. Rolling Stones says Walls can attack. Vernal Equinox says enchantments can be played on your opponent’s turn. How much crazier can you get than that?! Just wait . . . 
+
+</div>
 
   
 ![Mana storage cards](https://i.ormos.uk/45/94/45945d15d7026f1b12fa1aa6067cbe4f0c74baee65635a8b5c308267e2edce6f.jpg)

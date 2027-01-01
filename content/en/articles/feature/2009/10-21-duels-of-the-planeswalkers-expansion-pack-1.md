@@ -76,7 +76,11 @@ render_recovery:
   - www.duelsoftheplaneswalkers.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 On October 21, **Duels of the Planeswalkers** is launching an expansion to challenge your **Magic** skills, and this time we've brought along a dragon! And not just any dragon, but Nicol Bolas, a planeswalker dragon and everyone's favorite bad guy. Why? Because there are a lot of you, and we couldn't find anyone else tough enough to handle the job. At the time I'm writing this, there are about 250,000 people who have purchased **Duels of the Planeswalkers**, and that certainly warrants Nicol Bolas's attention.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/features/feature61a_bolas.jpg)  
 

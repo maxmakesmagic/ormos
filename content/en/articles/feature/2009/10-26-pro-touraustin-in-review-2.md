@@ -52,7 +52,11 @@ archive_source:
   sha256: 0de139a01819a0f63e3348060715fa1214a8589059f8dce9dc4e3c41bdf4bb97
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The 2009 **Magic** Pro Tour showcased big names and big plays at [Pro Tour–Austin](https://web.archive.org/web/20091026000000/https://magic.wizards.com/en/events/coverage/kibler-completes-comeback-austin-victory), and now it's time to see how the dust has settled. Austin showcased the best players in Extended and *Zendikar* Booster Draft. What decks emerged from the new Extended as the top dogs? Is combo the way to go, or is aggro a better choice? Paul Jordan crunched the numbers for all the major deck archetypes. If you're looking for the hard numbers on what beat what, you won't want to miss it.
+
+</div>
 
 *   **[Feature: Pro Tour–Austin Extended Metagame Analysis](/en/articles/feature/2009/10-26-pro-touraustin-metagame-breakdown)**
 

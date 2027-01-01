@@ -68,7 +68,11 @@ archive_source:
   sha256: 002b73d2dd36662483cfeec14639e11b97979b2ec23259a43288d554159aa627
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In April of this year, we crossed an important milestone for **Magic**. This milestone is something that many players wouldn't realize, at least not directly, and yet it is vitally important. As of April 2014, we have more than 5,000 active judges helping make and keep the **Magic** community awesome!
+
+</div>
 
 With 5,000 judges around the world, there has never been a better time to join the judge program! Here are a few resources that can help you along the way:
 

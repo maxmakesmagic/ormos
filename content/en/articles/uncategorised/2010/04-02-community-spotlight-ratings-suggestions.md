@@ -50,7 +50,11 @@ archive_source:
   sha256: f5c53a071ff3b06df6eaca8562a0fdba82be3cc9d5ace053e8cc15fe567c76dc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As you know, **Magic** uses the Elo system for its DCI ratings. You might not be aware that it's named after its creator, [Arpad Elö](http://www.chessbase.com/newsdetail.asp?newsid=1160), who invented it for chess. That's not all that relevant, but we thought we'd throw you some free information. You're welcome! Incidentally, that means it's just "Elo", not "ELO". ELO is Jeff Lynne's old band, which did a number of songs on the soundtrack to *Xanadu*. It's possible that we're getting off track from today's topic, which is the [complex formula](https://web.archive.org/web/20100402000000/http://www.wizards.com/dci/main.asp?x=mtg_dci_ratings_expl) that calculates ratings.
+
+</div>
 
 From time to time, people propose changes to the system. Many years ago, the DCI went with "Variable-K", allowing bigger tournaments to have bigger effects on ratings. For some background on the Elo system as it applies to **Magic**, Jeff Till's [Getting To Know Your DCI Rating](http://www.starcitygames.com/php/news/article/9198.html) on Star City Games covers the basics.
 

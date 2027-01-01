@@ -135,7 +135,11 @@ render_recovery:
 
 *Note to the gentle reader: The views in this article do not necessarily reflect the views of Wizards of the Coast or its employees. I am laying out an opinion that I think bears discussion – on the message boards, on other Internet sites, at local stores, and perhaps even within the DCI. Wizards is under no obligation to care what I say on the matter. They’re big boys and girls, and they’re the ones whose salaries are on the line when they make decisions on these matters. Keep that in mind as you read this.*
 
+<div class="drop-cap">
+
 I don’t often do “issue” pieces. But this has been on my mind for a while, and I’d be interested to hear the conversation it sparks. We’ll return to funky decks and formats next week – though in a very serious way, this article is about those kinds of formats and decks.
+
+</div>
 
 ![](https://i.ormos.uk/51/91/5191b642b4e48c71fa3f59eaaa3aafa02adb759c44d7b300aeda11a85fa1cbd0.jpg)
 

@@ -70,7 +70,11 @@ archive_source:
   sha256: f7db9224a6b73aa853cf2ffaefbbf9255c7c2e43dea97da21d2c95c9ca018ea1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to Decks of the Week! The first installment of the new year wraps up the San Diego PTQ season and showcases the first set of decks from the Extended season for Pro Tour–San Juan, which began January 2. We also have a slew of **Magic Online** decks, including the first online Extended PTQs for San Juan.
+
+</div>
 
 *   **Pro Tour–San Diego Qualifier (*Zendikar* Booster Draft)**
 

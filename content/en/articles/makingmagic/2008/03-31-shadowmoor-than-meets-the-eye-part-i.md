@@ -132,7 +132,11 @@ display_title: <i>Shadowmoor</i> than Meets The Eye, Part I
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to the first *Shadowmoor* Preview Week. Yes, it's *finally* time to start talking about the first ever large set not to come out in fall. (Okay, *Legends* and *Ice Age* were big sets and they came out during the summer, but *Shadowmoor* is definitely the first non-fall large set since *Mirage* began the whole modern-era block thing.) I've been holding in all the cool info about this set / block for over a year and I'm bursting at the seems to start talking about it. Also, before I'm done today I'll have a new, shiny preview card for you all to salivate over. Not just yet though. Give me some time to set the scene up first.
+
+</div>
 
 ### Team Players
 

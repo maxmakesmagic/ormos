@@ -60,7 +60,11 @@ archive_source:
   sha256: 3edc03d0cca2136c88f24650ebe1c1e45502452a4b016589c69cf3d20dad59e2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Congratulations to Marc Lalague for winning Grand Prix Anaheim! With his win, Marc secures an invitation to Pro Tour *Return to Ravnica*. Find a [PTQ near you](/en/articles/feature/2012/03-15-qualifiers-for-pro-tour-return-to-ravnica-in-seattle) for a chance to join him in Seattle this October. To give you some ideas of what is being played, check out these Top 8 decklists from some of the recent PTQs (including those on **Magic Online**)!
+
+</div>
 
 *   **Pro Tour *Return to Ravnica* Qualifier Season (Standard)**
 

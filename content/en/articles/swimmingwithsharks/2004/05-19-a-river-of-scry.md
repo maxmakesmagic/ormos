@@ -547,7 +547,13 @@ render_recovery:
   - brian@fightlikeapes.com
   occurrences: 1
 ---
-![](https://i.ormos.uk/45/7c/457cd58d21ce476910a327d2281800d94e55211c52cf6c31208586550bc7ff72.jpg) So how do you like Scry? Mark Rosewater introduced the mechanic in [his Monday column](/en/articles/makingmagic/2004/05-17-scry-me-a-river) with a peek at Magma Jet. I am a big fan of this mechanic and I hope that the unrevealed cards that exploit this new mechanic are as useful as Monday's preview card. Scry generates no card advantage but is the epitome of card selection, an often overlooked component of the game. It allows you to push past dead draws finding lands when needed and shipping them to the bottom of your deck when they are not. The idea that this nifty little effect is part of an inexpensive and useful removal spell is very exciting and bodes well for the new mechanic. Wouldn't it be great if there was a Counterspell that had Scrying? Or a Disenchant? Or Wrath of God? 
+![](https://i.ormos.uk/45/7c/457cd58d21ce476910a327d2281800d94e55211c52cf6c31208586550bc7ff72.jpg)
+
+<div class="drop-cap">
+
+So how do you like Scry? Mark Rosewater introduced the mechanic in [his Monday column](/en/articles/makingmagic/2004/05-17-scry-me-a-river) with a peek at Magma Jet. I am a big fan of this mechanic and I hope that the unrevealed cards that exploit this new mechanic are as useful as Monday's preview card. Scry generates no card advantage but is the epitome of card selection, an often overlooked component of the game. It allows you to push past dead draws finding lands when needed and shipping them to the bottom of your deck when they are not. The idea that this nifty little effect is part of an inexpensive and useful removal spell is very exciting and bodes well for the new mechanic. Wouldn't it be great if there was a Counterspell that had Scrying? Or a Disenchant? Or Wrath of God?
+
+</div>
 
 Well, actually there is…sort of. (Cue the preview card)
 

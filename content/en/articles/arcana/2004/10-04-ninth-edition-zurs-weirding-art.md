@@ -89,7 +89,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 You chose rk post's sketch for [Zur's Weirding](https://web.archive.org/web/20041004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zur%27s+Weirding) during the [Selecting *Ninth Edition*](/en/articles/selecting9e/2004/09-20-selecting-ninth-edition-wrap-up) promotion. How'd you like to see the fruits of rk's labor?
+
+</div>
 
 First, the sketch again:
 

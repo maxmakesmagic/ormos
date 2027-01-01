@@ -95,7 +95,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 My friend Jesse has been running a fun deck since *Zendikar* that I have wanted to share for a while. Jesse started with our group and found the decks he was used to playing weren't going to work. Jesse and his group of friends played a more cutthroat casual game with combos going off quickly, and the power level in most decks was pretty high. In our group, Jesse found a slower-paced game with the power level much lower than what he was used to. If he stayed with his usual decks, we would have been blown out regularly. Rather than try to drag us up to what his group was doing, Jesse embraced the different attitude and took advantage of it. He built the decks that were crazy theme decks or had off-the-wall ideas. The kind of decks that would get blown out in his old group, but got great laughs in our group. 
+
+</div>
 
 With Jesse, you are never sure what you're going to get. In one game he'll play an all-common burn deck. In the next, it'll be [Thallid](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thallid)s. [Homarid](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Homarid)s is another favorite. [Jaya Ballard](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jaya+Ballard%2C+Task+Mage) has been his favorite commander for a while. Jesse will play a Duel Deck right out of the box. He appreciates a crazy combo and chaotic board states are what he loves. Jesse owns a copy of every *Planechase* card ever made and we try to take advantage of that regularly. 
 

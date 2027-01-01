@@ -98,7 +98,11 @@ render_recovery:
   - Plague Sliver
   occurrences: 10
 ---
+<div class="drop-cap">
+
 Welcome to ***Magic** 2014* Preview Week. This week, we'll be taking a peek at the new core set, and I'll be talking in detail about a popular mechanic that is returning. (If you've been reading the Internet or even just the title of this column, you should have a good idea what that mechanic is.) I'll introduce the design team, show you a preview card, give you a little history, and then answer some questions I've been getting about you know what. 
+
+</div>
 
 ![](https://i.ormos.uk/8d/e7/8de738a9337b6046f64f7a6b7be4904573f662867b592eccbe2083cb6cc17359.jpg) 
 

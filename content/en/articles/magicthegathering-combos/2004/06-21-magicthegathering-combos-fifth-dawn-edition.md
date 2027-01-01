@@ -1074,7 +1074,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to the next installment of [magicthegathering.combos](/en/articles/magicthegathering-combos)! This time I'll be focusing on *Fifth Dawn*, which has turned out to be chock full of synergies for the combo lovers out there. These are ideas that tickle my fancy, and will come from things I've seen, read or cooked up on my own. Hopefully you'll find them fun too and maybe inspire some cool deck ideas.
+
+</div>
 
 ![MagicTheGathering.Combos](https://i.ormos.uk/95/92/959204b3500e8c4d47ee906b818ce2db2293583ead342b9cc65f70f0ad37315d.jpg)
 

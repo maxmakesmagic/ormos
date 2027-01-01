@@ -114,7 +114,11 @@ render_recovery:
   - Thoughtseize
   occurrences: 78
 ---
+<div class="drop-cap">
+
 Continuing from the theme of Life from the Loam and Faithless Looting as a shell, I want to discuss a Legacy deck I built last week that I'm particularly excited about. 
+
+</div>
 
  ![Borborygmos Enraged](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Borborygmos%20Enraged&options=) 
 

@@ -79,7 +79,11 @@ render_recovery:
 
 ### ![](https://i.ormos.uk/6d/3b/6d3b75c8b6a0f470c865b11bb51ef0f1b97bf9acc61663dc4bebed8a13359a48.jpg)Elemental Thunder
 
+<div class="drop-cap">
+
 The "Elemental Thunder" deck packs big creatures that become more powerful with every move your opponents make. Everyone will wince as you put creature after creature onto the battlefield, each with the potential to single-handedly defeat an opponent in a few turns.
+
+</div>
 
 You will want to cast your big creatures early and often. [Smokebraider](https://web.archive.org/web/20090831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smokebraider), [Rampant Growth](https://web.archive.org/web/20090831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampant+Growth), and [Search for Tomorrow](https://web.archive.org/web/20090831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Search+for+Tomorrow) all give big boosts to your mana production. Use Flamekin Harbinger to search your library for the most threatening creature you can find. You won't believe the look on opponents' faces when they're suddenly staring down the business end of an early [Verdant Force](https://web.archive.org/web/20090831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Force) or [Living Hive](https://web.archive.org/web/20090831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Hive)!
 
@@ -187,7 +191,11 @@ Your planar deck offers support for your huge Elementals. Creature spells cost l
 
 ### ![](https://i.ormos.uk/56/d5/56d517ef7460edbeb0fc2101ca638d99e3e229fe30b78670d9fdbb512a7d2e6a.jpg)Metallic Dreams
 
+<div class="drop-cap">
+
 The "Metallic Dreams" deck utilizes artifacts to draw on the power of every color of mana. Small mana-producing creatures fuel your ever-growing army of more powerful machines. Under your command, they'll all work hand-in-shiny-metal-hand to extinguish your opponents.
+
+</div>
 
 Assemble an early line of Myrs to increase your artifact count and power up your larger creatures. Later on they'll produce the variety of mana needed for sunburst and casting your colored spells. [Pentavus](https://web.archive.org/web/20090831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pentavus) and [Nuisance Engine](https://web.archive.org/web/20090831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nuisance+Engine) generate an army of disposable drones that add size to [Master of Etherium](https://web.archive.org/web/20090831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Etherium) and [Broodstar](https://web.archive.org/web/20090831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Broodstar). They can also boost [Lodestone Myr](https://web.archive.org/web/20090831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lodestone+Myr), an unstoppable machine that smashes hard through any and all defenders.
 
@@ -290,7 +298,11 @@ This deck's plane cards fit its strategy with machine-like precision. At the Pan
 
 ### ![](https://i.ormos.uk/d7/54/d754262ed8537b2ead032fdaf584a2281ff18b1332aae1910667f8296876efaf.jpg)Strike Force
 
+<div class="drop-cap">
+
 The "Strike Force" deck comes out of the gate quickly to deliver an endless stream of pain. Hasty creatures, fiery burn spells, and vicious double-striking monsters will make short work of all who oppose you.
+
+</div>
 
 Hit hard and fast with a swarm of small creatures. Thanks to double strike, [Boros Swiftblade](https://web.archive.org/web/20090831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Swiftblade) and [Hearthfire Hobgoblin](https://web.archive.org/web/20090831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hearthfire+Hobgoblin) fight better than most creatures their size. Cards that boost power like [Reckless Charge](https://web.archive.org/web/20090831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reckless+Charge) and [Glory of Warfare](https://web.archive.org/web/20090831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glory+of+Warfare) are doubly effective with them. Follow up with powerful midgame bombs: [Flametongue Kavu](https://web.archive.org/web/20090831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flametongue+Kavu) gets rid of troublesome creatures, and [Menacing Ogre](https://web.archive.org/web/20090831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Menacing+Ogre) delivers a hasty beatdown. Late game you can turn things over to powerhouse creatures like [Rorix Bladewing](https://web.archive.org/web/20090831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rorix+Bladewing) and [Razia, Boros Archangel](https://web.archive.org/web/20090831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razia%2C+Boros+Archangel) to finish off whoever is left.
 
@@ -399,7 +411,11 @@ Be sure to planeswalk when you need to turn up the heat. Inside the Stronghold F
 
 ### ![](https://i.ormos.uk/f1/49/f14934d170f8a3eb8af5d2581686b9d447beb74df38f8f0ba17cb73e78ae2dad.jpg)Zombie Empire
 
+<div class="drop-cap">
+
 With the "Zombie Empire" deck, legions of undead are at your beck and call! It boasts some of the greatest Zombie cards ever printed plus a supporting cast of spells that accentuate the resilient nature of the undead.
+
+</div>
 
 In the early game, lead off with your small-yet-deadly creatures. [Dregscape Zombie](https://web.archive.org/web/20090831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dregscape+Zombie) and [Cadaverous Knight](https://web.archive.org/web/20090831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cadaverous+Knight) refuse to quit, and [Festering Goblin](https://web.archive.org/web/20090831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Festering+Goblin) often takes something with it when it dies. [Undead Warchief](https://web.archive.org/web/20090831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undead+Warchief) makes your Zombies cost less to cast and boosts their power and toughness. Late game, [Gravedigger](https://web.archive.org/web/20090831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravedigger) scours your graveyard for the best creature cards, and [Beacon of Unrest](https://web.archive.org/web/20090831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beacon+of+Unrest) makes an artifact or creature from any graveyard yours to command.
 

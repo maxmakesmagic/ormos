@@ -96,7 +96,11 @@ archive_source:
   sha256: 502d1a4b52abbd1f8bf662074a4eed1a910d3bd8cc6f0f7a5789fd590d9999b8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Richard Garfield's Alpha contains [Island Sanctuary](https://web.archive.org/web/20080328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island+Sanctuary), an appealing, protective enchantment that renders its controller nigh-invincible to creature assaults. Once you have the [Island Sanctuary](https://web.archive.org/web/20080328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island+Sanctuary), you're not only safe from most creatures, but you're safe from getting decked as well, since you can skip your draws. Falling back to your [Island Sanctuary](https://web.archive.org/web/20080328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island+Sanctuary) seems to leave you with only two vulnerabilities: creatures with flying and creatures with islandwalk. Is it perhaps a coincidence that this second enchantment was printed just a few sets later?
+
+</div>
 
 ![Mystic Decree](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Mystic%20Decree&options=)
 

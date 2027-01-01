@@ -76,7 +76,11 @@ archive_source:
   sha256: f984dce78e72ecef35ab1358de384b8a6d68d2aaa245fb7e2da863ed68474754
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Now that everyone has settled into drafting *Champions of Kamigawa*, I'm going to be going through a draft pick or two so you can all see how your opinions match up against everyone else. The first of these was presented last week so I hope you were all paying attention! For those that missed [last week's article](/en/articles/limitedinformation/2004/11-22-getting-aggressive) here's the pick I'll be discussing today:
+
+</div>
 
 ![](https://i.ormos.uk/a8/9d/a89dc5138a0de017db58d57e48d16e18c5b87af18ca3c19135158de009ab88ad.jpg)
 

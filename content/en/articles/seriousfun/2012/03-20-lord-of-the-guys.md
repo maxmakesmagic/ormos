@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Let's get medieval today: lords are *en vogue* this year, and you're invited to party with the creature elite. It's a formal affair, so you're going to need to brush up on style for the occasion. Lords are particular about who they admit, but the rewards are fantastic.
+
+</div>
 
 Being a creature among your elite comes with prestige well worth the effort.
 

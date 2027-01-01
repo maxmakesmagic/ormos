@@ -68,7 +68,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Before you make a play, how much do you think about it? How do you know it's the right move? **Magic** is a deeply strategic game, and playing correctly is harder than you think. It might even be impossible. How much does playing correctly matter to you? Join Walking the Planes at [Pro Tour *Born of the Gods*](/en/events/2014/ptbng14/mclaren-weaves-victory-in-valencia).
+
+</div>
 
 Follow Walking the Planes on Twitter! - [@WalkThePlanes](http://www.twitter.com/walktheplanes)
 

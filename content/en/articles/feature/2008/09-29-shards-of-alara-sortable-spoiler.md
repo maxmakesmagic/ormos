@@ -68,7 +68,11 @@ render_recovery:
   - Ajani Vengeant
   occurrences: 1
 ---
+<div class="drop-cap">
+
 As is our tradition for the Monday after a new set's prerelease events, today we post the full card list for the latest set right here on the front page of **magicthegathering.com**. Here is the sortable spoiler list for *Shards of Alara* and the complete visual spoiler for the entire set, in each of the nine languages it was printed in! Enjoy! 
+
+</div>
 
   
   

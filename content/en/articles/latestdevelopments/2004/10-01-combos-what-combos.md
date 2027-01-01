@@ -84,7 +84,11 @@ archive_source:
   sha256: a852bfa96d20405faa96ce4dbc6f668e7f360922b459e92a149d6980f15ca71d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I can't believe Garfield put [Lure](https://web.archive.org/web/20041001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lure) and [Thicket Basilisk](https://web.archive.org/web/20041001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thicket+Basilisk) in the same set. It's like he's trying to build our decks for us. Ahem.
+
+</div>
 
 If you haven't yet, go back and read Mark Rosewater's Monday column “[Combo Platter](/en/articles/makingmagic/2004/09-27-combo-platter).” It sets up what I'm going to talk about nicely.
 

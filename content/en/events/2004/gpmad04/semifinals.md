@@ -83,7 +83,13 @@ render_recovery:
   - Skyhunter Cub
   occurrences: 42
 ---
-![](https://i.ormos.uk/8a/78/8a78daaafe5f8d0cb95d2ac50f8b6ddca8f62b0031bb933379720e2534d3b214.jpg) This is a classic match-up between speed and control. Hein's deck is all about fast, small "reusable" creatures (ie, Arcbound buddies) while Cabral's is all about Crystal Shard, Oblivion Stone, Barter in Blood and the like. Let's see who comes out on top of this eternal clash, this time with a Grand Prix finals slot on the line.
+![](https://i.ormos.uk/8a/78/8a78daaafe5f8d0cb95d2ac50f8b6ddca8f62b0031bb933379720e2534d3b214.jpg)
+
+<div class="drop-cap">
+
+This is a classic match-up between speed and control. Hein's deck is all about fast, small "reusable" creatures (ie, Arcbound buddies) while Cabral's is all about Crystal Shard, Oblivion Stone, Barter in Blood and the like. Let's see who comes out on top of this eternal clash, this time with a Grand Prix finals slot on the line.
+
+</div>
 
 ### Game 1
 

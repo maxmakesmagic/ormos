@@ -82,7 +82,11 @@ render_recovery: []
 
 *This article originally ran on September 1, 2009.*
 
+<div class="drop-cap">
+
 You're in the Top 8 of a ***Magic** 2010* Premier Event on **Magic Online**.
+
+</div>
 
 ![Nightmare](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nightmare)
 

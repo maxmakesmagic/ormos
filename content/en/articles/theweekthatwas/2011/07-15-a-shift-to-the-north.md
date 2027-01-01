@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 There was time early in Pro Tour history when Canada was a **Magic** powerhouse. Players such as Matt Vienneau and Gary Wise were succeeding—and writing compellingly about their success—and Pro Tour Dallas winner Paul McCabe looked like he was going to be one of the all-time greats. Canada dominated the end-of-season storylines in 1997, when McCabe was the second winner of the Player of the Year title and the team of Gary Krakower, Mike Donais, Ed Ito, and Gab Tsang were crowned World Team Champions. A new country had slammed its flag onto the **Magic** world map and it looked like nothing could dislodge it... 
+
+</div>
 
 ![](https://i.ormos.uk/22/1f/221fd663ab9aa29264a7c1b971e5f8f79f190fc8fc29f5b77060932e9b09dd3a.jpg)
 

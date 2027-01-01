@@ -43,7 +43,11 @@ archive_source:
   sha256: 3eb74630caeea047ebb94ee8e32536e3a20ecf2d75c64e8c76bbb312355a6f79
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Now here are two names you might recognize from Pro Tour results. Morita is one of the giants of the Pacific with an incredible long string of good results in the Asian circuit. Daniel OMS was once part of Antarticta, the first big name team in the circuit, along with his brother Steve and Jon Finkel, and is certainly no slouch on his own. While he has been drifting away from the Pro Tour circuit lately, there's nothing like a Grand Prix in your area to get you back in the game. ![](https://i.ormos.uk/39/4e/394e6b6821c135bb2fe2a0399783177cbcb7777cf8687b87cc730063c742e56a.jpg)*Daniel OMS trying to set up a clock.*
+
+</div>
 
 OMS came out with turn two [Wild Mongrel](https://web.archive.org/web/20050206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel) and turn three [Arrogant Wurm](https://web.archive.org/web/20050206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrogant+Wurm) while Masahiro went about fetching the missing pieces of his life combo with [Eladamri's Call](https://web.archive.org/web/20050206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eladamri%27s+Call). The Japanese resolved one of his creatures but when he tried a second one Daniel [Intuition](https://web.archive.org/web/20050206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intuition)ed for [Circular Logic](https://web.archive.org/web/20050206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic) and countered it.
 

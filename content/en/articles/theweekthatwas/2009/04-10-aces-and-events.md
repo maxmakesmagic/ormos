@@ -87,7 +87,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/58/2b/582be69a1a9b7e333289cfc145881b4eb8db8fa69713ae9b9b9b53685427c7fa.jpg)
 
+<div class="drop-cap">
+
 Over the course of the previous year this column paid a lot of attention to the efforts of a handful of North American Tournament Organizers to create new gaming opportunities for the customers. This week we are going to check back in with two of them and see how those events panned out and what the future holds for them. This column can be a little North American–centric, but that is purely a matter of access. I would love to hear from any non–North American TOs who are undertaking similar events, have exciting stories from their tournaments, or just want to shine the spotlight on their local stars. 
+
+</div>
 
 I can assure that there is no North American bias at work when paying attention to the efforts of Legion Events and their Mana Overboard event that took place this past February. How can you not be excited about a **Magic** cruise to Mexico chock full of gaming celebrities, *Conflux* release events, and an exclusive Pro Tour Qualifier? You can read all about the event from a player perspective [here](/en/articles/feature/2009/03-02-the-game-in-the-gulf) in Bill Stark's first-hand account of the event. For a behind-the-scenes look at the event I caught up with Legion Events Cruise Director, Lindsey Kary. 
 

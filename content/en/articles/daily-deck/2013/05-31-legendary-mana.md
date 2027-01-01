@@ -100,7 +100,11 @@ render_recovery:
   - Xantid Swarm
   occurrences: 52
 ---
+<div class="drop-cap">
+
 Before [the new legendary rules were announced](/en/articles/makingmagic/2013/05-23-magic-2014-core-set-rules-preview), I'd been thinking about building a Glimpse of Nature/Beck combo deck in Legacy that took advantage of all the zero-mana artifact creatures in the format. The rules change happened to be just about the best thing that could happen to the deck I'd been thinking about, which relied heavily on both Mox Opal and Gaea's Cradle, two of the cards that are helped most by the new rules. 
+
+</div>
 
  ![Glimpse of Nature](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Glimpse%20of%20Nature&options=) 
 

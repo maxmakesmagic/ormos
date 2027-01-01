@@ -162,7 +162,11 @@ render_recovery:
   - Throne of Geth
   occurrences: 163
 ---
+<div class="drop-cap">
+
 It isn't that difficult to get enough playable cards to fill out your *Mirrodin Besieged/Scars of Mirrodin* draft deck.
+
+</div>
 
   
 

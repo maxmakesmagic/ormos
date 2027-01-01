@@ -237,7 +237,11 @@ render_recovery:
   - Shrine of Burning Rage
   occurrences: 381
 ---
+<div class="drop-cap">
+
 Last time I looked at a Standard deck, I worked on something that was practically as slow as you could possibly get. This time, we're going out to exactly the opposite end of the spectrum.
+
+</div>
 
 How does a third-turn kill in *Standard* sound to you?
 

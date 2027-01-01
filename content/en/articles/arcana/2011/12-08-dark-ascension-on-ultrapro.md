@@ -70,7 +70,11 @@ archive_source:
   sha256: 5fb6a6e925557ca65bdf6c677ef5de4b108f3ecf168f667b9164da123854c23c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hey! Look up here! Don't just skip by this introductory paragraph to look at the picture right below it! Oh, it's too late. You already saw it, didn't you? It's one of the new *Dark Ascension* sleeves that [UltraPro](http://www.ultrapro.com/index.php?cpath=33_58_75) is going to have. There are three new images that you might be interested in. Well, if you already looked at the image right below this paragraph, you only have two new ones to look forward to.
+
+</div>
 
 ![](https://i.ormos.uk/2e/f9/2ef99fc9fec5e75adce58e57382770f6b3f10aebf8bbb09c87ad06cd71a23a45.jpg) 
 

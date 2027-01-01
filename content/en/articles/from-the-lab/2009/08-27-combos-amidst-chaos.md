@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Hey there, and welcome to this laboratory of fun! Today I am taking a special note on the current state of **Magic** craziness, as there is an abnormal amount of it in comparison to regular Septembers.
+
+</div>
 
 What do I mean exactly? Now that ***Magic** 2010* is officially old news, attention would normally shift to *Zendikar*, the upcoming large set. However, there are some certain ... distractions swirling around this fall. Not only is *Zendikar* releasing to great attention around the Internets, but *Planechase* is as well! The vastly fun multiplayer format releases extremely close to *Zendikar*. I would say more about it, but we'll save that for next week, I think.
 

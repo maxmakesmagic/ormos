@@ -73,7 +73,11 @@ render_recovery: []
 *First on the docket is this excellent Shadowmoor design article by Sean Fletcher. Sean doesn't work in R&D but managed to land a spot on the design team anyway—not unprecedented, but certainly unusual. This article, then, isn't just a look at the story of Shadowmoor; it's also a strange (and, yes, hybrid) look at **Magic** design from the inside and the outside at the same time. What more can I tell you?*  
 *–Kelly Digges, **magicthegathering.com** editor*
 
+<div class="drop-cap">
+
 Over Thanksgiving weekend back in 2006, a friend of mine from Portland, Oregon was in town to visit some family for the holiday. Dan and I have known each other for a couple of years through the forums at StarCityGames.com, and ever since I moved to the Seattle area he and I have gotten together every few months to cram in a marathon day of **Magic** games and deck building. At that point, *Time Spiral* and its array of new takes on old mechanics was still fresh, and speculation was running high as to what the next set would bring.
+
+</div>
 
 Dan was fairly certain that hybrid mana would be back in *Planar Chaos*.
 

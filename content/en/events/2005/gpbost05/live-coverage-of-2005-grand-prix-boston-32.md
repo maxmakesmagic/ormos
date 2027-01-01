@@ -68,7 +68,11 @@ render_recovery:
   - Merchant Scroll
   occurrences: 40
 ---
+<div class="drop-cap">
+
 It's the best nice way to start the second day of a Grand Prix. The undefeated American Osyp Lebedowicz, playing Desire, against one of the Japanese, Kenji Tusumura playing Scepter-Chant. So it should be the classic, tense battle between Combo and Control.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/7b/37/7b3732371de4070b87adaa3f7e0b856d4e60a34f658533dcf48fd8fbaf80ba5a.jpg"></div><div><i>Osyp set up his table.</i></div></td></tr></tbody></table>
 

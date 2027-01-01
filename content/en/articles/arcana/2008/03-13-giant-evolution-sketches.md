@@ -95,7 +95,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 As you know, **Magic** artists sometimes take more than one crack at a piece before they hit the nail on the head. Although that makes it sound like they're painting with hammers (not true, as far as we know), it's really because the art director frequently has specific goals. Take, for example, Giant's Ire:
+
+</div>
 
 <table><tbody><tr><td>&#10;<div id="div1"><div><img src="http://www.wizards.com/magic/images/mtgcom/arcana1000/1546_Giants_Ire_Sketch1.jpg"></div>&#10;<p>This is the original art submitted by Alex Horley-Orlandelli, but the cow's expression was thought to be a little too cartoony.</p>&#10;</div>&#10;<div id="div2"><div><img src="http://www.wizards.com/magic/images/mtgcom/arcana1000/1546_Giants_Ire_Sketch2.jpg"></div>&#10;<p>This second version shadows the cow's expression and also moves the Giant farther away to make it look less like a creature card.</p>&#10;</div>&#10;<div id="div3"><div><img src="http://www.wizards.com/magic/images/mtgcom/arcana1000/1546_Giants_Ire_640.jpg"></div>&#10;<p><i><a>Giant's Ire</a> final art by Alex Horley-Orlandelli</i><br></p>&#10;</div>&#10;</td>&#10;</tr>&#10;</tbody></table>
 

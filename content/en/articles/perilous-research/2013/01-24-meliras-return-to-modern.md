@@ -242,7 +242,11 @@ render_recovery:
   - Nihil Spellbomb
   occurrences: 640
 ---
+<div class="drop-cap">
+
 The Modern PTQ season is in full swing on **Magic Online**. Today, I'd like to look at the two most recent **Magic Online** Modern PTQs. By analyzing the best-performing decks in these events, we can have a better understanding of the format as a whole and give ourselves a fighting chance in the shark tank. 
+
+</div>
 
 ![](https://i.ormos.uk/ce/ed/ceed9dd21943d265f4708c74f38e0453f3cb3096f7bb5c0586ea7cc4db19ba62.jpg)
 

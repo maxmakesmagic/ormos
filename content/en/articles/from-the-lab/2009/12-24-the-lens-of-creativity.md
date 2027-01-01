@@ -148,7 +148,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/2a/06/2a060a339fb36ff8e6018472368c519feac7b69d9c867421b31028b846485e83.jpg)
 
+<div class="drop-cap">
+
 Hello all, and welcome to a very special theme week. I don't think I have to properly explain it, but just to keep everything straightforward for the moment: It's Johnny Week! Fresh off of the couple of months since [Timmy Week](/en/articles/from-the-lab/2009/03-11-are-you-experienced) aired here on the site, everyone's favorite combo player gets his moment of glory this week.
+
+</div>
 
 I realize that in particular, my article this week might be highly anticipated. This isn't due to any bloated ego, but to the fact that this column, From the Lab, is *the* Johnny column. Naturally, I'll be examining just why this is so and why indeed I choose to reside in these particular waters of the ocean of **Magic** player psychographics.
 

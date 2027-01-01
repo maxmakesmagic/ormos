@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Hey all! It's another Wednesday, meaning another edition of From the Lab and three or four decks for those Johnnies out there to ponder and mull over.
+
+</div>
 
 [](https://web.archive.org/web/20081112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hidden%2BHerd)[![Hidden_Herd](https://i.ormos.uk/23/52/2352460e86a3c504c12fb6300a365c35ef8a11f21a2c670e516a94faa02d0876.jpg)](https://web.archive.org/web/20081112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hidden%2BHerd)
 

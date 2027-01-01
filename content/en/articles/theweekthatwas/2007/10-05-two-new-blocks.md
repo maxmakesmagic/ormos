@@ -86,7 +86,11 @@ render_recovery:
 ---
 ![Lorwyn](https://i.ormos.uk/ed/58/ed58c20be26a02e50ef86ab7b76764e2e427753786822b4da7ac87be2b3eec19.jpg)
 
+<div class="drop-cap">
+
 I always look forward to the release of new **Magic** set but never more so than when it is the first peek at a brand new block. There are new cards, mechanics, theories and decks but more than anything the release of a new set means I actually get to play some **Magic** and write about it, as opposed to watching from the sidelines. Playing **Magic** held additional meaning for me at this past weekend's *Lorwyn* Prerelease beyond being the first opportunity for players to get a look at the new cards. It marked my last chance to play **Magic** in the building Neutral Ground—the store I founded in 1995—has occupied since 1997.
+
+</div>
 
 After the Sunday Prerelease Neutral Ground closed its doors at 122 West 26th Street and did not reopen on Monday. Never fear though, they are merely taking two weeks off to finish the work on their snazzy new ground-floor location at 15 West 37th Street (I guess **Magic** wasn't the only thing getting a new block this fall). Neutral Ground originally opened on the ninth floor of a building around the corner from the 26th street location. We were not sure if a store built around having tons of space to play games would be successful and hedged our bets against the steep New York real estate prices by climbing nine stories above street level.
 

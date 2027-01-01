@@ -88,7 +88,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/ee/d3/eed37f3dda72beb171125e6eda3071adbf4c8f6e36b5d9926841e62c7f80b839.jpg)
 
+<div class="drop-cap">
+
 There's a lot to be said about subtlety. The slight suggestive poise of the cards in your hand, reaching for where you keep track of your life, arranging lands in particular configurations, even just looking through the cards in an opponent's graveyard can play into weaving a web of intrigue and deception. "Playing the players" is an age-old strategy that predicates on understanding virtually everything about the game. **Magic**, too, has proponents of this approach, and you can find discussions all over the internet pointing to this as "the" way to play.
+
+</div>
 
 Without too much fanfare, I firmly believe that the only true way to play is the way you *want* to play. **Magic** means many things to many people, but it's only pursuing what it means to you that can lead to excitement. One of the things that **Magic** means to me is hitting my opponents with big creatures: the fatties. Fatties are more than just brutes to dominate the battlefield, but an essential part of my everyday **Magic**.
 

@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 I trust you all had a great time at your local *Worldwake* Prerelease tournaments—weather permitting—armed with some [Sealed Deck advice](/en/articles/theweekthatwas/2010/01-29-worldwake-up-call) from one of the mightiest Limited warriors the game has ever seen. For those of you snowbound or iceberg-stricken—because I cannot imagine any other reason for missing a Prerelease weekend—you can catch up on what you missed with this weekend's Launch Parties. Players will get a premium [Joraga Warcaller](https://web.archive.org/web/20100205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Joraga+Warcaller) for showing up (while supplies last, natch) and, unlike last weekend's events, when the product was only available for tournaments and prizes, you will be able to buy as much *Worldwake* as you can get your mitts on.
+
+</div>
 
 ![](https://i.ormos.uk/03/97/03971b4e735ab78973fd015cb5f07dc3ba19512130f9de9b115b9207bd952dd0.jpg)  
 

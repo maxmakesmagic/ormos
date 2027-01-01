@@ -67,7 +67,11 @@ render_recovery:
   - Ghor-Clan Rampager
   occurrences: 1
 ---
+<div class="drop-cap">
+
 FNM is the place to be every Friday! And here's your look at next month's promo, September's promo, and even... October's promo!
+
+</div>
 
 ### August
 

@@ -131,7 +131,11 @@ render_recovery:
   - latestdevelopments@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 As you’ll discover when you finally get to see the entire set, *Mirrodin*’s artifact theme worked itself into every nook and cranny of the set. Obviously the first big thing you’ll see if that fully half the cards in the set are artifacts, but there’s more going on than just that. There are plenty of cool colored cards that have nothing at all to do with the artifact theme, but there are also plenty that do. In fact, each color has it’s own relationship with artifacts.
+
+</div>
 
 The *Mirrodin* design team felt strongly that each color needed a way to take advantage of an environment where half the cards that people got were artifacts. The development team mostly agreed with them, and the plan that eventually emerged was that blue and its two friendly colors should be friends with artifacts, while red and green should be on enemy terms with artifacts.
 

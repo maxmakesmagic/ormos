@@ -72,7 +72,11 @@ archive_source:
   sha256: eb8b71e84d91d8ff3b885cc56b508c1d83227614b06afd22efd57b5609f027ce
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Send your rules questions to level 4 judge Rune Horvik at ask@wizards.com. He answers approximately 30 questions every week.
+
+</div>
 
 Can't find the answer to your question? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20030308000000/http://archive.wizards.com/default.asp?x=mtgcom/satschoolarchive).
 

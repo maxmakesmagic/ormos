@@ -70,8 +70,12 @@ archive_source:
   sha256: e4d90811c207b892de535e40158bd831c030bf432ddbaa40a4deb0644acb82fc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Pharika, God of Affliction from *Journey into Nyx* by Peter Mohrbacher. Enjoy.  
   
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/87/8c/878c6ad535d2e38bd61221680ad23f0de929eff5390b7b13506df8a6423acedd.jpg"></td>&#10;			<td>&#10;			<div>&#10;			<div><a> <img alt="Pharika, God of Affliction" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Pharika,%20God%20of%20Affliction&amp;options="></a></div>&#10;			</div>&#10;			</td>&#10;			<td></td>&#10;		</tr></tbody></table>
 

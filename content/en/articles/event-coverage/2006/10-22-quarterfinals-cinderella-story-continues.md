@@ -43,7 +43,11 @@ archive_source:
   sha256: ae2f8b9a2633a55633d733393f0fcd024dbce5b0747f4b3e4bf238c83d3dc2b8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Jan-Moritz Merkel, having made the Top 8 of his very first Pro Tour, squares off against Japan's own Tomoharu Saito. Merkel's draft had wandered around a bit after his first-pick [Call of the Herd](https://web.archive.org/web/20061022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+of+the+Herd), but he settled into a strong green-blue deck on the back of some great late picks - [Mystic Snake](https://web.archive.org/web/20061022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Snake), [Fathom Seer](https://web.archive.org/web/20061022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fathom+Seer), and his second [Errant Ephemeron](https://web.archive.org/web/20061022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Errant+Ephemeron).
+
+</div>
 
 ![](https://i.ormos.uk/e3/1c/e31cf5b8b6d3e629db42ee35ca4ee0cf2e1a7ad3642b68ce0fb76fac517e7e56.jpg)*Speak no evil, hear no evil.*
 

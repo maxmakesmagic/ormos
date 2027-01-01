@@ -1345,7 +1345,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 After [last week's results](/en/articles/swimmingwithsharks/2008/02-28-the-past-is-the-future-is-now-again) from [Grand Prix–Vancouver](/en/events/2008/gpvan08/cheon-conquers-canada)—as is often the case with mid-season premier event shakeups—it's like we have a whole new metagame! Blue-green geniuses Paul Cheon and Ben Lundquist—as well as TEPS elimination round participants Marc Bonnefoy and Aaron Paquette—have seemingly re-written the status quo of the 2008 Extended PTQ season, unhorsing the format's previous leaders and cluttering the top positions with both new and rediscovered decks. Likewise, last year's best deck has finally scored another blue envelope, while 2008's resident bad guy has made sure no one can let go of the fact that they just might not be around come turn two or three. Our roller coaster of explosive opening hands and ponderous Darigaaz-colored midrange control decks has come, now, to this:
+
+</div>
 
 <table><tbody><tr><td>Blue-Green 'Tron</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;<tr><td>Dredge</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;<tr><td>TEPS</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;<tr><td>Previous Level Blue</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;<tr><td>Assault / Loam</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;<tr><td>Mono-Red Burn</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>
 

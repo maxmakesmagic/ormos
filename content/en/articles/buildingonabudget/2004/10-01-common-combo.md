@@ -289,7 +289,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Combos are awesome. The feeling that you get when you go off with a combo deck is like no other feeling in **Magic**. Now, they can sometimes be an unhealthy thing when too powerful, but in moderation they are simply fantastic. Making a combo work is like being a kid in a candy store, or more accurately, Timmy in a Dragon store.
+
+</div>
 
 <table><tbody><tr><td><figure class="card-frame"><img src="https://i.ormos.uk/8a/69/8a69435fefd52897e916de8592324f5fe60334881676302ba73bd43a3487438b.jpg"></figure><br><i>Wrong bargain!</i></td>&#10;</tr>&#10;</tbody></table>
 

@@ -103,7 +103,11 @@ render_recovery:
   - Tragic Slip
   occurrences: 51
 ---
+<div class="drop-cap">
+
 I've been getting some requests lately for more Varolz, the Scar-Striped decks, which is fair, since I did say it was the card I was most excited to build with from *Dragon's Maze*, and today I've decided to share a deck of my own. 
+
+</div>
 
  ![Varolz, the Scar-Striped](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Varolz,%20the%20Scar-Striped&options=) 
 

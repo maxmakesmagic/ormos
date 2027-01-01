@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Chippy's **Augur of Skulls** from the *Future Sight* set. Enjoy.
+
+</div>
 
   
 

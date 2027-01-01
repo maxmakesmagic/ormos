@@ -79,7 +79,11 @@ archive_source:
   sha256: 44c7ac0bd74527edef66246a52fc90c2adda6c7adea62f7dc41432ee67cd6717
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The second set in the *Lorwyn* block, called *Morningtide*, [releases February 1, 2008](/en/articles/event-coverage/undated/magic-the-gathering-launch-parties-4). Here are that set's logo and expansion symbol.
+
+</div>
 
 ![](https://i.ormos.uk/30/9c/309c8f401fae95e861feb8f42820cc235fa3a9844ac319708abc9f778771dc57.jpg)  
  *Morningtide logo* 

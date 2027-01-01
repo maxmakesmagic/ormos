@@ -126,7 +126,11 @@ render_recovery:
   - Centaur Healer
   occurrences: 79
 ---
+<div class="drop-cap">
+
 Hello and welcome to 2013's first edition of Perilous Research. Today, I've got a powerful new card from *Gatecrash* that's going to make a lot of waves in competitive play. A lot has happened in the world of **Magic Online** since our last discussion. The [Modern PTQ season](https://web.archive.org/web/20130629133237/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/events/ptqmtgo/dragonsmaze/13) has begun and **Magic Online**'s best and brightest have been hard at work, attacking the format from its weakest angles. 
+
+</div>
 
 Many of the best-performing Modern decks have already been established for some period of time. Decks like White-Blue Angels, Spirit Jund, Splinter Twin Combo, and Scapeshift continue to post respectable finishes with some level of consistency. 
 

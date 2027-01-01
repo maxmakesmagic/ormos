@@ -84,7 +84,11 @@ archive_source:
   sha256: 041835589071a67e9b4549d0f60497fc69c180d7a92b51237b42f57c76924f0a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello everyone. As the new year is upon us, I thought I would use my column today to examine a few thoughts I had in how to better my life. Almost three years ago, I wrote a two-part article called Life Lessons ([part I](/en/articles/makingmagic/2006/02-20-life-lessons-part-i) & [part II](/en/articles/makingmagic/2006/03-06-life-lessons-part-ii)) where I examined ten valuable lessons in my life and how I applied these lessons to my **Magic** design. Today, I'm going the other direction.
+
+</div>
 
 What do I mean? As part of my New Year's Resolutions, I've made a conscious decision to bring many of my lessons from **Magic** design to my life. Being a holistic thinker means that the self-improvement process goes both ways. My life lessons can improve my design and my design lessons can improve my life. For today's column I am going to look at ten design truisms that I have learned and I am going to talk about how I feel these lessons can be adapted to my (and your) every day life. Okay, let's get started.
 

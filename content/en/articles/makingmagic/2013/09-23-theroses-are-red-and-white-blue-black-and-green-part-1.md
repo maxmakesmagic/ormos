@@ -86,7 +86,11 @@ archive_source:
   sha256: 15e6a898531c4ce3f0d83258c7bf5cc7a546abc3779a7f984dc9a222c8189e20
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Now that the design story of *Theros* is out of the way, it's time to tell some card-by-card (and a few cycle-by-cycle) stories. As this was a set I led the design for, I have a lot of stories. So let's stop wasting precious word count and get to them.
+
+</div>
 
 ![Akroan Horse](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Akroan+Horse)
 

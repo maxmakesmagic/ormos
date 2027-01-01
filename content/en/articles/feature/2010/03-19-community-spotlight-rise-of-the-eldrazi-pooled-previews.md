@@ -60,7 +60,11 @@ archive_source:
   sha256: eb87d14a21f8ae230e87926c8ff149546937d38dcf2148f32296798029e673ab
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last Monday, six cards from *Rise of the Eldrazi* made their appearance. If you haven't seen them, that's because they didn't make their appearance *here*, but out *there*. On the Internet. On a variety of sites, each of which put their own spin on the preview.
+
+</div>
 
 And now, if you'd like to check them out, here they are!
 

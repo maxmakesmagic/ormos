@@ -952,7 +952,11 @@ render_recovery:
 
 <figure class="card-frame"><img src="https://i.ormos.uk/9f/d2/9fd246b23fdd89710b999ba3f84344a0c879ba79a205f14477feb04727d76282.jpg"></figure>
 
+<div class="drop-cap">
+
 Welcome to the Season Finale of the Dralnu Deck Challenge! For those of you who are just tuning in, allow me to explain what's going on. Two weeks ago, I announced that the WizOs were going to be hosting a deckbuilding challenge and they wanted me be the final judge. I ran a poll featuring a number of fine Johnny cards, and you, the readers, selected Dralnu, Lich Lord. Many of you built decks around the *Time Spiral* legend, and the WizOs ran another poll to determine which of the decks were your favourites. You voted! After narrowing the field down to the top eleven (or each person that received seven or more votes), I made another round of cuts, down to six.
+
+</div>
 
 Without further ado, let's see what the finalists came up with! Each entry will be followed by comments the deck's designer (in black), by me (in, say, blue), and by the ever-crusty Gleemax, of Brain in a Jar fame (in plum).  
 

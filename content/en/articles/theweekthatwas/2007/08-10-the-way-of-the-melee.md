@@ -76,7 +76,11 @@ archive_source:
   sha256: fac521eccf16670bd448cff12156670eb64a5939b9fadc1dab1150a8a7b46096
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Old Favorites Week means I actually get to be on-theme for once in a long time. Gen Con starts next week and a handful of on-theme formats will be trotted out for attendees, including one that has a special place in the heart of an old favorite from here at **Magicthegathering.com**.
+
+</div>
 
 <table><tbody><tr><td><b>What is a Grand Melee?</b><br><br><p>Grand Melee is a multi-player format in which multiple players take turns at the same time. While there are many intricacies, it can be summed up with a simple phrase: <i>Attack to the left, defend to the right</i>. For complete rules, check out <a href="https://media.ormos.uk/e3/3f/e33fb1a48c179c683406aa115d00c30eb0cd836a399b09423ec93dc2bfa3926e.doc">Rule 608 in the Comprehensive Rules</a> document.</p>&#10;							<p>For more information about the Grand Melee plus other Magic events at Gen Con, <a href="https://web.archive.org/web/20070810000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/07gencon">click here</a>.</p>&#10;						</td></tr></tbody></table>
 

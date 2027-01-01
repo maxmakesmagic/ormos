@@ -198,7 +198,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Swap Week can't possibly be tougher on any single columnist than me. Aaron's job each week is to be the voice of R&D. Mike Flores can easily delve into the world of MTGO, Anthony can – well, Anthony can frankly write about anything, Zvi was a multi-player assassin years before he ever made the correct play, and so on. How can I possibly live up to the latter half of the column's title: Latest *Developments*?
+
+</div>
 
 The closest I can come is to talk about some of my attempts to get a couple of my card designs through the door at Wizards. After all, none of us have ever played **Magic** without fantasizing about a card design. You only need to look through the sigs in the forums and you will see multiple people who have designed entire fantasy sets – blocks even. I am not that ambitious, but I have tried to get four cards over the transom. 
 

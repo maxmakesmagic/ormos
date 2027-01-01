@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ![Nacatl War-Pride proxy](https://i.ormos.uk/05/17/0517c9abba4d02d2d65e9828500dd3dde0c6481b014d339980280075b9a4aba0.jpg)
 
+<div class="drop-cap">
+
 One of the nice things about writing for **magicthegathering.com** is that I am the only one at my gaming table who gets to use proxies *without* being made fun of. I'll whip out some [Island](https://web.archive.org/web/20070508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) with "NACLATAL WARPRIDE 3GGG 3/3 MAKES DUDES WHOAH" scrawled on it in smeared Sharpie, and they'll glare at it with suspicion. 
+
+</div>
 
 "Can't you just wait until the cards come out, Ferrett?" they'll ask pointedly. "And then, you know, *buy* some?" 
 

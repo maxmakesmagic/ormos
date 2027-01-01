@@ -75,7 +75,11 @@ archive_source:
   sha256: fee510088b54309cdc08623a6095daf60a2b310491f485f8cca10785b00d9635
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research. We're just two days away from the *Theros* Prerelease and the world of competitive **Magic** is about to turn on its head. It will be another few weeks before *Theros* is released on **Magic Online**, so we'll be focusing on the face-to-face side of **Magic** for today. We'll be looking at *Theros* Limited in an effort to get a leg up on the competition at our respective Prerelease events. Prereleases are the best way to enter the fray of tournament **Magic**. The environment is relaxed enough that we should expect our opponents and those running the event to make it a pleasurable learning experience for those of us who might be new to sanctioned events. The Prerelease is an excellent opportunity to trade for new cards, meet other **Magic** players, and learn the newest Limited format before the competition. 
+
+</div>
 
 ![](https://i.ormos.uk/7e/a9/7ea963188dca18e4b64f0f2a4e96c76a7fb23ef26b5f01a2a1992d1a5b4f02f0.jpg)*Prerelease Promos of [Celestial Archon](https://web.archive.org/web/20130919000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Archon), [Shipbreaker Kraken](https://web.archive.org/web/20130919000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shipbreaker+Kraken), [Abhorrent Overlord](https://web.archive.org/web/20130919000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abhorrent+Overlord), [Ember Swallower](https://web.archive.org/web/20130919000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ember+Swallower), [Anthousa, Setessan Hero](https://web.archive.org/web/20130919000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anthousa%2C+Setessan+Hero)* 
 

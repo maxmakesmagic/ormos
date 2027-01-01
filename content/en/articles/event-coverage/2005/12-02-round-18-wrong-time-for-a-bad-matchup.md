@@ -43,7 +43,11 @@ archive_source:
   sha256: dd19d7ab5057a798a740c80138e32cdacfce353c9c684662d363cd090981520b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There are times when it is difficult to do feature matches and be impartial, and there are other times as a **Magic** fan, when you would really rather both players could win the match. This is one of those times.
+
+</div>
 
 ![](https://i.ormos.uk/e3/a7/e3a7994c341c4028f9b59c87a72504bd06d8fb6ebbcca867cb22f0de9b67ce68.jpg)*Craig faced a brutal matchup standing between him and the Top 8.*
 

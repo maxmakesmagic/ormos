@@ -105,7 +105,11 @@ render_recovery:
   - Island
   occurrences: 142
 ---
+<div class="drop-cap">
+
 Welcome back to the Lab, folks! We've got another week of *Dragon's Maze* previews lined up for you here on DailyMTG, and I get to help kick it off with a sweet card for Johnnies everywhere. Progenitor Mimic follows in the footsteps of a card from the original *Ravnica*, but definitely kicks it up a notch, Simic-style. 
+
+</div>
 
 ![](https://i.ormos.uk/7d/4b/7d4b12e085ddf09de3b6b4165406128bc8762f38f52d75da57d7fda0cd346f5d.jpg) 
 

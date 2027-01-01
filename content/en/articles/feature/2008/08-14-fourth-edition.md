@@ -70,4 +70,8 @@ render_recovery: []
 *   [Portuguese *Fourth Edition* Spoiler List](https://web.archive.org/web/20080814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Fourth_Portuguese.html)
 *   [Spanish *Fourth Edition* Spoiler List](https://web.archive.org/web/20080814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Fourth_Spanish.html)
 
+<div class="drop-cap">
+
 Released in April 1995, *Fourth Edition* was a new version of the **Magic: The Gathering** basic set. In a continuing attempt to balance and add new flavor to the game, fifty-one cards were removed from the *Revised Edition* and 122 cards from previous expansions were added, bringing the total cards to 378.
+
+</div>

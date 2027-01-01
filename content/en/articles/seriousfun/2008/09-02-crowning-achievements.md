@@ -178,7 +178,11 @@ render_recovery:
   - Juniper Order Ranger
   occurrences: 155
 ---
+<div class="drop-cap">
+
 Over the last few weeks, I've spent some enjoyable hours thumbing through cards, [building decks](/en/articles/seriousfun/2008/08-12-call-me-mr-suitcase), working to condense this:
+
+</div>
 
 [](/en/articles/seriousfun/2008/08-12-call-me-mr-suitcase)
 

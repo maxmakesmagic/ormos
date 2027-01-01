@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ## Michael Jacob vs. John "Conrad" Kolos
 
+<div class="drop-cap">
+
 You may recall John "Conrad" Kolos from last year's Nationals, when it seemed like he was a lock for the Top 8. The Philadelphia area player needed only one more win with several rounds to go but stumbled down the Standard stretch, including a [banter-filled match with Antonino De Rosa](/en/articles/event-coverage/2006/07-29-round-13-feature-match-high-fives-all-around) that was turned into a comic strip. This was the third year that Conrad had earned a slot at Nats through his Regionals and this was the first year he had made it to Sunday.
+
+</div>
 
 Michael Jacob has had some modest success playing **Magic**, including a Top 8 turn at Grand Prix-Austin in 2005, but is much better known for his success at other card games. He is one of the top Vs. players in the world and earned close to $50,000 last year, but with that game rolling back its prize money he may be paying more attention to **Magic**. The Michigan-based player had a truly unique mono-green deck for this tournament, which the two players discussed while shuffling up.
 

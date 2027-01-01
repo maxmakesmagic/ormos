@@ -81,7 +81,11 @@ render_recovery:
   - Sprout Swarm
   occurrences: 66
 ---
+<div class="drop-cap">
+
 Thomas Drake sat down for this match a bit nervous and skittish. It was his first time on this side of the ropes in a Feature Match area, and he was staring down a tough opponent. The good Doctor Craig Krempels is a former National Champion and on a tear at this year's Nationals looking to become the first two-time U.S. National Champ.
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/33/79/33798d37497d3b996894a6a8c4fa7c441b242e5eb323ce49b67294f0bd725990.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Thomas Drake is a newcomer to the Feature Match area, while former U.S. National Champion Craig Krempels has been here once or twice before.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

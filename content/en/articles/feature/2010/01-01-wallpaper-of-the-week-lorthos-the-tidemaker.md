@@ -62,7 +62,11 @@ render_recovery: []
 ---
 *This article originally ran on October 30, 2009.*
 
+<div class="drop-cap">
+
 This week's desktop wallpaper features Kekai Kotaki's [Lorthos, the Tidemaker](https://web.archive.org/web/20100101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lorthos%2C+the+Tidemaker) art from *Zendikar*. Enjoy.
+
+</div>
 
 >![Lorthos, the Tidemaker](https://i.ormos.uk/f7/ed/f7ed8ea44df2ddb0e0d7c035090c32efe6cd575b0b0cc537ae943356770effd1.jpg)
 

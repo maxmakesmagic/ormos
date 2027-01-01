@@ -86,7 +86,11 @@ render_recovery: []
 ---
 *Ninth Edition* is one amazing Core Set—even if I'm a little biased. In creating it, we had to accommodate many, many different kinds of players, and at the same time make something that had been done eight times before seem fresh and new. The following article goes over some of the decisions we made to accommodate experienced gamers as we put the set together…
 
+<div class="drop-cap">
+
 Last time ([two weeks ago](/en/articles/latestdevelopments/2005/08-05-ninth-times-a-charm-part-1), to be precise), I talked about what we did to make *Ninth Edition* a better “learning tool” than the Core Sets before it. This week I'll be discussing how we made the set better for existing players. Like last time, I'll guide my own discussion through a series of questions.
+
+</div>
 
 ### What did *Ninth Edition* learn from *Eighth*?
 

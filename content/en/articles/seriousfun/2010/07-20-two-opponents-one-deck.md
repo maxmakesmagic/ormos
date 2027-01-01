@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Holy crap. It's ... MULTIPLAYER WEEK!
+
+</div>
 
   
 

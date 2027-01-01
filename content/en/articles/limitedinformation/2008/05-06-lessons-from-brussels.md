@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Grand Prix–Brussels took place last weekend, and it featured quite the [star-studded Top 8](/en/articles/event-coverage/2008/05-04-top-8-profiles). Whenever there is a major tournament I go through all of the [coverage](https://web.archive.org/web/20080506000000/https://magic.wizards.com/en/events/coverage/cornelissen-claims-victory-brussels) and try to scour it for as much information as possible. The first place that I tend to go is to the feature matches that feature friends of mine, and the next place that I go is to the deck lists.
+
+</div>
 
 I don't have to explain to anyone why it's important to look at deck lists from Constructed events, but deck lists from Limited events are almost as important. I feel like most players, even avid Limited players, pay very little attention to the undefeated Sealed deck lists at Grand Prix.
 

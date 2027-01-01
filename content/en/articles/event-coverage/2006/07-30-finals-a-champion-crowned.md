@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ## Ben Lundquist vs. Paul Cheon
 
+<div class="drop-cap">
+
 Ben Lundquist is the 19-year-old upstate New York native who has been setting the **Magic** World alight. Third in the Rookie of the Year race, Lundquist now has a U.S. Nationals Top 8 to add to his exploding resume and is hoping to take home the title of U.S. National Champion.
+
+</div>
 
 ![](https://i.ormos.uk/66/25/66254eb5e29508f7d5e1030e1fa03a5da5c5a0289ab166d7dc22408e24782323.jpg)*Lundquist's 'Tron marched him to the finals.*
 

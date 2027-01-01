@@ -359,7 +359,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 When I started doing design and development work here in R&D, one of the first documents I was told to peruse was the updated “color pie” summary, an 11-page list of abilities, mechanics, and flavor concepts broken down by color. Many abilities show up in multiple colors, with one called out as the “main color” for that particular word or phrase.
+
+</div>
 
 I was a little worried that this thing was going to be the equivalent of the Ten Commandments as far as making **Magic** cards was concerned. Meaning, since the pie document says local lockdown is blue (i.e. Dehydration), that we can't make cards in other colors that have a local lockdown feel. What I have learned in the years since is that the pie document was merely a snapshot of where things were at that particular point in time. Mark Rosewater and former employee Tyler Bielman put a lot of thought into that document, and everything they sketched out made sense at the time. But we as a group have always had the freedom to make continual quality improvements, and already the document is a little out of date.
 

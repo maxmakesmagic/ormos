@@ -99,7 +99,11 @@ render_recovery:
   - Torpor Orb
   occurrences: 29
 ---
+<div class="drop-cap">
+
 This deck may be old news by now, but only because it's the kind of deck that makes people yell things like, "Stop the presses!" when they first see it. This list is taken from the Top 8 of a Modern PTQ on **Magic Online**, and it's one of two decks in this archetype that made it to the Top 8. 
+
+</div>
 
  ![Kor Spiritdancer](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Kor%20Spiritdancer&options=) 
 

@@ -77,7 +77,11 @@ archive_source:
   template: drupal
   sha256: daeb7748dae3de6fe4f92384cb2423f21a143f70e453c493bf75468182dde5b0
 ---
+<div class="drop-cap">
+
 Mike gave a quick wrap-up of the above-the-fold National Championships in [yesterday's Top Decks](/en/articles/top-decks/2009/07-30-when-they-said-great-they-meant-it), including a look at the decks of an exciting U.S. team. Grand Prix and Pro Tour winner Charles Gindy will lead Adam Yurchick (who finished 9th at the Pro Tour that Gindy won) and Todd Anderson into battle against [Team Japan](/en/articles/event-coverage/2009/07-17-coverage-of-japan-national-championship). Sure, there are plenty of teams heading to Rome to compete in the event but they are all thinking about facing off against an impressive Japanese team helmed by Shuhei Nakamura and featuring former Rookie of the Year Yuuya Watanabe. Even as [the U.S. event](https://web.archive.org/web/20090731000000/https://magic.wizards.com/en/events/coverage/usnc09) was heading toward the Finals the competitors were thinking about potential match-ups with the Shuhei-led team.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/twtw/twtw49_cross1.jpg)*Charles Gindy, Adam Yurchick, Todd Anderson, Shuhei Nakamura, and Yuuya Watanbe.*  
 ![](https://i.ormos.uk/96/66/9666927afcfe51a9d6ae78ea892be23d11e3c6689e14034b5c3ec404a897187c.jpg)*Kenji Tsumura.*

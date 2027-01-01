@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/d8/8f/d88ff93f0baadd729e88b5b3233fe819144b3a0b41455966490f5ea96d7554ea.jpg)*Wait… what?*
 
+<div class="drop-cap">
+
 We're reaching the endgame now. Both Chilean José and French/Swedish (Sweden has apparently annexed Raph this weekend) Lévy were within striking distance of the final eight. In José's case, a win either this round or the next would secure his berth. Raphaël was in slightly tighter straits, as he needed both a win and a draw over the next two rounds to make it in. Clearly both players wanted to win here quite badly to (practically) lock themselves in. As one might expect, the crowd for this one was quite large, both for the high stakes and the chance to see fan favorite Lévy perform.
+
+</div>
 
 Despite the pressure, both players were amiable and communicative with each other. Even though Lévy was in a tighter contest, he still seemed easy-going and talkative. José stayed involved in the conversation, but his stiff demeanor implied discomfort or serious focus. Either way, both players got down to business once the round began.
 

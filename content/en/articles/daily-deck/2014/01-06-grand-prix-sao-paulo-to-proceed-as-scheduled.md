@@ -74,7 +74,11 @@ archive_source:
   template: drupal
   sha256: d340ba8498070af37a6c5d5bd691550e6cf0ced97f6293e08ab7cdca3119e47c
 ---
+<div class="drop-cap">
+
 Several players and judges have recently expressed concern about the potential impact to travel and availability of accommodations due to the proximity of Grand Prix São Paulo (May 30–June 1) to the 2014 FIFA World Cup, which begins on June 12.
+
+</div>
 
 At the time of scheduling the Grand Prix last year, the World Cup had been taken into consideration and the dates had been specifically chosen to avoid such a conflict. However, Wizards of the Coast took these recent concerns seriously and evaluated options with the tournament organizer, Let's Collect.
 

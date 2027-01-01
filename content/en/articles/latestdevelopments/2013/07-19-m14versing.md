@@ -76,7 +76,11 @@ archive_source:
   sha256: 6494c172c4fab49f95447f42993ac4055d26e9d6a94969f9a4915069534ec801
 render_recovery: []
 ---
+<div class="drop-cap">
+
 With ***Magic** 2014* releasing today, this is the perfect time to take a look through the Multiverse and see what comments **Magic**'s R&D left during the making of this set. As always, comments were chosen due to their insightfulness, ability to let me make a salient point, or humor. Sometimes entwined.
+
+</div>
 
 As always, our cast of players
 

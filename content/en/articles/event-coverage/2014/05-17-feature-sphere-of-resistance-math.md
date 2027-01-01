@@ -43,7 +43,11 @@ archive_source:
   sha256: ccd8f12d761475872c2cd805fea30bfb908154a4df0f84586d80fa76378695b1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Remember this gem?
+
+</div>
 
 ![Sphere of Resistance](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sphere+of+Resistance)
 

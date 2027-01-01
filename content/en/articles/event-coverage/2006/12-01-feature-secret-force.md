@@ -43,7 +43,11 @@ archive_source:
   sha256: 93c765a31cb22b19207b642e1c76f244d5d05f3ff72eea2bebdb6c8e6dde11ba
 render_recovery: []
 ---
+<div class="drop-cap">
+
 While prior to the event there was a lot of talk of beatdown (particularly of the Boros variety) and murmurs of various control decks, be they 'tron-enabled [Tooth and Nail](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail) or the 'not quite dead yet' [Psychatog](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog), one conspicuous area where a lot of Pros were quiet was on the subject of combo, beyond a few footnotes about Heartbeat [Mind's Desire](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Desire).
+
+</div>
 
 ![](https://i.ormos.uk/4c/f7/4cf7f2a6cfe5026d1937e32996b97dd8478411237409efba83a7de026189d2a0.jpg)
 

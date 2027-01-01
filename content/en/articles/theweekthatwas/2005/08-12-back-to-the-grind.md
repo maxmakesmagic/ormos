@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Last weekend it was dumplings at the night market in Taipei and this weekend it is crab cakes from the Inner Harbor in Maryland. Hot on the heels of [Grand Prix-Taipei](/en/articles/event-coverage/undated/live-coverage-of-2005-grand-prix-taipei-2), I am working this weekend as part of the coverage team for U.S. Nationals in Baltimore. So what should you be expecting to see this weekend?
+
+</div>
 
   
 *The stage is set for U.S. Nationals 2005.* 

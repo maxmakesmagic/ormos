@@ -84,7 +84,11 @@ archive_source:
   sha256: ec04a1690a29ab6372c96420023ed8fe12a51aa9875f71126ae1699c1f95af0d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last time ([two weeks ago](/en/articles/latestdevelopments/2005/08-05-ninth-times-a-charm-part-1), to be precise), I talked about what we did to make *Ninth Edition* a better “learning tool” than the Core Sets before it. This week I'll be discussing how we made the set better for existing players. Like last time, I'll guide my own discussion through a series of questions.
+
+</div>
 
 ### What did *Ninth Edition* learn from *Eighth*?
 

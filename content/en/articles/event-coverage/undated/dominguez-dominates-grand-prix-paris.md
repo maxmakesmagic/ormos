@@ -49,7 +49,11 @@ render_recovery:
 ![](https://i.ormos.uk/28/18/281840a8a95798c2e0f21345dddd81b18df245dcb5acc332be359c2adfd973f7.jpg)  
   
 
+<div class="drop-cap">
+
 It's been a splendid weekend here in Paris, France. It started out on Valentine's Day where 1,587 love hungry players went head to head for a spot in the second day of competition. Nine rounds later 186 of them could celebrate succeeding. Among the undefeated players Paulo Vitor Damo da Rosa stood out as the hottest contender for the title. The Brazilian made it to the Top 8, but once there it was a 26-year-old **Magic Online** grinder who took the title home to Spain. Javier "Thalai" Dominguez made an excellent deck choice with his Blue-Black-Green Delver deck, opting to go without [True-Name Nemesis](https://web.archive.org/web/20210503075804/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=True-Name+Nemesis), instead gunning to beat it.  
+
+</div>
   
  With an 8-1 record after Day One he wrapped up the Swiss with 5-1 on Day Two before heading into the Top 8. There he took down fellow countryman Jóse Manuel Fernández Castelló before unleashing his discard spells and mana efficient creatures against Frenchmen Loïc Le Briand and Maxime Gilles.
 

@@ -59,7 +59,11 @@ archive_source:
   template: drupal
   sha256: 3adb76fc1bb4dcf7c15e912d17dcb51fd171da47028e145ccaadae1d17e0d31a
 ---
+<div class="drop-cap">
+
 Two weeks ago I did a [mailbag column](/en/articles/makingmagic/2010/07-12-know-how-part-1) where I answered questions all beginning with the word "how." Today is the second part of the article. Less recap, more questions:
+
+</div>
 
 > ![](https://i.ormos.uk/9b/57/9b576ba47bfa0ab0c9868ce5183a5b19a841f1e6d3239a1804ecfabfd4522d39.jpg)
 >

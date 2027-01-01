@@ -68,7 +68,11 @@ archive_source:
   sha256: ac503e39fdece307547277b39cbaeb5dd1272b170e8baae46cd44c0f83f868c1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Time is running out to qualify for the first Pro Tour of the 2012 season. *Innistrad* Sealed Deck/Booster Draft Pro Tour Qualifiers are happening each weekend up until December 25, so check out the winning draft strategies below and find a PTQ near you to earn your spot at Pro Tour *Dark Ascension* in Honolulu on February 10-12!
+
+</div>
 
 *   **Pro Tour *Dark Ascension* Qualifier Season (*Innistrad* Booster Draft)**
 

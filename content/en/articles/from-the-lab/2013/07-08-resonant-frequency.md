@@ -76,7 +76,11 @@ render_recovery:
   - Lista de mazo
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Welcome to the Lab, folks! The ***Magic** 2014* Prerelease is quickly approaching, and today I'll be looking at one of my favorite cards from the set: Strionic Resonator. This card does something that's never been done before in the history of **Magic**, and that's not an easy feat to accomplish these days. Unique cards always catch my eye, and this one has the additional advantage of being designed for the Johnniest of Johnnies. It brings to mind an old favorite of mine: [Paradox Haze](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paradox+Haze). Like [Paradox Haze](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paradox+Haze), Strionic Resonator can give you an extra copy of abilities that trigger at the beginning of your upkeep. That's not all it can do, of course, but it's a good starting point. 
+
+</div>
 
 Tokens, Tokens Everywhere
 

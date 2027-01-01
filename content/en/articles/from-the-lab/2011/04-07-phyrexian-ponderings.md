@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab! This thematic week is celebrating all things Phyrexia. [Two weeks ago](/en/articles/from-the-lab/2011/03-24-mirrodin-memories-and-musings) we had Mirrodin Week, and now we're in the dark mirrored image of that week. Phyrexia stands for all things grisly and horrifying, and just one drop of oil is enough to change the course of a plane's history.
+
+</div>
 
 When I first learned that the *Scars of Mirrodin* block would feature Phyrexia as the villainous force, I inwardly rejoiced. I'm not trying to betray my chosen side of the Mirrans here, but merely expressing my joy at the comeback of **Magic**'s most longstanding villainous force. Now a cornerstone of two generations of **Magic**, the name Phyrexia will, I'm confident, continue to invoke terror throughout the Multiverse.
 

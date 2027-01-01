@@ -867,7 +867,11 @@ render_recovery:
     card text.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The *Alara Reborn* Prerelease was last weekend and I had a really good time gunslinging. I got the chance to meet some of you in person for the first time (hi again!), I got to see some friends who I pretty much only see at Prereleases nowadays, and I even got a chance to catch up with a friend I haven't seen in four years.
+
+</div>
 
 Oh, and I got a chance to play with *Alara Reborn* cards for the first time.
 

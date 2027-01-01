@@ -87,7 +87,11 @@ render_recovery:
 ---
  ![Darkblast](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Darkblast&options=) 
 
+<div class="drop-cap">
+
 How appropriate that this week on magicthegathering.com it was Golgari week and all its Dregde-y goodness. Not since last year, when Pierre Canali took Affinity and won Pro Tour-Columbus, has a new mechanic made such an impact on Extended.
+
+</div>
 
 The Dredge mechanic works well with Extended decks in two ways. First, it allows access to the same spells time and again. In a format filled with disruption cards such as Cabal Therapy and Duress, being able to get back your spell time and again can be valuable to always have a threat available. Darkblast, Nightmare Void and Life from the Loam all fill this role. 
 

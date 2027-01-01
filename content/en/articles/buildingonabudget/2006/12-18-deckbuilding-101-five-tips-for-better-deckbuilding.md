@@ -94,7 +94,11 @@ reprint_of:
 
 *This article originally appeared on June 5, 2006*
 
+<div class="drop-cap">
+
 Welcome back to Building on a Budget! I hope everyone had a great Memorial Day weekend. Everyone was busy submitting decks for me to play deck doctor with, that's for sure! I've received a ton of decklists, but instead of delving straight into doctoring one particular deck, I'm going to take a look at the Building end of this column. 
+
+</div>
 
 Before I get started, I want to thank everyone for sending in their decks. There were a ton of great ideas out there, and I'll be doctoring several individual decks in the weeks to come. Today's column deals with the five pitfalls that people fall into when deckbuilding. If I use your deck in today's column, *please please please* do not be offended. This does not mean your deck is bad – it simply means that it is a good example of a particular problem I want to discuss.
 

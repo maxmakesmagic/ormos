@@ -89,7 +89,11 @@ To learn more, visit the [Dissension book product page.](https://web.archive.org
 *   [![Rakdos Bloodsport](https://i.ormos.uk/89/56/895678ae5c1ac4a185887c2cb73ec4833cad238260962d852090236ad172327a.jpg)Rakdos Bloodsport](https://web.archive.org/web/20080807000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_dissension_themedeck#deck2 "Click to view 'Rakdos Bloodsport'.")
 *   [![Simic Mutology](https://i.ormos.uk/8c/e9/8ce914900699f06f5e48b2308ef25dadd0969a348cc8238d69bb3de8cb153b54.jpg)Simic Mutology](https://web.archive.org/web/20080807000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_dissension_themedeck#deck3 "Click to view 'Simic Mutology'.")
 
+<div class="drop-cap">
+
  *Far from the chaos caused by the attack on the Conclave years ago, the nearly abandoned Utvara district has become the unlikely epicenter of guild contention. Conflict between the area’s Gruul squatters and Orzhov titleholders masked a deeper truth: Relics lay under the Husk of Utvara, and Niv-Mizzet’s eldest magewrights desperately sought them...* 
+
+</div>
 
 * * *
 

@@ -92,7 +92,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/54/2a/542a6472a4ff0d0160dedaa4c7123c96cd437a68259296d6231dd049b4eec324.jpg)
 
+<div class="drop-cap">
+
 Did you happen to visit this website on New Year’s Day? All the columnists from this site were sent a mysterious email from content manager Scott Johns telling us to tune in for a New Year’s surprise. It is unclear whether he wanted to treat us or take us down a notch by demonstrating that they could still catch us unawares. (I was actually shocked twice so far. The second time was the [Timbermare preview on Star City](http://www.starcitygames.com/php/news/article/13483.html).) Either way, the preview for Damnation meant that with *Planar Chaos*, up is down, down is right, right is black, and black has Wrath of God. The nostalgic craziness that began with *Time Spiral* is followed up by deconstructing the color pie and reassembling it with a what-if look at all of the colors – timeshifted gets timetwisted.
+
+</div>
 
 Just on the basis of the small handful of cards we have already seen I can’t see how you can possibly skip the *Planar Chaos* Prerelease tournaments that are coming up this weekend all around the world. Assuming of course there is one near where you live, but I think that in light of this set I might redefine the parameters of “near where I live.” Let’s stay in flavor of the new set and take a what-if look at your upcoming weekend as I make my thrice yearly effort to get you to out the door this Saturday and playing in a Prerelease tournament.
 

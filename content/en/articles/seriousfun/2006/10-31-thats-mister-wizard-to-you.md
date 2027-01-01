@@ -87,7 +87,11 @@ render_recovery:
 ---
 ## Wizards and decklists and combos, oh my!
 
+<div class="drop-cap">
+
 Good morning, students! This week, **magicthegathering.com** has asked me to write about {INSERT TRIBE NAME HERE}. Man, do you **Magic** players love {INSERT TRIBE NAME HERE} – in fact, many of you have {INSERT TRIBE NAME HERE} decks already built!
+
+</div>
 
 But there are many crazy tricks you can pull with {INSERT TRIBE NAME HERE}. After all, did you know that:
 

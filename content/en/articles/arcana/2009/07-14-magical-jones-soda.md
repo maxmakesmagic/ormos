@@ -68,7 +68,11 @@ archive_source:
   sha256: d8a7ca671451edcfd535cca462194af0d417c208f3db2281eea6556d30da74f0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 If you were at certain ***Magic** 2010* prereleases this weekend, you might have seen something strange and delicious. Specifically, **Magic**-themed drinks made by Jones Soda!
+
+</div>
 
 They looked roughly like this.
 

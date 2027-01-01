@@ -66,7 +66,11 @@ render_recovery:
   - Decklist
   occurrences: 11
 ---
+<div class="drop-cap">
+
 The Modern PTQ season is in full swing on **Magic Online**. Today, I'd like to look at the two most recent **Magic Online** Modern PTQs. By analyzing the best-performing decks in these events, we can have a better understanding of the format as a whole and give ourselves a fighting chance in the shark tank.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/pr/pr231_melira_sylvok_outcast.jpg)
 

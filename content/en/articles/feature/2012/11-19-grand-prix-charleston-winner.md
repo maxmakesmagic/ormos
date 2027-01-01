@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Congratulations to Jon Bolding, your Grand Prix Charleston champion. You can find complete coverage of [Grand Prix Charleston](/en/articles/event-coverage/undated/bolding-thunders-to-victory-in-charleston) on the official event coverage page. 
+
+</div>
 
 <section class="archive-deck" data-deck id="jon_bolding">
 <h2>Jon Bolding</h2>

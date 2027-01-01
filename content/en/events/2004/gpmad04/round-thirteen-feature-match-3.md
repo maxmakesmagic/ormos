@@ -78,7 +78,13 @@ render_recovery:
   - Creeping Mold
   occurrences: 23
 ---
-![](https://i.ormos.uk/25/e1/25e1b765cbb73606fe384f8983701009935981be56887dd54dd981bddf417d5d.jpg) They shuffled up in silence while the crowd gathered around. Some people were there to cheer for the Spanish player, some people just wanted a picture of Kai Budde. For Gonzalez it must be strange to play a game surrounded by barriers to keep the crowd back. For Kai Budde is probably just another Feature Match.
+![](https://i.ormos.uk/25/e1/25e1b765cbb73606fe384f8983701009935981be56887dd54dd981bddf417d5d.jpg)
+
+<div class="drop-cap">
+
+They shuffled up in silence while the crowd gathered around. Some people were there to cheer for the Spanish player, some people just wanted a picture of Kai Budde. For Gonzalez it must be strange to play a game surrounded by barriers to keep the crowd back. For Kai Budde is probably just another Feature Match.
+
+</div>
 
 ### Game 1
 

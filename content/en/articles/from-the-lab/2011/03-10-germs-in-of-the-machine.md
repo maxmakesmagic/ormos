@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab! Today in this most magical of homes for conceptually crazy cards and/or combos, the Phyrexians have left me a devious mechanic to work with. Specifically, they left a fully Germed [Flayer Husk](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flayer+Husk) on my doorstep. The little mechanized hand scurried about my lab in a manner which first pleased me. I got bored, however, and set it to duel my Roomba. It was an epic and action-packed battle, complete with bullet time scenes. (My Roomba has a detachable machine gun ... no big deal.) The Germ token bit said bullets, and the [Flayer Husk](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flayer+Husk) clattered to the floor, devoid of its spark of life. My Roomba has requested to battle the other four living weapons of Phyrexia, and I have to like its chances. (I'm not just saying that because my Roomba is sentient and watches me sleep from the shadows of my closet. Totally not.)
+
+</div>
 
 ![](https://i.ormos.uk/ef/13/ef13f6133fdcf7aa5f290e9bdb871953eca0a99d95cebf3abd97cea07b1dc07b.jpg)
 

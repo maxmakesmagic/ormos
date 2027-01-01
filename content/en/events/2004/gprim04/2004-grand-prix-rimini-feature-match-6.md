@@ -78,7 +78,13 @@ render_recovery:
   - Frogmite
   occurrences: 33
 ---
-![](https://i.ormos.uk/9d/65/9d650a78dbc41d17c8d4d410058ab106487640f1b285d6dea9ae05957a8ebaf4.jpg) Both players need four points at the beginning of the round to enter top 8, meaning while the looser will compete for top 16 the winner is almost in.
+![](https://i.ormos.uk/9d/65/9d650a78dbc41d17c8d4d410058ab106487640f1b285d6dea9ae05957a8ebaf4.jpg)
+
+<div class="drop-cap">
+
+Both players need four points at the beginning of the round to enter top 8, meaning while the looser will compete for top 16 the winner is almost in.
+
+</div>
 
 Palumbo chooses to play first, and kept a not too good opening hand featuring Talisman, Pulse of the forge, Furnace Dragon and four lands (two mountains two Citadels). When I ask them if they know what each other are playing Rocco answers with an enigmatic "I think I do", and he'd better be right as affinity is probably the only deck he can beat with this hand.
 

@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hi, and welcome back to Building on a Budget. One of the most exciting things to happen in the last few weeks on **Magic Online** is the introduction of Pauper four-person tournaments in the not-so-aptly-named Eight-Player Constructed room. I've received a lot of requests asking me to explore this format and come up with some lists.
+
+</div>
 
 *What is Pauper?* Pauper is a Constructed **Magic** format where players are only permitted to play with commons. Cranial Plating is banned. The format is newly supported on **Magic Online** and largely unexplored. 
 

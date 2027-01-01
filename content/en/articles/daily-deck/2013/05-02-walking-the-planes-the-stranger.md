@@ -67,7 +67,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 How far will you go to do what you must? Go on a journey with Walking the Planes to [Grand Prix Strasbourg](/en/events/2013/gpstr13/danes-make-their-mark-in-strasbourg), where we meet a Hall of Famer, a Goblin gamer, a star of the stream, and a wayward American chasing a dream. Like moose in mating season, there's some awkward and silly encounters that you won't soon forget. It's Episode #12: "The Stranger!" 
+
+</div>
 
 Follow Walking the Planes on Twitter ([@WalkThePlanes](https://twitter.com/walktheplanes)). 
 

@@ -125,7 +125,11 @@ render_recovery:
   - Wrath of God
   occurrences: 165
 ---
+<div class="drop-cap">
+
 A good number of readers have weekly Extended tournaments at their local stores. Since the rotation, many of them are unsure what they should play. This week I'd like to explore a fun Extended archetype that was unscathed in the recent rotation. 
+
+</div>
 
 I spent two columns ([In the Balance](/en/articles/buildingonabudget/2009/08-19-in-the-balance), and [More Restore](/en/articles/buildingonabudget/2009/09-09-more-restore)) last year talking about an interesting Extended archetype that approaches the game from a very unique angle. A lot has changed since last year. The recent Extended rotation changed the archetypes available. The banning of Hypergenesis has made powerful combos a lot harder to accomplish properly. I've always been a Johnny, though—I just can't help myself if there's an exploitable combo. 
 

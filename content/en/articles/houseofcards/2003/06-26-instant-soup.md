@@ -83,7 +83,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 For Instant Week, I’m going to build some decks around some of the new and exciting *Scourge* instants. Since the *Scourge* previews ended, I’ve been so caught up in Rock & Roll decks and Reject Rare decks that I haven’t been paying too much attention to the new expansion. That’s unfortunate because *Scourge* is heaping helpings of fun—it’s just chock full of neato-keen stuff that helps tribal decks, combo decks, fattie de
+
+</div>
 
 As many of you have suspected for months, “Mark Gottlieb” is merely a composite character serving as a front for the Wizards of the Coast Marketing and PsiOps department. His “columns” are spit out by the Sarcastron supercomputer, and his “photo” is a rejected [Hurloon Minotaur](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hurloon+Minotaur) prototype. As a tool of the Wizards Sales team, the column is being used this week to highlight *Scourge* cards that you, the reading public, are being brainwashed into buying. The focus on these new cards has nothing to do with their novelty, power level, or fun quotient. In fact, each second you remain logged in to our website just gives us greater access to tap into your bank account and your brainstem. Unfortunately, revealing this information to you constitutes a fatal error in the Sarcastron’s programming. Emergency protocols activated. Self-destruct sequence initializing . . .
 

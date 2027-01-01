@@ -68,7 +68,11 @@ archive_source:
   sha256: 73665bc01cda35c490d938aaae055495be0cb3627e59ddecf4c2e8cd0ed4e34d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 P*owerful spells and and classic artifacts highlight the* Masters Edition IV *set. Play with some of* **Magic***'s most beloved cards, many for the first time in* **Magic Online**. 
+
+</div>
 
 *Masters Edition IV* goes on sale in the **Magic Online** Store on Monday, January 10 at 9:00 AM PST (17:00 UTC). 
 

@@ -71,6 +71,10 @@ archive_source:
   sha256: 86f976ce0e9ee460a89c76752091c29bb350db53f737ef090ca42d2a2679057c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's Thursday, and that means it's time for the second part of the Awakenings comic! In this episode, Sarkhan Vol and Chandra ... actually, you know what? Instead of telling you what happens, we're going to send you to the comic itself, so you can [see it for yourself](https://web.archive.org/web/20100318000000/http://magic.wizards.com/en/node/629406).
+
+</div>
 
 [![](https://i.ormos.uk/d9/a1/d9a17aff9f650df013b806dd9b32254244b4a80742bc345948dee817ca7a0558.jpg)](https://web.archive.org/web/20100318000000/http://magic.wizards.com/en/node/629406)

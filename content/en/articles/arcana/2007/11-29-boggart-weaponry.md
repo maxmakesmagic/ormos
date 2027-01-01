@@ -109,7 +109,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Lorwyn's boggarts aren't the greatest at blacksmithing, weaponcrafting, or even whittling. So when it comes to arming themselves, they improvise what they can't steal. 
+
+</div>
 
 There's actually a measure of ingenuity to their improvisation. Whether they're firing hedgehogs from a slingshot, lashing frogs to a stick, or gathering hornets in a fragile glass sphere, they exhibit a range of creative solutions for the goal of making someone hurt.
 

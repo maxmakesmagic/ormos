@@ -69,7 +69,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Avant de commencer, j’ai juste un avertissement pour vous tous, les joueurs de Magic : vos têtes sont sur le point d’exploser. Sérieusement, la R&D a vraiment pété un plomb sur le bloc Spirale Temporelle, tant du point de vue créatif qu’au niveau des mécanismes. Je travaille avec l’équipe créative de Magic depuis six ans. Durant cette période inoubliable, je me suis décroché la mâchoire de surprise à plusieurs reprises, mais jamais au même point que durant les derniers mois. Durant les trois prochaines extensions, Magic va prendre tout le monde par surprise : des vieux trucs du passé vont revenir, sous de nouvelles formes, des concepts que vous ne pensiez pas possibles *vont* apparaître et les règles de base de création vont être enfreintes en long, en large, et en travers. Que tout le monde attache sa ceinture, on est parti pour un sacré décollage ! 
+
+</div>
 
 ![Blind_Seer](https://i.ormos.uk/2c/0d/2c0d171f781d28a268baa28edef0235427abbf5efa10a8119d0fcba97c7b9065.jpg) Mais tout cela est très logique, vu l’état dans lequel est Dominaria au moment où le rideau se lève. Et oui, pour la première fois depuis l’extension Fléau, Magic revient sur le plan de Dominaria, là où la plupart des scénarios liés à Magic ont vu le jour. Nous avons voyagé dans de nombreux univers divers et variés durant ces dernières années, mais il est temps de revenir là où tout a commencé. Spirale Temporelle satisfera tout le monde : les nouveaux joueurs auront un aperçu modernisé de l’histoire originelle de Magic alors que les vétérans pourront allumer un cierge à la mémoire des anciennes légendes. Et puis il y aussi des mécanismes bien sympathiques et des cartes plutôt pas mauvaises pour ceux que ça intéresserait. 
 

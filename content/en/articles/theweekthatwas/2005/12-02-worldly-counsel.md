@@ -86,7 +86,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Long time, no see!
+
+</div>
 
 Sorry I don't have more to say to you this week after the holiday interrupted my regularly scheduled column, but the events of Grand Prix-Beijing and the gripping Player of the Year race are all very well-chronicled inside the Tournament Center as the events of this week of 2005 Worlds unfold in their wake. As you almost certainly are aware, I am writing this from halfway around the world from where I normally write my weekly column. We are smack-dab in the middle of the [**Magic: the Gathering** 2005 World Championships](/en/events/2005/worlds05/worlds-2005-japans-crowning-achievement) in Yokohama, Japan as of this writing. 
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: c4eff4c3f69596c8c41ee5edee44370b79f78566d7a0b36b59c84dcb0b9feca4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 What a run by Luis Scott-Vargas! The pro from California started it off with a Top 8 finish at Pro Tour Nagoya, spent one night at home before coming up to Wizards Headquarters in Renton, WA, to be a key member of the winning [**Magic Online** Community Cup team](https://web.archive.org/web/20110623000000/https://magic.wizards.com/en/events/coverage/community-team-makes-it-three-row), and then finished off an amazing ten days of **Magic** by winning [Grand Prix Kansas City](https://web.archive.org/web/20110623000000/https://magic.wizards.com/en/events/coverage/lsv-vapor-snags-trophy-kansas-city)! The Community Cup included the debut of Modern, a trial format featuring all cards from *Eighth Edition* to the current releases.
+
+</div>
 
 *   **Grand Prix Kansas City (Sealed Deck and Booster Draft)**
 

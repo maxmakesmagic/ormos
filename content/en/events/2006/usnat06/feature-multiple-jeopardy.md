@@ -57,7 +57,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Triple-*Coldsnap* draft is a delicate art. As *Coldsnap* was designed with that CCC format in mind, many spells get better the more of them you have. However, if you commit to a plan to collect those "collect me" cards, you might hear the ice cracking under you if other drafters have the same plan and the cards spread evenly around the table.
+
+</div>
 
 U.S. Nationals competitors throughout the Cobb Galleria tested their skills on this very dilemma Saturday. Our competitors' picks at Table One were recorded for the [Draft Viewer](https://web.archive.org/web/20130628190143/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=7_29_2006_1_1_1_1)-check there for a full run-down of our featured table. Here we hit the highlights of who grabbed "collect me" cards in multiples, and who's just in multiple jeopardy.
 

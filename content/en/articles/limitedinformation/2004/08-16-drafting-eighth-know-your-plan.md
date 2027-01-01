@@ -88,7 +88,11 @@ render_recovery:
 Editor's note: Scott Wills is still recovering from his recent injury and will be taking some more time off to get better. For this week, I hope you enjoy this change of pace from R&D member Paul Sottosanti. Scott, we all hope you are feeling better soon.  
  - Scott Johns, Content Manager **magicthegathering.com** 
 
+<div class="drop-cap">
+
 This is a dream job.
+
+</div>
 
 I haven't written much since accepting an internship (and eventually a full-time position) here at Wizards of the Coast, but that's lucky for you all, because it likely would have been pages and pages about how much I love my job. That said, I'll try to spare you as much as possible...this time.
 

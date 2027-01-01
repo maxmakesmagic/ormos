@@ -68,7 +68,11 @@ archive_source:
   sha256: 4fcc39337a0785ac2287cdc57837682d60e5097c07a187d9ebc1635757017cfc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hi everyone. It's been a while since we've communicated our broader plans for the program in a forum like this, so I and a bunch of others thought it was time to update everyone on what we're currently working on, and what the plans are for the rest of the year. Gordon sent me a long list of his notes that he was considering posting (and of course we talk daily), and rather than do two separate posts, I've taken his stuff and consolidated it here with mine. 
+
+</div>
 
 For some of the folks not as familiar with the staff who I reference below, here is a cheat-sheet with some quick introductions!
 

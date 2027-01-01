@@ -59,7 +59,11 @@ render_recovery:
   - Divebomber Griffin
   occurrences: 12
 ---
+<div class="drop-cap">
+
 Two wins in a row will get any of these two players into the top 8 of this tournament. Petr is one of the six players in a row playing green, Sam was in a much better spot with a solid Dimir deck that is concentrated on milling libraries.
+
+</div>
 
 Petr has an average curve in the first game: Veteran Armorer, Civic Wayfinder, Fist of Ironwood and Diverbomber Griffin. That is not a great curve for a typical Selesnya deck, as it lack a lot of aggression. After Sam resolves Drift of Phantasms, transmuted for and played Vedalken Entrancer and summoned Tidewater Minion, Petr never ever got to attack again. Later on, when yet another Entrancer arrived, Sam was milling six cards a turn, and Petr never stood a chance.
 

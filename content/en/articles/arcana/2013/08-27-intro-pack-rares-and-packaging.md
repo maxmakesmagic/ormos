@@ -60,7 +60,11 @@ archive_source:
   sha256: e1234001c9aa51b9290aa7c3f30f13b3f4e0a3a3504f9cd38563e2a609c8c08b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The preview season is just around the corner, truly kicking off this coming weekend at PAX Prime here in Seattle. But until that time I've got some new stuff to show you!
+
+</div>
 
 ### Booster Packs
 

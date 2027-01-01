@@ -376,7 +376,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome back to Building on a Budget! In this week's column, we're going to take a look at a deck submitted to me for deck doctoring. Here's the deck:
+
+</div>
 
   
 

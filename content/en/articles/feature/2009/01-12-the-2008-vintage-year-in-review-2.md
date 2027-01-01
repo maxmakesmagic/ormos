@@ -69,7 +69,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/de/9c/de9c2264cc37028a7c3f296b41e0f77c353ec8a591a364a7da5cc66c2a76fcbd.jpg)  
 
+<div class="drop-cap">
+
 A*nd so we return and begin again.* That's the opening line of Grant Morrison's brilliant opus *The Invisibles*, (move over, *Watchmen*!) to symbolize the cyclical nature of reality, something that is especially noticeable when the reader settles down for a second helping. It also captures my state of mind as I look back on the storylines that defined Vintage **Magic** at the end of each year.
+
+</div>
 
 The notion of time—of progression—is a relatively recent concept to our species. Before modern civilization, the concept of time did not exist as we understand and measure it. Human beings living as hunter-gatherers experienced life as essentially static or cyclical. Life was defined by the unchanging, repeating seasons without technological advances to differentiate the years. Many ancient cultures, from the Mayans to the Babylonians, conceived of time as circular, and represented it as such with a time wheel, without a beginning or an end.
 

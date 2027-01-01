@@ -87,7 +87,11 @@ render_recovery:
 ---
  ![Mothrider Samurai](https://i.ormos.uk/41/16/41167d46bdd88f1324d8665b78420b853c13deed54a13493a6e6a452b9e0313a.jpg) 
 
+<div class="drop-cap">
+
 In Kamigawa, white-aligned humans ride gigantic trained moths into combat. Check out some of these concept sketches from the *Champions of Kamigawa* style guide (which is a document provided to card artists to help them visualize the world of Kamigawa).
+
+</div>
 
 ![Moth mounts, saddle detail](https://i.ormos.uk/85/e7/85e7fa23bf789bfc9b9f7393ab50ab4d768196ef5622de94d37a7dd11350a111.jpg)  
 

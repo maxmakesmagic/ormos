@@ -49,7 +49,11 @@ archive_source:
   template: drupal
   sha256: 04083eb36fbe5fae52e92f093943455fc0e0a8db16623720885ce7a117dda515
 ---
+<div class="drop-cap">
+
 What makes a card exciting for you? Which cards will delight you when you play them? Questions like these are deceptively simple and are answered by each of us in wildly different ways. *Dragon's Maze* is our last chance (for now, at least) to see the guilds of Ravnica at work, so it's no surprise there is plenty of excitement to go around. 
+
+</div>
 
 It's easy to know what excited you. What's difficult is really understanding the diversity of things that others find thrilling. What I mean is just as everyone has different picks for which commanders to use, or which colors they enjoy, the types and uses of cards from sets is a deep rabbit's hole to explore. Last week's prompt for your six picks for awesome Commander cards from *Dragon's Maze* led to some interesting answers. 
 

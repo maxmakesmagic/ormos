@@ -84,7 +84,11 @@ archive_source:
   sha256: f7eb618f5a32195e7a638c91d537b43edd0197386220ab62678231d6e8c2e851
 render_recovery: []
 ---
-Theweek after a set comes out, I always like to do some kind of article focusing on interesting aspects of the set. For *Guildpact*, I thought I'd walk you through the ABC's of the expansion. And as I take myself more literally than I should, I ended up writing about the actual ABC's. So without further ado, here is everything (well, at least twenty-six things) you ever wanted to know about Guildpact.
+<div class="drop-cap">
+
+The week after a set comes out, I always like to do some kind of article focusing on interesting aspects of the set. For *Guildpact*, I thought I'd walk you through the ABC's of the expansion. And as I take myself more literally than I should, I ended up writing about the actual ABC's. So without further ado, here is everything (well, at least twenty-six things) you ever wanted to know about Guildpact.
+
+</div>
 
 ### A – [Angel of Despair](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Despair)
 

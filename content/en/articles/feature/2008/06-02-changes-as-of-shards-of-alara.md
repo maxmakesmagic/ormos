@@ -84,7 +84,11 @@ archive_source:
   sha256: 546cd38b3b4efbdb9eac655fa1ac5744e2c75938e9daf74c278890cbfda3358b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Beginning with the *Shards of Alara* set, which releases on October 3, 2008, Wizards of the Coast is making a number of changes to the **Magic: The Gathering** trading card game and publishing offerings. Below is a comprehensive list of the changes that are being made.
+
+</div>
 
 ### Trading Card Game Product Changes
 

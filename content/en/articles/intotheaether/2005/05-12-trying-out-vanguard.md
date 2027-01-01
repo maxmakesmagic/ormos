@@ -71,7 +71,11 @@ render_recovery:
 ---
 ### Vanguard: Game on!
 
+<div class="drop-cap">
+
 I have to admit after spending several weeks speculating on building decks around each of the various Vanguard avatars, I was just as eager as you likely were to jump in and actually play some Vanguard **Magic**! So over the course of a few days I popped onto ***Magic** Online* and queued up various decks that I'd proposed here to see just how my theoretical creations performed in the harsh light of virtual reality.
+
+</div>
 
 As I strolled through the various decklists, I decided my inaugural run would be Goodstuff Green backed by the power of Akroma! Good green creatures with random Akroma abilities tacked on sounded like fun.
 

@@ -68,7 +68,13 @@ render_recovery:
   - One Dozen Eyes
   occurrences: 13
 ---
-![](https://i.ormos.uk/c1/b4/c1b47792430a7b1ef8c0853c6efe3a91f4ea9133e5c96fb494b10c2f60c639d9.jpg) Both of these players from Sweden are easily among the world's best. Osterberg has had a huge breakout season, making the finals of Pro Tour Boston before winning it all at Pro Tour New Orleans. He's currently the leader in the Player of the Year race, fourteen points ahead of Nicolai Herzog who is trailing him in second. His opponent Jonsson added another big finish to his resume with a third Top 8 appearance at Amsterdam in January. Both are playing the same deck this weekend, although they have different sideboards.
+![](https://i.ormos.uk/c1/b4/c1b47792430a7b1ef8c0853c6efe3a91f4ea9133e5c96fb494b10c2f60c639d9.jpg)
+
+<div class="drop-cap">
+
+Both of these players from Sweden are easily among the world's best. Osterberg has had a huge breakout season, making the finals of Pro Tour Boston before winning it all at Pro Tour New Orleans. He's currently the leader in the Player of the Year race, fourteen points ahead of Nicolai Herzog who is trailing him in second. His opponent Jonsson added another big finish to his resume with a third Top 8 appearance at Amsterdam in January. Both are playing the same deck this weekend, although they have different sideboards.
+
+</div>
 
 ### Game 1
 

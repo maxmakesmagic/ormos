@@ -76,7 +76,11 @@ archive_source:
   sha256: f9754d4b88043e106920774bc8f672af6f2bd19168962f2c6a163e3b593101c6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The first planeswalker ever to fight another planeswalker probably started out the same way a new **Magic** player often does:
+
+</div>
 
 Establish a mana bond with a [Mountain](https://web.archive.org/web/20120208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain). Draw mana from that [Mountain](https://web.archive.org/web/20120208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain). [Lightning Bolt](https://web.archive.org/web/20120208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) your face. Hashtag *winning*.
 

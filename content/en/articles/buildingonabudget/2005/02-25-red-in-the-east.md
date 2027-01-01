@@ -256,7 +256,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Red deck wins? That is what I have been told. From even the earliest days of **Magic**, Red has been one of those archetypes that always manages to pop up in the current formats, regardless of other factors. Why? Well, didn't you hear? Red deck wins! Although it sounds a bit silly, the facts are the facts, and red always puts up impressive numbers. Also, red is a very fun color due to its aggressive nature, thus is has many supporters. Are you a member of Red Mages Anonymous? Don't be ashamed…burning people out is good times.
+
+</div>
 
 The deck for this week takes a look at what red can do in *Champions of Kamigawa*. *Champions* is not a very aggressive set when it comes to red's favorite children, the Goblins. They all seem to be 4 mana 1/1s or something of that nature. I guess the little guys are getting slower in their old age. However, there are a few key aggressive cards combined with some of the most wonderful burn spells devised in a long time.
 

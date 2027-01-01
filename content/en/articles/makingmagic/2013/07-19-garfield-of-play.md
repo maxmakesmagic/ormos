@@ -59,7 +59,11 @@ archive_source:
   template: drupal
   sha256: a8b33ecc1785480b740b5a9ef1176324742fe71e0dc18af65dddc0cb8466ec9e
 ---
+<div class="drop-cap">
+
 This summer, **Magic** celebrates a special anniversary (its 20th, if you might not already know) but that's not the only important **Magic**-related anniversary happening this season. Just a few weeks ago, [Richard Garfield](https://web.archive.org/web/20130719000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Richard%20Garfield) celebrated his 50th anniversary (of birth) and I was honored to be able to join him at his surprise birthday party. While I have talked about Richard a number of times over the last six hundred articles, I realized that I have never written an article specifically about Richard. As he has such a big impact on me and my career, I felt today was the day I rectified that situation. 
+
+</div>
 
 ![](https://i.ormos.uk/b4/be/b4be3fb2def76b09b6b703096e01a3107394fdbd5e6f9cf118b505cbf118156a.jpg)
 

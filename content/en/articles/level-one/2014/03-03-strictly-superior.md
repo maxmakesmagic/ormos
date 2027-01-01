@@ -100,7 +100,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Which of these cards is better?
+
+</div>
 
 <table><tbody><tr><td>&#10;			<div>&#10;			<div><a> <img alt="Lightning Bolt" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Lightning%20Bolt&amp;options="></a></div>&#10;			</div>&#10;			</td>&#10;			<td>vs.</td>&#10;			<td>&#10;			<div>&#10;			<div><a> <img alt="Tidings" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Tidings&amp;options="></a></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 

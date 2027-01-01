@@ -76,7 +76,11 @@ archive_source:
   sha256: 10a6c28aa0fa2da36bd6ba3ad79d5e7bd3622d6c1ccbbcb1614fc83b2e8616cd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 After you've finished drafting, or selecting the core of your Sealed Deck, you will often have to choose between a number of different cards that will make your main deck. You might have eighteen to twenty cards that you know you want to play, but you will have to make some tough decisions about those last couple of cards.
+
+</div>
 
 When you are deciding on the last few cards that will go in your deck, you aren't very likely to make your choices based on the raw power level of the card—rather, you will look for the cards that have the best synergy with the rest of the (admittedly more impressive) cards in your deck.
 

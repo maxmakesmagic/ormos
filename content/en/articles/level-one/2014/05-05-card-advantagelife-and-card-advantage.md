@@ -152,7 +152,11 @@ render_recovery:
   - Congregation at Dawn
   occurrences: 158
 ---
+<div class="drop-cap">
+
 Today's article is another in Level One's ongoing discussion of card advantage.
+
+</div>
 
 1.  Card Advantage—[Card Advantage](/en/articles/makingmagic/2014/02-10-card-advantage)
 2.  Card Advantage—[Two-for-Ones](/en/articles/level-one/2014/03-17-card-advantage-two-for-ones)

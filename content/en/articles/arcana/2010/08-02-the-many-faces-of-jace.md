@@ -70,7 +70,11 @@ archive_source:
   sha256: fe4321da2b3c12ad7be171dc6331e6999f4e664db68d0bafffe687c891fd24ad
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Quick: Who's the most-printed Planeswalker? No, it's not a trick question—although the five original Planeswalker cards have been printed in the same number of *sets*, one particular Planeswalker has been printed more than any other. If you're a regular reader of the site (or if you read the title of this Arcana), then you probably know that the answer is Jace.
+
+</div>
 
 Like the other four original Planeswalkers, [Jace Beleren](https://web.archive.org/web/20100802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren) has been printed in three sets: *Lorwyn*, ***Magic** 2010*, and ***Magic** 2011*.
 

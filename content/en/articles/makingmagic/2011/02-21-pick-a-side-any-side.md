@@ -83,7 +83,11 @@ archive_source:
   template: contentful
   sha256: 38fe3993901f54c9b8fd173785114f0e20ebf474b9a5a6586f9bb41cd365b40d
 ---
+<div class="drop-cap">
+
 Welcome to Pick a Side Week. We've asked all of you to pick a side in the Mirran-Phyrexian conflict, so this week all the columnists are going to do the same (or talk about how they went about making their choices). I'm been the most vocal advocate of the Phyrexians, so it's pretty clear I've already chosen my side. I choose Phyrexia.
+
+</div>
 
 ![](https://i.ormos.uk/63/2f/632f9f6474c93207bf77afeb9ca9f2d01649e70d7e044a805444ca3c3f8426fd.jpg)  
 

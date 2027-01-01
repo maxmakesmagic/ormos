@@ -60,7 +60,11 @@ archive_source:
   sha256: 7b58b6ad6176f4e21b24a982c6a611e4b03f8168c206a712d379cefa98d7cd98
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Svetlin Velinov's Ajani's Pridemate artwork from *[**Magic** 2011](https://web.archive.org/web/20100702000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/magic2011)*. Enjoy.
+
+</div>
 
 ![Ajani's Pridemate](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/485_thumb.jpg)
 

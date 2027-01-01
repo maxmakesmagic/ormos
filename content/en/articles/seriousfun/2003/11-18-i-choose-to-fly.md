@@ -603,7 +603,11 @@ render_recovery:
   - seriousfun@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Unless you’re reading me for the first time this week, you know that I spend a lot of time in Serious Fun discussing the dynamics of group play, especially “chaos” (free-for-all). To me, chaos format represents a challenge that duels can’t touch: navigating and beating multiple opponents.
+
+</div>
 
 To many players of chaos, this means “playing politics”. I’ve discussed this topic in the past, but this is a theme I don’t mind repeating now and again. I have a very strong philosophy on “playing politics” in group, and this week is a good week to reinforce it.
 

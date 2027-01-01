@@ -109,7 +109,11 @@ render_recovery:
   - Khalni Garden
   occurrences: 54
 ---
+<div class="drop-cap">
+
 Welcome back to the Lab. It's another Thursday, which means another day of cool card interactions. Today these interactions are strictly black-symboled only. Gold and silver get the short end of the stick for once.
+
+</div>
 
 Before I dive in, I want to quickly address Bazaargate, otherwise known as the mistake I made in [last week's article](/en/articles/from-the-lab/2011/04-14-mail-trail). Many wrote in to remind me that Bazaar Trader cannot actually give Dissipation Field to your opponent, since it's an enchantment. Hmmm. That does add a wrinkle to that deck.
 

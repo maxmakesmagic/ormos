@@ -78,7 +78,11 @@ render_recovery: []
 ---
 <table><tbody><tr><td><br><i>How do you know when the time is right?</i> </td>&#10;		</tr></tbody></table>
 
+<div class="drop-cap">
+
 Many decks use mass removal spells as their primary weapons against creature assaults. Cards like [Wrath of God](https://web.archive.org/web/20051207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) and [Pyroclasm](https://web.archive.org/web/20051207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm) risk being poor against decks without creatures they can remove but they are some of the most potent cards in **Magic** in the right match-up. With such variable value from match to match and situation to situation it is vital to know when to use these cards and when to wait for a better time. I'd also like to note before I begin that this week I intentionally chose situations where there was little question what the correct course of action was, going so far as to modify the hands I had originally chosen when I realized that they were not as clear cut as I had wanted them to be. The principle is similar to the one I used for mulligans: In the future, I'll come back and cover a series of positions that are less clear, and if you have one I encourage you to send one in. For this first article, I'm going to make things more clear-cut for teaching purposes.
+
+</div>
 
 A good first example was posed in an e-mail as follows: Your opponent plays out a first turn Isamaru and a second turn [Hand of Honor](https://web.archive.org/web/20051207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hand+of+Honor). You are holding [Pyroclasm](https://web.archive.org/web/20051207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm) but no creatures and no other ways to remove creatures. How do you decide whether you cast it on your second turn?
 

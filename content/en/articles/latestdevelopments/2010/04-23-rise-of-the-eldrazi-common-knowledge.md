@@ -95,7 +95,11 @@ render_recovery:
   - Giant Growth
   occurrences: 21
 ---
+<div class="drop-cap">
+
 Thousands of **Magic** players across the world played in *Rise of the Eldrazi* Prerelease tournaments last weekend. This weekend, many players will play in *Rise of the Eldrazi* Launch Party events. Both of these are Sealed Deck tournaments, and so many of you are getting to know the commons from the new set quite well. Inside **Magic** R&D, we have a very different relationship with **Magic** cards, as we meet them near their earliest conception and watch them grow and change over months of development. Today, I'll give you a glimpse of the time in which we got to know them, and how we changed them into the cards you know now.
+
+</div>
 
 The following is a key to the people you're about to read Multiverse comments from.
 

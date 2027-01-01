@@ -97,7 +97,11 @@ render_recovery:
 ---
 **Editor's Note**: Unlike the other columns on the site, Saturday School is a bit tougher to find articles for rerun weeks. However, one of the things that makes individual articles that Carter has done stand out are the fun questions and answers he occasionally includes. More than any other Saturday School article this year, this one prompted an avalanche of reader email saying how funny they'd found the proposal question at the end, so I don't think it's any surprise that both Carter and I thought this would be a fun one to bring back. 
 
+<div class="drop-cap">
+
 Send your rules questions to **Magic** Rules Manager John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20051224000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](/en/articles/feature/2002/10-15-saturday-school-searchable-archive).
+
+</div>
 
 Ah, the smell of a fresh new format. In case you didn't hear, [Standard is getting a facelift](https://web.archive.org/web/20051224000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/announce/dci20050301a) to the tune of no more [Arcbound Ravager](https://web.archive.org/web/20051224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager), [Disciple of the Vault](https://web.archive.org/web/20051224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Vault), or artifact lands. R&D looks forward to seeing what you can come up with in the new Standard.
 

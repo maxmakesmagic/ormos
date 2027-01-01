@@ -43,7 +43,13 @@ archive_source:
   sha256: 15cb876dd8e16856ad6c208decdab19b37c951c2c04c497bcba879911134320c
 render_recovery: []
 ---
-![](https://i.ormos.uk/d1/dc/d1dcb55fe86cbf5770beaa4a839117060cf01b410ecebdf1beba67417069b443.jpg)*Olivier Ruel makes his return to the Tour.*There were a couple of pros who didn't make it to Worlds in Paris but who have **Magic**ally returned to the world of **Magic**al cards this season in Geneva, just the other side of the French border. Olivier Ruel has returned from his DCI suspension from last season, still with enough points to be level 4, while Sam Gomersall of England has simply taken the time to renew his passport and is back playing on the Pro Tour despite describing this event as "my prerelease," having not drafted *Planar Chaos* before this weekend and drafted *Time Spiral* a total of 6 times, including a Grand Prix and a Pro Tour.
+![](https://i.ormos.uk/d1/dc/d1dcb55fe86cbf5770beaa4a839117060cf01b410ecebdf1beba67417069b443.jpg)*Olivier Ruel makes his return to the Tour.*
+
+<div class="drop-cap">
+
+There were a couple of pros who didn't make it to Worlds in Paris but who have **Magic**ally returned to the world of **Magic**al cards this season in Geneva, just the other side of the French border. Olivier Ruel has returned from his DCI suspension from last season, still with enough points to be level 4, while Sam Gomersall of England has simply taken the time to renew his passport and is back playing on the Pro Tour despite describing this event as "my prerelease," having not drafted *Planar Chaos* before this weekend and drafted *Time Spiral* a total of 6 times, including a Grand Prix and a Pro Tour.
+
+</div>
 
 The first game saw a mulligan from Sam on the draw, but it was him that put on the early pressure, curving out nicely with [Gemhide Sliver](https://web.archive.org/web/20070209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gemhide+Sliver) into [Herd Gnarr](https://web.archive.org/web/20070209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Herd+Gnarr), followed by [Scarwood Treefolk](https://web.archive.org/web/20070209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scarwood+Treefolk), to get in some early damage. Meanwhile Olivier missed an early land drop and only had a [Sinew Sliver](https://web.archive.org/web/20070209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sinew+Sliver) actually *in play*. He did have two [Ivory Giant](https://web.archive.org/web/20070209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ivory+Giant)s for turns one and three suspended, but in the face of a concerted attack, it looked that the gradually growing board of white monsters he was building might not simply be able to run in when they came out. 
 

@@ -71,7 +71,11 @@ archive_source:
   sha256: 3f58680afee4fb52a1c7163328f0eda9efed8d5f55ad92b7e6a7fe3334ef98af
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's Thursday, which means that tomorrow is Friday. And *that* means that tomorrow night is [Friday Night **Magic**](/en/articles/event-coverage/undated/friday-night-magic-6)! Since we're now in April, there's a new card being given out at FNM. Check it!
+
+</div>
 
 ![Artisan of Kozilek](https://i.ormos.uk/27/b2/27b2e9d76932d3df4820f96af5a1b6a8bbb429a49c36c3a528798a65d346f9b8.jpg "Artisan of Kozilek")
 

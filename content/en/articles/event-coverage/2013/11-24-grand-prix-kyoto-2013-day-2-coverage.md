@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/gpkyo13/opening2.jpg)
 
+<div class="drop-cap">
+
 Welcome to Day 2 of Grand Prix Kyoto! It has been just shy of a decade since Team Limited crashed the shores of Japan, and it has been welcomed back with open arms. 578 trios arrived to revel in a fun weekend of team competition, and there were constellations of stars all around the room. From the trio of Mori/Saito/Yasooka to Asahara/Komuro/Kitayama and even Mihara/Bandou/Yamamoto, the biggest names in Japanese Magic are banding together to vie for the title. The two biggest Japanese names in the game today, Shuhei Nakamura and Yuuya Watanabe, have picked up another world traveler, Martin Juza, to make their own run at the title. Standing atop everyone, however, are the foreign invasion force of Mike Hron, Rich Hoaen, and Alexander Hayne, the only trio to end the day yesterday with a perfect 9-0 record.
+
+</div>
 
 Today continues the exploration of the new variation on the Team Limited format, with a second Sealed Deck build leading into five more rounds of Sealed Deck to finish out the Swiss rounds. Once those are finished, the Top 4 teams will engage in Team Booster Draft, looking to dispatch the final two opponents standing between them and the trophy. The talent in this tournament has concentrated at the top of the standings, reinforcing the high skill cap of this intricate Team Limited format, so it will be seven rounds of hard-fought battles for the eventual champions. Check back as the day continues for ongoing coverage of the first Team Limited Grand Prix from Japan since 2005!
 

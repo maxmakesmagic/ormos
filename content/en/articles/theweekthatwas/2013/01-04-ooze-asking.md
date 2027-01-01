@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I cannot remember the last time I have waited as impatiently for a new set to arrive as I have for *Gatecrash*. Prior to writing this article I spent several hours agonizing over my Commander deck, trying to figure out which cards are not on the protected roster once the Prerelease rolls around. I found as many as eight spots I can open up to make way for new cards in my deck and by all accounts I will need every one of them and more. 
+
+</div>
 
 Plenty of the people I play Commander with have a box full of Commanders at their disposal and are constantly coming up with new decks they want to try. That's not me. I have my one deck. I tune it and tweak it with one or two new cards each time a set comes out. My commander is [Momir Vig](https://web.archive.org/web/20130104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Momir+Vig) and I play one way—I am Simic.
 

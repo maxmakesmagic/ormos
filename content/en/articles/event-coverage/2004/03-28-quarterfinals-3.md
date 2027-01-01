@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/79/8e/798e798177c60f7673199e1fc1fd26d4b982becd2ca64cc05ba06ff57df05800.jpg)
 
+<div class="drop-cap">
+
 In another strong European Grand Prix top 8 Mattias Jorstedt is probably the most accomplished of the players with PT Yokohama under his belt. David Grant is one of the stronger British players, having represented the national team back in 2002.
+
+</div>
 
 ### Game 1
 

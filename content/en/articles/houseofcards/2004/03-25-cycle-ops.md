@@ -668,7 +668,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Greetings from Sonoma! When Scott tipped me off that this would be Cycling Week, my only question was “Road bikes or mountain bikes?” I don't want to give the impression that I've got Lance Armstrong on my speed dial, but yes, I've pedaled in the Tour de France (and no, I've not yet gotten to wear the yellow jersey—but my fingers are crossed!) Anyway, Scott told me that I had the wrong idea about Cycling Week—I'd actually need a penny farthing. I was skeptical, but when he told me about the charity road rally he had set up in the California wine country, I was (as they say) ready to roll. Scott said the company's goal was to raise $3000 to help asthmatic porpoises, but that was clearly ridiculous. As far as I was concerned, it had to be $5000 minimum. 
+
+</div>
 
 Unfortunately, the other columnists don't seem to have the dedication I do. Mark trotted out the old “I have twin babies” excuse, Randy was playing poker in the middle of the ocean, and Aaron flat-out missed the bus that drove me from Seattle down to California. I figured I'd meet all the other guys at the start of the rally, but it seems that no one is immune to travel problems. I started the 100-mile trek without them, but I'm sure they'll catch up soon. Pedaling this thing while holding both ends of the “Save the Asthmatic Porpoises” banner is slow going, so I'm looking forward to handing it off as soon as someone else catches up.
 

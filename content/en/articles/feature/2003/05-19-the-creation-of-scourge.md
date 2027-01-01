@@ -77,7 +77,11 @@ archive_source:
   sha256: f32359eeab4c41ba99431a7b291a6eb76486bcce9a8af0d92e2ac00b2453b333
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I'll start at the beginning. My name is Brian Tinsman, and I was a typical casual **Magic** player five years ago. One day I found myself sitting in graduate business school daydreaming about **Magic** cards. Soon afterward, I landed a job at Wizards of the Coast in the Market Research department. There, I conducted hundreds of hours of consumer tests, watching kids try to learn the rules to trading card games through a see-through mirror. As time went on, I got to know people in R&D, transferred to that department, and began submitting card ideas. After submitting three or four hundred card ideas, Bill Rose and Mark Rosewater began to help me improve my design skills until I got the chance to work on an actual set design. Things went well enough that I got to lead my own set soon afterward.
+
+</div>
 
 Fast forward to about a year ago and put yourself in my shoes for a moment: For the first time ever, you have real creative freedom in leading the design of a **Magic** set. On your team are the talented Worth Wollpert and Bill Rose. The **Magic** team is looking to you for vision and guidance. The *Scourge* set releases on the heels of the extremely cool *Onslaught* and *Legions* sets with their "tribal" and morph themes and it's up to you to somehow follow up these sets with something fresh and interesting. 
 

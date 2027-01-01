@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Hello!
+
+</div>
 
 A month ago Kelly Digges tapped me on the shoulder. "Hey Mike, did you want to write the *Duel Decks: Divine vs. Demonic* feature article?"
 

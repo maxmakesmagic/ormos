@@ -95,7 +95,11 @@ render_recovery:
 ---
 ## Building Decks After Second Sunrise
 
+<div class="drop-cap">
+
 I spent the last two weeks talking about decks that you aren't going to see at States tomorrow because we in R&D built them a year ago, decided they were unhealthy, and made some of the cards worse. This week I thought I would take a different approach - this week I'm going to look at a deck that we were initially worried about, but that we never could quite get to work perfectly. The key card is one that I haven't heard a lot of people talking about, but that might be because whoever has figured out a good way to use it is keeping their mouth shut. The card I'm talking about is [Second Sunrise](https://web.archive.org/web/20031024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Second+Sunrise).
+
+</div>
 
 ![Second Sunrise](https://i.ormos.uk/b5/bf/b5bfb1ea3a3e8fa5fb9a069bce4cee2912f92720590e382784a45bc8af39bd13.jpg)
 

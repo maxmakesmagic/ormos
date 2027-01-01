@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 This past week I have spent a good deal of time battling extended in the tournament practice room of Magic Online in preparation for the PTQs in my area. I was playing some games with Zoo and I got paired against a blue deck that I assumed was some variant of my Grapeshot deck from [last week](/en/articles/buildingonabudget/2010/01-06-swathstorm). I was delighted when I was killed with [Hive Mind](https://web.archive.org/web/20100113000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hive+Mind) on turn three two games in a row. My opponent logged off after the match and I did not get a chance to ask for his decklist, so I decided to build my own version and have been getting increasingly satisfactory results with the deck.
+
+</div>
 
 ### Enter the Hive Mind!
 

@@ -70,7 +70,11 @@ archive_source:
   sha256: 20a3014777c534ef5f57b7457d7f47c04a0f92edbac8562ee422754ff83c3dc8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Izzy's [Goblin Diplomats](https://web.archive.org/web/20130717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Diplomats). Enjoy.
+
+</div>
 
 <table><tbody><tr><td><a href="https://i.ormos.uk/a7/c5/a7c532a960da2d62d286c02f605bf8891f572556c7981728fb8108d2e932b8cb.jpg"><img alt="Jaces Mindseeker" src="https://i.ormos.uk/f1/2c/f12cee803f7d8bbc30a861c98ceb13434f73364878687d5aaab52e31d0e27d2c.jpg"></a></td>&#10;			<td> </td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

@@ -59,7 +59,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      &#10;      &#10;      <div id="magic1">Multi&#10;            </div>&#10;      &#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 This is the biweekly audio podcast for DailyMTG.com. Intro music by Bern Menth.
+
+</div>
 
 The Daily MTG Podcast is now on iTunes! You can visit its page [right here](https://itunes.apple.com/us/podcast/daily-m-tg-podcast/id580713916). Or, if you use a different podcast aggregator, you can point it directly at the RSS feed: [http://www.wizards.com/dailymtgpodcast.xml](https://web.archive.org/web/20121127000000/http://www.wizards.com/dailymtgpodcast.xml).
 

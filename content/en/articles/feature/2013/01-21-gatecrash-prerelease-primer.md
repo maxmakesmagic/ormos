@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/0f/4b/0f4b8dc8a9a2f3bc5a5ab10b4dac8aa860f8f8ef36cb0077fc9c727be26eb29e.jpg)
 
+<div class="drop-cap">
+
 This is it. We are days away from the [*Gatecrash* Prerelease](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) and your first chance to play with the other five guilds of Ravnica: Orzhov, Dimir, Gruul, Boros, and Simic. Get ready, 'cause this *Gatecrash* Prerelease Primer is going to be one heck of a *thrull* ride!
+
+</div>
 
 ![](https://i.ormos.uk/2a/d6/2ad6cc584863a7cce52cce506bf4ffe4c23b4f07dce87097ac25b08af737d585.jpg)
 

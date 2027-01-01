@@ -68,7 +68,11 @@ archive_source:
   sha256: 768a9b76e06cd379acb63ceed8ba29c4b92e730f10792e656cf03cf96e18b6c6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Recently, this question came in over the Ask Wizards Hotline:
+
+</div>
 
 **A guy at my store had a 4 digit DCI number. What's the lowest DCI number still used? Is/was anyones DCI number just 1?**
 

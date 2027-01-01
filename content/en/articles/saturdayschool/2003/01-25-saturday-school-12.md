@@ -72,7 +72,11 @@ archive_source:
   sha256: ec5ee0cff913f9c5fc829199b7d9e705ba79222b987d59e04b3d6b75d2dcd243
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Now that *Legions* is public knowledge, feel free to send all your questions about *Legions* — or any cards, for that matter — to Rune at ask@wizards.com.
+
+</div>
 
 Can't find an answer to your question? Check the [Saturday School Rules Database](https://web.archive.org/web/20030125000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
 

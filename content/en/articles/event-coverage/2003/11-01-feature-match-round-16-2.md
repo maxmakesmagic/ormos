@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![Feature Match: Wright vs. Cato](https://i.ormos.uk/58/c0/58c091f780123fd2c133af623afca75515c09f5ae5d1ec333589e963f728404b.jpg)
 
+<div class="drop-cap">
+
 Stuart Wright came into this match with an 11-3-1 record piloting the popular [Mana Severance](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Severance)/Charbelcher combo deck. Dan Cato was also doing just fine at 11-4 with a new build of Red Deck Wins that uses a full complement of four [Slith Firewalker](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slith+Firewalker)s. The winner of this match would advance to the Top 8.
+
+</div>
 
 ### Game 1
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: eade43d311724ef297c7521979404366c9cd14a69bc1ec6e1da52b7b92a35bc4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 For players on the Pro Tour, there is a series of tournaments that all lead to something else. Pro Tour Qualifiers get you to the Pro Tour. Grand Prix Trials are the building blocks of successful Grand Prix runs—and Grand Prix are also a stepping stone to the next level of Pro play. Succeeding at the Pro Tour leads to the so-called "gravy train" of Gold and Platinum status, which sustain qualification. Players can then parlay that success into the title of National Champion and a seat on their respective World **Magic** Cup teams.
+
+</div>
 
 Ultimately, players are all vying to be among the twenty-four players at the exclusive World Championship. [Last week](https://web.archive.org/web/20140328000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/twtw/291), we caught up with [Pro Tour *Born of the Gods*](/en/events/2014/ptbng14/mclaren-weaves-victory-in-valencia) Champion Shaun McLaren, who is locked into one of those seats courtesy of his win. The former MOCS competitor was providing some insight into his ascent from online player to Pro Tour champion in advance of this weekend's [**Magic Online** Championship](https://web.archive.org/web/20140328000000/http://archive.wizards.com/Magic/tcg/events.aspx?x=mtg/event/mtgo/mocs2013), which will settle another seat at the season-ending tournament.
 

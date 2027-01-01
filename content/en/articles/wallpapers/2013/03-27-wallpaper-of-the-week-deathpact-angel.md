@@ -70,7 +70,11 @@ archive_source:
   sha256: d549ba5db63365e2e90861d6d9ae5e69f4f8a002966003506d668be834720a72
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Jason Chan's [Deathpact Angel](https://web.archive.org/web/20130327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathpact+Angel) from *Gatecrash*. Enjoy.
+
+</div>
 
 [![Deathpact Angel](https://i.ormos.uk/0b/03/0b0301c5a698d958e81daab9d56d1ab1da422b8afc886ed11aa0395860487e0a.jpg)](https://i.ormos.uk/5b/67/5b67e7bb9f02a83b2f64ec42731f1122f05c7cbcabfeb3e4b0755f833fd8e335.jpg)
 

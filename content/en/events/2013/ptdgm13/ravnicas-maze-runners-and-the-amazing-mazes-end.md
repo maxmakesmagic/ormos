@@ -59,7 +59,11 @@ archive_source:
   sha256: 90d3bd1a3469d78295caca40c87741f8b5be44a9f262584444db8d2ffa31db21
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Can one guild truly claim supremacy of the *Return to Ravnica* Block Constructed format? While all ten guilds of Ravnica put forth their champions to run the Implicit Maze, three stood out as powerful options for Pro Tour *Dragon's Maze*. 
+
+</div>
 
 [Lavinia of the Tenth](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lavinia+of+the+Tenth) leads for the Azorius, and looked to appear in white-blue inclusive decks such as Luis Scott-Vargas's Esper Control. Lavina's penchant for delivering justice is evident with both protection from red, making her immune to powerful removal like [Dreadbore](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreadbore) and [Mizzium Mortars](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mizzium+Mortars), and her sweeping detain effect upon opponents' permanents. "Lavinia's really good out of a green-white deck because they tend to get into board stalls against green-black or other green-white decks, and obviously she's very good against Mono-Red," Luis said. "I almost included it in the main of a [Bant](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bant) deck. Basically, for all the creature matchups it's really good." 
 

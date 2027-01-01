@@ -148,7 +148,11 @@ render_recovery:
   - Horizon Spellbomb
   occurrences: 2
 ---
+<div class="drop-cap">
+
 It will come as no surprise to you that the [Spellbombs of *Scars of Mirrodin*](https://web.archive.org/web/20101020000000/http://gatherer.wizards.com/pages/search/default.aspx?action=advanced&name=+[spellbomb]&set=%7C[%22scars%20of%20mirrodin%22]) are descendants of the [artifacts of a similar name](https://web.archive.org/web/20101020000000/http://gatherer.wizards.com/pages/search/default.aspx?action=advanced&name=+[spellbomb]&set=%7C[%22mirrodin%22]) in *Mirrodin*. We're not going to pretend to be telling you something new on that score.
+
+</div>
 
 However, it could still be fun to look at Jim Nelson's five spellbomb illustrations juxtaposed with Franz Vohwinkel's new ones. Let's do that!
 

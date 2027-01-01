@@ -74,7 +74,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Where have all the creatures gone?
+
+</div>
 
 In the **Magic Online** Constructed Player of the Year event, Thommo made Top 8 with this Standard deck that has no creatures in the main deck! How does the deck even win then? Okay, okay, technically it can animate [Mutavault](https://web.archive.org/web/20131220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault), make Soldier tokens with Elspeth, or even use Jace's ultimate to find a creature in the opponent's deck. And there's some creatures hiding in the sideboard. Still, zero main-deck creatures! 
 

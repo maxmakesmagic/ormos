@@ -68,7 +68,11 @@ archive_source:
   sha256: 54050ec18a45b5ce869b1d018ac0e5b77f70b00bd9ea778cd689c1ab3ba39a69
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Back in 1993, the DCI was still called the "Duelists' Convocation". And the events of the first tournament, held at the 1993 Gen Con, are mostly lost to history.
+
+</div>
 
 Except! We happen to have a play-by-play description of the final duel, in which Alex Parrish faced Rick Townsend for the honor of winning the very first tournament. This was transcribed in 1993 by Steve Bishop, retranscribed in 1999 by Monty Ashley, and we're bringing it to you now.
 

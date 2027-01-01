@@ -190,7 +190,11 @@ render_recovery:
 ---
 ### Round 3: Gabriel Nassif vs. Masahiko Morita
 
+<div class="drop-cap">
+
 The storyline for this match pits the reigning Player of the Year against the Japanese Grand Prix master. The exploits of Gabriel Nassif, sporting his festive yellow hat, are well-known in the **Magic** world. He's considered perhaps the best Constructed deckbuilder in the world, but he also takes a lot of pride in his Limited game and feels that perhaps he doesn't get enough respect for that area of his game.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/27/55/2755ea5b6f7f365de778693a44dcf073cdfca698e54ba3a841dc0003c8218741.jpg"><br><i>Masahiko Morita has 13 GP Top 8s to his name.</i></td></tr></tbody></table>
 

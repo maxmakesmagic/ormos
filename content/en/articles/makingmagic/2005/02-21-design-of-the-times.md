@@ -84,7 +84,11 @@ archive_source:
   sha256: 156de7ec16b537503cd2a2a20ebd88b3922141e2cde32be5035603f5f17dfa34
 render_recovery: []
 ---
-Whenyou get right down to it, writing is an act of theft. You see good ideas (whether they are personal events in your own life, interesting stories about other people's lives, or just something you saw another writer do) and you “borrow” them. The best writers put their own twist on it, but in the end good writing is knowing how to loot and pillage good ideas. My column today is no exception.
+<div class="drop-cap">
+
+When you get right down to it, writing is an act of theft. You see good ideas (whether they are personal events in your own life, interesting stories about other people's lives, or just something you saw another writer do) and you “borrow” them. The best writers put their own twist on it, but in the end good writing is knowing how to loot and pillage good ideas. My column today is no exception.
+
+</div>
 
 Several weeks ago I was reading an article where comic book writers were critiquing the classic comics of their youth. I was amazed about all the minute aspects about the comics that they recognized and were able to write about. And that's when it dawned on me. You know what's interesting? Artists examining their own art form. Perhaps this idea could work in “Making **Magic**”.
 

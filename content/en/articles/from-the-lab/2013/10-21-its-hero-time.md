@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 It's a bird! It's a plane! It's Superweek!
+
+</div>
 
   
   

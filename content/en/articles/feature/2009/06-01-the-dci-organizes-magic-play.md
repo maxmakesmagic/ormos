@@ -68,7 +68,11 @@ archive_source:
   sha256: 0c6be95537149233b5bff820f638c112ca0bac673a89003c9ece967109b6784a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The story of organized play for **Magic: The Gathering** is also the story of the DCI, the official regulating authority for sanctioned **Magic** tournaments. The one begat the other, as organized competition preceded the organization by several months. 
+
+</div>
 
 Organized play has been a part of **Magic** nearly since its origin, as fans invented ways to play the game in groups shortly after its initial release. Wizards of the Coast supported these efforts at an official tournament at Gen Con in 1993. **Magic** fans took the idea and ran with it, organizing their own events in their hometowns. 
 

@@ -60,7 +60,11 @@ archive_source:
   sha256: 3bd2fc740accb53c8c5cfdee6ef24c89ccb03061cb9f44851adfc2ba80352d33
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Congratulations to Marco Orsini Jones, one of the first players to earn a spot on his country's World **Magic** Cup team. Orsini Jones won a World **Magic** Cup Qualifier in London, England, and will be representing England at the World **Magic** Cup this summer at Gen Con. World **Magic** Cup Qualifiers are being held around the world from now until July 1, and you can find more information on these Standard-format events [here](https://web.archive.org/web/20120420000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/worldmagiccup/qualifiers). 
+
+</div>
 
 *   **World Magic Cup Qualifiers (Standard)**
 

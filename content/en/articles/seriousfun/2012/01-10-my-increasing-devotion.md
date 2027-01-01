@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Being a human on Innistrad isn't easy. You've got vampires, werewolves, and zombies grazing on friends and family. Ghosts neighborly and nasty (mostly the latter) haunt your every step. Unspeakable horrors (well okay, demons) rise from the very depths of the land. And, while we're at it, let's toss in assorted other anti-human agents employing a full range of slimy, toothy, or bladed implements of doom.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/sf/sf177_doomed.jpg)
 

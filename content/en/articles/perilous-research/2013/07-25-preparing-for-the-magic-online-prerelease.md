@@ -101,7 +101,11 @@ render_recovery:
   - Gladecover Scout
   occurrences: 57
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research, DailyMTG's exclusive [**Magic Online**](https://web.archive.org/web/20140217125411/http://www.wizards.com/Magic/Digital/MagicOnline.aspx?x=mtg/digital/magiconline/download) column. Today, we're going to be taking a look at ***Magic** 2014* Limited in preparation for the upcoming Prerelease events that begin tomorrow, July 26. We've all grown accustomed to *Return to Ravnica* Limited and it's important that we will be able to adapt to more traditional Draft strategies when transitioning into ***Magic** 2014*. We'll start by discussing Sealed Deck strategy and move on to the Draft format in the second half of the column. 
+
+</div>
 
 ![](https://i.ormos.uk/ca/8a/ca8a8046673e89a0bbbb24a6b353f59969b6f8f55174a2c5ffd95d955c24efd8.jpg)
 

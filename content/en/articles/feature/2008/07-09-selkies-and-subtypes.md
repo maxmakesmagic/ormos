@@ -233,7 +233,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hello again! Thanks once more to Jenna Helland for taking over last week. I'm back today to talk about folklore, but I actually want to refer you to my column two weeks ago during Merfolk Week entitled [Merfolk Resurfaced](/en/articles/feature/2008/06-25-merfolk-resurfaced). In it I say that Merfolk will likely see print again in some form in the future, and of course there are merrows in *Eventide*. But *Eventide* is witness to a more subtle and intriguing direction of **Magic** creative, one that I'm very fond of. And it impacts the Merfolk tribe.
+
+</div>
 
 A creature type is a powerful flavor-enhancer all by itself. An un-typed green 2/2 is an unimaginative sack of game-mechanical characteristics. But a *Bear* is a formidable forest mammal with six-inch claws that smell of a sticky-sweet mixture of honey and the blood of its mauled victims. You get a lot of flavor mileage out of assigning a creature type, just from the imagery and associations conjured up by that word sitting there on the card.
 

@@ -73,7 +73,13 @@ render_recovery:
   - Nim Shrieker
   occurrences: 22
 ---
-![](https://i.ormos.uk/cc/ee/ccee6f34686b7f0fd3f01f16b50e390fad07d9be9732a7c1b0e38000084383d6.jpg) Reinhard Blech triumphed recently in Grand Prix Genova. His opponent, Dirk Baberowski, also from Germany, is no stranger to success with multiple Pro Tour titles under his belt.
+![](https://i.ormos.uk/cc/ee/ccee6f34686b7f0fd3f01f16b50e390fad07d9be9732a7c1b0e38000084383d6.jpg)
+
+<div class="drop-cap">
+
+Reinhard Blech triumphed recently in Grand Prix Genova. His opponent, Dirk Baberowski, also from Germany, is no stranger to success with multiple Pro Tour titles under his belt.
+
+</div>
 
 Baberowski threatened an affinity style start to the first game as his deck whipped out Welding Jar and Aether Spellbomb on turn 1. He unfortunately didn't have any Enforcer to take advantage of it but it did allow him to comfortably Irradiate Blech's third turn Spikeshot Goblin.
 

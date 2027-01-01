@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/86/ef/86efabc8901dc10067f2962e58eeae6ad65671d54564ea0f01589339a01eb7f5.jpg)
 
+<div class="drop-cap">
+
 This matchup between long-time pros and a Canadian Cinderella story almost didn't happen. If Chris Pikula of The Max Fischer Players had made the correct play with [Inflame](https://web.archive.org/web/20040711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inflame) on the last round on Saturday, his team would probably have knocked Pocket Rockets out of contention. But that didn't happen, and now Matt Wood, a 25-year-old amateur from Toronto, is sitting across from Kamiel Cornelissen, a 23-year-old Dutchie who is now participating in his fourth Pro Tour Sunday.
+
+</div>
 
 The deck matchup between these two suggested an interesting matchup, as Kamiel is playing a five-color Green deck with a lot of spell power but few hefty creatures, while Wood drafted a more speedy R/B deck with solid removal and some evasion. Kamiel's strategy was all about getting acceleration early (and keeping it around), but if Wood could benefit from getting down an early creature and a removal-heavy draw, the Dutchman might be in for a load of trouble.
 

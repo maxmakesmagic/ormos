@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 7
 ---
+<div class="drop-cap">
+
 After playing umpteen games of ***Magic** 2011* sealed—and a handful of draft matches—as a guest of Mauro Bongiovanni and Spellkeeper Events in Montreal, I can assure you that the format feels much more robust than any previous core set Limited environment. I am looking forward to opportunities to play with M11 in a competitive environment at US Nationals and maybe a Grand Prix. What is it that separates this format from previous iterations of the base set? Scry, baby, scry—and a couple of other things that I will address as they come up. 
+
+</div>
 
 ![](https://i.ormos.uk/de/d1/ded1d96f9f7a8e0e62dd61e0aab1646c9d6c127ad2eaba0756a03f1ffbcfa003.jpg)
 

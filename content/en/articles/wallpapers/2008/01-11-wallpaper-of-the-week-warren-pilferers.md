@@ -59,7 +59,11 @@ archive_source:
   sha256: edc68104587c89450d481fddea4d1819b0c0f563aed55759d281a844de485402
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Wayne Reynolds's **[Warren Pilferers](https://web.archive.org/web/20080111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warren+Pilferers)** from the *Lorwyn* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/17/13/1713582ec517cd488f43a8457bd2211116ad06d7ef2963718d690192cf024964.jpg)
 

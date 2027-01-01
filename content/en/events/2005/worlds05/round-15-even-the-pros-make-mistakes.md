@@ -322,7 +322,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Coming into this round, there's a more on the line than "just" Worlds. Masashi Oiso is one of the front-runners in the Player of the Year race, and is the only leader also playing on a National team. And given that he's playing for Japan, that's likely to land a considerable number of extra points for his cause.
+
+</div>
 
 Standing in his way is Antoine Ruel. Antoine is also a potential winner in the race (albeit a very long shot), but would need a lot of things to go right to pull off first. However, you also have to take into account that his brother, Olivier, was at the top of the charts going into Worlds. With a lot on the line, there were plenty of eyes on this match between Magic superstars. 
 

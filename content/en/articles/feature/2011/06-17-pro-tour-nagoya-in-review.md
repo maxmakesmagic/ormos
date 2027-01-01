@@ -76,7 +76,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The 2011 **Magic** Pro Tour season continued in [Nagoya](/en/events/2011/ptnag11/sharfman-masters-magic-weekend-nagoya), and now it's time to see how things shook out. The second Pro Tour of the season showcased the full *Scars of Mirrodin* block in both Block Constructed and Booster Draft formats. The pre-event talk was all about Tempered Steel, but the deck ended up as a healthy 21% of the field—far from the boogeyman people expected. But did it turn out to be the dominant winning archetype? Was there a breakthrough rogue deck? Paul Jordan crunched the numbers for all the major deck archetypes. If you're looking for the hard numbers on what beat what, you won't want to miss it.
+
+</div>
 
 *   **[Feature: Pro Tour Nagoya Metagame Analysis](/en/articles/feature/2011/06-17-pro-tour-nagoya-metagame-breakdown)**
 

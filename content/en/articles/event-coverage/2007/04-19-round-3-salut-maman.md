@@ -43,7 +43,11 @@ archive_source:
   sha256: ec271191a543c75b2352953a14414e2d04679c0ae291698e18f9b4cccd418396
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The brothers Ruel sat down and began with some frantic dice rolling, said hello to their mum at home (see above), and then decided with their rolling who would play first, who would sit on what side, who would buy dinner, and probably a few bits and pieces in French that wouldn't translate.
+
+</div>
 
 ### Game 1
 

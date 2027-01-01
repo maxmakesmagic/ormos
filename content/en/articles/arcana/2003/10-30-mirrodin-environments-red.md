@@ -78,7 +78,11 @@ archive_source:
   sha256: e7412afc6965f1458e42b2e779055931a814f1f8b03aab97fa57d448e31ed0e7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Today we take another look behind the scenes of the development of *Mirrodin's* creative development: the red-aligned environments. Don't miss our other looks at *Mirrodin's* [white](/en/articles/arcana/2003/10-01-mirrodin-environments-white), [blue](/en/articles/arcana/2003/10-06-mirrodin-environments-blue) and [black](/en/articles/arcana/2003/10-20-mirrodin-environments-black) environments.
+
+</div>
 
 The red lands of the plane of Mirrodin are mountains of metal, mostly rusted iron. Scrap metal piled high, combined with structures of pipe and plate, form peaks where Mirrodin's goblins -- and many other heat-happy creatures -- live.
 

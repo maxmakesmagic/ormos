@@ -50,7 +50,11 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
+<div class="drop-cap">
+
 Eugene Harvey wins Day 3! Harvey took his Affinity deck to a perfect 6-0 record on the day. He needed every point to squeak into the Top 16 of Worlds, finishing in exactly 16th place.
+
+</div>
 
 Murray Evans did one better. He may not have won the day but he will be trying to win the best day -- Day 5. His Affinity deck's perfect record helped Evans make his first Worlds Top 8.
 

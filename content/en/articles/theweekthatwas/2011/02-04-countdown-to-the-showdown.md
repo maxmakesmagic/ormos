@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: e96d958f9b3157a3476d32ce80b599ea9d1478dabe68656d01136d4520d892ad
 ---
+<div class="drop-cap">
+
 Both Brad Nelson and Guillaume Matignon got their 2011 seasons off to uninspiring starts in Atlanta. Come Sunday of the Grand Prix both players could be found lurking along the rail to watch friends in the Feature Match area or—more frequently—looking for drafts among the other thousand-plus players who did not make the cut at the end of Day One. With two players of this caliber it is hard to imagine that the unfinished business of the Player of the Year race would interfere with their focus but it is an unprecedented match in the history of the game. 
+
+</div>
 
 ![](https://i.ormos.uk/b6/b7/b6b729c2d9f4d9e52b361294af5541eb66af2344c467b2325ca49d3cddcc7dad.jpg)  
 

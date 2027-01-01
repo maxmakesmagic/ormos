@@ -135,7 +135,11 @@ render_recovery:
   - latestdevelopments@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Way back in March I wrote an article about "[The 'Almost' Mechanics](/en/articles/latestdevelopments/2002/03-29-the-almost-mechanics)" from the first [You Make The Card](/en/articles/youmakethecard) contest. The short version of the story is that Mark read through over 5000 mechanic ideas that you guys submitted as candidates for what you had already decided would be a green creature. Then Aaron helped him narrow the down to a nice diverse set of 25, at which point the rest of R&D got to veto anything that we weren't willing to print on a green creature. My article talked about why we vetoed the mechanics that we vetoed, which included what I thought was the most elegant of the bunch (submitted by Wayne Alward):
+
+</div>
 
 > Doublestrike Dude  
 >  CARDNAME deals first strike and normal combat damage.

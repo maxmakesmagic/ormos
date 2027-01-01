@@ -84,7 +84,11 @@ archive_source:
   sha256: d65462f25ae8e26bb72eed436084fce57e6ab7c0473cea1c26b585fb122f751c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When last we left I had mused about the impact the white, blue, and black cards would have on *Lor-Lor-Mor* draft in anticipation of next weekend's [Pro Tour in Kuala Lumpur](/en/events/2007/kualalumpur08/pro-tourkuala-lumpur-2008). Since then *Morningtide* has been released, celebrated with worldwide [Launch](https://web.archive.org/web/20080208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Launch) Parties, and the Pro Tour has inched within one week on the calendar. I am going to wrap up my initial impressions of the new set and then talk a little but about what storylines to watch for next week in the Tournament Center. 
+
+</div>
 
 ### Red
 

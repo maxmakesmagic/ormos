@@ -66,7 +66,11 @@ render_recovery: []
 
  
 
+<div class="drop-cap">
+
 Do you have what it takes to beat some of the best gamers in **Magic Online** and be crowned the 2014 **Magic Online** Champion?
+
+</div>
 
 **What is MOCS?**  
  The **Magic Online** Championship Series is an annual series of events, culminating in the **Magic Online** Championship. There are twelve (12) seasons per year, each either four or five weeks long. Throughout each season, players can earn Qualifier Points (QPs) by playing in events that list QPs as part of their prize structure. At the end of the season, players may enter MOCS Preliminaries and Finals if they have earned enough QPs to qualify: 

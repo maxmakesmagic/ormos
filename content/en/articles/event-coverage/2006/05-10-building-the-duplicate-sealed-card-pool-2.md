@@ -43,7 +43,13 @@ archive_source:
   sha256: 412f949de28877c2d4526d664384ea373527bd2339617dccc06be65da43b47bf
 render_recovery: []
 ---
-[Allied Strategies](https://web.archive.org/web/20060510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Allied%2BStrategies) I was excited when I heard the Invitational was going to use the Duplicate Sealed format again, as it was always one of the most interesting formats to puzzle through as a spectator. Sure, it wouldn't be the same on ***Magic** Online* because Mark Rosewater couldn't invent or tweak cards to throw the players for loops, but I figured he'd come up with something from the thousands of cards available online.
+[Allied Strategies](https://web.archive.org/web/20060510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Allied%2BStrategies)
+
+<div class="drop-cap">
+
+I was excited when I heard the Invitational was going to use the Duplicate Sealed format again, as it was always one of the most interesting formats to puzzle through as a spectator. Sure, it wouldn't be the same on ***Magic** Online* because Mark Rosewater couldn't invent or tweak cards to throw the players for loops, but I figured he'd come up with something from the thousands of cards available online.
+
+</div>
 
 As excited as I was by the return of the format, I was even more excited when I heard Mark explaining to someone on the phone that he probably wouldn't have time to make the card pool seeing as he is constantly on three design teams at once. Armed with this bit of eavesdropped knowledge, I was determined to create my own card pool and wow Mark with my ambition. As you can see, it worked.
 

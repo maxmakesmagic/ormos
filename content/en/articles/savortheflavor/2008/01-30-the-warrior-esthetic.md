@@ -80,7 +80,11 @@ archive_source:
   sha256: 0bccd97ddf07769eaed5d3d04ba2ed94b29f38c2406420b8188bc7a6e3d3bcaa
 render_recovery: []
 ---
+<div class="drop-cap">
+
 E*ye-roll. Come on. The Warrior creature type is the dull one.* 
+
+</div>
 
 What? Are you kidding me?
 

@@ -84,7 +84,11 @@ archive_source:
   sha256: 103c7609059b8e97020fc7a66e894761e30d93dc18e0eab56fd8b45c43924ecc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Duels of the Planeswalkers 2013** Preview Week. This week, we'll be discussing the latest incarnation of the **Magic** video game. I'm going to introduce the design team, talk about the challenges of putting out a variation on the same game every year, and show you a couple of preview cards that appear in both **Duels of the Planeswalkers 2013** and ***Magic** 2013*. Sound good? Well then, let's get started.
+
+</div>
 
 ### Digital Dreams
 

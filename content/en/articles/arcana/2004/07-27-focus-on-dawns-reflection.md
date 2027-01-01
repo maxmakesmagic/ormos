@@ -84,7 +84,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Dawn's Reflection" src="https://i.ormos.uk/94/07/9407edc869151b0fdd0c8099ddd923665ce175d862bb038a6a96c37f5c3b1f84.jpg"></a></figure>
 
+<div class="drop-cap">
+
 [Dawn's Reflection](https://web.archive.org/web/20040727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dawn%27s+Reflection) is a green enchant land spell in *Fifth Dawn* that greatly increases a land's mana output and gives it the ability to make all five colors of mana.
+
+</div>
 
 In flavor terms, the concept behind this card is that all the surfaces of the enchanted land become reflective, like chrome. This allows the five suns of Mirrodin to be reflected, infusing the land with multicolored mana.
 

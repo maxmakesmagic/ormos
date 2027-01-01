@@ -65,7 +65,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 10
 ---
+<div class="drop-cap">
+
 Last week, Worth Wollpert, Director for **Magic** Digital Gaming, tweeted the ten most owned cards on **Magic Online**. That means, ignoring basic lands, they're the cards which people have the most copies of. He drew the cards out over a week, but now that he's all done with his first round of the [#mtgotop10](https://twitter.com/#!/search/%23mtgotop10) list, we can share it with you all in a nice succinct list!
+
+</div>
 
 Follow Worth via his Twitter account: [@mtgonline](http://twitter.com/mtgonline). He's doing another top 10 list and he's down to the #7 most owned Modern card.
 

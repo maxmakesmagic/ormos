@@ -116,7 +116,11 @@ render_recovery:
   - Umezawa's Jitte
   occurrences: 64
 ---
+<div class="drop-cap">
+
 All of you probably know that the [*Worldwake* Prerelease](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) is this weekend. A few friends and I are heading down to Philadelphia in hopes of cracking open a fresh Jace, the Mind Sculptor. I strongly suggest all of you make plans to visit your local Prerelease and sling some exciting new cardboard. The Prerelease is a great way to make new **Magic** friends and one of the most fun ways to cultivate existing friendships.
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;&#10;&#10;&#10;&#10;&#10;<div id="storelocatorsearchbox2093681921">&#10;    <img src="https://i.ormos.uk/ff/b8/ffb8dd7bc01df0e6d7df2b19e18c6b1838d6874d1e46ce39540f661787918a20.png">&#10;    <div>Find a Prerelease Near You!</div>&#10;    <div>Find a Prerelease Near You!</div>&#10;    <img src="https://i.ormos.uk/aa/2d/aa2d856b8b1852be77c7f1ab5a2a8d77bb1a0a6905da307d9b4e020d21db0d65.png">&#10;    <div id="storelocatorinput2093681921">&#10;        &#10;        <div id="storelocatorsearchbutton2093681921"></div>&#10;    </div>&#10;</div>&#10;&#10;&#10;&#10;<div>&#10;&#10;</div></td>&#10;  </tr>&#10;</tbody></table>
 

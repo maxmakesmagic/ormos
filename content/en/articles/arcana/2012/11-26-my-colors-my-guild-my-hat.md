@@ -68,7 +68,11 @@ archive_source:
   sha256: 096f843009ee206b2f0b3f5c5ab61cf82694436c6f9f9e92d73898e3b5cc531a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's "Cyber Monday," which means that today is the day a lot of things go on sale. Like, say, hats!
+
+</div>
 
   
 

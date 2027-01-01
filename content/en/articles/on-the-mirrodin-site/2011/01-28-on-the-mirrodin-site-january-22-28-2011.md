@@ -50,7 +50,11 @@ archive_source:
   sha256: 09c552e7aac176215af75bba4b4385b655e1abc724fff2490c1c4e634d14e90c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to "On the Mirrodin Site," where we show off some of the recent highlights from the [Mirrodin Site](https://web.archive.org/web/20110531122227/http://www.wizards.com/magic/mirrodin/).
+
+</div>
 
 The latest and newest exciting thing on the Mirrodin Site is that the land panoramas are now even wider, to accomodate the new *Mirrodin Besieged* basic lands. [Check 'em out](https://web.archive.org/web/20110531122227/http://www.wizards.com/magic/mirrodin/)!
 

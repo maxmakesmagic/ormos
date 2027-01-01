@@ -68,7 +68,11 @@ archive_source:
   sha256: a952ced00bcaefdfbee0e49b929f977385458a96e6593d0eda501ab34b1e67b6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's time for another Web Comic Wednesday! Naturally, you have been on tenterhooks (look it up!) wondering what was going to happen after [last week's](/en/articles/arcana/2008/10-08-flight-of-the-white-cat-part-1) exciting installment of *Flight of the White Cat*. And now, your wait is over. And did we mention that this comic exists in nine different languages simultaneously? It's true! So if you would prefer to read it in Chinese (Simplified), French, German, Italian, Japanese, Portuguese, Russian, or Spanish, just click on the "Select Language/Country" link at the bottom of the page (in the dark grey bar) and then...enjoy! And remember, part three will be along in one week.
+
+</div>
 
 And now, part two of... [*Flight of the White Cat*](https://web.archive.org/web/20100115011708/http://wizards.com/magic/multiverse/article.aspx?x=mtgcom/feature2/1699)!
 

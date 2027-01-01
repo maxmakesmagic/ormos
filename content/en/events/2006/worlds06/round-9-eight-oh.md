@@ -76,7 +76,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/01/b2/01b21affb85c5ebd1df6c276f2b42b0aff882a4df30ef60c0377a2079fc1edfb.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Paulo Vitor Damo da Rosa and Tsuyoshi Fujita were both undefeated coming into Round 9.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 It happens at different points in different tournaments, but here at World Championships 2006, it happened in Round 9. After a day and a half of play, only these two players remained with undefeated records. Both had looks of intense concentration as they shuffled their decks and prepared for battle to see who would continue on as the sole undefeated player and tournament leader. 
+
+</div>
 
 ### Game 1
 

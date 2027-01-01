@@ -70,7 +70,11 @@ archive_source:
   sha256: d6189597aa60769a1e445dfd3cb27344482ee4a5984e8b110a6e261a2e8919ac
 render_recovery: []
 ---
+<div class="drop-cap">
+
 If you have read [today's Savor the Flavor](/en/articles/savortheflavor/2009/09-23-the-master-at-arms), you will have noticed a Kor Soldier token from *Zendikar*. If you haven't yet, well, there's the link right there in the sentence before this one. We'd reprint the image here, but we've got *ten other token cards* to get through first. Mixmaster *Zendikar*, whatcha got for us?
+
+</div>
 
 ![](https://i.ormos.uk/33/1e/331ea6947acfb99c6293f37af2ca6219e9fd669576cfb19a698d77d5623f535a.jpg) 
 

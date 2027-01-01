@@ -62,7 +62,11 @@ render_recovery: []
 ---
 ***Magicthegathering.com** is running "best of" content during the holidays, and will return with new content January 4, 2006. This Magic Arcana originally ran October 17, 2005.* 
 
+<div class="drop-cap">
+
 As you've probably read, Wizards of the Coast is moving to a new building this week, so most of **magicthegathering.com** is bringing you classic *Mirage* content while we pack up our computers and move to the new place.
+
+</div>
 
 But for today's Arcana, we thought we'd share some photos from July of one particularly sensitive part of the move process: The Dragon.
 

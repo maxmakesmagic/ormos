@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 The intro pack is an ideal way for new players to learn a set's themes. It's true! And here are the five intro packs for *New Phyrexia*!
+
+</div>
 
 ### Artful Destruction
 

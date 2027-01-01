@@ -76,7 +76,11 @@ archive_source:
   sha256: 82a07f802f0218fbdc4f8f9c13c543691032ee3a60d296db3668b3ea7179f141
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Johnny Week!
+
+</div>
 
 ![](https://i.ormos.uk/53/02/53020e216ebc5a63444091aed18bdf5258a8ca45437e1adb657c5851ddc2bc45.jpg)
 

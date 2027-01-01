@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/2e/d5/2ed5a72589ff188faaeb561ee005650ac85f62e137a7e36f4e5b025e48b4509b.jpg)
 
+<div class="drop-cap">
+
 Both Geoffrey Siron and Roland Bode finished the draft with sunburst style decks, although Siron’s is based in green while Bode’s is based in blue. Siron has a [Bringer of the Red Dawn](https://web.archive.org/web/20040908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bringer+of+the+Red+Dawn) and [Duplicant](https://web.archive.org/web/20040908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duplicant) as bombs, but didn’t seem confident in his deck. Bode, on the other hand, had a core built around two [Vedalken Engineer](https://web.archive.org/web/20040908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Engineer)s and two [Spire Golem](https://web.archive.org/web/20040908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spire+Golem)s, with a [Skyreach Manta](https://web.archive.org/web/20040908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyreach+Manta) providing some more air support. Siron’s answers consisted of mainly a [Tel-Jilad Archers](https://web.archive.org/web/20040908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Archers) and a [Leonin Bola](https://web.archive.org/web/20040908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Bola).
+
+</div>
 
 ### Game 1
 

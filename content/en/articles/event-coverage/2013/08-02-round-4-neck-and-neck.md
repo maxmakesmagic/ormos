@@ -51,7 +51,11 @@ render_recovery: []
 
 * * *
 
+<div class="drop-cap">
+
 Team Austria features the 21-year old Thomas Holzinger, a player who has 97 Pro points in a relatively short career. He's appeared on the Austrian team for three years in a row, and finished in the Top 8 of Pro Tour *Avacyn Restored*, a finish that locked up his platinum status for the 2012-2013 season.
+
+</div>
 
 However, he is not the player with the most Professional Points earned on the team for Austria. That honor belongs to David Reitbauer, the second place finisher at the 2009 World Championship in Rome, with the 2013 World **Magic** Cup making this his fourth team appearance. Marc Mühlböck also has some Pro Tour experience, with the 17-year old Manuel Danninger being the only player on the team without any Pro Tour experience.
 

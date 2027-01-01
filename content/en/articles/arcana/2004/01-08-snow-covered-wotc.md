@@ -104,7 +104,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The Seattle area gets an average of less than 9 inches (23 cm) of snowfall per year, so when a snowstorm socked the Pacific Northwest on Monday night and Tuesday, it caused some havoc. Wizards of the Coast itself was lightly dusted, but employees in the surrounding areas were hit harder, unable defrost their cars or take to the roads. Most took Tuesday off -- except for one intrepid photographer (Kevin Endo of the web team). Check out these pics he took of the WotC Winter Wonderland corporate office!
+
+</div>
 
 *Note: Paul Barclay reports that [Snow-Covered WotC](https://web.archive.org/web/20040108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=snow%2Bcovered%2Bwotc)'s Oracle text will include the keyword "Snow-covered", so you can tap it to pump [Karplusan Giant](https://web.archive.org/web/20040108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karplusan+Giant), destroy it with [Avalanche](https://web.archive.org/web/20040108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avalanche), etc. Just so you know.*
 

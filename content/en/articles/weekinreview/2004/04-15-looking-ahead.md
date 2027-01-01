@@ -74,7 +74,11 @@ render_recovery: []
 ---
 ### Coming Up: GP Washington DC, GP Bochum
 
+<div class="drop-cap">
+
 Finally, a chance to play team limited!
+
+</div>
 
 Those of you who've been reading my articles for a long time know just how much I love this format. I strongly feel this is the most skill-intensive **Magic** tournament format, and I always look forward to the events. I am even coming out of my semi-retirement to play in GP Washington DC this weekend.
 

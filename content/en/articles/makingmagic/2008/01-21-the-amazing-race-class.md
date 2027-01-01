@@ -92,7 +92,11 @@ archive_source:
   sha256: 6834d78018c614d7bc058f1b19d3bae264aa478656aa6d43752d331b36fc7c8a
 render_recovery: []
 ---
-Helloeveryone. I hope all of you that went to the Prerelease had a great time. Did you play with reinforce? Was it good? I thought so. Anyway, it's what I call limbo week. That is it's the week after previews are over but before the set is out. Limbo week is always a non-theme week. I obviously am going to talk about *Morningtide* but I don't have a preview card or a theme to push me in any direction meaning I am at the mercy of whatever my subconscious feels like talking about. (If that doesn't scare you, you just haven't read enough of my columns to capture my mental state.)
+<div class="drop-cap">
+
+Hello everyone. I hope all of you that went to the Prerelease had a great time. Did you play with reinforce? Was it good? I thought so. Anyway, it's what I call limbo week. That is it's the week after previews are over but before the set is out. Limbo week is always a non-theme week. I obviously am going to talk about *Morningtide* but I don't have a preview card or a theme to push me in any direction meaning I am at the mercy of whatever my subconscious feels like talking about. (If that doesn't scare you, you just haven't read enough of my columns to capture my mental state.)
+
+</div>
 
 Luckily, my subconscious got stuck on a paragraph from my first *Morningtide* preview article [Class Is in Session](/en/articles/makingmagic/2008/01-07-class-is-in-session):
 

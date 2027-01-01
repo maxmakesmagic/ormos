@@ -76,7 +76,11 @@ archive_source:
   sha256: 47a2c1d62b8d775573027b372ef90e53bb79eebd5d79cbf14d16a1c98d92b1a4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 M**agic** R&D is full of smart people, and we often ask each other questions merely to provoke thought. Some of these questions strike us as so interesting that we end up asking them over and over again. One such question is what the most successful **Magic** set ever is. When we asked **Magic** developer Erik Lauer, he claimed that the answer was clearly Alpha. After all, no other set in **Magic**'s history established an entirely new collectible card game. One of the reasons that Alpha attracted so many players was its focus on top-down design; that is, the cards all represented things that were easily understandable by anyone who had experienced fantasy before.
+
+</div>
 
 ![](https://i.ormos.uk/0d/51/0d51bb02c168480d41632d07d866397e3fe072e0424e59042655b0c3221e3cff.jpg)
 

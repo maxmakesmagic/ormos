@@ -43,7 +43,11 @@ archive_source:
   sha256: e4f1d16ac132a48f6b5357a115b87ca347dd49324bc7ba1cc0224349d2999296
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Tim Aten, fresh off his Grand Prix–Chicago win with :B, squared off in round 1 vs. Quentin Martin, perhaps best known for advocating and popularizing the [Dampen Thought](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dampen+Thought) deck archetype. Tim drafted a black/white deck full of flashy legends ([Seizan, Perverter of Truth](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seizan%2C+Perverter+of+Truth), [Nagao, Bound by Honor](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nagao%2C+Bound+by+Honor), Tatsumasa Dragon's Fang, Sensei Golden Tail) and other assorted gas ([Hideous Laughter](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hideous+Laughter), [Kabuto Moth](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kabuto+Moth), Double Rend, [Honden of Cleansing Fire](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honden+of+Cleansing+Fire), [Swallowing Plague](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swallowing+Plague)) -- more than a match for almost any other deck at his table; well, at least six of them.
+
+</div>
 
 ![Dampen Thought](https://i.ormos.uk/51/dc/51dc27ee8b09a7b84cf5f5d644220cb1b29e82caad14f9a9469bd8c4cd1c1c2e.jpg)
 

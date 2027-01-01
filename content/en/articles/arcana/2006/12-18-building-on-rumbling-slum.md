@@ -79,7 +79,11 @@ render_recovery:
   - Rumbling Slum
   occurrences: 2
 ---
+<div class="drop-cap">
+
 No doubt you've already drooled over this Gruul-licious monster (in which case good for you -- drool is an appropriately Gruul reaction, especially while sort of grunt-growling approvingly):
+
+</div>
 
 <figure class="card-frame"><a><img alt="Rumbling Slum" src="https://i.ormos.uk/61/78/6178c52fca84566316cf58a9289279616cf910bcf4bb1d538ab1924b48863eb1.jpg"></a></figure>
 

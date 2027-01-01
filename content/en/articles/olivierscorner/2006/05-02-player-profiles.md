@@ -74,7 +74,11 @@ render_recovery: []
 ---
 ### Go Anan
 
+<div class="drop-cap">
+
 G*o Anan, a name that is familiar to most of the constructed players. Who has never seen a “Go Anan deck” in a GP or PT Top 8? You’ve never heard of him? Go and type Go Anan deck on Google, you’ll have about 26 000 responses.*
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/magic/images/ads/Be%20Oc%20Go1.jpg)
 

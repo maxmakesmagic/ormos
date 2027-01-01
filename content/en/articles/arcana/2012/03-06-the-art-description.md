@@ -68,7 +68,11 @@ archive_source:
   sha256: 36e4c14fb9d9b520d3308ddeae5b79cf99f118286a97af8e21586d3c6328ddba
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Here's the game. You look at art descriptions from *Dark Ascension* and guess what card they're for. Then you click to see if you're right. It's fun!
+
+</div>
 
 ![Curse of Exhaustion](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Curse+of+Exhaustion)
 

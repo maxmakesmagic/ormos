@@ -165,7 +165,11 @@ render_recovery:
   - Akroma, Angel of Wrath
   occurrences: 152
 ---
+<div class="drop-cap">
+
 [Last week](/en/articles/swimmingwithsharks/2005/01-05-power-three) I talked about modifications Neutral Ground Time Walk Tournament finalist Phil Johnson made to Ryuichi Arita's "Life" deck. One of the assumptions made by that article was that all of the readers of Swimming With Sharks know how the Life deck works. Life is an intricate combination deck with a lot of cool elements, but *how it wins* or even *what it does* are not obvious. This week's Swimming with Sharks is going to be a primer on two Extended combination decks -- one you will have to know, and one you might have never seen before -- that don't actually win when they get their combinations going.
+
+</div>
 
 First up is Life:
 

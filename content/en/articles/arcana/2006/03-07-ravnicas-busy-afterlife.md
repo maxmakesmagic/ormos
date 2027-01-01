@@ -78,7 +78,11 @@ archive_source:
   sha256: 91ed619c723c4bc28c21c0be71c3f389809135cdc681ec79847da356b452ce1d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Ravnica is a city-plane teeming with the dead, which helps tie the Ravnica Block mechanically to the spirit-heavy Kamigawa Block and provides plenty of fodder for flavor. With the ghost-ruled Orzhov and the reanimation-happy Golgari vying for power over the dead, there aren't many bygone citizens of Ravnica resting peacefully in the ground. Today we look at several Ravnica Block cards that illustrate this.
+
+</div>
 
 ![Restless Bones](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Restless+Bones)
 

@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 One of the new features at the Pro Tour is the King of the Hill table. Once you are at the King of the Hill table in the Feature Match area, you remain at the table until you lose. Over the course of the tournament, the King of the Hill table features various players as they try to defend their position as the King of the Hill.
+
+</div>
 
 ![Elspeth, Sun's Champion](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Elspeth,%20Sun%27s%20Champion&options=)Nobody told Andrea Mengucci this.
 

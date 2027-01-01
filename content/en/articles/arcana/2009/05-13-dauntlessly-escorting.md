@@ -85,7 +85,11 @@ render_recovery:
     card text.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Let's talk about [Dauntless Escort](https://web.archive.org/web/20090513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dauntless+Escort) for a moment.
+
+</div>
 
   
 

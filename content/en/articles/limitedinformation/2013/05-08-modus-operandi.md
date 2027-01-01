@@ -68,7 +68,11 @@ archive_source:
   sha256: ab64b611d0851791064f1c7cdd60ccdef77e1c0a976af80e3cb87919fe9f7d9e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's payoff time. We have waited for this for a long time: all three sets from the *Return to Ravnica* block, all lined up, all ready to be drafted. It's been a long journey, as we adapted to the two-color guild system when *Return to Ravnica* first came out, then took our experience into *Gatecrash* to apply it there. We learned much about how that system functioned, and the benefits and weaknesses of such an approach.
+
+</div>
 
 [![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/images/magic/daily/li/li246_awefortheguilds.jpg)](https://web.archive.org/web/20130508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=369053)  
   

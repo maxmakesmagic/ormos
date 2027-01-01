@@ -49,7 +49,11 @@ Both Amiel and Daniel are unbeaten today and the winner of the match will have a
 
 ### Game 1
 
+<div class="drop-cap">
+
 Amiel won the toss and choose to play. Both players kept their hands and we're off in the final round!
+
+</div>
 
 Sphere and [Bonesplitter](https://web.archive.org/web/20031025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonesplitter) were the first plays for Amiel and Daniel.
 

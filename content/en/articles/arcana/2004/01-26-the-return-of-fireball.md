@@ -52,7 +52,11 @@ archive_source:
   sha256: 01d5908fee319d194b98f306a02c5c90c7ea77c1935a0b326b072ffb5108d57c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Born in the ancient days of **Magic**'s *Alpha* set, [fireball](https://web.archive.org/web/20040126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=fireball) has been scorching armies, finishing off blockers, and of course, directly roasting opponents for a decade.
+
+</div>
 
 Now, thanks to *[Darksteel](https://web.archive.org/web/20040126000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/expansion/darksteel)*, Fireball is back.
 

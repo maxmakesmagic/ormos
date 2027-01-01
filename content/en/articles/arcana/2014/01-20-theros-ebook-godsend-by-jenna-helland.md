@@ -78,7 +78,11 @@ archive_source:
   sha256: 77e057c22f1fe6993b017873a328ce2146c8933a93d66bb9ed5908fb30d3795a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Coming in April, Part 1 (of 2) of the *Theros* novel written by R&D Creative Team member, and ex-Uncharted Realms author, Jenna Helland. *Godsend*, Part 1 will release on April 22, 2014.
+
+</div>
 
 > *On Theros, Elspeth hopes the gods will keep her safe from the evils of the Multiverse. But the powerful planeswalker comes to the attention of the sun god, Heliod, who believes she is destined to be his champion. As the gods quarrel with each other, Elspeth must face a massive hydra that was unleashed from the realm of the gods.*
 

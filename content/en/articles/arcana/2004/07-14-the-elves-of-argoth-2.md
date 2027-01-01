@@ -76,7 +76,11 @@ archive_source:
   sha256: c1360db3363ed824da8d29c3a6701f037e28d52d409f3e8dce6d29c84fb586ba
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Today's Magic Arcana sets the Wayback Machine to 1998 for a peek at the *Urza's Saga* style guide, a document designed to gather concepts and illustrations for a new **Magic** block so that artists and card designers can get a sense of the new world.
+
+</div>
 
 Today we focus on the Argothian elves. The elves of Argoth lived a peaceful existence in their tropical forest until Urza and his brother Mishra razed huge tracts of their lands to clear a theater for battle. The elves' homeland was devastated, leaving behind few remains of a once-graceful and artistic culture. 
 

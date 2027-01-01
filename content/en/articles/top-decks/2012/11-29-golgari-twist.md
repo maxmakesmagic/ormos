@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 12
 ---
+<div class="drop-cap">
+
 Top Decks took a break last week on account of the Thanksgiving holiday in the US, so this week we are actually going to try to catch up on the last three Standard Grand Prix. Two weeks ago, we had Standard Grand Prix in both [Bochum](https://web.archive.org/web/20121129000000/https://magic.wizards.com/en/events/coverage/j%C5%AFza-repeats-bochum), Germany, and [Charleston](/en/articles/event-coverage/undated/bolding-thunders-to-victory-in-charleston), South Carolina. This past weekend saw a Standard Grand Prix in [San Antonio](https://web.archive.org/web/20121129000000/https://magic.wizards.com/en/events/coverage/lytles-zombies-big-texas) , Texas. So... lots of exciting results! 
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/td/td223_bochum.jpg)  
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/td/td223_charleston.jpg)  

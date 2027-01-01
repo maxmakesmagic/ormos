@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Shishizaru's **Jugan, the Rising Star** from the [*Champions of Kamigawa*](https://web.archive.org/web/20080622015859/http://www.wizards.com/magic/displayexpansion.asp?set=chk&page=1) set. Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

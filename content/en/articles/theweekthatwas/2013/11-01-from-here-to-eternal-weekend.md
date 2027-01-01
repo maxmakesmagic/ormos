@@ -59,7 +59,11 @@ archive_source:
   sha256: 2755a5b73c2ace24713a272790042d239049bdeaa2e799c4903db4b0af6a1460
 render_recovery: []
 ---
+<div class="drop-cap">
+
 What a great time to be a **Magic** player. Not only are there abundant local events to play in every Friday night but the weekends are jam-packed with high-end **Magic** tournaments all around the world. I am not just talking about Wizards-organized events like Grand Prix either. There are independent tournament organizers hosting incredible tournaments. Just last weekend we saw Patrick Dickman win in Modern at GP Bochum and former Player of the Year Brad Nelson display mastery in both Standard and Legacy en route to winning the StarCityGames Invitational in Indianapolis. 
+
+</div>
 
 This coming weekend will offer players a variety of independent events to play in and watch. There will be StarCityGames Standard and Legacy Opens this weekend in Los Angeles with video coverage anchored by Cedric Phillips and Patrick Sullivan. In Columbus, Ohio, the TCGplayer.com MaxPoint Series Championship will see players do battle in both Standard and Modern with video commentary by Frank Lepore and Caleb Durward. Pro Tour Hall of Famer Raphael Levy is sitting ringside to bring you all the coverage from Bazaar of Moxen, Europe's largest Eternal event of the year. And along with all of those, on the East Coast, Eternal Weekend will be hosted by Nick Coss, of Top Deck Games and CardTitan.com, in Philadelphia.
 

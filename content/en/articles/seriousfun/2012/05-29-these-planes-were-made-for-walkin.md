@@ -169,7 +169,11 @@ render_recovery:
   - Wrath of God
   occurrences: 92
 ---
+<div class="drop-cap">
+
 Where do you like to go on vacation?
+
+</div>
 
 Taking a holiday or time off to journey someplace desirable is usually awesome. I've gone into the wilderness, across packed beaches, on a drive in search of good eats, and even flown across the country for a weekend—such as in my fantastic adventure out to Grand Prix Anaheim last weekend. (And thank you again to everyone who said hello, dropped a high five, or otherwise helped make it great!)
 

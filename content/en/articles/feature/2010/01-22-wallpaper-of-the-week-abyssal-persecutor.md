@@ -60,7 +60,11 @@ archive_source:
   sha256: 85adce22167e358fbc4c13170a1d6273622b61e56933a13281b6a4c84ba72708
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Chippy's [Abyssal Persecutor](https://web.archive.org/web/20100122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abyssal+Persecutor) art from *Worldwake*. Enjoy.
+
+</div>
 
 ![Abyssal Persecutor](https://i.ormos.uk/09/44/09446981a404f1d64669f6b6259bab3f080bad6918570b55bf83379111940566.jpg)
 

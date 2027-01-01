@@ -303,7 +303,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Apparently all it takes to win a Grand Prix these days is a white peacock.
+
+</div>
 
 Frank Skarren, long considered a limited master, spotted a white peacock last week in the middle of a city. The bizarre sight was only made stranger when it served as something of an omen to his PTQ win the very next day. 
 

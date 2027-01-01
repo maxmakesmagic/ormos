@@ -73,7 +73,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/18/49/184965ee2afa9f8c7ad79722f8fb8c5e48a57fa9b3d6dec589c483ac580fa275.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Quentin Martin needed the win</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Georgios and Quentin will both need to win out from here in order to reach top8. They both think that the winner of this match will have good odds on reaching that though. Quentin has a deck based on enchantments and Drake Familiars, while Kapalas is running a regular Boros deck.
+
+</div>
 
 Kapalas starts off with a mulligan, Quentin begins the game with five hand cards. He was really close to keeping this six-card hand: Island, Birds of Paradise, 2 Selesnya Evangel, Civic Wayfinder and Fist of Ironwood. Thankfully he decided against it, his reasoning being that Georgios is playing multiple Sparkmage Apprentices. His opening hand is not that bad actually, his Birds of Paradise indeed gets killed by an Apprentice, but a turn two Vinelasher Kudzu survives and gets a change to get big. After a few points of damage Kapalas trades a creature and Fiery Conclusion for a Saproling token and the Kudzu. Quentin has a Selesnya Evangel, which receives Faith's Fetters, Quentin bounces the Evangel, which receives another Faith's Fetters. In the meantime some Fist of Ironwood-tokens put Kapalas in danger as he doesn't really have any creatures to block with. Quentin is stuck at five mana, and is holding Auratouched Mage and Vedalken Dismisser. He never finds the sixth land, but the Saprolings carry him to victory nonetheless.
 

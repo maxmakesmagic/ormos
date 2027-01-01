@@ -52,7 +52,11 @@ archive_source:
   sha256: d85280c585ea8d2d0b3d07d1f563d62a2987d73c7ff6070aa68217d8e6d062e9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Eric Deschamps's [Venser, Shaper Savant](https://web.archive.org/web/20130821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Venser%2C+Shaper+Savant) from *From the Vault: Twenty*. Enjoy.
+
+</div>
 
 <table><tbody><tr><td><img alt="Venser, Shaper Savant" src="https://i.ormos.uk/b9/4f/b94fffcef7f4a3aab79ec423631cf5d8c139a8972eeb94871d9cbb66f54d64cb.jpg"></td>&#10;			<td> </td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

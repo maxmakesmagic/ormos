@@ -68,7 +68,11 @@ archive_source:
   sha256: 955c70562cae6ddf895a93aa56851c2ea13cb6943d9e5ea0971056bc423e33b9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features *Saviors of Kamigawa* art by rk post: **Sakashima the Impostor**. Enjoy. 
+
+</div>
 
   
 

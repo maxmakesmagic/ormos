@@ -75,7 +75,13 @@ render_recovery:
   - Fireball
   occurrences: 33
 ---
-![](https://i.ormos.uk/86/10/861003788bff8e5cc54b616c3205a6dfae45557089d2ac3ca9c6be4124bf630b.jpg) Both players entered this round at 4-2. A win would guarantee them advancement to day two, while a loss would put them in a "win or sleep late tomorrow" situation next round.
+![](https://i.ormos.uk/86/10/861003788bff8e5cc54b616c3205a6dfae45557089d2ac3ca9c6be4124bf630b.jpg)
+
+<div class="drop-cap">
+
+Both players entered this round at 4-2. A win would guarantee them advancement to day two, while a loss would put them in a "win or sleep late tomorrow" situation next round.
+
+</div>
 
 ### Game 1
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: aea686edb095b64a334c0f29b2e4a35f4346811a68124e9cc1a6ee91d515360b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Have you checked out the Modern format lately? [Qualifiers for Pro Tour *Avacyn Restored*](https://web.archive.org/web/20120119000000/https://magic.wizards.com/en/node/640181) are under way, punching tickets to Barcelona in May. With cards dating back to *Eighth Edition* and the original *Mirrodin* block, that's a card pool of more than 6,500 cards with which to build decks! Check out recent PTQ winners below for ideas on how to attack this format. 
+
+</div>
 
 *   **Pro Tour *Avacyn Restored* Qualifier Season (Modern)**
 

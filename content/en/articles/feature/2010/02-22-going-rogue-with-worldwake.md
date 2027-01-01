@@ -758,7 +758,11 @@ render_recovery:
   - Worship
   occurrences: 2
 ---
+<div class="drop-cap">
+
 I would say that the single thing that really pushed me over the edge and got me hooked on **Magic** was *The Duelist* magazine, way back when the game was young, and I wasn't much older. Before picking up *The Duelist*, I had bought some cards and played a little, but I suppose it would be fair to say that I didn't quite "get" it. The tipping point for me was turning to a page (somewhere near the front as I recall) and finding a whole host of two-card combos it laid out before me. 
+
+</div>
 
 Cards working in combination is the reason that to this day, I find pieces of paper strewn around my life with partly written deck lists on them. When I look at a card and think it's cool, chances are good that the reason I feel that way is because I want to play it with a whole mess of other cards, and watch the look on my opponent's face when they realise that each card was part of a bigger diabolical scheme. 
 

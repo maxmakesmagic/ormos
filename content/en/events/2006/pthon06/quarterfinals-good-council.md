@@ -276,7 +276,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 One of the best parts about competing on Sunday is that the day's rounds didn't begin until 11, which means the players here had the best shot yet at sleep coming into this morning, if they wanted it.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/6c/19/6c19e48e4f83054a15e08dbece5ac0f77a72d81fc03eb4d79f437b7c8e596a8b.jpg"><br><i>Max Bracht's first Pro Tour Top 8 started against a Level 6 mage</i></td></tr></tbody></table>
 

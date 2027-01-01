@@ -97,7 +97,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 1
 ---
-OnFriday, March 7, the following image appeared on the front page. (For those of you that know what I'm talking about, bear with me for a paragraph or two.)
+<div class="drop-cap">
+
+On Friday, March 7, the following image appeared on the front page. (For those of you that know what I'm talking about, bear with me for a paragraph or two.)
+
+</div>
 
 ![Not clickable this time](https://i.ormos.uk/f4/46/f446b2a1dc030e7aefba01c292e3023f6325b8f4f2bab17ebe3e9f2abfa33be3.jpg)
 

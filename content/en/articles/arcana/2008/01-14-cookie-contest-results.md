@@ -76,7 +76,11 @@ archive_source:
   sha256: f6f1f9fee541f1e3ae0bbcf3996111d2d4243a400ccf9db8e848a894b7fe60ec
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last month, we announced our [**Magic** Holiday Cookie Contest](/en/articles/arcana/2007/11-27-magic-holiday-cookie-contest), and now it's time for the results!
+
+</div>
 
 All entries were judged by a blue-ribbon committee of experts, with "**Magic** theme," "creativity," and "holiday cheer" each being worth 33% of the total score. First, let's look at the ten runners-up, each of whom won two randomly-chosen *Lorwyn* theme decks.
 

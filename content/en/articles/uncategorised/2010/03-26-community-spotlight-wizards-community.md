@@ -50,7 +50,11 @@ archive_source:
   sha256: a946044440c2b8ce292edfddb1c1cea69b71de7785587fd6e198bb0311d7410d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In this week's Community Spotlight, we're spotlighting the Wizards Communty. Confused?
+
+</div>
 
 Specifically, we mean the [official forums](https://web.archive.org/web/20100326000000/http://community.wizards.com/go/forum/viewcategory/75842/magic_the_gathering). In our forums, you can find such wonders as ...
 

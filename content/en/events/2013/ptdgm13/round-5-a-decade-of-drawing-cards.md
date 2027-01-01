@@ -137,7 +137,11 @@ Bob Maher
 
   
 
+<div class="drop-cap">
+
 How many copies of Jace, Architect of Thought does it take to get to the bottom of your opponent's life total? It took Pro Tour Hall of Famer Bob Maher six copies across three games with his Bant Control deck to defeat Pro Tour *Gatecrash* Top 8 competitor and fellow longtime player Eric Froehlich with his Jace-laden Esper Control. 
+
+</div>
 
 ![](http://www.wizards.com/mtg/images/daily/events/ptdgm13/r5_froehlich_maher.jpg)  
  *Eric Froehlich and Hall of Famer Bob Maher both made Pro Tour Top 8 appearances a decade ago. For these two veterans, the age-old game of draw-go and Fact or Fictions is familiar territory.* 

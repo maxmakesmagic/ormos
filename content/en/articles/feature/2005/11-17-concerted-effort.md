@@ -60,7 +60,11 @@ archive_source:
   sha256: 21e4fcf82726f747fcf4f69ca9912e81d13a75c4f1d54ca16415abd4396976ae
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The *Ravnica* card **[Concerted Effort](https://web.archive.org/web/20051117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Concerted+Effort)** is all about sharing -- for the purpose of butt-kicking.
+
+</div>
 
 ![Concerted Effort](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Concerted+Effort)
 

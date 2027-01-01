@@ -71,7 +71,11 @@ archive_source:
   sha256: d13c58035e3885425bb1dc157b58ea8c03a41de36269074825e878b28449ee16
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The sketch stage of a piece of **Magic** art can be tough to identify without their final color and detail. After all, there's a reason why they're called sketches. Can you identify these *Planar Chaos* cards from their sketch alone? *(Click each sketch for the answer.)*
+
+</div>
 
 ![](https://i.ormos.uk/2a/2f/2a2f5032b89d44bc1be3d5fe7fb13330b50a7036aeb147f0b3603f8c59b4be42.jpg)  
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: a5f2e3a7e60403777cb4d454896e22c6dc2ccea25c2d2972fbb055d3f0cfa7ed
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to the **Magic: The Gathering** podcast! Starting this week, you'll be able to access exclusive **Magic** content automatically via your iPod or other portable media player.
+
+</div>
 
 <table><tbody><tr><td>&#10;						<p><b>WHAT IS PODCASTING?</b></p>&#10;						<p>Podcasting is delivering audio content on demand so that it can be listened to at the user's convenience. The main benefit of podcasting is that listeners can sync content to their media player and take it with them to listen whenever they want to. Because podcasts are typically saved in MP3 format, they can also be listened to on nearly any computer.</p>&#10;					</td></tr></tbody></table>
 

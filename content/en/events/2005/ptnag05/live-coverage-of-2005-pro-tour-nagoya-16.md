@@ -220,7 +220,11 @@ render_recovery:
 ---
 ### Round 12: Vasilis Fatouros vs. Jeroen Remie
 
+<div class="drop-cap">
+
 Greek player Vasilis was playing in his third Pro Tour, although his previous best record was something along the lines of 2-3. He -- and Jeroen -- were 9-2 to this point. Although Jeroen's reputation precedes him (he has three Pro Tour Top 8s with a big check to show for one of them), he and Vasilis knew each other from the European tournament scene. Vasilis finished in the Top 8 of Grand Prix Brussels with Julian Nuijten, Kai Budde, and winner Tobias Henke.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/e0/60/e060b4001623350a88b357ad2fe6592de5b24b31563c2c784846300cbcb62013.jpg"><br><i>Vasilis Fatouros is the sole Greek player at PT Nagoya.</i></td></tr></tbody></table>
 

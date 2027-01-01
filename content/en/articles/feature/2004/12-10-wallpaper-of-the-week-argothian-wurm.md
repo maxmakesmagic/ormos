@@ -60,7 +60,11 @@ archive_source:
   sha256: 3e71878ad9c8ec3d9c15a89720deb84866a1ceb96047406fb0da069a66638999
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Kev Walker's **[Argothian Wurm](https://web.archive.org/web/20041210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Argothian+Wurm)** from the *Urza's Saga* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/29/fb/29fb67d882c5dc1fbe6ceec459aee8d7a847bcb98ae14fda8735bd0fe934fbac.jpg)
 

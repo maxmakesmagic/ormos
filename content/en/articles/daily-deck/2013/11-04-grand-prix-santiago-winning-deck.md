@@ -86,7 +86,11 @@ render_recovery:
   - Whip of Erebos
   occurrences: 21
 ---
+<div class="drop-cap">
+
 Congratulations to Luis Navas on winning Grand Prix Santiago!
+
+</div>
 
   
   

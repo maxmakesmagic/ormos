@@ -89,7 +89,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 It—Worlds that is—is taking place this week, in the onetime center of the universe, Rome, Italy.
+
+</div>
 
 Rome is a historic city not just for fans of lion-baiting, chariot racing, and the films of Russell Crowe ... It is also a shall-we-say Mecca of **Magic** history. Pro Tour–Rome took place a little over ten years ago, amidst a tremendous roller coaster of **Magic** upheaval. The inaugural Pro Tour ushering in the world according to *Urza's Saga*, Rome was a showcase of [Great Whale](https://web.archive.org/web/20091126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Great+Whale)s and [Tolarian Academy](https://web.archive.org/web/20091126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tolarian%2BAcademy) that changed the tenor of tournament **Magic** for the better part of a year. Not surprisingly, the powerful [Tolarian Academy](https://web.archive.org/web/20091126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolarian+Academy) deck won the tournament, and ushered in **Magic**'s first two-time Pro Tour Champion, Tommi Hovi.
 

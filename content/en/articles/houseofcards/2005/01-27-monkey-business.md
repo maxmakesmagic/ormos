@@ -526,7 +526,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 I have some bad news.
+
+</div>
 
 My chimp escaped.
 

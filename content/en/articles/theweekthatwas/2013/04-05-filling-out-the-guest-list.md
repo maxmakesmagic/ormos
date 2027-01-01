@@ -90,7 +90,11 @@ render_recovery:
   - Armageddon
   occurrences: 28
 ---
+<div class="drop-cap">
+
 Pro Tour *Dragon's Maze* is right around the corner and the last handful of invitations to compete in the prestigious event [have been sent out](/en/articles/feature/2013/04-05-day-9-to-compete-in-pro-tour-dragons-maze). With the [PTQ calendar](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list) now dotted with Pro Tour *Theros* qualifiers, the last remaining invites for San Diego were Special Invitations and Sponsor's Exemptions. Sponsor's Exemptions, which include airfare, are awarded to players for excellence throughout the qualifier season who fell short of earning an invite. Results that are factored into this decision include PTQs, Grand Prix, MOCS, and the previous Pro Tour. A Special Invitation does not include airfare and is awarded to members of the **Magic** community who represent the game in a positive light. 
+
+</div>
 
 Players from both categories did exceptionally well at [Pro Tour *Gatecrash*](/en/events/2013/ptgtc13/martell-calls-down-reckoning-at-pro-tour). Sponsor's Exemptions Eric Froehlich and Jon Stern finished 4th and 13th, respectively, while Special Invitations Melissa DeTora and Roberto Gonzales landed in 6th and 9th. The players looking to follow in their footsteps at Pro Tour *Dragon's Maze* next month are: 
 

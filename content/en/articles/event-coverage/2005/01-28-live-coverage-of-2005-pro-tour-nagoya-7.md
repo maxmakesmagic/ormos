@@ -43,7 +43,11 @@ archive_source:
   sha256: 43e8fe9c1da19c3b544f8e8967b2a4549cec1d25beeacf963bc2275c3d13cb47
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Masashiro Kuroda has been causing quite a buzz, and not just at this event. Japan's first and only Pro Tour Champion first staked his claim on these lands last season when he took Pro Tour-Kobe and created history in the process.
+
+</div>
 
 As part of three-man super-team PS2, he's won back-to-back Japanese Grand Prix team events as well as winning the masters at Pro Tour-Venice. To top it all off, he's coming off a recent win just three weeks ago at Grand Prix-Osaka, which just happens to be his hometown. And, oh yeah, he just knocked draft superstar Anton Jonsson off the undefeated list, creating a three-way tie for first place between himself, Anton, and his next opponent. It's an impressive record regardless, but considerably more so when you realize that he doesn't really attend all that many events.
 

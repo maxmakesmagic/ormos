@@ -60,7 +60,11 @@ archive_source:
   sha256: 1ab0973a3efbef6686e3655a565db20f0ae9adf2c5ee2f3a3ed79d2ec75300ac
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The *Dragon's Maze* Prerelease on **Magic Online** is going on *right now*! New sets always change the Standard metagame, and *Dragon's Maze* is no exception. Get an early feel for where Standard is going with the following decks. Once you have a handle on the new metagame, try your hand at a nearby PTQ, which you can find with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#theros)! Good luck; have fun! 
+
+</div>
 
 *   **Pro Tour *Theros* Qualifier Season (Standard)**
 

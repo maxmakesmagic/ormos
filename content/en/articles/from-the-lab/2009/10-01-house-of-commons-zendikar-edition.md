@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 10
 ---
+<div class="drop-cap">
+
 Hey all, and welcome to the new world of **Magic**! Hopefully you'll have played this game before, but if not, don't worry: *Zendikar*, the set that has been slowly previewed over a three-week span, is also a newbie to the tables of casual players. And as longtime From the Lab readers will know, there's a certain tradition that I like to follow with every new large set's release.
+
+</div>
 
 ![](https://i.ormos.uk/aa/07/aa07ed5ce7472f2bc86b941667dabf1cae477c6931448b71f185b4d85b840d92.jpg)  
 

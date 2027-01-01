@@ -84,7 +84,11 @@ archive_source:
   sha256: 7895772c02e1a28cd637e703cdffba68974262b85584875a12f9ab8f95c278e5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I had the opportunity to play at [Grand Prix San Jose](/en/events/2012/gpsj12/sperling-williams-and-rietzl-win-san-jose) this past weekend and had an absolute blast. My team for the event included two of my coworkers -- Rob and Ryan -- who did not have very much tournament experience coming into the event. Ryan had played in JSS qualifiers when he was in his early teens but only came back to playing *Magic* recently. Rob has been playing forever but has always been more of a *Magic Online* player and has eschewed tournaments occurring in meatspace.
+
+</div>
 
 We came into Day One with no byes and had to fight through each and every one of the eleven rounds if we had any hope of making Day Two. (Spoilers ? we didn't make Day Two) We made it to round 10 before we picked up the fatal third loss and headed back to the hotel for the night. Despite being at the tournament site from 8:30 in the morning until past 12:30 that night we had a great time. And for two players who had no idea what to expect from a tournament at this level of play they felt great about their play and their results ? rightfully so.
 

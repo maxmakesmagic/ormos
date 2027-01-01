@@ -71,7 +71,11 @@ archive_source:
   sha256: f6dd6a314cca2a66116677e5467ef56528895bd5629974f70004907ee6529ee2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This is [Blood Artist](https://web.archive.org/web/20120510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Artist) from *Avacyn Restored*.
+
+</div>
 
 ![Blood Artist](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Artist)
 

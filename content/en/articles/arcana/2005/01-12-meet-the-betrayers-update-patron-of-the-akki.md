@@ -75,6 +75,10 @@ render_recovery: []
 
 [![Patron of the Akki by Jeff Grubb](https://i.ormos.uk/8a/1b/8a1ba72b98f5659f87d072b4c6ab8c723649557c630301b7325d31aedc3d844f.jpg)](https://web.archive.org/web/20080415035650/http://www.wizards.com/default.asp?x=magic/bok/patron)
 
+<div class="drop-cap">
+
 *Ik-Uk the akki was damned from the moment he spotted the bottle, though he would not realize it for another week.*
+
+</div>
 
 Ready for the next legend vignette from the *Betrayers* set? This week's story is "[Patron of the Akki](https://web.archive.org/web/20080415035650/http://www.wizards.com/default.asp?x=magic/bok/patron)" by Jeff Grubb. Enjoy!

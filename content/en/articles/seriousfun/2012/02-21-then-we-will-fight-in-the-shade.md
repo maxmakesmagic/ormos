@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Let me share a secret: horror movies scare me. No, no, I don't mean that they create a slight feeling of creepiness or dread, only to be quickly washed away. I mean straight up, look away, "I'm not watching this anymore!" knee-jerk reaction of flight. I don't turn them on and, when possible, I actively choose to turn them off.
+
+</div>
 
 You can blame my "good" parents who never desensitized me to gory horror movies. (Lack of desensitization includes horror-based video games, yet excludes the classic gib-splashing action of the *Doom*, *Quake*, and *Unreal Tournament* first-person-shooter series. You figure that one out.)
 

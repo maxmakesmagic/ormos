@@ -60,7 +60,11 @@ archive_source:
   sha256: 8e8989f99907afc7a2a918da47d0120f0117167ce2b7f4df1df3d1dfac186a99
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Volkan Baga's **[Elspeth, Knight-Errant](https://web.archive.org/web/20081114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Knight-Errant)** from the *Shards of Alara* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/88/da/88dac638b2bbdc17ec4551b1f08c7baba41ff3683a75067bf0bfb8f2eeac864a.jpg)
 

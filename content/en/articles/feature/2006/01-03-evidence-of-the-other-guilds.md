@@ -62,7 +62,11 @@ render_recovery: []
 ---
 ***Magicthegathering.com** is running "best of" content during the holidays, and will return with new content January 4, 2006. This Magic Arcana originally ran November 15, 2005.*
 
+<div class="drop-cap">
+
 Boros, Dimir, Golgari, Selesnya. Since the *Ravnica* set focuses on these four guilds, we've heard all about them. But the other guilds are a relative mystery. However, since Ravnica the *plane* is full of the activities of all ten guilds, there are hints about the other guilds floating around in the flavor of *Ravnica*, the cards.
+
+</div>
 
 It's too early to reveal too much about these guilds. But here are a few cards that have members of the other guilds in their art or in their flavor text. There's a lot you can learn about them just from the cards already released.
 

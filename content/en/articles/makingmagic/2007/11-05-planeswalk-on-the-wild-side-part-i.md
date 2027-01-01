@@ -94,7 +94,11 @@ render_recovery: []
 ---
 [![Conspiracy](https://i.ormos.uk/14/1b/141b764c6249d306287e84e37d387280685fadc4e7c3bb7034cb4a414f0425c6.jpg)](https://web.archive.org/web/20071105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Conspiracy)
 
-Welcometo Planeswalker Week! Yeah, yeah, I know the banner says Kithkin Week, but we all know Kithkin Week was [two weeks ago](/en/articles/makingmagic/2007/10-22-kith-and-kin), right? Okay, here's what happened. (My theory anyway.) I think I got Punk'd. My theory is that editor Kelly Digges sent out an email with Kithkin Week listed before Planeswalker Week. Then he sent out another email to everyone except me telling them that it's been changed and Kithkin Week will now come after Planeswalker Week. Wouldn't it be a hoot watching me write the wrong column during the wrong week?
+<div class="drop-cap">
+
+Welcome to Planeswalker Week! Yeah, yeah, I know the banner says Kithkin Week, but we all know Kithkin Week was [two weeks ago](/en/articles/makingmagic/2007/10-22-kith-and-kin), right? Okay, here's what happened. (My theory anyway.) I think I got Punk'd. My theory is that editor Kelly Digges sent out an email with Kithkin Week listed before Planeswalker Week. Then he sent out another email to everyone except me telling them that it's been changed and Kithkin Week will now come after Planeswalker Week. Wouldn't it be a hoot watching me write the wrong column during the wrong week?
+
+</div>
 
 I checked my email and somehow Kelly found a way to retroactively change the email to say that Planeswalker Week went first. And he got to all the writers because whenever I corner one of them they just look at me funny and say, "Uh Mark, it didn't change."
 

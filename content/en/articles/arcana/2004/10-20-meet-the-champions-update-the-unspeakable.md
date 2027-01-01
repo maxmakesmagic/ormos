@@ -73,6 +73,10 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 Ready for the last story about the heroes of Kamigawa? Check out the [*Champions of Kamigawa* site](https://web.archive.org/web/20080422233625/http://www.wizards.com/magic/displayexpansion.asp?set=chk&page=1) for the final update to the "Meet the Champions" area.
+
+</div>
 
 [![Click to read the next story](http://www.wizards.com/global/images/mtgcom_arcana_674_pic1_en.jpg)](https://web.archive.org/web/20080415035725/http://www.wizards.com/default.asp?x=magic/chk/unspeakable) This week's story is "**[Told in Whispers](https://web.archive.org/web/20080415035725/http://www.wizards.com/default.asp?x=magic/chk/unspeakable)**" by Rei Nakazawa. It's the story of how children summoned a powerful kami -- and the consequences they endured. Enjoy!

@@ -52,7 +52,11 @@ archive_source:
   sha256: f9233a31bfff1bab90995dd4bc1f181645d0ebc52bfd9d80517b02b9b8a3a2eb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Long ago, when Wizards of the Coast was young, it was harder to drum up excitement at conventions. After all, there are only so many times you can release *Legends*. That's why the convention staff used to dress up in **Magic**-themed costumes. Would you care to see a couple of pictures?
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/magic/images/mtgcom/arcana1000/1593_costumes.jpg)
 

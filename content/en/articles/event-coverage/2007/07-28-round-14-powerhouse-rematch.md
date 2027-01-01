@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ## Antonino De Rosa vs. Luis Scott-Vargas
 
+<div class="drop-cap">
+
 As mentioned earlier, at last year's U.S. Nationals, Antonino De Rosa was halted in his pursuit of back-to-back National titles in the quarterfinals. The man who did the halting? None other than his round 14 opponent, Luis Scott-Vargas. The pair sat at 30 points, knowing that the cut was certainly going to be at 31 with other tables clearly factoring into the final cut.
+
+</div>
 
 Friends with a lot of respect for each other's **Magic** talent, the two were quite disappointed that one would have to knock the other out of Top 8 contention. Antonino ran a Rakdos deck that abuses [Greater Gargadon](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Gargadon), while Luis Scott-Vargas played an eccentric blue-green-white [Chord of Calling](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chord+of+Calling) concoction.
 

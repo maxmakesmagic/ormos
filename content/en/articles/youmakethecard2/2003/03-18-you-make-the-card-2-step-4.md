@@ -93,7 +93,11 @@ render_recovery:
   - editor@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 This vote was one of closest votes we’ve had in quite a while. In the end, function won out, but not by the largest of margins.
+
+</div>
 
 <table><tbody><tr><td colspan="3"><b>How should we design the card?</b></td></tr><tr><td>By function</td><td>6645</td><td>55.8%</td></tr><tr><td>By flavor</td><td>5263</td><td>44.2%</td></tr><tr><td><b>Total</b></td><td><b>11908</b></td><td><b>100%</b></td></tr></tbody></table>
 

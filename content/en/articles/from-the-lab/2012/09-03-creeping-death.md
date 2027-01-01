@@ -144,7 +144,11 @@ render_recovery:
   - Misty Rainforest
   occurrences: 111
 ---
+<div class="drop-cap">
+
 Welcome back to the Lab. *Return to Ravnica* previews! All right! But first, some quick thoughts on death.
+
+</div>
 
 We are all in the presence of death, living up until the firm experience. Death blankets life, spreads over and through it, tunneling a path to a nowhere. We witness the rigidity of death from various distances without fully understanding. We only die when we live, or, as Metallica put it, "[To Live Is to Die](http://en.wikipedia.org/wiki/To_Live_Is_to_Die)."
 

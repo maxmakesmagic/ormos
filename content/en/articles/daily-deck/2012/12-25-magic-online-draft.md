@@ -103,7 +103,11 @@ render_recovery:
   - Terrus Wurm
   occurrences: 40
 ---
+<div class="drop-cap">
+
 All this week we're featuring recent successful decks from **Magic Online**. Today's Daily Deck was piloted by tomy\_vercety, who won a PTQ. See more at the ["Draft" article](/en/articles/feature/2012/12-18-booster-draft). 
+
+</div>
 
 If you'd like to compete in a **Magic Online** PTQ as well, [download **Magic Online** today](https://web.archive.org/web/20130127193915/http://www.wizards.com/magic/digital/magiconline.aspx?x=mtg/digital/magiconline/download)! 
 

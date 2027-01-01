@@ -84,7 +84,11 @@ archive_source:
   sha256: d83070f922f026f5a633a3e5c5a89ab68f7157b3e28d461585de85978bed0a15
 render_recovery: []
 ---
-Mostof the discussion about *Eighth Edition* has revolved around the larger changes made to the set. This week, I thought I'd take a look at some of the smaller (although no less important) changes made in *Eighth Edition*.
+<div class="drop-cap">
+
+Most of the discussion about *Eighth Edition* has revolved around the larger changes made to the set. This week, I thought I'd take a look at some of the smaller (although no less important) changes made in *Eighth Edition*.
+
+</div>
 
 ### Planning Ahead
 

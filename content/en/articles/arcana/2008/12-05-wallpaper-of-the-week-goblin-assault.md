@@ -67,7 +67,11 @@ render_recovery:
   - Goblin Assault
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Jaime Jones's **Goblin Assault** from the *Shards of Alara* set. Enjoy.
+
+</div>
 
   
 

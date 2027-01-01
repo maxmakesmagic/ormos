@@ -68,7 +68,11 @@ archive_source:
   sha256: 0f8bcbf3383124b0b97c83a0a3300db4dac94a8b6318d583a65f4260951972ce
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We're down to the final two weekends to try your hand at winning an invitation to Pro Tour *Dark Ascension* and a trip to Hawaii! *Innistrad* Sealed Deck/Booster Draft qualifiers for the February Pro Tour in Honolulu run until December 25, so find a PTQ near you to earn a trip to tropical Hawaii!
+
+</div>
 
 *   **Standard on Magic Online**
 

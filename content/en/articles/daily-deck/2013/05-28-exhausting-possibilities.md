@@ -105,7 +105,11 @@ render_recovery:
   - Supreme Verdict
   occurrences: 63
 ---
+<div class="drop-cap">
+
 I've been getting a lot of reader submissions and requests about building a Standard deck that combines Possibility Storm and Curse of Exhaustion to lock the opponent out of casting spells. Today, I'm going to look at a reader submission based around that combo. 
+
+</div>
 
  ![Possibility Storm](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Possibility%20Storm&options=) 
 

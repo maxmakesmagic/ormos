@@ -503,7 +503,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Dragon Breath" src="https://i.ormos.uk/04/1b/041bb1b3b2368162e7efbb28309592130924d18fc5423b4ec228e75fd1e63362.jpg"></a></figure>
 
+<div class="drop-cap">
+
 S*courge* previews! Woo-hoo! Party time! 
+
+</div>
 
 Dragon week! Rock on! Super keen! 
 

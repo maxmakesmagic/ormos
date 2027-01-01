@@ -143,7 +143,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Wild Pair is a splashy enchantment from *Planar Chaos* that auto-summons a buddy from your library whenever you play a creature. It’s not just any buddy, however—it has to be a creature of the same total power and toughness. For instance, you could play a simple Grizzly Bears, and Wild Pair could provde anything from Clockwork Beast to Avalanche Riders, from Disciple of Tevesh Szat to Windreaver. Handy!
+
+</div>
 
 But—a total power/toughness of four? We’re thinking too small here. Check out the card’s art.
 

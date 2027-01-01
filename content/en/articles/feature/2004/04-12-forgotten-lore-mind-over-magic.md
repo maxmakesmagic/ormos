@@ -80,7 +80,11 @@ render_recovery: []
 
 ### Introduction from the Editor
 
+<div class="drop-cap">
+
 [Enlightened Tutor](https://web.archive.org/web/20040412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enlightened+Tutor) Rob Hahn was easily one of the most influential and important writers of **Magic**'s earlier days. In a game that evolves at lightning speed, this article still stands the unforgiving test of time and continues to offer outstanding advice as well as ideas for speculation that transcend the game. To this day, *Mind Over Magic* has influenced my views of **Magic** (and **Magic** writing) perhaps more than any other article I've read. I hope you enjoy this first in an occasional series of articles featuring the great writing of **Magic**'s first magazine, *The Duelist*.
+
+</div>
 
 \- Scott Johns, **magicthegathering.com** Content Editor
 

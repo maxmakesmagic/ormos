@@ -1037,7 +1037,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Two weeks ago, I chose the [Most Powerful Multiplayer Card in *Planar Chaos*](/en/articles/seriousfun/2007/02-20-the-multiplayer-power-of-planar-chaos), to much [controversy](https://web.archive.org/web/20070306000000/http://boards1.wizards.com/showthread.php?t=794525) And that's fine. Whereas *Time Spiral* had a handful of out*rage*ously powerful cards like Teferi and Stuffy Doll, *Planar Chaos* didn't have any obvious standouts. I knew going in that there was nothing I could choose to satisfy everyone... And so I'm fine with it. 
+
+</div>
 
 But I'll still stand by Wild Pair, baby. Is it expensive? Sure. But you'll get your money's worth. 
 

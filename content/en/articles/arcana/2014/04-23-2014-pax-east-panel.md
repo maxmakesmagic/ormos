@@ -70,7 +70,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/24/33/24330a6686d9800ed2b5b1a128a3c7d4249c60a227480d34c974b85ef99100f7.jpg)  
 
+<div class="drop-cap">
+
 Here is the recording of our panel from PAX East! The panel took place on Saturday, April 12, 2014, and covered a lot of stuff in the one hour span. If you missed watching it live, here's your chance!
+
+</div>
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)[.](http://www.youtube.com/embed/iYxJ9S8CL0M)
 

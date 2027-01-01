@@ -69,7 +69,11 @@ render_recovery:
   - Elspeth Tirel
   occurrences: 3
 ---
+<div class="drop-cap">
+
 During *Scars of Mirrodin,* the Planeswalkers Koth of the Hammer; Venser, the Sojourner; and Elspeth Tirel are ... well, what exactly *are* they doing? Perhaps the first part of [Scarred](https://web.archive.org/web/20110429101342/http://www.wizards.com/magic/multiverse/article.aspx?x=mtgcom/feature2/124a) knows something about that. [Lets find out](https://web.archive.org/web/20110429101342/http://www.wizards.com/magic/multiverse/article.aspx?x=mtgcom/feature2/124a)!
+
+</div>
 
   
 

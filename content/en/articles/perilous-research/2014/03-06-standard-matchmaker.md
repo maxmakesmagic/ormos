@@ -219,7 +219,11 @@ render_recovery:
   - Celestial Flare
   occurrences: 366
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research. [Last week](/en/articles/perilous-research/2014/02-27-catching-up-with-standard), we explored the new Standard environment and took a look at some of the newer decks that have come to fruition with the release of *Born of the Gods*. Today, we've got a lot of data and tons of decklists to sift through. We'll be exploring the new Standard environment and discussing the archetypes therein. 
+
+</div>
 
 Today's Standard environment is extremely diverse. We've traveled from a world where Black Devotion decks seemed to dominate and found ourselves in a new and extremely diverse Standard environment. When formats become this wide open, it affords us the opportunity to play a deck we enjoy. We'll certainly enjoy better results by playing a deck that keeps us engaged. Each of us needs to find the right deck for us, and today we'll be leaving no stone unturned in our quest to understand and identify every top-tier strategy in Standard.
 

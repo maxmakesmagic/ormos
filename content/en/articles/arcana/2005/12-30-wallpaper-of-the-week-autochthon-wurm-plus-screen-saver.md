@@ -82,7 +82,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Michael Phillippi's **Autochthon Wurm** from *Ravnica: City of Guilds*. But first...
+
+</div>
 
 ### Screen Saver
 

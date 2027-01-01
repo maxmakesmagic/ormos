@@ -84,7 +84,11 @@ render_recovery: []
 
 ![](https://i.ormos.uk/ef/33/ef338f3191e9aa5f24f641860c676ed49a39a2b9857de2b206c171b051d5efe0.jpg)
 
+<div class="drop-cap">
+
 I remember being proud of myself for not screaming or thrashing like an animal when the Rakdos lowlives grabbed me and put the rope around my neck. There, at the end of the noose, my life would take a turn.
+
+</div>
 
 Of course it would, I was going to die. But I remembered my Orzhov and I knew that it was only my body that would die. My life took a turn, though it was not the one I had expected.
 

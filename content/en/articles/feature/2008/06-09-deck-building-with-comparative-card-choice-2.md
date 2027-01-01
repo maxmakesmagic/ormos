@@ -310,7 +310,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 First off, if you haven't read my ten steps to improve your deck building, it couldn't hurt. It's a bit off-topic for what I am going to be talking about here, but hey, it's good deck building advice, and that's what you are reading this for, right? They are simple tips that can help you get a handle on the important factors in deck building. The ten rules are [here](https://web.archive.org/web/20080609000000/http://www.wizards.com/sideboard/article.asp?x=sb20010710a) and [here](https://web.archive.org/web/20080609000000/http://www.wizards.com/sideboard/article.asp?x=sb20010822b) (there are five per article). They are not required reading to understand what I'm going to write about here, but check it out sometime to further improve your deck building skills.
+
+</div>
 
 The primary think that I want to discuss is **Comparative Card Choice**, or CCC for short. CCC is what you are using when you are looking at two cards and trying to figure out which is better for your deck. We do it all the time. Birds of Paradise or Llanowar Elves? Shock or Incinerate? Fathom Trawl or Tidings? We ask ourselves questions like this hundreds of times over when building a deck, and it is not always between just two cards. How is it that we ever can make good choices?
 

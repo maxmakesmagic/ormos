@@ -75,7 +75,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 As you may already be aware, the sixty-card, all-foil *Fire & Lightning* deck is coming out on November 19. That's only eleven days away! And you might be wondering what exactly is in it. Well, there's all-new art for [Jackal Pup](https://web.archive.org/web/20101108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jackal+Pup), for one thing.
+
+</div>
 
 ![](https://i.ormos.uk/8d/1c/8d1cb9b51dab756aabf2760d54e3f1747c37eb07be0b05e42ed1237dae945bfb.jpg)
 

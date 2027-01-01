@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 9
 ---
+<div class="drop-cap">
+
 Loosen up your wrist and get ready for a busy weekend of clicking around the Tournament Center. Hot on the heels of the ***Magic** Online* release of *Dissension*, there are three Limited Grand Prix events taking place around the globe. 
+
+</div>
 
 Ray "blisterguy" Walkinshaw will be bringing you the blow-by-blow action from Kuala Lumpur, which kicks off Friday night if you're in the U.S. Local hero Terry Soh will have a rare opportunity to play in his own backyard and Masahiko Morita will look to repeat his best finish from the last time the Grand Prix series rolled through Malaysia. Morita won't be alone, however, as a whole cadre of Japanese superstars are making the trip.
 

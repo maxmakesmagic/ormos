@@ -76,7 +76,11 @@ archive_source:
   sha256: f5a355a2f2c124d278dfd67d9611ce61d5e1d63a827d6a760cc7b4ca4af45b5b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 For those of you tuning in expecting Matt Vienneau again this week – sorry to disappoint, but I'm back already. I'd like to thank Matt wholeheartedly for providing some quality Limited Information in my absence. Sorry Matt, but I have no plans to get re-married quite yet, so it might be a while before I hand the reins over again!
+
+</div>
 
 Sincere thanks also go out to all the readers who sent me their best wishes and congratulations. The wedding went extremely smoothly, and just to clarify a bit of confusion a lot of readers had regarding the wedding being in Canada and my comment about "sitting on a sunny beach" – the wedding was in Canada, but our honeymoon took us to Portugal and Morocco, where I'm happy to report there was plenty of sunshine.
 

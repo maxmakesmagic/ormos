@@ -491,7 +491,11 @@ render_recovery:
   - seriousfun@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It's no April Fool's joke to ask a simple question:
+
+</div>
 
  *Do casual players use too many nonbasic lands?* 
 

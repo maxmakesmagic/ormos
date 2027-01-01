@@ -1128,7 +1128,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 **Magic** is a game of both skill and luck. Unlike chess, which is a game of perfect information, **Magic** is interesting because sometimes the less skillful player beats the grand champion. We complain about manascrew… but rarely about the other guy getting manascrewed. We vilify “netdeckers,” but are constantly scouring message boards, Premium content, and most importantly the Top 8 lists here on Swimming With Sharks, to find the next killer deck. Have you ever wondered how it is the former happens or why it is that we spend so much effort on the latter? Remember that **Magic** is a game of both skill and luck. A lesser player can approximate skill against a stronger player if he has enough preparation, and in **Magic**, such preparation can masquerade as a player making his own luck.
+
+</div>
 
 <figure class="card-frame"><a><img alt="Savage Twister" src="https://i.ormos.uk/13/17/13174829e640bd7d43c1f3b14ba37125d1fb867058a2e341a12abccb0c6e0c21.jpg"></a></figure>
 

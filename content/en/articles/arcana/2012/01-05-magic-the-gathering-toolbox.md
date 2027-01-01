@@ -79,7 +79,11 @@ archive_source:
   sha256: 9b4c82fc670df3452588ff45a88ed1ccacbae44408a67197f4abeb5fd8e5a7a1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 If you have an iPhone, an iPad, or an Android device, we have exciting news for you. Say hello to **Magic: The Gathering Toolbox**, the only *official* **Magic: The Gathering** app. And it's FREE!
+
+</div>
 
   
 

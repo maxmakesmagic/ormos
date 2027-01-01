@@ -67,7 +67,11 @@ render_recovery: []
 
 * * *
 
+<div class="drop-cap">
+
 This match featured one of the most impressive creatures that I had ever seen: a 23 power creature with vigilance, lifelink, first strike, trample, and hexproof.
+
+</div>
 
 But to tell that story, let me start at the beginning. After twelve grueling rounds of *Modern Masters* draft, Standard, *M14* draft, and Modern, there was one person who had the best record across sixteen of the world's best **Magic** players at the World Championship. The name of that player was Reid Duke. Duke, who stormed onto the scene as a **Magic** online superstar and who is one of the nicest guys you will ever meet, finished in last place in last year's Players Championship. This year, he embarked on a mission to redeem himself. He posted excellent finishes at this season's Grands Prix and Pro Tour, racking up enough points to earn himself a qualification for the World Championship. And during the Swiss rounds, he didn't just redeem himself. He utterly devastated the competition. But that was a couple of days ago, and now we were in the Top 4 playoffs.
 

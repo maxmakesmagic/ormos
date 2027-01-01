@@ -71,7 +71,11 @@ archive_source:
   sha256: dbc6169d956d1a687784b57d32066ed0620021ac5d5991044382dcbfa22ea7b2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's Thursday, which means that tomorrow is Friday. And *that* means that tomorrow night is [Friday Night **Magic**](/en/articles/event-coverage/undated/friday-night-magic-6)! And since it's the first Friday in November, there's a new card being given out at FNM. Check it!
+
+</div>
 
 ![Go For the Throat](https://i.ormos.uk/80/c0/80c0848ac4c4ddf5c15016d0e5eee5e202aae3721a4c1120d94b4b9914b9999c.jpg "Go For the Throat")
 

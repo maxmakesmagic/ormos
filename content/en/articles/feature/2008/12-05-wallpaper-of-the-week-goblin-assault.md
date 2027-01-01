@@ -60,7 +60,11 @@ archive_source:
   sha256: ba8a8d7bafa8c21691055532383bb54a732e8e1deb83fd69c68c6f8da23bd8e2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Jaime Jones's **[Goblin Assault](https://web.archive.org/web/20081205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Assault)** from the *Shards of Alara* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/d9/aa/d9aad8e4fbafa8d10f708ec60176537d20df4414c4648eb10e514271671e5556.jpg)
 

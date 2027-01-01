@@ -192,7 +192,11 @@ render_recovery:
   - Thrun, the Last Troll
   occurrences: 281
 ---
+<div class="drop-cap">
+
 The inaugural [World **Magic** Cup](/en/events/2012/wmc12/chinese-taipei-claims-first-world-magic-cup) is in the books and Chinese Taipei are our first champions. Huzzah for them!
+
+</div>
 
 ![](https://i.ormos.uk/78/ae/78ae72793963524338ed164667b707bb6002af2d2bf9a8f6aa34279571227787.jpg)
 

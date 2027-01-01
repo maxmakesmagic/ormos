@@ -62,7 +62,11 @@ render_recovery: []
 ---
 *This Arcana originally appeared on May 10, 2012.*
 
+<div class="drop-cap">
+
 This is [Blood Artist](https://web.archive.org/web/20121224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Artist) from *Avacyn Restored*.
+
+</div>
 
 ![Blood Artist](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Artist)
 

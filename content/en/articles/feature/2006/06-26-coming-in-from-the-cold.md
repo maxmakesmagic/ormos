@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/47/7f/477f9420e5ff14023b2da3ef68d42fc5be9d07bc02466b8d588f598a99594ae7.jpg)
 
+<div class="drop-cap">
+
 You remember the kid in your class who reminded the teacher that homework was due, ruining things for everyone else? The continent of Terisire has someone like that, except he wants to bring back the *Ice Age* that everyone worked so hard to banish. [*Coldsnap*](https://web.archive.org/web/20060626000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/coldsnap/home), the newest **Magic** set, is also one of the most unusual sets ever seen. Creatively, it harkens back to a time long past, with characters that have been established for almost a decade, created by an almost entirely different team. But that's part of the exciting challenge, and part of the fun. Taking up where *Alliances* left off, *Coldsnap* forges a new story with familiar elements, and brings the *Ice Age* story to a final, shattering conclusion.
+
+</div>
 
 What can you expect from *Coldsnap* creatively? Like its mechanics, this set's creative elements will feature a lot that's both old and new. Obviously, you'll meet new characters, new species, and new places. But you'll also find out more about people and things you already met during *Ice Age* and *Alliances*. You might even encounter a few characters made into cards that would've been right at home in those old expansions! In this way, *Coldsnap* truly unifies *Ice Age* and *Alliances* into a cohesive block creatively.
 

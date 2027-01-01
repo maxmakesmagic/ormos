@@ -78,7 +78,11 @@ archive_source:
   sha256: b075aee2708baa4f363dc80902e10070c6a649a930233a049432e8701abda10f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There are many ways for players to experience your set for the first time. One way is by opening a booster pack. Design Challenge #4 let you create the best experience for that entry. Today, we're going to be allowing you to tailor a different introduction. The goal for Design Challenge #5 will be to make an intro deck for your set.
+
+</div>
 
 Here's what's going to be asked of you:
 

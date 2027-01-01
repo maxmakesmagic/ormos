@@ -84,7 +84,11 @@ archive_source:
   sha256: 5d689e1cac8c4e6769265c38425eeefa4db33db8167358b9362904620a2d8554
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to *Worldwake* Previews, Week II. [Last week](/en/articles/makingmagic/2010/01-18-and-the-land-played-on) I talked about how we tweaked the land theme. This week I'm going to talk about how we tweaked everything else. But before we get to all of that, how about starting off with the preview card. Let's start this article with a bang.
+
+</div>
 
 ![](https://i.ormos.uk/12/6e/126ebb98a24988ee533a203a407937f2fca3560435e8c95b1f8241427a229a7a.jpg)
 

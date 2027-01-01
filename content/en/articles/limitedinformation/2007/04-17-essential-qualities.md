@@ -76,7 +76,11 @@ archive_source:
   sha256: 191657102fc395c0c77006ef82b49719a4fcb0d376973a42aaf9f5cba1c68c92
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Today we take a look at what makes Limited tick, examining the basic essentials about the various elements of the Limited game and looking individually at the aspects that have defined Limited over the ages.
+
+</div>
 
 Limited is essentially about two things: card advantage and tempo. Card advantage is an easy concept to understand—it's about who has more cards, using a single card to generate two or three, and understanding that it is inherently a bad thing when you have to use two cards to be rid of one. Tempo is a much trickier beast. Tempo is the pace of the game. It's about who is leading and who is the aggressor, and it might be better defined as who has mana untapped when the action is going on. 
 

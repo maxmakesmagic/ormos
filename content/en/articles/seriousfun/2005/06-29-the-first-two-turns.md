@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ## Getting off to a good start in group play
 
+<div class="drop-cap">
+
 Lots of people think that multiplayer **Magic** games go something like this: do nothing for five turns, and then watch everything happen at once.
+
+</div>
 
 It's not a fair, or even accurate, stereotype. One of the most important skills to master in group **Magic** is how to use your first two turns. Beatdown week seems like a good idea to get into this – although we won't be talking exclusively about beatdown strategies, beatdown figures very prominently into the card, deck, and play choices we'll make.
 

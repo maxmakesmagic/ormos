@@ -118,7 +118,11 @@ Patrick Dickmann
 
   
 
+<div class="drop-cap">
+
 After already surviving his all-Steam Vents Quarterfinal match, Shaun McLaren is going to have his work cut out for him battling through yet another Izzet Mage. 
+
+</div>
 
 Patrick Dickmann is playing what might be the most successful twist on the Splinter Twin archetype to date, adding a very realistic beatdown plan with Tarmogoyf and Scavenging Ooze to the already dangerous Splinter Twin combo. 
 

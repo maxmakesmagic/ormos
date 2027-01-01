@@ -77,7 +77,11 @@ archive_source:
   sha256: 171c608cc3d34833de691b30f8044a5fd2106a660f354b3280a1cfb6e4f7d6c6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Quick question: Two sorceries. Ostensibly the same converted mana cost; no drawbacks on either. One of them draws two cards; one draws four.
+
+</div>
 
 ...which would you predict was the more successful sorcery?
 

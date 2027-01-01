@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![Tooth of Chiss-Goria](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tooth+of+Chiss-Goria)
 
+<div class="drop-cap">
+
 Walk up to any player at this Pro Tour and utter these three words, "Tooth or Scale?", and I guarantee that not only will they know what you are talking about, they'll also have an opinion. I've asked countless pros this question and I have yet to run across one who doesn't have a ready answer. What *am* I talking about, you ask? The Chiss-Goria cards, of course.
+
+</div>
 
 [Tooth of Chiss-Goria](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+of+Chiss-Goria) costs three mana, has Affinity for Artifacts, can be played as an instant, and can tap to increase target creature's power by one until end of turn. [Scale of Chiss-Goria](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scale+of+Chiss-Goria) is the exact same card except that it adds a point of toughness instead of power. Now, you would think that would be no debate about which of these two cards is the better one to have in your deck. Any reasonable player knows that power is better than toughness, right? Consider [Alpha Myr](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alpha+Myr) and [Omega Myr](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omega+Myr). The former gets at least some amount of respect and is certainly at least considered to be playable. Not so for [Omega Myr](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omega+Myr), the downtrodden brother of the pair, and the one with the extra point of toughness.
 

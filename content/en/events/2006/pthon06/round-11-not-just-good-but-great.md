@@ -182,7 +182,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This match pits grizzled Pro Tour veteran Jelger Wiegersma against relative newcomer Julien Goron of France. With both players coming into the round at 8-2, this matchup features Jelger's black-white-green control deck (a.k.a. "The Roxodon Hierarchy") against Julien's white-green-black Greater Good deck sporting beefy creatures, green acceleration, and Congregation at Dawn. The crucial question: Can the slow resource-denial deck strip enough gas from the Greater Good deck to keep it from going off, and then put it away before it gets back into the game?
+
+</div>
 
 ### Game 1
 

@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 I hope all the Greek food isn't giving your Commander decks indigestion.
+
+</div>
 
   
 ![](https://i.ormos.uk/95/b6/95b6f6a5d1e1b86f47e8a5fd013ddb69825c425e6f646baf2f1de26167e91250.jpg)

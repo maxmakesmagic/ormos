@@ -99,7 +99,11 @@ render_recovery:
   - Thalia, Guardian of Thraben
   occurrences: 42
 ---
+<div class="drop-cap">
+
 In **Magic**, we all grow familiar with certain color combinations and what they typically do. For example, if I told you we were going to discuss blue-black today, your mind would probably go straight to some type of control deck. Black has provided removal while blue has provided card advantage and counterspells for years. Similarly, red-white would evoke some sort of aggro deck. Well, for green-white, while the exact confines of the colors have changed over time, we still always think of some sort of creature-based strategy. Recently, GW Tokens was the offering from the color pairing, but Brian Emerald decided to move away from this a bit.
+
+</div>
 
  ![Champion of the Parish](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Champion%20of%20the%20Parish&options=) 
 

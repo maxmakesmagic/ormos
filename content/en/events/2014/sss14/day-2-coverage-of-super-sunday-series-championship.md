@@ -201,7 +201,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 It's a snowy Sunday morning here at the Sunday Super Series at the Wizards of the Coast headquarters in Renton, Washington. Really, it's a Snowing Sunday Super Series, seriously. We've got three more rounds of Standard before cutting to the Top 8 *Modern Masters* draft later today. 
+
+</div>
 
 Though Canadian World **Magic** Cup 2013 competitor, Andrew Robdrup is the sole player at 6-0 and a virtual lock for Top 8, there are tons of players fighting below him to secure a top spot. Alabama's Chi Hoi Yim, Beijing player, Tan Gao, and California native, Jesse Thompson are all 5-1; just a couple more wins will get them there. And just about everyone at 4-2 can win out to secure a spot at the draft table. 
 

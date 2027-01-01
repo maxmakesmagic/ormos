@@ -76,7 +76,11 @@ archive_source:
   sha256: d4fd527778aa8a15aa2f22b1fe03fb576fddd93b8440a403e5b16dc8ca3d98c3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I'm in an extremely good mood right now.
+
+</div>
 
 I just finished up my academic year, moved into my first apartment and I'm about to start three and a half months of nonstop **Magic**.
 

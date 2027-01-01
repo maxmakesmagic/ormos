@@ -91,7 +91,11 @@ Click the links below to buy it now, or scroll down to read a sample chapter!
 
 ### Chapter 1
 
+<div class="drop-cap">
+
 Why do they bleed?" King Anax shouted to his servants, who milled around him helplessly. His fury echoed down the stark corridors of the Kolophon, the royal fortress of the king and queen of Akros. Cymede rushed into the banquet hall and to her husband's side. The king, with his powerful shoulders and muscular build, quivered with rage. Cymede followed his gaze upward to where the severed head of a stag was skewered on an iron chandelier. It was a Nyxborn stag, and it dripped rivulets of blood and star field into a glowing crimson pool on the cold stone floor of the empty banquet hall.
+
+</div>
 
 "Another day, another beheading," Cymede said drily. This was the seventh day in a row that a mysterious severed head had been found in a different room of the fortress.
 

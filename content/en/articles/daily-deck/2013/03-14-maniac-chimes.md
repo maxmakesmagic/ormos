@@ -94,7 +94,11 @@ render_recovery:
   - Negate
   occurrences: 36
 ---
+<div class="drop-cap">
+
 I'm going to try to post roughly one reader submission per week. This week's deck was sent to me by Francisco Jose Ronquillo Marroquin of Guatemala.
+
+</div>
 
   
 

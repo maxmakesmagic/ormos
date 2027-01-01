@@ -204,7 +204,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 So much has changed in **Magic** set development over the past few years that it is amusing to look back on the old days. For *Mirage*, developed in the winter of 1996, the development team consisted of Bill Rose, Mark Rosewater, Charlie Catino, William Jockusch, and myself. Interestingly, none of this group works on development on a regular basis anymore. Mark works mostly on design and support content. Bill is the head of R&D and doesn't sit on many teams. Charlie heads up shared services and also does not sit on many teams. William is no longer with the company. And I work mostly on design and sit in on a development team about once every fifteen months. Most of the current developers would laugh at the techniques we used back then for set development.
+
+</div>
 
 <figure class="card-frame"><a><img alt="Grinning Totem" src="https://i.ormos.uk/67/d7/67d79e7de608282194d8d493651e37ad39882164bf924c271c1a22256d51e3ea.jpg"></a></figure>
 

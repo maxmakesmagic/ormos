@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/gpval13/opening2.jpg)
 
-W elcome to day 2 of Grand Prix Valencia!
+<div class="drop-cap">
+
+Welcome to day 2 of Grand Prix Valencia!
+
+</div>
 
 We're back here in Valencia Spain, ready for a day of triple *Theros* draft. On Saturday we had nearly 1,100 players. As the field shortened for day two, we now have just 136 players left in the running. The next goal, to navigate the stormy waters of two *Theros* drafts, looking to put together a record to qualify for the top eight. One more draft will take determine our champion, and we have plenty of heroes with here with their eyes on that prize.
 

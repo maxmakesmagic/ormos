@@ -75,7 +75,13 @@ render_recovery:
   - Myr Enforcer
   occurrences: 33
 ---
-![](https://i.ormos.uk/5d/aa/5daa3a0280b931cdfd031a9d7ddb5cd5713be1d7ef17d78d2bbafde376a2cb02.jpg) Murray "The Mauler" is a popular fixture on the Canadian Magic scene. He was a member of the National team in 2001 and was the most experienced player in the Top 8 after David Rood. He had a vocal row of supporters along the rail and they teased him after a coin toss. Let's just say they accused him of a less than manly coin toss.
+![](https://i.ormos.uk/5d/aa/5daa3a0280b931cdfd031a9d7ddb5cd5713be1d7ef17d78d2bbafde376a2cb02.jpg)
+
+<div class="drop-cap">
+
+Murray "The Mauler" is a popular fixture on the Canadian Magic scene. He was a member of the National team in 2001 and was the most experienced player in the Top 8 after David Rood. He had a vocal row of supporters along the rail and they teased him after a coin toss. Let's just say they accused him of a less than manly coin toss.
+
+</div>
 
 Murray wheeled around and fired the coin into his startled friend's chest, "How about this coin toss?"
 

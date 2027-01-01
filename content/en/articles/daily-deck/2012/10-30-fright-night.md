@@ -99,7 +99,11 @@ render_recovery:
   - Mutilate
   occurrences: 36
 ---
+<div class="drop-cap">
+
 Last week, we took a look at [Gerry Thompson's take on BG Zombies](/en/articles/daily-deck/2012/10-26-the-undead-grass-is-always-greener). One of the defining cards in that particular list was Lotleth Troll. As a cheap threat that grows as the game goes on, he is already pretty scary, but once you also factor in that he can regenerate through a Supreme Verdict or Bonfire of the Damned, his stock rises even higher. But Lotleth Troll can do a lot more than just attack—he can also be an enabler. 
+
+</div>
 
  ![Lotleth Troll](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Lotleth%20Troll&options=) 
 

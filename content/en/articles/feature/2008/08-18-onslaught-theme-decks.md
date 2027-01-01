@@ -80,7 +80,11 @@ render_recovery: []
 
 <h3 id="deck1"><img src="https://i.ormos.uk/4a/8b/4a8b201b1d17840bbf831363d1f4386fa166839779cb59f52cb06836fd37852b.jpg" alt="">Bait &amp; Switch</h3>
 
+<div class="drop-cap">
+
 The *Bait and Switch* deck has a lot of tricks up its sleeve. It features a wide variety of "tribal" cards (cards that work with specific creature types) and a lot of cards that allow you to change one creature's type to another. When this deck has time to develop, it can win in very cool ways. The more you play, the more wacky interactions you'll discover.
+
+</div>
 
 The Mistform creatures are the pillars that hold up the whole deck. Each one can transform into any creature type you want. Turn one into a Zombie to regenerate it with [Boneknitter](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boneknitter), create Goblins to use with [Cabal Slaver](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Slaver), or increase the number of Wizards you control to take advantage of [Information Dealer](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Information+Dealer). You can even make your [Mistform Wall](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Wall) into a Beast so it can attack. If you can pull all these tricks and more with the cards in your own deck, imagine what'll happen when you face tribal cards in your opponent’s deck! If your foe is giving all Soldiers a bonus, you might as well have some Soldiers too.
 
@@ -106,7 +110,11 @@ The fun doesn't end there, though. You can use [Imagecrafter](https://web.archiv
 
 <h3 id="deck2"><img src="https://i.ormos.uk/1e/b1/1eb1f33017b94900faadaf8b3aa7b1265439c4ebb68c8af05b70d729dc340269.jpg" alt="">Celestial Assault</h3>
 
+<div class="drop-cap">
+
 Usually, white-blue decks are thought of as "control" decks: slow and creatureless, and not the beatdown lover's style of choice. But if you like to pound your opponent with hordes of Soldiers, the *Celestial Assault* deck is right up your alley. It uses some of the cooler abilities from white and blue-flying and combat tricks-to take over the battlefield.
+
+</div>
 
 Your flying creatures are hard to block and your Gustcloak creatures let you back out of combat if it doesn't go your way, so you should be able to constantly attack with an indomitable army. Just to make sure things go your way, *Celestial Assault* is filled with spells to protect your marauders. Blue surprises like [Meddle](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddle) and [Mage's Guile](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mage%27s+Guile) make your opponent's tactics backfire. And white cards like [Inspirit](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inspirit), [Piety Charm](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Piety+Charm), and [Akroma's Blessing](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%27s+Blessing) can each be used to either rev up your offense or bolster your defense.
 
@@ -134,7 +142,11 @@ There are quite a few *Onslaught* cards that would be excellent additions to thi
 
 <h3 id="deck3"><img src="https://i.ormos.uk/28/45/28456b76fb4ed62a1fb532978fe17b1caff21fa161d66609105ad4facc59b9eb.jpg" alt="">Devastation</h3>
 
+<div class="drop-cap">
+
 If stomping your opponent into submission with huge creatures sounds like your idea of a good time, welcome to the beefy world of the *Devastation* deck. All the ingredients you need are right here: big creatures, bigger creatures, and ways to get enough land to play them. Throw in some damage spells to eliminate your opponent's blockers, and you've got a recipe for a good whompin'!
+
+</div>
 
 While Beasts are obviously the main focus of the deck, you'll find most of them too expensive to play without a helping hand. One of the most important cards in the deck is [Explosive Vegetation](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Explosive+Vegetation). Using it to fetch two basic lands from your deck and put them into play increases your mana resources dramatically. [Wirewood Elf](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Elf) and [Elvish Pioneer](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Pioneer) also help get your monsters on the table as quickly as possible. With the right draw, you can actually have six to eight mana available on your fourth turn.
 
@@ -160,7 +172,11 @@ Most of the Beasts in the deck can be swapped out for your own favorites. Consid
 
 <h3 id="deck4"><img src="https://i.ormos.uk/27/0c/270cb26c87f2d18a3a6931a4c6fd97dfeddfd5ad3de11a861eebffa3d12f9343.jpg" alt="">Ivory Doom</h3>
 
+<div class="drop-cap">
+
 Ablack and white deck? Evil and good cooperating? Inconceivable! Or is it? Obviously, the *Ivory Doom* deck is not your typical creature deck. Unlike the usual "weenie" strategy, which tries to overrun opponents with lots of early creatures but saves nothing for later, *Ivory Doom* has unique threats that emerge once the game has progressed. The Clerics interact in amazing ways, and with the right cards in play, you'll be virtually untouchable.
+
+</div>
 
 The key is making sure you survive long enough to reach the midgame. Use cards like [Pacifism](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism), [Swat](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swat), and [Smother](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smother) to neutralize or eliminate your opponent's most dangerous threats. Since many of your Clerics do a great job of protecting themselves and each other, ration out your elimination carefully. For example, don't let an early 3/3 Beast scare you. Go ahead and let it hit you a few times. Soon you should have so many healers in play that your opponent can no longer safely attack. If you're patient, you'll have spells waiting in your hand to deal with any creatures that are truly fearsome.
 

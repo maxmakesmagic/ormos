@@ -59,7 +59,11 @@ archive_source:
   sha256: e5fd29b4cc9d55b7d33231257bb78547279d2e8070642aece97b354a81e2f47d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last weekend, Grand Prix Calgary set the stage for **Magic** 2014 Standard. That weekend belonged to Jund and Blue-White-Red Flash, and decisively so. Jund was the most popular deck in the second day of that Grand Prix, was touted by many to be the best deck in the format, and (in the hands of Stephane Gerard) made it all the way to the finals. However, it was Blue-White-Red Flash that (in the hands of Alexander Hayne) claimed the trophy, the glory, and the title. 
+
+</div>
 
 That was last weekend. This week, we have the most prestigious tournament of the year: the 2013 **Magic** World Championship. One of the formats that the competitors have to battle through is Standard, and it looks like most of them agreed with the outcome of Grand Prix Calgary. All decklists are shown [here](/en/articles/event-coverage/2013/07-31-decklists-standard). Here's the metagame overview: 
 

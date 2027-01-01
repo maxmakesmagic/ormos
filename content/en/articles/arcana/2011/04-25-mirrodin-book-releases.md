@@ -70,7 +70,11 @@ archive_source:
   sha256: d78f8547d0d9d488116998a284f59204a3e89417f5693c6e10925ab5297d18d4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Do you enjoy the story line of **Magic**? Do you wish that you knew more about what was happening *right now* in the *Scars of Mirrodin* story? Well, good news! The latest **Magic** novel, *The Quest for Karn*, is coming out on April 26, 2011. That's tomorrow!
+
+</div>
 
 ![](https://i.ormos.uk/ce/eb/ceeb9d0f5eb8248d5a1fb5737c3f30dbac82b42013f07caa2429ca75828116bf.jpg)  
 

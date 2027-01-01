@@ -91,7 +91,11 @@ render_recovery:
   - Quest for Ula's Temple
   occurrences: 9
 ---
+<div class="drop-cap">
+
 Wheels on pavement. Slowing down, fast. Loud tone. Voices. People moving.
+
+</div>
 
   
 

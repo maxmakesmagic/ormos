@@ -408,7 +408,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Day one of Grand Prix Philadelphia is at a close, but it feels like the weekend is just getting started. Nearly 1,900 cracked more than 11,000 packs, but with Day 2 comes the draft portion of the event and a whole lot of excitement as we move out of sealed. 
+
+</div>
 
 A whopping six players are still undefeated heading into Day 2, including a few names you might recognize. No. 2 Reid Duke leads a pack of 9-0s that also includes Christian Calcano, Mark Evaldi, Michael Baraniecki, Andy Tan, and Carl Mitchell. 
 

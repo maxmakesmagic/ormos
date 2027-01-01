@@ -60,7 +60,11 @@ archive_source:
   sha256: 74092308c2d0fbeb5499e4db4db97e79af340bde426b9e3a0b2397ab82d82fa6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Tomorrow, the new [*Theros* Holiday Gift Box](https://web.archive.org/web/20140413163650/http://www.wizards.com/Magic/tcg/productarticle.aspx?x=mtg/tcg/holiday2013giftbox/productinfo) finally arrives on shelves! Pick it up and you can get four *Theros* booster packs and a special premium [Karametra's Acolyte](https://web.archive.org/web/20131114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karametra%27s+Acolyte).
+
+</div>
 
 ![](https://i.ormos.uk/bb/f1/bbf1a980f0237cb86490167e90665b891cbf14e0819419faf6dc8c327e586e99.jpg)  
 

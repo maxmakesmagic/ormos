@@ -87,7 +87,11 @@ render_recovery:
 ---
 ### AN IMPORTANT MULTI-LAB NOTE
 
+<div class="drop-cap">
+
 For a couple of reasons, I'm going to send up a warning flare on Multi-Lab submissions. I'm not stopping them outright, but people who send them after today (April 8, 2003) should realize that it will take several months for me to get back to them.
+
+</div>
 
 The first reason is, I've gone through about 600 and I have another 500 to go through. So it's going to take months anyway, and I might as well be up front about it! Every dozen a day that comes in now would be manageable, if I didn't have the backlog sitting there. But the first two months have been enormous.
 

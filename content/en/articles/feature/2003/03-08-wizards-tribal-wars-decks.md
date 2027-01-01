@@ -291,7 +291,11 @@ render_recovery:
   - editor@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 As the capper for Zombie Week, I'm presenting the sixteen Tribal Wars decks that I and my esteemed colleagues used for last weekend's Wizards Invitational. The subject matter is particularly appropriate for this week's theme because a full one-fourth of us chose Zombies as our tribe, making the undead twice as popular as any other race.
+
+</div>
 
 For those unfamiliar with the rules of the format:
 

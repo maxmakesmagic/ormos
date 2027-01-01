@@ -64,7 +64,11 @@ render_recovery:
 
 [Kai Budde vs. Alex Sittner](/en/events/2014/ptbng14/round-5-blood-in-the-water)
 
+<div class="drop-cap">
+
 Both Michael Hetrick and Stephen Mann have started out precisely as well as they could have hoped, rattling off quick 3-0s in the draft portion of the day to make their way toward the top of the standings early, one win away from securing berths in Day Two.
+
+</div>
 
 But that was then. This is Modern.
 

@@ -83,7 +83,11 @@ render_recovery:
   - theferrett@theferrett.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Heya, kids! The new set has just come out this past weekend, and that means three things! 
+
+</div>
 
 1.  Because I don't spoil myself on sets before they come out, I have no idea what the new cards will be at the time I write this... So I can't tell you what *Lorwyn* looks like for us casual folks!
 2.  I will hold my usual "Most Powerful Multiplayer Card In \[The Latest Set\]" contest in two weeks!

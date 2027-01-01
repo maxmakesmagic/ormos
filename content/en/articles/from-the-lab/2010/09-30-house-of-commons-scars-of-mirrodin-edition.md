@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 11
 ---
+<div class="drop-cap">
+
 Hi all, and welcome back to the first post-*Scars of Mirrodin* Prerelease edition of From the Lab. Every time a new large set is released, I like to complete a traditional puzzle called House of Commons. Created by Chris Millar, House of Commons is essentially a deck-building exercise that uses every common from the latest large set (in this case, *Scars of Mirrodin*.)
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/ftl/ftl110_houseOfCommonsLogo.jpg)  
 

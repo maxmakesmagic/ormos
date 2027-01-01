@@ -52,7 +52,11 @@ archive_source:
   sha256: 942d09b036bf38a8d9a841fd176f228ff51601c36802102539e1ef17e7d37dfe
 render_recovery: []
 ---
+<div class="drop-cap">
+
 John Avon didn't *only* contribute land art to *Ravnica: City of Guilds* (see, for example, [Halcyon Glaze](https://web.archive.org/web/20051103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Halcyon+Glaze)), but he is of course well-known for his gorgeous and fantastic landscapes. Here are some peeks at John's line drawings that became *Ravnica's* guild cycle of common, double-mana lands. Click the links below each sketch to see the full, final art, and click the card name to see the Gatherer window of the final card. *(Depending on your connection speed, the art may take a few moments to change.)*
+
+</div>
 
 ![Boros Garrison](https://i.ormos.uk/0b/1b/0b1bbdfb70cce3c707d3d8489a1455207077e4c8e30383c6bc425192122f2adb.jpg)  
 **[Boros Garrison](https://web.archive.org/web/20051103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Garrison)**: [Sketch](#boros) | [Final](#boros)

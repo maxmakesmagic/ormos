@@ -71,4 +71,8 @@ render_recovery: []
 *   [Portuguese *Fifth Edition* Spoiler List](https://web.archive.org/web/20080814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Fifth_Portuguese.html)
 *   [Spanish *Fifth Edition* Spoiler List](https://web.archive.org/web/20080814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Fifth_Spanish.html)
 
+<div class="drop-cap">
+
 Released in March of 1997, *Fifth Edition* was by far the largest version of the **Magic: The Gathering** basic set. *Fifth Edition* contains a total of 429 cards, not including the basic lands.
+
+</div>

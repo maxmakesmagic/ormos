@@ -270,7 +270,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Friday during round 8, Nuijten asked about getting a real feature match. Well, when you are the reigning World Champion one thing you should get used to are lots of feature matches. He had one earlier Saturday in round 9 and was about to have another this round. While Kamiel Cornelissen isn't the World Champion, he has certainly become accustomed to the feature match area. When the round ends, it is usually Cornelissen who ends it --he has received the reputation as being a deliberate player and his 7-2-2 record reflects this.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/2d/37/2d374e9bc9a12b92b1aa2f4afc73e8a05666800dba58f8389ee28e64067b95b9.jpg"><br><i>Kamiel Cornelissen, left, and Julien Nuijten</i></td></tr></tbody></table>
 

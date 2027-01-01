@@ -84,7 +84,11 @@ archive_source:
   sha256: af0b662f952ee8de9467f69035cbd54f8db400e5ce4ce631fbb0fff7f4664291
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Ninja Week! This week we'll be talking about **Magic's** newest and sneakiest creature type. (By the way, do you realize that with the introduction of ninjas in *Betrayers of Kamigawa* that [Mistform Ultimus](https://web.archive.org/web/20050131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Ultimus) is now a Mystic Rabbit Ninja?) But I've already talked about how ninjas were designed (“[When Ninjas Attack](https://web.archive.org/web/20050131000000/https://magic.wizards.com/en/node/615501)”) several weeks ago. What do I have left to talk about?
+
+</div>
 
 Then I remembered that I actually have two different responsibilities for **Magic**. One is running design. The other is overseeing the Creative Team (Brady Dommermuth, Jeremy Cranford, Brandon Bozzi, Matt Cavotta & Doug Alexander Gregory). So today I thought it might be fun to swap hats and turn this into a **Magic** Creative column. And in doing so I can answer a very thorny question – Do ninjas belong in **Magic**? 
 

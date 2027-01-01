@@ -703,7 +703,11 @@ render_recovery:
 ---
 ### In which our hero strikes a deal, ingests a potion, and suffers the consequences.
 
+<div class="drop-cap">
+
 All right! Inner Demon Week! This is my time to shine. First up, clearly, is Compulsion. Then we'll get to Narcissism, Sadistic Glee, and Agonizing Memories. Traumatize is a shoo-in, and it all leads up to Brink of Madness… What? Just regular Demon week? I guess that's good too.
+
+</div>
 
 Sadly, yet happily, I am not at Wizards this week. As you read this, I am in Cambridge, Massachusetts, enjoying the best event of the year: the National Puzzlers' League annual convention. If you're local, and if you're a fan of pencil puzzles and word games, check out the Boston Marriott Cambridge Hotel the evening of July 8, 9, or 10. This event has absolutely nothing to do with **Magic** whatsoever, so don't show up expecting deck help or a gunslinging match—you'll get a cryptic crossword and a vowelless double crostic instead. It's also not the best place to ask for my autograph, lay gifts at my feet, and otherwise worship me. For that, as always, please visit my shrine in Moose Jaw, Saskatchewan.
 

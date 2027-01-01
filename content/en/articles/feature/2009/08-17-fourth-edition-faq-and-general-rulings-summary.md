@@ -75,7 +75,11 @@ archive_source:
   sha256: acd966e61d44ad990345bea8da536dcd8474d863344e75c5214e4adc9b9271ea
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This list of questions and answers is intended to clarify the ***Magic: The Gathering**—Fourth Edition* rules. These questions and answers are not meant to supersede or substitute for the rules. If any answer below actually modifies or corrects the old published rules, the text will make that clear. This FAQ: is periodically updated; to obtain the latest edition, see the information at the end of this FAQ: Read *The Duelist* for the latest information on errata and rules updates.
+
+</div>
 
 \[...\]
 

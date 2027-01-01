@@ -106,7 +106,11 @@ render_recovery:
   - Vigor
   occurrences: 14
 ---
+<div class="drop-cap">
+
 As you may have already heard, there is a Pro Tour going on in my hometown this weekend—and not just any Pro Tour, but the [World Championships](/en/events/2007/worlds07/historic-wins-for-peleg-swiss-at-worlds-3). Things have been a little hectic this week as I have been taking part in many of the pre-event activities, and instead of my normally scheduled column I thought I would show you some snapshots of what has been happening in the days leading up to the start of action on Thursday. 
+
+</div>
 
 Last Saturday there was the first of two **Magic** events in Washington Square Park featuring oversized **Magic** cards. The decks that were blown-up Elves vs. Goblins and players came to the park from around the world to try their hand at the matchup. Elves appeared to have the upper hand but it was not without a cost. It gets pretty tiring to shuffle the deck every time you fetch a land with Wood Elves after bouncing it with Wirewood Symbiote. 
 

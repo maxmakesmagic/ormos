@@ -304,7 +304,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 We are now one month into the new year and **Magic** is bubbling at every level of play. Pro players are huddled around draft tables arguing the relative pick orders between Erratic Mutation and Shaper Parasite; aspiring pros are still slugging it out on the PTQ level as the Yokohama season approaches the halfway mark; and in North America over 4,000 players have taken part in the opening weeks of the City Champs Beta season. 
+
+</div>
 
 [![](https://i.ormos.uk/48/1f/481fb2cc4dae1dee61942de278264e6785b57162eee05d175cd3b88f04bd6cc9.jpg)](https://web.archive.org/web/20070202000000/http://ww2.wizards.com/beta/magic/citychamps/Home.aspx)
 

@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 169ad763eafebd75218b1d5470c87bef8fc5ffdd711fb144517b23c31ee0b5a2
 ---
+<div class="drop-cap">
+
 Welcome to Milk and Cookies version 2.0! Back when Savor the Flavor was known as Taste the Magic, author Matt Cavotta (a **Magic** artist himself) would occasionally sit down for a friendly chat with one of **Magic**'s artists, a recurring feature he called [Milk and Cookies](https://web.archive.org/web/20110216000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?tag=Milk%20and%20Cookies).
+
+</div>
 
 I'm a bit new to this so I'll begin by telling you a bit about myself.
 

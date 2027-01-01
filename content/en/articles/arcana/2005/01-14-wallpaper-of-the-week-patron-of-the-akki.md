@@ -75,7 +75,11 @@ render_recovery:
   - Patron of the Akki
   occurrences: 1
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Jim Nelson's **Patron of the Akki** from the upcoming *Betrayers of Kamigawa* set. Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

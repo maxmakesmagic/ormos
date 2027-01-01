@@ -77,7 +77,11 @@ archive_source:
   sha256: 5e931be1d073b922ab21f3cda21ba9d4f4728696c59459235c3845587fe60590
 render_recovery: []
 ---
+<div class="drop-cap">
+
 If you read the Twitter feeds of any of the more heavily followed **Magic** personalities this past week you are very well aware that ballots for the 2011 Pro Tour Hall of Fame class have gone out. Here is the text of the email I received as a member of the Selection Committee, a group of voters made up of people who have been writing about, observing, and shaping the Pro Tour as well as the already inducted members of the Pro Tour Hall of Fame. (There is also a Player Committee made up players who have accrued 100 pro points over the course of their careers.)
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw152_logo.jpg)
 

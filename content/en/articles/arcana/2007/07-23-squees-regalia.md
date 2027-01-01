@@ -52,7 +52,11 @@ archive_source:
   sha256: 35dec449c5e864881740eaf2d6c977f90af2d12556b7ba60e70f010a2578a626
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As a [Fool's Tome](https://web.archive.org/web/20070723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fool%2527s%2BTome), a [Bayou Dragonfly](https://web.archive.org/web/20070723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bayou%2BDragonfly), a [Squee's Toy](https://web.archive.org/web/20070723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Squee%2527s%2BToy), and arguably [Medicine Bag](https://web.archive.org/web/20070723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Medicine%2BBag) that ever served aboard a skyship, Squee is an irrepressible character of **Magic** continuity.
+
+</div>
 
 As [Squee, Goblin Nabob](https://web.archive.org/web/20070723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squee%2C+Goblin+Nabob) is reprinted in *Tenth Edition*, he's getting back in the limelight for his "immortality" mechanic. But he had quite a history in the storyline before becoming so famously hard to kill.
 

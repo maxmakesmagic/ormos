@@ -60,7 +60,11 @@ archive_source:
   sha256: 19b94c710b0dbc83d906be6cbad2c7f0218310b981b59840b370431da9dc7d86
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features *Saviors of Kamigawa* art by Carl Critchlow: **Infernal Kirin**. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/8c/37/8c37813aa7fc8a4ade48f47977beaaf84948ae09807f16aa7dca21b571213781.jpg)
 

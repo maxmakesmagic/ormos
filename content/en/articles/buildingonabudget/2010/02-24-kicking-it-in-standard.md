@@ -144,7 +144,11 @@ render_recovery:
   - Basilisk Collar
   occurrences: 256
 ---
+<div class="drop-cap">
+
 Welcome to Multikicker Week here on **magicthegathering.com**! Multikicker is a new mechanic whose roots go all the way back to *Invasion*. Kicker was a mechanic that allowed us to spend some extra mana and get a bonus with our spell. Multikicker allows us to kick a spell any number of times and get an additional bonus for each time we pay the cost. New mechanics like this are great for a number of reasons. Kicker was a popular mechanic since its conception, and popular again on its return in *Zendikar*. Kicker is simple, elegant, and fun. Multikicker is simply an extension of its predecessor. The mechanic is very easy to understand because most players were already familiar with it.
+
+</div>
 
 ![](https://i.ormos.uk/3f/1e/3f1e5335faf3dd77c40076804b6a4e5d5c00a3461af668a8e2ad7279a1e44619.jpg) 
 

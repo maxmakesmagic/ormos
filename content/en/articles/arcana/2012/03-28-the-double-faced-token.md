@@ -83,7 +83,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The moon is very important in *Innistrad* Block, and on Innistrad-the-plane. The place is teeming with werewolves, for one thing. And cards such as Moon Heron and Full Moon's Rise call it out explicitly.
+
+</div>
 
 We bring this up because in the real world, April 6, 2012 is a full moon. And it's a Friday. And what could be more thematic than playing *Innistrad* Block cards at Friday Night **Magic** under a full moon?
 

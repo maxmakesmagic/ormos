@@ -68,7 +68,11 @@ archive_source:
   sha256: 91a04ef66bcaf24ea95c1ac4b16f8d6e577ceb69b3f92119eee8d2d6bd8522b0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This is the *Rise of the Eldrazi* Fat Pack.
+
+</div>
 
   
 

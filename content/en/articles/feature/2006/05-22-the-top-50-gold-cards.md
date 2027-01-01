@@ -3141,7 +3141,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/ac/65/ac65346c5a6529f95ff1394c9b3a7a455c3f5bc7c3f7e79fcfdcee2502b7ec37.jpg)
 
+<div class="drop-cap">
+
 Welcome to the continuation of my series of the Top 50 of all time! In the past, I've ranked the Top 50 [White](/en/articles/uncommonknowledge/2003/02-07-the-top-50-white-cards), [Blue](/en/articles/uncommonknowledge/2003/08-15-the-top-50-blue-cards), [Land](/en/articles/uncommonknowledge/2003/04-04-the-top-50-nonbasic-lands), [Artifact](https://web.archive.org/web/20060522000000/http://wizards.com/leaving.asp?url=http://www.starcitygames.com/php/news/article/9062.html&origin=mtgcom_feature_335), and [card drawing](/en/articles/uncommonknowledge/2003/03-21-the-top-50-card-drawing-cards) cards. Today, I'll be running down the crème-de-la-crop of gold cards in **Magic's** history.
+
+</div>
 
 Putting together this list was a lot tougher than the previous lists, because Gold cards have a lot less in common than any of the previous categories. When you're talking about the Top 50 Blue cards, for instance, you're going to have a lot of flyers, card drawing cards, and bounce spells on the list, since that's what Blue excels at. Gold cards span not just one color, but several. Gold card encompass a staggering *twenty-five* color combinations – ten dual-color combinations (W/U, W/B, W/R, W/G, U/B, U/R, B/R, B/G, R/G), ten tri-color sets (B/G/R, B/G/U, B/G/W, B/R/U, B/R/W, B/U/W, G/R/U, G/R/W, G/U/W, R/U/W), five quad-sets (a.k.a. the Nephilim: B/G/R/U, B/G/R/W, B/R/U/W, B/G/U/W, G/R/U/W), and everyone's favorite, the five-color card (there are eight: Atogatog, Coalition Victory, Cromat, Genju of the Realm, Karona, False God, Last Stand, Sliver Overlord, and Sliver Queen. One of them even made this list.)
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: 1274f30b310216ceedc942d96a85a96fa6a68969eb3343dd7cb0e590def2a716
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Round 6 was do or die for these two competitors. While we were waiting for Guillaume to show up to the round Jeff and I were chatting. During this time Jeff mentioned that he was concerned about this matchup as his opponent's deck was, as he said, "the stone-cold nuts!" Not a good sign when it comes to a must-win situation.
+
+</div>
 
 ### Game 1
 

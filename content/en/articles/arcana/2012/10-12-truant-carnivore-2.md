@@ -68,7 +68,11 @@ archive_source:
   sha256: 95fecb7c5cff13daccd0402ed35d68e19b5add216e0679b072c4d148f3502fdf
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Alternatively you can go with “Variant Trouncer” if you prefer, both of these are anagrams for *Return to Ravnica*. Anagrams are when you jumble up the letters of a word or phrase and make other words or phrases from them. I've always had a love for anagrams and to this day enjoy playing anagram based word games to pass the time.
+
+</div>
 
 Today you all get to solve some anagrams. Can you figure out what cards' names are jumbled into the phrases below? Click on the card under the word to reveal what the answer is.
 

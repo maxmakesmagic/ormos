@@ -60,7 +60,11 @@ archive_source:
   sha256: f6f15c2c555d02e5c60a6039631d5c8d3b2ec375436b024e4189fa80d9422f7a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Now that's a debut! Pro Tour Philadelphia showed off the Modern format for the first time at a premier-level tournament and the appetite for deck lists and analysis was voracious. Congratulations to [champion Samuele Estratti](https://web.archive.org/web/20110908000000/https://magic.wizards.com/en/events/coverage/estratti-starts-modern-revolution-philly) and his Splinter Twin combo deck, which defeated Josh Utter-Leyton and Counter-Cat Zoo in the finals. Check out the full rundown of Modern deck lists and deck techs below for a unique look at the birth of a format.
+
+</div>
 
 *   **Pro Tour Philadelphia (Modern)**
 

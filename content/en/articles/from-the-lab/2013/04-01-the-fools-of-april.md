@@ -124,7 +124,11 @@ render_recovery:
   - Dimir Signet
   occurrences: 157
 ---
+<div class="drop-cap">
+
 Welcome to the Lab, minions! Today is April 1, the day we celebrate pulling pranks and making people look like fools. This is one of my favorite holidays, and it's a prime opportunity for pulling a few old tricks out of the bag. I've dyed the ice in the ice machine blood red, served up a bowl of breakfast cereal that was actually frozen solid, and made a friend think he dialed my number wrong and called a Chinese restaurant by mistake. Of course, there are some fun pranks you can pull off within a game of **Magic** as well. 
+
+</div>
 
 ### Oh, Never Mind
 

@@ -70,7 +70,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/0f/e1/0fe1436e02c08a1ab95894e5fcfee47a3788977861581bb4888d59941f8c9661.jpg)
 
+<div class="drop-cap">
+
 September is going to have its Mondays made just a little better. And by a little, I mean a lot. The folks over at **Magic Online** are running *Modern Masters* drafts every Monday of the month!
+
+</div>
 
 Do you have **Magic Online**? No? [Download it now](https://web.archive.org/web/20131203073440/http://www.wizards.com/magic/digital/magiconline.aspx?x=mtg/digital/magiconline/download) for Windows! Also if you're looking for more Magic Online news, follow [@MagicOnline](http://www.twitter.com/magiconline).
 

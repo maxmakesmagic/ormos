@@ -60,7 +60,11 @@ archive_source:
   sha256: 4a579d4f4abea1d5988d1c3511a65c75ca583eabf2dd3e3e28d98379d400c5e5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It was a rough night at sea in the Panorama Cafe aboard the *Carnival Ecstasy*, and we sat waiting for the rest of the **Magic** Cruise's Two-Headed Giant tournament participants to arrive. So we did what we always did while waiting for anything: we played **Magic**. As a judge who's never played a real Constructed match of **Magic** in my life, I busted out the one deck I brought with me to sea: a 250-card or so, mostly Singleton, Standard-legal deck with no cards that searched the library. We'd typically just split it in half to play. As I scrounged through the rest of my backpack, I found no sign of any pen, paper, dice, or anything else to keep track of life. Being in a cafeteria aboard a boat, there wasn't really anything of the sort around. As someone who insists on having an easy and reliable way to track life, this irked me to the point where I would honestly be unhappy playing. The only thing we had an abundance of ... was **Magic** cards. And that's when it hit me.
+
+</div>
 
 ![](https://i.ormos.uk/f8/3b/f83bfa37b8f72e867aba8eb90fec163392109d1836456379ffcbab22e5436901.jpg)  
 

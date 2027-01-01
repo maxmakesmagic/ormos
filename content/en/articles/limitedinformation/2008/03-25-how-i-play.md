@@ -90,7 +90,11 @@ render_recovery:
   - Sicken
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Given infinite time, the meaty topic of this week would have been broken down into smaller, digestible bites. Alas time is the enemy, and mine is near done. As such, I thought I'd throw everything together and talk about how my style of play has honed itself since I began playing an astonishing fourteen years ago. While this week merely scratches the surface, a sampling seems better than nothing at all. This is how I play. 
+
+</div>
 
 Please keep in mind, this style is simply what worked for me. While I've done pretty well with the game over the years (18 Pro Tours, some Grand Prix and Nationals, occasional FNM door prize), there are tons of quality players out there who view things in a vastly different light. And that's okay. It's not a question of "how to play better," but rather "How can I use my natural inclinations to lead to better results?" Actually it's more about the process than the results, but we'll get there in a bit.
 

@@ -85,7 +85,11 @@ render_recovery:
 ---
 ## Anthony does his own unique take on reader email.
 
+<div class="drop-cap">
+
 This week's column is for me, and for my most inquisitive readers.
+
+</div>
 
 Me, because it makes my job easier. My readers, because it allows me to cope with a growing number of emails without breaking my promise of responding to every serious reader email with a working Internet address.
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: 6525a1a0d884a72bdd94cda3ba4b10117a2ae1cf4ec8413d024020b381d598ee
 render_recovery: []
 ---
-Welcometo my third mailbag column. About every four months, I like to take a look at some of the mail I’ve received. This will give all of you an idea what kind of responses I got to my various columns.
+<div class="drop-cap">
+
+Welcome to my third mailbag column. About every four months, I like to take a look at some of the mail I’ve received. This will give all of you an idea what kind of responses I got to my various columns.
+
+</div>
 
 ### They Liked It, They Really Liked It
 

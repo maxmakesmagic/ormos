@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 The card I am showing you today is both iconic and powerful, as well as a long-term staple for both Vintage and Legacy decks. It didn't start out its life intending to be that card, though—it was almost a joke. A card so bad, it was laughable. Something with so little use and function that people would need to build insane decks around it just to try and get anything out of the card. The card grew out of that awkward phase, though, and has become one of the hottest cards in our eternal formats.
+
+</div>
 
 ![](https://i.ormos.uk/1e/e0/1ee02655485a9ef70945145615065627a790bce5bea5782e51b103205cc0708d.jpg)
 

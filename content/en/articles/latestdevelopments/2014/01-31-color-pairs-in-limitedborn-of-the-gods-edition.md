@@ -83,7 +83,11 @@ archive_source:
   template: drupal
   sha256: e51b41dab87e2e6705d7345ffbf23f1611c123528b29699482fc0b3b8d62f0c7
 ---
+<div class="drop-cap">
+
 Last year, I wrote two articles ([Part 1](/en/articles/latestdevelopments/2013/09-27-color-pairs-in-limited-part-1) and [Part 2](/en/articles/latestdevelopments/2013/10-04-color-pairs-in-limited-part-2)) on the color pairs of *Theros*, and how we used many different cards of all rarities to try and push those color-type archetypes in *Theros*. You can read up on those if you want (and I would recommend it), but it isn't really required to understand this article. The tl;dr version is this—we put cards in our sets that are better in specific color pairs to focus Limited strategies, to make drafting more interesting over the long haul. Okay, with that out of the way, on to the new content. 
+
+</div>
 
 The job of the designer and developer for a small set, in terms of Limited, is to make things feel new, while at the same time making them feel the same. There have been times in the past, with sets like *Fifth Dawn*, *Alara Reborn*, or *Saviors of Kamigawa*, where we have made dramatic changes for Limited, and those have generally been unpopular. We've moved toward making the set's Limited themes line up better and feel like a natural evolution. Looking at the Ravnica blocks—while things change quite a bit, the changes feel like part of the sets rather than artificially imposed. Our hope is that future sets will work more in this vein. 
 

@@ -119,7 +119,11 @@ render_recovery:
 ---
 *Pull up a chair. You might just learn something.* 
 
+<div class="drop-cap">
+
 The task of choosing the twenty greatest **Magic: The Gathering** strategy articles OF ALL TIME is quite simply impossible, even for someone with an exhaustive familiarity with the landmarks, lines in the sand, and legendary lore of the genre—something even I don't have. There are wings of **Magic** writing, whether for their loose language or (in 2013) suspect subject matter that might have been vital and important once upon a time... but might raise more eyebrows than IQs today. And, certainly, there are more than twenty articles worthy of note, even during 20th Anniversary Week. 
+
+</div>
 
 Anyway, I decided to choose only nineteen *strategy* articles, and with good reason.
 

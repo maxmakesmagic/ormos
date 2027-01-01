@@ -67,7 +67,11 @@ render_recovery:
   - Emrakul, the Aeons Torn
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's wallpaper feature Mark Tedin's Emrakul, the Aeons Torn artwork from *Rise of the Eldrazi*. Enjoy.
+
+</div>
 
   
 

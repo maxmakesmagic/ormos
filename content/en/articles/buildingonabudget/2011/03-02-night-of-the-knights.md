@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 A lot of people got excited when [Knight Exemplar](https://web.archive.org/web/20110302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+Exemplar) was printed in ***Magic** 2011*. At the time, there weren't enough Knights to make the card a serious contender in Constructed tournaments. [Mirran Crusader](https://web.archive.org/web/20110302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirran+Crusader) and [Accorder Paladin](https://web.archive.org/web/20110302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Accorder+Paladin) certainly help the cause, though. I've received a few emails since *Mirrodin Besieged* was released that asked if I would go ahead and build a Knight deck.
+
+</div>
 
 ![](https://i.ormos.uk/be/f0/bef093cff07d2971558d081beb39126f37c1f97a040c5d53d9d9512217a8a0c4.jpg)  
 

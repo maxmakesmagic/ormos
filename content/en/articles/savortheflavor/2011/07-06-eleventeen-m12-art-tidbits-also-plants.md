@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 3e64481132b966d799c1e101b3c891ee03345610a842eb872c2bb03cd5a52aa8
 ---
+<div class="drop-cap">
+
 Doug's on vacation currently, so I'm your guest writer this week. Art director Jeremy Jarvis and I decided it would be pretty fun to take you on a little guided tour through M12 art so we could show off art we particularly like, point out stuff you may not have noticed, and give an anecdote or two.
+
+</div>
 
 First things first, though. The second printed compilation of our Planeswalker web comics, *Path of the Planeswalker II,* is available now! Learn more [here](https://web.archive.org/web/20110706000000/https://magic.wizards.com/Magic/Novels/Product.aspx?x=mtg/novels/product/pathoftheplaneswalker2). The book contains a partial reprint of the "Awakenings" issue so that readers who pick it up on a whim won't be totally lost, as well as the newest six issues. Maybe you've already read the issues for free here on our website, but we hope you like the comics enough that you want to *own* a copy, or maybe gift it to the comics fan in your life who doesn't yet know about **Magic: The Gathering.**
 

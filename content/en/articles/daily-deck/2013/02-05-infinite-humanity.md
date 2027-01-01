@@ -98,7 +98,11 @@ render_recovery:
   - Slaughter Games
   occurrences: 38
 ---
+<div class="drop-cap">
+
 G*atecrash* brought more than just the obvious heavy hitters to the field; it also brought cards that may have gone under the radar for most people, including Cartel Aristocrat. When placed in the already strong Human Reanimator deck, Cartel Aristocrat both gives another sacrifice outlet to allow for "infinite" combos with Angel of Glory's Rise and also comes on a Human, which means the combo will now work without requiring a creature like Falkenrath Aristocrat in play before it begins. 
+
+</div>
 
  ![Angel of Glory's Rise](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Angel%20of%20Glory%27s%20Rise&options=) 
 

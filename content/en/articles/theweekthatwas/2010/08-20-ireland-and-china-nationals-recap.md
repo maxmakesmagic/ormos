@@ -187,7 +187,11 @@ render_recovery:
 ---
 [![](https://i.ormos.uk/14/a9/14a90610a413d81e9339afe940c515974f4d90a83c0499dbf4111b72b08ed11d.jpg)](/en/articles/event-coverage/undated/2011-united-states-national-championship)
 
+<div class="drop-cap">
+
 I am sitting in my hotel room in Minneapolis waiting to put the final touches on my Standard deck for [U.S. Nationals](https://web.archive.org/web/20130626122119/http://www.wizards.com/Magic/Magazine/Events.aspx) this weekend. What better way to make sure I am not missing anything than to look to [last weekend](https://web.archive.org/web/20130704110806/http://www.wizards.com/magic/magazine/Events.aspx?)'s National tournaments for the most current lists to win big Standard events?
+
+</div>
 
 In Ireland there were eighty-eight players vying for the title of Champion but only one person had the leg up on the field, having won the tournament the previous year—Chris Black, one of the most highly regarded Irish players. He won back-to-back titles when his Red-Green Token deck (a.k.a. Token Time) carried him through the elimination bracket and to a seat at the World Championships for the second year in a row. Joining him on the team will be Stephen Pashley and Simon Carmichael playing Jund and Vampires respectively. 
 

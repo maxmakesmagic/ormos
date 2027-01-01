@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Well, it's in with the new and out still more or less in with the old this week at Swimming With Sharks. On the one hand, the *Kamigawa* Block constructed PTQ season is about to be behind us forever, and on the other hand, we finally have some big post-*Ninth Edition* “new” Standard results to look at.
+
+</div>
 
 ### Old
 

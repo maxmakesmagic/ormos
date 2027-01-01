@@ -76,7 +76,11 @@ archive_source:
   sha256: 602671cbde7a916a4a4ed152e169e732c7189963bb9c725521d341e8e1ba4927
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week is Solid Gold Week, which celebrates *Alara Reborn*'s status as the only set that is made of one hundred percent multicolored cards. This was a theme that all of **Magic** R&D loved, but it put many constraints on what we could do during development.
+
+</div>
 
 These constraints reared their head early in development when *Alara Reborn* lead developer Matt Place decided to add more mana fixing to the set. The design handoff included a cycle of landcycling creatures that eventually became [Sanctum Plowbeast](https://web.archive.org/web/20090522000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sanctum+Plowbeast) and its friends, but Matt wanted even more mana fixing. Additionally, he knew that cards like the Obelisks, [Armillary Sphere](https://web.archive.org/web/20090522000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armillary+Sphere), and the basic landcycling cards in *Conflux* would already give people plenty of ways to fix their mana on turn two and three. In order to increase diversity, Matt wanted a cycle that would help players with their mana starting on turn one. In any ordinary set, we could have accomplished this with some kind of "comes into play tapped" lands. However, *Alara Reborn*'s hook requires that every card in it be multicolored. We were going to have to come up with something clever to solve this problem.
 

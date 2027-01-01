@@ -88,7 +88,11 @@ render_recovery: []
 
 *This article originally ran May 22, 2007*
 
+<div class="drop-cap">
+
 This week I was going to bring you guys a Two-Headed Giant draft walkthrough but, for various reasons, the draft never came together. With the release of *Future Sight* still a week away online, it seems pointless to review the old format of TTP. And to top it all off, it's not a theme week, meaning I have to find something that is worth talking about for its own merit rather than because it is on-theme.
+
+</div>
 
 So I went deep into the tank, and this is what I emerged with. You see, there are several very simple things that players do not do. Minor things more often than not, but cumulatively they have a massive effect on your game. I managed to brainstorm ten separate things that I can talk about; today I'll present six of them. Others had to be discarded for future articles because they contained too much meat to be generalized over. Many I have briefly mentioned before, but they are important enough to review again. Here are some tweaks to improve your game:
 

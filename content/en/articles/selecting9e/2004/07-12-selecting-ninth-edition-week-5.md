@@ -52,7 +52,11 @@ archive_source:
   sha256: 6f0afeb9dd8d6f7c861c48a06eb1a9ca18ab9f0c4ee9ea3b3410ce8fb770fa12
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to the fifth week of [Selecting *Ninth Edition*](https://web.archive.org/web/20040712000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/selecting9e/home)! This week we'll be adding in the art votes in addition to the card vs. card votes. But before we get to that, let's find out what happened with last week's [duel of the demons](/en/articles/selecting9e/2004/07-05-selecting-ninth-edition-week-4).
+
+</div>
 
 ![Yawgmoth Demon defeats Havoc Demon](https://i.ormos.uk/8c/88/8c88a8ee3f53ca49b6c8c8d53a970c66f5402f60b4d95bd956a2157480238c7d.jpg)  
 **[Yawgmoth Demon](https://web.archive.org/web/20040712000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yawgmoth+Demon) wins the vote for Demon Week!**  

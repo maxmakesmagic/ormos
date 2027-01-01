@@ -249,7 +249,11 @@ render_recovery:
   - Diregraf Ghoul
   occurrences: 546
 ---
+<div class="drop-cap">
+
 Outside may be gray and rainy, but that hasn't stopped 1183 players from descending on Kitakyushu's West Japan General Exhibition Center for a weekend of close-quarter spell combat. The show is being put on by Shop-Fireball, owned by debonair archmage, part-time cowboy, and Hall of Fame hopeful Tsuyoshi Ikeda. All his preparation and hard work have paid off, with attendance far exceeding expectations, but he'll be on the sidelines this weekend. So much the better for those legends who are competing, including Hall of Famers Shuuhei Nakamura and Yuuya Watanabe, as well as former World Champion Makihito Mihara and former Player of the Year Shouta Yasooka. 
+
+</div>
 
 As we wind down Standard heading into the big rotation, it's hard to be sure of anything. After the release of *M14* it seemed like the pros had agreed that Standard was solved. Jund was top dog, followed by Blue-White-Red control and Bant Hexproof. Success would come from tweaks within that framework and an accurate metagame prediction. Then Brian Kibler showed up with his take on Gruul and conventional wisdom was blown to smithereens. Nor was it a flash in the pan; Wenzel Krautmann steered it to a Grand Prix championship at Warsaw. Will its influence extend to the Japanese metagame? Will we see another unexpected breakout, like Big Green-Black, or Sacrificial Humans? Who will hoist the trophy Sunday night? Stay tuned this weekend to find out! 
 
@@ -1369,7 +1373,11 @@ Day 2 Coverage](http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/e
     *by Ben Swartz*
   
 
+<div class="drop-cap">
+
 With *Theros* on the horizon, Grand Prix Kitakyushu is the final Standard Grand Prix before *Innistrad* block and *M13* rotate out. With just over a month before *Theros* hits shelves, players are scrambling to find the best strategies in Standard. I got the chance to sit down with some of Japan's premier deckbuilders to get their thoughts on the current Standard format. 
+
+</div>
 
 There was a clear consensus between the players as to what would be the most popular deck this weekend: Gruul. Popularized by Brian Kibler at the World Championships this year, the deck won Grand Prix Warsaw two weeks ago in the hands of Wenzel Krautmann. Armed with powerful creatures such as Thundermaw Hellkite, Hellrider, and Ghor-Clan Rampager, and backed up by Domri Rade to find reinforcements, the Red-Green deck is a force to be reckoned with. With a target on its back, nearly each one of the players cited Scavenging Ooze as the most important card in the deck. 
 
@@ -1439,7 +1447,11 @@ Players that have decided not to sleeve up red and green cards this weekend have
 
 ![](https://i.ormos.uk/ca/16/ca1670aa61fb7e1003eb1e7e34ab53cb2b74f1f4e00bb015ed393dcd6d8d18cf.jpg) 
 
+<div class="drop-cap">
+
 A look at the top twenty-four tables after four rounds of play showed a diverse field. The backbone of the metagame was represented, but it seemed like a little bit of everything was on display. The big bad Gruul decks were out in force, making up the majority of the beatdown decks. Jund and Bant Hexproof were out in numbers, but not nearly so many as there were in the days before Kibler Gruul. It was interesting to note that Blue-White-Red was totally absent, and there were few pure control decks. 
+
+</div>
 
 The popular alternatives to those decks seemed to be Naya Midrange, Bant Tokens, and Black-Red Zombies. The standout oddballs included Big Monogreen (a la Huey Jensen), Grixis Control topped by Nicol Bolas, and one fearless Junk Rites player. 
 
@@ -1460,7 +1472,11 @@ We'll see how things shake out as the day progresses.
     *by Ben Swartz*
   
 
+<div class="drop-cap">
+
 In Japan, Yuuta Takahashi is known far and wide as the Faeries Master. In 2008 he won back-to-back Japanese Grand Prix with the Blue-Black menace. It is a title that has followed him to this day. While Faeries is not legal in the current Standard format, Yuuta did his best to emulate his old aggro-control standby; Yuuta brought a Blue-White Delver of Secrets deck that was reminiscent of those seen in Standard last summer. While many of the cards from that deck have rotated, Yuuta did his best to emulate them; in place of Vapor Snag, he used Unsummon; in place of Mana Leak, he used Essence Scatter. 
+
+</div>
 
 His opponent, Hiroki Toyota, had his work cut out for him. The relative unknown from Okayama came prepared with an interesting Red-Black concoction. Featuring premium creatures such as Ash Zealot, Lifebane Zombie, and Thundemaw Hellkite and backed up by premium spells such as Liliana of the Veil and Bonfire of the Damned, he hoped to burn the Faeries Master to a crisp. 
 
@@ -1515,7 +1531,11 @@ Hiroki followed the Bonfire up with a pair of Ash Zealots and a Falkenrath Arist
     *by Asako Seo, translated by Ben Swartz*
   
 
+<div class="drop-cap">
+
 This morning there has been an official flood warning here in the Kitakyushu area. The weather forecast predicts strong rain to continue throughout the weekend — the perfect storm for a weekend filled with **Magic**. 
+
+</div>
 
 As the hot summer comes to a close let's begin Grand Prix Kitakyushu!
 
@@ -1704,7 +1724,11 @@ Here is the webcast booth. On the left is the play-by-play commentator, Keita Mo
 
 ### The Players
 
+<div class="drop-cap">
+
 Tzu-Ching Kuo is best known at the man who risked it all to become the Captain of Team Chinese Taipei, and then led them to victory in the 2012 World **Magic** Cup. He's been playing professionally for over a decade, and has a string of Grand Prix Top 8's extending back that far. 
+
+</div>
 
 Kentarou Yamamoto has only a single GP Top 8 to his name, but he has one accolade that has thus far eluded Kuo: A Pro Tour Finals appearance. Yamamoto and teammate Yuuta Takahashi fought their way to Sunday at Pro Tour San Diego 2007, but ultimately fell to The Sliver Kids, Chris Lachmann and Jacob Van Lunen.
 
@@ -1767,7 +1791,11 @@ Of course Yamamoto wasn't that sunny, having just picked up his first loss, but 
 
  ![Burning Earth](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Burning%20Earth&options=) 
 
+<div class="drop-cap">
+
 Diversity is still the watchword here at Grand Prix Kitakyushu. With seven rounds in the books the top tables still boasted a wealth of archetypes. Kibler Gruul looked to have the best numbers, though Jund had gained some ground the way it always seems to. Bant Hexproof and Bant Tokens both lost out, though were still present.
+
+</div>
 
 There was more Big Black-Green, as well as some Monoblack Control. Still very few Sphinx's Revelations being cast out there. The biggest gains were made by Monored and various flavors of Aristocrat decks. I saw a lot of Falkenrath Aristocrats flying over for lethal damage. 
 
@@ -1786,7 +1814,11 @@ There's a interesting split going on, with greedy manabases on one side and deck
     *by Ben Swartz*
   
 
+<div class="drop-cap">
+
 It's a funny thing matching a name to a face. When the Japanese Coverage team saw the pairings for this round Tomohiro Kaji immediately circled the first table and underlined Takahito Kobayashi. 
+
+</div>
 
 "Who is that?" another reporter asked. 
 

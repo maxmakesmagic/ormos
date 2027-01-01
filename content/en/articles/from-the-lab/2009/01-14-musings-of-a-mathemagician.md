@@ -86,7 +86,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/39/20/392088e87720cac24f3d0d11137548dabe4efa78331b37acc7bedbb0b0f28cdc.jpg)  
 
+<div class="drop-cap">
+
 Hello all! Welcome back to the Lab, where I've cooked up some material that's a little off the beaten path for today. Now, anyone intimately familiar with playing **Magic**, whether it be through a computer or in person, is aware that most of the game play involves numbers. Whether it is 5 damage to the dome ([Lava Axe](https://web.archive.org/web/20090114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Axe)), drawing 4 cards ([Tidings](https://web.archive.org/web/20090114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidings)), or creating 3 Saproling tokens ([Scatter the Seeds](https://web.archive.org/web/20090114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scatter+the+Seeds)), numbers are everywhere. But not only are numbers rampant in **Magic**, but patterns as well. For instance, those three card examples all have a converted mana cost of 5. Now, that might seem a tad cheesy, since I just created that pattern, but if you look hard enough, patterns of numbers lie in the game right before your eyes. (For instance, [Pattern of Rebirth](https://web.archive.org/web/20090114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pattern+of+Rebirth) can be played upon a creature, only to be [Number Crunch](https://web.archive.org/web/20090114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Number+Crunch)ed ... Okay, that one stinks.)
+
+</div>
 
 The Whole Melvin Yards
 

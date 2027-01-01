@@ -88,7 +88,11 @@ archive_source:
   sha256: 1cce4a6bb68ab042d124166755a8c0e6feb6b203e54a3065e87a40cb6350995e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 A lot of the columns for White Week have looked back at white’s history, a proud one to be sure. However I want to look forward. I want to answer all the lamentations about the long-lost glory days and hopefully reassure you all that white will be back on top again at some point in the future. I’m going to give you my take on the historical events and decisions that got white to where it is today, but rest assured that I’m only doing that because it will set up the real point of the article, which is where white is going in the future.
+
+</div>
 
 Magic will always be cyclical and some color will always be the worst of the five at any given point in time. Right now, in Standard constructed, that color is almost certainly white, but that in and of itself isn’t a bad thing. It was only a couple of years ago that Kai Budde was winning the Pro Tour with a Rebel deck and all the red mages were howling in pain about the vindictive attitude that R&D seemed to have toward anyone who wanted to play with mountains. Before *Torment*, it was black mages complaining. For years players claimed “R&D hates green” until *Odyssey* finally proved them wrong. And if you listen closely you can finally hear the blue players starting to grumble and mumble, sweat beading on their foreheads as they look at the meager pickings available to them so far in the *Onslaught* block.
 

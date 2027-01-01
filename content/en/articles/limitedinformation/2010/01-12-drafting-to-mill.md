@@ -76,7 +76,11 @@ archive_source:
   sha256: 5ad0e3f8be48572d5ee5134a14ca0d22ef7bdebce2bf9e7a03ab16281ec5e0e5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When you are drafting a non-traditional deck, you will invariably be valuing cards very differently from most, if not all, of the other players at your table. 
+
+</div>
 
 ![](https://i.ormos.uk/61/a6/61a68f3254405002b919e9c43021c90d58617e21f736001581147980484624aa.jpg)  
 

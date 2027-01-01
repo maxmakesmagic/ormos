@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/58/2b/582bc4182b4a9aa235b33127dcce20ec16d3f9d14454739cc95819f1fec87af6.jpg)
 
+<div class="drop-cap">
+
 This all-french match is between two of France finest: Pierre Malherbuad and Frederic Courtois. Both of them are at a 8-3 record, and their decks are 1-1 in this draft.
+
+</div>
 
 Pierre won the die roll, and kicked off with a mana Myr and [Krark-Clan Grunt](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark-Clan+Grunt). Frederic started this game with an Aether Spellbomb and Lighting Greaves. He decided to make it an interesting game by playing a potentially suicidal [Dross Harvester](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dross+Harvester). Lighting Greaves made it possible to attack for 4 right away. Pierre attacked with his Grunt, and played [Shatter](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter) on the Lighting Greaves. He then mumbled something in French, tapped three mana, and played [Arrest](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrest) on the [Dross Harvester](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dross+Harvester). But Frederic reminded him that it had protection from white, so the [Arrest](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrest) was an illegal play. Frederic asked if Pierre could do anything else with his three mana, but Pierre argued that the mana shouldn't be in his pool since his [Arrest](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrest) was an illegal play. They called over a judge, who called over his team leader, who called over the head judge. He ruled (in French, so I didn't understand most of it) that Pierre didn't have to take mana burn.
 

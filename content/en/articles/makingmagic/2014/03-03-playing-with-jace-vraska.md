@@ -178,7 +178,11 @@ render_recovery:
   - Counterspell
   occurrences: 109
 ---
+<div class="drop-cap">
+
 Welcome to the feature article on the Jace vs. Vraska Duel Deck! Jace vs. Vraska is the second Duel Deck I worked on after doing some polish work on Heroes vs. Monsters. Duel Decks are one of the products that I have always enjoyed from Wizards of the Coast, and one I am honored to be involved in. I probably played a hundred plus games of Jace vs. Chandra, and was excited about the opportunity to try to sculpt a fun and interesting matchup between two of our characters using cards from throughout the past.
+
+</div>
 
 ![](https://i.ormos.uk/50/d0/50d07bae75a15fc926c8ad87e8539be795d2aea72f4a3fcca9d6f4709ff1d6d6.jpg)
 

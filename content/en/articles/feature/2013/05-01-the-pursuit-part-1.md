@@ -84,7 +84,11 @@ archive_source:
   sha256: c98e2ccbabc8579b6f18e9c2368b82d6a1932e2980ece4e8f440b0f2e245a30c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Alayer of tension permeated the laboratory that made even the signature Izzet hiss of steam and the creaking of countless moving parts seem distant. For the aging guildmage, Madarrak, nothing existed at that moment except anticipation.
+
+</div>
 
 [![](https://i.ormos.uk/ce/3e/ce3e6f41adddf94775791e513d1fa802d93b2537ba2cdfa9cbc4123753379153.jpg)](https://web.archive.org/web/20130501000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=292733)
 

@@ -515,7 +515,11 @@ render_recovery:
 
 ### Game 1
 
+<div class="drop-cap">
+
 Rietzl opened with an Ornithopter and an Arcbound Worker, praying that his opponent wouldn't Pyroclasm. All Minicucci could do was try to accelerate his mana with Birds and Wood Elves, so Rietzl was free to set up his board quickly – he got a pair of Myr Enforcers into play and a Disciple of the Vault. He used a Shrapnel Blast to remove one of the Vine Trellises and then attacked with his whole team.
+
+</div>
 
 <table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/nac04/aMinicucci2.jpg"><br><i>Domenic Minicucci</i></td></tr></tbody></table>
 

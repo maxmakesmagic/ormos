@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/82/57/82576e4fd8863944b754de8a8bd2e45d7cfd0370d79b12a7142c11d1b6c4731b.jpg)
 
+<div class="drop-cap">
+
 Deadly perils. Priceless treasures. Zendikar is a wild, untamed world fabled among planeswalkers. Ancient forests conceal trapped ruins. Catacombs leak poisonous vapors into the sky. Magma bursts unexpectedly from a placid lake. The landscapes are breathtaking—if you can survive the dangers. Zendikar hides treasures beyond imagining, but only an elite few can survive long enough to find them.
+
+</div>
 
 This is a place where rules are broken: Violent forces roll across the horizon, constantly altering the shape of the land. Massive stones float on air. Vampires dwell in cultured, decadent cities. But elsewhere, the trappings of civilized life are rare. A sturdy machete will keep you alive longer than a chest full of gold.
 

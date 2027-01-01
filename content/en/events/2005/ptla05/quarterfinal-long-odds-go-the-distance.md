@@ -90,7 +90,11 @@ render_recovery:
   - Logic
   occurrences: 106
 ---
+<div class="drop-cap">
+
 If you had tried to figure the odds before this weekend that three American players would be in the Top 8 of Pro Tour-Los Angeles and the only name you might know would be Star Wars Kid, you might have guessed say… a million to one. Three dollars and fifty cents at those odds would have brought you Dave Williams-style money, as that's exactly what happened.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/04/0d/040d2ce5cfe53d7f6870b8e10c71fed51940fd9b781bdf17e9459519ce5ae91f.jpg"></div><div><i>Tormos, left, and Moreno carried the Constructed flag for the U.S.</i></div></td></tr></tbody></table>
 

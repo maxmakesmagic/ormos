@@ -60,7 +60,11 @@ archive_source:
   sha256: 1471d8abce1f7b4b47d18dba1f588a1b9c2b37626129f4d1f956c4860e23814b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We have received a number of questions from players asking about [Grand Prix Moscow](https://web.archive.org/web/20140507000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/grandprix/moscow14), June 13–15, in light of the recent political situation in the region. 
+
+</div>
 
 This event will be going ahead as scheduled—for players planning on attending who have any concerns we advise that you check the recommendation of the relevant government department in your country before making travel arrangements.
 

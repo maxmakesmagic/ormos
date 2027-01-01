@@ -62,7 +62,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/10/84/108452c9d61d680e769d2fd80a3fe5dd7b158ebf244a3b20be157f6ad9ea06db.jpg)
 
+<div class="drop-cap">
+
 You know how sometimes people want to buy you things? Like, at certain times of the year, well-meaning relatives will express their love through the medium of gifts? It can be tricky buying a present for a **Magic** player if you don't know much about **Magic** yourself.
+
+</div>
 
 And that's why Wizards of the Coast is introducing the Holiday Gift Box! It's a handsome storage box that holds more than 2,000 cards. The MSRP is $19.99 ***\*Applies to U.S. Only*** and it will be available worldwide in English on November 16, 2012.
 

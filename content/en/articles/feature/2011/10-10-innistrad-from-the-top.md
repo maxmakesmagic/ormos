@@ -68,7 +68,11 @@ archive_source:
   sha256: c53bc2633bf3abcb62998d398e64ed2c476b15a43ff28b94fab8d08f8905bcef
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's an early morning in October. I'm staring at this line of text:
+
+</div>
 
 > *At the beginning of your upkeep, put X 2/2 black Zombie creature tokens onto the battlefield, where X is half the number of Zombies you control, rounded down.*
 

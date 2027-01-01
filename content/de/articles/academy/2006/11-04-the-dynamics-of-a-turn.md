@@ -269,7 +269,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Hallo und willkommen bei der neuesten Folge dieser Kolumne, die auf den Namen Magic Academy hört. Erneut bin ich der Gastgeber dieser Kolumne. In den letzten beiden Artikeln haben wir uns um den [Aufbau einer **Magic**-Karte](/en/articles/feature/2006/10-21-anatomy-of-a-magic-card) und [den ersten Deckbauversuchen](/en/articles/feature/2006/10-28-building-your-first-deck) beschäftigt. Da du dadurch einen besseren Eindruck von den Karten hast und zudem über ein spielfähiges Deck verfügst, können wir nun anfangen, uns über das Spielen selbst zu unterhalten. Heute werden wir dein Wissen erweitern, indem wir die Phasen und einzelnen Schritte eines Spielzugs erklären und dich durch ein oder zwei Spielzüge gegen einen imaginären Gegner führen. Denk aber daran, dass dieser Artikel, wie auch die vorherigen, nur ein Baustein in deiner Magic-Ausbildung ist. Du wirst nur durch diesen Artikel sicher nicht zu einem Weltmeisterschaftskandidaten, aber du wirst genug lernen, um zu verstehen, wie ein Spielzug aufgebaut ist, einen besseren Eindruck von den Spielen bekommen und auch die Erfahrung machen, dass du noch mehr lernen musst. 
+
+</div>
 
 ### Einfach die FAQ anschauen
 

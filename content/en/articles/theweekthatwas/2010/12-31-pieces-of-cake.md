@@ -171,7 +171,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 There is a long-standing tradition in the New York **Magic** community: one person wins, everyone wins through cake. It started—I believe—when Steve Sadin won a qualifier for Pro Tour Kobe. He had never been to Japan before and treated a large group of us, which included his opponent in the finals, to an ice cream cake from Baskin & Robbins that was around the corner from the late, lamented Neutral Ground. Everyone agreed that it was the best Pro Tour Qualifier victory that any of us could recall. You always feel good for your friends when they win but why not also get some cake in the bargain? A tradition was born and whenever someone wins a PTQ, online PTQ, Grand Prix, or earns a berth at a Nationals Qualifier they must buy cake. It can be ice cream cake, icebox cake, cupcakes, red velvet cake, or even red velvet cupcakes. The only thing that matters is that you share your victory with the friends who helped you prepare, loaned you cards, and cheered you on. 
+
+</div>
 
 ![](https://i.ormos.uk/e1/5c/e15c2136d9c1a88da7c8e4ad186658674074f1c5bc8f5a554bdb90b25ff040a7.jpg)
 

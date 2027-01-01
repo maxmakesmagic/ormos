@@ -84,7 +84,11 @@ archive_source:
   sha256: e7784bafa635aa1a3fb89b21a60fa98b2b0c0b08432393da4c95c7930a4e2817
 render_recovery: []
 ---
-Aboutsix months ago, I wrote a column called “[R&D R&R](/en/articles/makingmagic/2002/04-22-r-d-r-r)” where I talked about what the R&D guys do here in our spare time. The article generated a really good response, so I filed away the idea that I would do another “peek into R&D” article later in the year.
+<div class="drop-cap">
+
+About six months ago, I wrote a column called “[R&D R&R](/en/articles/makingmagic/2002/04-22-r-d-r-r)” where I talked about what the R&D guys do here in our spare time. The article generated a really good response, so I filed away the idea that I would do another “peek into R&D” article later in the year.
+
+</div>
 
 It’s now later in the year, so I figured it's time to pull the curtain back again to give you all some insight into what kind of shenanigans go on here at Wizards. Today’s column is just a collection of behind the scenes stories. Some of these stories are **Magic** related while others are not. But I do think it will give you all a better insight into the guys (and gals) that make your favorite game.
 

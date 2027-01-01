@@ -68,7 +68,11 @@ archive_source:
   sha256: 05d060d01ab1d8f9ec8f3c81c758be4631eea96cb371420f088519f801a03917
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The Phyrexian assault on the metallic plane of Mirrodin intensifies. The Mirran resistance rallies to survive and overcome. Both sides bring the full might of their arsenals to bear. As the fate of one world hangs in the balance, **Magic** players in our world get to enjoy all the wicked weapons this war has to offer.
+
+</div>
 
 *Mirrodin Besieged* goes on sale in the **Magic Online** Store on Monday, February 21 at 9:00 AM PST (17:00 UTC). *Mirrodin Besieged* becomes legal in ALL constructed formats following the February 16 downtime.
 

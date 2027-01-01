@@ -76,7 +76,11 @@ archive_source:
 ---
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wrath+of+God)](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God)
 
+<div class="drop-cap">
+
 This is probably a foreign idea to you, considering the fact that you are reading an article on a **Magic** website—*the***Magic** website, truth be told, whose address is advertised on every pack—where links describing every available card are only a click or so away, and because this aforementioned article exists expressly to debut a new and exciting card from a new set... but there was a time when we players didn't even know the breadth of what cards *existed,* let alone what was good enough to play or what other people played or whatever. We would hop from "**Magic** night" to "**Magic** night," suburb to suburb, depending on when any given local store was having their open night. Playing new people in different places enhanced **Magic** and made pursuing it constant stream of discovery. Our knowledge of cards, new or existing, and what they could do and how they could be combined, was almost entirely a product of experience. We would hear rumors about cards that seemed completely unbelievably good ("Throat Wolf") to puzzling cards that simply didn't make any sense, and often could not tell the difference.
+
+</div>
 
 [Wrath of God](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God)?
 

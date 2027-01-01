@@ -71,7 +71,11 @@ archive_source:
   sha256: 84db6e8b7bdc75857f5c766d37fea136635761762f2904b2884a8d307d89b169
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When the [**Magic** Pro Tour Hall of Fame](/en/articles/event-coverage/undated/tournaments-events-trading-card-game-magic-the-gathering-2) inducted its first class in 2005, the inductees were Jon Finkel, Darwin Kastle, Tommi Hovi, Olle Råde, and Alan Comer. Alan Comer's [Hall of Fame profile](/en/articles/event-coverage/undated/alan-comer-magic-pro-tour-hall-of-fame) includes his five Top 8s and numerous innovative decks. But it doesn't mention his heart.
+
+</div>
 
 Here's what Alan Comer looked like a few days ago:
 

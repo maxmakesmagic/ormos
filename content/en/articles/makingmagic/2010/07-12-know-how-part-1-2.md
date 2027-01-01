@@ -68,7 +68,11 @@ archive_source:
   sha256: 0f7676b00eff143261fb693f4df8b9436eee400c6d99affe2008747a9da0c886
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's Living Weapon Week. [Four weeks ago](/en/articles/makingmagic/2011/02-07-fight-club-part-1) we talked about the Mirran mechanic from *Mirrodin Besieged*, battle cry. This week we discuss the Phyrexian one. For my column today I've decided to try something a little different. I've been writing Making **Magic** for over nine years (my five hundredth week happens at the end of the summer). I've written numerous mechanic columns and many mailbag columns, but until today I've never combined them.
+
+</div>
 
 ![](https://i.ormos.uk/08/b2/08b20f7618f2b801b4d45af77bc9e60edc9ef2204e70b0ed015d4b83c3c26a9f.jpg)  
 

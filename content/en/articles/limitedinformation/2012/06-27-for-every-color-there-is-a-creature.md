@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 21e68fc4bdd15a824569f48cf0eaf94d8b247e8ed2986b06bc8172dd6e18417a
 ---
+<div class="drop-cap">
+
 The [***Magic** 2013* Prerelease](https://web.archive.org/web/20120627000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts) is about a week and a half away, and I've got some pretty exciting preview cards to show you.
+
+</div>
 
 Two weeks ago, [I previewed a cycle of five pieces of uncommon Equipment](/en/articles/limitedinformation/2012/06-13-five-silver-rings) that are sure to become Limited staples this summer. This week, I've been given another cycle to preview.
 

@@ -71,7 +71,11 @@ archive_source:
   sha256: 920f0f4015025f08a90ff074cbf5e02c91db718e79418232e15e6d795b403668
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's Thursday, which means that tomorrow is Friday. And *that* means that tomorrow night is [Friday Night **Magic**](/en/articles/event-coverage/undated/friday-night-magic-6)! Since we're now in May, there's a new card being given out at FNM. Check it!
+
+</div>
 
 ![Squadron Hawk](https://i.ormos.uk/bb/0a/bb0ad6e705d1ccdf0aa1542cdff82441b7dc46c6d9d70ce226f2af2ed80ee397.jpg "Squadron Hawk") 
 

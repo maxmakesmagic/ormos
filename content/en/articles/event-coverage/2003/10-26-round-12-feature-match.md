@@ -49,7 +49,11 @@ A rematch of round 12 of GP London. Jelger won that match but ended up barely mi
 
 ### Game 1
 
+<div class="drop-cap">
+
 Yann won the toss and chose to play and both players mulliganed. A [Liar's Pendulum](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liar%27s+Pendulum) for Yann would make for some fun guessing games as he activated it on turn 2 for [Mountain](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) with a [Plains](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains) and a [Forest](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) in play. Jelger called his bluff and said no. He was correct. Yann did have a [Great Furnace](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Great+Furnace) though giving him all his colors on turn 3. Jelger in the meanwhile was building up his board with a [Mask of Memory](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mask+of+Memory) and a [Serum Tank](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Tank) to give him some extra card drawing power. A [Turn to Dust](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Turn+to+Dust) and a [Shatter](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter) took care of that and all Jelger had afterwards was a [Wizard Replica](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wizard+Replica) to Yann's freshly summoned [Needlebug](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Needlebug).
+
+</div>
 
 ![](https://i.ormos.uk/5c/07/5c071f5f80e4868f12ba8aafe3cee478604fa89acd90f8ad6a0b868c7f74446f.jpg)
 

@@ -91,7 +91,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Check out the full art of *Future Sight's* wind-controlling legend, Linessa, Zephyr Mage.
+
+</div>
 
 ![Linessa_Zephyr_Mage_640](https://i.ormos.uk/a5/c0/a5c093504b664a3c690f44856683482f83df5979467954e97130187cf50802fa.jpg)  
 *Linessa, Zephyr Mage art by Jim Murray*

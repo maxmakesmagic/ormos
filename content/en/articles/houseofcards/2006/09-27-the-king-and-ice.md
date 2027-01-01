@@ -779,7 +779,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Greetings Johnnies, past, present, and future! Traveling through time is all the rage these days. It used to be that only skateboarding teenagers, naked robots out for blood, and English guys in phone booths made the journey up and down the space-time continuum, falling in love with their own mothers, trying to kill some other guy's mother, or doing battle with rolling garbage cans that have a showerhead for a nose (Sorry, Daleks!). Now, apparently, even little pieces of cardboard are doing it. Special pieces of cardboard depicting bizarre creatures like the Cockatrice, Ostrica Gigante, and Dandân, an ancient fish that, over time, evolved a high power-to-cost ratio and a very rare *accent circonflexe*. Despite their utter lack of hoverboards, you can tell that these critters have made a trek through the timestream by their special markings. Their wranglers have branded them with little purple hourglasses.
+
+</div>
 
 Welcome to Timeshifted Week! 
 

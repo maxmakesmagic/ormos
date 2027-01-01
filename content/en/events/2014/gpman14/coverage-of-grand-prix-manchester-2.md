@@ -227,7 +227,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Play on Day 2 of Grand Prix Manchester has commenced. Yesterday's been a great start into the event, full of exciting games, interesting decks, and close calls, and today should turn out to be even better! Through nine grueling rounds of Swiss, the original field of 1,403 players has been whittled down to just 151 who are now to play in six more rounds for cash prizes, pro points, as well as the fame and glory of the Top 8 and the title of Grand Prix champion.
+
+</div>
 
 Two weeks after Pro Tour *Journey into Nyx* had set the stage, *Theros* Block Constructed proved to still hold some surprises. So far, we've seen blowouts induced by Hour of Need, complete games turn around thanks to Dictate of Heliod, and armies literally swept away by Scourge of Fleets. Of course, we've also seen quite a number of Courser of Kruphix decks grind their way to the top, but there's always more space to explore, even within a card pool this small. 
 

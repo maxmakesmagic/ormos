@@ -67,7 +67,11 @@ archive_source:
   sha256: 2b62939884e2db5061ce04990c872bacb6c4464ccf2a8642b475ff93d1463a74
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It was a weekend of Legacy action across the live and digital **Magic** tournament scene. First at [Grand Prix–Columbus](/en/articles/event-coverage/undated/saitos-legacy-continues), **Magic** superstar Tomoharu Saito took home the trophy with a Merfolk deck, defeating Tom Martell and his CounterTop deck in the finals. Over in the world of **Magic Online**, the Season Seven Championship in MOCS was won by Archer. with Ad Nauseam/Tendrils. If Standard's more your scene, check out the Top 8 lists from Italy Nationals featuring multiple archetypes.
+
+</div>
 
 *   **Italy National Championship (Standard)**
     *   [Top 8](https://web.archive.org/web/20100805000000/https://magic.wizards.com/en/events/coverage/federico-finishes-first-italy-national)

@@ -84,7 +84,11 @@ archive_source:
   sha256: aa656c8692a665602ae3cd0bf014347ad71cfe122a706ea6c0b97e96a4051a42
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Everyone loves gold. Gold is not only inherently great due to its intrinsic awesomeness and shininess, it also opens up a chance to do together what individual colors could never do apart. Even when they could do it, we'd charge them more if they weren't paying in pure, solid gold. Gold lets you do anything, so there's plenty of gold out there to mine.
+
+</div>
 
 When gold cards were first introduced, not only were many of them not particularly strong, but they had a unique restriction all their own, because these cards weren't just special. They were legendary! I remember looking at vanilla creatures that weren't particularly good deals, required obscene amounts of colored mana, and had names that seemed like they'd been crafted by pulling scrabble letters out of a bag blindfolded and thinking this was one of the best things I'd ever seen. Nowadays being gold doesn't go as far in and of itself, but we also give such cards their just rewards.
 

@@ -71,7 +71,11 @@ archive_source:
   sha256: 41388651280bc88d55f514157000f65188f5293d4743a3e94e22b3ccd068931b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's time once again to learn something about a planeswalker. It's time for a web comic. It's time...
+
+</div>
 
 ...for [*Honor Bound*](https://web.archive.org/web/20090423000000/https://magic.wizards.com/en/node/628721). Part 1.
 

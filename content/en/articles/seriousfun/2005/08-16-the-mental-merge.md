@@ -94,7 +94,13 @@ render_recovery:
   - JENNIFER SCALES AND THE ANCIENT FURNACE
   occurrences: 1
 ---
-![](https://i.ormos.uk/24/92/2492586a0a48e2970055fca5794794e47aaecab7cfb53f0e7e5fcce3f2cdbc31.jpg) What do "mental **Magic**", Mindslaver, and coin flips have in common?
+![](https://i.ormos.uk/24/92/2492586a0a48e2970055fca5794794e47aaecab7cfb53f0e7e5fcce3f2cdbc31.jpg)
+
+<div class="drop-cap">
+
+What do "mental **Magic**", Mindslaver, and coin flips have in common?
+
+</div>
 
 Not much, until today.
 

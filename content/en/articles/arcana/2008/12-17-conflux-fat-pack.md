@@ -68,7 +68,11 @@ archive_source:
   sha256: 079ed237ac5e5b9ac393fb6bcb035b9ec619a25c13df43df26f3dc7813e68537
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Yesterday, we showed off the [*Conflux* booster packs](/en/articles/arcana/2008/12-16-conflux-booster-packs). Remember? It was just yesterday. Ah, good times. Anyway, we were wondering if maybe you were looking for a Pack that was a bit more ... *Fat*.
+
+</div>
 
 ![](https://i.ormos.uk/6d/c3/6dc3e2fd80b23d5805325a34a16ed3a1d25fe9c9f69130d662d1f06c05dd58fd.jpg) 
 

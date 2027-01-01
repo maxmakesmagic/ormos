@@ -78,7 +78,11 @@ render_recovery:
   - Volrath's Laboratory
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Would you like to make an official **Magic** preconstructed deck? Here's the deal: *Stronghold* is going to hit **Magic Online**. And we need *you* to make two of the precon decks!
+
+</div>
 
 But here's the catch: you can't do it here. Because "here" is the official **Magic: The Gathering** home. We're too stuffy and corporate in our top hats and monocles. There are two places you can go, with two different challenges.
 

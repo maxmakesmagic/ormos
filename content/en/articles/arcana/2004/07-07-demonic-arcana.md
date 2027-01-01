@@ -107,7 +107,11 @@ render_recovery:
 
 ![Ol' Grinny](https://i.ormos.uk/e9/6f/e96f1866ae73ce2d9a1bc9988806edcfbcd60a3949ddbae791e67c600ac8b9a7.jpg)
 
+<div class="drop-cap">
+
 Although it is Demon Week here on the site, we've shown lots of nifty demonic tidbits previously in Magic Arcana. Here is a compilation of some of the better demonic Arcanas:
+
+</div>
 
 *   **[Sketches: Grinning Demon](/en/articles/arcana/2002/09-17-sketches-grinning-demon)** - See the development of the art of Ol' Grinny.
 

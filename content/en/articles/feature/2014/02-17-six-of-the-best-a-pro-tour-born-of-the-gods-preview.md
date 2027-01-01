@@ -68,7 +68,11 @@ archive_source:
   sha256: 156e865bb6c0ffb5680abd29677c49ecffcd466cbe3b781db8233651749aa126
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Magic is a great game at any level. Whether it's around the kitchen table, at the local store, at Prereleases or Game Day, your local Pro Tour Qualifier, or a trip abroad for a Grand Prix... whatever the level, we play. And if we're not playing, we're watching. It turns out that the desire to watch Magic is pretty much insatiable, and there's no shortage of options for our devouring eyeballs (Note to R&D: Devouring Eyeballs, card in future set please.) From daily streamers of Magic Online, through enthusiasts setting up feature match areas at Friday Night Magic, independent tournament series, the Community Cup and Sunday Super Series, all the way up to the high-level competition of Grand Prix, we sit and watch our favorites battle it out for pride, packs, trophies, glory, and cold hard cash.
+
+</div>
 
 Nothing, though, comes close to the Pro Tour. It truly is the Big Show. Each PT has something that makes special moments in Magic history. It might be the visceral thrill of a topdecked [Lightning Helix](https://web.archive.org/web/20140217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix) or [Rakdos's Return](https://web.archive.org/web/20140217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos%27s+Return). It might be the unveiling of the ultimate combo deck or a control deck that simply has all the answers. It might be an assault on the history books, as win follows win follows win. Sometimes it's about single-game shootouts that are genuinely life-changing for both winner and loser. Make no mistake, everything at the Pro Tour is bigger, and that includes the stakes.
 

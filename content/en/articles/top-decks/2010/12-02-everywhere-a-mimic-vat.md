@@ -187,7 +187,11 @@ render_recovery:
   - All Is Dust
   occurrences: 249
 ---
+<div class="drop-cap">
+
 In honor of Imprint Week I decided to highlight a bunch of different Standard decks all featuring the current format's premier imprint threat ... Mimic Vat!
+
+</div>
 
  ![Mimic Vat](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Mimic%20Vat&options=) 
 

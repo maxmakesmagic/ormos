@@ -1164,7 +1164,11 @@ render_recovery:
   - Mountain
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Several times a year, for every set since *Legions*, I write a primer in order to convince players who have never been to a Prerelease to try their hand at one of the most relaxed and enjoyable tournaments that organized play has to offer. It is actually pretty challenging to write, as I have to say the same basic things each time while trying to avoid the urge to simply hit Ctrl-C and then Ctrl-V from the previous version.
+
+</div>
 
 ![](https://i.ormos.uk/80/f2/80f2942457b596429175c5af5c130374c6eb12b6fe8c79fe5ece3c97cf028103.jpg)
 

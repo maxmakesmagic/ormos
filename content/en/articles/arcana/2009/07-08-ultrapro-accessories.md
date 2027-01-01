@@ -88,7 +88,11 @@ render_recovery:
   reason: The archived link runs JavaScript. The preview kept its text.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Ultra•PRO makes some neat accessories for **Magic** players, including sleeves, deck boxes, and folders for cards. Would you care to look upon their ***Magic** 2010* line? Sure you would!
+
+</div>
 
   
 

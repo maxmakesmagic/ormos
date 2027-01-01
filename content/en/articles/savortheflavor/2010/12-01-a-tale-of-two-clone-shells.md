@@ -81,7 +81,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Trennet watched through a farscope as yet another spire, pitted and blackened by horrors born of black oil, collapsed and sank into the Quicksilver Sea. Estimated death toll: three vedalken, eighteen human. Incremental damage to the Knowledge Pool: incalculable. In the language of understatement, which was common to his vedalken kind, the Phyrexians were becoming a problem.
+
+</div>
 
 ![](https://i.ormos.uk/f9/ee/f9eedd06559638a265b589e604bd506495c004e460d7e58dd7e91910204d54b5.jpg)  
 

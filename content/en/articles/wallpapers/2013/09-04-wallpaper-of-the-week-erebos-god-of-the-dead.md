@@ -70,7 +70,11 @@ archive_source:
   sha256: 15a10a3be436a37f580427c4fd4db18312fa0debf501b807d981c0c49f43f686
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Peter Mohrbacher's Erebos, God of the Dead from *Theros*. Enjoy.
+
+</div>
 
 <table><tbody><tr><td><img alt="Erebox, God of the Dead" src="https://i.ormos.uk/3e/12/3e12f654f10556fa6078688b16c502f35a676cd5e61d4e14ae1a8281843f87a5.jpg"></td>&#10;			<td> </td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

@@ -84,7 +84,11 @@ archive_source:
   sha256: d73d387c476481a253bf3e70577b6252ebbd6431ae3117ce9a1f3873ad641044
 render_recovery: []
 ---
-LastSaturday, many of you went to the *Champions of Kamigawa* prerelease and opened a card that looked something like this:
+<div class="drop-cap">
+
+Last Saturday, many of you went to the *Champions of Kamigawa* prerelease and opened a card that looked something like this:
+
+</div>
 
 ![Jushi Apprentice](https://i.ormos.uk/34/79/347993f36e3eeb033430920c17718a08faf9039cd3b4d25c3141b09be659b67b.jpg)
 

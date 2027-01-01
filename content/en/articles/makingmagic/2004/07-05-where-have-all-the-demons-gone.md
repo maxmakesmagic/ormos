@@ -84,7 +84,11 @@ archive_source:
   sha256: 44087a8339969b5573c06822c12c63c00e0df6178c322ed56687bd26271beb27
 render_recovery: []
 ---
-Thisweek we'll be exploring one of the darker (and yes, even evil) creature types, the demon. I thought long and hard about what I wanted to write about and I decided that I'd use my column this week to answer two questions that Wizards of the Coast has never publicly broached: Why did demons go away? And why did they come back?
+<div class="drop-cap">
+
+This week we'll be exploring one of the darker (and yes, even evil) creature types, the demon. I thought long and hard about what I wanted to write about and I decided that I'd use my column this week to answer two questions that Wizards of the Coast has never publicly broached: Why did demons go away? And why did they come back?
+
+</div>
 
 The reason I wanted to talk about this issue was twofold. First, one of the major reasons **magicthegathering.com** was created was to allow Wizards a direct link to the players where we can explain how and why we do what we do to make **Magic**. Explaining the disappearance and reappearance of demons seemed like a perfect topic. Second, it's an interesting insight into an aspect of the game that many of you might never have thought about.
 

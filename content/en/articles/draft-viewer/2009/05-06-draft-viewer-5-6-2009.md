@@ -64,7 +64,11 @@ render_recovery:
   - Click here!
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome back to the Draft Viewer! This time out, we've got another *Shards of Alara-Shards of Alara-Conflux* draft.
+
+</div>
 
 [![](https://i.ormos.uk/f7/1c/f71cf812baa2730056da1a21a652b4ee1b439b6e3e90f88eba05ed68ef9839b7.jpg)](https://web.archive.org/web/20090506000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=aac313905) 
 

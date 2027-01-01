@@ -72,7 +72,11 @@ archive_source:
   sha256: 2390a87173d4f2d71057b906a28e50372e2f2f815bdcdbedcda295afb2f0bf26
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Send your rules questions to level 4 judge Rune Horvik at saturdayschool@horvik.com. He answers approximately 30 questions every week.
+
+</div>
 
 Can't find the answer to your question? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20040327000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
 
@@ -80,7 +84,11 @@ Can't find the answer to your question? Maybe he's already answered it! Try the 
 
 ![Sacred Ground](https://i.ormos.uk/97/f9/97f9224b94779296128edc107b7385e13c92a15728637802a1f7fbb904ba427a.jpg)
 
+<div class="drop-cap">
+
 [Last week](/en/articles/saturdayschool/2004/03-20-saturday-school-70), I answered a question about artifact lands being destroyed by an opponent's [Akroma's Vengeance](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%27s+Vengeance), and returning because [Sacred Ground](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sacred+Ground) is in play. Many people pointed out that [Sacred Ground](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sacred+Ground) is destroyed as well, and that the lands shouldn't return because of this. The lands *will* return, even if [Sacred Ground](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sacred+Ground) is destroyed at the same time.
+
+</div>
 
 There is a rule (410.10d) in the Comprehensive Rulebook that deals with abilities that trigger off permanents leaving play. It says that the game will "look back in time" to determine what triggers. This means two things: it will only look at abilities that existed before the permanents left play, and those abilities will see what the permanents looked like before they left play.
 

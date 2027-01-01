@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![Brian 'Bandana' Kibler](https://i.ormos.uk/d7/9e/d79e179de2358147a91adaa568183c9f2100b8019530f925f5ed4f3060d2eb78.jpg)
 
+<div class="drop-cap">
+
 Wow! No one would have expected that this battle of Magic titans would come from a Grand Prix that started out with almost a thousand players, nor that it might be nearly matched in star power by the other semifinal between Pro Tour: Seattle and Dutch National champion Jeroen Remie and, and U.S. JSS champion and back-to-back Grand Prix top 8 competitor Jeff Garza.
+
+</div>
 
 Both players put out gassy starts with matching [Arcbound Ravager](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager)s and Aether Vials on each side of the table. Unfortunately for Eugene, Kibler had both [Cranial Plating](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating) and [Disciple of the Vault](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Vault), while Eugene only had a [Frogmite](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite) on his side of the board. Harvey played a second Ravager on his turn, while Kibler used Aether Vial to put a [Myr Retriever](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Retriever) into play. [Cranial Plating](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating) on a Retriever traded with one of Eugene's Ravagers, as Brian started to take over the game in spite of only having one land on the board. Ah, the wonders of Aether Vial. 
 

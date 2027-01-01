@@ -51,7 +51,11 @@ render_recovery: []
 
 * * *
 
+<div class="drop-cap">
+
 We'll get to the Round 9 feature match between new guy Jared Boettcher and long-time Pro and 8th-ranked Yuuya Watanabe in a moment. First, a picture of Watanabe with mustache sleeves.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/ptjou14/yuuyastache.jpg)
 

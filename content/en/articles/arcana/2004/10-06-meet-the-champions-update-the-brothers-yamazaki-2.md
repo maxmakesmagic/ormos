@@ -60,7 +60,11 @@ archive_source:
   sha256: f1bba1d05813c62dd47bdae86705be894115590ab4f4129bb7a136d184e3d0e2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Ready for another story about the heroes of Kamigawa? Check out the [*Champions of Kamigawa* site](https://web.archive.org/web/20041006000000/http://archive.wizards.com/magic/displayexpansion.asp?set=chk&page=1) for an update in the "Meet the Champions" area.
+
+</div>
 
 [](https://web.archive.org/web/20041006000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/chk/yamazaki)
 

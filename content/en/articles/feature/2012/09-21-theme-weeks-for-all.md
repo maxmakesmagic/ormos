@@ -70,7 +70,11 @@ archive_source:
   sha256: 11c5765ba146724ce0da83fc33489523dc088c50cc7d1a1a32b6f788dc5ab92b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello from the editor's chair! It's like the captain's chair but more comfy and more prone to poor posture.
+
+</div>
 
 I floated the idea earlier this week that I was thinking about sharing the theme week schedule for DailyMTG.com, with the intent of allowing our awesome community to participate in the fun. Up until now, theme weeks have largely been kept secret until they hit DailyMTG.com and you read your first articles on the theme.
 

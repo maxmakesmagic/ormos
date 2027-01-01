@@ -67,7 +67,11 @@ render_recovery:
   - Eidolon of Blossoms
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Starting tomorrow, Wednesday, May 7, **Magic Online** will be running its second Wide Beta Spotlight. The Spotlight will run from the end of downtime on Wednesday until 10 a.m. Pacific on Friday, May 9. During that time, the ability to log in using the current client will be deactivated; you will only be able to play using the Wide Beta client. 
+
+</div>
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <table>&#10;          <tbody><tr>&#10;            <td>&#10;                 <b>The Wide Beta is Real</b></td>&#10;            <td> </td>&#10;            <td>&#10;              <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;            </td>&#10;          </tr>&#10;          <tr>&#10;            <td colspan="3">&#10;              <table>&#10;                <tbody><tr>&#10;                  <td>&#10;                    <p> Please be aware that everything you do on the Wide Beta is &quot;real.&quot; </p>&#10;                    <p> This means any purchases you make, trades you complete, or events you participate in count, and will carry over to any version of <b>Magic Online</b> you use on our production system. </p>&#10;                  </td>&#10;                </tr>&#10;              </tbody></table>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 

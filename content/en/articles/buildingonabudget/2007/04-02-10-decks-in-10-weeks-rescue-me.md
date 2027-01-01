@@ -1058,7 +1058,11 @@ render_recovery:
 
 <table><tbody><tr><td><li>10 Decks in 10 Weeks! Each week, I evolve a 2-Color Standard-Legal deck that costs 30 tickets or less. At the beginning of the next week, I keep all of the cards of one of the two colors, and then switch to a different color combination, and begin Building from there!</li>&#10;<li>Week 1: G/W - <a href="/en/articles/buildingonabudget/2007/03-05-10-decks-in-10-weeks-the-two-ladies-g-w">The Two Ladies</a></li>&#10;<li>Week 2: G/R - <a href="/en/articles/buildingonabudget/2007/03-12-10-decks-in-10-weeks-a-wild-pair-g-r">A Wild Pair</a></li>&#10;<li>Week 3: R/U - <a href="/en/articles/buildingonabudget/2007/03-19-10-decks-in-10-weeks-aeon-in-flux-u-r">Aeon in Flux</a></li>&#10;<li>Week 4: U/B - <a href="/en/articles/buildingonabudget/2007/03-26-10-decks-in-10-weeks-grim-outlook">Grim Outlook</a></li>&#10;<li><b>Week 5: B/W - Rescue Me</b></li>&#10;<li>Week 6: W/U - A Blink In Time</li>&#10;<li>Week 7: W/R - Sheer Pandemonium</li>&#10;<li>Week 8: R/B - ???</li>&#10;<li>Week 9: B/G - Profusion Confusion</li>&#10;<li>Week 10: G/U - <a>Fungal Behemoth</a></li>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Welcome back to Building on a Budget! This week marks the halfway point through the 10 Decks in 10 Weeks project. In this week's article, I take the blue out of the Grim Outlook deck, and use the remaining cards as the starting point for a White/Black deck based on the Rescue mechanic from *Planar Chaos*! Before we get started, just a quick note.
+
+</div>
 
 ![](https://i.ormos.uk/ce/17/ce17ed7b2d1ea108ad0cbe796ed4fb7347dd80e06614d364ebdd1a73e145830a.jpg)
 

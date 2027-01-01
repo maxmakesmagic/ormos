@@ -76,7 +76,11 @@ archive_source:
   sha256: 3acbfb3108425d8c566b58bd5f2c7f119f80e63f8a064635d9106af7a5fc455e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 If you’ve seen the [*Tenth Edition* Starter Game](/en/articles/arcana/2007/06-14-tenth-edition-starter-game-2), you know it comes bundled with a sneak peek of *Lorwyn*, **Magic**’s all-new large set coming in October. In the starter game you’ll find some beautiful basic lands ported directly from the *Lorwyn* set. Today we show off these lands to you, to give you a glimpse of what’s coming in the world of Lorwyn.
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img alt="" src="https://i.ormos.uk/6b/d9/6bd9c2f9982b43afa60a85a61d3e7398e7351829e63e7ccdaa2b513f697cdca6.jpg">&#10;    </td>&#10;    <td>&#10;      <img alt="" src="https://i.ormos.uk/42/48/42485a6e60191ca08949769dd25121791c475815ecf5b1b2f0bd5f40e7ab5ac3.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <img alt="" src="https://i.ormos.uk/f0/9c/f09c9ad9a56c0c87136c1b6d3b88de2bf26f07acb6655f3e080964fc768ec918.jpg">&#10;    </td>&#10;    <td>&#10;      <img alt="" src="https://i.ormos.uk/94/39/94390ca4ba2095d1b33d656fb9cfbdbe0d0b15d1f3776c54645e15071b482378.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <img alt="" src="https://i.ormos.uk/d6/0d/d60d30b69b5fa2f59bfefeb99ee016c75b9eb90564988be420106602a7439b3e.jpg">&#10;    </td>&#10;    <td>&#10;      <img alt="" src="https://i.ormos.uk/9e/6f/9e6f75a9ff712d2f9d29760d797dc18709f88494aa6c497de46865055767a632.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <img alt="" src="https://i.ormos.uk/92/92/9292eb3ce396f6f06e6479ba913fc357bfecf344fb3826a75d1ff1af312faf1c.jpg">&#10;    </td>&#10;    <td>&#10;      <img alt="" src="https://i.ormos.uk/17/37/1737bef6364d0ca550bc7d815311812ea6158067af72306b44451d3aebbcbb6c.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <img alt="" src="https://i.ormos.uk/8e/b3/8eb391f3baad935510a7ca3ddfd3a1e27c4289add8216dcc7ac425dc05894dea.jpg">&#10;    </td>&#10;    <td>&#10;      <img alt="" src="https://i.ormos.uk/16/dc/16dc824cce5f8ff7df55f5d04bd06fdc5f63b3aeb974d4e5d14a124d10633445.jpg">&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

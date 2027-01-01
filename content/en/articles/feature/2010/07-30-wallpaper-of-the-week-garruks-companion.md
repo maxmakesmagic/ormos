@@ -60,7 +60,11 @@ archive_source:
   sha256: f7e3eeb0ba3dd2b6c2a0a97e2a0e279e20a4db154881acb02cb166abc8548446
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Efrem Palacios's [Garruk's Companion](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%27s+Companion) artwork from *[**Magic** 2011](https://web.archive.org/web/20100730000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/magic2011)*. Enjoy.
+
+</div>
 
 ![Garruk's Companion](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/505_thumb.jpg)
 

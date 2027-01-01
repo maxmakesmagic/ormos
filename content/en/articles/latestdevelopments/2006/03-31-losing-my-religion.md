@@ -86,7 +86,11 @@ render_recovery: []
 ---
 ![Orzhova, the Church of Deals](https://i.ormos.uk/5b/e0/5be0b22afb2778a0c957cda1d99402135ff2a279b31ec1d6a67fdc38552b2795.jpg)
 
+<div class="drop-cap">
+
 The sinister Orzhov—a guild of many things. *Guildpact's* design team saw the guild through a lens of gothic religion, and filled it with such trappings: bats, spirits, and the keyword haunt. The creative team had fleshed out the Syndicate as a kind of oligarchy where money was king and religion was little more than a façade. And of course, the head of design *and* the creative team, Mark Rosewater, had his own vision of how the guild should play out mechanically—the so-called “bleeder” strategy, wherein the Orzhov player takes control of the game and slowly drains the opponent's resources.
+
+</div>
 
 It was up to development to make sure that all shone through somehow, and that it all came together in a way that made sense from a flavor and feel standpoint as well as a deckbuilding standpoint.
 

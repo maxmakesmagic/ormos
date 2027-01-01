@@ -76,7 +76,11 @@ archive_source:
   sha256: 9ccbcdfcd4e4eb4aa1b07bd0adbddad5db6efe77fca028ae5c8c48dac55e6af3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Landfall Week! Sitting as it does at the intersection of adventurous mages, the terrain of Zendikar, and a sense of discovery, the landfall mechanic lies at the heart of *Zendikar* flavor. Today we take a look at landfall from a flavor perspective.
+
+</div>
 
 ### Getting There Is a Large Percentage of the Fun
 

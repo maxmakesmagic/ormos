@@ -74,7 +74,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I wish I got to play more Modern, partially because of decks like this. Not only does this deck have the [Kavu Predator](https://web.archive.org/web/20130903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Predator)/[Fiery Justice](https://web.archive.org/web/20130903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Justice) combo, an extensive [Glittering Wish](https://web.archive.org/web/20130903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glittering+Wish) toolbox means that it's ready for just about anything. It's actually playing the full fifteen one-ofs in the sideboard, giving you the maximum amount of options for when you cast Wish. 
+
+</div>
 
 Just because this deck has Wishes doesn't necessarily make it a control deck, although judging by the previous cycle of Wishes that would have been a reasonable guess. In addition to the four [Kavu Predator](https://web.archive.org/web/20130903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Predator)s, this deck has four [Deathrite Shaman](https://web.archive.org/web/20130903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman)s to accelerate out [Loxodon Smiter](https://web.archive.org/web/20130903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Smiter)s and Planeswalkers, as well as a [Batterskull](https://web.archive.org/web/20130903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull) for value. With so many threats, I'd say this deck falls squarely into the midrange camp. It can attack, and with [Kavu Predator](https://web.archive.org/web/20130903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Predator) into [Fiery Justice](https://web.archive.org/web/20130903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Justice), those attacks will be large, but it also looks to disrupt and control the opponent rather than just go for pure speed. 
 

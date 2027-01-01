@@ -68,7 +68,11 @@ archive_source:
   sha256: 9d278413b902446c11e64ca80fb9c1ecc27a5e149bbadb9918960d74a49de725
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We've had Event Decks for a few years now, so you could be forgiven for losing track of some of them. You *could* be, that is, unless you read this Arcana, which will catch you back up through February 2013.
+
+</div>
 
 Each Event Deck is Standard-legal when it's released, and it's designed to be competitive at [Friday Night **Magic**](/en/articles/event-coverage/undated/friday-night-magic-6). This means that the decks pull cards from the entire Standard environment as it stood when the deck was released.
 

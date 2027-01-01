@@ -67,7 +67,11 @@ archive_source:
   sha256: b5300519fc118d98b68990f4ffb6ad35e1ab699ed82dab3fa4d46ba247760c21
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Congratulations to Adam Yurchick, the [2010 Grand Prix–Houston champion](https://web.archive.org/web/20100408000000/https://magic.wizards.com/en/events/coverage/yurchick-first-last)! After a string of second-place finishes and near-misses at premier events, Yurchick broke into the victory circle with his Thopter-Depths deck, defeating Shaun Anderson and his Boom/Bust Zoo deck. We have the Top 32 Extended deck lists from the Grand Prix, featuring such top names as Shuhei Nakamura, Paulo Vitor Damo da Rosa, Sam Black, Patrick Chapin, Martin Juza, and Conley Woods. With just one week left in the [Pro Tour–San Juan qualifier season](https://web.archive.org/web/20100408000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/sanjuan10-qualifiers), if you're looking for last-minute deck ideas to earn that invite and plane ticket to paradise, that's a great place to start! For a different deckbuilding activity, take a look through numerous **Magic Online** Standard and Block Constructed decks alongside the [*Rise of the Eldrazi* visual spoiler](https://web.archive.org/web/20100408000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/riseoftheeldrazi/spoiler) to start planning your decks once the new set is on sale!
+
+</div>
 
 *   **Grand Prix–Houston (Extended)**
 

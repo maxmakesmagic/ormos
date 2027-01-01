@@ -736,7 +736,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/40/69/4069c3b6f6d2e985248f2731f918cb5af69795e039f188eb519e92109f105d52.jpg)
 
+<div class="drop-cap">
+
 Neither player was terribly happy about their deck. Bob had tried to force black-red in the first pack by taking a Pyrite Spellbomb over cards like Fangren Hunter and Soul Nova. He was confident that the player to his right was in red-white and cutting it off hard. After a couple of picks he caught on and switched to a blue-white deck that was splashing red for a Spikeshot Goblin.
+
+</div>
 
 Steven Wolfman is a Canadian player who was a member of 2020. His team nearly won Pro Tour Boston the first year the event was moved to Boston and they followed up with a finals appearance at the next Masters event. Bob Maher needs no introduction.
 

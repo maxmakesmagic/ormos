@@ -75,7 +75,11 @@ render_recovery:
   - makingmagic@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 One Monday morning, R&D all came into the office to find a cupcake with a question mark on top of it. Each cupcake rested on a paper plate with a different picture glued on it. Each cupcake also had a slip of paper with the following message:
+
+</div>
 
 ### SOMEONE IN R&D
 

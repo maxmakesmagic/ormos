@@ -70,7 +70,11 @@ archive_source:
   sha256: ed72f4f6413c7f787884f4ad3fdba8af131eff029f5c3477eb881c65b71f8a84
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Here's the art description for [Nature's Spiral](https://web.archive.org/web/20090723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nature%27s+Spiral).
+
+</div>
 
 > Action: This is a symbolic representation of rebirth: Amid a patch of ferns, we see an extreme closeup of a trio of fern "fiddleheads," the curled-up fronds of a young fern. But these fiddleheads have taken on curled-up creature shapes -- a snake, a nautilus, and a human embryo.  
 >  Focus: the fiddleheads  

@@ -1002,7 +1002,11 @@ render_recovery:
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/e3/39/e339fb89396572bea3e41de439619312f386254c64594987d28694b49e8a3b34.jpg"><br><i>PT Boston '03 Champions, The Brockafellars</i></td></tr></tbody></table>
 
+<div class="drop-cap">
+
 The Team Pro Tour is coming up, as the Circuit returns home to Seattle. Once upon a time all World Championships were held there as it is in the back yard of Renton, WA where the Wizards of the Coast offices are located. Worlds took off for the road and Seattle has only had a single Grand Prix since then. Northwest players are more than ready for another major tournament, and the Team Pro Tour is here to provide it.
+
+</div>
 
 For those that aren't familiar with the format, teams will build three sets of sealed decks on Friday and play two rounds with each deck. Top competitors (anyone with a record of 4-2 or better) will advance to Saturday where they will play five Team Rochester drafts. At the end of that, the top 4 teams will advance to play on Sunday. 
 

@@ -1068,7 +1068,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Long time no see. I trust everyone who could make it out enjoyed the *Shadowmoor* Prerelease. Unfortunately, due to some unforeseen circumstances (Is there any other kind?), I could not join the eager throng of pack-busters looking to get their hands on some new Elf cards. Besides, even if I could attend, I didn't want to taint my immaculate lifetime record at tournaments by actually winning a game. I'm not saying that would've happened, but I didn't want to risk it. Cue the canned laughter.
+
+</div>
 
 *Shadowmoor* has been completely spoiled, but, don't worry, that doesn't mean it isn't fresh. Hundreds of new cards means hundreds of new deck ideas. We have a long, fun road ahead of us, so why don't we start slow? There will be lots of time, and plenty of theme weeks, devoted to exploring the spooky landscape and the shadowy moors of, um, *Shadowmoor*. For this week, I'd like to take a look at a card that was previewed in the daily slot during the second week of previews. The reason is twofold: one, the cards in these slots pass by without much commentary (outside of the forums, of course); and two, one of the cards has been the subject of several emails, each one more neato than the last.
 

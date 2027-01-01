@@ -78,7 +78,11 @@ archive_source:
   sha256: bff32a1ef51d6b5136bfbea7cc489ed6a5c1aa48159c347e7a48b8fd1337efa3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 According to the *Lorwyn* Style Guide, boggarts "constantly seek out new tastes, smells, sights, and sounds—anything that holds their attention for more than a few seconds." One shaman takes this to an even greater extreme: the [Sensation Gorger](https://web.archive.org/web/20080327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensation+Gorger), which tries for total sensory overload as a means to, um, we're not sure. Maybe it's just fun.
+
+</div>
 
 ### 1\. Art Description
 

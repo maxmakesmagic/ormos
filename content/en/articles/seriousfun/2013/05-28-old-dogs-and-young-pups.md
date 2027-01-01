@@ -107,7 +107,11 @@ render_recovery:
   - Wurmcoil Engine
   occurrences: 39
 ---
+<div class="drop-cap">
+
 When I was deciding how to present this preview card to all of you, I had an issue. Many of my readers are decidedly old-school players. You have been playing for ages. You are the Old Dogs. For you, *Modern Masters* is a walk down Memory Lane. Many of you have been playing since the old card style, the "Pre-Modern look," was the only style. Many others have started far more recently. For you, *Lorwyn* is a block from yesteryear. 
+
+</div>
 
 This means that for newer players, the Young Pups, the card I'm about to introduce is practically brand new. You may have heard of the card, but you probably don't own it or have seen it played only once or twice. For you, a breakdown of just what the card does and its power in casual formats is something that would be helpful and exciting.
 

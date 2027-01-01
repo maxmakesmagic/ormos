@@ -102,7 +102,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Welcome back the Lab, my fellow practitioners of the mad sciences! We're gearing up for *Born of the Gods* this week by dishing out some more sweet previews. My card for today is a bit confusing at first glance, but once you figure out the connection, it becomes one mean card-advantage machine. Without further ado, I present Meletis Astronomer.
+
+</div>
 
 ![](http://media.wizards.com/images/magic/tcg/products/bng/KDJ%29D%28jk2m2389/AMkqAIqmZy_EN.jpg)
 

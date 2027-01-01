@@ -59,7 +59,11 @@ archive_source:
   sha256: 36515785455dea93a7b9f8d92d24bb7bf8267e68c6c690d64580e568b0083d07
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The World Championship is an event unlike any other. With a field comprised of sixteen of the absolute best players from around the globe, all of these players are familiar with one another and their accomplishments. Many of them are friends and teammates. Others are bitter rivals.
+
+</div>
 
 In any given tournament, the chance always exists that you will at some point be paired against a friend or teammate, often with a great deal on the line. It's always a sinking feeling when your victory comes at the cost of preventing a good friend from advancing, but **Magic** is a game and there can only be one winner at the end of the day. The point of a team is to make sure that each individual member has the best possible chance of being that winner. When one player wins, the team wins. 
 

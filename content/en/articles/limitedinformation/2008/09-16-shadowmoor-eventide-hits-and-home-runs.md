@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 The *Shards of Alara* prerelease is fast approaching, and while I'd love to start making speculations about *Shards* Limited, I just haven't seen enough of the set to do so in good conscience. (Though I've already seen a couple of cards that look like they'll be huge in Constructed. Just think about a Wild Nacati in a deck with [Sacred Foundries](https://web.archive.org/web/20080916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sacred+Foundries), yowza.)
+
+</div>
 
 Give me a week, and then I'll start imagining what *Shards* Limited will look like!
 

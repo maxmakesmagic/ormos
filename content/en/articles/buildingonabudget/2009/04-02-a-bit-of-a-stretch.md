@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Ready to take infinite turns?
+
+</div>
 
 ![](https://i.ormos.uk/d8/fa/d8fa56f6dd06fd2da5deeb8becb97d3d21ef559bf230fb9c03e19604a51b963d.jpg)
 

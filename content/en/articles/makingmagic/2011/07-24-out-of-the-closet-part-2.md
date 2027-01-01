@@ -68,7 +68,11 @@ archive_source:
   sha256: 410797bf442916d8c78774c6144693b2ef3bfa615375db94f8d455d8deb8ed27
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Two weeks ago I wrote [a column about T-shirts](https://web.archive.org/web/20110724000000/https://magic.wizards.com/en/node/653836). It wasn't really about T-shirts. It was about **Magic** history using a personal filter as a connecting device. I expected it to be well received, enough so that I made it a two-parter, but then something interesting happened. It became one of my most divisive columns ever. By divisive, I mean that some people really liked it and others hated it.
+
+</div>
 
 I don't mind writing divisive columns ([Elegance](/en/articles/makingmagic/2004/10-14-elegance) and [Playing with Memories](/en/articles/makingmagic/2010/08-09-playing-with-memories) being two of my most famous examples —make sure to read the follow-up to each of these articles if you've never read them before, [here](/en/articles/makingmagic/2004/11-01-an-elegant-response) and [here](/en/articles/makingmagic/2010/08-23-making-memories).) But usually when I write one, I know what I'm getting myself into. My T-shirt column was not intended to be a divisive column. As a designer (and a writer), it's very important to understand your audience's reactions to your work. When they react differently than you expect, there's a learning opportunity.
 

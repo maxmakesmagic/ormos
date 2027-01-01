@@ -71,7 +71,11 @@ archive_source:
   sha256: 77d18a949829e4a1f590ac2a382a8ead0ad6f999864e812c2a21e4200d0094d8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As you know if you read [yesterday's Arcana](/en/articles/arcana/2009/08-10-zendikar-plains), *Zendikar* basic lands come in two flavors. First, there are the Intro Pack variety, seen here in the handsome "[Island](https://web.archive.org/web/20090811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)" genus.
+
+</div>
 
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/3a/7b/3a7b9335300a4e41527e0a13064e4fb52a3d971d5e5d4009ae0b9fdfd34a1b08.jpg"></td><td><img alt="" src="https://i.ormos.uk/b4/86/b48677aee2e8f2c1dd030089aae100f91dd028c7478eaaa401b79b26b7c367a7.jpg"></td></tr></tbody></table>
 

@@ -210,7 +210,11 @@ render_recovery:
   - Rakdos Shred-Freak
   occurrences: 426
 ---
+<div class="drop-cap">
+
 Creatures—who needs 'em anyway? 
+
+</div>
 
   
   

@@ -63,7 +63,11 @@ archive_source:
   sha256: 2b93ad38de96bedd6ba27ecdbb84fb9d762eab2d2acd922ed239e653623dda34
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Rich Hagon and Brian David-Marshall take a look back at the big stories from [Pro Tour *Theros*](https://web.archive.org/web/20131023000000/https://magic.wizards.com/en/events/coverage/dezani-proclaims-allez-les-bleus-pro-tour) in Dublin, examining the break-out Standard and Booster Draft strategies and paying tribute to the newest class to be inducted into the Pro Tour Hall of Fame. You'll definitely want to check it out before going to your next Friday Night **Magic**!
+
+</div>
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)[.](http://www.youtube.com/embed/YB31xGAqzPM)
 

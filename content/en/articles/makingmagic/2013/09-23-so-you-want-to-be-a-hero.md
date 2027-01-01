@@ -76,7 +76,11 @@ archive_source:
   sha256: 2f84c5dc054156fd37bf3a80a09259971e2d57d63438f0417c5ed21b806fb487
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You may already be familiar with [the Hero's Path campaign](/en/articles/makingmagic/2013/07-24-the-path-of-the-hero) taking place through your local Prerelease, Release, and Game Day events. I'm here to tell you about how you can walk the Hero's Path on **Magic Online** as well. Grab your gear and let's get to it! 
+
+</div>
 
 ### **Magic Online** *Theros* Prereleases
 

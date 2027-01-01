@@ -68,7 +68,11 @@ archive_source:
   sha256: 482424d6b8c6d67af3ab13546b301f1913a1830d63b18bcb9f64d74117c47cf7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Christian Goldie, [@EastCoastEDH](https://twitter.com/@EastCoastEDH) on Twitter, recently finished listing the Ten Commandments of Commander. He spread out tweets over the course of several days, listing a "Commandment" then letting the community respond. The Commandments ranged from lighthearted to strong suggestions. I wanted to take this opportunity to add my thoughts to his list. My thanks to Christian for letting me run with this idea.
+
+</div>
 
 > [](https://twitter.com/EastCoastEDH/statuses/399365714760699904)[](#0)
 

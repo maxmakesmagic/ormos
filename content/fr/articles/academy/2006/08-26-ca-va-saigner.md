@@ -86,7 +86,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Heureux de vous retrouver pour un nouvel article très instructif de la Magic Academy. Ces deux dernières semaines, nous vous avons appris comment tirer avantage des blocs, ce qui est, d’une certaine manière, un pré-requis indispensable à la leçon de cette semaine. Nous allons effectivement aborder les règles de base sur la manière d’attaquer. Si vous n’avez pas encore lu les deux articles précédents, [le guide](/en/articles/academy/2006/11-11-the-art-of-the-block) et [l’exemple pratique](/en/articles/academy/2006/11-18-wax-on-wax-off), je vous conseille de le faire avant de continuer. Dans le cas contraire, ce que je vais vous dire à partir de maintenant vous semblera plutôt familier.
+
+</div>
 
 La semaine dernière, nous avons discuté du net avantage que possède le défenseur à **Magic** puisqu’il peut choisir les créatures qui vont bloquer et les créatures attaquantes qui ne seront pas bloquées. Le joueur qui attaque ne peut que choisir les créatures qu’il va lancer à l’assaut mais, cependant, il bénéficie d’un avantage crucial : il choisit quand provoquer le conflit. En étant maître du “ timing ” de l’offensive, l’attaquant peut exploiter au maximum la faiblesse de son adversaire, transformant souvent un début de partie laborieux ou mal préparé en un véritable bain de sang. La leçon d’aujourd’hui va vous apprendre comment savoir que vous avez l’avantage et comment démolir un adversaire avec une attaque efficace. De nombreux nouveaux joueurs ont tendance soit à trop attaquer, soit pas assez. Nous espérons donc qu’avec cet article et les exemples pratiques de celui de la semaine prochaine, vous saurez trouver le juste milieu.
 

@@ -67,7 +67,11 @@ render_recovery:
   - Comet Storm
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Jung Park's Comet Storm art from *Worldwake*. Enjoy.
+
+</div>
 
   
 

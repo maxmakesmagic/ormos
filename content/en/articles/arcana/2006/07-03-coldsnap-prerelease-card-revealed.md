@@ -75,7 +75,11 @@ render_recovery:
   - click this reveal link thingy
   occurrences: 1
 ---
+<div class="drop-cap">
+
 You've seen the [*Coldsnap* product page](https://web.archive.org/web/20110829152657/http://www.wizards.com/Magic/TCG/Article.aspx?x=magic/expansion/coldsnap) and made frequent round trips to the [minisite](https://web.archive.org/web/20110916142324/http://www.wizards.com/Magic/TCG/Article.aspx?x=magic/coldsnap/home). You've charted out a [prerelease near you](https://web.archive.org/web/20120419170414/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/prerelease/coldsnap) for either some single-player or Two-Headed Giant sealed deck, but you're still wondering—what's the alternate-art foil promo prerelease card this time around? You're asking yourself…
+
+</div>
 
 “Self, has Wizards chosen a card that not only shows off a set mechanic but also is designed to 'wow' me when I see it for the first time? Self, will the art be cool and will its ability be splashy? Self, will the prerelease card be, as it often has in past sets, a creature whose primary function is to beat down with abandon?”
 

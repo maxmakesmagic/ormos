@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I've always been a fan of [Battle of Wits](https://web.archive.org/web/20130801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+of+Wits), and the fact that William "Huey" Jensen [Top 8ed Grand Prix Milwaukee](https://web.archive.org/web/20130801000000/http://archive.wizards.com/magic/Magazine/Article.aspx?x=sideboard/gpmil02/top8decks) with Battle has always impressed me. There is something so awesome about playing so many cards, both for the incredibly varied game experiences and because you get to feel like you literally outwitted your opponent when you win with Battle. 
+
+</div>
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battle+of+Wits)](https://web.archive.org/web/20130801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+of+Wits)
 

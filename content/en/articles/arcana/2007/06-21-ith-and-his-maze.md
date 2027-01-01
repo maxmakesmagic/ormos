@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 *Time Spiral's* Ith, High Arcanist represents Lord Ith, powerful mage from the *Ice Age* trilogy of novels emerging from the blue curtain of time energy (the visual cue for the suspend mechanic, internally called the "[suspend barrier](/en/articles/arcana/2006/11-15-sketches-ith-high-arcanist-2)"). The secretive archmage kept a maze on his estate meant to keep out intruders—and keeping out intruders is exactly what the card Maze of Ith does (at least, for those who opened enough packs of *The Dark* back in 1994).
+
+</div>
 
 <table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Ith, High Arcanist" src="https://i.ormos.uk/69/cd/69cd71f1ec9aceebd2e3ac78ad688c4acabc95b7b95bc253e113d56243fd6923.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Maze of Ith" src="https://i.ormos.uk/e8/85/e885bfbce1f5f66ed4458b7ec29fe3840529519d8063d97242e80b29ba96b255.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 

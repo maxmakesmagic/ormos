@@ -97,7 +97,11 @@ render_recovery:
   - Click this link to reveal the October Player of the Month
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Last weekend was an amazing handful of days for **Magic** players. There were more than 1,000 players competing in Legacy events in France and [Philadelphia](/en/events/2013/eternal13/legacy-coverage-of-eternal-championships-2013) with well over another 1,000 playing in the [StarCityGames](http://www.starcitygames.com/) Opens and [TCGPlayer](http://www.tcgplayer.com/) Championship. There was also a record-breaking turnout in Santiago, Chile, for [a Standard Grand Prix](/en/events/2013/gpsnt13/chilean-navas-shows-off-madcap-skills). That does not even begin to take into account PTQs, Grand Prix Trials, and the always-popular [Friday Night **Magic**](/en/articles/event-coverage/undated/friday-night-magic-6) tournaments going on all over the world. 
+
+</div>
 
 With Grand Prix Washington DC on the horizon, I wanted to catch up with Philadelphia's Legacy Champion Ari Lax and discuss his win with the deck known as Death and Taxes, which he took for a test drive in preparation for the upcoming Legacy GP. Despite him being just twenty-three years old, it feels like Lax has been around a lot longer than the span of time since his Pro Tour debut at [PT Kyoto in 2009](/en/events/2009/ptkyo09/nassif-the-greater-power). Since then, he has racked up just shy of 120 lifetime Pro Points, six Grand Prix Top 8s, and a couple of heartbreaking misses that left him watching a Pro Tour Top 8 from the sidelines. 
 

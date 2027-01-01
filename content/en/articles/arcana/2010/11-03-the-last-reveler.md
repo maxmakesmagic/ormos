@@ -75,7 +75,11 @@ render_recovery:
   - Click here
   occurrences: 2
 ---
+<div class="drop-cap">
+
 The *Lorywn* card Final Revels portrayes a kithkin and a boggart dancing while under the effect of some unnamed plants.
+
+</div>
 
  ![Final Revels](https://i.ormos.uk/bf/98/bf98d87813f88accd6736b53afa7c170828490c8106e23403db8f4dbdc68bad1.jpg) 
 

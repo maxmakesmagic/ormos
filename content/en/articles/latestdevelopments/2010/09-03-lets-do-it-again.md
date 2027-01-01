@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 65ce8f38b75b15753f6a5bf10e413f982b141d58bf8651133b0f0338ac6fd3d7
 ---
+<div class="drop-cap">
+
 This week on DailyMTG is sequel week. As Mark Rosewater pointed out on [Monday](/en/articles/greatdesignersearch2/2010/08-30-thank-you-sir-may-i-have-another), there is plenty of numerical evidence that consumers like sequels. For example, *Inception* is only the fourth non-animated film in history to break $100 million without being based on a previous property. This provides a very strong reason why people who create also like sequels: they are easier to sell to consumers, which means they are easier to pitch to the gatekeepers who control what is produced. However, there are plenty more satisfying reasons for creators to like doing sequels. I thought of two. They are:
+
+</div>
 
 1\. You Get to Steal Lots of Good Ideas
 

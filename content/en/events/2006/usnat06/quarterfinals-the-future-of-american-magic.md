@@ -82,7 +82,11 @@ render_recovery:
   - Shivan Reef
   occurrences: 66
 ---
+<div class="drop-cap">
+
 Ben Lundquist, described by Antonino De Rosa as the "future of American Magic," faced Alex Kudlick in the quarterfinals. Kudlick was armed with Ghost Husk, a deck designed to deploy black and white monsters, fill up with Bob, and explode with a gigantic Nantuko Husk courtesy of Promise of Bunrei tokens. Lundquist wielded blue-red Tron, a blue-red control deck willing to blow up the world with Wildfire thanks to its high-powered Urza land and signet mana base, then clean up with Keiga, the Tide Star and, if necessary, Demonfire.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/a2/d7/a2d769a885b327119601f7a8255491b62ab216718dd657e9381a119919e9d637.jpg"></div><div><i>Not just another pretty face: Ben Lundquist, 'the future of American Magic.'</i></div></td></tr></tbody></table>
 

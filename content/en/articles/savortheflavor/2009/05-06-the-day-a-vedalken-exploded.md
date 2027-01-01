@@ -95,7 +95,11 @@ archive_source:
 > 
 > *Keimon saw the face of the first Naya behemoth: a roar sculpted in muscle and teeth. Its bulk loomed over the hole it had opened, such that Keimon could barely see the second behemoth behind it. They were cut off—the only way out was through the beasts.*
 
+<div class="drop-cap">
+
 Mana is the most generative force in the Multiverse. It is raw potential in its most primal form, the fuel that runs the entire multiverse. It is the clay that mages shape into spells, which they use in turn to shape existence itself. 
+
+</div>
 
 But mana can also be destructive. The dragon Nicol Bolas seeks to gather the mana resources of the combined shards of Alara into a single tremendous source—the Maelstrom, a savage storm of raw mana. The Maelstrom lies at the center of Alara, where lands from all five of the shards overlap. Since the shards reconverged, the Maelstrom has grown from a tiny seed to a raging tempest of potential, feeding on the violent clashes of the Alaran war.
 

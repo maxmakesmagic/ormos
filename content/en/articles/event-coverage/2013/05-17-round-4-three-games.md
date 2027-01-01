@@ -58,7 +58,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Records will indicate that Ben Stark beat Gaudenis Vidugiris in the fourth round of Pro Tour *Dragon's Maze*. What they won't really show is that there wasn't much **Magic** actually being played.
+
+</div>
 
 A mulligan to five, a blisteringly fast start, and mana screw made for three equally quick and equally lopsided games as Stark's Boros Blitz deck easily bested Vidugiris' [Bant](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bant) Control list in three games.
 

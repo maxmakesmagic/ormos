@@ -92,7 +92,11 @@ render_recovery:
   - Okina Nightwatch
   occurrences: 38
 ---
+<div class="drop-cap">
+
 Over the past two seasons, the Pro Tour schedule has featured an extra Pro Tour in order to get the calendar year and the Pro Tour season onto a friendlier basis. Although Pro Tour Columbus kicked off this season way back in 2004, when this season ends it will be the last time a Pro Tour season straddles two calendar years. One of the subtle side effects of this process is that the second Limited Pro Tour of this season takes place later than any other in recent memory, making this the first time that I can recall where a mid-season Pro Tour event showcases an entire block on the Limited stage.
+
+</div>
 
 ![](https://i.ormos.uk/78/b8/78b8ee7dd282cd02d726196a2f668e84a10b300e1b12b256ba1449646867baab.jpg) *Saviors of Kamigawa* will still be relatively new this weekend when players sit down for the first draft of the tournament. While it has been available for sale since the beginning of May, it has only been available for drafts on ***Magic** Online* since Tuesday of this week – a pretty small window for the international Pro Tour community that has come to rely on ***Magic** Online* for tournament preparation. 
 

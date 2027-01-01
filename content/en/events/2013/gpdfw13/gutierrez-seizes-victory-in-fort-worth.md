@@ -205,7 +205,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Variation is the spice of life, and we were treated to a veritable spice rack all weekend long. Esper Control transitioned into Azorius Control. Monowhite Aggro featuring Boros Charm became Monowhite Aggro featuring Orzhov Charm. And most notably, Monoblack Devotion took a back seat in the Top 8 for Orzhov Control. Orzhov Control was seen cracking the Top 16 at Vienna last week, and it managed to not only crack the Top 8, but take down the whole shebang here in frosty Fort Worth. 
+
+</div>
 
 Hailing from Mexico City, Marlon Gutierrez did not have an easy road to becoming the champion here at Grand Prix Dallas/Fort Worth. In addition to a twelve hour trek through the ice and freezing rain, Gutierrez found himself facing three of the toughest opponents in **Magic** in his Top 8 matches. He began by dispatching Seth Manfield's Azorius Control deck in the quarterfinals. He followed that up with back-to-back matches against Hall of Famers, first top-ranked Ben Stark and his Monowhite Aggro deck, then William Jensen and his Azorius Control deck. The finals were a very tight affair, but Gutierrez's Thoughtseizes came at the right times and hit the right targets to swing things in his favor. 
 

@@ -904,7 +904,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to Non-Theme Week! Before I begin exploring the non-existent theme for this week, I thought I'd take some time to address a very important issue. Everybody wants to be like me! It may seem hard to believe, but with my lack of hair, poor vision, dimples so deep you could sheath a sword in them, and a physique that makes Hank Hill look like Hank Aaron, I'm the standard against which all others are judged. It's cold and lonely up here on this pedestal. Worse still, everybody wants to build decks like me, too! That's because when it comes to deckbuilding, not only do I sing it, but I bring it as well. Each and every week, thousands of readers assemble card-for-card copies of my decks and take them to tournaments unaltered. Like I always say, “It's my way or the highway.” (Sometimes I say, “It's their ways or the airways,” but I rarely say, “It's your way or the doorway.”) 
+
+</div>
 
 Okay, none of that is actually true (except the dimples part). I'm concerned because I've been getting some mail from readers who are frustrated that they can't build the decks I write about because they don't have card X or card Y. While it's flattering that people would want to make exact copies of my decks, the truth is, I'm not that smart, my decks aren't perfect, and even though I'm a rich and famous **Magic** writer, *you don't have to do exactly what I do*. 
 

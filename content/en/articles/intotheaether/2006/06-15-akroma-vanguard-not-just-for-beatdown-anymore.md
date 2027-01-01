@@ -390,7 +390,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Let me start this by saying thank goodness that the awesome Akroma won the You Decide! Legends contest and got her own theme week. That made it easy for me to do a ***Magic** Online*-oriented Akroma piece, since Akroma happens to be a [Vanguard](/en/articles/faq/2005/04-28-magic-online-vanguard) avatar, and a mighty fine one indeed! What if the awesome Top 4 competitor Reya Dawnbringer had won? I suppose I could have stretched things by doing an Angel Tribal Wars deck or something... Akroma (and those of you who voted) saved us all from that fate.
+
+</div>
 
 Of course, another problem arises due to Akroma being a really good and competitive avatar for Vanguard. Anyone who's played the format has seen Good Creatures + Akroma to Make Them Even Better decks ad nauseum. I didn't want to snooze you to death before you could get past the theme section and read the rest of column. Obviously, I needed to shake things up a bit.
 

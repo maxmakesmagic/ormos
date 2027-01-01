@@ -107,7 +107,11 @@ archive_source:
   sha256: c8060659ae6d9f052a55de338405bc672268004f713e65e19eb8233a8e2288d5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Jace appeared on Ravnica already late, judging by the speed with which a courier had found him upon arrival and by the number of times the message used the word "urgently," which was three. Lavinia, formerly the Azorius maze runner and currently Jace's aide and deputy at the Chamber of the Guildpact, tended to deploy adverbs when Jace was falling behind in his duties.
+
+</div>
 
 The newly built halls of the Chamber of the Guildpact echoed with the distinct sound of clopping hooves. That was not a sound Jace traditionally associated with the official sanctum of the Living Guildpact. He hurried to the main receiving hall, where the corridor expanded to reveal a crowd of bellowing, steel-clad minotaurs with Boros tabards. Lavinia stood among the complainants, the only one not bellowing or stamping hooves. Her Azorius armor shone with a regulation gleam.
 

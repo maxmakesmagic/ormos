@@ -77,7 +77,11 @@ render_recovery:
   - Titan Forge
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Welcome back to another edition of Sketches! Today we find out where Titans come from: Titan Forge, from *Mirrodin Besieged*.
+
+</div>
 
 ### Artist Portfolio
 

@@ -79,7 +79,11 @@ render_recovery:
   - Isochron Scepter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Each guildmage embodies the core values of its guild, and the [Izzet](https://web.archive.org/web/20080409183533/http://www.wizards.com/default.asp?x=magic/guildpact/izzet) representative is no exception -- in this case, creativity, passion, brilliance, and just a touch of mania. Part of the art description for *Guildpact's* **Izzet Guildmage** ([previewed today](/en/articles/makingmagic/2006/01-16-just-the-ten-of-us) by Mark Rosewater) summarizes the wizard as looking "smart and a little crazy," which Jim Murray nailed in the art.
+
+</div>
 
 ![Izzet Guildmage sketch](https://i.ormos.uk/9d/27/9d278127e8d68fbda7338ee6070429d66494199ba7e13e6061482d6898e89be1.jpg "Izzet Guildmage sketch")\
 *Izzet Guildmage sketch by Jim Murray*

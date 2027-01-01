@@ -68,7 +68,11 @@ archive_source:
   sha256: bad0cf6d2d7400f68787b7620a8f1f8778a76c534ff28d446f0cc60c0fbfda25
 render_recovery: []
 ---
+<div class="drop-cap">
+
 O*ld favorites like Serra Angel, Shivan Dragon, and Mahamoti Djinn returned - with a vengeance – in the 350-card* Seventh Edition *Core Set! Revisit some classic game mechanics drawn from the* Alpha *through* Mercadian Masques *releases*.
+
+</div>
 
 ### *SEVENTH EDITION* SEALED DECK TOURNAMENT I
 

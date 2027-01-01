@@ -76,7 +76,11 @@ archive_source:
   sha256: c0f44ceb010c3b9ac30310c7ce9f2ba675478fe7f4330e799a55e3bc600567eb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Did you know that the Leonin of *Mirrodin* are a shamanistic culture, similar to early Native American religion? Did you know that they worship the five suns, especially the white one, and that when the black sun is ascendant, they keep a bonfire burning in [Ancient Den](https://web.archive.org/web/20050411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ancient%2BDen), to keep the light going until the white sun returns?
+
+</div>
 
 [Ritual of Restoration](https://web.archive.org/web/20050411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ritual%2Bof%2BRestoration)
 

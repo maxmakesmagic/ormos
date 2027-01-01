@@ -135,7 +135,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 In the penultimate round before the Top 8 cutoff, Japan's Makihito Mihara met Frenchman Guillaume Wafo-Tapa. Both have four previous Pro Tour Top 8s with one win each, and clearly both were looking to add another (whether just a Top 8 or even another title) to their resume here in Dublin.
+
+</div>
 
 Going into the round, Mihara had twelve wins and two losses to Wafo-Tapa's eleven wins, one loss, and two draws. It was still to early to determine exactly what score would be needed to clinch a Top 8 berth, but a victory now would certainly put either player very close to the top.
 

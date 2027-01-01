@@ -60,7 +60,11 @@ archive_source:
   sha256: f9d2862b364c6c83068922287ffcf439a174e388958e8b0c3f5f950031a22116
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There's lots of moving parts to making **Magic** the awesome game it is today. For example, did you know that **Magic** is printed in eleven languages? We call the process of translating from English to one of the other ten languages "localization" because more goes into it than just a simple machine-translated algorithm. We want to convey the same sense and feeling from English into French or German or Korean or any of our other languages.
+
+</div>
 
 To accomplish this, we work with an organization called AlphaCRC. Whether it is cards, text on packaging, web content such as Planeswalker Points, or anything else, we work with them to get it localized. The difficulty comes from the fact that **Magic** is a complicated product and we greatly benefit from having people familiar with the game involved with the localization.
 

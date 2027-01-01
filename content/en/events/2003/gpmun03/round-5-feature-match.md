@@ -84,7 +84,13 @@ render_recovery:
   - Stalking Stones
   occurrences: 28
 ---
-![](https://i.ormos.uk/90/42/9042dc256b16b92eb8b04dba387ce47bfe703c46ff8a56f1835f72ea05b88808.jpg) You would have a hard time finding a better example of two drastically different styles of European Magic. Tuomo is the typical Nordic player, quiet and focused, hardly ever showing his emotions. Well, that's a lie. He once got a bit annoyed during a three-hour long Masters match against Ben Rubin.
+![](https://i.ormos.uk/90/42/9042dc256b16b92eb8b04dba387ce47bfe703c46ff8a56f1835f72ea05b88808.jpg)
+
+<div class="drop-cap">
+
+You would have a hard time finding a better example of two drastically different styles of European Magic. Tuomo is the typical Nordic player, quiet and focused, hardly ever showing his emotions. Well, that's a lie. He once got a bit annoyed during a three-hour long Masters match against Ben Rubin.
+
+</div>
 
 Accross the table sits the Italian, Dario. He's certainly a good example of the typical Latin player. During the matches he smiles, complains, pounds his deck, swears... well, he doesn't make any effort to hide his emotions.
 

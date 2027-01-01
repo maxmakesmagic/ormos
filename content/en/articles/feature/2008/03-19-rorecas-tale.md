@@ -75,7 +75,11 @@ render_recovery:
   - PAGE 9
   occurrences: 16
 ---
-Backin the distant past—specifically, 1994—there was the **Magic: The Gathering** *Pocket Player's Guide*. And in that book, there was a story by Dr. Richard Garfield. Wanna read it? Here you go!
+<div class="drop-cap">
+
+Back in the distant past—specifically, 1994—there was the **Magic: The Gathering** *Pocket Player's Guide*. And in that book, there was a story by Dr. Richard Garfield. Wanna read it? Here you go!
+
+</div>
 
 ![](https://i.ormos.uk/7e/dd/7edd7a8f93bf454b1ce78cfa3cda99c3575a2da84e3b014ed173175607a8ee44.jpg)
 

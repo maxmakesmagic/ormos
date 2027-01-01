@@ -77,7 +77,11 @@ render_recovery:
   - Clutch of the Undercity
   occurrences: 36
 ---
+<div class="drop-cap">
+
 Osyp Lebedowicz is one of the personalities of the Pro Tour; as known for his stories as his tournament accomplishments - both of which are stellar. Local boy Arnost Zidek meanwhile, is looking to repeat his performance from Pro Tour-London, where he hit the Top 8. He's probably even looking to do slightly better here in his home country. Each player went into pod two 2-1, so already there is the feeling that losing here means that some kind of a winning streak will be necessary to compete for Sunday action.
+
+</div>
 
 ### Game 1
 

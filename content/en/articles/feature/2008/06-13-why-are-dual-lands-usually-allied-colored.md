@@ -616,7 +616,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hello! Before I get to this week's Allied Color Week article I wanted to give R&D developers Erik Lauer and Mike Turian more space to talk about the recent Vintage format restrictions. (If Vintage isn't your bag, feel free to [skip ahead](#devin) to my article below.)
+
+</div>
 
 * * *
 

@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ### *Betrayers* comes to magicthegathering.com in January
 
+<div class="drop-cap">
+
 The second set in the Kamigawa block, *Betrayers of Kamigawa*, releases February 4, 2005. Be sure to keep your eye on **magicthegathering.com** in January: *Betrayers* legend vignettes begin Wednesday, January 5th, and card card previews begin Monday, January 10th. *Betrayers* prerelease tournaments take place around the world on January 22nd and 23rd. Until then, here are some goodies to drool over:
+
+</div>
 
 ![Betrayers of Kamigawa product shots](https://i.ormos.uk/b4/8a/b48a311777ea4664f4046690c6aa891554eed380f91f23b64bc98a343fb31c69.jpg)  
  *Betrayers of Kamigawa product shots* 

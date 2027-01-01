@@ -85,7 +85,11 @@ render_recovery:
 ---
 ## Need you hint: to read both
 
+<div class="drop-cap">
+
 This week, in honor of the "puzzle" theme, my Tuesday colleague Jay Moldenhauer-Salazar and I have banded together to bring you a "cross-column" puzzle!
+
+</div>
 
 Or, should I say, puzzles.
 

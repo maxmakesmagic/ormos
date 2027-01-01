@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 If you didn't catch yesterday's introduction, this week is Metalcraft Week! Hammering and tempering the variety of ways to lace artifacts—at least three under your control at the same time—into all sorts of awesome things is what this week is *mostly* about.
+
+</div>
 
 While there are certainly artifact cards ahead, there is much more to metalcraft than just the twenty-two cards with the ability keyword: metalcraft is a deck-building challenge.
 

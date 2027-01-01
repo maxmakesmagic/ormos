@@ -71,7 +71,11 @@ archive_source:
   sha256: e38b9001c47001c3dee425962d1e60e9208b8aacf8a69036620da56c3a299d57
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When you go to the ***Magic** 2013* Prerelease on July 7-8, you will find that the cards are enclosed in booster packs. And they'll look like this!
+
+</div>
 
 ![](https://i.ormos.uk/2e/65/2e65eae8bcb2ad5de647d4a12e3bd203d3f708749e45daa225924ce5c92e6c63.jpg)\
 

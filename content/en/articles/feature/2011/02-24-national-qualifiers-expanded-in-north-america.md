@@ -70,7 +70,11 @@ archive_source:
   sha256: 5cd4af2a71a9058464419902c1b6952c95233abcdd3b2039ef3af24d75858e1e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In Wizards of the Coast’s continuing efforts to build strong **Magic: The Gathering** player communities in hobby stores, we are changing how National Qualifiers in the United States and Canada will be run in 2011. 
+
+</div>
 
 Starting this year, Nationals Qualifiers in the U.S. and Canada will be run by both Professional Tournament Organizers and Wizards Play Network Advanced-level stores. North American National Qualifiers will also be held across multiple weekends.
 

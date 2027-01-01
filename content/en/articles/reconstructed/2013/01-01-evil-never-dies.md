@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 The year 2012 is over. It's the beginning of a new turn. And someone who has been in the exile zone for a very long time is eager to reappear.
+
+</div>
 
   
 

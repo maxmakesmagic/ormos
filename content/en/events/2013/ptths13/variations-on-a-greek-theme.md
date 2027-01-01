@@ -76,7 +76,11 @@ render_recovery:
   - Nimbus Naiad
   occurrences: 24
 ---
+<div class="drop-cap">
+
 "Be like water." Echoing Bruce Lee, this is the advice from Pro Tour winner Paul Rietzl about the *Theros* draft format. "I find that my amount of preference for a specific draft archetype is inversely proportional to the amount of my preparation in the format." Though that can be said about most draft formats, the pros are mostly in consensus that it's particularly true of *Theros* Limited. Before the draft rounds started, I grabbed some competitors as they readied for the first rounds to get a sense of the day to come. 
+
+</div>
 
 Everyone appeared to agree that *Theros* is a strong format. There is no archetype worth forcing, the game length is variable, and there are a laundry list of playable cards. As Patrick Chapin put it, "there was one time that I only had 24 playables, but I had switched out of both my colors in the second pack." No. 24 Ranked Player Ari Lax emphasized the importance of reading the signals and being aware of what you are passing and when. Rietzl echoed this: "A fourth-pick Lightning Strike does not mean that red is open, but a sixth pick Baleful Eidolon probably means black is." A similar situation played itself out in the first draft on the draft viewer. Andrejs Prost took an Abhorrent Overload early while shipping a Gray Merchant of Asphodel. Though Chinese player Zhouran Liu took the passed merchant as a sign of black's openness, Prost ending up cutting the color from Liu the whole draft. 
 

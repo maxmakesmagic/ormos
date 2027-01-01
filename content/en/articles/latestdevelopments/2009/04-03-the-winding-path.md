@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/6e/6f/6e6f17795d0365f41606724c5d5677104f9935de618c3a919f93fca8614af1fa.jpg)
 
+<div class="drop-cap">
+
 M**agic** developers treat the game of **Magic** with utmost respect. We choose to work on **Magic** rather than do other things because we love the game, and we do everything with its best interests in mind. Sometimes, the path that this takes us down leads to strange places, and we make decisions that we never thought we would when we began to attack a problem. Many of these interesting and odd decisions are hidden from those who do not work on the game, because only we see the winding path that cards, mechanics, and sets take as they make their way from design to print. Today I'll talk about two different choices **Magic** developers have made that both developers and players found strange, and talk about the reasons we made them.
+
+</div>
 
 ### Thornling
 

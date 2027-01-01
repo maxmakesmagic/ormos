@@ -87,7 +87,11 @@ render_recovery:
   - Kazuul, Tyrant of the Cliffs
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Sometimes, you want a cleaver. For example, [Ogre's Cleaver](https://web.archive.org/web/20100617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ogre%27s+Cleaver) from *Rise of the Eldrazi*.
+
+</div>
 
 ![](https://i.ormos.uk/6e/5e/6e5e20b07b4972fd85a4a7180e64db42797e063dcb0746a9f17d30de7113f556.jpg)
 

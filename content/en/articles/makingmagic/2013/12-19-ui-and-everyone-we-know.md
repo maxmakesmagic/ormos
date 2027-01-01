@@ -67,7 +67,11 @@ archive_source:
   template: drupal
   sha256: 8695acd8b96cb161a72baaea0bd9b130c0b29fa8e7981eb10299fd88979ee32e
 ---
+<div class="drop-cap">
+
 Oh, hello there; I didn't see you come in. My name's James Sooy and I'm a wizard. In fact, everyone here at Wizards of the Coast is a wizard, which comes in handy when we're cleaning out [Conjurer's Closet](https://web.archive.org/web/20131219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conjurer%27s+Closet)s, bug databases, or sweeping up the stray homunculus. I'm here today to tell you a little about something we at Wizards like to call **Magic Online** (but, please, her friends call her **MTGO**). 
+
+</div>
 
 I was introduced to **Magic Online** many moons ago, somewhere around the release of *Judgment*. Since that time, more than one version of **MTGO** has been forged, crafted, and tempered by the hands of [Fugitive Wizard](https://web.archive.org/web/20131219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fugitive+Wizard)s using the whispered incantations of unspeakable languages (C#, C++, and quite possibly Cuneiform). 
 

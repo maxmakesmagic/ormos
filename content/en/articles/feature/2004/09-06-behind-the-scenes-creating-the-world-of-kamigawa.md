@@ -78,7 +78,11 @@ render_recovery: []
 ---
 [](https://web.archive.org/web/20040906000000/http://archive.wizards.com/magic/displayexpansion.asp?set=chk&page=1)
 
+<div class="drop-cap">
+
 It was the winter of 2003, and after much debate R&D’s creative group agreed to explore a new plane for **Magic**’s upcoming expansion code-named "Earth." I knew the game designers were going to bring back Legends, and there was a lot of buzz to explore a realm similar to what was done with *Arabian Nights*. After all, I knew Richard didn’t want to go to the Orient right away, but it had been 10 years since the release of *Arabian Nights* release and we felt the time was right to explore a plane inspired by the Japanese culture.
+
+</div>
 
 In the early stages of the development, Brady Dommermuth and I were consumed with research. We had to deliver a Japanese-inspired fantasy setting that would be accepted by the Japanese market, look like something we had never done before and still be 100% **Magic**. We knew we had our jobs cut out for us, and would have to put together an all-star team of concept illustrators to pull this off. I brought in Hugh Jaimeson to work on big monsters like the Ogres, and Rob Alexander to concept the new environments. Anthony Waters was inchare with a lot of the crazy kami spirits.
 

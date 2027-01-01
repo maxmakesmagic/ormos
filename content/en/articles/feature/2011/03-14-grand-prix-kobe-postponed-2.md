@@ -60,7 +60,11 @@ archive_source:
   sha256: b0755f069e8d35dcb3e1f55c01069fad431b73fc077cc4893ad1ef8cddc55809
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Grand Prix Kobe has been postponed following Friday’s magnitude 8.9 earthquake and resulting tsunami in Japan. Originally to be held March 19-20, the Grand Prix will be rescheduled at a later date.
+
+</div>
 
 Due to significant safety, power, and travel concerns across the eastern portion of the country as well as a national call to conserve resources, Wizards of the Coast believes it was not appropriate at this time to continue with the event as planned. Wizards of the Coast extends its thoughts and sympathies to all those affected by the disaster. 
 

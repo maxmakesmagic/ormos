@@ -89,7 +89,11 @@ render_recovery:
 **The participants:** The *Gatecrash* development team.  
 **The mission:** Find an Aurelia design everyone liked. 
 
+<div class="drop-cap">
+
 Dave Humpherys went down the printout of each version of Aurelia the team had submitted, receiving mostly shrugs and arguments against each one.
+
+</div>
 
  *"Return from the graveyard like [Firemane Angel](https://web.archive.org/web/20130108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firemane+Angel)?  
   

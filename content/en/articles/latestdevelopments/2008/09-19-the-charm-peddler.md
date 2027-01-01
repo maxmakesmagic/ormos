@@ -76,7 +76,11 @@ archive_source:
   sha256: b8b6597ca5b47b6f46675d7c8c602a43731a6f0a31d96d8ea0e77feffe4297a3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 M**agic** R&D went out to lunch last Friday to celebrate my induction into the 2008 **Magic** Pro Tour Hall of Fame. In the spirit of celebration, we were telling stories about playing **Magic** together when the conversation turned to a subject that was extra interesting to me in particular: stories about charms!
+
+</div>
 
 ### What Makes a Charm?
 

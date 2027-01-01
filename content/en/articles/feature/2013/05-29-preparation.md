@@ -78,7 +78,11 @@ render_recovery: []
 ---
 *"There's no such thing as a fair fight."*
 
+<div class="drop-cap">
+
 The artificer had been at work for thirty hours straight, and she was exhausted. This wasn't the longest stretch she had worked on a project, not by half. But those projects had been driven by the muse, by love, or by inspiration. Those had been works of joy. Joy fills the soul during times like those. There was no joy in this work. A dozen different timepieces of varying size and make all ticked away, counting down the hours to her execution.
+
+</div>
 
 She didn't have the power for a spell like this, so she had to cheat. The first step was the amplification circle: Five feet in diameter, silver filigree etched in fresh black marble. More than six hundred unique runes in the outermost circle, then seven smaller rune circles, perfectly concentric, detailing the precise time, location, and energy level of the spell that would target it. It would need to be flawless. If it worked, it would allow her to pull off a feat of magic that even her old mentor would have hesitated to try. Otherwise, the spell would fail in one of an infinite number of spectacular ways. Almost none of those ways involved her walking away.
 

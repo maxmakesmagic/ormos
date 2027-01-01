@@ -60,7 +60,11 @@ archive_source:
   sha256: 2875bba56f44c810ff21bd5cac185300a0374588c368b04c4498e8f2c6d12a25
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There are two new items hitting [MTGMerch.com](http://www.mtgmerch.com/) today, including a new Ral Zarek t-shirt and a keychain! 
+
+</div>
 
 ![](https://i.ormos.uk/94/87/9487ba8e81af75db7c39dae183dc6ade24ebf16e2b5bab1d25b84c7fd3da11fa.jpg) 
 

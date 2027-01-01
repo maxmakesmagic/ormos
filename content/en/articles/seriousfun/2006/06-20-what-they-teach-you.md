@@ -74,7 +74,11 @@ render_recovery:
     card text.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 At least three times over the past four years this column's been up, I've dedicated a week to teaching others how to play **Magic**. (See [here](/en/articles/seriousfun/2002/08-27-your-next-apprentice), [here](/en/articles/seriousfun/2002/09-03-higher-education), and [here](/en/articles/seriousfun/2004/03-02-magic-the-next-generation).) They're among the more satisfying articles I've written here at the site, and readers agree: they've generated large amounts of positive feedback and stories from all of you.
+
+</div>
 
 I'd like to return to the topic today, but from a different angle. Instead of suggesting *how you might teach* newer players, I'm going to suggest *what you might learn* from newer players. 
 

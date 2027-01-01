@@ -120,7 +120,11 @@ render_recovery: []
   
 ![](https://i.ormos.uk/f6/df/f6df3bc10d4336c7d312ba450573ef8c04e718149f1c23719b68781ecb475ece.jpg)
 
+<div class="drop-cap">
+
 It's San Diego Comic-Con and I'm spending some of my downtime attending a comic panel. (While San Diego Comic-Con's focus has shifted over the years, it's still the premier comic convention.) I get in line half an hour early and sit and wait. I pull out my iPad, which I've loaded up with endless hours of material to pass the time. About ten minutes later, a man walking by stops when he sees me. "Oh my god," he says. "I hope I'm not bothering you but I just have to shake your hand."
+
+</div>
 
 I stand up and shake his hand. "You're one of my idols," he continues, "I love everything you do. Please keep up the good work."
 

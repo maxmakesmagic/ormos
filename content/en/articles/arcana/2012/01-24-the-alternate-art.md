@@ -80,7 +80,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 As we showed you [two weeks ago](/en/articles/arcana/2012/01-09-dark-ascension-promo-cards), *Dark Ascension* will have the usual alternate-art promo cards for the Prerelease. And since the Prerelease is this weekend, why not look at the regular art and the alternate art? Right? Why *not* do that? Exactly! It'll be a chance to see how two different artists interpret the same art description!
+
+</div>
 
 ### Ravenous Demon
 

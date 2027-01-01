@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I went hunting for new ideas at a Pro Tour Qualifier this last weekend. I was happy to see that Standard has become a significantly more diverse and fun format in the past few weeks. I saw a number of [Birthing Pod](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) variants, a Glissa deck, and a brand new deck from the talented up-and-comer Jonathan Sukenik.
+
+</div>
 
 Many know Jonathan as Watchwolf on **Magic Online**. He's known for playing very original brews in all formats with a great deal of success. This past weekend, Jonathan was playing something that no one expected.
 

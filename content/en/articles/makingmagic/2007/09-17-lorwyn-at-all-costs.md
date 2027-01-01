@@ -85,7 +85,11 @@ archive_source:
 render_recovery: []
 display_title: <i>Lorwyn</i> at all Costs
 ---
+<div class="drop-cap">
+
 Welcome to *Lorwyn* Preview Week #2! Today I have not one but two preview cards to show you (I'll tell you why in a little bit), and I'll be explaining one of the big twists we're using to shake up the tribal theme in *Lorwyn*. But first, I'd like to take a few moments to talk about [last week](/en/articles/makingmagic/2007/09-10-a-lorwyn-lorwyn-situation).
+
+</div>
 
 ### Tree's Company
 

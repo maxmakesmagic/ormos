@@ -69,7 +69,11 @@ archive_source:
   sha256: b33fab3b7ca71473353f73ece405bb2a00d41fcfb39eb0431ee3d12aad460dbf
 render_recovery: []
 ---
+<div class="drop-cap">
+
 M**agic Online** has kicked into high gear as players' mouths water over the impending release of *Conflux* to the digital pantheon. Of course, we here at Decks of the Week have the best jumping off points for building new decks in the world of *Conflux* Standard, Extended, *Shards of Alara* Block, and more. 
+
+</div>
 
 First up, Standard lists. Is Five Color Control on top? Or have players started playing Faeries for fear the blue menace will soon be put out by cards like [Volcanic Fallout](https://web.archive.org/web/20090212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Fallout) and [Scattershot Archer](https://web.archive.org/web/20090212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scattershot+Archer)? Of course, there's always room for innovation. With an Aggro Bant deck taking home the blue envelope in a recent Extended PTQ for Honolulu, there's no doubt the second set in the *Shards of Alara* block will bring plenty of format-altering cards and interactions to the world of Standard.
 

@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 2a9b845e6b9edfc7b13c61769e9774eb1ef0d6956af592c5c57481b15603455b
 ---
+<div class="drop-cap">
+
 Welcome to Week 2 of ***Magic** 2012* Previews. [Last week](/en/articles/makingmagic/2011/06-27-putting-on-a-core-set) I talked about what the lead designer of a core set has to think about when he or she puts it together. This week I thought I would do what I often do during preview weeks: tell stories about the set's design. The only problem is that I wasn't on this design team so I don't have any stories. Then it dawned on me that I have plenty of stories about core set designs, just not this one. So for today, I thought it would be fun to look back at some of my core set designs from days gone by.
+
+</div>
 
 Before I do that, though, I have a preview card to show off. Last April, **DailyMTG.com** ran [an article](/en/articles/feature/2011/04-11-making-enemies-designing-decks-in-pairs) I wrote for *The Duelist* back in 1995. In it I talked about how to build two decks to play against one another. One of these decks was a deck I named "The Grinch." (Quick aside, before I came to Wizards, I was a Johnny deck builder who loved to create odd decks that played interestingly. One of my little quirks is that I would literally name each deck—that is, I would give a name like a person. Usually that name would relate to the feel of the deck.)
 

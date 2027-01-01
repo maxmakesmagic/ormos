@@ -87,7 +87,11 @@ render_recovery:
   - Experiment Kraj
   occurrences: 2
 ---
-T this week's desktop wallpaper is Mark Tedin's **[Experiment Kraj](https://web.archive.org/web/20060602000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Experiment+Kraj)** from the *Dissension* set. Enjoy.
+<div class="drop-cap">
+
+This week's desktop wallpaper is Mark Tedin's **[Experiment Kraj](https://web.archive.org/web/20060602000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Experiment+Kraj)** from the *Dissension* set. Enjoy.
+
+</div>
 
 
 

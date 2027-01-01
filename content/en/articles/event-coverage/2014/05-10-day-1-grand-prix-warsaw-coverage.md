@@ -50,7 +50,11 @@ deck_sources:
 ---
 ![](https://i.ormos.uk/2e/c5/2ec5ad73cb14bd7b0ff69e4a1f2eff64c03d57ccbeaac386d21b38f3f5126c6e.jpg)
 
+<div class="drop-cap">
+
 Day one of Grand Prix Warsaw is at an end!
+
+</div>
 
 1,005 players rocked up to Grand Prix Warsaw in Poland for the first chance to play with *Journey into Nyx* at the highest level. Among them were players at their very first Grand Prix, and veterans looking to get in all the practice they could before Pro Tour *Journey into Nyx* next weekend in Atlanta.
 

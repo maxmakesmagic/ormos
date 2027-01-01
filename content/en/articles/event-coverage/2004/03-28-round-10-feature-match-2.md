@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/5c/06/5c06f844c0658797ab5366ba557df0571090a50e7eeb2a0705a40ef4b0bb810b.jpg)
 
+<div class="drop-cap">
+
 After having drafted next to each other Eugene and Mike now had to play each other for the first round on Sunday. Mike enlisted the aid of onlookers to get his deck sleeved in time, and then won the die roll, choosing to go first. Both players kept their opening hands.
+
+</div>
 
 Mike started the match with an [Island](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) and a [Pyrite Spellbomb](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyrite+Spellbomb), giving Eugene a good look at his colors. Eugene answered with an [Island](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) of his own and a [Steel Wall](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Wall). Mike continued to build up with another [Island](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) and a [Leaden Myr](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leaden+Myr), while Eugene also developed with a [Seat of the Synod](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seat+of+the+Synod) and a [Talisman of Dominance](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talisman+of+Dominance).
 

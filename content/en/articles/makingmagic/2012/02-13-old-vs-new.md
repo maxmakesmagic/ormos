@@ -89,7 +89,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I'm in between theme weeks, so that means I'm free to write whatever I want today. Total freedom can often be very intimidating to an artist (connected to my whole "restrictions breed creativity" belief). But, luckily, I've been stockpiling a number of different columns I want to write, so this is more about figuring out which idea to use rather than finding one (a much better problem to have).
+
+</div>
 
 I need to write this year's "Nuts & Bolts" column soon. (If you don't know what those are, you can check them out [here](/en/articles/makingmagic/2009/01-12-nuts-bolts-card-codes), [here](/en/articles/makingmagic/2010/02-15-nuts-bolts-design-skeleton), and [here](https://web.archive.org/web/20120213000000/https://magic.wizards.com/en/node/653341).) I recently spoke to my daughter's school for a Job Fair with a theme of "How Do You Get a Dream Job?" My [last article](https://web.archive.org/web/20120213000000/https://magic.wizards.com/en/node/654461) inspired by a talk to my daughter's class went well, so it seems another one would be worth writing. There's also a famous article from my past I've been thinking about revisiting (much as I did with "[Timmy, Johnny, Spike](https://web.archive.org/web/20120213000000/https://magic.wizards.com/en/node/614566)" in "[Timmy, Johnny, Spike Revisited](/en/articles/makingmagic/2006/03-20-timmy-johnny-and-spike-revisited-4)"—note the tests don't currently work for either article). But none of these topics really has to do with *Dark Ascension* and hey, when a new set comes out I try to keep my themes somewhat connected to them. So today I am going to write on a topic I've wanted to talk about for a while—one that had a big impact on the design of *Dark Ascension*.
 

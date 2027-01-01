@@ -75,7 +75,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Let's talk Auriok for a second. When you think of Auriok, do you envision this?
+
+</div>
 
   
 

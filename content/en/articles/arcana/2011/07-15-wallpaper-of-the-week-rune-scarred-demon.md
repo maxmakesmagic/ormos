@@ -71,7 +71,11 @@ archive_source:
   sha256: dfffc26b9838ef9845716b230e6a56e30ab0080c947b7fc7001f5b29b3b6221d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Michael Komarck's demonic [Rune-Scarred Demon](https://web.archive.org/web/20110715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rune-Scarred+Demon) from the [***Magic** 2012* Core Set](https://web.archive.org/web/20110715000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/magic2012). Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

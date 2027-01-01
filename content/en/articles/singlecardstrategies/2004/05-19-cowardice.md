@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I'll be honest: I like bounce. Years ago, I picked up my first tournament win with a deck that was chock full of bounce. I ran [Boomerang](https://web.archive.org/web/20040519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boomerang). I ran [Time Elemental](https://web.archive.org/web/20040519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Elemental). I ran [Unsummon](https://web.archive.org/web/20040519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unsummon). I ran [Black Vise](https://web.archive.org/web/20040519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Vise). Eventually, I moved out of the small **Magic**-playing pond I was in, and ended up somewhere that my tourney-winning deck got eaten alive. It turns out that even though I really liked making people recast their spells, that by itself wasn't necessarily all that hot.
+
+</div>
 
 Eventually, I came to realize that there are some decks where bounce is good. I learned that [Boomerang](https://web.archive.org/web/20040519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boomerang) really wasn't a bad card, it just wasn't good in every deck. I still loved bounce cards, but I made sure I used them when it made sense to.
 

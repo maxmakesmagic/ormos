@@ -72,7 +72,11 @@ render_recovery: []
 > 
 > —This column, [seven days ago](/en/articles/makingmagic/2014/03-27-top-25-rankings-march-27-2014)
 
+<div class="drop-cap">
+
 Well, that happened. Although what we said last week was true, the players who went Grand Prix gaming certainly made the most of it. While sixteen of the world's best **Magic Online** players were battling in San Francisco for the [**Magic Online** Championship](https://web.archive.org/web/20140403000000/https://magic.wizards.com/en/events/coverage/dam-crowned-magic-online-champion) title—ultimately won by Lars Dam—the Grand Prix focus was on Beijing. Four of the Top 25 were ready to fight it out in Standard, and all four had solid weekends. One, however, turned solid into spectacular, and that man was Yuuya Watanabe. The former Player of the Year has now played in an astounding *twenty* Grand Prix Top 8s, and with his victory in Beijing he now has *seven* titles. There are few certainties in **Magic**, but Watanabe joining the ranks of the Hall of Fame is surely as close as it gets.
+
+</div>
 
 Watanabe wasn't the only ex-Player of the Year to reach the knockout rounds on Sunday. He was joined by fellow Japanese superstar Shuhei Nakamura, who rather ridiculously has even *more* GP Top 8s than Watanabe, clocking in at no fewer than *twenty-four*. Truly giants of the game, the pair of them.
 

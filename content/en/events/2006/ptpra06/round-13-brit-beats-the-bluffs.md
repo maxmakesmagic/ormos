@@ -83,7 +83,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/ed/b8/edb8db5287b036cf90f00742d8b88c7f26b1e5d6d93dfc2ea7be60c454f3fcfd.jpg">&#10;      </div>&#10;      <div>&#10;        <i>This match drew a crowd right from the start.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 There has been a rumour running around for a while now that the English cannot draft, but Quentin Martin is looking to put the quash on that bit of nonsense. For this round, it would be none other than Terry Soh standing in his way.
+
+</div>
 
 Quentin started with a perfect 20 on the die roll, and chose to play first. His red/blue/green deck is running high on four drops, but has fair card quality. He looked at his opening seven, and decided that they just weren't good enough when playing for a Pro Tour top eight. Luckily for him, Soh had a mulligan too, as each player sought for a combination of land and spells.
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: a07d4b55e0e3b87800c636d089d6bf95404fd74f00902844cb18b4f5c979b946
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Ever cast a *magic mouth* spell?
+
+</div>
 
 It's a **D&D** thing, so I know I'm reaching into an adjacent circle of my audience's Venn diagram with that reference. The spell (or, more accurately, [ritual](https://web.archive.org/web/20100303000000/http://www.wizards.com/DnD/Article.aspx?x=dnd/4ex/20080528a)) creates a magical mouth, often anchored to an object like a door or a statue, that can deliver a short message under certain specified conditions. You could leave a *magic mouth* on a dungeon wall, for example, to tell the rest of your party, "We went through the east door. Also, you guys suck HA HA HA"—plus however many more HAs it would take to get to the twenty-five word limit. I am here to tell you, this is how powerful wizards do it.
 

@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The World **Magic** Cup team rosters are starting to take form—much like doing a thousand-piece jigsaw puzzle without knowing exactly what the assembled parts will look like. The first pieces of any jigsaw puzzle are always the edges and corners, which in this case would be the National Champions, who were put into place once the standings from Pro Tour *Avacyn Restored* were final. With the likes of Brian Kibler, Martin Juza, Paulo Vitor Damo da Rosa, Jeremy Neeman, Samuele Estratti, and other **Magic** luminaries helming their National teams, the event is already shaping up to be one of the most impressive team events in international **Magic** competition.
+
+</div>
 
 One of the lesser-known players who will be helming a team is the Irish National Champion Dara De Buitlear. If you recognize his name, it might be from his vocal criticism of the organized play revamps last year that took Nationals and Worlds off the table with no obvious replacement until the World **Magic** Cup and its attendant qualifiers were announced. An announcement that "delighted" him—and not just because as the player with the highest Pro Point total in Ireland he finds himself watching his country's World **Magic** Cup Qualifiers with an extremely vested interest.
 

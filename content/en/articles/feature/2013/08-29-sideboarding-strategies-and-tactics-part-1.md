@@ -280,7 +280,11 @@ render_recovery:
   - Wildfire Emissary
   occurrences: 382
 ---
+<div class="drop-cap">
+
 How much thought do you put into your sideboard? You know, that set of (up to) fifteen cards off to the—ahem—*side* of your starting sixty? You take some out of your deck proper and add some in from that extra stack between games. How much thought do you put into what fifteen cards you choose, and what configuration you come up with for Game 2 and Game 3? What comes in, but also what goes out? 
+
+</div>
 
 ![](https://i.ormos.uk/d5/73/d573155f43b5434364b38a2149e69114f792da0d04c22a1c8547ad82ab79245b.jpg) 
 

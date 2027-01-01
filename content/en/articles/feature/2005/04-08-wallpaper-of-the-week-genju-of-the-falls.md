@@ -60,7 +60,11 @@ archive_source:
   sha256: 0c6280f2cf14601b703038acd647766706b21684365a691391dd150404c3f3b8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Glen Angus's **[Genju of the Falls](https://web.archive.org/web/20050408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genju+of+the+Falls)** from *Betrayers of Kamigawa*. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/1d/42/1d42003224c09c78d0fbcd42905009d5e5dee7c0a2250712ae56f6749915f5f7.jpg)
 

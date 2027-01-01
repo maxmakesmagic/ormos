@@ -447,7 +447,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Confession Time: This one, at least initially, had me a little stressed out. The guys (and gals!) at Brand and R&D put a lot of thought into which preview cards I get. They go for cards that are both representative of the new set and flashy, awesome. Sometimes I get a Heartbeat of Spring and don't know what to do with it (who knew it was going to end up a major combo enabler in Standard and Extended?)... That one turned out as awesome as Ink-Eyes, Spell Snare, and Lightning Helix.
+
+</div>
 
 What, oh what, was I supposed to do with Cryptic Command? The only *cryptic* thing, I figured, would be the justifications of any mages willing to play with it. Sure, it was versatile. You get points for *versatile.* In a Spite // Malice you grudgingly suck up the versatile. No one pays ![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif) *just* to kill a guy and no one plays ![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif) *just* to counter a spell... but when one card can do both—and you know how much to leave untapped—you can usually pass without any fear (provided the other guy is not going to spring for a black creature).
 

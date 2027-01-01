@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome back to the Lab, minions! This week features some [exciting previews](https://web.archive.org/web/20131014000000/https://magic.wizards.com/en/node/648476) for the new Commander product here on DailyMTG, so if you haven't already, you should probably go [check out today's preview now](/en/articles/makingmagic/2013/10-14-drawing-attention). I'll wait. 
+
+</div>
 
 Everyone back? Great, let's get started.
 

@@ -70,7 +70,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/da/64/da64cdc869363a9f7c2ad1c12ba9187698f1b07663f438f311bbf366315ebccd.jpg)
 
-T his past weekend featured three prominent **Magic** countries battling in their National Championships, with invitations to the 2010 World Championships in the balance. Dive in for full post-event coverage to see top Standard decks, ***Magic** 2011* Booster Draft analysis, tales from the trenches, and much more! Congratulations to all the National Team members...we'll see you in Chiba, Japan in December for the 2010 World Championships.
+<div class="drop-cap">
+
+This past weekend featured three prominent **Magic** countries battling in their National Championships, with invitations to the 2010 World Championships in the balance. Dive in for full post-event coverage to see top Standard decks, ***Magic** 2011* Booster Draft analysis, tales from the trenches, and much more! Congratulations to all the National Team members...we'll see you in Chiba, Japan in December for the 2010 World Championships.
+
+</div>
 
 ### [Utter-Leyton Takes Home the Title at U.S. Nationals](/en/articles/event-coverage/undated/utter-leyton-crowned-u-s-champ)
 

@@ -79,7 +79,11 @@ Face the Hydra Challenge
 *   **Finals:** October 30 through November 6
     times arranged with each of five champions
 
+<div class="drop-cap">
+
 Great monsters stir in the world of Theros, and one of the mightiest among them is the many-headed horror, the Hydra. Heroes who have faced the beast are few, and far fewer remain who still draw breath and are willing to tell of it.
+
+</div>
 
 Now it is your turn. The call to glory has been issued, and the Hero's Path Standard format awaits. Will you accept and face the Hydra to stand among heroes?
 

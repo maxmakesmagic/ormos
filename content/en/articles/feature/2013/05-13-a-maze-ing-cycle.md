@@ -60,7 +60,11 @@ archive_source:
   sha256: 7f2096aaef8cbff24c10b51fa649c14c6d0a8db3fe0ead5b60cd2bc511e56d5f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Cycles aren't new to **Magic**, and *Dragon's Maze* as well as all of the *Return to Ravnica* block has plenty of them, but here's one that is not only a cycle which is tied mechanically but they also all have the work of the same artist.
+
+</div>
 
 I am talking about this cycle drawn by [Yeong-Hao Han](https://web.archive.org/web/20130513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Yeong-Hao+Han%22%5D):
 

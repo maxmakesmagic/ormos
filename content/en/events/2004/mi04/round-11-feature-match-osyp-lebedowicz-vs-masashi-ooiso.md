@@ -64,7 +64,11 @@ render_recovery:
   - Arc-Slogger
   occurrences: 7
 ---
+<div class="drop-cap">
+
 It's morning here at Day 3 of the Invitational, and as the plasma screens fire up, the music starts thumping, and the crowds start pouring in, it's time for more brawling, *Mirrodin* block constructed style.
+
+</div>
 
 This match-up pits the classics against each other, with Ooiso piloting Ravager Affinity right into the jaws of Osyp's Big Red deck packed with artifact hate. 
 

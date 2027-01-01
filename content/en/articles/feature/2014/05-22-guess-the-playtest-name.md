@@ -60,7 +60,11 @@ archive_source:
   sha256: ed2e740d76983628d68abaa17f2deef750fd674bb91cb083e395d371357904b9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The newest **Magic** set, *Conspiracy*, introduces a lot of awesome new cards into our favorite game. It also has some of my favorite playtest names ever.
+
+</div>
 
 Let's take a quick quiz and see which card had which playtest name. This isn't a quiz that you will know the answer, this is just a guess and see if you are right. So don't feel bad if you miss a few!
 

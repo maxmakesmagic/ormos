@@ -94,7 +94,11 @@ render_recovery:
 ---
 **These Pro Tour hopefuls scour the Internet for the latest news and trends from a developing Extended metagame.**
 
+<div class="drop-cap">
+
 Happy New Year everyone! I hope your holiday season was reasonably stress-free and that you are up to the task of the fresh Extended PTQ season for Pro Tour–Hollywood. While there had been a PTQ at Worlds, the season kicked off in earnest this past weekend with a half-dozen tournaments in North America alone.
+
+</div>
 
 I was not able to attend my local tournament but I kept close tabs on how everyone was doing and was shocked to hear that the Top 8 players out of the 180 competitors at [New York's Neutral Ground](/en/articles/event-coverage/2008/01-07-pro-tourhollywood-qualifying-season-top-8-decklists-2) were all sporting four copies each of [Tarmogoyf](https://web.archive.org/web/20080111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) and [Dark Confidant](https://web.archive.org/web/20080111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant). That's right, a full 32 out of 32 [Tarmogoyf](https://web.archive.org/web/20080111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)s and [Dark Confidant](https://web.archive.org/web/20080111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant)s occupied the Top 8 table. On top of that there were 20-plus copies of Doran, [Vindicate](https://web.archive.org/web/20080111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vindicate), and [Cabal Therapy](https://web.archive.org/web/20080111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy). [The Winter King tournament](http://www.bluegrassmagic.com/WinterKing.htm) held over the break between Worlds and the start of the PTQ season had transformed the New York metagame into a tangled jungle of Treefolk lightly populated with a Zoo of creatures.
 

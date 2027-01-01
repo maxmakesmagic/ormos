@@ -60,7 +60,11 @@ archive_source:
   sha256: 1f4907643e50afc34b3a9c27dda8997996b992bcc53866a8984932fc474bd26c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Greg Staples's **[Serra Angel](https://web.archive.org/web/20050729000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Serra%2BAngel)** from the *Ninth Edition* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/1f/61/1f619dd9030460488b88bc25ad821b3a67b8d4ae9a9865a1efcbc9f0167038db.jpg)
 

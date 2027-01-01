@@ -61,7 +61,11 @@ archive_source:
   sha256: 2bee2d308d8159b3810a24de1b20de375294e708d90a136f4f1c6e4e3378131f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hi everyone! Sorry I'm a bit late with this update, but sometimes real life intrudes on you and there's nothing you can do about it. See, a couple of months ago, I was working on a plan. Heck, that's just me being modest again. I was working on a masterpiece of transcendant supervillainy. Without getting bogged down in the details, it involved an underwater drill into the earth's crust, some comically malfunctioning robots, crazy contraptions with ludicrous names, the most inept henchmen you've ever seen in your life, more crude oil than you can imagine, and the threat of widespread ecological catastrophe ... unless the leaders of the free world paid my exorbitant ransom, of course. Because no one's evil and/or stupid enough to actually *go through* with a plan like that. It just doesn't make sense. But then not only did BP beat me to the punch, *they did it for free!* At least ask for a ransom, idiots. Nice supervillainy.
+
+</div>
 
 So, of course, I quickly switched gears and decided to write, direct, animate, and voice a completely original, highly imaginative 3D cartoon movie about a lovable supervillain who adopts three little girls. Trust me, it's genius. I've been devoting so many hours to it, though, that until I finished it yesterday, I hadn't had time to update Oracle, revise the Comp Rules, go out to the movies, read *Entertainment Weekly*, watch any TV advertising, or become aware of any tie-in marketing campaigns. In the past 24 hours, I was able to catch up on the first two of those things, but not the other four. I have some meetings with distributors tomorrow, and I'm pretty sure at least one of us is going to be very surprised! Wish me luck!
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: 467cfbd1ddfb59b1d30e0d7da9af9a233c5386b2089aac88badd15dba23ef9d9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In May 2007, the *Future Sight* expansion was released. It was the expansion originally meant to introduce planeswalker cards to the world ... but their design and development simply weren't done in time. We needed those cards to be as close to perfect as we could make them, so we held them back and included them in the *Lorwyn* expansion.
+
+</div>
 
 We wanted a way to foreshadow the arrival of Magic's new stars, however, and we did so in a way that would become apparent only much later:
 

@@ -70,7 +70,11 @@ archive_source:
   sha256: 6d87e5d941e2f56f3d4733f81c25a1ef8a21e5ea4e42f63629fe6d2445f278fc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As 2009 winds down, we look back at what we've achieved and what we hope to achieve in the coming year. And then we show pictures of the *Worldwake* Fat Pack!
+
+</div>
 
 ![](https://i.ormos.uk/77/25/77254310e83eefcd2a574d31d02bd4748b0d04773284d038f2e3428558fa6da5.jpg)  
 

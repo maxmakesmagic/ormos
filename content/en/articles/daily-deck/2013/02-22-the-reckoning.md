@@ -106,7 +106,11 @@ render_recovery:
   - Rest in Peace
   occurrences: 49
 ---
+<div class="drop-cap">
+
 I write all the decks for each week during the previous week. Right now, I'm on a plane on my way to [Pro Tour Gatecrash](/en/events/2013/ptgtc13/martell-calls-down-reckoning-at-pro-tour) in Montreal. 
+
+</div>
 
 One card, Boros Reckoner, has been on everyone's mind in the week leading up to the [Pro Tour](/en/events/2013/ptgtc13/martell-calls-down-reckoning-at-pro-tour), and this is the other deck I considered playing that used it. Some versions are much more focused on setting up a variety of combos with it, but this is a more traditional RWU Flash shell that incidentally incorporates Boros Reckoner. 
 

@@ -83,7 +83,11 @@ render_recovery:
   - Steel Wall
   occurrences: 47
 ---
+<div class="drop-cap">
+
 Both competitors managed to make it through fifteen grueling rounds of swiss plus their quarterfinals opponents to wind up here, flipping coins for thousands of dollars. Or they would be shortly anyway, as Mike Turian's W/r deck featured both Wirefly Hive and Goblin Archeologist. Aaron was pretty down on his deck entering the match, describing it as very bad, and explaining that he felt rather lucky just to be here.
+
+</div>
 
 ### Game 1
 

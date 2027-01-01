@@ -68,7 +68,11 @@ archive_source:
   sha256: a230afab43e5363ca89d721a23c1043e37d5a391b6b1b7feb2eb60a3ad4c4976
 render_recovery: []
 ---
+<div class="drop-cap">
+
 So have you [chosen a guild yet](https://web.archive.org/web/20120921000000/https://magic.wizards.com/en/articles/archive/quiz-2012-06-04)? Anyone who has read me talk about playing **Magic**, or follows me on any social media, should already know that I am soundly Simic (something that was reinforced when I took the test) and I have to wait until *Gatecrash* for my cards to arrive. That doesn't mean I will not be fighting ferociously on behalf of my guild when it comes time for [the Prerelease](https://web.archive.org/web/20120921000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/prerelease-facts). It will require collaboration with either Izzet or Azorius, but I am prepared to make that "sacrifice" and play [Island](https://web.archive.org/web/20120921000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)s come next Saturday. And if I am lucky, I might just have today's preview card in my Sealed Deck pool to help close out some tight matches.
+
+</div>
 
 We make a big deal about all sorts of rares, mythic rares, and even uncommons, like the cycle of Guildmages and Charms destined to have an impact on Constructed formats ranging from Block Constructed all the way to Legacy, but today I am here to talk to you about a seemingly innocuous card that is going to help you overload the competition. Or if you need more pinpoint control at a moment's notice, it can provide that, too. Ladies and gentlemen, allow me to present your new Limited best friend (for those of you playing blue anyway):
 

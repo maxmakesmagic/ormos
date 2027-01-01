@@ -84,7 +84,13 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://i.ormos.uk/d3/d0/d3d00b4facdccdbf4d8a5068b61e5e411a0d63a51d9794c9534b278e92f494ac.jpg)*Terry Soh, Master of the 2005 Invitational.*Malaysia's Terry Soh took the first [**Magic** Invitational](https://web.archive.org/web/20050527000000/https://magic.wizards.com/en/events/coverage/soh-rides-online-skills-victory) title for an APAC player when he beat Japan's Resident Genius Tsuyoshi Fujita in the finals at E3. For his efforts, Terry's Jin, Master of Disruption will be featured in an upcoming expansion of **Magic: The Gathering** -- joining past winners' cards, including [Meddling Mage](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage), [Voidmage Prodigy](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voidmage+Prodigy), and [Shadowmage Infiltrator](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadowmage+Infiltrator).
+![](https://i.ormos.uk/d3/d0/d3d00b4facdccdbf4d8a5068b61e5e411a0d63a51d9794c9534b278e92f494ac.jpg)*Terry Soh, Master of the 2005 Invitational.*
+
+<div class="drop-cap">
+
+Malaysia's Terry Soh took the first [**Magic** Invitational](https://web.archive.org/web/20050527000000/https://magic.wizards.com/en/events/coverage/soh-rides-online-skills-victory) title for an APAC player when he beat Japan's Resident Genius Tsuyoshi Fujita in the finals at E3. For his efforts, Terry's Jin, Master of Disruption will be featured in an upcoming expansion of **Magic: The Gathering** -- joining past winners' cards, including [Meddling Mage](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage), [Voidmage Prodigy](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voidmage+Prodigy), and [Shadowmage Infiltrator](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadowmage+Infiltrator).
+
+</div>
 
 “I was very happy to have the first APAC card ever printed," Soh said. "It certainly means a lot to our part of the globe here.”
 

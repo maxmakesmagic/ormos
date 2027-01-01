@@ -85,7 +85,11 @@ render_recovery:
   - Lord of the Pit
   occurrences: 3
 ---
+<div class="drop-cap">
+
  **Magic** Game Day whetted your appetite for *Tenth Edition*. Now that you have all these *Tenth* cards lying around—or you didn't make it to Game Day and you need to kick off your *Tenth Edition* collection with a bang—find yourself a *Tenth Edition* fat pack.
+
+</div>
 
 ![Tenth Edition Fat Pack](https://i.ormos.uk/a0/2e/a02e1f6c19aa0688de0c5b97aa06ff78b7bc55b9e8915bfdba370e4cba67c5ea.jpg)  
  *Tenth Edition Fat Pack contents* 

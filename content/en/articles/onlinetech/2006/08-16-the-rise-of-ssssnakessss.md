@@ -1630,7 +1630,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Greetings and welcome to the new incarnation of the Wizards ***Magic** Online* column, now on Wednesdays! As you probably know by now, Bennie Smith had to pass on the baton and I will be the one who picks it up. Bennie had been saying goodbye for a few weeks, but had never told you what was going to change, nor even who was going to take over this column or what the new angle was going to be. Those Wizards people like their surprises. I will tell you what's going to be different under my administration soon but first, a little about who I am. 
+
+</div>
 
 ![](https://i.ormos.uk/dd/7e/dd7e2b49d4eb0730bb9d68b48ebcad98ab52e3892c8940476a95809bdac92f39.jpg)
 

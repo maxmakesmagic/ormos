@@ -60,7 +60,11 @@ archive_source:
   sha256: 533d6147d20cfe62c82ce58a94630cfc6e94d92625e994edae06bd74df1e3dc2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Chris Rahn's mural from the *Alara Reborn* Fat Pack. Enjoy.
+
+</div>
 
   
  [![](https://i.ormos.uk/f1/69/f169af8cd64b6e924a91a06d1bc87f222739cb1acd4421485ab95cbd25edd19a.jpg)](https://i.ormos.uk/d4/4d/d44d701c5425ab2db6c608718de4ee666838c64ad96035de84b367faa69e0085.jpg) 

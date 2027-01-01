@@ -60,7 +60,11 @@ archive_source:
   sha256: e27085467b52346bb65b6d31ed88917aacab3a0b6e4203a7df64786e3fee4631
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let Pro Tour Statisician Richard Hagon be your guide through [**Magic** Weekend Nagoya](/en/events/2011/ptnag11/sharfman-masters-magic-weekend-nagoya), home of the second Pro Tour of the 2011 season. If you're not a regular reader of event coverage, this is a great starting place to learn the top players and storylines that have shaped this season. With exclusive player interviews, analysis of deckbuilding strategies, explanations of formats and the PT season, and much more, it's a cornucopia of information. 
+
+</div>
 
 **MAGIC WEEKEND NAGOYA** 
 

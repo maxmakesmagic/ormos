@@ -95,7 +95,11 @@ render_recovery:
 
 ### August 8, 1999: Kai Budde Becomes World Champion
 
+<div class="drop-cap">
+
 Ten years ago, the World Championship came to Japan for the first time, and Kai Budde took home the big prize. Meanwhile, the German National Team (led by German National Champion Marco Blume)made it to the finals before losing to Team USA (led by US National Champion Kyle Rose).
+
+</div>
 
 In the finals, Kai Budde took his Covetous Dragon deck and flattened Mark Le Pine's Ponza, 3-0.
 

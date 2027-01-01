@@ -134,7 +134,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Olivier Ruel tried to muster his best game face as he sat down to face Germany's Michael Diezel for Round 14. Was there some kind of history between the two? It is kind of hard to imagine since this was Diezel's first Pro Tour. He does attend European Grand Prix events so perhaps he could have run afoul of the Road Warrior at one of his many Grand Prix visits.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/31/f3/31f32991ad1561b0611e5c0517c6760a25e812c1155f956a81494a1db16fc32e.jpg"><br><i>Olivier swore vengeance. Very politely</i></td></tr></tbody></table>
 

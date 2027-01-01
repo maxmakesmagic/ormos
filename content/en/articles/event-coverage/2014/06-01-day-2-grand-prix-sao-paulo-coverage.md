@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/events/2014/gpsao14/sun_open.jpg)
 
+<div class="drop-cap">
+
 The sun has risen over a misty autumn morning here at Clube Athletico Juventus in São Paulo, Brazil. 315 teams began this tournament with hopes of becoming the next Team Grand Prix champions, but only 40 survived the cut to Day 2. Leading the pack are the trio of Lucas Esper Berthoud, Paulo Ricardo Cortez, and Walter Augusto Mechelewski Perez, the lone undefeated team. Snapping at their heels are the likes of Americans Armando Bulnes, Stephen Berrios, and Ian Farnung, as well as the strong Brazilian trio of Carlos dos Santos Esteves, Guilherme Merjan, and Tulio Jaudy, all sitting with one loss on the day. There are some other big names bringing up the rear, but still in the hunt, most notably the Argentinean powerhouses Sebastian Pozzo, Javier Luna, and Nicolas de Nicola, and the top Brazilian squad featuring Hall of Famer Paulo Vitor Damo da Rosa, (23) Willy Edel, and Allison Abe.
+
+</div>
 
 Today will consist of five more rounds of Team Sealed Deck featuring brand new decks and a new lease on life for players, like da Rosa and crew, who felt that their opens yesterday were... lacking. After those five rounds, the top four teams will be paired up for Team Booster Drafts, with the winners of each Semifinal match drafting one final time to determine the eventual winner.
 
@@ -116,7 +120,11 @@ Today will consist of five more rounds of Team Sealed Deck featuring brand new d
 
 *by Nate Price*
 
+<div class="drop-cap">
+
 When you think of Brazilian **Magic**, the first name that leaps to mind in most cases is the Hall of Famer Paulo Vitor Damo da Rosa. It's easy to understand why. His numbers have been astronomical and his rise meteoric. He absolutely dominated the Pro Tour and Grand Prix circuit like few players before him had. He is, in every sense of the phrase, a Hall of Famer.
+
+</div>
 
  
 
@@ -191,7 +199,11 @@ It really is as simple as that. All he asks is that players play more and contin
 
  
 
+<div class="drop-cap">
+
 Below you'll find the card pool handed to the trio of Lucas Esper Berthoud, Paulo Ricardo Cortez, and Walter Perez on Saturday. Little did they know that the builds they decided on for their three decks would help carry them to the top of the standings on Day 1. Now it's your turn. Take a look at the raw materials and see if you can find the undefeated decks hidden inside. We'll give you our heroes's solution later in the day.
+
+</div>
 
 [Fire up the Sealed Deck Builder and give it a go!](#)
 
@@ -211,7 +223,11 @@ Below you'll find the card pool handed to the trio of Lucas Esper Berthoud, Paul
 
  
 
+<div class="drop-cap">
+
 Round 9 begins with a look at our lone undefeated team in the tournament: Lucas Esper Berthoud, Paulo Ricardo Cortez, and Walter Augusto Mechelewski Perez. [You can see the Sealed Deck pool they used to build their winning decks here.](#1)
+
+</div>
 
  
 
@@ -398,7 +414,11 @@ The third game seemed to start well for Ristovsky. He stopped Farnung's early of
 
  
 
+<div class="drop-cap">
+
 I sat down with our Day 1 undefeateds, Lucas Esper Berthoud, Pablo Ricardo Cortez and Walter Perez to get some insight into their deckbuild. First I asked about how they came to the decision to split red. Paulo Cortez was quick to emphasize that that decision was the key to the entire build.
+
+</div>
 
  
 

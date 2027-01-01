@@ -66,7 +66,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Using the email link at the bottom, a reader by the name of Aleksi (KaiserMagus on **Magic Online**), submitted an awesome-looking Modern deck. Aleksi played a [Cruel Ultimatum](https://web.archive.org/web/20130718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Ultimatum)/[Mystical Teachings](https://web.archive.org/web/20130718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Teachings) deck to 4–0 in a Daily Event, and seeing as how I'm a big fan of both those cards, I decided to feature the deck. His postscript was what really sold me: 
+
+</div>
 
 > P.S. In case you were quick to dismiss the shameless request of spreading the word about my achievements, I played 2 [Cruel Ultimatum](https://web.archive.org/web/20130718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Ultimatum) and 2 [Mystical Teachings](https://web.archive.org/web/20130718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Teachings) in the list. Is that not the stuff Daily Decks are made of? 
 > 

@@ -96,7 +96,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 If you have been anywhere near Facebook, Twitter, or the various independent sites that focus on **Magic,** then you are probably already aware that the ballots for the 2010 class of the [**Magic** Pro Tour Hall of Fame](/en/articles/event-coverage/undated/tournaments-events-trading-card-game-magic-the-gathering-2) were sent out early this week. Judging by the early clamor, there are a couple of names new to the ballot that are slam dunks for inclusion alongside the likes of Jon Finkel, Bob Maher, Kai Budde and other past inductees. There does not, however, seem to be five new names—the number of votes each committee member receives—and that may open the door for some number of players who have been left out on past ballots to catch up this year. 
+
+</div>
 
 [![](https://i.ormos.uk/10/31/10316626ebc8a6e307298d62b825549a66881f241168639806887538934de5a7.jpg)](/en/articles/event-coverage/undated/tournaments-events-trading-card-game-magic-the-gathering-2)
 

@@ -71,7 +71,11 @@ archive_source:
   sha256: 9f377dd033415771abdaf287aaa6095476dd64172468d3d29625261aa22316ea
 render_recovery: []
 ---
+<div class="drop-cap">
+
 While we have not finished sorting through the names you all submitted, I am happy to announce that Ron Spencer, the artist chosen by you to illustrate \[Gazarsgo’s Plow\], has turned in his three sketches. Today, you will have a chance to look at all three and select the one you feel best fits the card.
+
+</div>
 
 Also, just to keep you all in the loop, the development team has playtested the card and costed it at ![3 generic mana](/assets/mana/colorless3.svg). At this cost, the card is being played in our Future Future League and the developers believe it’s going to be a tournament-worthy card.
 

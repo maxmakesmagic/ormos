@@ -564,7 +564,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 While it's common for Wizards to reprint toned-down versions of broken cards from **Magic**'s past, it's always a pleasure to see an upgrade to an old favorite. For today's *Mirrodin* preview, I get the pleasure of giving the [Single Card Strategy](https://web.archive.org/web/20050301090513/http://www.wizards.com/default.asp?x=mtgcom/columnarchive&column=SingleCardStrategy) treatment to the prodigal son of the *Exodus* set's Erratic Portal, Crystal Shard!
+
+</div>
 
 ![Crystal Shard](https://i.ormos.uk/ea/cc/eaccafd4f7b28b6cc83138202023dbb66068c954ebee4ea8320c87e929412da9.jpg)
 

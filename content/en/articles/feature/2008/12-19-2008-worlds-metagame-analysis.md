@@ -76,7 +76,11 @@ archive_source:
   sha256: c28d71c534035005cc074d33c2446791d75b66dff850f61a5ada5214e3f31f44
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Worlds 2008 featured more Constructed formats than we’re likely to see in a single event any time soon. With one-third of the Swiss dedicated to Extended and Standard each and the addition of the three formats featured in the team portion (Standard, Extended, and Legacy) all thrown together with more rounds of single elimination in both teams and Standard on Sunday, there were plenty of matches played with 60-card decks. We’re going to do a deep dive on the individual portions of the event, looking at both Standard and Extended extensively. 
+
+</div>
 
 In all cases throughout, mirror matches are ignored. By definition, they are a split and only serve to muddy the numbers. In doing this exercise, we are limited by the number of matches that were played. In some cases, this means that we do not really have enough information to form any conclusions about a given matchup. When this happens I will still display the data, but I will do my best to refrain from commenting on them. There were 29 distinct Standard decks, and 27 distinct Extended decks. During the tournament there were about 1,000 Standard matches. Since Extended served as the format for the final day, there were several players who were out of contention for anything and opted out of the tournament. As a result, there were about 25 percent fewer matches recorded. I’ll begin with Extended and conclude with Standard.
 

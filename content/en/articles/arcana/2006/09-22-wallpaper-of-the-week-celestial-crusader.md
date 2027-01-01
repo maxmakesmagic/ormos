@@ -79,7 +79,11 @@ archive_source:
   sha256: a349dfc683a30c497e34bda5b57b894c9db08879ce04f1336cb1618dcf141016
 render_recovery: []
 ---
-T this week's desktop wallpaper is Jim Murray's **Celestial Crusader** from the *Time Spiral* set. Enjoy.
+<div class="drop-cap">
+
+This week's desktop wallpaper is Jim Murray's **Celestial Crusader** from the *Time Spiral* set. Enjoy.
+
+</div>
 
 
 

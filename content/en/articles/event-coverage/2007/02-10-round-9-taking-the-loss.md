@@ -43,7 +43,13 @@ archive_source:
   sha256: ce41df2a7c4be4e199a792906b3b0d9f7e1b657702af7164cfd99ab2dc82de34
 render_recovery: []
 ---
-![](https://i.ormos.uk/11/79/1179f49e47267a50bfe14081cece9d5f7291e0eb727e8c648d4a212693eab594.jpg)*Mike Hron and Takuya Osawa are both undefeated heading into this round.*Coming into this round, Takuya Osawa is the last player with a perfect record (9-0), but two other players are undefeated with a draw at 8-0-1. Sebastian Thaler is one of those players, and Osawa's opponent Mike Hron of the U.S. is the other. Depending on how things play out, either of these players could potentially lead the standings as king of the hill after this match.
+![](https://i.ormos.uk/11/79/1179f49e47267a50bfe14081cece9d5f7291e0eb727e8c648d4a212693eab594.jpg)*Mike Hron and Takuya Osawa are both undefeated heading into this round.*
+
+<div class="drop-cap">
+
+Coming into this round, Takuya Osawa is the last player with a perfect record (9-0), but two other players are undefeated with a draw at 8-0-1. Sebastian Thaler is one of those players, and Osawa's opponent Mike Hron of the U.S. is the other. Depending on how things play out, either of these players could potentially lead the standings as king of the hill after this match.
+
+</div>
 
 ### Game 1
 

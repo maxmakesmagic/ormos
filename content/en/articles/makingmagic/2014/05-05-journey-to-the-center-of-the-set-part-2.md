@@ -77,7 +77,11 @@ archive_source:
 render_recovery: []
 display_title: <i>Journey</i> to the Center of the Set, Part 2
 ---
+<div class="drop-cap">
+
 Two weeks ago, [I started telling some card-by-card stories](/en/articles/makingmagic/2014/04-21-journey-to-the-center-of-the-set-part-1) about *Journey into Nyx*. I only got to G and thought maybe I'd just stop there, but then I realized, "Right, pattern completion; readers might get upset if I don't finish." So here is part number 2.
+
+</div>
 
  ![Grim Guardian](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Grim%20Guardian&options=)
 

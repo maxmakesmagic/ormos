@@ -68,7 +68,11 @@ archive_source:
   sha256: d779b2711e621b2ead55638cba2e0e060690af316381c62ddea82b3fd2cb2a3b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features *Saviors of Kamigawa* art by Matt Thompson: **Kataki, War's Wage**. Enjoy. 
+
+</div>
 
   
 

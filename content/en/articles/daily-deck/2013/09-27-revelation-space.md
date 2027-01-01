@@ -100,7 +100,11 @@ render_recovery:
   - Pithing Needle
   occurrences: 45
 ---
+<div class="drop-cap">
+
 Given that my favorite deck of the old Standard format is straight blue-white with four Sphinx's Revelations, it's probably not a big surprise that I'm starting there for new Standard. Josh Silvestri wrote an interesting article about week zero of Standard, and I liked the look of [the UW deck he posted there](http://www.channelfireball.com/home/silvestri-says-standard-week-zero/). 
+
+</div>
 
  ![Sphinx's Revelation](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Sphinx%27s%20Revelation&options=) 
 

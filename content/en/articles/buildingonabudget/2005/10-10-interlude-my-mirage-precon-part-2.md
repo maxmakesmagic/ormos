@@ -451,7 +451,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Howdy! A big thank you to everyone who provided feedback to me last week on [my initial *Mirage* preconstructed deck](/en/articles/buildingonabudget/2005/10-03-interlude-my-mirage-precon-part-1). As I requested, you not only thought about what cards do and don't fit into my deck, you also offered some really compelling reasons as to why. Of course, I couldn't take *everyone's* advice (which was sometimes contradictory), and I'm sure some of my decisions will rub some folks the wrong way. Still, almost every card I add (or ditch) today is a direct result of at least one reader's argument.
+
+</div>
 
 When I last left my half-formed preconstructed deck, these are the cards I had selected:
 

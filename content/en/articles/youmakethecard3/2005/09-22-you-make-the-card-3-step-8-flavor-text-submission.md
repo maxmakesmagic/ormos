@@ -70,7 +70,11 @@ archive_source:
   sha256: 8bb98d607258232530dc18936e629e0111368e18ac55978a5f204b2767d18bfa
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The votes are in and we have a name. You Make the Card #3 is now **Vanish into Memory**. Here's how the vote went:
+
+</div>
 
 <table><tbody><tr><td><b>Name </b></td>&#10;			<td><b>Votes</b></td>&#10;			<td><b>%</b></td>&#10;		</tr><tr><td>Vanish into Memory</td>&#10;			<td>3978</td>&#10;			<td>15.5%</td>&#10;		</tr><tr><td>Dust of Dreams</td>&#10;			<td>3491</td>&#10;			<td>13.6%</td>&#10;		</tr><tr><td>Wander in Dreams</td>&#10;			<td>3420</td>&#10;			<td>13.3%</td>&#10;		</tr><tr><td>Journey Through Dreams</td>&#10;			<td>3196</td>&#10;			<td>12.4%</td>&#10;		</tr><tr><td>Trial of Sands</td>&#10;			<td>2675</td>&#10;			<td>10.4%</td>&#10;		</tr><tr><td>Astral Pilgrimage</td>&#10;			<td>2560</td>&#10;			<td>9.9%</td>&#10;		</tr><tr><td>Dreamless Sleep</td>&#10;			<td>1882</td>&#10;			<td>7.3%</td>&#10;		</tr><tr><td>Somnomancy</td>&#10;			<td>1873</td>&#10;			<td>7.3%</td>&#10;		</tr><tr><td>Astral Sojourn</td>&#10;			<td>1480</td>&#10;			<td>5.8%</td>&#10;		</tr><tr><td>Tranceport</td>&#10;			<td>1174</td>&#10;			<td>4.6%</td>&#10;		</tr><tr><td><b>Total</b></td>&#10;			<td><b>25729</b></td>&#10;			<td><b>100.0%</b></td>&#10;		</tr></tbody></table>
 

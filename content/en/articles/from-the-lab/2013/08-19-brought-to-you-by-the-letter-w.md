@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Welcome, minions! This week at the Lab, I decided to do something a bit differently. There are thousands of unique **Magic** cards in existence, with names starting with every letter of the alphabet. X has the fewest with ten, and even Q has several dozen. Therefore, I decided to choose a letter at random, scour through some of the best cards beginning with that letter, and build a pair of decks around them. As you've probably realized by this point, the letter chosen was W. 
+
+</div>
 
 ### A Whole New World
 

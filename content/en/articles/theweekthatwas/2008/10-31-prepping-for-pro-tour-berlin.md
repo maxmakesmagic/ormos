@@ -181,8 +181,12 @@ Brian David-Marshall was en route to Pro Tour–Berlin over his usual deadline, 
 
 ![](https://i.ormos.uk/3e/7f/3e7f9090a12d8b7002f14bb076f73eeed8c8f776c00eb5adce8fe88abf8d27b3.jpg)
 
+<div class="drop-cap">
+
 Berlin. For a continent as old as Europe, it is rare for a city to have so much history above and beyond many of those around it. And yet, Berlin. What more can be said? The city virtually teems with historical significance, filled with museums, landmarks, and right down the middle of it all a memorial line that serves as a silent reminder of the wall that once defined the place. It makes sense, then, that the Pro Tour held within its confines would feature the Extended format.  
  After all, no other premier level format offers the same peek back through **Magic**'s history. With the Pro Tour just hours away from starting, players are busy shuffling their *Onslaught* sac lands, their duals from the *Ravnica* block. But, like Berlin, today's Extended is impacted by modern history as much as the true past. A host of cards from the past few sets, most notably *Shards of Alara*, are promising to re-shape even in this late hour how Extended will play out. Before we look at decks, however, it's important to examine two major changes that have happened to Extended since the last time we saw it.
+
+</div>
 
 ### The Changes
 

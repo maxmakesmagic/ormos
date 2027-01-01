@@ -71,7 +71,11 @@ archive_source:
   sha256: 0cf04442d8951c291ee0886760e1a35670d8e0c6ae5530c2f98c4a2d31afc0a4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 What do these *Tenth Edition* creatures have in common?
+
+</div>
 
 ![](https://i.ormos.uk/ce/9d/ce9db1db72e1a3455a1461815b4bde1b656404d36dcc9b28b96bf2e852baac28.jpg)
 

@@ -83,7 +83,11 @@ If Commander or Draft aren't your thing, but Standard and Modern aren't either, 
   
   
 
+<div class="drop-cap">
+
 Over time, everything changes. 
+
+</div>
 
 While I shared some personal changes during Transformation Week, and hinted at ongoing evolution that had been fruitful during the second Feedback Week, there's a much larger issue hidden in any consideration of "Where are we now?"
 

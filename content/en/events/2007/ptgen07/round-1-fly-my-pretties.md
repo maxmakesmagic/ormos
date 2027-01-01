@@ -88,7 +88,11 @@ render_recovery:
 ---
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/d1/dc/d1dcb55fe86cbf5770beaa4a839117060cf01b410ecebdf1beba67417069b443.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Olivier Ruel makes his return to the Tour.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
+<div class="drop-cap">
+
 There were a couple of pros who didn't make it to Worlds in Paris but who have **Magic**ally returned to the world of **Magic**al cards this season in Geneva, just the other side of the French border. Olivier Ruel has returned from his DCI suspension from last season, still with enough points to be level 4, while Sam Gomersall of England has simply taken the time to renew his passport and is back playing on the Pro Tour despite describing this event as "my prerelease," having not drafted *Planar Chaos* before this weekend and drafted *Time Spiral* a total of 6 times, including a Grand Prix and a Pro Tour.
+
+</div>
 
 The first game saw a mulligan from Sam on the draw, but it was him that put on the early pressure, curving out nicely with Gemhide Sliver into Herd Gnarr, followed by Scarwood Treefolk, to get in some early damage. Meanwhile Olivier missed an early land drop and only had a Sinew Sliver actually *in play*. He did have two Ivory Giants for turns one and three suspended, but in the face of a concerted attack, it looked that the gradually growing board of white monsters he was building might not simply be able to run in when they came out. 
 

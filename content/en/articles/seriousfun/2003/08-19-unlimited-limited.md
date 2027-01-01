@@ -76,7 +76,11 @@ archive_source:
   sha256: dd87c1677830ce33717dddd237e86472da05e70ed3592c84d5212d54e0982283
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Reader response to the [article two weeks ago](/en/articles/seriousfun/2003/08-05-before-you-bust-those-packs) on limited formats was very strong and positive. In addition, I got many emails from readers who wanted to point out additional formats for consideration. I don’t often do follow-ups based on reader feedback – it feels too much like making you all write my columns for me! – but in this case, I think I’d be doing other readers a disservice by *not* passing a few of these on.
+
+</div>
 
 ### Conspiracy Re-Check
 

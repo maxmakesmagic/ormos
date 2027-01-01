@@ -93,7 +93,11 @@ render_recovery:
 ---
  ![Sengir_Vampire](https://i.ormos.uk/42/3a/423a145b198d7d77fccf26c02fd6443b418215afc0a6ed264f6957388e206904.jpg)
 
+<div class="drop-cap">
+
 Vampires have class. It's their defining feature, at least in modern vampire literature. It is frequently true of **Magic**'s Vampires as well, although that hasn't always been the case. The original Sengir Vampire was depicted as a hairless, monstrous predator, reaching out to suckle from a throbbing vein—more Max Schreck and less Bela Lugosi, in other words.
+
+</div>
 
 You could argue—and I would—that the character who brought class to **Magic**'s Vampires was Baron Sengir, revealed in *Homelands* as the source of the mysterious name of Alpha's only bloodsucker. **Magic**'s Vampires have explored both ends of that spectrum, from Skyshroud Vampire to Szadek, Lord of Secrets, but the Baron himself remains the very icon of vampiric charm in **Magic**.
 

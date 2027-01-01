@@ -68,7 +68,11 @@ archive_source:
   sha256: 7735ec81c2cae4078237a0ec87e9404991e9d9e99691bec9aac683d69d2bc29f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to the new world of **Magic** premier play. The first three months of the 2012 season feature the first Pro Tour of the year and 15 Grand Prix spread across eight countries—and that's just a portion of the 2012 schedule! 
+
+</div>
 
 ![](https://i.ormos.uk/cb/89/cb89eb37f94812126d2f666079531546c699dab7d05a8a7581db9575a7617724.jpg) 
 

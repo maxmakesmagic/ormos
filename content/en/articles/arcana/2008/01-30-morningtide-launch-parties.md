@@ -86,7 +86,11 @@ render_recovery:
   - Earwig Squad
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The Promocorder's on the fritz, so let's just get straight to it. Here's the foil [Earwig Squad](https://web.archive.org/web/20080130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earwig+Squad) you'll get for participating in *Morningtide* Launch Parties February 1-3:
+
+</div>
 
 ![Earwig Squad: In Foil!](https://i.ormos.uk/94/21/942160b91ed3c2cca00fb51f1c038872218bc8074aa9729d5600a11179cf1f39.jpg)
 

@@ -622,7 +622,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Breaking things. It's been a hobby of mankind for about five seconds longer than creating things has. We strive to break records—As you no doubt remember, Mark Gottlieb set the underwater violin-playing record in 1975. (A funny guy, Mark played Handel's Water Music.) We break the speed limit. We try to break up that hot girl from her unworthy, no-account, rich, successful, handsomer-than-you boyfriend. Then, when we fail to do so in spectacularly humiliating fashion on stage in front of the whole auditorium, we break into tears. (That's a universal experience, right?) Tennis players break serve. You can't make an omelet without breaking a few eggs. Stage actors and loan sharks break a leg. Spring break, coffee break, and bathroom break are all festive yearly occurrences. I have a mental breakdown about once a week. And, of course, sometimes we break cards.
+
+</div>
 
 ### Masking Tape
 

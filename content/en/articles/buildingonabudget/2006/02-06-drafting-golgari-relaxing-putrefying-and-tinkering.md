@@ -92,7 +92,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Greetings, **Magic** citizenry! 
+
+</div>
 
 For as long as I've written **Magic** articles, I have worked a corporate day job for Sun Microsystems (this may be news to all of you who assumed I was a Wizards employee). After eight years, I've resigned from Sun to take the job as Director or Leadership and Organization Development at Taco Bell. That's right: I have a Ph.D. and I work for Taco Bell. I've already heard enough Chihuahua, "Yo Quiero," "Run For The Border," "I'm full!" and "Think Outside The Bun" jokes to last me a lifetime, but I suppose it comes with the territory. 
 

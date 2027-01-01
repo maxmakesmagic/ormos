@@ -424,7 +424,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Let's jump right in! Here's what you chose in [last week's](/en/articles/intotheaether/2004/11-16-into-the-dungeon) “Constructing Preconstructed” polls:
+
+</div>
 
   
 

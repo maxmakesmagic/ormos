@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Howdy folks, and welcome back to this wacky laboratory of **Magic**. Today, fresh off my [exhausting pass](https://web.archive.org/web/20091008000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ftl/58) through the commons of *Zendikar*, I'm here to take my true first look at the set. And boy, does it deserve a look or two! There are multiple cards brimming with Johnnyness in the set, so much so that I almost can't wait for a non-theme week to dive into them. (Me, yearning for a non-theme week? Scandalous!)
+
+</div>
 
 This week isn't that week however, as it carries with it the theme of landfall. Landfall is the major ability word at play in the plane of *Zendikar*, and thus it makes sense that we have a whole theme week devoted to it. Injecting a bit of my personal opinion here for a second: I think landfall is great. It's a mechanic that relies on something entering the battlefield to produce a different effect, a process that houses many different sorts of interactions.
 

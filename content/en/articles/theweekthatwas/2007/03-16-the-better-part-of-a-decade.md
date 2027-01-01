@@ -76,7 +76,11 @@ archive_source:
   sha256: cb710789c9bfa148ecc9318c44ac1b429b96eb5b68b39ea9febf44e518ac7660
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This past weekend was a pretty odd one as far as Grand Prix coverage goes. Of course this past weekend was not your run of the mill Grand Prix. Part of the tournament experience in Amsterdam was the celebration of the first Grand Prix in Amsterdam some 508 weeks prior. Despite being at the epicenter of the [major-tournament debut of Two-Headed Giant](/en/articles/event-coverage/undated/amateurs-annihilate-amsterdam-2) being dropped on the **Magic** community with a 1300-plus explosion of players, I had history on my mind instead of delving into the new intricacies of 2HG.
+
+</div>
 
 At some point my weekend plan turned into a piece of investigative journalism as I tried to uncover the format of the original event. Everyone pretty much agreed that the event was Standard and everyone remembered that it was some variant of Standard – then called Type II – from the previous season. Players – some of whom were currently grappling with three different formats over four weeks of events – had a hard time recalling the exact details. I assumed early on that meant it was the Pro Tour-New York 1 format, which called for players to use five cards from each legal Standard expansion.
 

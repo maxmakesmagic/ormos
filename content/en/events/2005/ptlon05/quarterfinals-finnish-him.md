@@ -430,7 +430,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Before the match started, Tomi Walamies shared his memories of previous encounters with countryman Antti Malin.
+
+</div>
 
 "The first time I ever played Antti Malin was at Friday Night Magic in 1998, where I was beating him pretty badly with my Draw, Go deck," recollected Walamies. "The next day I played in a prerelease and lost in the first round because my deck was terrible. I even threw the deck in the trash, it was so bad. I told the Tournament Organizer to drop me from the tournament, but he thought I was kidding. 
 

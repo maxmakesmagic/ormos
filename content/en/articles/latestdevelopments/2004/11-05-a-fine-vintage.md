@@ -602,7 +602,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/21/24/21245249ecd94ea47ed541e8d5c9456ce18a19671edf12e52a7f03c61331ebfb.jpg)
 
+<div class="drop-cap">
+
 A couple weekends ago, Star City Games--a store in Roanoke, Virginia and home to a popular **Magic** website--held a Vintage “Five Proxy” tournament in nearby Richmond. The store owner, Pete Hoefling, thought it would be cool to have a member of Wizards R&D in attendance, so he contacted Randy Buehler to see if anyone was interested. Randy had just become a father, so he asked me if I was interested. I in fact was, being a closet Vintage fan, and Pete and Randy made arrangements for me to appear at the event.
+
+</div>
 
 The fact that I got to go was rather remarkable, considering our strong company stance against proxy cards here at Wizards of the Coast. My presence was not meant to endorse the use of proxies, but rather to research the phenomenon of the proxy Vintage scene, check on the concurrent States Standard tournament while I was there, and talk to as many players, dealers, and collectors as were willing to chat about whatever was on their minds.
 

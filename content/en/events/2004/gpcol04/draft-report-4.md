@@ -113,7 +113,11 @@ render_recovery:
   - Vex
   occurrences: 68
 ---
+<div class="drop-cap">
+
 Bob Maher, "The Great One," has a multitude of high tournament finishes - he won Pro Tour Chicago 1999, among other impressive finishes, and can often be found near the top of the standings. He is 9-2-1 going into this draft, and needs to win out to have a chance at top 8.
+
+</div>
 
 His first pack offered him the choice between Soul Nova, Pyrite Spellbomb and Fangren Hunter. Bob took the full time available to make his decision, finally abandoning the green card in favor of the Pyrite Spellbomb. His next pack offered no good red cards, but had Skyhunter Patrol, Raise the Alarm, Bonesplitter, Predator's Strike, and One Dozen Eyes, and Bob took the equipment.
 

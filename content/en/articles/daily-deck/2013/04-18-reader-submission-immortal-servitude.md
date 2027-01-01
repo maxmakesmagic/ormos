@@ -96,7 +96,11 @@ render_recovery:
   - Witchbane Orb
   occurrences: 43
 ---
+<div class="drop-cap">
+
 Craig Wescoe was the first person who seriously suggested building an Immortal Servitude deck in Standard to me, but he was mostly interested in returning a lot of one-mana Humans with Champion of the Parish to create a huge creature. Since then, many others have suggested Immortal Servitude for two as a combo engine with Blood Artist and Cartel Aristocrat or Bloodthrone Vampire. 
+
+</div>
 
  ![Immortal Servitude](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Immortal%20Servitude&options=) 
 

@@ -89,7 +89,11 @@ render_recovery:
   - Selesnya Charm
   occurrences: 25
 ---
+<div class="drop-cap">
+
 Yesterday, [we featured](/en/articles/daily-deck/2012/10-04-overpopulation) a Trostani, Selesnya's Voice Commander deck in honor of it being Selesnya Week here on DailyMTG. Today, I wanted to keep in theme, but instead take a glance over at Standard. Last weekend, the *Return to Ravnica* Prerelease took place. That meant there was little room for Standard to be had, so we don't have any tournament results to work off of. That said, brews around the world are still being had in anticipation of *Return to Ravnica* making its way into Standard and, today, we are going to feature just that. 
+
+</div>
 
  ![Deadbridge Goliath](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Deadbridge%20Goliath&options=) 
 

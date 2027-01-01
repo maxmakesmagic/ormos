@@ -63,7 +63,11 @@ archive_source:
   sha256: 6cec0d45a07a27e62b6db1662eabaee68927807096f631c52dc606f92e7752fc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Former Player of the Year (2011) Owen Turtenwald won [Grand Prix Washington DC](/en/events/2013/gpwas13/turtenwald-finally-triumphant-in-d-c) last weekend, beating a tough Top 8 that included Top 25 players Craig Wescoe and Sam Black, as well as longtime pro Andrew Cuneo. The best part of this story, though, is that DC was Owen's first GP win but his *thirteenth* Top 8 appearance, demonstrating that, in **Magic**, you should never give up! Congratulations, Owen! If you're inspired by Owen's perseverance and want to join him in the pro ranks, you can get your start at a local PTQ, which you can find with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#bog)! Good luck; have fun!
+
+</div>
 
 *   **Grand Prix Washington DC (Legacy)**
 

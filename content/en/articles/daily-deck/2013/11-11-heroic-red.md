@@ -95,7 +95,11 @@ render_recovery:
   - Skullcrack
   occurrences: 36
 ---
+<div class="drop-cap">
+
 I've lost to Dragon Mantle before, but not usually in Standard. When I played against Tom "The Boss" Ross on **Magic Online**, Dragon Mantle and Titan's Strength were cast, and I did in fact lose to them. That intrigued me enough to get his list, which he even ended up taking to 1st place at a [StarCityGames](http://www.starcitygames.com/) Invitational Qualifier. 
+
+</div>
 
  ![Akroan Crusader](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Akroan%20Crusader&options=) 
 

@@ -60,7 +60,11 @@ archive_source:
   sha256: c803cadfc8d1ab1b828b4a1c1c222b42853525b5d769a84ac9dae32107cafb72
 render_recovery: []
 ---
+<div class="drop-cap">
+
 How would you like to see some sketches from *Avacyn Restored*? You would like that very much! So here we go! Just move your mouse over each sketch to see the final version of the art. Then you can move your mouse back and forth quickly to get a neat strobing effect.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/976_entreattheangels_sketch.jpg)
 

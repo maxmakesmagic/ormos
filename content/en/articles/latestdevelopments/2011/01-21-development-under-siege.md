@@ -115,7 +115,11 @@ render_recovery:
   - Day of Judgment
   occurrences: 43
 ---
+<div class="drop-cap">
+
 Hello, and welcome back to the first week of *Mirrodin Besieged* previews. First, I'll introduce you to the development team.
+
+</div>
 
   
 

@@ -94,7 +94,11 @@ render_recovery:
   - Jace, the Mind Sculptor
   occurrences: 7
 ---
+<div class="drop-cap">
+
 When talking about **Magic**, it is VERY easy to get caught up in jargon and specialized terminology that can go over the head of newer (and sometimes even not-so-new) consumers of content. It is one of the reasons we try very hard (and are not always successful) to not just reference board sweepers as "wraths" and spells that generate more mana than they cost to cast as "rituals." Players who have been playing **Magic** since Standard was called Type 2 know that Wrath of God and Dark Ritual are iconic spells that have become descriptive of similar spells that have come in their wake. Newer players may not have even seen a "ritual," and the only "wrath" they know is Supreme Verdict. (I am still waiting for that back-aching, "get off my lawn" moment when some young player references a Wrath of God as a "verdict.") 
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Wrath of God" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Wrath%20of%20God&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Dark Ritual" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Dark%20Ritual&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

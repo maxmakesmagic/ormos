@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 This story could easily begin back in 1995, some seventeen years ago, at the end of a wintry trek in the deep snow across New York City, with Michael "Loco" Loconto and his sixty-two-card [Blinking Spirit](https://web.archive.org/web/20121004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinking+Spirit) deck, staring across the table from proto-Selesnya champion Bertrand Lestree, the fiery Frenchman and his ErhnamGeddon deck...
+
+</div>
 
 <table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Erhnam Djinn" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Erhnam+Djinn"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Armageddon" src="https://i.ormos.uk/99/48/9948575d3a03b391e675bc1395aec70777e19c5d00f4bcbaf09ef69959901db8.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 

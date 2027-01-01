@@ -43,7 +43,11 @@ archive_source:
   sha256: 387b4895cd88a4e944b08741aa9a6bc3ad5b259627944805884684bb6c049f22
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Both of the players sitting down to face off in the first round of Day Two have racked up a Pro Tour Top 8 this season. The Netherlands' Frank Karsten got his the last time he was in Japan when he reached the Sunday stage in Nagoya, clutching his draft list for the final Rochester Draft Pro Tour -- the last individual Rochester Draft Pro Tour, anyway. Rising Japanese star Tomohiro Kaji earned his moment in the spotlight as a member of One Spin during Team Rochester in Pro Tour-Atlanta. His teammates were Kenji Tsumura and Tomoharu Saito.
+
+</div>
 
 ![](https://i.ormos.uk/38/35/3835870856f1e06eb9861c351097730deb4971b11e146d3b36ca36fdf041d51b.jpg)*Frank Karsten, not as evil as he looks.*
 

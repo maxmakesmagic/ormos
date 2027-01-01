@@ -148,7 +148,11 @@ render_recovery:
   - Slith Firewalker
   occurrences: 1
 ---
+<div class="drop-cap">
+
 This article is a complete change of pace from my normal routine. I'm switching from dry, defensive rambling to something akin to humor. Hurray!
+
+</div>
 
 As developers, we tend to come up with lots and lots of cards on the fly. Something doesn't work right, make up a replacement. Environment needs a way to deal with enchantments, make something up in a meeting. Of course, not everything we come up with is usable in real **Magic** sets, and a good chunk of it isn't even suitable for printing in an *Un*\- set! Today I'm going to show you a few of these cards that could never be, stuff that my coworkers and I created in fits of madness during our many hours of development.
 

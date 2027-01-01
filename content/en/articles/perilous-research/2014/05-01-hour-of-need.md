@@ -106,7 +106,11 @@ render_recovery:
   - Unflinching Courage
   occurrences: 136
 ---
+<div class="drop-cap">
+
 Those who know me well have been hounding me to work on a deck that includes Sage of Hours, an exciting new card from *Journey into Nyx*. My absolute favorite thing to do in **Magic** is take extra turns. Today, we'll be building the best Sage of Hours deck we can for the new Standard format. 
+
+</div>
 
  ![Sage of Hours](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Sage%20of%20Hours&options=) 
 

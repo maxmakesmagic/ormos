@@ -68,7 +68,11 @@ archive_source:
   sha256: ecf7ee53ee47ee4e224ef4686dfe44f88063ed9480570eb1034aa85822c24b30
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to a macabre edition of Sketches! Today, we're taking a look at [Wretched Banquet](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wretched+Banquet). Those of fragile and weak constitutions might want to steel themselves for a challenge.
+
+</div>
 
 ### Artist Portfolio
 

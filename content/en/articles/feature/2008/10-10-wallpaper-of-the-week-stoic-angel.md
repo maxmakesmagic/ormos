@@ -60,7 +60,11 @@ archive_source:
   sha256: 083cb0ade687071f702085f26655c9c3a6ebabb94a9440cce2a3f65f5fa93014
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Jason Chan's **Stoic Angel** from the *Shards of Alara* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/16/44/1644d3382e18da32ec8e69f6211a7c7d6397335fb9ea9219f563937f3a077f5b.jpg)
 

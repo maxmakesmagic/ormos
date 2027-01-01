@@ -47,7 +47,11 @@ render_recovery: []
 
 ![](https://i.ormos.uk/2c/1b/2c1b54b35b6b1860eb8fc6e5d46f0d22ab114ac8d895d870a3ddb07fc0cb5b5c.jpg)
 
+<div class="drop-cap">
+
 Feature match cent pour cent francais dans cette quatrieme ronde entre deux joueurs qui rentrent alors dans le tournoi. Amiel Tenenbaum est un habitue des tetes d'affiches et s'est forge ces dernieres annees une reputation internationale. Grace a ses splits avec Jose Barbero, il est le second francais a avoir remporte les plus d'argent en tournoi en 2003. Antoine Menard, plus regulier et habitue des tops 64 em pro tour est quand a lui meconnu hors de nos frontieres mais toujours craint par ses compatriotes.
+
+</div>
 
 Amiel parlant beaucoup, il m'est helas impossible d'enumerer toutes les conneries qu'il dira au cours de cette partie. Concentrons nous donc sur le jeu uniquement. Apres 11 parties de test, c'est Antoien aui menait 6victoires a 5. Ici, malgre un bon petit depart,t3myr enforcer, la tendance semble se confirmer. Apres avoir joue arrest sur le 4/4, Antoine enchaine avec un Mind's Eye actif des le tour 5 grace a une paire de myrs. Le plus embetant pour Amiel, a ce moment de la partie, ce n'est pas vraiment que son super depart ait ete arrete, ou qu'il ne tire tellement rien, ni meme qu'Antoine se developpe infiniment plus vite puisque piochant deux cartes par tour. Non en fait c'est un peu tout ca a la fois. Et puis quand Amiel se prend a esperer apres que Bosh eu rejointLooming Overguide et Atog en defense, Antoine joue Regress sur Atog puis Dominance sur Bosh.
 

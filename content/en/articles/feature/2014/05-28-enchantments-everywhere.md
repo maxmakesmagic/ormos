@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 For most players at the Pro Tour, a very important goal is reaching the Top 25. Finishing in the Top 25 gives you an invitation to the next Pro Tour and a good shot at reaching the Silver, Gold, or Platinum levels in the Pro Players Club. At [Pro Tour *Journey into Nyx*](https://web.archive.org/web/20140528000000/https://magic.wizards.com/en/events/coverage/chapins-journey-takes-him-pro-tour-title), Franck Dubus finished in 17th place, giving him an invitation to Pro Tour **Magic** 2015 later this year. 
+
+</div>
 
 ![Doomwake Giant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doomwake+Giant)
 

@@ -96,7 +96,11 @@ render_recovery:
 
 <table><tbody><tr><td>&#10;			<p><br>&#10;			• Building on a Budget is dedicated to making decks that cost 30 tickets or less on <b>Magic</b> <i>Online</i>. Weekly deck testing is done using <b>Magic</b> <i>Online</i>.<br><br>&#10;			• This week's format? Standard. This includes 9th Edition, <i>Ravnica</i>, <i>Guildpact</i>, <i>Dissension</i>, <i>Coldsnap</i>, and <i>Time Spiral</i>.<br><br>&#10;			• This is part two of two of the revisit to the Rakdos deck. The goal of this evolution is to make a deck that can compete at Friday Night Magic…on a budget! This means sideboards, main deck, and the whole kit and caboodle!</p>&#10;			</td>&#10;		</tr></tbody></table>
 
+<div class="drop-cap">
+
 Welcome back to Building on a Budget! In [last week's article](/en/articles/buildingonabudget/2007/02-12-back-to-the-rak-part-1-of-2), I took my old Rakdos Control deck and tweaked it with several *Time Spiral* cards. At the end of last week's article, I made the decision to take Back to the Rak from the casual to the tournament room of **Magic** *Online*. What does this mean for the evolution of this deck?
+
+</div>
 
 > 1.) The competition will be a lot stiffer in the competitive room. This is where people go to test their Pro Tour Qualifier and Friday Night Magicdecks. In general, the people in the competitive room are there to win, and it tends more towards Spikes than towards Timmies or Johnnies (although not exclusively!)  
 >  2.) Instead of single games, full matches of best two-out-of-three are more typically played in the tournament room. It's not enough to win just the first game - I have to be able to take two games in a set to walk away with a winning record.  

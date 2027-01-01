@@ -62,7 +62,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/42/e1/42e1f0acbc2b88cd6ee365628fd1f55ddbf148ccac4249685efe36399b6f2f49.jpg)
 
+<div class="drop-cap">
+
 On August 8th at 10 am, Magic Players at Gen Con will become game poachers and turn their sights on the legendary Uktabi Kong. 
+
+</div>
 
 The [**Magic** Community Labs program](/en/articles/arcana/2010/06-07-magic-community-labs) yielded some really exciting formats and after reviewing them, our R&D department has declared [Uktabi Kong](https://web.archive.org/web/20100804000000/http://community.wizards.com/magicthegathering/go/thread/view/93421/25070453/Powerstone) (formerly Powerstone) the winner! They had to tweak it a bit to make sure it would work in a sealed tournament at Gen Con, and gave it the face of a huge Orangutan, but the soul of the thing is straight from the Magic Community Labs.
 

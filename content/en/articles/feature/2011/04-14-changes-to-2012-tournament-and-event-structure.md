@@ -76,7 +76,11 @@ archive_source:
   sha256: 916cf89d7b6ccbb7e067eda8a60451c3c485dd1e9fd67d107036e2beee8a37a7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 M**agic: The Gathering**'s organized play offerings will be undergoing some changes in 2012. These modifications will affect programs at Wizards Play Network locations all the way up to the Pro Tour, providing more opportunities to play at many levels.
+
+</div>
 
 Starting in 2012, the number of large-scale tournaments will increase significantly. Our goal is to double the number of Grand Prix offered next season, putting our 2012 target at approximately 40 events around the world. This also allows us to add events in cities and countries that haven't typically hosted Grand Prix in the past. An important part of building the global **Magic** community is providing the chance for more players to participate in large-scale **Magic** events, and the success of the current Grand Prix program is great proof that the player base is hungry for more. When a Grand Prix comes to your area, it's a can't-miss event for all **Magic** players.
 

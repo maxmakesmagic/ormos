@@ -110,7 +110,11 @@ render_recovery:
   - Serra Angel
   occurrences: 38
 ---
+<div class="drop-cap">
+
 The reprints in ***Magic** 2012* have inspired lots of discussion among the **Magic** community. Cards like Solemn Simulacrum and Grim Lavamancer have already made their mark on competitive Standard. For some others, like Zombie Infestation and Smallpox, revealing them got players excited, but the role that they will play is not yet clear. A few have received a more mixed reaction; in particular, I have seen feedback from some players that they would have preferred new cards instead of having the Titans and the dual lands from ***Magic** 2010* come back.
+
+</div>
 
 ![](https://i.ormos.uk/83/71/83716e46b2c23c9ece4c96aa25eac3fbf8b6414e0dccccdbb35d43ff99d9dc0f.jpg) 
 

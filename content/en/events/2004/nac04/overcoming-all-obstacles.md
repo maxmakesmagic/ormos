@@ -46,7 +46,11 @@ render_recovery: []
 ---
 ### The Mike Olivson Story
 
+<div class="drop-cap">
+
 Mike Olivson's claim to Magic fame is his casual Magic column in **Mage** magazine. Although Mike is a competitive player, he never made Top 8 of a PTQ before, so when he qualified for the North American Challenge, he was ecstatic. There was only one problem. Mike is a practicing orthodox Jew, and the finals were on Saturday.
+
+</div>
 
 <table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/nac04/aOlivson.jpg"><br><i>Mike Olivson</i></td></tr></tbody></table>
 

@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
-T this week's desktop wallpaper is Wayne Reynolds's **Brute Force** from the *Planar Chaos* set. Enjoy.
+<div class="drop-cap">
+
+This week's desktop wallpaper is Wayne Reynolds's **Brute Force** from the *Planar Chaos* set. Enjoy.
+
+</div>
 
   
 

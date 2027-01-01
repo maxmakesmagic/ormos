@@ -70,7 +70,11 @@ archive_source:
   sha256: f2e34cd5150d0a247c280b4b731a5f38fce018e4be571302a2cfdaa43129520c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You'd probably like to see the promo cards associated with the release of ***Magic** 2013*, wouldn't you? If the answer is somehow "No," then look away! It may already be too late! Because those promo cards are coming right now!
+
+</div>
 
 ![](https://i.ormos.uk/df/24/df24705e7a2e3653b665dab901d314b690697b386abda04bcd73a946d481e704.jpg)  
 

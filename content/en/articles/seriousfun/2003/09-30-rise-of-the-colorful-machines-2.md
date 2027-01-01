@@ -393,7 +393,11 @@ render_recovery:
 ---
 ### "Chuck" pumps iron
 
+<div class="drop-cap">
+
 L[ast week](/en/articles/seriousfun/2003/09-23-the-hall-monitor-returns) (and next week, and three weeks from now), I have an article that's a bit longer than usual. Consider this week a balancing cosmic effect!
+
+</div>
 
   
 

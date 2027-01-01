@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 9
 ---
+<div class="drop-cap">
+
 This is the part where I usually post the breakdown of all the States (or Regionals, or the PTQs of the week) with different icons, blue and white boxes ... stuff like that. But in this case, it would be either too boring or just plain depressing. (Two large tournaments held elsewhere recently tell a slightly different story ... but we'll get to that.)
+
+</div>
 
 ![](https://i.ormos.uk/74/ad/74ad22b4960e61d1ff2c35b1aa95d7a39027d31adf81a505c4800c3462ce3714.jpg)  
 

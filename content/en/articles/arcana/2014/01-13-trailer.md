@@ -60,7 +60,11 @@ archive_source:
   sha256: 10d28f16303f7e421cbb3a2d17079b717b8feabad43fa7fbcacf790d374b412a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Today we begin the roll out for **Magic**'s next set: *Born of the Gods* and with that comes today's reveal of the set's trailer. Embedded below is the English version, but after that you will find links to the translated versions of the video.
+
+</div>
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)[.](http://www.youtube.com/embed/SfHuYo9Hw1Q)
 

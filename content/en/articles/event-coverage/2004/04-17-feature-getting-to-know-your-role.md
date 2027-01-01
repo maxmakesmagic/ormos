@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/ee/3d/ee3d67026ff9170f523f35995e103aee41908f843cea5636921d425beb0265ad.jpg)
 
+<div class="drop-cap">
+
 Scanning the team list reveals few surprises. German team, German team, French team, Dutch team, German team, New Zealand team, German team…
+
+</div>
 
 Whoa, whoa right there!
 

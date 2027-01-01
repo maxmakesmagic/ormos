@@ -492,7 +492,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Here's a brainteaser for you: If an expensive creature becomes cheaper to play, is it still an expensive creature? The past couple of weeks, I've been previewing cards that facilitate playing high-cost creatures. Two weeks ago, I showed how Dragon Breath would reward your mana-intensive creatures. Last week, I gave you a peek at Upwelling, a card that lets you save your mana until you can afford a gargantuan spell. This week, let's take the direct route. How about if creatures that cost a lot just didn't cost a lot? 
+
+</div>
 
 ![Krosan Drover](https://i.ormos.uk/3e/b0/3eb0a7d2951bd7d49b1e1f2cdc9c9eed3f98e18ba827a2bb0fe862144bd49077.jpg)
 

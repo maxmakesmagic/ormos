@@ -81,7 +81,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I was asked to take part in a secret and ominous **Magic** tournament at the Wizards of the Coast headquarters in Renton, Washington. I didn't know exactly what was going to happen, but when the powers that be ask me if I want to draft, I have a personal rule of always saying yes. 
+
+</div>
 
 This differs very little from my other personal rule of saying yes anytime anyone asks me to draft.
 

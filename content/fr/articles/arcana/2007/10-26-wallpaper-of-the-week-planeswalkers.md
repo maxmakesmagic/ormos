@@ -63,7 +63,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 Découvrez pour votre ordinateur les 5 Arpenteurs, illustrés par Aleksi Briclot. Enjoy.
+
+</div>
 
   
 

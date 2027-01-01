@@ -88,7 +88,11 @@ render_recovery:
   - Zealous Conscripts
   occurrences: 24
 ---
+<div class="drop-cap">
+
 Congratulations to Jon Bolding, your Grand Prix Charleston champion. You can find complete coverage of [Grand Prix Charleston](/en/events/2012/gpcha12/bolding-thunders-to-victory-in-charleston) on the official event coverage page. 
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h2>Jon Bolding</h2>

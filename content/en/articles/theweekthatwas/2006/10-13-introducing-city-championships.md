@@ -428,7 +428,11 @@ render_recovery:
   - Wormwood Dryad
   occurrences: 1
 ---
+<div class="drop-cap">
+
 If you scoured through the 2007 edition of the [**Magic: the Gathering** Premier Event Invitation Policy](/en/articles/event-coverage/2006/09-14-magic-the-gathering-2007-premier-event-invitation-policy-released), you may have noticed the following section lurking beneath the entries for World Championships, National Championships, and Regional Championships:
+
+</div>
 
 >  ***15\. CITY CHAMPIONSHIP TOURNAMENTS***  
 >  *City Championships are a series of store-based tournaments held in some countries. City Championships are held over the course of a City Championship season. Each designated city culminates with a City Championship Final.* 

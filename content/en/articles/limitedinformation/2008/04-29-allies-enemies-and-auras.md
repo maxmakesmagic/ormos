@@ -88,7 +88,11 @@ archive_source:
   sha256: bca33835bee2298a72e704e1e028490c044f4833a86bbfa8d686132002785aad
 render_recovery: []
 ---
-WhenI heard that this was going to be "Hi, Brid" Week I was confused. I don't even know who Brid is, let alone whether or not I would want to say hi to him. Even if I did want to say hi to Brid, devoting an entire article to doing so would be pretty difficult. I mean, what would I say? I don't even know the guy. Not only that, but how could I talk that much about **Magic** when I'm trying to say hello to someone who, for all I know, might not even play **Magic**?
+<div class="drop-cap">
+
+When I heard that this was going to be "Hi, Brid" Week I was confused. I don't even know who Brid is, let alone whether or not I would want to say hi to him. Even if I did want to say hi to Brid, devoting an entire article to doing so would be pretty difficult. I mean, what would I say? I don't even know the guy. Not only that, but how could I talk that much about **Magic** when I'm trying to say hello to someone who, for all I know, might not even play **Magic**?
+
+</div>
 
 Then I realized that it was actually Hybrid Week, and suddenly things came together.
 

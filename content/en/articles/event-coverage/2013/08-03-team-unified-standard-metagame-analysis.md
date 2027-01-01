@@ -43,7 +43,11 @@ archive_source:
   sha256: decf26feb9a83fdb5001c13ddbfa0a6ff3357650ed5e6f78f8214deee953aae1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The World **Magic** Cup format that I was most excited about was Team Unified Standard. In this format, teams play three separate one-on-one matches with Standard decks, but there is a team-wide deck building restriction: you can only have at most four copies of any card (excluding basic land) between your team's combined decks and sideboards. 
+
+</div>
 
 This yields an interesting and challenging deck construction puzzle, which requires some creativity to solve. The main challenge is dealing with overlap. For example, you cannot run a Junk Reanimator deck and a Blue-White-Red Flash deck side-by-side because both decks need four [Restoration Angel](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel) to operate. Similarly, you cannot run Jund Midrange and Junk Reanimator in the same team, as both decks need four [Thragtusk](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thragtusk) to function well. 
 

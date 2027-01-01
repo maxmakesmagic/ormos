@@ -67,7 +67,11 @@ archive_source:
   sha256: d56d0947509df07ee25d8f35491fefd59e331e2404b7524ff0be4a076ba7baae
 render_recovery: []
 ---
+<div class="drop-cap">
+
 W*orldwake* is only two days away! Before you head to the [Prerelease](https://web.archive.org/web/20100128000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/prerelease-facts) this weekend, cruise through the latest decks doing well at Pro Tour Qualifiers and **Magic Online** events to plant those deckbuilding seeds, and then take a look at what the new cards can add to your favorite deck!
+
+</div>
 
 *   **Pro Tour–San Juan Qualifier (Extended)**
 

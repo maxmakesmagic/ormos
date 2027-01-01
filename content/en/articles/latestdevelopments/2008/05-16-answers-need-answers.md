@@ -572,7 +572,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 On turn three, Imperious Perfect floats gracefully to your opponent's side of the board. You know from experience that the Elf lord is a powerful token-generating threat that can quickly crush you if you don't find a way to stop it. You anxiously draw your card for the turn and... Yes! It's Incinerate! Down goes Imperious Perfect. The threat is averted. The problem is solved.
+
+</div>
 
 You've drawn "The Answer."
 

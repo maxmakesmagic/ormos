@@ -76,7 +76,11 @@ archive_source:
   sha256: efe7464d6fccd0e6d0542da3616bc77196f1891a57466343c63e07c6c688fefc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The 2013–14 **Magic** season is slowly starting to rumble back to life. We have had a smattering of Grand Prix, ***Magic** 2014* hits the shelves almost in tandem with the publication of this column, and there are two more warm-up events—GP Calgary (Standard) and GP Rimini (M14 Sealed)—before Worlds Week in Amsterdam, the first invitation-based event of the Pro Tour season. There will be two events, actually—both streamed live from Round 1 on Wednesday all the way through to the award ceremony on Sunday—with the sixteen-player [World Championship](/en/events/2013/2013/2013-magic-world-championship-event-information) and the [World **Magic** Cup](/en/articles/event-coverage/undated/2013-world-magic-cup) featuring teams from all over the world.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw256_worldsweek.jpg)
 

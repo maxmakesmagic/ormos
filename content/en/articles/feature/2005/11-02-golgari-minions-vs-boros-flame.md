@@ -60,7 +60,11 @@ archive_source:
   sha256: 153b382057ce668c0c6eb20358bca20e78c1c4d41ded12081f2aba6691c6ab70
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We've already seen the key to Guild Golgari's strategy in Ravnica: [plant zombies](/en/articles/arcana/2005/10-27-ravnica-style-guide-golgari) that never seem to die, [Grave-Shell Scarab](https://web.archive.org/web/20051102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Grave-Shell%2BScarab) that do periodic [Golgari Brownscale](https://web.archive.org/web/20051102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Golgari%2BBrownscale) for recycling, elementals that [Woodwraith Corrupter](https://web.archive.org/web/20051102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Woodwraith%2BCorrupter) what little [Dark Heart of the Wood](https://web.archive.org/web/20051102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dark%2BHeart%2Bof%2Bthe%2BWood) Ravnica has left.
+
+</div>
 
 ![](https://i.ormos.uk/73/68/73682e7b833283d37d09afb2985278b3bda243c52b11d8e8314691ac20a3f968.jpg)
 

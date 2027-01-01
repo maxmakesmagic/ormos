@@ -68,7 +68,11 @@ archive_source:
   sha256: c0a9fdf2300177d8a1d082f3e0c025863861bd6127636590160701a417bf98b2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There are five legendary creatures in ***Magic** 2013*: [Odric, Master Tactician](https://web.archive.org/web/20120720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Odric%2C+Master+Tactician); [Talrand, Sky Summoner](https://web.archive.org/web/20120720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talrand%2C+Sky+Summoner); [Nefarox, Overlord of Grixis](https://web.archive.org/web/20120720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nefarox%2C+Overlord+of+Grixis); [Krenko, Mob Boss](https://web.archive.org/web/20120720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krenko%2C+Mob+Boss); and [Yeva, Nature's Herald](https://web.archive.org/web/20120720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yeva%2C+Nature%27s+Herald). And if you pay attention, you can tell what plane each of them is from!
+
+</div>
 
 ### Nefarox, Overlord of Grixis
 

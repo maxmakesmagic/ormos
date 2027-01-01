@@ -68,7 +68,11 @@ archive_source:
   sha256: 3bcd46eef23eea5432d498c0e374d724b27eae3505bd7b59006cb8327718cfa5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We here at **Magic Arcana** love homunculuses. Homunculi. You know the ones we mean. We looked at them [back in October](/en/articles/arcana/2008/10-02-tokens-in-action). And we especially love the [Court Homunculus](https://web.archive.org/web/20090317000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Court+Homunculus), especially once we got a close look at the art. So we're going to share that love with you in a special Homunculus edition of Sketches!
+
+</div>
 
 ### Artist Portfolio
 

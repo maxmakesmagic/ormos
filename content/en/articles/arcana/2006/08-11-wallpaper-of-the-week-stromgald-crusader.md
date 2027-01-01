@@ -89,7 +89,11 @@ render_recovery:
 ---
 * * *
 
-T this week's desktop wallpaper is Volkan Baga's **[Stromgald Crusader](https://web.archive.org/web/20060811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stromgald+Crusader)** from the *Coldsnap* set. Enjoy.
+<div class="drop-cap">
+
+This week's desktop wallpaper is Volkan Baga's **[Stromgald Crusader](https://web.archive.org/web/20060811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stromgald+Crusader)** from the *Coldsnap* set. Enjoy.
+
+</div>
 
   
 

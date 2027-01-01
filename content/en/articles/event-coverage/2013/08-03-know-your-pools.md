@@ -43,7 +43,11 @@ archive_source:
   sha256: 501a2df3116c698f2f148017435fa63292195bb2d015329354242ed2a1e43458
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Just like last year, with the ruins of Day One behind us, there are a number of high-profile bodies left strewn in its wake. World Champion Yuuya Watanabe and his Japanese compatriots fell in the final round, as did the stacked Swedish team. For every powerhouse that fell by the wayside, an underdog surprised us with a stellar first day performance, such as Ireland's perfect 7-0 run on Day 1. 
+
+</div>
 
 The 32 teams that remain have been split into eight pools of four teams. All the teams in a pool will play one another, with the two top–performing teams advancing to the Team Constructed stage. There are a few key facts to bear in mind about this round–robin phase. It doesn't matter if your team just scraped through Day One if you beat all the teams in your pool. All you need to do is to finish in the top half of your pool and you will advance to the next phase. That said, scores on Day One are still important, as they are used to determine seeds in each pool. In the event of things coming down to tiebreakers, being the higher seed means everything. It is possible for three teams to get a 2–1 score, and in that case being the lowest seed will mean you are out.
 

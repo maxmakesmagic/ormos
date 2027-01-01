@@ -61,7 +61,11 @@ render_recovery: []
 ---
 ## Brian Kibler (Grove Zoo) vs. Evangelos Papatsarouchas (Hypergenesis)
 
+<div class="drop-cap">
+
 Evangelos “Van” Papatsarouchas’s fifth or six Pro Tour, and at 11–3 he was one win away from making it his first Pro Tour Top 8. Van hails from Greece and has been off and on the Tour since the first PT–Honolulu. He got back on for Austin through a PTQ. He jokes that his achievement this season was playing in 4 GPs, making Day 2 on all 4, and then finishing below 64th each time. This weekend he played his own version of [Hypergenesis](https://web.archive.org/web/20091017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hypergenesis).
+
+</div>
 
 Standing in his way, also hungry for a shot at Sunday glory, is Brian Kibler, who started a meteoric 8-0 on Day 1 only to get sucker-punched in Draft 2 with an 0-3 result. Undaunted, he picked up his Grove Zoo deck (affectionately called “Big Naya,” among half a dozen other names) and rattled off three wins.
 

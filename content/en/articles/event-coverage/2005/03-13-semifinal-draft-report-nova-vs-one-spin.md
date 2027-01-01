@@ -50,7 +50,11 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
+<div class="drop-cap">
+
 This draft was about two very different teams with remarkably similar strategies. Nova is made up of a grizzled Pro Tour veterans including Gab Tsang, who last saw Sunday action in 1997. He was at the forefront of Canadian Magic for many years, and although he does not play nearly as much as he used to, Gab was the only player David Rood would team with besides Gabriel Nassif. ![](https://i.ormos.uk/c3/6d/c36d5e8c14bd8000213d2b1b6d5df752f00b4ae31bfe777e6fb66881bda6b232.jpg)*Tsang, Rood and Nassif confer on colors.*
+
+</div>
 
 The trio approached each draft yesterday in a reactive fashion, preferring to allow their opponents to "kick off" when given the choice. Ideally this allowed them to position their colors based on their match-ups and more than once they were able to make their opponents desert their precious first two picks based on how the packs flowed.
 

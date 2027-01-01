@@ -51,7 +51,11 @@ archive_source:
   sha256: 1f11169862a2b81d1b9cdcd72d7507d4fc49e091a7b0620ff958a44c766b067c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's safe to say that *Theros* has shaken the Standard metagame. Thanks to the powerful devotion mechanic, the field has changed a bit more than was predicted by most of the pros. However, those same pros are the ones bringing the big, splashy new decks. It almost seems like a bait-and-switch by the community. Each team thought *they* were the team that had come up with the best new deck and tried to convince others into thinking there would be no changes.
+
+</div>
 
 Esper and Selesnya Aggro decks of varying stripes still rank atop the actual breakdown, above newcomers like Gruul Midrange (most sporting big new creatures featuring the monstrosity mechanic), and Mono-Blue and Mono-Red Devotion. But those decks are gaining fast.
 

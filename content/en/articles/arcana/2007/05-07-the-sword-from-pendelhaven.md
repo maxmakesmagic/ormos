@@ -112,7 +112,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 [Sword of the Meek](https://web.archive.org/web/20070507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+the+Meek) might look familiar.
+
+</div>
 
 As you may have read in [Magic Arcana #1294](/en/articles/arcana/2007/03-20-the-disenchanted-sword), the same sword is depicted in the art of both [Krosan Grip](https://web.archive.org/web/20070507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Grip) and [Return to Dust](https://web.archive.org/web/20070507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Return+to+Dust) from *Time Spiral*.
 

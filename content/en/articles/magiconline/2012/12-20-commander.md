@@ -69,7 +69,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 The Commander format acts as a perfect example of the interaction of **Magic** fans and Wizards of the Coast. Originally created by fans (and [still maintained](http://mtgcommander.net/rules.php) by an external group), Commander was adopted by Wizards as a fully supported format both in paper **Magic** and on **Magic Online**. Commander is a popular, high-powered, casual multiplayer format where huge creatures battle against powerful spells from throughout **Magic**'s history.
+
+</div>
 
 ### Deck Construction Rules
 

@@ -638,7 +638,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Right now we have about the biggest Standard card pool we can expect to have anytime soon, and that means there are lots of options open to the creative deck-builder. If you are feeling like you need a fresh look at your options now that *Eventide* is in the mix, then you have come to the right place.
+
+</div>
 
 When I first started writing this article, I was asking around at the local game store as to what folks wanted to be doing in Standard right now. The answer was "going infinite."
 

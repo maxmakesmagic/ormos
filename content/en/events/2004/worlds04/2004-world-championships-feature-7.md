@@ -62,7 +62,13 @@ render_recovery:
   - Mana Leak
   occurrences: 4
 ---
-![South Korean National team members Sang-Ryeal Lee, Kyoung Geun Nam, and Won Suk Choi.](https://i.ormos.uk/76/f1/76f1158e6da36fa95eaad0fb2b00361c5203a5a3d48a9c275ce5d923de401a65.jpg "South Korean National team members Sang-Ryeal Lee, Kyoung Geun Nam, and Won Suk Choi.") One of the biggest stories emerging from this year's World Championships has been the national team competition. Each country that holds a Nationals event gets to send three players, who compete as a team throughout the week. They play as individuals the first three days, but their scores are added together to get their overall team score. On the fourth day of competition all of the three-person national teams do a series of four different team Rochester drafts. At the end of that the two teams with the most total points face off in the finals on Sunday for the title.
+![South Korean National team members Sang-Ryeal Lee, Kyoung Geun Nam, and Won Suk Choi.](https://i.ormos.uk/76/f1/76f1158e6da36fa95eaad0fb2b00361c5203a5a3d48a9c275ce5d923de401a65.jpg "South Korean National team members Sang-Ryeal Lee, Kyoung Geun Nam, and Won Suk Choi.")
+
+<div class="drop-cap">
+
+One of the biggest stories emerging from this year's World Championships has been the national team competition. Each country that holds a Nationals event gets to send three players, who compete as a team throughout the week. They play as individuals the first three days, but their scores are added together to get their overall team score. On the fourth day of competition all of the three-person national teams do a series of four different team Rochester drafts. At the end of that the two teams with the most total points face off in the finals on Sunday for the title.
+
+</div>
 
 The big story this year is the impressive number of breakout performances for teams that have not fared as well in previous Worlds events. While many of the countries listed on the leaderboard have drawn attention this year, perhaps the most remarkable has been South Korea. Last year the South Koreans finished 21st at Worlds, and the year before that they were 26th. This year, however, the South Korea team has consistently held a position at or near the Top 3, including some rounds at the top of the standings and several above the most heavily favored team, the French. 
 

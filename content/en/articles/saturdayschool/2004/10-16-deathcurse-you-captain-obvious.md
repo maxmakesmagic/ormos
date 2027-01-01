@@ -710,7 +710,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Send your rules questions to **Magic** Rules Manager John Carter. Can't find the answer to your question somewhere else? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20050215135909/http://www.wizards.com/default.asp?x=mtgcom/satschoolarchive).
+
+</div>
 
 * * *
 

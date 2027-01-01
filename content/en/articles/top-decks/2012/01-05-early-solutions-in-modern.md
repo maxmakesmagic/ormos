@@ -255,7 +255,11 @@ render_recovery:
   - Blightning
   occurrences: 314
 ---
+<div class="drop-cap">
+
 In case you haven't been paying attention to the **Magic Online** site the past couple of weeks, Modern events have started to fire with some frequency (I think there were five big ones on Christmas day!), probably in anticipation of the upcoming Grand Prix and Pro Tour Qualifier seasons. Modern recently lost two popular cards, putting it in a state of both growth and uncertainty... and has led to some somewhat disparate reactions, viz.:
+
+</div>
 
 > *   "No more Wild Nacatl? Maaaaan! Little creature beatdown sucks now!"
 > *   "No more Punishing Fire engine? I can play little beaters again!"

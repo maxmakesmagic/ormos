@@ -134,7 +134,11 @@ render_recovery:
   - Gleeful Sabotage
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Most cards in **Magic** have names that describe what's happening on the card. Noggin Whack shows a kithkin getting whacked in the noggin. Simple. Direct. To the point. And in this case, hilarious.
+
+</div>
 
 Some cards, though, take an extra detour on the way. Take Illuminated Folio for example:
 

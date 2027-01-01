@@ -94,7 +94,11 @@ render_recovery:
 *   [![Boards](https://i.ormos.uk/4e/16/4e1647c1869409886049caca2f92ae5a2cbd3cd0798c6875f74b8e0357209449.gif)](https://web.archive.org/web/20140604000000/http://community.wizards.com/forum/daily-mtg-article-discussion/threads/4096986 "Click to visit the message boards.")
 *   [![Print](https://i.ormos.uk/0c/80/0c80169d18970ef85aa60fe66d69298589d553569fa9866cc90e1c597f0cd4e6.gif)](https://web.archive.org/web/20140604000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/li/302&print=true "Click to view printer friendly page.")
 
+<div class="drop-cap">
+
 Iremember my first foray back into **Magic** quite vividly. I had been playing older, more serious card games for years since I left **Magic** and found it a fun and challenging break from the grind I had grown accustomed to. It didn't take long for my brain to start reworking problems that I had never even addressed back in the day.
+
+</div>
 
 You see, I used to be quite bad at **Magic**. I'm pretty good now. I've beaten Pro Tour Hall of Famers and champions alike in side drafts. I've truly figured out many Limited formats and felt so comfortable in them that I knew just when to bend the commonly accepted "rules" of pick orders—and even when to break them. I still have a long way to go to get to where I want to be, but looking back at the path I have taken, I've come a long way.
 

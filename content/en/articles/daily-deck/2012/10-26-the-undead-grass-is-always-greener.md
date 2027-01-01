@@ -96,7 +96,11 @@ render_recovery:
   - Victim of Night
   occurrences: 35
 ---
+<div class="drop-cap">
+
 With *Return to Ravnica* putting both Rakdos and Golgari on display, it was not difficult to figure out that Zombies—Jund, BR, or BG—was going to be pretty good in the new metagame. We have taken a look at [the Jund variety](/en/articles/daily-deck/2012/10-15-artistic-zombie-aristocrats) already and black-red has been the standard for quite awhile. But while the rumors of black-green have swirled around, we really have not had a good example of the list performing. Well, noted deck builder Gerry Thompson figured it was time to end that at the 2012s event on Sunday of [Grand Prix San Jose](/en/events/2012/gpsj12/sperling-williams-and-rietzl-win-san-jose). 
+
+</div>
 
  ![Dreg Mangler](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Dreg%20Mangler&options=) 
 

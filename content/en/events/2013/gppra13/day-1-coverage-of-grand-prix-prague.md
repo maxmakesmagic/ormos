@@ -229,7 +229,11 @@ render_recovery:
   - Galerider Sliver
   occurrences: 473
 ---
+<div class="drop-cap">
+
 Day one has finally come to an end at Grand Prix Prague. 1505 brave competitors showed up for the last chance to battle in ***Magic** 2014* sealed deck. After nine rounds of sizzling swiss only five remain undefeated. Konrad Sokolowski, Alessandro Portaro, Maximilian Reichl, Tamas Horvath and hometown hero Martin Jůza have dominated a field full of Primeval Bountys, Jace, Memory Adepts and what seems like infinite copies of Opportunity. Tomorrow, the players who went 7-2 or better today will draft for a chance to reach the prestigious top 8. What will the last drafts of the format bring? Who will stand when all others have fallen? Stay tuned to the coverage of Grand Prix Prague to find out and watch Europe's finest sling their cards to take home the trophy! 
+
+</div>
 
   
   
@@ -264,7 +268,11 @@ Day 2 Coverage](http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/e
     *by Olle Råde*
   
 
+<div class="drop-cap">
+
 This year **Magic** celebrates it's 20 year anniversary. Everyone knows that. But what isn't as well covered is the origin of the first core set limited format, which was born a few years later. 
+
+</div>
 
 In May 1996, roughly 17 years ago, the second Pro Tour was held in Los Angeles, which was also the first one use a limited format. With boosters from from 4th edition and *Homelands* it was also the very first high level limited event using cards from a core set. 
 
@@ -301,7 +309,11 @@ All in all, I hope the players are as excited to play in the Grand Prix this wee
     *by Tobi Henke*
   
 
+<div class="drop-cap">
+
 As is tradition, the action started on Friday with a number of Grand Prix Trials, the last chance for players to earn byes for today's main event. While the winning decks from those tournaments hardly provide a complete picture, they do provide a little insight into what makes a good Sealed Deck. Two things that caught my eye in particular: One, it seems you should be playing Forests, eight or nine preferably. And two, the decks don't really rely all that much on rare or mythic rare cards. Sure, there are at least one or two in all of them, but there's also a surprising number of Gladecover Scouts... 
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h2>Jean Baptiste Aucler</h2>
@@ -586,7 +598,11 @@ As is tradition, the action started on Friday with a number of Grand Prix Trials
     *by Olle Råde*
   
 
+<div class="drop-cap">
+
 American pro player Sam Black was one of the more interesting names who showed up early to build his sealed deck. Despite having three byes. "I'm used to getting up early anyway, so might as well be here", he said about choosing not to opt for the sleep in, like most players with three byes. 
+
+</div>
 
 ![](http://www.wizards.com/mtg/images/daily/events/gppra13/Sam-Black-Build-1.jpg)  
  *Sam Black* 
@@ -646,7 +662,11 @@ Do you pick the same colors and choose the same strategy? Or can you build somet
     *by Olle Råde*
   
 
+<div class="drop-cap">
+
 With players from all over Europe turning up at Grand Prix Prague the hall is a multiverse of languages. Other than Czech players are heard communicating in over a dozen of different tongues today. And it seems like they all have their local expressions when it comes to **Magic** or in game phenomenas. For example, who knows what a Doonal is? Or what the swedes refer to as Halonen potential? Or why the danes cheer when their friends lose by making mistakes? 
+
+</div>
 
 Swedish player Marcus Angelin explains the Halonen potential as "when something in your deck has a really high pay off, but isn't necessarily optimal." An example would be running at least one creature that costs one mana and many that costs two to be able to curve out from the very first turn of the game. As it turns out plenty of decks in *M14* limited has this, and the synergy of slivers is a perfect example of the Halonen potential. 
 
@@ -686,7 +706,11 @@ And last but not least the colorful Dane Michael Bonde explains why the danes ch
     *by Tobi Henke*
   
 
+<div class="drop-cap">
+
 My colleagues and I may sometimes give the impression that the coverage team only ever talks to the pros. While we're clearly very much interested in the insights and opinions of the best players, nothing could be further from the truth. In fact, while the action (like the weather) here in Prague was heating up this morning, I was outside enjoying the summer breeze and got talking with a group of players. The topic, of course, was *M14* Sealed and it was interesting to hear what the general consensus about the format was. 
+
+</div>
 
 "Green and blue are by far the best colors," everyone seemed to agree. "Black is great too, while white and red not so much." Ironically, though, one should apparently avoid pairing the two best colors. "Green and blue don't make for a very good deck. It's a trap!" Evidently, players were looking to pair either green or blue with black.
 
@@ -715,7 +739,11 @@ It seems that by now players know what to expect from *M14* Sealed and are well-
     *by Tobi Henke*
   
 
+<div class="drop-cap">
+
 Samuele Estratti hardly needs any introduction. The Italian has never really left the spotlight after his triumph at Pro Tour Philadelphia 2011, collecting Grand Prix Top 8s all over Europe ever since. His opponent now was Till Riffert, an up-and-coming player from Germany with a number of Pro Tour appearances and Grand Prix money finishes, still looking for his big break. Since, thanks to byes, this was the first round of actual play for both of them the stakes weren't as high as they might have been later on in the tournament. Rather the question was: Who would climb up the ladder and who would stumble on the very first step? 
+
+</div>
 
 ![](http://www.wizards.com/mtg/images/daily/events/gppra13/fm4_estratti.jpg)  
  *Samuele Estratti* 
@@ -750,7 +778,11 @@ Switching decks, Estratti opened on three Swamps and Child of Night for the seco
 
 ### The Players
 
+<div class="drop-cap">
+
 Round five at Grand Prix Prague saw two seasoned European players duke it out for 5-0 and the privilege of being one foot into the second day of competition. 24-year-old Italian Alessandro Portaro made the top 8 of Grand Prix Turin in 2012 and has been seen at pretty much every Grand Prix ever since whereas Lukas Jaklovsky made the top 8 of the 2010 World Championship and according to some is one of the best limited players in Europe.
+
+</div>
 
 ### The Decks
 
@@ -797,7 +829,11 @@ Portaros two fliers dropped Lukas to a precarious 6 life. An attack for 12(!) wi
     *by Olle Råde*
   
 
+<div class="drop-cap">
+
 With so many countries represented at Grand Prix Prague one can't help but wonder which is the smallest one here, and which country has the fewest amount of players today? 
+
+</div>
 
 Wonder no more. Meet Mikael Johansson, the only player from the Aland Islands! 
 
@@ -835,7 +871,11 @@ He also dreams of sometime making the top 8 of a Grand Prix, but thinks his chan
     *by Tobi Henke*
   
 
+<div class="drop-cap">
+
 Just three weeks ago, Wenzel Krautmann won Grand Prix Warsaw. The format then was Standard, but as evidenced by his finals appearance at Grand Prix Moscow last year, he can play Limited too. This weekend, he's back for some more Core Set **Magic** and so far he's been doing quite well, starting 6-0 into the tournament. 
+
+</div>
 
 "*M14* is an awesome design," Krautmann said. "The set's rather elegant in its simplicity, perfect for newer players, for example. Sealed may be a little too simple for my taste, but then again, it is a Core Set and it accomplishes exactly what it's set up to do. In Sealed it's not that difficult to realize what the good cards are. Creatures like Rumbling Baloth and Rootwalla are pretty obvious about it, and it's not hard to figure out Opportunity. 
 
@@ -896,7 +936,11 @@ Just three weeks ago, Wenzel Krautmann won Grand Prix Warsaw. The format then wa
 
 ### The Players
 
+<div class="drop-cap">
+
 Round 7 saw a gut wrenching showdown between Hall of Famer and recent World **Magic** Cup winner Raphaël Lévy and relatively unknown German Lukas Tajak. Lévy is a player who has played in every Pro Tour since 1997, won several Grand Prix and has more pro points than even Kai Budde. Sporting a brand new haircut he looked eager to take on the Nürnberger who admitted to having a bare 20 lifetime pro points. 
+
+</div>
 
 ![](http://www.wizards.com/mtg/images/daily/events/gppra13/Levy.jpg)  
  *French Hall of famer Raphaël Lévy, sporting a brand new haircut.* 
@@ -948,7 +992,11 @@ After the match, Lukas Tajak shared his thoughts behind his switch of colors.
     *by Tobi Henke*
   
 
+<div class="drop-cap">
+
 Earlier today we showed you a sealed pool and asked you to build a 40-card deck, but even earlier today Florian Koch was faced with that very same task, and for him this could well have decided the outcome of the tournament. 
+
+</div>
 
 "In this format, I always look at the blue cards first, but this time blue had like three good cards, and the rest was borderline playable, with lots of double casting-cost cards as an added disadvantage," Koch said about his deck-building process. "White, on the other hand, was surprisingly solid, and almost all of it aggressive. I believe, more than anything, white in *M14* suffers from the problem that half of the cards want you to be aggressive and the other half are very defensive," Koch explained. 
 
@@ -1138,7 +1186,11 @@ A good choice, it seems, considering he just got back from his round-seven featu
     *by Tobi Henke*
   
 
+<div class="drop-cap">
+
 Frank Karsten, the Dutch Hall of Famer, recently decided to take **Magic** a little more seriously than in the past couple of years and meant business. With their perfect 7-0 records, both players had already passed the Sealed-Deck hurdle; now it was time to move into an even better position for day two. 
+
+</div>
 
 We've featured Koch's Green-White beatdown deck extensively before. In fact, it was the subject of our sealed deck exercise today. Interestingly enough, Karsten had also built a White-based aggro deck, pairing the color with Red.
 

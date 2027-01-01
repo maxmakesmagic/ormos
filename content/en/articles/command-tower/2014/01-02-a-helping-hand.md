@@ -108,7 +108,11 @@ Getting into Commander can be an overwhelming thought. Even if you own plenty of
 
   
 
+<div class="drop-cap">
+
 Commander is a daunting format to enter. 
+
+</div>
 
   
 

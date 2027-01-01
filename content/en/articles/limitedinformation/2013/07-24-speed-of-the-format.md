@@ -68,7 +68,11 @@ archive_source:
   sha256: 7dfffd63f6d01d20e5f943c6ce7a71f01b54a171a6f66bc2383dfbed10c13c29
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Every time a new set is released, there are questions that burn to be answered. One of the most consistent and important queries revolves around the speed of the format. This doesn't mean how fast it goes by, nor does it refer to how fast it sells. We are talking about how aggressive the format is. How many turns do I get to live before I can expect to be attacked for lethal damage?
+
+</div>
 
 Is ***Magic** 2014 Core Set* a fast format? What is at the core of this question, and how do we figure out the answer? I'd like to take a look at what dictates the speed of a format this week, using ***Magic** 2014* as the test case.
 

@@ -60,7 +60,11 @@ archive_source:
   sha256: fe11b774dd29e2aff5cbfc9bb2fbd0167114549d691136fecca2de159e8edfd7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Christopher Moeller's **[Sphere of Reason](https://web.archive.org/web/20041217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphere+of+Reason)** from the *Odyssey* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/a7/b4/a7b466e81f30f908ffcca7d255f907e3a10dac2d064c54ca31e5a226c1b270e7.jpg)
 

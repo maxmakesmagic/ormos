@@ -990,7 +990,11 @@ render_recovery:
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/8e/cd/8ecd943127c83c21f09b8630baa7d48ab1d8bfdb77c61fa27cbeb844220577c0.jpg"><br><i>Masashi Ooiso</i></td></tr></tbody></table>
 
+<div class="drop-cap">
+
 [Grand Prix: Hong Kong](/en/events/2004/gphk04/live-coverage-of-2004-grand-prix-hong-kong) follows on the heels of [Pro Tour: Kobe](/en/events/2004/ptkob04/live-coverage-of-2004-pro-tour-kobe). With only a week in between and both events being on the same continent, it was a perfect excuse for many pro players to remain in the region and attend.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/6a/02/6a0279abe2615c55a8f81af3440f876da5a113e0b02efd613a3f11920486103f.jpg"><br><i>Chuen Hwa Tan</i></td></tr></tbody></table>
 

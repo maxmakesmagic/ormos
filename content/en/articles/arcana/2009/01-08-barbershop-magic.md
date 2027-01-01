@@ -68,7 +68,11 @@ archive_source:
   sha256: c68d559813cddf12daf53445ed49e50791e2634e7f70ff0be08a9b764449046a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Plenty of people love **Magic**... but not all of them love it enough to write and perform a song about it!
+
+</div>
 
 Here's a letter we got recently from Steve Wolf, who did exactly that with his (get this) combination play group / barbershop quartet. Below the letter you'll find a video of Steve's group performing the song, along with the lyrics. Enjoy!
 

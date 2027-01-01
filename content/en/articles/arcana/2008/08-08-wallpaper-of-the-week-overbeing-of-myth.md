@@ -75,7 +75,11 @@ render_recovery:
   - Overbeing of Myth
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Zoltan Boros & Gabor Szikszai's version of **Overbeing of Myth** from the *Eventide* set. Enjoy.
+
+</div>
 
   
 

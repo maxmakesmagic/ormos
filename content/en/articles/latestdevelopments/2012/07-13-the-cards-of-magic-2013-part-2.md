@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 4d12c0d9f28d67c49f5e36ce76afe54b00e0cfc168c828a928a060ef17b9ee07
 ---
+<div class="drop-cap">
+
 Hey, y'all. Welcome back to part two of my crawl through ***Magic** 2013*, where I very scientifically select cards in the file that stand out to me for whatever reason and start talking about them. You can find part one [here](/en/articles/latestdevelopments/2012/07-06-the-cards-of-magic-2013-part-1).
+
+</div>
 
 Before I get started, though: I write these articles about a week ahead of time, meaning that as I sit here at The Coffee Tree sipping my latte, M13 is fixing to be released into the world in like twelve short hours. By the time you get to reading this, of course, you'll have been playing with the set for a week and will have experienced the cards and no doubt will have stories and memories and bad beats and questions and everything else. For me right now, though, it's one-hundred percent sheer anticipation. It's a weird feeling, the eve of your first set release. I feel like someone whose kid is about to set off for college or something. My team and I helped create this thing like a year and a half ago and we poured all this love and effort into it but now it's off, it's done, we control exactly nothing. We hope your experience measures up to the experience we hoped we could design. Yet we can't control what that experience is—we can only watch. It's a strange sort of powerlessness blended with a washing sense of joy, anxiety, and awe.
 

@@ -152,7 +152,11 @@ render_recovery:
   - Sprout Swarm
   occurrences: 148
 ---
+<div class="drop-cap">
+
 Greetings, and welcome back to this column of all things combo-tacular! Today happens to fall directly in the middle of a theme week, which might or might not (this one) be a coincidence. As frequent readers will know by heart by now, I'm a fan of theme weeks, as they give me an opportunity to channel my potentially cool and bizarre ideas onto one aspect of the game of **Magic**.
+
+</div>
 
 This theme week happens to be Top-Down Week, and initially I was puzzled as to how to script some neat lists. First I had to remind myself on the definition of top-down design, which (in my bumbling and primitive terminology) loosely means designing from a flavor-first perspective, or the opposite of mechanical design. I believe the flagship top-down card is Form of the Dragon, and if it's not, it darn well should be! As a determined red mage, I love the idea of transforming myself into a fire-breathing winged beast, and the new art for the card (seen in [*From the Vault: Dragons*](https://web.archive.org/web/20130630091818/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg_tcg_dragons_productinfo)) really tugs at my fiery heartstrings.
 

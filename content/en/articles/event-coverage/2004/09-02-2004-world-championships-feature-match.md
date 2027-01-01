@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/cf/69/cf69fa06bc000f112e1f964f107036a28bf42f36256a9df9a08141099afa6916.jpg)
 
+<div class="drop-cap">
+
 Silent, but deadly. Kamiel Cornelissen never speaks: He has little to say, and less will to do so, communicating instead through action. In the talk of Buddes and Finkels in the **Magic** world, it's easy to forget the game's other prodigies, but that word -- prodigy -- applies better here than to just about any other competitor in this tournament.
+
+</div>
 
 "Kamiel is insane," long-time teammate Jeroen Remie told me over steaks last night. "We just kept handing him the bad decks at the team PT and he just never lost. Ever."
 

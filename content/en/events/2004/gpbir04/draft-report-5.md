@@ -112,7 +112,13 @@ render_recovery:
   - Solar Tide
   occurrences: 77
 ---
-![](https://i.ormos.uk/15/bf/15bf1e607c65fc4e468cd68ba0f6bb63ca9d6ce360b7fd4d571cf5e0b48ec00f.jpg) You could hear some chats in German as the players of table 3 sat down for the first draft. Not less then six of them were either Austrian or some of Kai's countrymen. Kai was in seat 3 and had to his right the only English player of the table (who was actually born in Germany too) while Markus Joebstl and Reinhard Blech, who are probably the two other best players of the pod (or at least most well known), were seated on his left.
+![](https://i.ormos.uk/15/bf/15bf1e607c65fc4e468cd68ba0f6bb63ca9d6ce360b7fd4d571cf5e0b48ec00f.jpg)
+
+<div class="drop-cap">
+
+You could hear some chats in German as the players of table 3 sat down for the first draft. Not less then six of them were either Austrian or some of Kai's countrymen. Kai was in seat 3 and had to his right the only English player of the table (who was actually born in Germany too) while Markus Joebstl and Reinhard Blech, who are probably the two other best players of the pod (or at least most well known), were seated on his left.
+
+</div>
 
 Kai was happy to find a Platinum Angel staring back at him when he opened his first pack, while Markus had more of a choice as his pack contained Bonesplitter, Skyhunter Patrol, Lightning Greaves, Predator Strike and Neurok Spy. He took the artifact path as well - picking Bonesplitter over Neurok Spy, which he told me after the draft he thought was more powerful, but he was concerned by Blech's affinity for blue cards. Kai then picked a Mirror Golem over Deconstruct while Markus had a tough choice again as Kai's first pack also had a Shrapnel Blast, a Mirror Golem and a Somber Hoverguard along with the Angel. He settled on the red card, probably trying to cut the color and to set Blech into blue for sure. Next few packs saw Kai pick an Auriok Transfixer out of a rather poor pack, then a Skyhunter Cub out of another pretty weak pack, a Gold Myr over another Deconstruct, and an Iron Myr over a Scythe of the Wretched. He was then glad to find a Serum Tank seventh pick as he flashed a Tooth and Nail back at me. In the meanwhile, Markus didn't have really many choices to make as the picks seemed pretty obvious each time. He got a Deconstruct third, a Tel-Jilad Chosen fourth, then another Deconstruct, a Krark-Clan Grunt, followed by Scythe of the Wretched. The rest of the pack was pretty uneventful for both players as Kai counter-drafted a Battlegrowth and a Turn to Dust really late.
 

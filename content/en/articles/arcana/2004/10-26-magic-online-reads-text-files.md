@@ -78,7 +78,11 @@ archive_source:
   sha256: d1c899daa0b10b34ca3720407d5f749fd25e614a2d6dcf14b5b9561e69de3587
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Have you ever jotted down a decklist in Notepad or Word? Have you then wished that you could load that text decklist directly into ***Magic** Online*? Oh, say, something like this, for example:
+
+</div>
 
 [](/en/events/2004/champs04/2004-champs-decklists)
 

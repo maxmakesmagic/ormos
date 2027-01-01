@@ -82,7 +82,11 @@ render_recovery:
   - Hallow
   occurrences: 54
 ---
+<div class="drop-cap">
+
 Immediately after finishing his marathon-match against Ben Rubin in the quarters, Ken Ho sat down to play fellow California native Ian Spaulding in the semifinals. Ken's deck was a powerhouse that had everyone in the room rolling their eyes: mono-black with triple Chittering Rats, triple Consume Spirit, Skullclamp, Promise of Power, and tons of other goodies; it was solid back-to-front. Ian, a popular PTQ regular from the Bay area, brought a blue/white deck to the table.
+
+</div>
 
 The banter started immediately between these two associates. Ian, noting Ken's naked deck, asked him about his lack of sleeves. "I like the feel of the cards," Ken explained.
 

@@ -60,7 +60,11 @@ archive_source:
   sha256: c1d03077e1af5a2ce6b2ad3263d5814514dc97a4e374f9dba41f1ed4ad4e32b4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper feature Erica Yang's [Nirkana Cutthroat](https://web.archive.org/web/20100514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nirkana+Cutthroat) artwork from *Rise of the Eldrazi*. Enjoy.
+
+</div>
 
 ![Dawnglare Invoker](https://i.ormos.uk/81/81/81816ae24b10013eb2cde16ccd3ac86b12fe043c5cd33d56ecda3a2438a4e8e0.jpg)
 

@@ -84,7 +84,11 @@ archive_source:
   sha256: c909370423626f5e0d27e10af9a0ab80316b19d63085b10b552405807f53c46d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 M**agic** is now twenty years old, and we have printed more than 13,000 cards. Obviously, some of these are better than others, due to the nature of balancing within the game. [Last week](/en/articles/latestdevelopments/2013/08-02-defining-power), I talked about how we define power, and what that has to do with positioning cards in sets. This week, I want to discuss power creep, or the fact that over time the cards become more powerful.
+
+</div>
 
 ![](https://i.ormos.uk/3f/3d/3f3d755310833b60f77a3133d113ecc3663efa04b453f42fcb27ee31837a7c90.jpg)
 

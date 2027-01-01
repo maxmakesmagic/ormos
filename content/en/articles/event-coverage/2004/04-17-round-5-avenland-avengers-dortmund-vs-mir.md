@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/ce/1b/ce1b6846de61c459b0cd50fd254835d618e25a31a6c24024d1dadf07d8cbf8cb.jpg)
 
+<div class="drop-cap">
+
 Super Falk Bernhardt finished runner-up to Dirk Baberowski at last years German nationals and is currently playing against the former German champion from 2001 and current World Champion, Daniel Zink.
+
+</div>
 
 "This won't take long," Falk said as they sat down, letting slip he was taking it for the team and had been handed the sacrificial deck.
 

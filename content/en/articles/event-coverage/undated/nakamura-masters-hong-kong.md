@@ -48,7 +48,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/13/e0/13e0f63f17fb6012ed3cb5a3408c1670ced671fcbf99a392fbf01efa5a64d23b.jpg)
 
+<div class="drop-cap">
+
 Shuhei Nakamura is your Grand Prix: Hong Kong champion! Tied a win each against Martin Juza, the deciding game involved a 7/6 [Agent of Horizons](https://web.archive.org/web/20211128124316/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agent+of+Horizons) providing the finishing touches to an otherwise stalled board. This victory marks his 6th Grand Prix title, which means he is now tied for second (with Yuuya Watanbe).
+
+</div>
 
 Rounding out the top 8 were Martin Juza (now on his 18th Top 8), Ken Yukuhiro, Yuuta Takahashi, Ng Soon Lye, Denny Dunsford, Lu Xiaoshi and Lei Yu Sheng.
 

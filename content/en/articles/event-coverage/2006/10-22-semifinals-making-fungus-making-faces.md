@@ -43,7 +43,11 @@ archive_source:
   sha256: 69c6c4f4dc69f5cbdedfe61ff5f6f07e4732a1c3b63492bd16b73ec90419553c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The current Pro Tour policy has the semifinalists and finalists given their opponent's decklists for review. While the two players were setting up for their first game of the best of five series, a judge came by and dropped off numerous tokens for Edel.
+
+</div>
 
 Didierjean: "I can't imagine what those are for." Oh, those subtle Pro Tour players.
 

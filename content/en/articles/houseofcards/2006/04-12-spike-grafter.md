@@ -85,7 +85,11 @@ render_recovery:
 ---
 ![Spike Feeder](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spike+Feeder)
 
+<div class="drop-cap">
+
 Welcome Johnnies, Johnny-Timmies, and lapsed Spikes! Before I get started, I'd like to make an apology. As you may or may not know, last week I built some decks that were a little too powerful. Actually, they were *a lot* too powerful. I was dizzy with excitement at my entrance into Spikedom, drunk on unending victory and Jitte Coladas, and I just got carried away. Usually, when I put together some decks for this column, I try to ensure that the decks are fun, that they have the ability to win some games, and that they offer up enough ideas so that my readers (you!) can take the decks in a number of different directions if they so choose. As a result, I often intentionally avoid including cards like [Sensei's Divining Top](https://web.archive.org/web/20060412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top), the non-Jugan *Kamigawa* dragons, and the aforementioned Fork of Doom. They're obvious, for one, but they also crowd out other cards and other ideas. This already happens enough in tournament play, so why do it here, too?
+
+</div>
 
 While I didn't use any of those cards last week, the raw, untoppable and unstoppable power of [Moldervine Cloak](https://web.archive.org/web/20060412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moldervine+Cloak)'d [Chimney Imp](https://web.archive.org/web/20060412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chimney+Imp)s nevertheless threatened to turn the Casual Decks Room into a pile of smoldering rubble and ruin the Online experience for so many casual mages. Clearly, with these decks I had gone too far. If the long line of demoralized spellslingers left in my wake wasn't enough of an indication, I also had to buy some new shingles, because these decks had a power level that was through the roof. Also, I had to buy some bigger charts, because my old charts were too small to adequately represent the calculus-derived power-index of those decks. It was a sad time for **Magic**. And for my roof.
 

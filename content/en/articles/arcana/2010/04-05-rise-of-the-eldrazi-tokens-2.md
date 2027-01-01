@@ -68,7 +68,11 @@ archive_source:
   sha256: 17574f00e95c3b06c99e95087eb16b4b31acfca78103bc78f02b150f9277a77f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 R*ise of the Eldrazi* has a token or two. For example, there's this Elemental:
+
+</div>
 
   
 

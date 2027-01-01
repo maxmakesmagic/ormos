@@ -60,7 +60,11 @@ archive_source:
   sha256: 19a0051eaef9b63a87d1e44548cc41309daed985e64c0d1ffcd9aa3461692064
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Here are the solutions to [Monday's Magic: The Puzzling puzzles](/en/articles/feature/2006/02-27-magic-the-puzzlingguildpact).
+
+</div>
 
 Part I: Replication Aberration 
 

@@ -83,7 +83,11 @@ archive_source:
 
   
 
+<div class="drop-cap">
+
 There will never be another card named [Lightning Bolt](https://web.archive.org/web/20111221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt).
+
+</div>
 
   
 

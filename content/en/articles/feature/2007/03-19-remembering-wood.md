@@ -1076,7 +1076,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Blame Chris Millar for this one.
+
+</div>
 
 Wait, wait, that's getting ahead of myself.
 

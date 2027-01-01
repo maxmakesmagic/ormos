@@ -68,7 +68,11 @@ archive_source:
   sha256: 5255a36b8bbe64ea3731f1e9934abe18b6831a48f1f83bab1a41a920f787d244
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Play in a ***Magic** 2010* Prerelease event and experience the newest **Magic: The Gathering** set 3 days before it goes on sale! Compete in one of these sealed flights and receive an exclusive prerelease [Vampire Nocturnus](https://web.archive.org/web/20090722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Nocturnus) promo card!
+
+</div>
 
 NOTE: ***Magic** 2010* becomes legal in ALL constructed formats following the July 29 downtime. 
 

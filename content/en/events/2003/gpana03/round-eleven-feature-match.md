@@ -406,7 +406,11 @@ render_recovery:
 ---
 ### Brian Kibler vs. Blake Quelle
 
+<div class="drop-cap">
+
 Brian Kibler has been spending a lot of his time editing the Premium side of Brainburst.com. He was practicing what he preached and was playing a silver bullet Psychatog deck that he put forth on that site. He was sitting on two losses and a third loss would put his chances of a Top 8 appearance in jeopardy.
+
+</div>
 
 His opponent was a local player and former JSS standout Blake Quelle. Blake has not been playing much Magic of late but showed up when he found out that there was a Grand Prix being held in his backyard. He made a point of mentioning ShuffleAndCut.com as often as possible. Apparently he would not have had the cards to play without their sponsorship. Blake was playing a Rock variant with maindeck Phyrexian Negators.
 

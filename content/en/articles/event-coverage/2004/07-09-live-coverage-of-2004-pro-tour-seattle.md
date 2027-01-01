@@ -43,7 +43,11 @@ archive_source:
   sha256: 96ce6caacc366f3678ae7292e2bcf4eda82f5b9cce05baba951e6a26bce9f34d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The Team Pro Tour has a unique way of unearthing the dinosaurs of the Magic game. Players routinely retire from the game only to get dragged back in by their friends, and it's no different among the pro ranks. We thought it would be interesting to take a look at all the players that hopped in the wayback machine and showed up here in Seattle to once again sling spells with their friends (and don't be afraid to Google some of these names if you haven't heard of them recently, many of them have been gone for some time). ![Something Cool](https://i.ormos.uk/34/f5/34f514b521abfeda173a66851d0beb369f922c0cb3b6c9fab2e5d594a2708bd5.jpg)
+
+</div>
 
 **Tommi Hovi (Something Cool)**  
  The first man ever to win multiple Pro Tours dropped away from the game for years, Tommi entered the army for a bit and came back this weekend to play with Swedish powerhouse Mattias Jorstedt and Frecnhman Raphael Levy. If this team has put in the work to return Hovi to his former skill level, they could be one to watch over the weekend.

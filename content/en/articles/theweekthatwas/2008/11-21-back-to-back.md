@@ -76,7 +76,11 @@ archive_source:
   sha256: 0013c452639c5d7495666e692c799f419f9e725084090aec8a26ee9daf6072dd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last week I talked a little about how the Player of the Year race might shake out in the light of a weekly lineup of Grand Prix events until Worlds. The results of [Grand Prix–Atlanta](https://web.archive.org/web/20081121000000/https://magic.wizards.com/en/events/coverage/back-back-lsv) had to give front-running Shuhei Nakamura a pain in his neck from looking back to see just how close his pursuers were behind him. Tomoharu Saito seems to be heating up for a stretch run and gained some ground with his Top 8 finish as compared to Shuhei's "disappointing" 22nd. 
+
+</div>
 
 ![](https://i.ormos.uk/a7/db/a7dbb27805e91e0d36c5c337f33259480e6ff98c14269825e2f5142699165745.jpg)*Luis Scott-Vargas wins in Berlin ...*
 

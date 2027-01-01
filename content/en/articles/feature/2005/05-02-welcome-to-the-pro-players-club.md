@@ -83,7 +83,11 @@ render_recovery:
   - updated on the web
   occurrences: 1
 ---
+<div class="drop-cap">
+
 If you have ever thought about competing on the Pro Tour, or even if you just like to check in from time to time and see what's going on, there has never been a better time for it. Everyone following the Pro Tour this season has commented on the improvements, ranging from the Players Lounge to the new Invitational voting system to the free goodie bags that now greet players at registration to the live webcasts and video archives that have been getting better every show.
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/30/a0/30a03c2fafe31e01c93354f28e3d7718efd12c6407b7d2260ecb9adae440b16a.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>The luxurious life of a Pro Tour player.</td>&#10;  </tr>&#10;</tbody></table>
 

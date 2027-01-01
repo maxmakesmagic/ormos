@@ -116,7 +116,11 @@ render_recovery:
   - Clone
   occurrences: 1
 ---
+<div class="drop-cap">
+
 [A couple of weeks ago](/en/articles/seriousfun/2005/01-04-what-2005-will-bring), I ruminated about the possibility of a “pink dinosaur” format (see prediction #6). This was a whim at the time; but I have to admit the challenge of creating such a random format appeals to me. Serious Fun is, after all, the column for alternate formats. And you're all alternate format players. (If you're not, you will be someday. See prediction #2 in that same article.) 
+
+</div>
 
 So I'm ready to put forward three different models that your group could reasonably consider a Pink Dinosaur format. One is for folks with a typical, 5-8 person multiplayer chaos crowd; one is for two-player teams; and one is for you lonely duelists. Each format is driven by its own logic, which may or may not be logical.
 

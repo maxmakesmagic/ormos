@@ -80,7 +80,11 @@ render_recovery: []
 
 ![](https://i.ormos.uk/e2/e7/e2e765415820e44261bfef93e96de8e7cc0f4ce42b01b338c516195e0dedeb1c.jpg)
 
+<div class="drop-cap">
+
 I love that quote from Mike Turian, as it perfectly frames up the Prerelease experience. According to the Twitter reports from @[mtgaaron](http://twitter.com/mtgaaron) and @[maro254](http://twitter.com/maro254) everyone in the Wizards' offices had their ***Magic** 2010* Prerelease experience earlier in the week. The rest of us get our crack at cracking the new packs this weekend—a pretty historic weekend as far as **Magic** is concerned. Not only will the new rules kick in this weekend, not only is there new content in a core set for the first time since Alpha (when it was all new), but it is the first time that a core set is being celebrated with a Prerelease weekend. There have been release events in the past, but this is the first time you get to have a one week head start on the new core set before it is released for mass consumption.
+
+</div>
 
 I know I need the head start, since I am planning on playing in a Standard PTQ the following weekend in New Jersey and will need to track down playsets of cards at the Prerelease that I might need the following weekend at the tournament. Plus it will give me a trial by fire on the new rules. We have already started using them for our local drafts, but it is one thing to play with your friends and another to play with them in a tournament setting. I will feel better heading to the PTQ with some M10 tournament experience under my belt. Now I just have to worry about getting the cards, since they will become legal for sanctioned play—and *Tenth Edition* will rotate out—that following Friday when they go on sale, just like any other set. I have been using the [Visual Spoiler](https://web.archive.org/web/20090710000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/magic2010) as my shopping list, and there are plenty of cards I will need to trade for unless I settle on a deck for next weekend pretty quickly. Here's to hoping I open well.
 

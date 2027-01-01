@@ -80,7 +80,11 @@ render_recovery:
   - Magus of the Moon
   occurrences: 33
 ---
+<div class="drop-cap">
+
 A chicken in every pot? A Tarmogoyf at every table? Maybe not *every* table, but it was close.
+
+</div>
 
  ![Tarmogoyf](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Tarmogoyf&options=) 
 

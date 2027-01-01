@@ -59,7 +59,11 @@ archive_source:
   sha256: c1b445327a2860263b16a23cdd1acd0f257f983262dcc15b9fb3b267ec31839b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features a tableau of packaging from the upcoming *Eventide* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/ae/cd/aecd7337fd9c730a01eebd706fd1cb8681a29aeefc7d3a6d85c2c48d05079f87.jpg)
 

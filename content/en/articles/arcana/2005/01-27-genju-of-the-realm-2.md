@@ -62,7 +62,11 @@ render_recovery: []
 ---
 ![Genju of the Realm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Genju+of+the+Realm)
 
+<div class="drop-cap">
+
 The *Betrayers* [Genju](https://web.archive.org/web/20050127000000/http://gatherer.wizards.com/default.asp?term=genju&fields=%7Cname&format=BetrayersofKamigawa&color=All&output=summary&sort=name&first=1) are a cycle-plus-one of Enchant Lands that represent the spirits of the lands. You can read Paul Sottosanti's history of their development [here](https://web.archive.org/web/20050127000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/af49). 
+
+</div>
 
   
   

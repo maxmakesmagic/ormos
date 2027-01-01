@@ -68,7 +68,11 @@ archive_source:
   sha256: 07620bfdfc9e537e2e6e3f7103ffda7fd481d5dd6d128e094ba127ca2d6ff9d2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We're into June, and only two months of the season remain. Let's take a look at the latest **Magic** Top 25 Pro Rankings as we head down the summer stretch. Despite two Grand Prix last weekend, it was a quiet week for the Top 25, with no movement above Lee Shi Tian at No. 16, and no new entries, meaning Kentaro Yamamoto of Japan stays on the leaderboard at No. 25. 
+
+</div>
 
 That's not to say that there wasn't plenty of action, though. In Brazil, [Grand Prix São Paulo](https://web.archive.org/web/20140605000000/https://magic.wizards.com/en/events/coverage/gods-have-spoken-s%C3%A3o-paulo) featured Team Limited, and that allowed No. 24 Willy Edel the chance to play with longtime Pro Tour competitor Allison Abe and Hall of Famer Paulo Vitor Damo da Rosa. By most measures, 28th out of 315 teams would be success, but it wasn't enough to gain Edel any Pro Points. 
 

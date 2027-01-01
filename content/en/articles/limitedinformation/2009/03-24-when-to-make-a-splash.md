@@ -76,7 +76,11 @@ archive_source:
   sha256: b7c08de4fcf831d02bee18fa6e6b3eece698d6c56464496ac1c384c6897c2f6e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 First off, I have to apologize. It seems I was a bit hasty in saying that the Draft Walkthrough would return this week. The Draft Walkthrough will actually return next week.
+
+</div>
 
 It is very important for your Draft or Sealed Deck to be able to play smoothly. If you're frequently stuck with a hand full of uncastable spells, you probably aren't going to be racking up too many wins.
 

@@ -88,7 +88,11 @@ archive_source:
   sha256: accee7ed9e0b67d58f9076d8e3da514c89f3251b7f650839fa936ad0d449d8c0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This past year was my very first full one as a member of **Magic** Research & Development, and what a year it was. Granted, I knew my way around the department by the time I started--I had played in the Future Future League and chimed in with random design and development thoughts long before I actually started the position--but there were plenty of opportunities for me to learn. Here’s a quick recap of 2004 from my eyes here in R&D.
+
+</div>
 
 ### Earth’s Formation
 

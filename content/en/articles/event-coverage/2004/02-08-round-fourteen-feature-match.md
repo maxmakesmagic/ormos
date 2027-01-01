@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![Industrial Strength. Trust us.](https://i.ormos.uk/59/88/59889fc8914bed44982c54e2f1b7de216f13aaa4a6e0a3d9c095329cf6f39b15.jpg)
 
+<div class="drop-cap">
+
 Paul had drawn last round with his friend Gabe Walls. He still needed to win this round in order to have a shot at Top 8. It would be his second Grand Prix Top 8 in as many tries. Rietzl's adversary this round was popular San Diego player Phuong Tran. "Everyone calls me ISP though. I don't know why though."
+
+</div>
 
 Neil Parker was among the spectators and he explained (without really explaining anything), "It stands for Industrial Strength Phuong."
 

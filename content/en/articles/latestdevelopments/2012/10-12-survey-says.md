@@ -76,7 +76,11 @@ archive_source:
   sha256: c9958953dad43203f8d56b37ede197499a6bac73f3a9d810121afe9ac4f840e0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello! I'm Dave Guskin, designer and developer extraordinaire in **Magic** R&D. You might remember me from such articles as [Pro Tour event coverage](/en/events/2010/ptsj10/quarterfinals-battle-of-the-biggies), [the Seattle draft extravaganza](/en/articles/feature/2009/07-20-let-the-good-times-draft) ([and other crazy draft adventures](/en/articles/feature/2010/10-25-one-in-11-000)), [the **Magic** Cruise](/en/articles/feature/2010/03-08-party-in-the-s-e-a), [*Planechase* design](/en/articles/feature/2009/08-31-talk-the-talk-walk-the-walk), and [my more recent articles](/en/articles/feature/2012/02-02-magic-the-gathering-toolbox) [on various digital projects](/en/articles/feature/2012/08-02-planeswalker-points-achievements-and-badges-beta-launches). I'm now the experience designer for R&D—if you liked the guild Prerelease packs at the *Return to Ravnica* Prerelease, there are more exciting experiences like that coming down the pike for future sets!
+
+</div>
 
 Today, I want to talk about the difference between good and popular, and why we as game designers need to keep our eye on what's popular even though most of our talents lie in finding out what's good.
 

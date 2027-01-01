@@ -70,7 +70,11 @@ archive_source:
   sha256: 2a79d099ea6c6cab270dd9520b26091d5ade26acebbba96bd3b78a76aa31b3a5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Tyler Jacobson's [Thrill-Kill Assassin](https://web.archive.org/web/20121212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrill-Kill+Assassin) from [*Return to Ravnica*](https://web.archive.org/web/20121212000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/returntoravnica) . Enjoy.
+
+</div>
 
 There are other Rakdos wallpapers you might not have seen! Check out the [Rakdos Fan Kit](https://web.archive.org/web/20121212000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/guilds/rakdos) for wallpapers of [Rakdos, Lord of Riots](https://web.archive.org/web/20121212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos%2C+Lord+of+Riots); [Rix Maadi Guildmage](https://web.archive.org/web/20121212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rix+Maadi+Guildmage); and [Rakdos Guildgate](https://web.archive.org/web/20121212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Guildgate)!
 

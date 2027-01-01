@@ -76,7 +76,11 @@ archive_source:
   sha256: 6bd409cbdd16910d8638357c6fd70aa3ef0fa10f84fd4e1bf1f333aedeb64f1b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Undying Week!
+
+</div>
 
 Of course, I always feel awkward saying "Welcome" at the end of a theme week. As though you haven't been here the entire time. Maybe we can interpret it as "Welcome to Latest Developments: Undying Week Edition."
 

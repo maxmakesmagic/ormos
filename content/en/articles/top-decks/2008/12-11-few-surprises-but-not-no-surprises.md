@@ -202,7 +202,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 This past weekend was the Star City Games $5,000 Standard Open in Philadelphia, PA.
+
+</div>
 
 This week—and it will probably already be in progress once you are reading this article—is / will be the [2008 World Championships](/en/articles/event-coverage/2011/10-10-magic-weekend-san-francisco-and-2011-worlds-event-information).
 

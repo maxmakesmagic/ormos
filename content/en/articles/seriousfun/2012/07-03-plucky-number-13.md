@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 37db991552763c08c0912f21b2402dfa4cdc39973232d0a1bf5989a47606466b
 ---
+<div class="drop-cap">
+
 There are ways for writers to work around bad things they've written. Historically, one needed very specific information to find a very specific work. Paper has a way of being unmanageable when you start stacking up into the thousands of pages without an index.
+
+</div>
 
 ![](https://i.ormos.uk/e1/f4/e1f49d9576d381c947b62de5ef28e4794c1ad022fb2a4caccd35af2a3cb0a014.jpg)
 

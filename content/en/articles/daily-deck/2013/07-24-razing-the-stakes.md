@@ -74,7 +74,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Pauper is [a very fun format](https://web.archive.org/web/20130724000000/https://archive.wizards.com/Magic/TCG/Resources.aspx?x=magic/rules/Pauper) . For those who haven't had the pleasure, the premise is simple: nothing with a higher rarity than common is legal. Granted, that means common in any set, so some cards sneak in that used to be uncommons or later became uncommons. I used to play quite a bit of Pauper on **Magic Online**, and I still peek my head in every now and then to see what the format looks like. 
+
+</div>
 
 The main reason that deluxeicoff's red-green list caught my eye is how simple and streamlined it is. Even in Pauper, there's no shortage of fancy decklists and complicated interactions, from [Ghostly Flicker](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostly+Flicker) + [Mnemonic Wall](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mnemonic+Wall) + [Cloud of Faeries](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloud+of+Faeries) to [Myr Enforcer](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer) + [Rush of Knowledge](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rush+of+Knowledge) (and many more). It was refreshing to see a deck that is just eight Elves + eight big untargetable guys + ten land-destruction spells + ten burn spells (and a couple [River Boa](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=River+Boa)s thrown in for good measure). 
 

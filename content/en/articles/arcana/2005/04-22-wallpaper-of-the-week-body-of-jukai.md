@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Luca Zontini's 8/5 trampler, **Body of Jukai** from *Betrayers of Kamigawa*. Enjoy.
+
+</div>
 
   
 

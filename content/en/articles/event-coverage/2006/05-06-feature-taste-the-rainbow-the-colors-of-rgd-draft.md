@@ -43,7 +43,11 @@ archive_source:
   sha256: a7b92d783e35fc1f4e68ae62f8c61618f02966a98e19b87b43c179e1c2ea6b46
 render_recovery: []
 ---
+<div class="drop-cap">
+
 With the introduction of guilds in *Ravnica* block, R&D rather cunningly managed to sneak a whole 10 new colours into **Magic**… and none of them was orange. With reasonable opportunities to both splash and fix mana bases irrespective of colour choices, there is every reason for drafters to be more adventurous than ever with the way they put together their draft decks.
+
+</div>
 
 The interesting element tends to work around the guilds that players decide that they *cannot* play, rather than how guilds fit together. Typically most players seem to want to have a three-colour deck typically, sporting plenty of guild cards (which are typically stronger than their non-guild associates), but at the same time, especially in the *Ravnica* pack, there is good reason to hang back on picking gold cards, as they represent a very heavy colour commitment early on in a draft.
 

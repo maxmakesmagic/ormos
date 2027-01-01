@@ -71,7 +71,11 @@ archive_source:
   sha256: 5e60a023f0c20ef3959090937f64c3138947dce4d4ec86632f6e73d123f21d1b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features John Stanko's zombie-filled [Rooftop Storm](https://web.archive.org/web/20110930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rooftop+Storm), from [*Innistrad*](https://web.archive.org/web/20110930000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/innistrad). Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

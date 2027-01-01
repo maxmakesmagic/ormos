@@ -43,7 +43,11 @@ archive_source:
   sha256: 862d0617e60080415066bef98c8afea79e9a67d6385d5db87c65fb63df67c294
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Il semble tellement inutile de présenter à nouveau Raphaël Lévy, éminent chroniqueur pour **Magic** (Ask the pro) et surtout actuel recordman de longévité sur le circuit professionnel. Il reçoit aujourd'hui une consécration à sa juste valeur en étant élu membre de la classe 2006 du Hall of Fame. Aussi, vous connaissez, sans nul doute, le joueur dont le talent et la volonté sont reconnus depuis bien longtemps. Cette fois, nous avons choisit d'aller à la rencontre de la personne à travers un entretien plus intime concernant davantage sa vie personnelle que l'analyse de ses nombreuses excellentes performances. Rencontre avec l'homme attachant qui cohabite avec le champion d'exception : 
+
+</div>
 
 *Raphaël, tu connais **Magic** pratiquement depuis le début, comment a commencé ton histoire avec le jeu depuis ton premier booster à tes premières armes en PT en passant par ce fameux train pour Dijon ?* 
 

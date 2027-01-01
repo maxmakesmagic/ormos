@@ -43,7 +43,11 @@ archive_source:
   sha256: d37ed3fd51ed44adaa03ced23c3ca74eec9ef07e7516eb55da4098e6a9cc551b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 At Pro Tour Philadelphia Jeff Novekoff took a deck he got from a friend and battled into the Top 8 before Gadiel Szleifer took him down. For this event he said he practiced more and brought a deck of his own creation, Red Rock. The deck takes a traditional black-green Rock deck and adds red for [Flametongue Kavu](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flametongue+Kavu). ![](https://i.ormos.uk/2c/90/2c908fd2efcc25a6e364fa72584e1ec2ce5fe94ac00fd06d2c1bc5c62c1cbb05.jpg)*Novekoff came into the round at the top of the charts.*
+
+</div>
 
 Tsuyoshi Fujita brought a Boros Deck Wins. That is, take a traditional Red Deck Wins deck and add [Kataki, War's Wage](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kataki%2C+War%27s+Wage), [Isamaru, Hound of Konda](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isamaru%2C+Hound+of+Konda) and [Goblin Legionnaire](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Legionnaire) while leaving in the burn and land destruction present in Red Deck Wins. Tsuyoshi was no stranger to red. He took a Red Deck Wins deck to a 9th-place finish at the other Extended Pro Tour this year in Columbus.
 

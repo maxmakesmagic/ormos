@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/50/f9/50f93d10d9690f85bebd12f366c32e3bbf1c2e0b47dd3d502d0389019f91cc7b.jpg)
 
+<div class="drop-cap">
+
 The largest North American Legacy Grand Prix gives way to a pretty large Day 2 field. 235 battle-hardened players escaped from the nearly 1,700 that started the day, including seven players with pristine 9-0 records.
+
+</div>
 
 No. 20 Craig Wescoe, Andrew Cuneo, Mike Nyberg, Ted McCluskie, Chas Hinkle, Wayne Polimine, and Rudy Briksza may not be in the Top 8 yet, but an undefeated Day 1 is a pretty good start. Dustin Droggitis and Denis Ulanov also maneuvered through the field with nary a loss, clocking in at 8-0-1.
 

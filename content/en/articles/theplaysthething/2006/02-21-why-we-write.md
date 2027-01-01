@@ -98,7 +98,11 @@ render_recovery: []
 ---
 ![Ghostway](https://i.ormos.uk/ce/b9/ceb93657940e164415cc28d8d004de9eb9c037078a522ca06fec2c81cff0a684.jpg)
 
+<div class="drop-cap">
+
 [Last week's column](/en/articles/theplaysthething/2006/02-14-go-away-ghostway) caused something of an uproar. E-mail after e-mail popped into my inbox, claiming that I had attacked the good name of a card that deserved no such dishonor. They accused me of misunderstanding what the card was for and not knowing about all the cool things that it can do. It seems I touched a nerve. In retrospect, this doesn't seem so surprising given that the reason I chose the topic was that [Ghostway](https://web.archive.org/web/20060221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostway) touched a nerve in the first place.
+
+</div>
 
 Such a large response may not automatically demand a response, but it does mean that I need to look back and see if action is called for. In this case, more clarity on my part would have helped matters. First, I also should have remembered to choose the title; I keep forgetting, and Scott Johns keeps messaging me that he can't believe I forgot to give my article a title again, while I wonder how I could have forgotten again. I think this is a good time to take stock of things and explain what this column is and what it is not.
 

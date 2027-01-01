@@ -93,7 +93,11 @@ Pierre Dagen
 
  
 
+<div class="drop-cap">
+
 Devotion, and Mono-Blue Devotion in particular, is the biggest story of the weekend. The deck didn't show up in overwhelming numbers on Day One, but the percentage of the field running [Thassa, God of the Sea](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thassa%2C+God+of+the+Sea) and Co. increased steadily as the tournament progressed. The deck had a good Day One conversion rate, then took three spots in the Top 8, and now, in the Top 4, constituted a whopping 75% of the remaining decks. Whether the finals would see a full 100% was to be determined in the other semifinal between Jeremy Dezani and Makihito Mihara. Here, it was mono-blue all the way.
+
+</div>
 
 Piloting the two very similar but not identical decks were Sam Black and Pierre Dagen. Black, a member of Team StarCityGames, was already a well-accomplished pro and deck builder before this event, whereas it was Dagen's first time in the Pro Tour spotlight, after a Grand Prix Top 8 last year. The other big story of the event clearly was the rise of a new crop of French players, with Dagen and Dezani both making their first Pro Tour Top 8.
 

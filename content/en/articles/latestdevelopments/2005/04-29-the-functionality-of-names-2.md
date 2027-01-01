@@ -239,7 +239,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 As a developer, what do I have to do with card names? Unsurprisingly, very little. The cards have playtest names when they come in from design, and they get real names from the creative team as we're doing development. (One day you're perusing the file and there's no more Hellzapoppin' Gizmo! Instead, some weirdo has changed its name to “Timesifter”!) So I don't have any huge amount of theory or insider stuff to throw at you this week, but I'll attempt to amuse you with on-topic snippets anyway.
+
+</div>
 
 ### How Do We Use Card Names?
 

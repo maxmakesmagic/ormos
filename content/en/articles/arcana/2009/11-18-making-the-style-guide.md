@@ -68,7 +68,11 @@ archive_source:
   sha256: 9c2e51bc50dd30d4beb7365665b609a498107224af1b4511a2099acc6fb1c352
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When it came time for the first *Zendikar* style guide images to be made, Richard Whitters knew he had to assemble a crack squad of artists.
+
+</div>
 
 ![](https://i.ormos.uk/4d/38/4d38b4c632f317c6de11a545659779978109be9f75586a3055befb1a6aa2493d.jpg) 
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: e01aa76ceb39b1eecb4c54ec7ecee0d3fc72e17cd61ec322be2a5eea71b1afa9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Every once in a while I like to take a look back at one of my columns that made a big splash in its day and reexamine the issue from today's perspective. Today, the column I've chosen to look back at is one of my most read columns of all times known as "[When Cards Go Bad](/en/articles/makingmagic/2002/01-28-when-cards-go-bad)" (aka the "Why We Make Bad Cards" article). If you haven't read it, you probably want to go do that first because I'm going to be writing today assuming you have. Also, for thoroughness, you might want to also take a peek at "[When Cards Go Bad, Part 2](/en/articles/latestdevelopments/2011/10-14-when-cards-go-bad-part-2)", a Latest Development article that Tom LaPille wrote last year which reexamines the issue of bad cards from a development perspective.
+
+</div>
 
 ![](https://i.ormos.uk/ef/47/ef478adaaad46a30ef73fed6f09c9cccbdfbdafe231990ef026dca921c41f43e.jpg)
 

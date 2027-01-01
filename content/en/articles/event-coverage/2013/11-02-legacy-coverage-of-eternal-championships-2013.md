@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/20/db/20dbab7fb703bd52e92badb580db7557b5d713aad752ec6addd61d0389fb5fe6.jpg)
 
+<div class="drop-cap">
+
 Here at Eternal Weekend in Philadelphia, it's been all about the old school. After fighting their way through a field of close to 400 players, it came down to Ari Lax and Osyp Lebedowicz in the finals of the Legacy Championships. After all of the hullabaloo made about the strength of Sneak and Show coming into this event, there were no [Show and Tell](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Show+and+Tell) decks that made it through to the elimination rounds. Instead, the tournament was dominated by the so-called "fair" decks of Legacy. Variations on [Delver of Secrets](https://web.archive.org/web/20131102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Delver%2Bof%2BSecrets), Jund, and White Weenie managed to attack their way to victory in two point chunks, all day long. In the end, it was Ari Lax, eschewing his trademark [Ad Nauseam](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ad+Nauseam) Tendrils for the mono-white Death and Taxes, that won the day, taking home the impressive [Wasteland](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland) and the title.
+
+</div>
 
 Tomorrow is another day and another tournament. Bright and early, players will be returning to the Convention Center to upgrade to Vintage, where the real power lies. From [Black Lotus](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus)es to [Ancestral Recall](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Recall)s, the decks will be fun to watch, and the strategy will be intricate. Check back in the morning as Chris Pikula and Randy Buehler stream live video coverage of the Vintage Championships here at Eternal Weekend from Philadelphia!
 

@@ -50,7 +50,11 @@ archive_source:
   sha256: 3836485f227f40e6378937618ff25b87cd52031b89d897639563a797ac9f15c2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 People who were planning on going to [Gravesend Magic](http://www.gravesendmagic.co.uk/)'s "**Magic** in May" convention were treated to this mysterious announcement:
+
+</div>
 
 In an effort to bring you something new...  
  ...introducing probably the WORLD’S FIRST EVER...

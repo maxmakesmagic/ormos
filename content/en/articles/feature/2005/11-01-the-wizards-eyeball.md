@@ -60,7 +60,11 @@ archive_source:
   sha256: 8c9942161338c4fb5245374f2eee8d9f87f8ca9aff990b3c31f220f4cad1c9d9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 No, the blue thing is *not* his eyeball.
+
+</div>
 
 **[Putrefy](https://web.archive.org/web/20051101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrefy)** uses Golgari guild magic to accelerate the decomposition process to the extreme, causing a creature or artifact to become a dry corpse or broken shell in the blink of an eye. And Jim Nelson's art definitely gets that across:
 

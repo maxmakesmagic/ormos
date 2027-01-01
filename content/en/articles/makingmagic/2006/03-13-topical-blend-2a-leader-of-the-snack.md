@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/f9/b0/f9b071367ba21cd2ad457914777e053811e845c4126079ee3d1aa8981d234caa.jpg)
 
+<div class="drop-cap">
+
 I've started my new job at Taco Bell, which so far has been fan-friggin-tastic. People work hard here, but they also have a tremendous amount of fun. They also have Taste Panels four times a day, which turns out to be an excellent way to have lunch for free. I'm starting to realize that a cost of this new job is not only the loss of my weekly writing gig, but also me getting really fat.
+
+</div>
 
 In fact, the Taste Panels aren't the only culprit. I've been a Taco Bell “mystery shopper,” where my job is to tour Taco Bells in a certain area and grade them on their cleanliness, food, hospitality, etc. Taco Bell's corporate office has one of the best cafeterias of any company in Orange County, so much so that people drive from all over to eat here midday. Cookies and treats adorn every administrator's desk. To top it off, on my first day in the office I was shown the infamous Snack Drawer.
 

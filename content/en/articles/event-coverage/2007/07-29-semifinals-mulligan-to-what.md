@@ -43,7 +43,11 @@ archive_source:
   sha256: c0ada102fe3ca5b35f4320848de8fedd634bce5bb0aa9c49d0a0f7ed9811f7be
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Luis Scott-Vargas is in his second Nationals Top 8 in a row, representing his team again at Worlds this year after winning against Craig Krempels in the Quarterfinals. Bennett, on the other hand, is in his first major event with a solid performance, though he has played at the Nationals for the Junior Super Series (now called the **Magic** Scholarship Series).
+
+</div>
 
 ### Game 1
 

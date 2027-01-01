@@ -60,7 +60,11 @@ archive_source:
   sha256: dc562de9f28364ac5c59387fbeb7de97521d9694cdd0c6ef307f3af8276c5804
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Shishizaru's **[Jugan, the Rising Star](https://web.archive.org/web/20041015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jugan%2C+the+Rising+Star)** from the [*Champions of Kamigawa*](https://web.archive.org/web/20041015000000/http://archive.wizards.com/magic/displayexpansion.asp?set=chk&page=1) set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/e3/8e/e38e077b3631a7100c519c23c264c5198c239c24e04388ad714f4e7d8c5b21c0.jpg)
 

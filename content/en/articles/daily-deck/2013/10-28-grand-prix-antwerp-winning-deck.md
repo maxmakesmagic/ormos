@@ -74,7 +74,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Congratulations to Patrick Dickmann on winning Grand Prix Antwerp!
+
+</div>
 
   
   

@@ -52,7 +52,11 @@ archive_source:
   sha256: 906cdc79b6f3d05947f81c197a22b316e447bc64630bee91d2a0eac34e0a589e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last week, the *Mirrodin Besieged* [Visual Spoiler](https://web.archive.org/web/20110125000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/mirrodinbesieged/spoiler) (which is constantly being updated, incidentally) added a card called Into the Core. Dig it:
+
+</div>
 
 ![Into the Core](https://i.ormos.uk/49/eb/49ebcda6d109b53b2566709eb93761bced2a62764fdd13d3455df3a015cc6c54.jpg)
 

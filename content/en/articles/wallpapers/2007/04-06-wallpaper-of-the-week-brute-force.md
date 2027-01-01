@@ -59,7 +59,11 @@ archive_source:
   sha256: 2e9023f84b686f6d898be413439c63432af29607941024fe75ee27043df9a705
 render_recovery: []
 ---
-T this week's desktop wallpaper is Wayne Reynolds's **[Brute Force](https://web.archive.org/web/20070406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brute+Force)** from the *Planar Chaos* set. Enjoy.
+<div class="drop-cap">
+
+This week's desktop wallpaper is Wayne Reynolds's **[Brute Force](https://web.archive.org/web/20070406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brute+Force)** from the *Planar Chaos* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/8c/61/8c618e9d062d6f61a2377034c117e56e5fc6ee6faf81d331c265014ef7f74bd1.jpg)
 

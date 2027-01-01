@@ -71,7 +71,11 @@ archive_source:
   sha256: df1716daf2001df00ccc656e1368862d77d546cd112175f549a63ab402195d84
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let me start by saying that I wish I had three design internships to award in the [Great Designer Search 2](/en/articles/greatdesignersearch2/2011/03-07-the-great-designer-search-2). Ethan, Scott, and Shawn have excelled in every possible way. I would be happy to have any one of them as my intern. Unfortunately, I have only one internship to award.
+
+</div>
 
 ![](https://i.ormos.uk/5e/de/5ede02836f681b499142a989409534b5e633bdfce12af1d7a533cf9ddafea3ea.jpg)
 

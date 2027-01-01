@@ -49,7 +49,11 @@ archive_source:
   template: drupal
   sha256: b1871b522ce775d6fe8d961c8d38a925cfbf0570482b8de5028b51da18373bbf
 ---
+<div class="drop-cap">
+
 I was asked this morning, "What's the story behind [Ashen Rider](https://web.archive.org/web/20131212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashen+Rider)?" 
+
+</div>
 
   
 

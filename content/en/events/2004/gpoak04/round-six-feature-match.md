@@ -1120,7 +1120,11 @@ render_recovery:
 
 ![Don't worry. Ben is wearing a Che shirt under that sweater.](https://i.ormos.uk/ce/31/ce31a8dfd0ed1c406fe964554e20f80ae3950793d8fe4384ad0ff2eaf27e56c2.jpg)
 
+<div class="drop-cap">
+
 Somewhere in America Toby Wachter is gnashing his teeth. One of the most painful events in his young life was covering an untimed match between these two competitors at a Masters event. Both players were with Psychatog and the match exceeded three hours. These were two veteran players with very deliberate play styles.
+
+</div>
 
 Dave nodded to his opponent before the match and offered a friendly, "Good luck."
 

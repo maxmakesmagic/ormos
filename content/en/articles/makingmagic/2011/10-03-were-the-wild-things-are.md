@@ -99,7 +99,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome to Werewolf Week! This week we'll be exploring what I believe is the pinnacle tribe in the *Innistrad* design. Today I'm going to walk you through the history of Werewolf design (it won't take long—there isn't much) and then explain everything the design and development team went through to bring you the Werewolves of *Innistrad*. Sound fun? Aaaaaaoooooooooooo. (That's me trying to howl like a werewolf.) Let's go. 
+
+</div>
 
 Big Bad Werewolf 
 

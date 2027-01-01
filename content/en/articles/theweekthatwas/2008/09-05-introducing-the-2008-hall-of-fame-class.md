@@ -77,7 +77,11 @@ archive_source:
 ---
 [![](https://i.ormos.uk/00/1f/001f40b2b7f920761f79e5da81f2daf4a7b30c397764152467a90768f6716cbe.jpg)](https://web.archive.org/web/20220927070236/https://magic.wizards.com/en/articles/archive/week-was/mtgevent/hof/welcome)
 
+<div class="drop-cap">
+
 The ballots from both the Selection Committee and Players Committee have been counted and the fourth class of the Pro Tour Hall of Fame has been decided and awaits induction at the 2008 **Magic** World Championship in Memphis, Tennessee later this year. There were plenty of questions to answer this year that have not needed asking before.
+
+</div>
 
 First and foremost among those questions were exactly how many players will be stepping up to the stage to accept their Hall of Fame ring? For the first time in the four-year history of the Hall players needed to appear on 40% of the weighted ballots in order to be inducted, as opposed to automatically inducting the top five vote-getters. Under the new system there could be as few as one inductee, with the potential for more than the traditional five.
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: 620a23f88ffcd1fcfef614eeb2dea94bdfb03daa336e04ba1a91f0efa6949578
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Before I begin, I have just one warning for all you **Magic** players out there: your heads are about to explode. Seriously, R&D has really gone crazy on the *Time Spiral* block, both mechanically and creatively. I've been working with **Magic** creative for six years now, and during this memorable tenure, my jaw has dropped many times, but never like it has during these past few months. In the next three sets, **Magic** will do the unexpected: surprising old stuff will return in new forms, new things you thought couldn't be done *will* be done, and design rules will be broken all over the place in the wildest ways anyone could come up with. Fasten your seat belts, everyone; you're in for one heck of a ride!
+
+</div>
 
 ![Blind_Seer](https://i.ormos.uk/2c/0d/2c0d171f781d28a268baa28edef0235427abbf5efa10a8119d0fcba97c7b9065.jpg)
 

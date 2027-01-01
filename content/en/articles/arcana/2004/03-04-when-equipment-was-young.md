@@ -145,7 +145,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 During the dawn of *Mirrodin* design, equipment had some funny properties.
+
+</div>
 
 First of all, the equip ability didn't have mana costs. It still could only be played during your turn, and only on an empty stack (in other words, only when you could play a sorcery), but all equipment essentially had Equip ![0 Mana](http://www.wizards.com/images/Symbols/Symbol_0_mana.gif). But that's not as fun as it sounds. 
 

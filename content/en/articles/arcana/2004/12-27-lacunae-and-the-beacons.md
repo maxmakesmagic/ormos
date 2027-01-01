@@ -182,7 +182,11 @@ render_recovery:
 
 <table><tbody><tr><td><img alt="Mirrodin's Core art by Greg Staples" src="https://i.ormos.uk/d0/42/d0429b90ab0d8a72b7c40f7e346338ef5ae2757a07cd43f361b0e49f44919468.jpg"><br><i><a>Mirrodin's Core</a> art<br> by Greg Staples</i></td>&#10;</tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 The center of Mirrodin boils with raw mana. Centuries before the events of *Fifth Dawn*, raging streams of mana punched holes through Mirrodin's surface and arced out from the core, creating Mirrodin's four suns. These lacunae --
+
+</div>
 
 <table><tbody><tr><td>&#10;<p><i>We interrupt this narrative to bring you a quick Lexicon entry:</i><br><br><b>la·cu·na</b> (plural la·cu·nas or la·cu·nae) </p><ol>&#10;<li>An empty space or a missing part; a gap.</li>&#10;<li>In anatomy: a cavity, space, or depression, especially in a bone, containing cartilage or bone cells.</li>&#10;</ol>&#10;<p></p>&#10;</td>&#10;</tr>&#10;</tbody></table>
 

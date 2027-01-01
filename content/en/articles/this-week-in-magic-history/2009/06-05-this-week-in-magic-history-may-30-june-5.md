@@ -78,7 +78,11 @@ render_recovery:
 
 [![Ice Age](https://i.ormos.uk/cd/68/cd68b06e0a66ef7e111c6b5bb293dc13021af79f1b9eee344377d18e478a3646.jpg "Ice Age")](https://web.archive.org/web/20100216125932/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg_tcg_iceage_productinfo)
 
+<div class="drop-cap">
+
 Released in June 1995, *Ice Age* was the most anticipated set of that year. The first true stand-alone expansion for **Magic: The Gathering**, it was compatible with the basic game, but also contained enough basic land and basic spells to be playable without additional cards.
+
+</div>
 
 *Ice Age* brought with it the first serious exploration of "allied colors". While multicolored cards had been around since *Legends*, *Ice Age* explicitly built up the alliances between neighboring colors with cards like Tinder Wall, Norritt, and Orcish Lumberjack.
 

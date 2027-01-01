@@ -70,7 +70,11 @@ archive_source:
   sha256: 259b3f30f9811cbc2797882558d6d4f1c60801fde0b0846543de35c648a836e7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Key Art from *Journey into Nyx* by Tyler Jacobson. Enjoy.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/ba/c7/bac79f2a356572fcec58c7959c45776d7bb9b77754ca63a21bc9123bbf3f2db7.jpg"></td>&#10;			<td></td>&#10;		</tr></tbody></table>
 

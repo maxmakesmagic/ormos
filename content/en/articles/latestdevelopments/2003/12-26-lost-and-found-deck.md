@@ -86,7 +86,11 @@ render_recovery: []
 ---
 This piece was an immediate and obvious choice for me for "Best Of" week as I thought this was some of my best work of the year and every time I check my e-mail I still hope I'll find a message from the owner of these decks ...
 
+<div class="drop-cap">
+
 I spent last weekend at U.S. Nationals, talking with players and watching them play Magic. I often spend my time at big events talking to the pros to get their take on recent cards, but that wasn't the memorable part of last weekend. The Junior Super Series was also taking place and I found it quite refreshing to watch the juniors play. The real highlight of the weekend, though, came late Sunday night when I got a chance to play with the "Lost and Found decks." I'm not entirely sure that "highlight" is the right description since the situation is actually kind of sad, but I'll get to that in a minute.
+
+</div>
 
 The Standard format that was in use last weekend seems to have held up pretty well. Despite months of close scrutiny and big tournaments seemingly every weekend, no one best deck emerged. Instead there was quite a complicated metagame dance that allowed most players to run whatever deck was their own personal specialty.
 

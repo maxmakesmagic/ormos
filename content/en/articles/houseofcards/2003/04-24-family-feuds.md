@@ -781,7 +781,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Most of the time, I like to march to my own beat. Well, “march” is a strong word; let's say “walk” instead. Or better, “lounge around.” But despite my customary rhythmic laziness, I sometimes take requests. An email from Zarak (who I'm guessing is either from Rhode Island or the Crab Nebula) starts like this:
+
+</div>
 
 > Mark, 
 > 

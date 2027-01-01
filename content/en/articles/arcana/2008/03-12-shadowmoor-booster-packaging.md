@@ -78,7 +78,11 @@ archive_source:
   sha256: 6f97c536e99cafd9b7d4fe587b3c10e64c6164a49e387332027af7c4b511dcd6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You might have noticed that we've had a sample *Shadowmoor* booster pack in the right side of the web site the last couple of days. (You might also notice that it's gone now. Oh no! I hope it gets hidden somewhere else on the website!) Are you curious about what *Shadowmoor* will look like when it's all packaged up, waiting hopefully for you to rip it open and play with it? Well, like this:
+
+</div>
 
 ![](https://i.ormos.uk/9c/c4/9cc42ca0f3426e3b346c08dc73be3680cb614fbf5d3dec290601cce14141a28a.jpg)
 

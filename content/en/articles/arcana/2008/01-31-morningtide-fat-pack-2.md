@@ -62,7 +62,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 As you know, [*Morningtide* Launch Parties](/en/articles/event-coverage/undated/magic-the-gathering-launch-parties-4) are this weekend, starting on Friday. In some locations, they're starting midnight Thursday night. That's February 1-3. [*Morningtide* Launch Parties](/en/articles/event-coverage/undated/magic-the-gathering-launch-parties-4). Hang on, I lost my place.
+
+</div>
 
 Sorry about that. My *point* is that the Launch Parties are your first opportunity to get a keen *Morningtide* Fat Pack, which looks like this:
 

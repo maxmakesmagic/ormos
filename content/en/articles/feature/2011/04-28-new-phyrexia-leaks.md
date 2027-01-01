@@ -68,7 +68,11 @@ archive_source:
   sha256: 3e64239b056155ec2e097c1e9e3ac85c28dbed46f6fa5a9ac1865721e45365ec
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We regret to report that the *New Phyrexia* spoilers posted prior to April 25 were done so without authorization of Wizards of the Coast, and that the sources of the leak have been discovered. We have received confessions from both Guillaume Matignon and Guillaume Wafo-Tapa describing what happened and apologizing for their actions. Two other players—Martial Moreau and David Gauthier—have also been identified as being involved.
+
+</div>
 
 As you all know, the "God Book" contains every card from an upcoming set, and this confidential material is trusted to very few people in order to keep the contents concealed until the proper time. As a writer for *Lotus Noir* Magazine, Matignon had access to the book in order to write about the upcoming release. He broke the trust of *Lotus Noir* and Wizards by sharing this information with his friends, and ultimately spoiling the set well in advance of its release.
 

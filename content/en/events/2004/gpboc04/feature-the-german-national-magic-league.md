@@ -52,7 +52,11 @@ archive_source:
   sha256: 5fc74042a3768f858e18bbc97835143a029c2b716dd6cff35e5378d3be0ace9b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 A very wise man once said: "Whenever three Germans come together they either found a political party or a club." The same seems to be true when it comes to German Magic-players: Germany is the only country that runs a National Magic-League.
+
+</div>
 
 It all started in 1997. Back then a sort of rivalry existed between the cities that were big in Magic. Everyone claimed their home city to feature the best players. There was only one way to find out who was correct: in a really big tournament! 
 

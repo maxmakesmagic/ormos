@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Midrange rules the world! (Or at least that's how it looks after the first week of *Dragon's Maze* in Standard.) This is what the first [StarCityGames](http://www.starcitygames.com/) Standard Open Top 8 looked like:
+
+</div>
 
   
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/td/td246_chart.jpg)

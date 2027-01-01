@@ -84,7 +84,11 @@ archive_source:
   sha256: 9cba04ddb1e9d43f8be9c28c6d2eca8cc5e7b70d9db32b66531d23f2d4610fb5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 If it's autumn, it must be time for the Multiplayer Card Hall of Fame!
+
+</div>
 
 This week and for the next two non-theme weeks (October 5 and 19), I will be looking at the cards that do the best job of making multiplayer games great. I've been working on this edition for a few months, based on reader feedback since last year, and I'm excited about what I'm able to show you this time around.
 

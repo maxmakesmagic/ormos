@@ -193,7 +193,11 @@ render_recovery:
   - Mercurial Chemister
   occurrences: 184
 ---
+<div class="drop-cap">
+
 Last Friday's *Return to Ravnica* release overloaded everyone's hopes. We don't have to scavenge for booster packs from Prerelease prizes. It's easy to detain friends with a flash of packaged cards. Stores are populated with friends ready to rumble. The time to unleash our pent-up patience in the glory of shredded wrapping is *now*. 
+
+</div>
 
 I want to talk about when the dust settles, after the draft, when there's nothing left sealed. To do that, we need to go back in time to the greatest four days in gaming, Gen Con. I already shared [the new](/en/articles/seriousfun/2012/09-04-game-breaker) Maelstrom Wanderer Primal Surge Commander deck Gen Con wrought . Today is the story of what happened in the first game I played with it, and what *Return to Ravnica* means for the deck. 
 

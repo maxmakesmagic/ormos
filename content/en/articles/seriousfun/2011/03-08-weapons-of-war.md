@@ -159,7 +159,11 @@ render_recovery:
   - Borderland Ranger
   occurrences: 149
 ---
+<div class="drop-cap">
+
 This week is Living Weapon Week, a perfect opportunity to explore what the Phyrexians cooked up for war on Mirrodin. Living weapons are pretty darn spiffy. And that's not just the oil talking.
+
+</div>
 
 While casting Equipment that enters the battlefield attached to a creature already has some obvious benefits, it's the fact that living weapons *are* Equipment that makes me appreciate them so much more. I'm an adamant supporter of swinging with creatures, and the stuff of Rancor, Stonewood Invocation, and Overrun fills me with delight.
 

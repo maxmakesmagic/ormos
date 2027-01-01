@@ -84,7 +84,11 @@ archive_source:
   sha256: f5cf6a195dfe0c85ed261e6ba58fde019ad3b6fdcd8c15ac10c406f5a84901dc
 render_recovery: []
 ---
-Welcometo the first week of *Time Spiral* previews! You have no idea how long I've been dying to say that. One of the hardest parts about working so far ahead is the delay between doing something cool and showing it off. As you will see in my column today, I feel that *Time Spiral* is a very unique expansion (and block) with a theme that I'm sure is near and dear to the hearts of most players. And if that's not enough, I even have a fun preview card to show you. Sound good?
+<div class="drop-cap">
+
+Welcome to the first week of *Time Spiral* previews! You have no idea how long I've been dying to say that. One of the hardest parts about working so far ahead is the delay between doing something cool and showing it off. As you will see in my column today, I feel that *Time Spiral* is a very unique expansion (and block) with a theme that I'm sure is near and dear to the hearts of most players. And if that's not enough, I even have a fun preview card to show you. Sound good?
+
+</div>
 
 ### Building Upon the Past
 

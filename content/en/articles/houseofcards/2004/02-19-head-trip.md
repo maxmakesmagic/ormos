@@ -787,7 +787,11 @@ render_recovery:
 ---
 ### The comboliciousness of *Darksteel* continues
 
+<div class="drop-cap">
+
 The column I wrote [last week](/en/articles/houseofcards/2004/02-12-geddon-warmer) really struck a nerve. It seems that I had been grossly misjudging my audience. I figured you were benevolent mad scientists, interested in crazy concoctions that created chaos in the game. It turns out you're *evil* mad scientists, interested in cruel concoctions that leave your opponents with no mana, no options, and writhing in pain. Right on. And once I tapped into that lock-the-hero-in-the-dungeon-while-I-unleash-my-army-of-radioactive-mutant-kitten-squids-to-terrorize-the-city vibe, I received acclaim the likes of which I had never imagined. I received message board posts and emails proclaiming that column as the best one ever! Every single piece of new email (that I didn't delete) praised me! It all started to seep in. Half a tenth of a million people read my column each week. That's right: half a tenth of a *MILLION!* The young 'uns in the science class taught by my sister-in-law know me by name! It started to go to my head.
+
+</div>
 
 The typical advice in this situation is the opposite: Don't let it go to your head. And normally I wouldn't. I'm not that kind of guy. I actually have quite an inferiority complex. Truth be told, I have the best damn inferiority complex in the universe. But I'm sick of not letting things go to my head. When my team won the National Engineering Design Challenge in high school, I didn't let it go to my head. When the team I captained won the MIT Mystery Hunt not once, but twice, I didn't let it go to my head. When I rescued Kate Beckinsale off the coast of Aruba by kickboxing those sharks in my Wednesday afternoon daydream, I didn't let it go to my head. That ends here! My head is sick of stuff not having been let gone to it. It's all going to my head now, baby! It's time for me to start believing my own press! It's time to start being a pompous ass, because I deserve it! First things first: For a celebrity of my caliber, it's time to start using the royal “we.” 
 

@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ## Tomoharu Saito vs. Luis Scott-Vargas
 
+<div class="drop-cap">
+
 Tomoharu Saito and Luis Scott-Vargas quickly got down to business, both players well aware of what was at stake.
+
+</div>
 
 ### Game 1
 

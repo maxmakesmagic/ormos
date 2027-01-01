@@ -87,7 +87,11 @@ render_recovery: []
 ![](https://i.ormos.uk/8d/4b/8d4b64ca22c72542936438800d7b37e61b4e4c7cc72c9a01b9dcf65e301bdb94.jpg)*“Bonesplitter is always great, but the surprise gem of the deck is Skullclamp — one of the first cards you should search for.”*  
  —from the “Nuts and Bolts” *Fifth Dawn* [theme deck write-up](https://web.archive.org/web/20040604000000/http://archive.wizards.com/magic/displaythemedeck.asp?set=5dn&decknum=1)
 
+<div class="drop-cap">
+
 I wrote that sentence during the final weeks of *Fifth Dawn* development, and thus began R&D's awakening to what we had done. But first, the what and why…
+
+</div>
 
 ### Skullclamp is Banned
 

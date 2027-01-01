@@ -63,7 +63,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 I'm not a [mad scientist](/en/articles/from-the-lab/2011/09-08-what-is-the-lab). I'm not [Merv Griffin](/en/articles/top-decks/2011/09-01-its-good-to-be-king-very-good). I'm just a twisted soul unleashing cackles of dark joy. Not quite mad, but not fully sane either, I'm ascending into something beautifully dark.
+
+</div>
 
 *Innistrad* is upon us. Horrors, and wonders, lurk within.
 

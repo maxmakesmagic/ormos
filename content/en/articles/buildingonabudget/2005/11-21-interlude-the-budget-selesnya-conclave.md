@@ -1152,7 +1152,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Normally when a set comes out, I review the commons and uncommons to provide budget deckbuilders the tools they need to make a wide variety of decks. I focus on the cards that are generally useful and will show up again and again in deck after deck. I've done this sort of review twice, first for [*Champions of Kamigawa* and *Betrayers of Kamigawa*](/en/articles/buildingonabudget/2005/05-09-interlude-kamigawas-commons-review) then for [*Saviors of Kamigawa*](/en/articles/buildingonabudget/2005/08-01-interlude-the-budget-saviors). I've received a lot of positive feedback from these articles, so it's a series I will certainly continue.
+
+</div>
 
 *Ravnica: City of Guilds* is an odd set, though. It makes less sense to look at generally-useful cards because so many deck ideas are bounded by one of the two-color combinations highlighted in the set: Red/White, Blue/Black, Black/Green, and Green/White. Is Skyknight Legionnaire going to show up in a lot of decks, for example? If you're playing Red/White, sure, but it's harder to argue that a Red deck should always splash White for it or vice-versa. Anyway, you get the idea. It's almost as if *Ravnica* includes four mini-sets to review.
 

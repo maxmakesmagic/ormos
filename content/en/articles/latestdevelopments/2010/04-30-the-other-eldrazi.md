@@ -83,7 +83,11 @@ render_recovery:
   - All Is Dust
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This is the end of Eldrazi Week, a whole week dedicated to the enormous monsters that give *Rise of the Eldrazi* its name. All week, the spotlight has been on exactly these cards, and they're so big that there hasn't been room for anything else. However, those aren't the only Eldrazi in *Rise of the Eldrazi*. There are also smaller creatures that create Eldrazi Spawn tokens, unsung heroes who get no glory but make it possible to play the big Eldrazi in Limited. There are cards that make your Eldrazi Spawn tokens better. There are even noncreature spells with the Eldrazi subtype. All of these deserve to be part of Eldrazi Week, but have thus far been excluded. Today is their day to shine.
+
+</div>
 
 ![](https://i.ormos.uk/ff/d3/ffd344cab7f845a8854135ef5a39528fa47c4664fe741d07aedf016bf7883f66.jpg) ![](https://i.ormos.uk/fb/3f/fb3fc737baee02db89ce7c20e2fc57bf7a43f948c9399bc70b9b0b666659d426.jpg)
 

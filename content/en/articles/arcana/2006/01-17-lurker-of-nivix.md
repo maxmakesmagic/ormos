@@ -73,7 +73,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 The Parun of the Izzet League, as an grand and brilliant [dragon](/en/articles/savortheflavor/2006/01-11-niv-mizzet-the-fountainhead), deserves an equally grand and brilliant guild-hall. That hall-slash-dragon's-lair is known as Nivix, its name of course inspired by Niv-Mizzet himself.
+
+</div>
 
 ![Art by Martina Pilcerova](https://i.ormos.uk/1d/02/1d02f8abcaf2c30e4e41dc94913476ae664e1d20e6c79e1593e49346c31d9748.jpg "Art by Martina Pilcerova")  
 *Art by Martina Pilcerova*

@@ -68,7 +68,11 @@ archive_source:
   sha256: 1a65fe448bc9784baa8276eeae04e04aa599a8cbc5b1195c95930b151c3891f9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Another group of players punched their tickets for Pro Tour *Dark Ascension* by winning Pro Tour Qualifiers in the *Innistrad* Limited format over the weekend. Check out the lists for emerging draft archetypes and see if the strategies hold up at this weekend's [Grand Prix San Diego](https://web.archive.org/web/20111110000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/sandiego11) and the [2011 **Magic** World Championships](https://web.archive.org/web/20111110000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=events/magic/worlds) on November 17-20.
+
+</div>
 
 *   **Pro Tour *Dark Ascension* Qualifier Season (*Innistrad* Booster Draft)**
 

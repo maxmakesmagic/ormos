@@ -626,7 +626,11 @@ render_recovery:
 
 <table><tbody><tr><td><li>10 Decks in 10 Weeks! Each week, I evolve a two-color Standard-legal deck that costs 30 tickets or less. At the beginning of the next week, I keep all of the cards of one of the two colors, and then switch to a different color combination, and begin Building from there!</li>&#10;<li>Week 1: G/W - <a href="/en/articles/buildingonabudget/2007/03-05-10-decks-in-10-weeks-the-two-ladies-g-w">The Two Ladies</a></li>&#10;<li>Week 2: G/R - <a href="/en/articles/buildingonabudget/2007/03-12-10-decks-in-10-weeks-a-wild-pair-g-r">A Wild Pair</a></li>&#10;<li>Week 3: R/U - <a href="/en/articles/buildingonabudget/2007/03-19-10-decks-in-10-weeks-aeon-in-flux-u-r">Aeon in Flux</a></li>&#10;<li>Week 4: U/B - <a href="/en/articles/buildingonabudget/2007/03-26-10-decks-in-10-weeks-grim-outlook">Grim Outlook</a></li>&#10;<li>Week 5: B/W - <a href="/en/articles/buildingonabudget/2007/04-02-10-decks-in-10-weeks-rescue-me">Rescue Me</a></li>&#10;<li>Week 6: W/U - <a href="/en/articles/buildingonabudget/2007/04-09-10-decks-in-10-weeks-a-blink-in-time">A Blink In Time</a></li>&#10;<li><b>Week 7: W/R - Sheer Pandemonium</b></li>&#10;<li>Week 8: R/B - See End of Article for Poll Results!</li>&#10;<li>Week 9: B/G - Profusion Confusion</li>&#10;<li>Week 10: G/U - <a>Fungal Behemoth</a></li>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Welcome back to Building on a Budget! My name is Ben Bleiweiss, and we're rounding the corner towards the tail end of 10 Decks in 10 Weeks! In last week's article, I finished up with a white-blue deck centered around Momentary Blink, creatures with a comes-into-play ability, and the rescue creatures from *Planar Chaos*. In this edition of 10 Decks in 10 Weeks, I take out the blue and move to the Mountains.
+
+</div>
 
 ![](https://i.ormos.uk/ce/17/ce17ed7b2d1ea108ad0cbe796ed4fb7347dd80e06614d364ebdd1a73e145830a.jpg)
 

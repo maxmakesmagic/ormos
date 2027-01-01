@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Rebecca Guay's **Aven Mindcensor** from the *Future Sight* set. Enjoy.
+
+</div>
 
   
 

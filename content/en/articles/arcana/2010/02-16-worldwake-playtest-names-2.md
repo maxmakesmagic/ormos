@@ -130,7 +130,11 @@ render_recovery:
     card text.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 When cards are first designed, they often have placeholder names, that just define the card's abilities in a flavorless (but easy to remember) fashion. Other times, as with Planeswalkers, the card designers know pretty much what the card is going to be called.
+
+</div>
 
 But sometimes a **Magic** card designer's creativity comes bubbling out in the name. There's usually some kind of joke or connection between the jokey name and the ability. So with that in mind, for how many of these *Worldwake* playtest names can you identify the final card?
 

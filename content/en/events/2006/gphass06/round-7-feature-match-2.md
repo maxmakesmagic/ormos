@@ -69,8 +69,12 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/6c/81/6c817f462755840de367eaaf9ed12ef932918484ca90d962b4e5f561f93e35e0.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Olivier Ruel uses excellent body language</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Both players need very little introduction and are cruising at perfect 6-0 records.  
  Olivier feels that he is heavily an underdog in this match since he thinks that he always loses to Tiago. Tiago on the other hand isn't quite that confidant in his changes as he also knows this is all part of Olivier act.
+
+</div>
 
 After winning the die roll Tiago decides that Olivier should start the match. There seems be a sort of trend in letting your opponent start the match. This is probably due to the fact that Ravnica features very powerful multicolour cards that make your manabase a bit more shaky.
 

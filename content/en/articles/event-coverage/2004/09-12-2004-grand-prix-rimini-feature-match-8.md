@@ -43,7 +43,11 @@ archive_source:
   sha256: 3aa4293ab5cc7d1586675fdf7b4b3339697864b221fadb5331654cee2dc2b2e4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's the last round of the swiss, and Tosana and Paselli are playing for top 8. Tosana is playing a Mono-Red deck while Paselli is with Affinity. The red player is an amateur and could bring back a nice money prize if ever he clinches a top 8 slot whereas Paselli is a former Italian national champion.
+
+</div>
 
 ![Furnace Dragon](https://i.ormos.uk/54/c8/54c8993e72cfac9a0815f25dbe3aa0f70eb3250433199c72e6bc881ac61b4bf2.jpg)
 

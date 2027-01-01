@@ -102,7 +102,11 @@ render_recovery:
   - Extinguish All Hope
   occurrences: 11
 ---
+<div class="drop-cap">
+
 It's Constellation Week here on DailyMTG.com, so we're going to be spending the week talking about the new ability word from *Journey into Nyx*. I haven't done a mailbag article in a little while, so I decided that I would dedicate this article to answering your questions about constellation. 
+
+</div>
 
 I posted the following on my Twitter account ([@maro254](https://twitter.com/@maro254)): 
 

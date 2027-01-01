@@ -86,7 +86,11 @@ archive_source:
   sha256: 85e267d3d01a687496ef7f7db544d3697e2dbeca7ecd1d22023e8fab246de418
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Mulligan Week! This week I’m going to take a moment to talk all about mulligans. To begin I guess I should answer the most obvious question, what is a mulligan? According to the Webster’s Encyclopedic Unabridged Dictionary of the English Language (that’s the actual title – and yes, I do own an unabridged dictionary), a mulligan is “a stew containing meat, vegetables, etc., esp. one made of any available ingredients”. Wait, that’s not the right definition. Stupid multiple entries.
+
+</div>
 
 Let’s try again. A mulligan is “a shot not counted against the score permitted in unofficial play to a player whose previous shot was poor”. That’s closer, but still not quite right. Let’s try the next definition. What do you mean that’s it? Just my luck, I get the abridged unabridged dictionary. Hey “mise” isn’t in here. And neither is “topdeck” or “’ting”. And get this, “mill” has eighteen definitions none of which talk about moving cards from the top of the library to the graveyard. 
 

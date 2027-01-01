@@ -68,7 +68,11 @@ archive_source:
   sha256: c85e56477e30e59e554915286a16e03fe003e5aa7c276488614b90a99fe25dc3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Some **Magic** cards are hard to illustrate. Take, for example, [Primal Clay](https://web.archive.org/web/20120712000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=268530).
+
+</div>
 
 [![268530](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=268530)](https://web.archive.org/web/20120712000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=268530)
 

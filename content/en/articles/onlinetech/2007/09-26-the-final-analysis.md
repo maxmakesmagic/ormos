@@ -1590,7 +1590,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This is it. After this, Online Tech comes to an end. I am leaving, mainly in order to focus on finishing up my graduate degree. I want take a moment to thank all of my fans and loyal readers. I am glad I have been able to contribute with metagame updates and deck technology in the last year, and I hope you enjoyed it. With that out of the way I still have today's final column to give you. The metagame overviews have always been the main focus of this column and that seemed to me a good way to finish things off with my last article. 
+
+</div>
 
 ### The Magic Online *Time Spiral* Block Constructed Metagame
 

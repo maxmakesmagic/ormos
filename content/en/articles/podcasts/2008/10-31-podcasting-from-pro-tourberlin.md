@@ -65,7 +65,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Let Richard Hagon be your guide through [Pro Tour–Berlin](/en/events/2008/ptber08/lsv-elves-equals-champion), the third Pro Tour of the 2008 season. If you're not a regular reader of event coverage, this is a great starting place to learn the top players and storylines that have shaped this season. With exclusive player interviews, analysis of deckbuilding strategies, explanations of formats and the PT season, and much more, it's a cornucopia of information. 
+
+</div>
 
 **PRO TOUR–BERLIN IN REVIEW** 
 

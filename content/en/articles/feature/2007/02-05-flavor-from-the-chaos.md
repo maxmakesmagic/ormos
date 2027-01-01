@@ -84,7 +84,11 @@ archive_source:
   sha256: 50c8742ec9855aa98b67988fef9e9045e9edc702842285cb1b7b7b4d58c2c9f1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 [Tahngarth, Talruum Hero](https://web.archive.org/web/20070205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tahngarth%252C%2BTalruum%2BHero) is a whiner. As a particularly strong, self-confident, and conceited member of the Talruum minotaur tribe, perhaps he is only acting as you’d expect. And as one of red alignment, it’s natural that he doesn’t think very highly of those who can be summoned into being with mana drawn from memories of islands. When the Weatherlight began dealing with the Vodalian merfolk, having Tahngarth involved was like mixing [Tivadar of Thorn](https://web.archive.org/web/20070205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tivadar%2Bof%2BThorn) and goblins. No good could come of it.
+
+</div>
 
 ![Merfolk Thaumaturgist](https://i.ormos.uk/cd/b5/cdb5ffef4165a1e3fed92df2d1236bc9045d9e3436a3a4397992143bf1282ecb.jpg)
 

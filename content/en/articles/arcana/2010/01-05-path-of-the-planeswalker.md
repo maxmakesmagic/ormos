@@ -78,7 +78,11 @@ archive_source:
   sha256: 68be169519b1b9b63b8841cfee179fda8279e0a062debf16796a54dfb95de061
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We are pleased to inform you that *Path of the Planeswalker*, the **Magic** graphic novel, is available at bookstores *today*.
+
+</div>
 
 In order to help you find it, we should probably show you a picture. And so we shall!
 

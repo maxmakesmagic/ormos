@@ -68,7 +68,11 @@ render_recovery:
   - Betrayal of Flesh
   occurrences: 16
 ---
+<div class="drop-cap">
+
 Nicolai Herzog has been a consistent finisher for years, particularly in limited Pro Tours. After losing to Kai in the finals of Chicago at 2003, he came back to the Sunday stage in Amsterdam and took it one step further, winning the whole thing. Thus far he's already made back-to-back Limited Pro Tour Top 8's, and with three more wins he'll make it back-to-back *championships*. I sat down with Herzog as he was building his deck to see how it went, and what he thought his chances were to repeat as champion.
+
+</div>
 
 **Herzog:** I hate Barter in Blood.
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: 43f8260c5b6aab6d1eb144e20f2a50bd4af216a07022d72fde07f297e9bed071
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I hope you all had a fun time at the *Worldwake* Prerelease. The set is finally public, so it's time for my time-honored card-by-card story column, where I walk through the set and just talk about whatever design stories pop in my head. So without any further ado, let's jump into *Worldwake*.
+
+</div>
 
 ![](https://i.ormos.uk/31/a2/31a281222e8e168043e050b0e02aa0e8b33340fe21aa8592bf6c6bc7f9075557.jpg)
 

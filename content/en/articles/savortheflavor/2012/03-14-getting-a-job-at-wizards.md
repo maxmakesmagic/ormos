@@ -76,7 +76,11 @@ archive_source:
   sha256: 7b2fd96f39428b8b41b0ac74a979b46ae2b7b6a700c5b17895a402cad3e7a3e0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Today I want to answer one of the most asked questions I've received over the years of writing this column. And after that, I'm going to let you know of an opportunity that might interest you.
+
+</div>
 
 > Dear Doug Beyer,
 > 

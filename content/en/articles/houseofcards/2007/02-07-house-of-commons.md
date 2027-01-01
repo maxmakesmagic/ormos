@@ -1034,7 +1034,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Welcome to a very special episode of House of Cards. As you might've guessed from the title of today's column, I'm going to talk quite extensively about Canadian politics. To aid in my discussion, I'm going to rely heavily on [Wikipedia](https://web.archive.org/web/20070207000000/http://www.wizards.com/leaving.asp?url=http://www.wikipedia.org/&origin=mtgcom_daily_cm57). In case you're new to the internet, Wikipedia (a *portmanteau*, combining the words wiki and pedia) is like an online version of the Funk and Wagnall's Encyclopedia you haven't looked through in the past twenty years. The only difference is that Wikipedia gathers much less dust, which is great if you have allergies. It is a widely considered to be a trusted authority on all matters of great importance, like the population numbers of African elephants, the structure of governments, and the name of the voice-actor who played Teela in the animated version of He-Man and the Masters of the Universe from 1983.
+
+</div>
 
 "The House of Commons is the elected lower house of the bicameral government in the United Kingdom and Canada. In the UK and Canada, the Commons holds much more legislative power than the upper house (the House of Lords or the Canadian Senate). The leader of the majority party in the House of Commons usually becomes the prime minister."
 

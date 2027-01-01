@@ -43,7 +43,11 @@ archive_source:
   sha256: c938c89f07cc6981b1ef72164bb114ee6a010f975c53f7d6d2c7fd0e67612e1f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It is only due to the nuances of English spelling that I am unable to make entertaining little 'father/son final' quips for the duration of this final. Instead, I will have to content myself with pointing out the quality of the finals we have here today. ![](https://i.ormos.uk/49/6d/496dd059277966bb06eb32d02f8a5a8dfee8c15133bdae661023a72d50e0b339.jpg)*Craig Stevenson*
+
+</div>
 
 Craig Stevenson is the editor of StarCityGames.com, and confessed earlier in the day that he 'wakes up with a big smile on his face every afternoon', living the dream of reading Magic articles all day every day, and being paid for it. The cheeky Northern chappy has quite the Magic pedigree himself too. He isn't a stranger to either the Pro Tour where he top 32'd Pro Tour Houston with Red Deck wins, or Grand Prix having made top four with a mono black deck dubbed 'Pirates' in 2002 in Manchester.
 

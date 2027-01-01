@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ## The last of three three-player articles
 
+<div class="drop-cap">
+
 I hinted in past three-player articles that I'd try to do one more to finish up my ideas and suggestions. While *Fifth Dawn* previews “got in the way” of an earlier conclusion, I believe we can actually take some of the cards and mechanics from the set to give some final structure to the conversation.
+
+</div>
 
 There are three advanced three-player strategies I'd like to discuss today. Conveniently enough, each has a model card from *Fifth Dawn* to illustrate the point. I'm not suggesting the model card(s) are the *only* cards you can use; I'm just excited about the set and still in “card preview” mode so to speak, so bear with me.
 

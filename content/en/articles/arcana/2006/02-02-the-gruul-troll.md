@@ -89,7 +89,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Other than in the flavor text of [Blazing Archon](https://web.archive.org/web/20060202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blazing+Archon), *Ravnica* had precious few references to the Gruul. However, there's a Gruul guildmember hiding in that set that you may not have known about.
+
+</div>
 
 The art description for *Ravnica's* **[Hunted Troll](https://web.archive.org/web/20060202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunted+Troll)** reads like so:
 

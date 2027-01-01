@@ -167,7 +167,11 @@ reprint_of:
 
 * * *
 
+<div class="drop-cap">
+
 What should I write my column about this week?” Mark wondered bizarrely.
+
+</div>
 
 I sit next to Mark Rosewater and was brainstorming *Mirage* deck ideas the day his [Tom Swiftie](/en/articles/makingmagic/2003/04-07-rules-of-the-game) post went up last week. He suggested Bazaar of Wonders twice, but I can't see building a deck around it. It's a nice blue graveyard hoser that will quiet your *Odyssey*-obsessed friends, but not much more. Emptying graveyards is an odd ability for blue, though, and there's a lot of ability bleeding in *Mirage*. Green direct damage! Black counterspell! White Dragon! Blue diamonds! Purple horseshoes! No decks come out of this, it's just an interesting observation.
 

@@ -82,7 +82,11 @@ render_recovery:
   - Pools of Becoming
   occurrences: 9
 ---
+<div class="drop-cap">
+
 One of **Magic**'s most crucial strengths is its elasticity. We get to push the game in weird directions, let it build in scale and expand in complexity, urge it to wander off to some uncharted nook of the possibility space. But then, after that block-long walkabout, it's able to snap back to its center again. **Magic** finds its way home, restoring itself to a state of classic game play and resonant fantasy mainstays that people can recognize and identify with.
+
+</div>
 
 ![](https://i.ormos.uk/d6/a1/d6a11111556b0afbb8cfc5bf7d464d63a5e9acc6dc0adb2ba8ac9aa400d4d311.jpg) 
 

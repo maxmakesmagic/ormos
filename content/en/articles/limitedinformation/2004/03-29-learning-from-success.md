@@ -883,7 +883,11 @@ render_recovery:
   - limitedinformation@yahoo.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It's been a big weekend for Limited **Magic** with two Grand Prix events taking place at the same time. I'm having to write this before I go to [GP Birmingham](https://web.archive.org/web/20090602041054/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/tournamentcenter) but hopefully I will have done well there. I'm fairly optimistic but you can never predict how a single event will go. I've been enjoying the *Mirrodin-Mirrodin-Darksteel* drafts on ***Magic** Online* an awful lot lately. My Limited ranking on there is back up to around 1920 and I've made the final in my last 7 drafts. However my real-life ranking is just shy of 2000 which is only good enough for 2 byes at the Grand Prix. With 8 rounds of Sealed Deck to play just two losses will probably mean I won't make day two. I just have to hope for a decent sealed deck as that's pretty much essential if you want to progress to the drafting section of Grand Prix events.
+
+</div>
 
 Speaking of good sealed decks I would be quite happy to open the one I listed for you in [last week's column](/en/articles/limitedinformation/2004/03-22-strength-through-specialization)! A number of readers commented along the lines of “This card pool is just ridiculous, it's pointless building it you'd never get anything as good as this!” Well the card pool is indeed very genuine, it was one of the decks that went 8-0 on day one of a Grand Prix event that took place this season. I happen to think you can gain just as much from examining a powerful pool of cards as you can through looking at a weaker one. The same applies through all levels of **Magic** though; just because you won a match 2-0, it doesn't necessarily follow that you played perfectly. Maybe you could've won a turn or two earlier, maybe you gave your opponent an extra turn or two to top-deck that one card that would swing the game around. Just because they didn't top deck this time doesn't mean you shouldn't look at your own play to make sure you don't give someone else that same opportunity. You can learn a lot from analysing successes as well as failures. 
 

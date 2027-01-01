@@ -134,7 +134,11 @@ render_recovery:
   - Dissipate
   occurrences: 212
 ---
+<div class="drop-cap">
+
 Hello and welcome back to another edition of Building on a Budget. I've been working on a new deck for Standard over the past two weeks and I'm excited to share it with you guys today! In fact, I'm so excited about this deck that I plan to bring it to a local PTQ this weekend.
+
+</div>
 
 Standard is currently dominated by Delver of Secrets decks and the red-green decks that have a slight edge against them. Control decks struggle to compete in a world where many of the most popular threats provide card advantage along with an aggressive clock. A lot of readers have asked me to write about a control deck for the current Standard. I found myself with a problem.
 

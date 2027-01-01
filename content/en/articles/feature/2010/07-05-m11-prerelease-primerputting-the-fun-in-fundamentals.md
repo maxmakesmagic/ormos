@@ -76,7 +76,11 @@ archive_source:
   sha256: fb751252cffaea60fc4bd87f77f9f5b81bdb8760191f4508f6431e242d5924f6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We are just scant days away from the release of ***Magic** 2011*, the latest **Magic** core set in the game's illustrious history, and one that I am anticipating pretty hotly. As a writer, I normally try to avoid using the same word a lot within a few sentences or paragraphs, but I should warn you right now, I will be using the word "Prerelease" a lot in what follows—not least because it is the word buzzing round and round in my head as Saturday draws ever nearer. 
+
+</div>
 
 ![](https://i.ormos.uk/95/be/95be4d448d0a8933c480a298d01db8a3caf76c3a629c404d2806c7d8de788bb7.jpg)  
 

@@ -71,4 +71,8 @@ archive_source:
   sha256: c91c845346c1ca3cebcb772c5e0390f55f7046a2f4586bc5908594d4f91d9141
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As preregistration numbers approach record-setting levels, StarCityGames has announced its intent to cap attendance at [Grand Prix Richmond](/en/events/2014/richmond14/grand-prix-richmond-event-information) at 5,000 players. Details regarding this decision are available on [starcitygames.com](http://www.starcitygames.com/article/28025_Countdown-to-Grand-Prix-Richmond-ndash-3-Days-Out-Capping-Attendance-at-5000-Guaranteed-Rewards.html). Players interested in attending this event are encouraged to read the article on starcitygames.com and preregister as soon as possible.
+
+</div>

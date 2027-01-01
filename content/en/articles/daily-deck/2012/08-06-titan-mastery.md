@@ -106,7 +106,11 @@ render_recovery:
   - Thrun, the Last Troll
   occurrences: 42
 ---
+<div class="drop-cap">
+
 A few years ago, Valakut was the best deck on the planet. It was fast, explosive, resilient, and punished unprepared opponents. When it rotated there was a sigh of relief, but with Primeval Titan sticking around, a new kid on the block was bound to emerge. Wolf Run was the immediate follow-up deck, and being red-green in nature, the comparison was fitting, even if it was nothing close to a perfect match. From there, we have seen a million shades of Wolf Run, from Black-Green to Naya to Black-Green-White, and they all have had strong finishes. Blue has been notably absent, though, until now.
+
+</div>
 
  ![Temporal Mastery](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Temporal%20Mastery&options=) 
 

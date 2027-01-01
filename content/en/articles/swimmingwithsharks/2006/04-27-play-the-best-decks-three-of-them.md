@@ -783,7 +783,11 @@ render_recovery:
   - Hand of Cruelty
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Due to *Dissension* previews, we haven't looked in on the Pro Tour--Charleston Qualifier tournaments for three weeks. What's more, last weekend was the *Dissension* Prerelease, so there were no PTQs at all! As such, it seems as good a time as any to catch up with and examine the trends that have shaped the metagame thus far.
+
+</div>
 
 Here are some breakdowns for the first four weeks of PTQs:
 

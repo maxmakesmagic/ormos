@@ -374,7 +374,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Frank Karsten is in his second Top 8 this season and he has never looked more confident. He tested all day Saturday and came to the conclusion that he has a pretty good matchup against the entire Top 8, but as Frank noted, percentages mean nothing. He still has to win three matches in order to take home the World Championship trophy.
+
+</div>
 
 Karsten is playing Greater Gifts, a combo-control deck that is almost as fun to play as it is devastatingly good. He even wrote about his Standard deck ahead of time, but was one of only a handful of players to run his version of a Gifts deck in the field.
 

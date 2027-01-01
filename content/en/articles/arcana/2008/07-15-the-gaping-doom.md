@@ -86,7 +86,11 @@ render_recovery:
   - Doomgape
   occurrences: 4
 ---
+<div class="drop-cap">
+
 When Doomgape was being concepted, here's what the Creative team had in mind:
+
+</div>
 
 > **Color:** Black and green creature  
 > **Location:** Dead forest and/or rotting swamp  

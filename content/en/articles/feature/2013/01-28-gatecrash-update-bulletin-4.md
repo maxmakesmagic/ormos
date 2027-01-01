@@ -60,7 +60,11 @@ archive_source:
   sha256: 944ddaa38e48f43c7890c2c9a3732aa4c716f9a1841b5d42af93420cdc2dd192
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I was discussing the role of **Magic** rules manager with my boss the other day when we happened upon the following analogy: **Magic** is like a car. Different people love different things about them both. Some may focus on performance and power. To others, aesthetics is the key—flashy rims, plush interior, maybe some sweet promo foil cards. Another thing **Magic** and cars have in common is that you don't necessarily need to know every detail about how they work in order to enjoy them. I know that when I turn the steering wheel, the car turns. I don't know exactly why that happens. I don't know what connects to what and so on, but that's okay. I can enjoy driving all the same. 
+
+</div>
 
 The **Magic** rules are designed in a similar way. Even if you don't fully understand how different continuous effects interact with one another, you can still figure out most situations, play the game, and have a good time. But, with every new release, we pop the hood and tinker a bit with some cards from the past and with the rules themselves. A tune-up, if you will. 
 

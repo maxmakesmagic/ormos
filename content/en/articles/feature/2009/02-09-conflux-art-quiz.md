@@ -65,7 +65,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 5
 ---
+<div class="drop-cap">
+
 The five shards of Alara are coming back together in *Conflux*. How well can you identify the art of certain *Conflux* cards based on elements in the background of the art? Let's find out!
+
+</div>
 
 <table><tbody><tr><td><a><img alt="Click to see!" src="https://i.ormos.uk/02/88/0288a5804ec6301545ca382b00ef97c6ed0e9a1d0d36c6d40a5bde1fc418b257.jpg"></a></td>&#10;				<td><a><img alt="Click to see!" src="https://i.ormos.uk/d2/cb/d2cb1f40e457362ab527bdd50cd90d5510b289c06feb74e412f5baa753b353f8.jpg"></a></td>&#10;				<td><a><img alt="Click to see!" src="https://i.ormos.uk/e6/41/e641d7364ebcfa19d1da6071a8fed5b1389d103c8ced768d83080dc581bcdf8d.jpg"></a></td>&#10;				<td><a><img alt="Click to see!" src="https://i.ormos.uk/f7/2e/f72ed157d482486afeb3f979969b92c29abe5077863516bf25f4223801958270.jpg"></a></td>&#10;				<td><a><img alt="Click to see!" src="https://i.ormos.uk/67/a3/67a34889d84b4c034d479495cec0f4a50357e7d51724157090b377962ea3f511.jpg"></a></td>&#10;			</tr><tr><td colspan="5"><i>After you guess, click the images above to see the full art</i></td>&#10;			</tr></tbody></table>
 

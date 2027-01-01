@@ -83,7 +83,11 @@ render_recovery:
   - Decklist
   occurrences: 8
 ---
+<div class="drop-cap">
+
 Well, the 2005 Extended PTQ season is over. More or less. There were some straggler PTQs last weekend and the American Northeast will be blessed with three bonus PTQs in the next three weeks, but last week's article, I'm told, will have been the last one wherein TOs everywhere will submit their proud local champions, freshly pinned, for the "Extended Top 8 Decklists" link. Go ahead and click that. You know. For old time's sake:
+
+</div>
 
 [![](https://i.ormos.uk/5f/81/5f81086689ff5385363ffb6db4824a29d07eb16b8a085b9d632d2b4f6e4142c9.jpg)](/en/articles/event-coverage/undated/pro-tourphiladelphia-qualifying-season-extended-top-8-decklists)
 

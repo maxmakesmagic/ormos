@@ -62,7 +62,11 @@ render_recovery:
   - Life
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Eight different decks, five countries represented, two first-time Pro Tour players…truly this Extended format has put together as varied a Top 8 as we've seen in recent memory. Here's a look at each player, in seed order:  
+
+</div>
   
 
 * * *

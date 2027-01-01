@@ -60,7 +60,11 @@ archive_source:
   sha256: d75ef04ea58ff03a02d183f311cf0e0a37a69ed0b3aed4bc6088c5530978bc8d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to the ***Magic: The Gathering** Commander* Card Image Gallery! Each hundred-card [***Magic: The Gathering** Commander*](https://web.archive.org/web/20110525000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/commander/productinfo) deck includes a mix of reprints from throughout **Magic** history and all-new cards created especially for Commander and multiplayer play, including three new legendary creatures in each deck. Note that this Card Image Gallery includes only cards that have never been printed anywhere else. For example, although [Sol Ring](https://web.archive.org/web/20110525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sol+Ring) is in each deck, it won't appear here.
+
+</div>
 
  
 

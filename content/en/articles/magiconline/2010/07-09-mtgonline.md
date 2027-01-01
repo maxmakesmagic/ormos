@@ -50,7 +50,11 @@ archive_source:
   sha256: 03b461928f2bb7025bb4148b2a147b8f5b8a1670bee8b70bae784babb731be1b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There's only one thing happening this weekend in the **Magic** Community, and it's the [***Magic** 2011* Prerelease](/en/articles/event-coverage/undated/magic-the-gathering-prereleases-3)!
+
+</div>
 
 But for the sake of argument, let's say you want to know what's going on in the world of **Magic Online**. Well, have you been to [www.mtgonline.com](https://web.archive.org/web/20100918204934/http://www.wizards.com/magic/digital/magiconline.aspx?x=mtg/digital/magiconline/whatshappening)? It's got lots of fascinating information, like upcoming tournaments (there's a *Ravnica* Block Sealed tournament on July 17 that gives out a complete foil *Ravnica* set!) and full event coverage of online tournaments.
 

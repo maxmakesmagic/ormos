@@ -60,7 +60,11 @@ archive_source:
   sha256: d75167d9a6fc2c9ad5f12d8d247279396c02cdfb37999d19b195f671528f0ae0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let's say you have a foil [Gideon, Champion of Justice](https://web.archive.org/web/20130226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Champion+of+Justice). It looks like this, right?
+
+</div>
 
 ![Gideon, Champion of Justice](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gideon%2C+Champion+of+Justice)
 

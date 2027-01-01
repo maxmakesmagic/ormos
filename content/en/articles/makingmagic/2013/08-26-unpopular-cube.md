@@ -68,7 +68,11 @@ archive_source:
   sha256: a3c3bcc175beedb77b81fb28a383a1c5c7c8eaf7ad5fe51bde84a6ba56c462df
 render_recovery: []
 ---
+<div class="drop-cap">
+
 M**agic: The Gathering** isn't just a single game. Everyone can make their own decks, so a game against a red-green ramp deck will be quite a different experience than one against a white weenie deck. Compounding these differences is the fact that there are different formats, where different cards are legal. A game of Vintage is almost completely different from Sealed play. Some cards slip through the cracks, though, and haven't seen the light of day in many, many years. This is one of the greatest tragedies of modern **Magic**.
+
+</div>
 
 ### Play With ALL the Cards!
 

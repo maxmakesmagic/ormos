@@ -60,7 +60,11 @@ archive_source:
   sha256: 1a7c4798fe59a1b04c066557ca2e9cf48b8bcff6d36a11505733b6e1e3ef0ccb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 From now until Friday, October 18, you can preorder this sweet [limited-edition Elspeth t-shirt](http://www.mtgmerch.com/elspeth-tee.html): 
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/arc1343_shirt.jpg)  
 

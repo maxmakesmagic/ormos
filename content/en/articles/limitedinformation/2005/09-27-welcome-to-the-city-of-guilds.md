@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/e7/3b/e73b659f51491ed3fcb63d4112ec7f6814fa1ced3360a2f151fd68856d429bca.jpg)
 
+<div class="drop-cap">
+
 Well there are certainly no prizes for guessing the subject of today's column! *Ravnica* has finally hit and I hope you all had good fun at the pre-releases this past weekend. I was able to get to the London pre-release and got a 32 player sealed deck and three drafts under my belt, which was a nice taster for the new set. 
+
+</div>
 
 First impressions are very favourable; I enjoyed playing with this set more than any others in recent memory. Indeed, nobody I spoke to had a bad word to say about the set as a result of his or her pre-release experiences. Maybe it's just the re-introduction of shiny gold cards that got everyone excited but I believe it goes beyond that. Many of the gold – aka guild – cards are a lot more powerful than their mono-coloured cousins. Cards like [Golgari Rotwurm](https://web.archive.org/web/20050927000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Rotwurm), [Seeds of Strength](https://web.archive.org/web/20050927000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeds+of+Strength), and [Skyknight Legionnaire](https://web.archive.org/web/20050927000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyknight+Legionnaire) are all more powerful than we would expect from similarly costed mono-coloured commons and that theme continues into the uncommons as well. [Sunhome Enforcer](https://web.archive.org/web/20050927000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunhome+Enforcer), [Moroii](https://web.archive.org/web/20050927000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moroii) and [Drooling Groodion](https://web.archive.org/web/20050927000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drooling+Groodion) all felt like they were at the sort of power level you'd typically see only on rares. 
 

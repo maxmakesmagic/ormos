@@ -92,7 +92,11 @@ archive_source:
   sha256: 1e1de2749d30fb7d94cd95517ed82bc7fa84f384f7c6886c450dd853742fd04c
 render_recovery: []
 ---
-Welcometo End of Turn Week! You heard me right. This week is dedicated to the second to last step of the turn (found, of course, in the fifth and final phase, the one and only End Phase). Why do we have a week dedicated to a step, not even an entire phase? I'm very eager to tell you. I even wrote five paragraphs about it, but then something happened - I realized that I couldn't share them with you. Not yet anyway. Why? I can't even tell you why I can't tell you.
+<div class="drop-cap">
+
+Welcome to End of Turn Week! You heard me right. This week is dedicated to the second to last step of the turn (found, of course, in the fifth and final phase, the one and only End Phase). Why do we have a week dedicated to a step, not even an entire phase? I'm very eager to tell you. I even wrote five paragraphs about it, but then something happened - I realized that I couldn't share them with you. Not yet anyway. Why? I can't even tell you why I can't tell you.
+
+</div>
 
 But I'm not a heartless man. Here's what I'm going to do. I'm hiding the offending paragraphs for now, and later in the week when I'm allowed to say what I cannot say today, Scott will be kind enough to unlock the link below. (And if you don't want to constantly check back, just show up on Friday.) For now just trust me that End of Turn Week is not as totally random as it may seem.
 

@@ -76,7 +76,11 @@ render_recovery:
   - Click to see just the art!
   occurrences: 8
 ---
+<div class="drop-cap">
+
 It's time once again to dig out the secret archive of Alpha Playtest Cards. This time, we show you the art and you try to guess what card it was! C'mon, it'll be fun.
+
+</div>
 
 Instructions: study the art carefully. Ask yourself: what Alpha card might they have used this clip art for? Then click on the links below to reveal the Alpha playtest card in all its glory.
 

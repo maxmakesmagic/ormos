@@ -451,7 +451,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 **Bonjour et bienvenue à Magic Academy !** Aujourd'hui, nous allons étudier les catégories principales utilisées pour classifier les decks en format Construit.
+
+</div>
 
 ![Catalog](https://i.ormos.uk/92/4e/924eaa626f89aaac114e17464167f432e11022cc05baa2b951f36bb6f267e67f.jpg)
 

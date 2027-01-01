@@ -422,7 +422,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Over the last several years, the Japanese tournament scene has becoming more and more of an influence on world's metagame. The results from [Japan Nationals](/en/events/2004/jpnat04/live-coverage-of-the-2004-japan-nationals) (held last weekend) are no exception - Japanese players managed to surprise us by producing a few unexpected results in what had been considered a very stagnant format.
+
+</div>
 
 Despite about every fourth competitor casting Arcbound Ravagers, only two Affinity decks appear in the Top 8. Instead, the day was carried by Goblins. Go Anan - a much-hyped deck designer responsible for a lot of interesting tech coming from the land of the rising sun these days - tuned Goblins for his team in order to beat Affinity as much as possible. Two copies of this Goblin variant made it into the single elimination rounds.
 

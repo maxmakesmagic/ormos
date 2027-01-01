@@ -88,7 +88,11 @@ archive_source:
   sha256: 08789f77a34e64d917dff9603d2bfa91bef64e22a6f26d3c08e418d70860c4df
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As many of you know, this will be my last column. After this, The Play's The Thing comes to an end. It would be impossible to cover every type of play situation that comes up in **Magic** - as cards are being printed, new possibilities are created faster than one person could hope to cover them. In my time here, I only managed to scratch the surface. However there is a procedure for dealing with situations you haven't seen before. **Magic** is about dealing with the new and different and the unknown. Those aren't problems unique to **Magic**, and you can get a lot out of applying general **Magic** theory outside the game. With my last article, I'm going to go over the procedure I developed over the years and applied week after week. The difference is, this time rather than focusing on a scenario or even a type of scenario, the emphasis is on the procedure itself. From my perspective, this column has forced me to look at what I do during a game and put it on paper in a form where players can read and understand it. 
+
+</div>
 
 ### Step 1: What is this game about?
 

@@ -81,7 +81,11 @@ render_recovery:
   - Sneak Attack
   occurrences: 30
 ---
+<div class="drop-cap">
+
 Pro Tour Columbus Day One wrapped up with a bang. With so many players sitting precariously on the bubble to advance to Saturday, here's a glimpse at some of the key matches.
+
+</div>
 
 After time for the round had expired, Antoine Ruel sat across from Alexander Dick. Both players were trying their hardest to make Day Two. Ruel had brought a Mind's Desire deck versus Dick's Red Deck Wins. The first game saw Ruel eventually breaking out from Dick's land destruction to pull off the Mind's Desire combo. Game 2 went to Dick. 
 

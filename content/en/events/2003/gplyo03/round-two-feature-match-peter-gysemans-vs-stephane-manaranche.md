@@ -97,7 +97,13 @@ Peter: played Worlds 4 times already (best finish 22nd), made top-8 at GP Copenh
 
 ### Game 1
 
-![](https://i.ormos.uk/96/85/9685a8e1d3d1766288fe16a6b8f33c11748dd6fd2b94ff1eec232467cf80eac4.jpg) Stephane wins the toss and chooses to play. He starts with mountain and Leonin Scimitar.
+![](https://i.ormos.uk/96/85/9685a8e1d3d1766288fe16a6b8f33c11748dd6fd2b94ff1eec232467cf80eac4.jpg)
+
+<div class="drop-cap">
+
+Stephane wins the toss and chooses to play. He starts with mountain and Leonin Scimitar.
+
+</div>
 
 Peter just has Tree of Tales and passes turn.
 

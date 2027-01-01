@@ -546,7 +546,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome, four days late, to Soldier week! American patriotic spirit is running high, and this week kicked off with Memorial Day in the States, so there couldn't be a better time to honor Soldiers. Except that **Magic** Soldiers aren't quite the loyal, uniformed, defenders-of-freedom types. You know those movies where there's a guy in a paramilitary unit-some overly trained black ops commando who can kill a man using a spork from forty feet away-who goes rogue, and it takes the rest of the film for the rest of the military to track him down? Those are the kind of Soldiers we're playing with. And most of them, for reasons beyond my comprehension, are birds.
+
+</div>
 
 OK, "most" is a slight overstatement. Including *Scourge*, less than half of the Soldiers since *Odyssey* are Bird Soldiers. But more than 30 of them are, and that's plenty. How did this happen? What particularly military-like aspects of pigeons and cockatoos did the **Magic** creative team notice that steered them in this bird-brained direction? I can only imagine. Birds fly in formation, so that's something. Their sharp talons and beaks are built-in weapons. They're hatched from eggs, just like the top-secret race of supersoldiers bred in a concrete bunker 35 miles beneath Dubuque, Iowa. In my best impression of Mark Rosewater's writing style, let me recreate the conversation that led to the original Aven.
 

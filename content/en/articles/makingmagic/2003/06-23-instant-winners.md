@@ -84,7 +84,11 @@ archive_source:
   sha256: 4ece2ebb53923d85ff9344228755ed01783cb0bb978915ffa76d71f3f0aaee52
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Instant Week! This week we'll talk about the fastest spells in **Magic** (well, ever since we got rid of [interrupts](/en/articles/uncommonknowledge/2002/07-03-rules-interrupted)). The spells too advanced for *Portal* (except for the [Mystic Denial](https://web.archive.org/web/20030623000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mystic%2BDenial) we snuck in) and the mortal enemy of the [Ichneumon Druid](https://web.archive.org/web/20030623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ichneumon+Druid) (if you don't need the Autocard to get that joke, you've been playing a *long* time). Instants – when it absolutely, positively has to be played now.
+
+</div>
 
 As “Making Magic” is a design column, I thought I'd use this week to explore what makes a spell an instant. More to the point, I'll explore the thin blue line separating instants from their slower brethren, the sorceries. When a designer sits there with a spell mechanic, what makes him choose to make it an instant rather than a sorcery? All will be explained in today's “instant” column.
 

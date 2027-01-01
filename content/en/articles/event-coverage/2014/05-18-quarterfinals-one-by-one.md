@@ -58,7 +58,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Sometimes it's difficult to recall what an amazing career No. 13 Ranked Player Josh Utter-Leyton has had in just a few short years. The former Player of the Year only made his Pro Tour debut in 2008 and already has five Pro Tour Top 8s, something only 24 players have ever done over careers that span ten years or more. Utter-Leyton has quietly piled up a resume that not only puts him easily in the discussion for the Hall of Fame, but puts him on a trajectory to be among the best of all time.
+
+</div>
 
 He's done so quietly and consistently. But he's also done it without a single win.
 

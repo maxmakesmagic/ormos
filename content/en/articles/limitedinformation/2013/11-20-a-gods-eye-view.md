@@ -102,7 +102,11 @@ render_recovery:
   - Ashen Rider
   occurrences: 37
 ---
+<div class="drop-cap">
+
 I find it useful to check one's work occasionally. This can come in many forms, but any way you look at it, it's time well spent. The normal avenue for this when it comes to Limited is with card evaluation. I wouldn't be too hard on myself for my ideas about the cards before playing them. But after an early peek at the new environment, things change quickly and certain assumptions go from cloudy to mountain-water clear. 
+
+</div>
 
 Just as important as finding your shortcomings as a card evaluator is recognizing your successes. You aren't just making random guesses, after all. There is some scientific method happening, as you combine your knowledge and experience of past sets with the ideas you have for the future sets. When something is working for you, continue to work it. **Magic** is complicated, and when you find a simple heuristic that gives you good results, stick with it. 
 

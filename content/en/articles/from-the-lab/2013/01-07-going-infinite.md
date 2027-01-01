@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Some of the coolest spells in **Magic** cost a lot of mana. This makes sense, of course. If everything was cheap, no one would ever play with the less exciting spells, and we would all be casting [Searing Wind](https://web.archive.org/web/20130107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Wind) instead of [Searing Spear](https://web.archive.org/web/20130107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Spear). But the more expensive a card is to cast, the longer you have to wait for it, and when that wait is finally over, you can't help but wonder if it was really worth it. 
+
+</div>
 
 Enter the Infinite costs a *lot* of mana.
 

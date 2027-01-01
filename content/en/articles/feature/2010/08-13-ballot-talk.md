@@ -60,7 +60,11 @@ archive_source:
   sha256: b1637e092b3b66051e83f7d41d8fb7b9c4b27bfeccdfe9160d31cc2d92fc0f9d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The 2010 Pro Tour Hall of Fame ballot went out two weeks ago. Who will join the likes of Kai Budde, Mike Turian, Zvi Mowshowitz, John Finkel, and a dozen others voted the best competitive **Magic** players in the world? No one knows. But a few people have some ideas.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw102_hafBanner.jpg)  
 

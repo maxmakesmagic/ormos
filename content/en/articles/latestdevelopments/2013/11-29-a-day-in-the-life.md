@@ -85,7 +85,11 @@ render_recovery:
   - Act of Treason
   occurrences: 23
 ---
+<div class="drop-cap">
+
 No matter where I go or who I talk to, there is a single, unanimous, most-popular question about my job: *What is working in R&D like?*
+
+</div>
 
   
 

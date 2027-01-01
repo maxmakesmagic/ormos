@@ -79,7 +79,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to Level Four Judge John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20051210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20051210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 The year is swiftly drawing to a close, and in case you've been out to early holiday parties so much you didn't see the coverage (available [here](https://web.archive.org/web/20051210000000/https://magic.wizards.com/en/events/coverage/worlds-2005-japans-crowning-achievement)), Japan has taken over **Magic**. Japanese players claimed all the big trophies for 2005: Player of the Year, Team Champions, and World Champion. With 2006 just around the corner, it's almost time to start making history again, but the question right now is if there's anyone out there that can stand up to the momentum generated at Yokohama.
 

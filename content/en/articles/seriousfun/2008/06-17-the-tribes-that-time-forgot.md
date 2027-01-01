@@ -93,7 +93,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 You know, it's new and sexy, so the tribes of *Lorwyn* / *Shadowmoor* block get all the hype. "It's all about the tribes!" we cry, and because *Lorwyn* has these awesome Kithkin and Giants and Faeries built right in, everyone starts building Kithkin and Giants and Faeries decks from the most recently released blocks. And that's good times.
+
+</div>
 
 But there are other tribes. Forgotten tribes. The tribes that time forgot. And sometimes, it pays to dust off these old stalwarts and bring them to your multiplayer table.
 

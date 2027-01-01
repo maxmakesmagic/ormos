@@ -272,7 +272,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Magma. Searing hot magma. Soon it will erupt from Mt. St. Helens and flow all over Wizards of the Coast, causing the next five sets to be entirely burn themed, instilled with the spirit of fire. 
+
+</div>
 
 Ok, perhaps not.
 

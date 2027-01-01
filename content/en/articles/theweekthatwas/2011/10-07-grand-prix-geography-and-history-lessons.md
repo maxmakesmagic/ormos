@@ -88,7 +88,11 @@ render_recovery:
   - Gifts Ungiven
   occurrences: 6
 ---
+<div class="drop-cap">
+
 We are in the last leg of the 2011 Pro Tour season, with just a handful of events before we crown the Player of the Year and take a well-deserved break through the month of December.
+
+</div>
 
 [Grand Prix Milan](/en/events/2011/milan11/grand-prix-milan-event-information) is this weekend, and it kicks off the sprint to the finish line with stops in [Brisbane](/en/events/2011/brisbane11/grand-prix-brisbane-event-information), [Santiago](/en/events/2011/santiago11/grand-prix-santiago-event-information-2), [Amsterdam](/en/events/2011/amsterdam11/grand-prix-amsterdam-event-information), [Hiroshima](/en/events/2011/hiroshima11/grand-prix-hiroshima-event-information), and [San Diego](/en/events/2011/sandiego11/grand-prix-san-diego-event-information) before the year culminates in [the World Championships in San Francisco](/en/articles/event-coverage/2011/10-10-magic-weekend-san-francisco-and-2011-worlds-event-information). There are almost eight weeks of downtime for players to catch their collective breaths, let their bruised passports heal, and spend some time exploring their hometowns for a change. And then after recovering from their New Year's celebrations, it will be time to dive back into the 2012 Grand Prix schedule. 
 

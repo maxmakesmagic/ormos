@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 From Adelaide in Australia to Winnipeg in Canada, players all over the globe are doing their last-minute tuning before their first step on the Road to Worlds—Regional Championships. This weekend is one of the busiest **Magic** weekends on the annual calendar with almost 50 different Standard tournaments churning players upward into their National Championships later on this summer.
+
+</div>
 
 While many countries will have their Regionals scattered across the coming weeks, and a few have even taken place already (check out the bottom half of the article for a couple of interesting decks that have popped up in Japan already), Regionals weekend is when the mass computing power of the **Magic** community is harnessed to solve the Standard equation. 
 

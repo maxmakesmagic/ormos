@@ -241,7 +241,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/b0/17/b017d9eece1419e3c38fe62217f0f8bef472583db07c412fea7ba1ad4a1552ec.jpg)
 
+<div class="drop-cap">
+
 Bienvenue aux avant-premières du *Pacte des Guildes*, deuxième semaine. Dites-vous que c'est la suite de la première semaine. Peut-être pas, en fait. On dit toujours que les suites sont moins bonnes. (Bien que personnellement, j'ai préféré *X-Men 2* à *X-Men 1*.) Et si on disait, la deuxième partie d'une trilogie ? Généralement, celles-là sont bonnes. Le seul problème, c'est que les petites extensions n'ont droit qu'à deux semaines d'avant-premières, alors l'aspect trilogie tombe un peu à l'eau. Ooh, pourquoi s'embêter ; appelons ça « la conclusion dramatique » ? C'est pas mal. Oui, utilisons ça. Et maintenant, la conclusion dramatique du *Monde merveilleux du Pacte des Guildes*.
+
+</div>
 
 ### Et de dix
 

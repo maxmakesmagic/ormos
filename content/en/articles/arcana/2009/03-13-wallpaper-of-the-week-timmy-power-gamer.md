@@ -67,7 +67,11 @@ render_recovery:
   - Timmy, Power Gamer
   occurrences: 2
 ---
+<div class="drop-cap">
+
 It's Timmy Week, so what could be more appropriate? This week's desktop wallpaper is Edward P. Beard Jr.'s **Timmy, Power Gamer** from the *Unglued* set. Enjoy.
+
+</div>
 
   
 

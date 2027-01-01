@@ -122,7 +122,11 @@ render_recovery:
   - Cauldron of Souls
   occurrences: 98
 ---
+<div class="drop-cap">
+
 Deck-building inspiration comes from all sorts of places. I've built decks based on interesting ideas that I've seen from other players, [1](#1) themes unrelated to **Magic**, or card interactions that seem interesting to me. The most common place for me to find inspiration is with a single card. Invariably, I find a card in my collection that hasn't seen the inside of a deck yet, that looks interesting, and that should be in a deck. Sometimes these cards can slip easily into decks I already have, but many times they demand decks of their own. 
+
+</div>
 
 This has led to many decks that have simply crashed and burned. Building a deck that revolves around a single card has many pitfalls. You have to be able to draw it, cast it, and use it in the way you had in mind. It has to be able to stay on the board. Once my opponents realize the card is essential, suddenly their removal isn't used up on other cards but saved until that card hits the table.
 

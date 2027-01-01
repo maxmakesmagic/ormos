@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 I hope everyone had a great time at the *Mirrodin Besieged* Prerelease! The new set is sure to shake things up in Standard and Extended. Those of you that read me regularly are already aware of how much I love infinite turn combos. *Mirrodin Besieged* introduces a new way to take infinite turns to the Extended format. Sure, combo decks like this can be weak to decks like Faeries, but we're hoping [Thrun, the Last Troll](https://web.archive.org/web/20110202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrun%2C+the+Last+Troll) deters enough players from playing those decks. 
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/boab/boab128_time.jpg)  
 

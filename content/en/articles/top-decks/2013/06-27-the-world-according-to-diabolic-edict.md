@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 So, last weekend saw the biggest **Magic** tournament of all time. Vegas! *Modern Masters*! Limited!
+
+</div>
 
  
 

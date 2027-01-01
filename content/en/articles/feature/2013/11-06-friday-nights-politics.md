@@ -75,7 +75,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The Alex Initiative seeks support as the Loading Ready Run crew do battle with Commander. Alex wields Purphoros, God of the Forge; Kathleen battles with Oona, Queen of the Fae; Jeremy uses Diaochan, Artful Beauty; while both Graham and Paul use the new *Commander* (2013 Edition) Derevi, Empyrial Tactician. Meanwhile, James and Cam decide to make a new Cube! 
+
+</div>
 
 Talk about this series on Twitter with the [#FridayNightsMTG](https://twitter.com/search?q=%23fridaynightsmtg) hashtag and be sure to follow [@loadingreadyrun!](https://twitter.com/loadingreadyrun)
 

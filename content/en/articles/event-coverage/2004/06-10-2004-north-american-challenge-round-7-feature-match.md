@@ -50,7 +50,13 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/nac04/aTautic.jpg)*Ray Tautic*It was the end of the road – the last round of swiss play. Both of the players ware at 5-1 record, but they knew that it was unlikely that anyone with 5-2 is would make Top 8. The winner of the match would advance, while the loser would probably walk away with a $125 cash prize.
+![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/nac04/aTautic.jpg)*Ray Tautic*
+
+<div class="drop-cap">
+
+It was the end of the road – the last round of swiss play. Both of the players ware at 5-1 record, but they knew that it was unlikely that anyone with 5-2 is would make Top 8. The winner of the match would advance, while the loser would probably walk away with a $125 cash prize.
+
+</div>
 
 ### Game 1
 

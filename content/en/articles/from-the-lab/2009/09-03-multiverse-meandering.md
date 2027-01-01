@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hello to all interested in another weekly tour of my laboratory! Welcome to *Planechase* Week here on **magicthegathering.com**! As you might be guessing / have already guessed / definitely know by now, this week is dedicated to the vast fields of fun that *Planechase* contains.
+
+</div>
 
 ![](https://i.ormos.uk/76/83/76838f32ba6fa59a345339367c5d4bddbe005094d8b6ffbca5c3d8aaf9dff55e.jpg)  
 

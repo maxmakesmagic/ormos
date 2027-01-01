@@ -520,7 +520,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Today's article is going to be a more general strategy article. Over the last couple of months I've talked about how you might go about drafting aggressive decks vs. controlling ones, but often the role that you play in any specific match can change many times.
+
+</div>
 
 Even while you're drafting your deck can flip back and forth between aggressive and controlling depending on what cards you draft. Then during deck construction you probably will have a few cards choices that push the deck more in one direction than the other. Certainly while you are playing the game the situation may change from turn to turn and realising when to switch from one stance to the other is very important. What this all boils down to is determining how you are going to win with the deck that you have, in the situation you are in.
 

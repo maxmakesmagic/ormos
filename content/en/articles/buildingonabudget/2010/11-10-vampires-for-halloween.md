@@ -120,7 +120,11 @@ render_recovery:
   - Verdant Catacombs
   occurrences: 186
 ---
+<div class="drop-cap">
+
 Last week I [asked readers](/en/articles/buildingonabudget/2010/11-03-all-in-fect) to submit their ideas for a deck built around Bloodchief Ascension. The response was excellent. I heard a lot of interesting thoughts. A few stalwart deck builders have been battling with Bloodchief Ascension decks for the past few months and were kind enough to share their experiences. Some deck builders have built very original versions of the deck that use cards like Necrogen Censer in combination with proliferate effects.
+
+</div>
 
 ![](https://i.ormos.uk/58/36/5836cc62a90b734655112a50c5edf48204bcfe1a9c375b1f2d575c542de13ad8.jpg)
 

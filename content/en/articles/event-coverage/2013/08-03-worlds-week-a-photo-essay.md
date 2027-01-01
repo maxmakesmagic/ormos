@@ -43,7 +43,11 @@ archive_source:
   sha256: b92c629bb077dca24f8e41c3a1c746a0fdb70c9beb961f8ea6f2d8f6697ced84
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's been a crazy week here in Amsterdam, between the 2013 **Magic** World Championships and the World **Magic** Cup. Here's a look at what it's been like.
+
+</div>
 
 ![](https://i.ormos.uk/71/d4/71d48c218e570bbf018b00f901d1445ac66f331fc4fe4f8bef036724e03160c3.jpg)*Welcome to Amsterdam, where there's so much culture that even Central Station looks like a palace.* 
 

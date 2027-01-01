@@ -536,7 +536,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/17/0c/170c8387bb7a5d95742ca3a68f6456933f1a9674895c3a4a73c515852bffbf00.jpg)
 
+<div class="drop-cap">
+
 In the early days of competitive Magic, Satoshi Nakamura was the most recognizable player to come from Japan. Between his notorious wacky hats and even more off-the-wall deck creations, Nakamura has always drawn attention, especially from foreigners. Today Nakamura is living up to his reputation, wearing a blue, brown, gray, orange and black hat, and playing a Spellweaver Helix deck that is currently 6-0. His opponent, the "Silver Collector" Osamu Fujita, just added another second place finish to his resume last week at Pro Tour Amsterdam, and is currently 6-0 as well with Goblins.
+
+</div>
 
 ### Game 1
 

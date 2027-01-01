@@ -46,7 +46,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/ca/ad/caadaed0e56dd2a65baa57c695da3600f452b8461b2053d56f4485d957909889.jpg)*Kate Stavola, left, plays in the feature match pit next to husband Pat Sullivan.*
 
+<div class="drop-cap">
+
 Kate Stavola stomped into the feature match area to play side-by-side with her husband Pat Sullivan. If there is one thing Kate seems to hate more than feature matches where the focus is on her gender, it is having both her and Pat in the feature match area at the same time.
+
+</div>
 
 "Apparently someone still thinks this is cute," growled Kate, narrowing her eyes at the culprit.
 

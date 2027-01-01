@@ -451,7 +451,11 @@ render_recovery:
 ---
 ### Tsuyoshi Ikeda vs. Asuka Doi
 
+<div class="drop-cap">
+
 Tsuyoshi Ikeda made Top 4 at Pro Tour Yokohama, which was a draft event. Showing that he has talent in multiple formats, he's got two matches to go and a shot at the Top 8 of an Extended Grand Prix. He's playing Dancing Ghoul, while his opponent, Asuka Doi, is the lone day two player running Aluren.
+
+</div>
 
 ### Game 1
 

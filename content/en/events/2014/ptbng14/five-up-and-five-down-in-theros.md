@@ -80,7 +80,11 @@ render_recovery:
   - Asphyxiate
   occurrences: 48
 ---
+<div class="drop-cap">
+
 Sometimes second sets provide seismic shifts for draft formats, upending everything and rewriting the way the limited format functions.
+
+</div>
 
 *Born of the Gods*, on the other hand, is more of a subtle switch from *Theros*. The strategies are largely the same. The archetypes changed a bit but didn't get complete overhauls, and there are a number of cards in *Theros* with close analogues in *Born of the Gods* (think Wingsteed Rider and Akroan Skyguard). 
 

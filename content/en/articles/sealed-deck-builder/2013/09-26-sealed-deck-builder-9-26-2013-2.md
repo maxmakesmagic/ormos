@@ -63,7 +63,11 @@ render_recovery: []
   
  [![](https://i.ormos.uk/95/77/957759261be5ab7b031c7d13f1c8d8a1f25e195fe3fe1df87b66ffcfba7131b2.jpg)](#)
 
+<div class="drop-cap">
+
 Welcome back to the **Magic: The Gathering** Sealed Deck Builder! This week, we feature a sealed pool with 6 *Theros* booster packs. 
+
+</div>
 
 [![](https://i.ormos.uk/2a/7a/2a7aeaff64c1d7acc7979f9abccf68735c2248a25e8558e02a20f16bc81a0408.jpg)](#) 
 

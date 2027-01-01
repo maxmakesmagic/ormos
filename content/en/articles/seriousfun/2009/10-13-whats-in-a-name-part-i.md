@@ -242,7 +242,11 @@ render_recovery:
 ---
 [![](https://i.ormos.uk/2c/4e/2c4e19ccd9910a0f6265ce634a01d83ad958f94fd11d043e87503fdbd3961fc2.jpg)](/en/articles/seriousfun/2009/10-27-whats-in-a-name-part-ii)
 
+<div class="drop-cap">
+
 Some months ago, I was sitting at my desk when a member of **Magic** R&D came up to me looking for a specific article I'd written—one of the ones I wrote about the Star format, so that some of what I'd written could be used for a description of Shard Star in the *Alara Reborn* Player's Guide.
+
+</div>
 
 I was able to point to the correct article after a bit of searching, but not before this R&D member shared an honest opinion: "You have perhaps the least informative article titles I have ever seen."
 

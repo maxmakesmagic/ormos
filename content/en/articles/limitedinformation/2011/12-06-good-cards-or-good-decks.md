@@ -86,7 +86,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 There are many Limited formats where taking the best card out of every pack (with respect to color and curve considerations) will allow you to consistently put together powerhouse decks. However, *Innistrad* is not one of those formats.
+
+</div>
 
 It's extremely important to draft a deck, not just a collection of abstractly powerful cards, in *Innistrad* Limited.
 

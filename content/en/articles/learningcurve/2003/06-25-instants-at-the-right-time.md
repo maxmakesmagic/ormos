@@ -70,7 +70,11 @@ render_recovery: []
 ---
 ![Lightning Bolt](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)
 
+<div class="drop-cap">
+
 I often think back to my early days as a **Magic** player and all of the things I have learned about how to play this game. Certainly the most complex lessons pertained to instants (and interrupts, which have since been melded into a single card type). How many times have you seen a new player play a mountain, then tap it and play [Lightning Bolt](https://web.archive.org/web/20030625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) or [Shock](https://web.archive.org/web/20030625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) targeting his opponent? It takes a little while to learn that you should play your instants at the end of your opponent’s turn to make the most efficient use of your mana, have the widest window of opportunity to dispatch your opponent’s threats, and possibly even bait him into using a counterspell at the end of his turn so you will have a clear opportunity to play an important spell on your turn.
+
+</div>
 
 ### Learning to Play Instants
 

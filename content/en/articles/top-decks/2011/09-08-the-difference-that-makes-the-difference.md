@@ -80,7 +80,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Over the course of nearly two decades, **Magic** has given us several different looks at the one-mana mana acceleration creature.
+
+</div>
 
   
 

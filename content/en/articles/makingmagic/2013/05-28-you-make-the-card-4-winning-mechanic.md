@@ -87,7 +87,11 @@ render_recovery:
   - Megrim
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Welcome back to You Make the Card, the process in which you, the readers of DailyMTG.com, work together to make a real **Magic** card, to appear in a future set. We have finally narrowed it down from nearly 8,000 rules text submissions to the final choice. It's time to announce the winning rules text! 
+
+</div>
 
 The winner is... Revenge of Necromancy! 
 

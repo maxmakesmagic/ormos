@@ -91,7 +91,11 @@ render_recovery:
   - reconstructeddecks@gmail.com
   occurrences: 2
 ---
+<div class="drop-cap">
+
 The gates have been crashed open, and it looks like the other side holds a whole new world of possibilities. 
+
+</div>
 
 Not only are all the mechanics and cards from all ten guilds available now, but all ten *Ravnica* dual lands are in the mix. This means all kinds of crazy things are possible. [Farseek](https://web.archive.org/web/20130129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farseek) and [Ranger's Path](https://web.archive.org/web/20130129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ranger%27s+Path) become more powerful than before, decks can dip into even crazier mana bases, and all kinds of cross-synergies have opened up. If my inbox is any indication, Standard's future is going to be a crazy one. 
 

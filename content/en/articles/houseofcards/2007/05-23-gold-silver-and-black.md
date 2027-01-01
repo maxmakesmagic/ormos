@@ -662,7 +662,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to my humble abode! It's made of cards, as you can see, so the "humble" part kind of goes without saying. Cards are not the most durable building material of all time.
+
+</div>
 
 While you can't really build a house with cards, you can certainly build a deck, which is, coincidentally, what I'm going to do now. Right after I spritz myself with my experimental chunky-style perfume. (It really puts me in the deckbuilding mood.)
 

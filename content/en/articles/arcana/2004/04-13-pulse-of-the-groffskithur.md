@@ -80,7 +80,11 @@ render_recovery: []
 ---
 ![Pulse of the Tangle](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pulse+of+the+Tangle)
 
+<div class="drop-cap">
+
 [Pulse of the Tangle](https://web.archive.org/web/20040413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pulse+of+the+Tangle) creates 3/3 green Beast creature tokens. As it happens, there is only one 3/3 Beast in *Mirrodin* block: [Groffskithur](https://web.archive.org/web/20040413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Groffskithur). The creative team took this fact to suggest a way to illustrate the effect of [Pulse of the Tangle](https://web.archive.org/web/20040413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pulse+of+the+Tangle):
+
+</div>
 
 > *"This spell represents wildlife triumphing even when the odds are against it. Show a badass forest creature, maybe a [Groffskithur](https://web.archive.org/web/20040413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Groffskithur), looking up through the tangle and seeing no sun overhead."*
 

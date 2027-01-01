@@ -76,7 +76,11 @@ archive_source:
   sha256: ea0fd64c50b96dded86102811f75001d5ee767785e8b16882eae9049b067d13d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It is almost impossible to imagine that just three seasons ago Olivier Ruel was scrubbing out of a PTQ with a 1-2 record and contemplating his retirement from the game. At that point the French player had racked up nine Grand Prix Top 8 finishes, including a win in Cannes, as well as one [Pro Tour runner-up finish in Osaka](/en/articles/event-coverage/2002/03-14-pro-tour-osaka-coverage). 
+
+</div>
 
 Olivier had been taking advantage of the Grand Prix scene long before the Road Warrior category came online but during the 2003 season he was not only missing the Top 8 – he was constantly falling short of the money and enough Pro Points to remain qualified for the Pro Tour. Heading into [Pro Tour-Amsterdam](/en/articles/event-coverage/undated/live-coverage-of-2004-pro-tour-amsterdam), Olivier fully expected that tournament to be his last. He would go onto make the Top 8 of that tournament – his only Limited Top 8 out of five such career finishes. 
 

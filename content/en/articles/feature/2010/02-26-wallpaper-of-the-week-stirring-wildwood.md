@@ -60,7 +60,11 @@ archive_source:
   sha256: 9749650e2c02c95b41e6889442326146060de4caa894e5667cc19479a092f26b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Eric Deschamps's [Stirring Wildwood](https://web.archive.org/web/20100226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stirring+Wildwood) art from *Worldwake*. Enjoy.
+
+</div>
 
 ![Stirring Wildwood](https://i.ormos.uk/c2/89/c289989b2d068b3d1c76d4458b39ebe36e2f3113c01d9a201350164fe1082420.jpg)
 

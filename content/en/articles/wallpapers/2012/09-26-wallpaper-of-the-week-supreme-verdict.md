@@ -75,7 +75,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Sam Burley's Supreme Verdict from [*Return to Ravnica*](https://web.archive.org/web/20131209120351/http://wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/returntoravnica). Enjoy.
+
+</div>
 
   
 

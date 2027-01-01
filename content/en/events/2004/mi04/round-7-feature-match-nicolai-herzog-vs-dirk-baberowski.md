@@ -83,7 +83,13 @@ render_recovery:
   - Mind Sludge
   occurrences: 42
 ---
-![Nicolai Herzog](https://i.ormos.uk/9a/d5/9ad519b9809abece6e2cd5b77a28567bacb69869f926ae90da0959d3099b85df.jpg "Nicolai Herzog") It's Round 7, the first match of the day and the first match of this format (8th Edition Rochester Draft). Both players are in the 2 win/4 loss column so it's a battle to see who can start clawing their way back into positive territory.
+![Nicolai Herzog](https://i.ormos.uk/9a/d5/9ad519b9809abece6e2cd5b77a28567bacb69869f926ae90da0959d3099b85df.jpg "Nicolai Herzog")
+
+<div class="drop-cap">
+
+It's Round 7, the first match of the day and the first match of this format (8th Edition Rochester Draft). Both players are in the 2 win/4 loss column so it's a battle to see who can start clawing their way back into positive territory.
+
+</div>
 
 ### Game 1
 

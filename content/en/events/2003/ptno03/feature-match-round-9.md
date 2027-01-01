@@ -69,7 +69,11 @@ render_recovery:
   - Grim Monolith
   occurrences: 15
 ---
+<div class="drop-cap">
+
 Gabriel Nassif has come a long way since being the "relatively unknown" player on underdog team Les Plus Class at Pro Tour New York a few years back, where he first made an impact on the tournament scene. Since then, he's had a great run on the Masters, Grand Prix and Pro Tour circuit, and has become one of Europe's most consistent finishers. His opponent, Felix Schneiders, is best known as a member of the German National Team that took down America in Sydney to win the championship.
+
+</div>
 
 ### Game 1
 

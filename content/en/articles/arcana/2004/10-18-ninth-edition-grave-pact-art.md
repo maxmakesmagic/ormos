@@ -87,7 +87,11 @@ render_recovery:
   - Threaten
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It's time to see another finished piece of *Ninth Edition* art. You chose Puddnhead's sketch for [Grave Pact](https://web.archive.org/web/20041018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Pact) during the [Selecting *Ninth Edition*](/en/articles/selecting9e/2004/09-20-selecting-ninth-edition-wrap-up) promotion. Let's see the final piece!
+
+</div>
 
 First, a look back at that sketch:
 

@@ -63,7 +63,11 @@ archive_source:
   sha256: 75bfd24175be7edfdb10a0ffed08177d1c1f9d11f4e3a2159f18fd29c527d57d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The [Spring season](https://web.archive.org/web/20060406000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/jssmap/06challsched-spring) of the 2006 Junior Super Series Challenge began April 1st. Participate in a JSS Challenge and get a promotional card -- simple as that.
+
+</div>
 
 But what *is* the card, you ask?
 

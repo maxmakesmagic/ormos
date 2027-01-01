@@ -79,7 +79,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to Level Four Judge John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20050806000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20050806000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 <table><tbody><tr><td>&#10;						<img src="https://i.ormos.uk/10/a3/10a369377dadb6b5e8cdecf54492c27665af18d24393f7349bb0ba9dcc47cbb4.gif"><br><img src="https://i.ormos.uk/a6/ae/a6ae524a0000ba867b2e750898458bd69d5580f5a0714d2a2e1b357d78814288.jpg"></td></tr></tbody></table>
 

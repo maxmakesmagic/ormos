@@ -1774,7 +1774,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Due to the nationwide *Morningtide* release tournaments (stock up on those Countryside Crushers, everyone!), we have no new Extended PTQ Top 8 lists to discuss this week (sorry about that). What I decided to do was dial it back to my original bread and butter; I mean before PTQ Top 8 breakdown analysis was my Swimming with Sharks bread and butter, my preferred digital butter to be spread across the vast bread that was and is the **Magic** Internet was historical analysis of interesting archetypes and the truly great players that have graced this truly great game.
+
+</div>
 
 As with any critic with any kind of worthwhile opinions, I began with my own presuppositions and biases (my #1 deck didn't change despite poring over dozens of historical Top 8s and ancient .txt format tournament reports on what remains of The Dojo)... But what seems really strange is that this list has no Rock, no straight or combo reanimator, no legitimate Tinker deck, *and no red deck.*
 

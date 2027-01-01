@@ -148,7 +148,11 @@ render_recovery:
   - Flame Slash
   occurrences: 231
 ---
+<div class="drop-cap">
+
 Welcome back to another in-depth look at Sealed Deck! [Last week](/en/articles/feature/2012/11-26-price-of-progress-looking-at-mechanics), we finished up looking at my four points to help you with your card evaluation skills. Hopefully, everyone feels a little bit better about their ability to evaluate a card's usefulness, especially with *Gatecrash* coming up in the not-too-distant future. This week, I want to take a look at perhaps the biggest problem and the most frequent mistake players make when building their sealed decks: mana. 
+
+</div>
 
 ### A Big Problem
 

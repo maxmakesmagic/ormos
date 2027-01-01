@@ -58,7 +58,11 @@ archive_source:
   template: drupal
   sha256: 0306822213d9d110ee58141cc93c4fdd0c12718c63b4012d9bfbc9ec474c08cf
 ---
+<div class="drop-cap">
+
 Arresters descended upon the scene only moments after the deed was done. A crowd was already gathering, pressing in on a gangly man who stood over a lifeless body. Blood welled from the body, the flow following the seams between the paving stones before it pooled around the man's fine boots. The man made no effort to move, to run. He remained there, hunched and disheveled, but frantically alert. His eyes darted this way and that across the faces of the swelling crowd, and the point of his sword followed his shifting gaze in a series of jerky movements. 
+
+</div>
 
 ![](https://i.ormos.uk/2c/9e/2c9ef9422e84bdbeef1b6b5851e5faa34f16b5dae0ea0d3fc1fed5f052050e16.jpg)  
 

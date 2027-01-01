@@ -69,7 +69,11 @@ render_recovery:
 ---
 Ask Wizards is a weekly feature that allows you to ask us questions! If you'd like to submit your question please email it to AskWizards@wizards.com. We aren't able to answer every question we receive but if your question is good then it might show up in the coming weeks!
 
+<div class="drop-cap">
+
 Wecome to Worlds Week. So as to elicit some questions for Ask Wizards, I turned to Twitter:
+
+</div>
 
 We ended up with several fun questions, so I then pestered **Premier Play Manager Rob Teirney** to answer one. Rob (who is from New Zealand by way of Australia, which is important later) provided a bit of levity in his response, so please enjoy! :)
 

@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 These are the times I hate the most in the **Magic** calendar. You know, the weeks between the Prerelease and the actual release? That time when you know all the cards but can't get your hands on them? Sure, I love the Prerelease,[1](#0) and it was pretty sweet to have seen my spoiler cards before anyone else (neener neener neeeener!), but it just isn't the same! I want the cards—all the cards!
+
+</div>
 
 ![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/images/magic/daily/sf/sf245_acidicslime.jpg)
 

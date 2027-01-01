@@ -60,7 +60,11 @@ archive_source:
   sha256: 1b7eb0351883a2ed53a8e82a874030a7f0adefb833161381c977af86f4fe49ea
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Howard Lyon's [Time Reversal](https://web.archive.org/web/20100806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Reversal) artwork from *[**Magic** 2011](https://web.archive.org/web/20100806000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/magic2011)*. Enjoy.
+
+</div>
 
 ![Time Reversal](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/images/magic/daily/arcana/510_thumb.jpg)
 

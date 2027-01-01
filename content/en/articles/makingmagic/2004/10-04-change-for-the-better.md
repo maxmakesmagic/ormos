@@ -86,7 +86,11 @@ render_recovery: []
 ---
 ![Provoke](https://i.ormos.uk/6d/2e/6d2eb932ea9afd84779560c2dedabcd90d026249ed6bcd1f74e3890805e30b5d.jpg)
 
-Duringmy time on “Roseanne”, I picked up a number of interesting expressions that I brought along to R&D. One of the interesting expressions is “poking the bear”. It refers to when you do something that you know will rattle some portion of your audience. Here's an example:
+<div class="drop-cap">
+
+During my time on “Roseanne”, I picked up a number of interesting expressions that I brought along to R&D. One of the interesting expressions is “poking the bear”. It refers to when you do something that you know will rattle some portion of your audience. Here's an example:
+
+</div>
 
 **Me**: Perhaps I should write another article about the high cost of entry to start playing Vintage.  
 **Not Me**: Mark, stop poking the bear.

@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: ddeae26955b7ee2fbd34881e9ce73ba574bf7f721b613cc90212dc20a8ab7b52
 ---
+<div class="drop-cap">
+
 Let's over-generalize for a moment. There are two types of players: 
+
+</div>
 
   
   

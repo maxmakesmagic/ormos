@@ -60,7 +60,11 @@ archive_source:
   sha256: 57a49fc35d31dd8f85abd57b95299d441fb61611077d80adfbbf92bdd13b91cd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When the LoadingReadyRun crew sits down to draft, tragedy strikes! …and then the power goes out. What does LRR do to get through such a difficult time? A different kind of draft. 
+
+</div>
 
 And make sure to watch for a very special guest!
 

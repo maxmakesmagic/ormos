@@ -70,7 +70,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/d1/eb/d1eb04919d5e9b6bd83ea9de689f1f636c7f391a26621163488c282fcebef4f1.jpg)
 
+<div class="drop-cap">
+
 Switzerland's Alexander Blumke defeated French national champion Marc Hernandez 3-2 in the finals of the 1995 **Magic: The Gathering** World Championships to become the new world champion on August 6, 1995.
+
+</div>
 
 "I really didn't believe I could win," said Blumke, the 26-year-old Geneva resident. "I didn't have a deck when I got here, so I stayed up late the night before making one. Then the next morning, I realized that what I made would not win, so I changed it right before the competition." When asked what surprised him most about becoming world champion, Blumke replied, "I didn't think I could do it. My deck wasn't good enough and there were so many other good players." 
 

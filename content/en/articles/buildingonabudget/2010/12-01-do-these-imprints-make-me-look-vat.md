@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Last week I began exploring the applications of [Master Transmuter](https://web.archive.org/web/20101201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+Transmuter) in Extended. I've continued testing various lists and I've been more and more impressed with the deck's ability to win games against the best decks in the format. I've recently added [Scarecrone](https://web.archive.org/web/20101201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scarecrone) and [Semblance Anvil](https://web.archive.org/web/20101201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Semblance+Anvil) to the deck. I will continue working on the list and I'll be sure to have a tournament-ready version ready for you guys by the time Extended Pro Tour Qualifiers roll around. 
+
+</div>
 
 Today, I'd like to talk about another card that gains a lot of value when exposed to the Extended card pool. [Mimic Vat](https://web.archive.org/web/20101201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mimic+Vat) is a card that begs to be abused. Its effect is powerful by itself, but it reaches a whole new level of absurdity when you combine it with cards like [Mulldrifter](https://web.archive.org/web/20101201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter), [Nevermaker](https://web.archive.org/web/20101201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nevermaker), [Mournwhelk](https://web.archive.org/web/20101201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mournwhelk), [Spitebellows](https://web.archive.org/web/20101201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spitebellows), [Shriekmaw](https://web.archive.org/web/20101201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shriekmaw), and [Fulminator Mage](https://web.archive.org/web/20101201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fulminator+Mage). 
 

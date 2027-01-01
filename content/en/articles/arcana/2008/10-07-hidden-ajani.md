@@ -101,7 +101,11 @@ render_recovery:
     card text.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 If you look carefully at *Shards of Alara* cards, you can sometimes see planeswalkers strolling through, interacting with the scenery. Or, in the case of the three "Soul's" cards, busting things up. Observe!
+
+</div>
 
 ![](https://i.ormos.uk/92/00/92003bcd97be66192ca66d950c82f993b8d4a170d3deb3dcf4d39b9d8eaa9e78.jpg) 
 

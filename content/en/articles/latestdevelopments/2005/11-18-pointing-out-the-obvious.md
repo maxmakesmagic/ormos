@@ -293,7 +293,11 @@ render_recovery:
   - Hunted Horror
   occurrences: 2
 ---
+<div class="drop-cap">
+
 I've been having a good time with **Magic** lately. You might think that because working on **Magic** is my job that I always have a good time with it. But that's not entirely true—anything has its ups and downs, and sometimes being too close to the game drives me away for a time. But not lately.
+
+</div>
 
 ![](https://i.ormos.uk/f7/53/f75325c6ee7057dd48aa52d4aa4508805f54ae03fde91df6f8546c5b822302f5.jpg)
 

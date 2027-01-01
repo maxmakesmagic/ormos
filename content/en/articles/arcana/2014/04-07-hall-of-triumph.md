@@ -78,7 +78,11 @@ archive_source:
   sha256: 1597421ac6587bf85fd1dc12b4463c904f8160e46bdd868736890d737b4d6210
 render_recovery: []
 ---
+<div class="drop-cap">
+
 What is the one thing heroes needs to check off their last item on their hero's path? A Hall of Triumph!
+
+</div>
 
 ![](https://i.ormos.uk/2e/4d/2e4d3ba50e6cb1d41d039fb0840134b5127fb5ad9744dcbcb351bb521888ab63.jpg) 
 

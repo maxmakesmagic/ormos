@@ -99,7 +99,11 @@ Zvi Mowshowitz
 
   
 
+<div class="drop-cap">
+
 It was a very close match between two expert control players, but Eric Froehlich was able to edge out Hall-of-Famer Zvi Mowshowitz 2-1 to end Day 1 of Pro Tour *Dragon's Maze* 6-2. 
+
+</div>
 
 A certain Hall of Fame candidate for this coming class, Eric Froehlich has been really making his presence felt in this last year, making four Grand Prix Top 8s and the Top 8 of Pro Tour *Gatecrash* this past February. A top-tier player, Froehlich was pleased to run his Esper Control deck into a field filled with control decks, eager for the opportunity to simply play better than opponents in a sea of intricate matchups. His opponent was no easy meat, however. Zvi Mowshowitz is a Hall-of-Famer known for his incredible deckbuilding prowess and his highly analytical play. The Bant Control deck he and a good number of the other members of Team StarCityGames are playing is the perfect foil for the Esper piloted by Froelich and many members of the rival ChannelFireball. 
 

@@ -70,7 +70,11 @@ archive_source:
   sha256: 279242d6b52482f731656c7246a82733e3d59f9b2076d3e459de3105cc9e2dc1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 A*rchenemy* is a new way to play **Magic**, in which one player takes on the rest of the table. And when it goes on sale on **June 18**, it will (like *Planechase*) have some preconstructed **Magic** decks. And those decks .... could be described like *this*.
+
+</div>
 
 ### Bring About the Undead Apocalypse
 

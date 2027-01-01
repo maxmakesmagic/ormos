@@ -43,7 +43,11 @@ archive_source:
   sha256: b4c562b54c018abbd2211b4dc271263fadce3bc2da83c6d8f36164862445b8d4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Card dealers on site are an information mine for coverage reporters. They are the ones who know what's going over the tables, what players frantically search for just to get those last six cards for their decks. This time, though, they were lost in the masses. From [Flagstones of Trokair](https://web.archive.org/web/20061130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flagstones+of+Trokair) and Teferi to [Proclamation of Rebirth](https://web.archive.org/web/20061130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Proclamation+of+Rebirth) and [Bogardan Hellkite](https://web.archive.org/web/20061130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bogardan+Hellkite), the opinions were all over the place, spread across five dealers.
+
+</div>
 
 ![Muse Vessel](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Muse+Vessel)
 

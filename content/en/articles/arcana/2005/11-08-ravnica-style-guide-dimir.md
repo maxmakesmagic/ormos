@@ -70,7 +70,11 @@ archive_source:
   sha256: 25c1b8ff8a2b85724340476157b4c15bb0cf0fb122b5368fa9348b88550e4712
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The Dimir are cunning, unseen manipulators, so the Dimir chapter of the *Ravnica* style guide is full of unpleasant spooks and the dreary places they haunt. Today we look at a few concept sketches from that very chapter, and some of the final *Ravnica* art that was inspired by it.
+
+</div>
 
 ![Ravnica style guide: Dimir skeleton troops and Dimir House Guard](https://i.ormos.uk/e9/8d/e98da961b2ed369f60c2f013b9aa85d8ad9b21ebec48a88514a9a80a7cc6c8ef.jpg)  
 *Ravnica style guide: Dimir skeleton troops and [Dimir House Guard](https://web.archive.org/web/20051108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+House+Guard)*

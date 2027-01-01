@@ -358,7 +358,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 In case you missed it Friday, here is how the best players in the United States chose to go with their archetype choices:  
+
+</div>
   
 
 <table><tbody><tr><td><a href="/en/events/2005/usnat05/feature-the-3-0-constructed-metagame"><b>Archetype</b></a></td>&#10;<td><a href="/en/events/2005/usnat05/feature-the-3-0-constructed-metagame"><b>Number</b></a></td>&#10;<td><a href="/en/events/2005/usnat05/feature-the-3-0-constructed-metagame"><b>Pct.</b></a></td>&#10;</tr>&#10;<tr><td>Tooth and Nail</td>&#10;<td>45</td>&#10;<td>25.57%</td>&#10;</tr>&#10;<tr><td>Aggro Red</td>&#10;<td>36</td>&#10;<td>20.45%</td>&#10;</tr>&#10;<tr><td>White Weenie</td>&#10;<td>26</td>&#10;<td>14.77%</td>&#10;</tr>&#10;<tr><td>UrzaTron Blue</td>&#10;<td>12</td>&#10;<td>6.82%</td>&#10;</tr>&#10;<tr><td>Medium Green</td>&#10;<td>11</td>&#10;<td>6.25%</td>&#10;</tr>&#10;<tr><td>Rats</td>&#10;<td>9</td>&#10;<td>5.11%</td>&#10;</tr>&#10;<tr><td>Flores Red</td>&#10;<td>7</td>&#10;<td>3.98%</td>&#10;</tr>&#10;<tr><td>Blue Control</td>&#10;<td>6</td>&#10;<td>3.41%</td>&#10;</tr>&#10;<tr><td>B/G Death Cloud</td>&#10;<td>5</td>&#10;<td>2.84%</td>&#10;</tr>&#10;<tr><td>B/G Rock</td>&#10;<td>3</td>&#10;<td>1.70%</td>&#10;</tr>&#10;<tr><td>R/G Medium</td>&#10;<td>2</td>&#10;<td>1.14%</td>&#10;</tr>&#10;<tr><td>U/G Rude Awakening</td>&#10;<td>2</td>&#10;<td>1.14%</td>&#10;</tr>&#10;<tr><td>Mono-Black Control</td>&#10;<td>2</td>&#10;<td>1.14%</td>&#10;</tr>&#10;<tr><td>4-5 Color Gifts</td>&#10;<td>2</td>&#10;<td>1.14%</td>&#10;</tr>&#10;<tr><td>Aggro Green</td>&#10;<td>2</td>&#10;<td>1.14%</td>&#10;</tr>&#10;<tr><td>Proteus Belcher</td>&#10;<td>2</td>&#10;<td>1.14%</td>&#10;</tr>&#10;<tr><td>Intruder Alarm</td>&#10;<td>1</td>&#10;<td>0.57%</td>&#10;</tr>&#10;<tr><td>B/G Beats</td>&#10;<td>1</td>&#10;<td>0.57%</td>&#10;</tr>&#10;<tr><td>Erayo</td>&#10;<td>1</td>&#10;<td>0.57%</td>&#10;</tr>&#10;<tr><td>5 Color [Long] Homebrew</td>&#10;<td>1</td>&#10;<td>0.57%</td>&#10;</tr>&#10;</tbody></table>

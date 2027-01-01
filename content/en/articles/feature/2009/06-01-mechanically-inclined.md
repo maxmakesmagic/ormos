@@ -68,7 +68,11 @@ archive_source:
   sha256: 648529d12250d1b3a23eb96d98cb808edbdb6f494553869eb879870f89380e55
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Five short years have produced no less than 17 separate named **Magic** mechanics. Chances are you've seen most of them hit the scene, succeed or fail, then become staples or fossils. Have you ever wondered where the ideas came from, or why a particular mechanic just didn't make the cut? I interviewed the R&D staff about some of the winners and losers. Here's what I learned.
+
+</div>
 
 ### Back in the Day
 

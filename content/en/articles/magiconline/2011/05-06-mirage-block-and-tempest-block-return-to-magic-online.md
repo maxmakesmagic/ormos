@@ -68,7 +68,11 @@ archive_source:
   sha256: 04a27fc0022332e09ed3e6a85412dbd6b35723cbce0e4d36654da654f3db89df
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Two classic blocks return to **Magic Online** for a limited engagement. *Mirage* Block and *Tempest* Block will be available in the **Magic Online** Store for one week (May 11 to May 18) and will be accompanied by draft queues and [four-round scheduled events](/en/articles/magiconline/2009/07-14-calendar). Don't miss your chance to relive the past!
+
+</div>
 
 **CLASSIC BLOCK BOOSTER DRAFT QUEUES**
 

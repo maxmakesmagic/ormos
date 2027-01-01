@@ -84,7 +84,11 @@ archive_source:
   sha256: 2fb6ae782cfd9f4e3fbad27ad189a2e9e004a0e01618a301d0d49eba62e18a22
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Ancient Japan had a deep and meaningful philosophy shared among its samurai. That philosophy was, of course, keyworded during Kamigawa block. The end result is that the word "bushido" means "way of the warrior" to thousands of history students around the world, but to you it probably just means "Gets +X/+X when blocked." 
+
+</div>
 
 This is a shame, since the way of the warrior is so much more than a simple triggered ability. It's a way of life—and, perhaps, a way of approaching the art of multiplayer war itself. I'm no Japanese expert, but I thought it might be interesting to take the seven tenets of the warrior's way and apply them to our favorite format in order to celebrate Warrior Week. 
 

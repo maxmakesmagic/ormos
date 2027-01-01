@@ -74,7 +74,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/df/ba/dfba7665d7a41f586421affa02b4942514270acd7e6fc37303b7c7b2de697509.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Sonne took an early lead thanks to Memnarch.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Neil Reeves shook his head as he shuffled his Monoblue Control deck for his match with Sonne's Monoblue Tron. Reeves beat Josh Ravitz in the quarters in three straight games despite feeling like the odds were against him.
+
+</div>
 
 "So I won the match where I thought I was cold," Reeves said. "I mean I was 70/30 Game 1 but I was a 60/40 dog after board. I think I am huge favorite in this match so let's see how this one goes."
 

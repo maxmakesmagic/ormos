@@ -92,7 +92,11 @@ archive_source:
   sha256: 8654e4362104eadc6a5d445ad27fed8916c702ba6870f5924f78fd2973393ea7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The background stories of the ten glorious and notorious individuals who are ready to command armies across the Multiverse.
+
+</div>
 
 ### Jeleva, Nephalia's Scourge
 

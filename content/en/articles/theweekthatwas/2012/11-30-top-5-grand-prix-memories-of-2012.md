@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 As we wind down for the holiday season here at [DailyMTG.com](https://web.archive.org/web/20140528122204/http://www.wizards.com/Magic/Magazine/Default.aspx) I was looking back at the results from the last calendar year and was dumbstruck by the plethora of Grand Prix. The number of Grand Prix in 2012 more than doubled from twenty the previous year to forty-two in 2012—thirty-nine of which are in the books. Just about any weekend there was not a Prerelease, Release, or Pro Tour–level event going on you could find hundreds upon hundreds—thousands in some cases—of players gathered to try their hand against the game's best.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw223_catharscrusade.jpg)  
 

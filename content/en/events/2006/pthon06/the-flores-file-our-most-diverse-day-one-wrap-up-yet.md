@@ -428,7 +428,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 You've probably heard this already, but the story of this tournament really is diversity. Depending on how you cut and slice and organize, Pro Tour-Honolulu is packing more than *twenty* distinct deck archetypes. It's easy to look at the colors in the abstract and say that black-white is the most common - black-white variants are making up maybe one in four decks this weekend - but it's the things that make the decks in Honolulu Standard distinct and interesting that is the real story.
+
+</div>
 
 <figure class="card-frame"><a><img alt="Debtors' Knell" src="https://i.ormos.uk/db/c0/dbc0d9e3768570c0f3e75e3744650386bcd3581e196682e281c0699d6ea72a57.jpg"></a></figure>
 

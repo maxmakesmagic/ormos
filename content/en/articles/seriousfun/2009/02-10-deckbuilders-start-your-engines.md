@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 4b52b8eb32ac64aa55382ecee14502d8db0a11010c55d5e93df9dbfaad496c6f
 ---
+<div class="drop-cap">
+
 It's weird, but in a way I feel like I've hardly talked about *Conflux* at all. Last week I told you all about my experiences at the Prerelease, which means I got to spend lots of time talking about the cards I opened (or got smashed by) and not much time talking about all the other cards in the set. The two weeks before that were week 1 and week 2 of *Conflux* previews, which, while they're obviously about *Conflux*, were focused on two particular cards. I didn't make it to a Launch Party this past weekend, but I did play some Limited with *Conflux* in the mix.
+
+</div>
 
 I've already gotten the chance to tell you all about [Blood Tyrant](https://web.archive.org/web/20090210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Tyrant) and [Meglonoth](https://web.archive.org/web/20090210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meglonoth), and I've regaled you with tales of [Progenitus](https://web.archive.org/web/20090210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Progenitus) and [Inkwell Leviathan](https://web.archive.org/web/20090210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkwell+Leviathan). Since then, lots of other cards have caught my eye, tickled my fancy, or proven their worth. I'm not really one for an old-fashioned set review, but let's cruise through the set and see what's to see, shall we?
 

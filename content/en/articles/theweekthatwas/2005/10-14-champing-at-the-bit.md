@@ -646,7 +646,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 During the past **Magic** year, there has been more Constructed deck information available to players than at any other point in the game's history thanks to the [Top 8 Decklist pages](/en/events/2005/la05ptq/pro-tourlos-angeles-qualifying-season-top-8-decklists-30). While the page has been a PTQ player staple for each of the Constructed seasons, it kicked off this time last year to capture as much data as possible about the face of the new Standard after Champs. 
+
+</div>
 
 It is almost that time of year again, with [Champs](https://web.archive.org/web/20080505102450/http://www.wizards.com/default.asp?x=events/magic/champs) just two weekends away. Next week **magicthegathering.com** is going to be dark, but when it returns the following week it will do so bursting at the seams with Standard tech from all corners of the globe. 
 

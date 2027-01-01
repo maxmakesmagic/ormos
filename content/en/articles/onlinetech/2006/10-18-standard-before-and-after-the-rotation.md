@@ -1524,7 +1524,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 From November 29 to December 3, Paris becomes the center of the **Magic** universe, as the city will serve as the host for the 2006 World Championships. Players from around the world will flock to the Louvre with dreams of being crowned World Champion. The previous three years, ***Magic** Online* got to send one of its own to compete. Previous winners of this honor are Andrew Cuneo (2003), Toshinori Shigehara (2004) and Adam Klein (2005). These are the top 8 players of this year’s ***Magic** Online* World Championships Qualifier, which was held last weekend:
+
+</div>
 
 1.  FelixLeong2; [Dutch Simic Aggro](https://web.archive.org/web/20061018000000/http://boards1.wizards.com/showpost.php?p=10112542&postcount=31)
 2.  Draft Paradise; [Heartbeat combo](https://web.archive.org/web/20061018000000/http://boards1.wizards.com/showpost.php?p=9952935&postcount=6)

@@ -87,7 +87,13 @@ render_recovery:
   - Echoing Ruin
   occurrences: 68
 ---
-![](https://i.ormos.uk/e0/c2/e0c2e285f969d3e00cd0758c02c0720c761f9f10b2f9ca20fdd540e881012cd0.jpg) As Jelger Wiegersma and Diego Ostrovich sauntered toward the feature match area they turned many a head. They were decked out in white and green kimonos from Diego's hotel. Jelger greeted his opponent and asked, "You like my Kimono?"
+![](https://i.ormos.uk/e0/c2/e0c2e285f969d3e00cd0758c02c0720c761f9f10b2f9ca20fdd540e881012cd0.jpg)
+
+<div class="drop-cap">
+
+As Jelger Wiegersma and Diego Ostrovich sauntered toward the feature match area they turned many a head. They were decked out in white and green kimonos from Diego's hotel. Jelger greeted his opponent and asked, "You like my Kimono?"
+
+</div>
 
 "It is very nice."
 

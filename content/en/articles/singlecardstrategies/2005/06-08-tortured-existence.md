@@ -1559,7 +1559,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Whenever you strike out and attempt something new, it can be a bumpy road. Sometimes the new thing will take the world by storm – take the iPod as a great example. Other times it will flop. Sometimes even these flops are pretty grand, though; Lewis and Clark never did find their water-only route to the Pacific, but they gave back plenty of value from their journey.
+
+</div>
 
 One of the reasons that I initially introduced the idea of a Reader's Challenge to the Single-Card Strategies column was a question of my audience. You readers are a pretty diverse lot. There are people out there who want to see quirky applications of cards, people looking for practical applications of cards, people looking for a laugh, people looking for a combo, people looking for an edge in their home game, or just people looking for food for thought. Most of us will not strictly be a Johnny, Timmy, or Spike. 
 

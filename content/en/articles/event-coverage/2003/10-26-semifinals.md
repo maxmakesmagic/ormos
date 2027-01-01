@@ -49,7 +49,11 @@ These two players represent the inexperienced half of the competitors still play
 
 ### Game 1
 
+<div class="drop-cap">
+
 Daniel won the die roll and chose to play. He mulliganed his first hand but was happy with the next 6. Bruno kept his hand.
+
+</div>
 
 Daniel had apparently mulliganed into something rather nice as he played a [Spikeshot Goblin](https://web.archive.org/web/20031026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spikeshot+Goblin) on turn 3 and a [Granite Shard](https://web.archive.org/web/20031026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Granite+Shard) on turn 4. A [Crystal Shard](https://web.archive.org/web/20031026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crystal+Shard) stunted his development somewhat but the Goblin could prove to be rather problematic for Bruno's UW deck to deal with. An [Icy Manipulator](https://web.archive.org/web/20031026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icy+Manipulator) and a [Yotian Soldier](https://web.archive.org/web/20031026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yotian+Soldier) kept Bruno fairly safe from any attacks but that wasn't the way in which Daniel was planning to win this game anyway. He started pinging Bruno for two a turn and was content to sit back. A [Somber Hoverguard](https://web.archive.org/web/20031026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Somber+Hoverguard) complicated matters a little as Daniel could shoot it for two every turn but Bruno could just save it with the Shard and recast it for the bargain basement price of one mana.
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: 2c0ecac02855344ce8d260c0ff7fb0282750a3d8b8de9ddd9baac663cdfb3a87
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to -1/-1 Counter Week. It's just like +1/+1 Counter Week, except more things die. For those of you that somehow haven't yet looked at a *Shadowmoor* cardlist or booster pack (and really, what's up with that?), I'll let you in on a little secret: -1/-1 counters are back, in a big, big way. But wait, you say, as a longtime reader of Making Magic, you know that I've said numerous times that we no longer do -1/-1 counters (with the obvious exceptions of throwbacks such as in *Time Spiral* block).
+
+</div>
 
 In fact, one reader went and dug up the very two paragraphs where I explained why we abandoned -1/-1 counters: (the paragraphs, by the way, are from my May 6, 2002 column entitled [Phantom of the Soap Opera](/en/articles/makingmagic/2002/05-06-phantom-of-the-soap-opera), where I explained the phantom mechanic that was premiering in the new *Judgment* set). Here's his letter:
 

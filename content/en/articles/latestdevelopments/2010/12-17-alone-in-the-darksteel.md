@@ -76,7 +76,11 @@ archive_source:
   sha256: 0c391265d3154f5befb8724cb7c18258146f79b81477870e8b8db0358c91170e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As a **Magic** player in the real world, **Magic** sets occurred to me as full and complete sets of cards that were handed down by some divine power and therefore immutable. As a **Magic** developer, **Magic** sets now occur to me as being malleable and amorphous things that I get to freely change and experiment with if I wish. Each mechanic needs to pull its weight, and we often find ourselves asking for whom a mechanic or card is intended for. Today, we'll investigate this question for indestructibility.
+
+</div>
 
 Here's a famous **Magic** card with "Darksteel" in its name.
 

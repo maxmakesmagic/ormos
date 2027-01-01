@@ -59,7 +59,11 @@ archive_source:
   sha256: abb1cf4b79ee7401e4f38d1badb58572ccd3dc44218eb88c5d80a7c6be752836
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Jeremy Jarvis's **[Might of Oaks](https://web.archive.org/web/20070831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Might+of+Oaks)** from the *Tenth Edition* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/1a/75/1a7533a5fad2b2957165dc37244ba923c10950f861c9304860c1abaf31143054.jpg)
 

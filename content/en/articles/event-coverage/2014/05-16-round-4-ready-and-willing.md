@@ -58,7 +58,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 What is arguably the greatest perk of becoming a member of the Pro Tour Hall of Fame? For a competitor like Frank Karsten, it's the eligibility to compete in every Pro Tour. In recent years, Karsten's love of the game has seen him join the coverage team and travel across Europe to cover its Grand Prix tournaments, as well as writing regular online articles filled with analytic insight into the format du jour. Three Pro Tour Top 8s , with double the Grand Prix Top 8s, is a fearsome accomplishment that speaks for itself.
+
+</div>
 
 But winning a Pro Tour is an accomplishment even the hallowed of the Hall of Fame still seek.
 

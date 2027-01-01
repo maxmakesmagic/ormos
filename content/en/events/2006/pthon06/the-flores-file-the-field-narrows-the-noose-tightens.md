@@ -108,7 +108,11 @@ render_recovery:
   - Rumbling Slum
   occurrences: 68
 ---
+<div class="drop-cap">
+
 Playing on Day Two of a Pro Tour, let alone Day Three, is a totally different animal than Day One. Even as certain decks move forward at whatever rates, and we can track them across major archetypes, by advancement percentage, specialization and differentiation become increasingly important. Subtle differences between similar seeming archetypes can yield devastatingly different matchup results. "Are you the Shoal guy?" was heard in the Feature Match area more than once.
+
+</div>
 
 ![Promise of Bunrei](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Promise%20of%20Bunrei&options=)
 

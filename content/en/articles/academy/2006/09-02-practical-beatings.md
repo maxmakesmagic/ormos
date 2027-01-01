@@ -90,7 +90,11 @@ render_recovery: []
 
 *This column is written for players that can at least muddle their way through a game of Magic. If you're completely new to the game and don't know how to play at all, we recommend starting with [playmagic.com](http://playmagic.com/) and then returning to Magic Academy. Once you know the basics of getting through a game we'll take it from there!*
 
+<div class="drop-cap">
+
 Greetings. This week's article is really just a continuation of last week's article "[We Got Da Beats](https://web.archive.org/web/20060902000000/https://magic.wizards.com/en/node/594781)", so those of you who haven't read it will want to check it out now, while those of you who have should have a homework assignment to cover. We've got a lot to cover today and not a lot of time to do it, so let's jump right in!
+
+</div>
 
 ### Homework Review
 

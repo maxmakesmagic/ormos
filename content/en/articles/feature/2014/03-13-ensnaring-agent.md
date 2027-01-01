@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It doesn't take long after a big tournament for the masses to find a deck that is well-positioned against the field. I think today's deck might be it for Modern. Reminiscent of Gabriel Nassif's deck from the [first Modern Pro Tour](https://web.archive.org/web/20140313000000/https://magic.wizards.com/en/events/coverage/estratti-starts-modern-revolution-philly), MildyNZ's Tezzeret deck utilizes [Ensnaring Bridge](https://web.archive.org/web/20140313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensnaring+Bridge) and [Chalice of the Void](https://web.archive.org/web/20140313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void) to put the lockdown on opponents. 
+
+</div>
 
 ![5124](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=5124)
 

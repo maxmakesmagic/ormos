@@ -64,7 +64,11 @@ render_recovery: []
 
 ![Osyp Lebedowicz](https://i.ormos.uk/07/1d/071d213286293762c48f09d83db6abc8a6b383d1fea29ed5b62b2665f7692d6b.jpg)
 
+<div class="drop-cap">
+
 Theystarted with 502, cut to 64 for Day 2, but in the end, there was only one Osyp Lebedowicz. Osyp piloted his Vial Affinity deck to an early qualification for the top 8 and then dispatched a U/G Tooth deck in the quarters, beat up on a Big Red deck in the semis before facing Michael Kuhman in the finals, a rematch of an earlier round between Big Red and Affinity that Osyp dominated.
+
+</div>
 
 Unfortunately for Kuhman, Osyp nailed the same result in the finals, swiping a quick turn 4 win in game 1, and then rolling with Kuhman's removal in game 2 before eventually finishing things with a pair of [Atog](https://web.archive.org/web/20090731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atog)s and [Cranial Plating](https://web.archive.org/web/20090731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating). Osyp's victory gave him a Block Constructed Grand Prix title to match the Block Pro Tour trophy already on his mantle.
 

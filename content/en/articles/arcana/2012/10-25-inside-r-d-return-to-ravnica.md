@@ -52,7 +52,11 @@ archive_source:
   sha256: d5634b65a2e64e1c764a8276e8cdd88471d537e9854549545a5377f0da413e99
 render_recovery: []
 ---
+<div class="drop-cap">
+
 If you haven't been watching the Pro Tour coverage, you might have been missing out on a pretty cool feature. The **Inside R&D** videos let members of **Magic**'s R&D department share behind-the-scenes stories in a convenient-to-watch video format.
+
+</div>
 
 There are seven videos so far, but we'll start with the most recent one, about the creation of *Return to Ravnica*. Then, once you're hooked, you can browse through the rest of the playlist. Enjoy!
 

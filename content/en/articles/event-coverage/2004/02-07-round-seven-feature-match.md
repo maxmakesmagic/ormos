@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![He really doesn't have any Islands. Or DOES he?!](https://i.ormos.uk/34/87/3487d7e61ea76fe32546fac61d590bbef9c9af9011dd622fe80f417cc743877c.jpg)
 
+<div class="drop-cap">
+
 Nate Heiss and his teammate Jon Sonne were both sitting on a single loss. Another loss would drop the recipient perilously close to elimination. Nate was not the picture of optimism as he asked, "Do you want help with Feature matches tomorrow?"
+
+</div>
 
 Josh Ravitz came over to watch the match and asked Nate about his deck. "Its okay…it has a lot of colors."
 

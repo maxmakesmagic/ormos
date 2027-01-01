@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I have been focusing most of my energy on extended since the release of *Zendikar*. Standard on a budget seemed incredibly difficult. [The Specter of Change](/en/articles/buildingonabudget/2009/10-21-the-specter-of-change) gave people an interesting alternative to the most popular decks, but even that deck is just Jund with some metagame tweaks. A few of my readers directed my attention to a deck development thread in a **Magic** forum. I read the thread in its entirety and was extraordinairily excited by what I found.
+
+</div>
 
 ![](https://i.ormos.uk/52/f4/52f4d6bb37bd08adefe0c8464f9da695ab72c539316f9dba68092455b62e12c4.jpg)  
 

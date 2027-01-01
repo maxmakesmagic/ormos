@@ -80,7 +80,11 @@ archive_source:
   sha256: 1f42531ff85de81060321e3a1f1918a42ce80ad01128e40f007825377dd74e1c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 So there we were, huffing up the side of a cliff, Ron Spears, Ixidor, and me. We were climbing up to the Muffin On the Mountain, a fine little breakfast place in northern Otaria. It was to be the place where I interview Mr. Spears, but it is also to be the place where Spears and Ixidor Indian Leg Wrestle to settle a little score of their own.
+
+</div>
 
 See, when I heard that **magicthegathering.com** was having Akroma week, I thought it would be a great idea to interview the artist who created [Akroma, Angel of Wrath](https://web.archive.org/web/20060614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%2C+Angel+of+Wrath). I sent an email to Ron Spears and he graciously accepted my invitation for muffins, a wonderful view of Otaria, and a little **Magic** art babble. But trouble stirred. Ixidor caught wind of this and sought me out, angered by my tapping Spears as the “artist who created Akroma.” He threatened me with his funny scepter thing, so I made a deal - Ixidor would come with us to Muffins on the Mountain and leg wrestle for the interview. But I had an ace up my sleeve.
 

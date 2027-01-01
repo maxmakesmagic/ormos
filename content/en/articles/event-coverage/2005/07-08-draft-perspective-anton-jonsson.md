@@ -50,7 +50,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 There can be no question that Anton Jonsson of Sweden is one of the absolute best drafters in the world. Coming into this event he's made consecutive Top 8s at the last three individual draft Pro Tours, coming in third at [Pro Tour-Amsterdam](/en/articles/event-coverage/undated/live-coverage-of-2004-pro-tour-amsterdam), fourth at [San Diego](/en/events/2004/ptsd04/live-coverage-of-2004-pro-tour-san-diego), and then second at [Pro Tour-Nagoya](/en/events/2005/ptnag05/komuro-finishes-the-rochester). Anton is also one of the elite players to have five Pro Tour Top 8s on his resume, four of which come from Limited events. Even more impressive is that Jonsson has managed that record while only attending seven Limited events so far! That's a staggering 57 percent rate of Top 8s per Limited event, which shows that this man knows what he's doing and why he's coming to London as one of the favorites to show up under the cameras on Sunday.
+
+</div>
 
 When the pods were announced for the start of Day 1, this is what his table looked like:
 

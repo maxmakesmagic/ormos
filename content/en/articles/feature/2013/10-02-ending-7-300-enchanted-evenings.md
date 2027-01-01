@@ -242,7 +242,11 @@ render_recovery:
   - Splinter Twin
   occurrences: 329
 ---
+<div class="drop-cap">
+
 Enchantments in their various forms have been with us since **Magic**'s first set. Arguably the first notable enchantment was what we would today call an Aura. Some of the tournament game's scariest foils of the early years were enchantments. Over time, powerful enchantments—both cards that offered access to more cards and cards that enabled compelling interactions with other cards—demanded that decks be built around them, to take advantage of their various advantages. 
+
+</div>
 
 And all that time, players have—or at least had the option to have—destroyed enchantments using **Magic**'s multifold tools. 
 

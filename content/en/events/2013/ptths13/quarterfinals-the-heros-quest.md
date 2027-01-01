@@ -111,7 +111,11 @@ Pierre Dagen
 
   
 
+<div class="drop-cap">
+
 Frenchman Pierre Dagen came into this match the underdog, not necessarily because of the deck match-up, but because he was the least-recognizable name in this Top 8 field and he was playing against a very large name. Dagen has a great 61.0% win rate from over 20 Grand Prix events, and he netted a Top 8 at Grand Prix Bochum, but he was up against a monstrous pro: the Wafo-Tapa.
+
+</div>
 
 Guillaume Wafo-Tapa, also of France, is such a large presence he has an informal deck archetype named after him and him alone. If you're playing "the Wafo-Tapa" or "Mono-Wafo-Tapa" it's shorthand for "the most controlling deck possible in the given format." Though Wafo-Tapa had to win a PTQ to get here, his Esper Control deck, sporting only one creature, is the only undefeated constructed deck in the Top 8. Considered and concerted, Wafo-Tapa makes deliberate plays with the appropriate amount of thought at every turn. And you can bet it's the right one. This Pro Tour Top 8 makes a full hands' worth for him, and is eligible for the Hall of Fame, which makes this fifth Top 8 all the more important for him to pick up some extra votes.
 

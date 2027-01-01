@@ -68,7 +68,11 @@ archive_source:
   sha256: 5f4b94578fbf64435b4cb27dfd0aa901bf3d513e7450a57bb7a6894bb710f1d7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let's talk about the tokens you can get in *Gatecrash* booster packs! And when the tokens are created by cards in the [*Gatecrash* Card Image Gallery](https://web.archive.org/web/20130511043149/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/gatecrash/cig), we can check those out, too!
+
+</div>
 
   
 

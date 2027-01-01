@@ -84,7 +84,11 @@ archive_source:
   sha256: c079ee9a0176c6213f7e7e48e29db62c9bc5e866cc9060d96697312adc4a277d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Commander Week! This week we're going to be talking about the Commander format as opposed to the ***Magic: The Gathering** Commander* product that was just released last week. (I [talked about it](https://web.archive.org/web/20110620000000/https://magic.wizards.com/en/node/653701) two weeks ago.) I'm going to run you through the major rules for deck construction and game play adding in many comments about what I, from a designer's perspective, see as the strengths and weaknesses of the format. (Note there are a lot more strengths than weaknesses, which is why this format is so popular right now.)
+
+</div>
 
 Before I begin I want to make several things very clear:
 

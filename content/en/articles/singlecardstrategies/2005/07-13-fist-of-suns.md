@@ -750,7 +750,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 So, it is Rainbow Week. Things being as they are, I won't be surprised if some of us overlap just a wee bit on the ways that we all want to write about it. I'll wager that most of the people who play **Magic** have seen *The Wizard of Oz*, and so I won't be surprised if other columnists' first instincts were to mention Dorothy and the Wicked Witch in some fashion or other. I know that is where I went.
+
+</div>
 
 ### Over the Rainbow, Part 1: Immersing yourself in color
 

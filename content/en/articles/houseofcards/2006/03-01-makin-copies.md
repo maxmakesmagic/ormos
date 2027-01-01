@@ -611,7 +611,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/f7/34/f734417066fd61636e8e7c7bcbd1ee565452185467b57499087d776000ad99d5.jpg)
 
+<div class="drop-cap">
+
 Welcome Johnnies and the Johnny-curious! What week Izzet again? Izzet the theme week I think it is? That's right, groaning masses, it's Izzet Week here at **magicthegathering.com**! With the next two thousand multi-syllabic words, I'll be taking an in-depth look at Snoop Dogg's favourite guild. You'd think that since the Izzet are the undisputed masters of spellcraft and invention, I would pay homage to their creativity by avoiding the painfully obvious Izzet puns. You'd be wrong. ([Don't you know how lazy I am](/en/articles/houseofcards/2006/02-22-sloth)?) 
+
+</div>
 
 ### Izzet hot in here …
 

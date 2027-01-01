@@ -43,7 +43,11 @@ archive_source:
   sha256: b6296a1831afc51fef92b0dfc0759c917bead0d62de1523f064ccfbb85f09833
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Lars Dam has had one hell of a weekend. With a two-match lead over his closest competitors, Dam spent half of yesterday knowing that he would be sitting in the feature match area on Sunday, and it really helped him focus.
+
+</div>
 
 "It really took a lot of pressure off," he admitted. "Still, I had to play the matches. I still wanted to win. After all, I didn't get as much of a chance to test as I would have liked, so the Standard rounds of Saturday were an opportunity for me to practice!"
 

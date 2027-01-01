@@ -43,7 +43,11 @@ archive_source:
   sha256: fcc9b35bdb4d259acc23b9abe137c92898ae14e567ff4b8829734bace4c59545
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I instantly regretted not bringing out the power cable for my laptop when a judge swooped in to snatch up their decks for a routine check. With any luck, this wouldn't be a repeat of the Tsumura on Darland match Friday night that stretched on to the very end of the round. To make use of the wait, Saitou rolled out the 20-sided bauble o' randomness, only to see it turn up a lowly one. Krempels belly-laughed and then rolled himself up an 11.
+
+</div>
 
 The deck check came back, and Krempels got minor warning for worn sleeves but other than that, all was good in the world and we were ready to start.
 

@@ -202,7 +202,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 This past weekend showed us the first glimpses of *Gatecrash* in Standard play. And *Gatecrash* has not disappointed thus far! Many notable decks at the most recent StarCityGames Standard Open in Atlanta, GA, featured new cards, both strategically and "just" as mana-base components. Yes—and this probably has nothing to do with beloved Boros Week—there were some Sacred Foundries (and company) kicking butt and burning down opposing defenses. For those who love a 5/5 for five mana, Obzedat, Ghost Council made its first—presumably of very many—Top 8s. But in Atlanta and abroad, the biggest impact, at least thus far, seems to be from Stomping Ground... Stomping Ground in a variety of not just creature decks, but combo ones too! 
+
+</div>
 
 ![](https://i.ormos.uk/c5/02/c502af9f4992403c5ac881efd49992b573dba724e74f01623f9ed9c649a389d4.jpg)
 

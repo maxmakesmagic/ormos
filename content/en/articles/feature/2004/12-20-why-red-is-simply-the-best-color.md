@@ -855,7 +855,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Y*our opponent looks really unhappy and he’s just stormed off complaining about how unlucky he was. What happened?’*
+
+</div>
 
 *‘Well, he played some cards which I didn’t really understand, so I blew them up and attacked with my Goblins. When he finally got ‘round to killing off the last of the Goblins, I cast a couple of my burn spells at him, and then he was dead.’* 
 

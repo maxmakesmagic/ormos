@@ -84,4 +84,8 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Richard Garfield is a smart, funny guy who also created **Magic: The Gathering**. Skaff Elias was one of the original playtesters in the Philadelphia group that went on to create *Ice Age* and helped edit the early **Magic** sets. Richard and Skaff were an integral part of Wizards of the Coast and **Magic: The Gathering** for many years, but they have since moved on to new projects. What new projects? Gamer\_Zer0 sat down with them to find out!
+
+</div>

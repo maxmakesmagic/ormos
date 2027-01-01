@@ -78,7 +78,11 @@ render_recovery:
 ---
 ... *you might have to crack a format.*
 
+<div class="drop-cap">
+
 [Grand Prix San Diego](/en/events/2013/gpsd13/holiday-serves-eggs-to-gp-san-diego) showcased *eight* different decks in its star-studded Top 8! The Modern format showed us at least four different looks at green midrange, the all-out aggression of Red Robots, two radically different combo decks (the winner being an echo of the [most recent Modern Pro Tour](/en/events/2012/ptrtr12/cifka-savors-pro-tour-breakfast-of-champions) winner)... and a *bona fide* control deck!
+
+</div>
 
 Here they are in all their glorious diversity:
 

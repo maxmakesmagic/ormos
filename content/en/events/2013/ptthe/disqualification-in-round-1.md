@@ -51,6 +51,10 @@ archive_source:
   sha256: 9e1e693c5a5ad159dc34511df4da17016bcbe813949e45c5569085997298e520
 render_recovery: []
 ---
+<div class="drop-cap">
+
 During Round 1 of Pro Tour **Theros**, competitor Gaudenis Vidugiris was disqualified for Unsporting Conduct - Cheating.
+
+</div>
 
 He was found to have drawn an opening hand of eight cards and then not drawn during his first turn. It appeared to the judges that he was taking actions to cover his mistake of drawing an extra card in his opening hand. This was not believed to be a premeditated action but is not permissible at this level of play. As a result, he was disqualified from this event.

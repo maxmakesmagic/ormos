@@ -492,7 +492,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 For the first time ever, a **magicthegathering.com** preview card is a reprint. Today's *Fifth Dawn* card is… Vernal Equinox!
+
+</div>
 
 <figure class="card-frame"><a><img alt="Vernal Equinox" src="https://i.ormos.uk/08/12/0812f9d445ebed8623a7a8702a165786490e13abfea4c983be0567b50b6892c1.jpg"></a></figure>
 

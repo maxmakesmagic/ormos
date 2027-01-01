@@ -216,7 +216,11 @@ render_recovery:
   - Valakut
   occurrences: 382
 ---
+<div class="drop-cap">
+
 Coming up this weekend is **Magic** Weekend Paris, which includes a Pro Tour.
+
+</div>
 
   
 

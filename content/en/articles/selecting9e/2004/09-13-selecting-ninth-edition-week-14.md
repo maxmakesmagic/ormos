@@ -68,7 +68,11 @@ archive_source:
   sha256: 4ab245965fe8ee57ac3732fcdc23bf339d93b298afed11e0e50db8a51606bb60
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week we’ll be covering the results from [last week’s votes](/en/articles/selecting9e/2004/09-06-selecting-ninth-edition-week-13), running the corrected vote for [Shock](https://web.archive.org/web/20040913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock), and unveiling the completed art from the first sketch vote, [Dancing Scimitar](https://web.archive.org/web/20040913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dancing+Scimitar)!
+
+</div>
 
 Last week’s card vs. card vote was [Glorious Anthem](https://web.archive.org/web/20040913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorious+Anthem) and [Shared Triumph](https://web.archive.org/web/20040913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shared+Triumph), and [Glorious Anthem](https://web.archive.org/web/20040913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorious+Anthem) won by a convincing margin!
 

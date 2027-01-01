@@ -70,7 +70,11 @@ archive_source:
   sha256: 9cdf73f58cb57de8f1ade27adb970d684cf4e0e728b226197e1fa08a779b2828
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Another week, another set of deck lists! *Planechase* has officially hit the streets, and while release events were happening for that set, some 1,500 players descended upon Grand Prix–Prague for some *Magic 2010* Limited. We've got those deck lists as well as **Magic Online** and all the reading you can shake a stick at.
+
+</div>
 
 Enjoy!
 

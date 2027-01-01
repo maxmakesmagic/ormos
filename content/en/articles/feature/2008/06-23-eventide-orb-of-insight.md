@@ -68,7 +68,13 @@ archive_source:
   sha256: 29a00e718cbac121d582533eb2adbceff4bddaf62af30ebcac6e6bc257082d1b
 render_recovery: []
 ---
-![Orb of Insight](https://i.ormos.uk/00/5e/005e0e6934adbc7efa4b242d64266889d331e0a688df50799165f63f113eb4a6.jpg) You peered into its depths prior to the release of *Shadowmoor*, and now the Orb of Insight has returned for *Eventide*! If you've never utilized the Orb before, you needn't fear, as it's relatively simple to use. Simply type in a word (or number) and the Orb will tell you how many times it appears on *Eventide* cards. Flavor text isn't counted, and you *can* enter mana costs and activation costs, including hybrid mana. (For example, you can enter u/r to search for ![Blue or Red Mana](http://www.wizards.com/images/Symbols/Symbol_UR_mana.gif).)
+![Orb of Insight](https://i.ormos.uk/00/5e/005e0e6934adbc7efa4b242d64266889d331e0a688df50799165f63f113eb4a6.jpg)
+
+<div class="drop-cap">
+
+You peered into its depths prior to the release of *Shadowmoor*, and now the Orb of Insight has returned for *Eventide*! If you've never utilized the Orb before, you needn't fear, as it's relatively simple to use. Simply type in a word (or number) and the Orb will tell you how many times it appears on *Eventide* cards. Flavor text isn't counted, and you *can* enter mana costs and activation costs, including hybrid mana. (For example, you can enter u/r to search for ![Blue or Red Mana](http://www.wizards.com/images/Symbols/Symbol_UR_mana.gif).)
+
+</div>
 
 If you've got sufficient time on your hands and managed to enter every single word in the English language, *plus* all the words and mana costs in **Magic**, you could put together every single word in the set! Of course, there are probably going to be some *Eventide*-specific words making their debut into the **Magic** lexicon this time around, so you'll need to enter every possible string of letters too (just to be safe...). At that point, it's just a simple matter of re-arranging all that data into the exact card text of all the cards in the set. If you hurry, you should be able to finish before the [Prerelease Events](/en/articles/event-coverage/undated/magic-the-gathering-prereleases-3)! 
 

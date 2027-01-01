@@ -82,7 +82,11 @@ render_recovery:
 
 *If you haven't gotten the chance to play with Sprouting Souls, I strongly suggest sleeving it up. This deck is extremely powerful and plenty of fun.*
 
+<div class="drop-cap">
+
 Oops.
+
+</div>
 
 I'd like to start by apologizing for an error I made last week. [Bant Charm](https://web.archive.org/web/20090101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bant+Charm) kills artifacts, not enchantments. In my defense, a friend of mine destroyed my [Oblivion Ring](https://web.archive.org/web/20090101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring) with it in a draft and I didn't bother to read the card and just assumed he didn't misread it. Sorry folks, my bad.
 

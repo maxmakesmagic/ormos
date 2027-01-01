@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 The finish line for the *Gatecrash* preview season is in sight, and the hits keep coming. While the list of cards I "need" grows daily, that's a tale for another time. This is the time for our own preview, right? 
+
+</div>
 
 Previews are an interesting experience from the other side of your screen. While I get this piece of awesome to share with the world, I don't get to see the forest where the tree lives. It's like trying to understand what a beach is like but only having a handful of sand.
 

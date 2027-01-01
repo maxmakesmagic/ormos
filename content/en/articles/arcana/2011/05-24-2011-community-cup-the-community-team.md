@@ -76,7 +76,11 @@ archive_source:
   sha256: 4682a70d58808acab2d558e196ed6bcbdcb93ba2dabd089e3a1aeea912937db8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let's talk for a moment about the [2011 **Magic Online** Community Cup](/en/articles/magiconline/2011/05-19-2011-magic-online-community-cup-details). It's going to take place from June 15-17 and feature *Scars of Mirrodin* block draft, Standard, and Modern (which allows cards printed in *Eighth Edition* or later). You can get full details on the event itself [over here](/en/articles/magiconline/2011/05-19-2011-magic-online-community-cup-details).
+
+</div>
 
 Ah, but who's going to participate? What team will the Community put forth to face off against the Wizards of the Coast team? Where can you find that information? And more importantly, why am I asking you? Because the answers to those questions are: "We're about to tell you, we're about to tell you, right below this paragraph, and it's a rhetorical flourish that kind of got out of hand."
 

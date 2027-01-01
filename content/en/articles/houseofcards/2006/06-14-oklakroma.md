@@ -886,7 +886,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to Akroma week! I had big plans for this week. This was supposed to be my first all-talkin', all-singin', all-dancin' column - a live webcast from my living room in the style of the Hollywood musical. Called “Angellzapoppin'”, it would've featured me swing-dancing with a life-size inflatable Akroma doll (not yet on the market). Unfortunately, I ran into a few snags. On the day the performance was to take place, my piano man called in sick, the costumers could only find *nine*-gallon hats, and, as it turned out, I was completely making the whole thing up.
+
+</div>
 
 It's hard to dispute that Akroma, Angel of Wrath is one of the wackiest cards ever made. Whether it's a madcap attack for six, or a screwball block, or the outright zaniness of being reanimated on turn 2, it's clear that lost among her many abilities is an overpowered funny-bone. As the kids say, she's all that. Some would also say that she's a bag of chips, but that seems a bit farfetched to me. When Akroma's not slicing and dicing, she's making very thin French fries for some reason. I guess she likes potatoes.
 

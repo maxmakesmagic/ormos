@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ## Notes and stories about the twenty new legendary cards in *Time Spiral*.
 
+<div class="drop-cap">
+
 It's ironic that I would be asked to rifle through my memories about how and why the legendary cards in *Time Spiral* came to be, because rifling through memories is what *Time Spiral* is all about. It's how the set was created. So in this article I'll try to reconstruct some interesting tidbits about how *Time Spiral*'s legends came to be, as well as some things you might not know about them.
+
+</div>
 
 ![](https://i.ormos.uk/24/1d/241dbdf6a6f3402e8a502f65cfde3c13b7316de91a3151fe3b0a59041b7fbc80.jpg)
 

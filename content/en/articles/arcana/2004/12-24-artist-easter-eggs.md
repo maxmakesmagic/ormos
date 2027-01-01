@@ -125,7 +125,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 M**agic** artists apparently have a lot of time on their hands. As we've seen [previously](/en/articles/arcana/2002/06-12-surfs-up) on Magic Arcana, artists occasionally enjoy inserting very small details into **Magic** art (sometimes called "Easter eggs"), knowing they will be tough to spot when the art gets scaled down to a 2-inch (5 cm) image.
+
+</div>
 
 For instance, if you look closely at the art of Donato Giancola's **[Chrome Mox](https://web.archive.org/web/20041224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox)**, you can see that it has a small figure reflected in the mox's chrome surface. Under magnification you can see that the figure is actually a famous artifact legend from *Urza's Saga* - [Karn, Silver Golem](https://web.archive.org/web/20041224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn%2C+Silver+Golem).
 

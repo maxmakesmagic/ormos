@@ -50,7 +50,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Anton Jonsson is one of the most highly regarded limited players in the game today. Two of his three Pro Tour Top 8 appearances have come in Limited events. The most recent was a Top 8 at the last individual Limited Pro Tour in Amsterdam. He was in good position to repeat that performance after a 6-0 run to earn himself a seat at the top table after the cut to the ersatz day two.
+
+</div>
 
 As the draft began he had Gerard Fabiano to his right and Antoine Ruel to his left. As he thumbed through his first pack he took note of [Pewter Golem](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pewter+Golem) and [Mirror Golem](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Golem) but the [Viridian Shaman](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Shaman) near the back of the pack is what really caught his attention. To his right Gerard was taking a [Loxodon Warhammer](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Warhammer) and he passed [Somber Hoverguard](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Somber+Hoverguard), [Shatter](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter), and [Creeping Mold](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Creeping+Mold) to Anton and he promptly took the [Shatter](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter).
 

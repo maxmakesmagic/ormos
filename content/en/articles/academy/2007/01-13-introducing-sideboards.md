@@ -80,7 +80,11 @@ render_recovery: []
 ---
 ![Sleight_of_Hand](https://i.ormos.uk/e4/bc/e4bc53b0fdb9bb8e3dacc1671eea4ebe777bea2e4126f25f456b1e15b77fb950.jpg)
 
+<div class="drop-cap">
+
 Hello everyone, and welcome to Magic Academy! This week we'll be looking at the aspect of Constructed **Magic** known as *the sideboard*.
+
+</div>
 
 Tournament **Magic** is played best two games out of three, and tournament decks must have a minimum of 60 cards. In addition, a 15-card sideboard is allowed. After the first and second games, a player may swap any number of cards in his maindeck for an equal number of cards from his or her sideboard.
 

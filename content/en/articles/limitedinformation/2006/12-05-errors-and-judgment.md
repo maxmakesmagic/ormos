@@ -76,7 +76,11 @@ archive_source:
   sha256: 7376c5ebb49a1b0ea3b04e42adb0105f758a7f9852e5ed21ff442dcf67ff0e44
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to your regularly scheduled Limited Information. There's a lot of ground to cover this time. First, the puzzle and answer from the screen [two weeks ago](/en/articles/limitedinformation/2006/11-21-walk-of-ages-volume-one).
+
+</div>
 
 ***Opponent**: 3 cards in hand, 8 life; Untapped: 1 Island, 3 Swamps. [Plague Sliver](https://web.archive.org/web/20061205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plague+Sliver), [Magus of the Mirror](https://web.archive.org/web/20061205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Mirror), [Pit Keeper](https://web.archive.org/web/20061205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pit+Keeper), [Skulking Knight](https://web.archive.org/web/20061205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skulking+Knight).; Tapped: [Looter il-Kor](https://web.archive.org/web/20061205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Looter+il-Kor), 2 Swamps; Opponent's [Fool's Demise](https://web.archive.org/web/20061205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fool%27s+Demise) enchanting your [Fury Sliver](https://web.archive.org/web/20061205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fury+Sliver)*  
 ![](https://i.ormos.uk/30/7d/307d4b2313d8c8abe5096a5176b0690fd47356763ec9660adc94cb0c363c3da1.jpg)  

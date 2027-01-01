@@ -72,7 +72,11 @@ render_recovery: []
 ---
 ![Loathsome Catoblepas](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Loathsome+Catoblepas)
 
+<div class="drop-cap">
+
 Surely you've heard of the Catoblepas before? I don't mean specifically [Loathsome Catoblepas](https://web.archive.org/web/20131108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loathsome+Catoblepas) but, perhaps that might have introduced this beast to some of you.
+
+</div>
 
 The Catoblepas is a mythical creature originally "sighted" in Africa and frequently attributed to Pliny's *Naturalis Historia*, however it can also be found to be described in Alian's *On Animals*. It is a beast with the body of an ox, the head of a boar, and scales on its back. Aelian says that the Catoblepas could, when threatened, emit "from its throat pungent and foul-smelling breath, so that the whole air overhead is infected, and any animals that approach and inhale it are grievously afflicted, lose their voice, and are seized with fatal convulsions."
 

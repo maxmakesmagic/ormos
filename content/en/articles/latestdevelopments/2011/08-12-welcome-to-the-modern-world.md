@@ -76,7 +76,11 @@ archive_source:
   sha256: 392182b66e0f93e988e2652e99bf650bb2acffb903b8936c082b006c1ee5a4bd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 At the **Magic Online** Community Cup earlier this year, we debuted a new format that we called Modern. This nonrotating format consists of every booster release from *Eighth Edition* (for core sets) and *Mirrodin* (for expansion sets) forward. The experiment at the Community Cup was a success, and ever since I've had players asking me if and when Modern would become a paper format. Today, I am here to tell you that it will, and it will become so in dramatic fashion.
+
+</div>
 
 We have chosen to [change the format](/en/articles/feature/2011/08-12-pro-tour-philadelphia-format-change) of the upcoming Pro Tour Philadelphia from Extended to Modern.
 

@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: f6c03280cf8f9e4189dfafd913cd8fa986b3981cf1d691bd6c87077baad7b012
 ---
+<div class="drop-cap">
+
 It's Vampire Week here at **magicthegathering.com**! In pop culture, vampires are suave, predatory creatures of the night built up in myth, legend, and airport bookstores.
+
+</div>
 
 ![](https://i.ormos.uk/f6/13/f6138e15713747806f99fdd28ae95d19cd6aead40291144b8a86e64df4a19aaa.jpg)  
 

@@ -91,7 +91,11 @@ render_recovery:
 
 >  *-- Zachary Porcu, CA*
 
+<div class="drop-cap">
+
 Good questions, Zachary, with complicated answers -- too complicated for the "Ask Wizards" feature, so I'll respond in the form of a short article.
+
+</div>
 
 ![](https://i.ormos.uk/0d/33/0d3328d4acec80d67f222ba1641ed571b9b144946d3a0546a0090e5af5db90b7.jpg)
 

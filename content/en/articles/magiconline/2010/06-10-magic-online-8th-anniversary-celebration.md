@@ -68,7 +68,11 @@ archive_source:
   sha256: b44924774366f948ff23396db7ca60a9bfe66926814aa72e1464879ea8b0c205
 render_recovery: []
 ---
+<div class="drop-cap">
+
 June 20 marks **Magic Online**'s 8th anniversary and we will be celebrating with 10 days of events beginning Friday June 11!
+
+</div>
 
 The **Magic Online** 8th Anniversary celebration will consist of of 4 parts: 
 

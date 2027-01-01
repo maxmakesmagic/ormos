@@ -68,7 +68,11 @@ archive_source:
   sha256: da03092cc8f90eef20f4eae90145db5b5b4a0956209f2199a891026a2a5ad981
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Prereleases for *Dragon's Maze* occur this weekend! If you didn't preregister for a nearby Prerelease, you might still be able to find one with availability by using the [event locator](https://web.archive.org/web/20130426000000/http://locator.wizards.com/). This season's PTQs and WMCQs run the Standard format, and we will have Top 8 decks from them all season so you can see what's going on in the metagame, including how *Dragon's Maze* shakes it up. Find the nearest PTQ to you with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#theros)! Good luck; have fun! 
+
+</div>
 
 *   **Pro Tour *Theros* Qualifier Season (Standard)**
 

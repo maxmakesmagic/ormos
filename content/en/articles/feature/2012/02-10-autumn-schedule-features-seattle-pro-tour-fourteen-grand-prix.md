@@ -68,7 +68,11 @@ archive_source:
   sha256: e5b9f3d5b923c5741d9c77ca98931140b2fe9ff573489ff439e37f12729b7597
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The massive 2012 Grand Prix schedule concludes with trips to ten different countries from September to December, including a rare visit to Moscow and the first Grand Prix in Costa Rica. That brings the total Grand Prix to be run in 2012 to an astounding 42 events across the globe.
+
+</div>
 
 To help kick off "Hook" block this fall, the Pro Tour returns to the birthplace of **Magic** for the first time since 2004. Seattle's Pro Tour will be held October 19-21, 2012 and the format will be Modern / Booster Draft with a Modern Top 8. The Standard-format Pro Tour Qualifier season for Seattle begins in April with in-person and **Magic Online** events.
 

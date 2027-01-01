@@ -51,7 +51,11 @@ render_recovery: []
 
 * * *
 
+<div class="drop-cap">
+
 Does the user name "nsw" mean anything to you? If you play **Magic Online** then you might know that nsw is firmly on top of the Constructed leaderboard, a player that consistently racks up wins across the digital realm. What team MTG Mint Card didn't know when they invited Grand Prix Melbourne champion Nam Sung Wook to the team was that he and nsw were one in the same.
+
+</div>
 
 In hindsight, Nam Sung Wook abbreviating to nsw seems obvious. Not only did the team bring on a top competitor from their geography but tapped into the talent and skill of one of the best **Magic Online** players. Carrying the Junk Constellation deck to his team's best place of the weekend – Top 8, and potentially better – meant the translation of digital-to-paper skill was on display at the Pro Tour yet again.
 

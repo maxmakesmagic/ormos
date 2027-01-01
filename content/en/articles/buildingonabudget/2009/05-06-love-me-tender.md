@@ -118,7 +118,11 @@ render_recovery:
   - Colossal Might
   occurrences: 213
 ---
+<div class="drop-cap">
+
 Hello, and welcome to another edition of Building on a Budget. I'm glad last week's article was so well received. I will make a conscious effort to keep the columns fun, interesting, and innovative from this point forward.
+
+</div>
 
 Remember those cards I [previewed a few weeks back](/en/articles/buildingonabudget/2009/04-16-post-fixing)? The mana-fixing artifacts? Yeah, these things.
 

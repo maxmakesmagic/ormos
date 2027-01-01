@@ -67,7 +67,11 @@ archive_source:
   sha256: 509d1f344a96b7513dfbdc96bed06c6f1b8a464a6217df23cd5b86b7ee271679
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There's one card type I love the most in Commander. You might think it's the titular leaders, creature cards, but you'd be wrong. For me, Commander isn't even about spells I cast but the means I get to casting them.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/ct/ct250_zendikarlands.jpg)
 

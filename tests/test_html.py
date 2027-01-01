@@ -60,6 +60,36 @@ def test_image_map_keeps_links_and_labels_without_archived_scripts() -> None:
     assert "image-map.js" not in ArticleSource(document, "Text only").render()
 
 
+def test_drop_caps_preserve_the_opening_word_and_markdown() -> None:
+    """A drop cap can follow an introduction or begin a later section."""
+    html = render_body(
+        dedent("""\
+        *Editor's note.*
+
+        <div class="drop-cap">
+
+        Welcome to [**Magic** Academy](/academy).
+
+        </div>
+
+        Next paragraph.
+
+        <table><tr class="illustrated-row">
+        <td><p class="drop-cap" style="display:none">Later.</p></td>
+        <td><img src="/illustration.jpg" alt="Illustration"></td>
+        </tr></table>
+        """)
+    )
+
+    assert "<p><em>Editor's note.</em></p>" in html
+    assert '<div class="drop-cap">\n<p>Welcome to <a href="/academy">' in html
+    assert "<strong>Magic</strong> Academy</a>.</p>\n</div>" in html
+    assert "<p>Next paragraph.</p>" in html
+    assert '<tr class="illustrated-row">' in html
+    assert '<p class="drop-cap">Later.</p>' in html
+    assert "style=" not in html
+
+
 def test_card_frame_keeps_the_original_link_and_caption() -> None:
     """Keep the card frame class through HTML sanitization."""
     html = render_body(

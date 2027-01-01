@@ -84,7 +84,11 @@ archive_source:
   sha256: b6916dee6117f4273bc5098b67c48a0a6baa107bb04638a4a35a587b17abca8d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 From time to time I like to do mailbag columns where I dedicate the whole article to answering questions from my readers. As a way to try something a little different, I decided to make use of my Twitter account ([maro254](http://twitter.com/maro254) in case you missed my Twitter column [a few weeks past](/en/articles/makingmagic/2009/05-11-all-that-twitters-is-not-gold)). So about a week before writing this column I posted the following tweet (a tweet is what a post on Twitter is called):
+
+</div>
 
  
 

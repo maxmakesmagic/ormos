@@ -454,7 +454,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Today's Magic Arcana is a special two-part *Invasion* Week treat. 
+
+</div>
 
 First, you'll get to use the Draft Viewer to step through an *Invasion-Invasion-Planeshift* Top 8 booster draft from [Pro Tour Barcelona 2001](https://web.archive.org/web/20050810000000/http://www.wizards.com/sideboard/event.asp?event=PTBAR01). 
 

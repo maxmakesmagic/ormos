@@ -78,7 +78,11 @@ archive_source:
   sha256: b570a3c7f958c3551b54b93b0ef621d584e043e9af737329df6b0f82c9a17642
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Play with some of the most powerful **Magic: The Gathering** cards ever printed; Morphling, Tolarian Academy, Yawgmoth's Will, and more will add a new level of power to your game. Originally released in 1998, *Urza's Saga* is full of famous - and some would say infamous - cards and abilities. *Urza's Saga* will be available in the **Magic Online** Store on Monday, March 29 at 9:00 AM PST (17:00 UTC)
+
+</div>
 
 NOTE: *Urza’s Saga* becomes legal in ALL Legacy and Classic-based Constructed formats following the March 24 downtime. The Classic-based constructed formats are Classic, Tribal Wars (Classic), Classic with Vanguard, Prismatic, 100-Card Singleton, Pauper, and Freeform. 
 

@@ -90,7 +90,11 @@ render_recovery: []
 
 ### An Introduction
 
+<div class="drop-cap">
+
 I know, I know, most of you were keen to return to 1996 and Pro Tour Atlanta but there’s been a small change in plans. The [homework question from last week](/en/articles/limitedinformation/2005/11-22-pro-tour-atlanta-1996-report-no-really) ended up giving me several thousand words of analysis and commentary, so instead of overwhelming you with a twenty-page thesis in only my second week, I’m going to save the rest of Atlanta until later and do a bit of strategy.
+
+</div>
 
 Before we get started, it seems I need to introduce myself. I thought that after ten years of high-level play, some [recent articles for this very site](/en/authors/matthewvienneau), and a couple of reasonable finishes back in the day, that I needed no introduction, but apparently that’s just my pesky ego talking and to some of the newer readers I’m just a whacked-out loon with no “cred”. Sure, I may not have my own pro-player card, but I’ve been beaten by at least half the people that do!
 

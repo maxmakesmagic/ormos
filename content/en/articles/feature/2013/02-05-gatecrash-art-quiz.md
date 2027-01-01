@@ -65,7 +65,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Now that *Gatecrash* is on shelves, it's time to see if you can recognize cards just from the background details. Let's go!
+
+</div>
 
 <table><tbody><tr><td><a><img alt="Click to see!" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/1162_1.jpg"></a></td>&#10;				<td><a><img alt="Click to see!" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/1162_2.jpg"></a></td>&#10;				<td><a><img alt="Click to see!" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/1162_3.jpg"></a></td>&#10;				<td><a><img alt="Click to see!" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/1162_4.jpg"></a></td>&#10;				<td><a><img alt="Click to see!" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/1162_5.jpg"></a></td>&#10;			</tr><tr><td colspan="5"><i>After you guess, click the images above to see the full art</i></td>&#10;			</tr></tbody></table>
 

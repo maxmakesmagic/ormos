@@ -70,7 +70,11 @@ render_recovery: []
 ---
 *We're taking a two-week holiday break and will be back with new stuff on Monday, January 3, 2011. Until then, please enjoy our favorite Arcanas of 2010. This article originally ran March 22, 2010.* 
 
+<div class="drop-cap">
+
 Once upon a time, there was a magazine called Sideboard. It used to cover **Magic** tournament play and rules changes and the like. Here's a scan of part of a page from 1997.
+
+</div>
 
 ![](http://www.wizards.com/mtg/images/daily/arcana/411_BannedList.jpg) 
 

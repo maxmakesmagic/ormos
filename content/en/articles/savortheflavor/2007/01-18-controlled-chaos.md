@@ -80,7 +80,11 @@ render_recovery: []
 
 *As a nod to the set's theme and the collaborative nature of creative endeavors, Matt Cavotta invited some other members of the Creative team to provide an “alternate” take on the flavor and philosophy of* Planar Chaos*. These articles will run in the Taste the Magic slot sporadically over the next couple of months. Enjoy!*
 
+<div class="drop-cap">
+
 Black Mirri! Red [Morphling](https://web.archive.org/web/20070118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morphling)! It's madness, I tell you! Madness! But as with all things **Magic**, there's a method to that madness. In this article I'll reveal some of the arcane laws and structures that govern the flavor of *Planar Chaos* (and *Time Spiral* for comparison) – the shape of the chaos of *Planar Chaos*.
+
+</div>
 
 **Random is bad. Coherent is good. Coherent with a careful dash of random is better.**
 

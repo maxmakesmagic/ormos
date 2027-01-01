@@ -71,6 +71,10 @@ archive_source:
   sha256: f1306e8ca6fb23561e622e39024f6dd63c159838718f1fe307792798024c0f5f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's time for another [*Shards of Alara* product section](https://web.archive.org/web/20080924000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/tcg/products/shardsofalara) update! Be sure to check out the Product Information page to see three videos about *Shards of Alara*. Learn all about Bant, Esper, and Cycling! And, of course, there's a new flavor piece, puzzle, and wallpaper, along with our constantly-updated visual spoiler!
+
+</div>
 
 [![Shards of Alara Minisite](https://i.ormos.uk/a0/72/a0725e66d100ef885f968ac500afa9962636c53a2bb93ceed5059b62c0cd058a.jpg)](https://web.archive.org/web/20080924000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/tcg/products/shardsofalara)

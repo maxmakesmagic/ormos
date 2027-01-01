@@ -100,7 +100,11 @@ render_recovery:
   - Island
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The idea behind *Shards of Alara*'s "Panorama" lands is that they represent a bird's-eye-view of each plane. Or aven's-eye. Maybe dragon's-eye. You get the idea.
+
+</div>
 
 For example, here's the art description for Grixis Panorama:
 

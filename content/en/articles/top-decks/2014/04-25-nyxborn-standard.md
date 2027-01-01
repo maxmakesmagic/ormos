@@ -177,7 +177,11 @@ render_recovery:
   - Tormented Hero
   occurrences: 189
 ---
+<div class="drop-cap">
+
 Now that we have seen the entire *Journey into Nyx*, there are a few ways to approach the new format. 
+
+</div>
 
 The first way is to take previous good decks and update them, looking for interesting new additions that fit well into already-proven shells. Bile Blight in Mono-Black was the best example of this from *Born of the Gods*, and there are plenty of good additions for many of the high-tier decks in *Journey into Nyx*. I'll certainly do some of that today, because taking a deck we know works and adding new cards is one of the most accurate ways to test new cards. If you make a completely new deck that also has many of the new cards, you are testing both the deck's concept and the new cards at once, and like an experiment where you changed multiple variables, it isn't always clear which one isn't working (if the deck happens to not work). When you take a clear winner and add a few new cards, it's much easier to identify what is effective. 
 

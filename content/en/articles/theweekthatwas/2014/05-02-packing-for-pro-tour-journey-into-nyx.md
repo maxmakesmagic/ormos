@@ -101,7 +101,11 @@ render_recovery:
   - Anger of the Gods
   occurrences: 25
 ---
+<div class="drop-cap">
+
 The Prerelease weekend for *Journey into Nyx* has come and gone, and by the time you are reading this, the packs will be on sale for cracking, drafting, and Sealed Deck PTQ practicing. I had a modest 3–1 showing at my local event, which was good enough for some packs to get me through the loooooong week before the packs actually go on sale. 
+
+</div>
 
 Basically, the next two weeks are all about the upcoming Pro Tour—learning all the card names and their elusive pronunciations, understanding the implications of the new cards on the existing Block Constructed metagame, and sorting out the shifting and evolving rosters of the major teams preparing for the event. But the easy part of preparing for the Pro Tour is getting as much draft practice in as possible between now and then. After all, the first three rounds of the Pro Tour will feature the new draft format.
 

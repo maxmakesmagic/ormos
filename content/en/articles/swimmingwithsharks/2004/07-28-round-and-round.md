@@ -846,7 +846,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Something pretty unusual happened two weeks ago. I have spent so much time traveling around to do event coverage (I am in Malaysia as I write this) that I don't have much opportunity to play in PTQs. I get to play **Magic** about as much as I want to and have regular sessions with friends to draft, playtest, and watch the Mets bullpen fail them down the stretch during the week but come the weekends I am usually on the sidelines behind my computer watching other people play.
+
+</div>
 
 [![](http://www.wizards.com/protour/images/qt_lg.jpg)](/en/events/2004/columbus05/pro-tourcolumbus-05-qualifiers-3)
 

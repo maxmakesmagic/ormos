@@ -71,7 +71,11 @@ archive_source:
   sha256: 801b0409b57513d772e84fef4582692ef141d55659eb932f8c998db82a807c46
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Would you like to see the decklists for *Duel Decks: Garruk vs. Liliana*? Oh, we just bet you *would*.
+
+</div>
 
 Oh, all right. We can't stay mad at you. Here you go!
 

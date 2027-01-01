@@ -297,7 +297,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week I thought I would look at the development of the *Legions* Muses, but before I get into that subject, here’s a brief aside about the goings-on last weekend at [Pro Tour - Venice](/en/articles/event-coverage/2003/03-23-live-coverage-of-2003-pro-tour-venice).
+
+</div>
 
 ### My Take on Pro Tour – Venice
 

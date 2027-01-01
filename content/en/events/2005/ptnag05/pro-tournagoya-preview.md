@@ -64,7 +64,11 @@ render_recovery:
   - Eerie Procession
   occurrences: 7
 ---
+<div class="drop-cap">
+
 Expect excitement in Nagoya, Japan, as the Pro Tour train makes its second stop of the 2005 season Friday, Jan. 28. In addition to the tournament, the print coverage, the video coverage, the commentary, and all the other Pro Tour staples, expect to hear a couple of announcements that impact the Pro Tour. There will also be some exciting information about how readers of **Magicthegathering.com** can impact the **Magic** community in an unprecedented fashion. You will have to tune into the live webcast Sunday (that's Saturday night in the United States, for all you yanks) for all the details, though.
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <b>Welcome to Nagoya!</b>&#10;      <br> The 2005 Pro Tour makes its first of two stops in Japan this weekend, settling in the country's fourth-largest city for Rochester Draft action. But what do you do in Nagoya if you're not playing <b>Magic</b>? Eli Kaplan has all the answers in his <a href="/en/events/2005/ptnag05/fun-stuff-to-do-in-nagoya">review of Nagoya</a>, which he describes as &quot;one of Japan's better-kept secrets.&quot;</td>&#10;  </tr>&#10;</tbody></table>
 

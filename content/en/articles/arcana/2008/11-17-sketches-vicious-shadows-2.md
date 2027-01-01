@@ -76,7 +76,11 @@ render_recovery:
   - Vicious Shadows
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Let's talk about Vicious Shadows. We'll look at the sketches, but we're going to do this backwards. First, the final card:
+
+</div>
 
 ### Finished Card
 

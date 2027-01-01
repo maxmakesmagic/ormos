@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 There are some dark clouds on the horizon… Looks like a storm is coming.
+
+</div>
 
 Rather than hide in the root cellar I am going to wait for it with open arms. You see, the storm I am referring to is part of *Scourge*, the final expansion in the *Onslaught* block. I love the countdown to the Prerelease of a new set. Without a doubt, previewing the cards from an upcoming release is the best part of my writing gig. Even more exciting than the specific cards is looking ahead to the new ways the game is played. Like every new expansion R&D concocts, *Scourge* introduces a couple of new mechanics—as well as some new twists on older ones. Today we are going to preview [Dragonstorm](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonstorm), which features a mechanic—storm—that allows you make multiple copies of a spell based on how many spells have already been played that turn. To be more precise…
 

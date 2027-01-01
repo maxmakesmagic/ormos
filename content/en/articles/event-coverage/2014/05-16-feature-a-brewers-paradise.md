@@ -43,7 +43,11 @@ archive_source:
   sha256: d5722fb0c75bbdcc7844ad1e405d8434a1c417b3c5c3588148bddfb14921235d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Block Constructed is the only Pro Tour format that doesn't feed on existing information. Unlike Standard, which will always look back at the format as it was before the latest set, or Modern, where one set's impact is relatively small, Block is a self-contained unit that is often explored exclusively on **Magic Online**. Even then, adding a new set injects a huge unknown into the format. 
+
+</div>
 
 It's this idea that Block Constructed is exploring the unknown – a brewer's paradise – that led us to see what the players had to say about it.
 

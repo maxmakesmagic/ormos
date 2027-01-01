@@ -76,7 +76,11 @@ render_recovery:
   - Cackling Flames
   occurrences: 47
 ---
+<div class="drop-cap">
+
 Tom Harle won English Nationals back when it was just a qualifier event for UK Nationals. The best that he has done at the event since was a 2nd place finish back when Invasion and *Odyssey* block were legal. Now it looks like English Nationals is disappearing in the face of UK Nationals' return, and on 4-0, Tom was keen to secure the title that would last for quite a while.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/42/a2/42a27e51fc77daffb9c20eedc8cc1d72f056caefe6dcc8be984e2af915f81064.jpg"></div><div><i>Tom Harle, the biggest Hobbit in town</i></div></td></tr></tbody></table>
 

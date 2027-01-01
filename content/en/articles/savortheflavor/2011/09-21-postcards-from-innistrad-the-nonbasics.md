@@ -137,7 +137,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Sure, lands, whatever. You play one of them per turn. You turn them sideways, and you get some mana, and then you cast the cards you're *really* interested in.
+
+</div>
 
 Boo, I say. *Bewww*.
 

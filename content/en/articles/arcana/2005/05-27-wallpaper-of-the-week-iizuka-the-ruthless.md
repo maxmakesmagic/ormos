@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper features *Saviors of Kamigawa* art by Darrell Riche: **Iizuka the Ruthless**. Enjoy. 
+
+</div>
 
   
 

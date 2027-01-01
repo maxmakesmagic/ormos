@@ -800,7 +800,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The summer's *Kamigawa* Block PTQs for Pro Tour Los Angeles are now underway. As we've done with the past couple of Constructed formats, Swimming With Sharks is going to provide you with the Top 8 deck lists every week in order to help you prepare for your own local PTQs.
+
+</div>
 
 Many players approach these lists as "the decks to play," but I think that they are most useful for predicting what your opponents will be playing across the table, for giving you a leg up on the competition rather than putting you in the exact same position. Each week we will not only provide the deck lists themselves, but also tally up the decks to show which archetypes are showing up and advancing. The competitors most adept at playing the metagame will be able to use these tools to tailor their choices and make for the most potent archetype decisions... or even give birth to new rogue options.
 

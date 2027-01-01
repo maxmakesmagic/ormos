@@ -76,7 +76,11 @@ archive_source:
   sha256: a2650bce420315ab12cd415b87ff9bd06bfbb53ba35c1f63e249b0def42b5068
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let me be among the last to wish you a Happy New Year, as a new season of **Magic** tournaments prepares to unfold in Austin, Texas, with the first Grand Prix of 2012. Since last we left off, before the holidays, the **Magic** Organized Play program has reversed position on a number of previously announced decisions. This was exactly what many players had written to Santa and requested. If you have not seen those changes, I urge you to [go here](https://web.archive.org/web/20120106000000/https://magic.wizards.com/en/node/688691) right now and read about all of them right away. It is okay...I'll wait.
+
+</div>
 
 Personally, I am very excited about the return of Professional Points, which historically have been an amazing measuring stick of a player's career. Someone like Jeremy Neeman—who crossed the 100-point mark at Worlds in San Francisco—can now continue to rack up points and contrast his career with other fast starters like Mark Justice, Randy Buehler, Gadiel Szleifer, and Brad Nelson. There was also some drama at the end of last season as Raphael Levy made a run at 500 lifetime points. He fell short by a little more than a dozen but will have ample opportunity this year to join only Kai Budde in the exclusive half-a-grand club. Should fellow Hall of Famer Olivier Ruel show up for a Pro Tour this year—or make any headway at a GP—he would also join that elite decimalization of players. Not that 499 lifetime points is anything other than amazing, but as the Pro Tour Historian I am attracted to big round numbers.
 

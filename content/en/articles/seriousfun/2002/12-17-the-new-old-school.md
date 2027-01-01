@@ -331,7 +331,11 @@ render_recovery:
   - seriousfun@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I used to love watching professional basketball. Growing up in Massachusetts, it was easy to root for the Boston Celtics during the heady days of the 1980s. The year we brought on Bill Walton to pitch in 20-25 minutes per game in relief of Robert Parrish was one of the best years of my life. I watched Kevin McHale's playing style, since he had long, loping arms and little speed, which I identified with, and I tried his moves on the playground. And of course, there was Larry Legend. ![Shadow = Los Angeles Lakers?](https://i.ormos.uk/be/ed/beedcc2b362e2fd7443d32207a8771af275bcce6b9460951ec801ae0bb2e4004.jpg)(I'm noting the opportunity to segue early into **Magic** here, and passing on it. Don't sweat it; the nasty, fast-breaking shadow creatures are coming. I call them the Los Angeles Lakers.)
+
+</div>
 
 The Celtics-Lakers rivalry back then was fun (for those of us close enough to a relevant city), but many basketball purists didn't like it. The ones I heard from most often were crazy-insane Celtics fans over 30. They said the Lakers' fast-break game was an affront to the sport, a sign of the decline of professional basketball. These folks didn't like dunks, didn't like showy plays, and so on. Back in their day, basketball was a game of X's and O's, the pick and roll, the open jump shot. That was "old school."
 

@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 5f2048f65cb10974b306e0e30ce93375272fcea498ca2926a1900a534b132c01
 ---
+<div class="drop-cap">
+
 This is Aura Week. Auras are a big topic, and I had more ideas than I could fit into one article. Here are three of them!
+
+</div>
 
 In the Beginning
 

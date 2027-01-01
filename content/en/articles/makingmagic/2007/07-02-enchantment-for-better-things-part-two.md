@@ -294,7 +294,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to Enchantment Week, Part Two! Okay, no one else is participating in Enchantment Week, Part Two but me. It's sort of my own private little theme week. Well, more like a theme day. If you have no idea what I'm talking about, I heartily recommend you take a gander at last week's column (a.k.a., [part one](/en/articles/makingmagic/2007/06-25-enchantment-for-better-things-part-one)). In it, I began a little project of talking about an enchantment from each of the ten blocks I designed enchantments for. Last week, I was able to cover the first five. This week I'm going to talk about six through ten. Oh yeah, and eleven. 
+
+</div>
 
 Turns out that I'm more of a word guy than a number guy. I've created enchantments in eleven blocks (well, more than that if you count stuff you all haven't seen yet). Maybe I've mentally blocked out *Champions of Kamigawa* block? No, if I was going to block out any block I really think I'd have to go with *Mercadian Masques*. Anyway, while I have mad design skills, it turns out I have trouble counting once things get to double digits. This means you all get an extra bonus card today. (Having a Part Three for one card didn't seem like the best of ideas.) With that said, on with the show.
 

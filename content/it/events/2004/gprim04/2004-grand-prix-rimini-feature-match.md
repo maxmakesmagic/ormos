@@ -68,7 +68,13 @@ render_recovery:
   - Magma Jet
   occurrences: 16
 ---
-![](https://i.ormos.uk/07/06/0706cb263415f158338eb04fe7c01742021eff2972ad5155515c93c5ca890c5b.jpg) Davide Ghini rappresenta la speranza italiana di una finale tutta tra giocatori della nostra nazione in questo GP essendo l'unico italiano nella parte alta del bracket.
+![](https://i.ormos.uk/07/06/0706cb263415f158338eb04fe7c01742021eff2972ad5155515c93c5ca890c5b.jpg)
+
+<div class="drop-cap">
+
+Davide Ghini rappresenta la speranza italiana di una finale tutta tra giocatori della nostra nazione in questo GP essendo l'unico italiano nella parte alta del bracket.
+
+</div>
 
 Davide, 19enne di Piacenza, ha chiuso la svizzera al primo posto giocando l'affinity del team CMU. Lukas Gasparac, 26enne croato, gioca GR, un mazzo costruito espressamente nel tentative di battere Affinity, il deck piu' dominante del formato.
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: 2a1c6d05da75d73169864eac25833e0043e218c0af35b6fd2a7c523dae0b959b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Paul Rietzl's third Top 8 and first PT win. Brad Nelson's continued status as a Pro Tour superstar. Kai Budde's return to Sunday **Magic**. BrianKibler playing in elimination rounds on the day he is announced as a Hall of Famer. White Weenie going 9-0 for the title?! To say that Pro Tour–Amsterdam had some storylines is an understatement of gargantuan stature.
+
+</div>
 
 While these big storylines dominated the weekend, none of them could have happened without the aid of different assortments of 75 cards cobbled together. The metagame turned out to be incredibly healthy, with seven different decks accounting for at least 5% of the field, and no deck coming close to 20%. This is a big change from some formats we've seen recently where a single deck could be a quarter or more of the population.
 

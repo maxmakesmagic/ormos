@@ -154,7 +154,11 @@ render_recovery:
   - Ready to forcibly check multiple coins into the Æther Motel
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab. The *Dark Ascension* preview weeks just keep on rolling, all building toward the eventual release of this set in just a couple weeks. So far, the set feels like an extra basin that caught the excess Gothic juices of *Innistrad*. Disturbing horror tropes? Jar of Eyeballs; check. New ways to transform? Soul Seizer and Chalice of Life; check. Boundary expansion of flashback? The Increasing cycle; check. Some downright malevolent cards? Ravenous Demon; check. (It's a demon that openly eats Humans, for Avacyn's sake!)
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <img src="https://i.ormos.uk/fe/ba/feba7eb8b4eb89247a5518e4849feed9d9130dbb9ab31fc1403589341a6649ad.jpg">&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      &#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

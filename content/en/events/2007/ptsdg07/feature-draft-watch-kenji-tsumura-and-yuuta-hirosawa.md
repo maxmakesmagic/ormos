@@ -143,7 +143,11 @@ render_recovery:
   - Second Wind
   occurrences: 203
 ---
+<div class="drop-cap">
+
 In the first Sunday draft prior to Round 13, draft table #3 looked more like a draft table #1. Kenji Tsumura and Yuuta Hirosawa set up with Kai/Ikeda on their right and Kaji/Saito to their right, with Thaler/Pils finishing off the table. When I saw this team play yesterday, they had taken half a step into Slivers, with Sedge Sliver and Homing Sliver to tutor for him bringing a lot of Slivers in their wake. Would he take a similar half-step, or perhaps go farther? Tsumura is widely considered one of the great **Magic** minds of our time, and I was anticipating learning from a master.
+
+</div>
 
 Pack 1 opened with Sulfurous Blast, Amrou Seekers, Dark Withering, Spined Sliver, Search for Tomorrow, Bonesplitter Sliver, Viscerid Deepwalker, Ashcoat Bear, and Weathered Bodyguards. Sulfurous Blast was a gimme, followed by Dark Withering. 
 

@@ -88,7 +88,11 @@ archive_source:
   sha256: 26751e224cab59a46488ebe12701884a540dee94b7690ca61707902468a885bd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I thought long and hard for a few seconds about whether or not to do another Home Runs article for *Coldsnap*. I am now sensitive to the **Magic** fanbase outside of the U.S. that does not quite understand the baseball analogies I sometimes make. The deciding factor for me was the recent worldwide broadcast of World Cup soccer/futbol. The way I see it, World Cup is a time for the world to gang up on the U.S. and kick them around the place. Apparently, this is what transpired, again, this World Cup. I do feel a tinge of guilt, however, because I did get to enjoy watching the men of the old country take the Cup. (The man, Cavotta, is American, but the family, Cavotta, is Italian.) So, I feel like the world has that to feel good about while this American guy swings some jargon from his second favorite sport (props to the old-schoolers who still enjoy Track & Field, the contests of the ancients!)
+
+</div>
 
 **Warning: this article contains baseball metaphors.** 
 

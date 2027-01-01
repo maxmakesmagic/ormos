@@ -318,7 +318,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Though we have all the decklists at our fingertips, it's always helpful to take a broader view of things. To this end, our scientists, hungry for raw data like it was so many Halloween "fun size" chocolate bars, have torn into the Day 2 field and extracted the usual counts and descriptors. The numbers tell a tale of fast decks and the men that drive them.
+
+</div>
 
 * * *
 

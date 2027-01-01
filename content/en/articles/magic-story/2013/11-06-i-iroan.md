@@ -81,6 +81,8 @@ render_recovery: []
 
 [Priest of Iroas](https://web.archive.org/web/20131106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Priest+of+Iroas) | Art by [Clint Cearley](https://web.archive.org/web/20131106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Clint+Cearley%22%5D)
 
+<div class="drop-cap">
+
 Sing , elegant Muses of star-dappled Nyx  
  The joyous name of Him, glory-crowned,  
  Who raises victor's pennant o'er battle ground,  
@@ -93,6 +95,8 @@ Sing , elegant Muses of star-dappled Nyx
  Of prophecy its epic ramparts smote.  
  Yet, eclipsing all, Thine aegis gleams,  
  Philomachos, who shields the deme. 
+
+</div>
 
   
   

@@ -60,7 +60,11 @@ archive_source:
   sha256: 88b60880831bb1507bb7078ed1acc2ae7bc374315d704e673de60a987105dd79
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Austin Hsu's artwork from the *Rise of the Eldrazi* card Pathrazer of Ulamog. Enjoy.
+
+</div>
 
   
 

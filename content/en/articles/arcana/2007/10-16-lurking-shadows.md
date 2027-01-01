@@ -63,7 +63,11 @@ archive_source:
   sha256: bc21ca98f2996e4cf383a463672a1c528629ed49c60fe47c7e21c7d3a74d4a23
 render_recovery: []
 ---
+<div class="drop-cap">
+
 **Magic** art often tells a story, and sometimes you can tell more about what's going on in the story by what's looming in the background than by what's front and center. Tricks of light and shadow often put clues of subtle truth into **Magic** art, and almost always creates a fun Easter egg for the attentive art appreciator.
+
+</div>
 
 [Nath's Buffoon](https://web.archive.org/web/20071016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nath%27s+Buffoon) from *Lorwyn* is a boggart in the employ of Nath, the imperious elf. The art shows the shadow of his elf master.
 

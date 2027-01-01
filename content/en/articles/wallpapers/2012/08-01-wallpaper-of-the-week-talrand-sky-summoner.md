@@ -70,7 +70,11 @@ archive_source:
   sha256: 3366f3b6f825526539dc2a2f95ed49ab709821a970e2ff7c54ac38e19c231668
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Svetlin Velinov's [Talrand, Sky Summoner](https://web.archive.org/web/20120801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talrand%2C+Sky+Summoner) from the [***Magic** 2013*](https://web.archive.org/web/20120801000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/magic2013) set. And you can learn more about Talrand in today's [Uncharted Realms](/en/articles/magic-story/2012/08-01-talrand-sky-summoner)! Enjoy.
+
+</div>
 
 [![Talrand, Sky Summoner](https://i.ormos.uk/c9/f6/c9f6bcf7a6f5b79392aa4aec793c6f0a2bfd650575a088e13b1fddcb0102f7b9.jpg)](https://i.ormos.uk/5a/de/5ade8e60a8344668728a8239a0f3c2151014141c2ce9e40a98216880c03b2c8f.jpg)
 

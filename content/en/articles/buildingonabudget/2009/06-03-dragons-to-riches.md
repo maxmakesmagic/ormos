@@ -116,7 +116,11 @@ render_recovery:
   - Trace of Abundance
   occurrences: 57
 ---
+<div class="drop-cap">
+
 Hello, and welcome to Origin Stories Week here on **magicthegathering.com**. 
+
+</div>
 
 I was nine or ten years old the first time I saw a **Magic** card. My brothers and I played a lot of video games and we had a seventeen-year-old neighbor that came over every day to battle with us in some *Street Fighter 2* matches.
 

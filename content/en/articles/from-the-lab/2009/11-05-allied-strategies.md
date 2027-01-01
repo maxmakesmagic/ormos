@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Hello and welcome back to this wonderful Johnny themed column in which I present fantastic concoctions made from my secret diabolical laboratory! Today's topic? Nothing less then *Zendikar*'s most linear of themes, the tribe of Allies! Described as something of a 'Super-Sliver', an Ally works well alongside its compatriots, and the more you have, the stronger your alliance will be.
+
+</div>
 
 ![](https://i.ormos.uk/18/7d/187d5f30ef3feebd4e414037658e7af41d2151d52b37e21b9594cd10e7e405d2.jpg)  
 

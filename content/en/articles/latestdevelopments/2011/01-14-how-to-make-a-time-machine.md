@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: f5870dfe50ead576bab1ae821d0913028e0ccaafdc26c96383b9460316e68cb1
 ---
+<div class="drop-cap">
+
 M*asters Edition III* and *Masters Edition IV* are two of the more interesting projects I've ever worked on during my time at Wizards. Although I wrote preview articles for both sets, I have wanted for a while to write a crunchy development column about the *Masters* development process. This is that article.
+
+</div>
 
 When **Magic Online** was released, the most recent blocks were *Invasion* and *Odyssey*. Every paper set since *Invasion*, then, was released online. Later, we released *Mirage* online, and began moving forward from there. We are now all the way up to *Urza's Legacy*. We have not, however, released online any paper sets that came before *Mirage*. What gives?
 

@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 With tomorrow's release of [**Magic: The Gathering** - *Battlegrounds*](http://www.mtggame.com/), the Online Media staff has been busy getting in some last minute practice before the masses start dueling on X-Box Live. 
+
+</div>
 
 For the last several weeks the game has been sitting in our work area taking up most of our game break time (*nearly* usurping our long-standing stint of 4 player Rush 2049 - Battle Mode). Just about everyone on the team has had some time playing the game... some have even stayed after work to finish the entire Quest mode. \[Note from Monty: The last duel is challenging! Mishra cheats! Judge! Judge!\]
 

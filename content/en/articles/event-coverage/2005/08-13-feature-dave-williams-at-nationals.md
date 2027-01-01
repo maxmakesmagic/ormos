@@ -43,7 +43,11 @@ archive_source:
   sha256: 5902c0e76e831564d5815baba4f6a1d0dddf3c7755c04fd4e6ae80611fb9262d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's always tough to figure out how to cover Dave Williams. On the one hand his best **Magic** is probably behind him, but on the other hand he's unquestionably the biggest celebrity in the room. On the one hand he's a long-shot to make Top 8, but on the other hand he's charismatic and clearly loves playing **Magic**. 
+
+</div>
 
 ![](https://i.ormos.uk/e6/cb/e6cb7df3d109cf2dc6d1abb8ef2f977df6efad4422b8a29faa1ea576e1f6b4f1.jpg)*Williams had a frustrating end to Day 1.*
 

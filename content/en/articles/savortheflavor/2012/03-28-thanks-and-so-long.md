@@ -76,7 +76,11 @@ archive_source:
   sha256: 0d30433c208597cbd7fd5e85817fc6dc5ece7ae2bf414e397d51b9584aba2849
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Today I'm hurling huge explosions of gratitude and appreciation at you. To everyone who has read these articles and shared this enthusiasm for **Magic** flavor: you are awesome. I've loved talking to you guys about **Magic** art, flavor text, backstory, and crazy theories of planes and Planeswalkers all these years. However, I have decided to hang up my weekly columnist spurs. Despite the fact that I believe we're in a golden age of Vorthos, this will be my last weekly Savor the Flavor article.
+
+</div>
 
 ![](https://i.ormos.uk/ed/ca/edca68ef37f715cf1881a50d68d7361edb3b7f0ab2c08ac50d365cc8017bcb6a.jpg)
 

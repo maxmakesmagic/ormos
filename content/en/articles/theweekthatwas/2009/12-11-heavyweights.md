@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 During the opening ceremonies of Worlds this year, as the captain of each National team marched down the center aisle of the magnificent auditorium in the Palazzi di Congressi, emcee Richard Hagon would read the country's name and then add a little tidbit about their team or team history. In some cases he would highlight a notable player on the team, as with Brazil's Paulo Vitor Damo da Rosa or Germany's Sebastian Thaler. Other times he just had to get creative, as he did when announced the Chinese National Team. The three players were relatively unknown with 21 Pro Points between them—all coming in the 2009 season. Without any known stars to highlight, Rich instead looked back on past performances by the Chinese National Team, which included two Top 10 finishes at the last three World Championships. He announced them with the prophetic: "China: consistently punching above their weight." 
+
+</div>
 
 ![](https://i.ormos.uk/f0/28/f028458d02ecacd3382076cef1526c0a48af1ff4ba3da6e1468d2e9a73bd5108.jpg)  
 

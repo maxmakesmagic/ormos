@@ -103,7 +103,11 @@ render_recovery: []
 
 ![Future_Sight](https://i.ormos.uk/ff/6a/ff6a541d0c58d722434d8c5fc3a3c73a83a18c375c5c567892c68b4fba67919f.jpg)
 
-Welcometo the first week of *Future Sight* previews! I'm quite excited to show you what is in my opinion one of the most innovative sets I've ever been involved in the design of, with only *Unglued* and *Unhinged* giving it real competition. (Hmm, maybe that's why R&D keeps joking that I've snuck through a third *Un*-set.) In addition, this set has been one of the more challenging sets I've ever designed and so I'm excited to walk you all through how *Future Sight* came to be and, more importantly, what we came up with. (If the title didn't give you sufficient warning, be aware that this is a multi-part column.) And yes, before the column is through I'll have a preview card for you. One from the FUTURE! (dramatic music)
+<div class="drop-cap">
+
+Welcome to the first week of *Future Sight* previews! I'm quite excited to show you what is in my opinion one of the most innovative sets I've ever been involved in the design of, with only *Unglued* and *Unhinged* giving it real competition. (Hmm, maybe that's why R&D keeps joking that I've snuck through a third *Un*-set.) In addition, this set has been one of the more challenging sets I've ever designed and so I'm excited to walk you all through how *Future Sight* came to be and, more importantly, what we came up with. (If the title didn't give you sufficient warning, be aware that this is a multi-part column.) And yes, before the column is through I'll have a preview card for you. One from the FUTURE! (dramatic music)
+
+</div>
 
 In writing, they teach you that you want to start your story with your protagonist in a position where he has a clear-cut goal but is facing what seem to be insurmountable odds. And as luck would have it, *Future Sight* has such a beginning. There I was all set to lead the design of a set that no one understood, well except me. And here's the problem. I'm an intuitive, holistic thinker. (For more on how I think, check out last week's column of creativity, [Connect the Dots](/en/articles/makingmagic/2007/04-02-connect-the-dots) if you haven't had a chance yet.) My ideas start very internal. My disparate concepts start slowly globbing together until I get a sense of what I want. But even when I "figure it out" it can take a while before I'm able to process why I instinctively want to do certain things. This makes it relatively hard to explain to others what I'm up to.
 

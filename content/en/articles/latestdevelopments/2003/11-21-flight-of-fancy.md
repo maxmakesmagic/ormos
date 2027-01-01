@@ -162,7 +162,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Whenever somebody new comes to work in R&D, they always wind up surprised at how many different issues we think about. I know I went through this and every time someone new gets added to the department, I get to watch them go through the same process of realization. At first, most people think that **Magic** R&D is all about testing the cards, figuring out which ones are too good (or too bad), and then changing their mechanics (including numbers) based on those games. That’s certainly an important part of what we do, but it’s only a piece of the job. To give you guys a peek at some of the other sorts of issues we debate, I’ll give you a rundown of a series of conversations we have had about flying that I have participated in over the years.
+
+</div>
 
 Back when I was still just a player, I never really thought about the art that goes onto cards. It was kind of cool, but I played **Magic** because I liked strategy games and the art didn’t have anything to do with the strategy. I used to think of the art as an extra optional piece of the game that other people probably liked. Since I got to WotC, however, my opinion has changed in a couple of interesting ways.
 

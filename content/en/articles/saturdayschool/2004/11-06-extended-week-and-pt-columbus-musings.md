@@ -79,7 +79,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to **Magic** Rules Manager John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20041106000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20041106000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 I'm fresh off the plane from [PT Columbus](/en/articles/event-coverage/undated/canali-crushes-columbus-2), and I keep asking myself, what just happened to Extended? For the first time in Pro Tour history we have a Top 8 consisting of [8 different decks](/en/articles/event-coverage/2004/10-30-live-coverage-of-2005-pro-tour-columbus-33). If you love rock-paper-scissors, Columbus was not the place to be, but if you love playing **Magic** with or against everything but the kitchen sink, then there was no better place to be last weekend. Yes, Affinity won, but it was also otherwise shut out of the Top 8. As for the upcoming Extended PTQ season, your guess is as good as mine, but you can bet I'll be there to see what's what. For now, it's on to All Extended Week!
 

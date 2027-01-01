@@ -70,7 +70,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/04/35/04357a1deefcc4303a8d43e5c7ad74dc805e6cad20ab81c90b0d228d40bb194b.jpg)
 
+<div class="drop-cap">
+
 The RYZWear contest is over. After 500+ submissions and 200,000 votes we have five Winners. You have decided and **now the work begins** as RYZ works with the winning designers to finalize the shoes for production and create a line of products inspired by their designs.
+
+</div>
 
 Today, we spotlight Nathan Christner, whose "Future Shifted" design made him the overall champion. Let's get to know Nathan a little better, shall we?
 

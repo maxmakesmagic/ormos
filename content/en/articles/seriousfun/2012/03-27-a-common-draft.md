@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I've made the confession before but it bears repeating: [I *love* commons](/en/articles/seriousfun/2011/04-19-cheap-date). I don't mean that I simply hold a higher appreciation for the fundamental building blocks of Limited or just fondly recall the most-often-encountered card rarity throughout the history of **Magic**.
+
+</div>
 
 I mean full-on obsession that borders on unhealthy. For example, the cards I'm most curious about in the upcoming *Avacyn Restored* set are, in order:
 

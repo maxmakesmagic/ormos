@@ -68,7 +68,11 @@ archive_source:
   sha256: 1178fe145e13e1873d3567ac0883b5f2524febb7dff0fb15569abe6273d27916
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Wizards of the Coast is excited to announce that Sean "Day\[9\]" Plott will be participating in Pro Tour *Dragon's Maze* on May 17-19.
+
+</div>
 
 A world-famous gamer and shoutcaster with one of the most passionate audiences on the Internet, Plott made his premier-play debut at [Grand Prix San Jose](/en/events/2012/gpsj12/sperling-williams-and-rietzl-win-san-jose) in 2012. Plott has been awarded a Special Invitation, given at Wizards of the Coast's discretion to members of the **Magic** community for representing the game in a positive manner. 
 

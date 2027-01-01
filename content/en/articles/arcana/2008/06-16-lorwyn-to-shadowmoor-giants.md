@@ -79,7 +79,11 @@ archive_source:
   sha256: 31d791645171f7bd77ada259780738e1487ba611dbc59cb9cc7043a4bd332757
 render_recovery: []
 ---
-In*Lorwyn*, giants were reclusive and aloof, but still recognizable. They could, as this image from the *Lorwyn* Style Guide suggests, occasionally have a conversation with a kithkin:
+<div class="drop-cap">
+
+In *Lorwyn*, giants were reclusive and aloof, but still recognizable. They could, as this image from the *Lorwyn* Style Guide suggests, occasionally have a conversation with a kithkin:
+
+</div>
 
 ![Lorwyn Giant at a cliff](https://i.ormos.uk/bf/8d/bf8d2cf8ae6ece645b9678d6e520812922855b024565289624794bedbd091510.jpg)
 

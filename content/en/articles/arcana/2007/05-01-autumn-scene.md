@@ -71,7 +71,11 @@ archive_source:
   sha256: 9e183923242bfe611fdc953267a209cc8f2949e131b2edbb53f3cefbc5aaa140
 render_recovery: []
 ---
+<div class="drop-cap">
+
 *Time Spiral's* timeshifted cards were reprints, literally snapshots of **Magic**'s past:
+
+</div>
 
 ![Faceless Butcher](https://i.ormos.uk/87/ff/87ff642542a46397f4181248b7dee298f0e26fad3ea7445ab3c5275559fa3b9a.jpg)
 

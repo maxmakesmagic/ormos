@@ -230,7 +230,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The beautiful but devious MaryJanice is watching television with me. Well, not so much watching – we each have our laptops out and are working on our respective books. Our children, meanwhile, are cleaning out the garage and moving patio furniture inside. The dog is alternately running between their legs and rushing off to sniff sidewalk strangers. It's what we call “family time.”
+
+</div>
 
 After a couple of hours of near-total silence, she breaks the mood. “So I'll bet you're glad you have all this free time to do your book writing,” she says. “You never could get that much done when you were doing weekly articles for Wizards.”
 
@@ -290,7 +294,11 @@ Energized from her pep talk, I set to work immediately upon the article…
 
 * * *
 
+<div class="drop-cap">
+
 What?! *I'm* doing this? *I'm* stuck with it? Where's the justice in *that*? I guard the house, play with the kids, hold it until the seven-year-old thinks to open the frigging door…and *this* is what I get?
+
+</div>
 
 Geez, look at the headline – they've really slipped at Wizards since I was last here. All this pomp and circumstance around Old Writing Throwbacks, and they couldn't pony up a few bucks for the original editing crew? At least those guys knew I was a dog.
 
@@ -306,7 +314,11 @@ Hell with this. If the alpha male wants this sucker done, he's doing it himself.
 
 * * *
 
+<div class="drop-cap">
+
 Well, after Turquoise demurred, I tried a succession of other potential substitute authors. As I've said in the past…I *am* pretty busy. So I thought of all the people who might be available and asked them. Rejections followed from Mark Rosewater (“busy” running a contest of some sort), Donald Rumsfeld (too expensive), the entire Minnesota Vikings offense (fumbled it), and even the apparently ungrateful staff I supervise at the Minnesota Department of Employment and Economic Development (unionized). 
+
+</div>
 
 ![Jovens_Ferrets](http://www.wizards.com/magic/images/cardart/HM/Jovens_Ferrets.jpg)
 

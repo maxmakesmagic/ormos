@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 0e3e11078d4debcf02480483fc2d6bc411fe598d5986f1b2602f47e8073d38b9
 ---
+<div class="drop-cap">
+
 The *Dark Ascension* Prerelease is this weekend, and I'm eagerly counting down the days until I get my chance to pull ahead early with Gather the Townsfolk, mug incoming creatures with Nephalia Seakite, and fill my graveyard with flashback spells thanks to Thought Scour.
+
+</div>
 
 Just Sunday night, at midnight (EST), the entire set was previewed—so if you haven't already seen it, be sure to head on over to the [*Dark Ascension* Card Image Gallery](https://web.archive.org/web/20120124000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/darkascension/cig) to see every single card in *Dark Ascension*.
 

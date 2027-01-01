@@ -60,7 +60,11 @@ archive_source:
   sha256: e6d8db0d68fbb56164f7017278163be873f823915159d9b503e586153504dedd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The [*Legions* slivers](https://web.archive.org/web/20050405000000/http://gatherer.wizards.com/default.asp?first=1&last=100&term=sliver&Field_Type=on&setfilter=Legions&colorfilter=All&output=summary&sort=name&x=43&y=17) took a lot of tinkering to reach their final forms -- they spent a lot of time on the Riptide Project drawing board, as it were. 
+
+</div>
 
 [Blade Sliver](https://web.archive.org/web/20050405000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Blade%2BSliver)In most cases, the slivers' art corresponds in some way to its ability. For example, [Blade Sliver](https://web.archive.org/web/20050405000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blade+Sliver), which pumps slivers' offensive capabilities, has two claws instead of one.
 

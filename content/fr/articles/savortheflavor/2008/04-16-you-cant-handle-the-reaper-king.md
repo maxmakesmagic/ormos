@@ -86,7 +86,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Le Roi faucheur n’est pas pour vous. Vous n’en êtes pas dignes. Il est hors de votre portée et au-delà de votre horizon. Vous ne pouvez pas exercer son pouvoir car vous ne *l’avez* pas. Vous ne pouvez même pas toucher son Épouvantaillité car vous n’avez pas les tripes nécessaires pour lui résister. Vous mériteriez plutôt d’être laissé seuls. Vous devriez cliquer ailleurs et espérer ouvrir quelque chose d’autre à [l’Avant-première](/en/articles/event-coverage/undated/magic-the-gathering-prereleases-3). Parce que vous *n’êtes tout simplement pas dignes*.
+
+</div>
 
 À moins que peut-être… vous ne le soyez ?
 

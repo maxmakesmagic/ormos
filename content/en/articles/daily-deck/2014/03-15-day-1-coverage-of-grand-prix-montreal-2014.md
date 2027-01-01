@@ -60,7 +60,11 @@ render_recovery:
 amp;channel=magicamp;auto\_play=falseamp;start\_volume=25"/> '; orb = orb.replace('orbject','object'); $('videowrapper').replace(orb); });  
 -->![](http://wizards.com//mtg/images/daily/events/gpmon14/End-Day1.jpg)  
 
+<div class="drop-cap">
+
 The largest Canadian Grand Prix in history - 1,622 players building and battling *Born of the Gods* Limited - has reached its halfway mark. 170 players will return tomorrow for more, this time testing their mettle by drafting *Born of the Gods* - *Theros* - *Theros*. 
+
+</div>
 
 Across the nine rounds of Sealed Deck we saw heroes rise and fall. 2013 Player of the Year, and currently 8th-ranked, Josh Utter-Leyton fell early in the day as teammate David Ochoa rose through the ranks. Former **Magic** Ramp;D developer and current Pro Tour coverage commentator Zac Hill took a strong run all day starting with Round 1, but multiple Grand Prix Top 8 player Patrick Cox rebooked his flight home before the penultimate round. In the end, five players stood above the rest and remained undefeated going into tomorrow drafts: Gerard Fabiano, Daniel Fournier, Michael Ando, Philip Dettelis, and Geoff Risi. 
 

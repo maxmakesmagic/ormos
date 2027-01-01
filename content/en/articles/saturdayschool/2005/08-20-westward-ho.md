@@ -79,7 +79,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to Level Four Judge John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20050820000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20050820000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 Another [US Nationals](/en/articles/event-coverage/undated/de-rosa-crowned-u-s-champion) is behind us (along with several other countries' Nationals as well). Antonino De Rosa will be taking Neil Reeves and Jonathan Sonne to Yokohama, Japan as the US National team for the 2005 World Championship competition in late November and early December. Here is a small sampling of questions from either the JSS Championship, US Nationals, or the online coverage of last week's event…
 

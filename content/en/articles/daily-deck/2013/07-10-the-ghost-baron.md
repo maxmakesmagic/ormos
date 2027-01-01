@@ -100,7 +100,11 @@ render_recovery:
   - Slaughter Games
   occurrences: 36
 ---
+<div class="drop-cap">
+
 I stumbled across an interesting decklist this week while reading an article by Jacob Van Lunen on Standard (a name readers of DailyMTG.com [will likely recognize](https://web.archive.org/web/20130630091730/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Jacob%20Van%20Lunen)). Jacob [modified a deck](http://www.channelfireball.com/articles/valuable-lessons-super-ghouls-and-ghosts/) he found on **Magic Online** played by a user named Scream, and has been having good results with it. 
+
+</div>
 
  ![Blood Baron of Vizkopa](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Blood%20Baron%20of%20Vizkopa&options=) 
 

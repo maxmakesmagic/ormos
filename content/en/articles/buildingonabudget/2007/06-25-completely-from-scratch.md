@@ -84,7 +84,11 @@ archive_source:
   sha256: 85ccaac92e3d309f2ce93370c3a4568e14190b82400293c49868c8e56cb084a3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 *Jim and Bob were coming to the close of their hard-fought, back-and-forth battle between mages. Jim was down to only 2 life, with four lands in play. Bob, at 7 life himself, threatened with a [Blood Knight](https://web.archive.org/web/20070625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Knight). Jim untapped and drew [Dread Return](https://web.archive.org/web/20070625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dread+Return). "Oh man, the only creature in my graveyard is [Akroma, Angel of Wrath](https://web.archive.org/web/20070625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%2C+Angel+of+Wrath)!" he exclaimed. "If I reanimated her, that would leave you at 1 life. Good game!"*
+
+</div>
 
 ![Dread Return, Vigor Mortis, and Resurrection](https://i.ormos.uk/f1/c3/f1c3e88608c0a7ce116992cc65b6498e35a7fa5e765f504de181a2aa08e76c37.jpg)*Jim and Bob were coming to the close of their hard-fough,t back-and-forth battle between mages. Jim was down to only 2 life, with four lands in play. Bob, at 7 life himself, threatened with a [Blood Knight](https://web.archive.org/web/20070625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Knight). Jim untapped and drew [Vigor Mortis](https://web.archive.org/web/20070625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vigor+Mortis). Excited, he went to tap his lands. He had an [Overgrown Tomb](https://web.archive.org/web/20070625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrown+Tomb), a [Swamp](https://web.archive.org/web/20070625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp), and two [Plains](https://web.archive.org/web/20070625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains). "Oh man, why can't I tap any of my lands for green and get [Akroma, Angel of Wrath](https://web.archive.org/web/20070625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%2C+Angel+of+Wrath) out of my graveyard with a +1/+1 counter to win the game?", he exclaimed. "I can only swing for 6. Good game!"*
 

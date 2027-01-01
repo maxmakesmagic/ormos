@@ -238,7 +238,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week, the site has been focusing on “Japan” in one way or another. Since my column is about **Magic** development and we are in the middle of a Japanese-flavored block, it make sense for me to talk about how development strove to imbue *Champions* and *Betrayers of Kamigawa* with a proper Japanese feel.
+
+</div>
 
 That job (luckily) did not fall on the shoulders of those you may know as traditional **Magic** developers—guys like Brian Schneider, Henry Stern, Matt Place, and myself. Instead, another group of developers—the **Magic** creative team—turned our mundane cards into magnificent and evocative Japanese showcases. Brady Dommermuth spearheaded the creative movement behind the *Kamigawa* block (you can read about it in his article [“A Series of Fortunate Events: Kamigawa World Design"](/en/articles/feature/2004/10-18-a-series-of-fortunate-events-kamigawa-world-design)). I sat down with him for a refresher course on how it all came together, and what new creative twists were in *Betrayers*.
 

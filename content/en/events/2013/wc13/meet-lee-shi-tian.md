@@ -59,7 +59,11 @@ archive_source:
   sha256: e3315606a243132e3e115e1da0a2c060424853d5d62f62823d5b3f03cbaf523c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Here I sit, in the middle of Amsterdam, surrounded by canals, bicycles, and the sounds of a city that has existed for over 700 years. I look around the room and see friends from Asia, Europe, North, and South America milling about in conversation. The room I am in is draped with flags from over 70 countries, decorated with massive metalwork trophies, and facts and figures about the history of this game and the tournaments being run this weekend.
+
+</div>
 
 Then it hits me: I am here because of a game. A game I've been playing for twenty years. It boggles my mind to think that all of this spectacle and grandeur has sprung up surrounding something as simple as words and art on cardboard, something I learned to play when I was in middle school. I have been traveling the world to write about a game. When I tell people this, they don't scoff or tell me to grow up. They don't mock me for my decision. In fact, most people tend to find it fascinating that I get to travel around the globe for something that doesn't even sound real.
 

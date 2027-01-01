@@ -68,7 +68,11 @@ archive_source:
   sha256: 67a4c14613dc340cdc512767f77149f26fd9c74c546b5e26834abc9d1c07fef4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 T**he Battle Rages On!**
+
+</div>
 
 **The Magic: The Gathering** game expands every year, introducing new worlds filled with deadly perils, ancient adversaries, and fantastic new adventures. At its center is the Magic core set, the game in its purest form: evocative spells, menacing creatures, and infinite possibilities. But even at its core, the experience is ever-changing. The ***Magic** 2012* core set boldly continues this tradition. 
 

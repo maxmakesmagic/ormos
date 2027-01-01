@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpcal13/opening.jpg)
 
+<div class="drop-cap">
+
 Six rounds of Standard sounds like such a sweet way to spend a Sunday.
+
+</div>
 
 Just over 120 players at Grand Prix Calgary seem to agree, as they return to vie for a Top 8 berth and the rewards that come with it. Jund is leading the way, but aggressive Gruul decks, flashy Blue-Red-White decks, and token-heavy Black-White Humans decks are all putting opponents through their paces.
 

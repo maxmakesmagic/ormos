@@ -67,7 +67,11 @@ render_recovery:
   - Kalastria Highborn
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features D. Alexander Gregory's Kalastria Highborn art from *Worldwake*. Enjoy.
+
+</div>
 
   
 

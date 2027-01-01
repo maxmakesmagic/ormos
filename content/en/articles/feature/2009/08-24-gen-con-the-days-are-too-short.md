@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Hi there, everybody! It's me, Nate Price: part-time coverage reporter for **magicthegathering.com**, full-time gamer. If you regularly check the Pro Tour and Grand Prix coverage here on the site, it's possible you've seen my name before. If not (which is far more likely), let me introduce myself. 
+
+</div>
 
 I've been playing **Magic** since about Beta*.* In these past 16 years or so, the only real break I've ever taken from the game was during Urza Block, but I've been told I didn't miss anything exciting. For some reason, be it the addictive chemical additives in the ink, the hypnotic suggestion embedded in every booster wrapper, or my compulsion for emptying my bank account, I've never strayed far from the game. 
 

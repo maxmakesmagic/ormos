@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/fa/22/fa221c2516faad8e64aa3741a8fc91da8e4e09b7fa266310c8c44b06666df4c4.jpg)
 
+<div class="drop-cap">
+
 One of the most talked about stories of this Pro Tour actually began months ago. According to Gabe Walls, it all started when Jelger Wiegersma heard the news from Wizards that the 2006 season would be kicking off from Hawaii. ![](https://i.ormos.uk/be/74/be7425c462d1488af1803f19ca93bd9ae967c66d34400cf3bd722a89804385b3.jpg)*Gabe Walls, one of the six main men from the Hawaii House*
+
+</div>
 
 Jelger declared there was no way he was going to Hawaii for only a week. Several of the Pros loved the idea of coming to Hawaii so much that they decided to look into renting a beach house with a bunch of other friends from the Tour and make it a month of vacation and **Magic**. And so the **Magic** Beach House was born. I sat down with Walls after the first round of play on Saturday to get all the info and he was nice enough to fill me in.
 

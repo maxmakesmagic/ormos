@@ -81,7 +81,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/cc/a8/cca83d025e7ad39219f32605347b82d4c185dcf223e523a78704b6f87267b0dd.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Paul Cheon, former U.S. National Champion…</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 This round featured perhaps the highest-profile match possible at a National Championship: a showdown between the previous two champions. Antonino De Rosa won the title of U.S. National Champion in 2005. Remarkably, he also made the Top 8 last year, but his Sunday streak ended in the quarterfinals. Paul "Neon" Cheon won last year's Nationals in his first foray into the tournament. Both competitors are 7-2, and a win here puts the person in good shape to Top 8. Antonino has a very strong red-green deck, while Cheon's deck is a solid black-white number.
+
+</div>
 
 ### Game 1
 

@@ -92,7 +92,11 @@ render_recovery:
   - Contagion Clasp
   occurrences: 6
 ---
+<div class="drop-cap">
+
 Welcome to Proliferate Week. This week we'll be exploring what I consider to be the most innovative and Johnny-tastic of the new *Scars of Mirrodin* mechanics. Normally when we get to the mechanic theme week, I'm in trouble because I spent the preview weeks explaining how all of the mechanics got designed. Luckily, I had so much to say during my three-part article about *Scars of Mirrodin* design (Parts [1](/en/articles/makingmagic/2010/09-05-something-wicked-this-way-comes-part-1), [2](/en/articles/makingmagic/2010/09-12-something-wicked-this-way-comes-part-2) & [3](/en/articles/makingmagic/2010/09-19-something-wicked-this-way-comes-part-3)) that I didn't get a chance to tell proliferate's origin story. I will correct that oversight today.
+
+</div>
 
 ### I Can't Believe I Proliferate The Whole Thing
 

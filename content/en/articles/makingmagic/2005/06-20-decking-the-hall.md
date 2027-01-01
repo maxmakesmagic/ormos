@@ -86,7 +86,11 @@ render_recovery: []
 ---
 [![](https://i.ormos.uk/24/fa/24faf100d476d453e20ecd0bda29eb3d6d77dc85a2908770e2c9dec392a987de.jpg)](https://web.archive.org/web/20050620000000/https://magic.wizards.com/en/node/574031)
 
-Severalweeks ago, [the feature article](/en/articles/feature/2005/06-06-the-magic-pro-tour-hall-of-fame) was written by Organized Play Vice President Chris Galvin about the introduction of the Pro Tour **Magic** Hall of Fame. In it, he explained how the first five honorees would be inducted. A key component of that process is a vote by sixty-nine hand-selected members. Each member selects five names from the list of twenty-eight. The votes are public and the top four vote getters will earn the very first invitations into the Hall of Fame (the fifth invitee will be selected by the group of Pro Players with a total of 100 or more Pro points).
+<div class="drop-cap">
+
+Several weeks ago, [the feature article](/en/articles/feature/2005/06-06-the-magic-pro-tour-hall-of-fame) was written by Organized Play Vice President Chris Galvin about the introduction of the Pro Tour **Magic** Hall of Fame. In it, he explained how the first five honorees would be inducted. A key component of that process is a vote by sixty-nine hand-selected members. Each member selects five names from the list of twenty-eight. The votes are public and the top four vote getters will earn the very first invitations into the Hall of Fame (the fifth invitee will be selected by the group of Pro Players with a total of 100 or more Pro points).
+
+</div>
 
 I happen to be one of those sixty-nine hand-selected members and it is my job to make public my votes. As I write a weekly **Magic** column, this seemed like the best place to reveal my five votes. In addition, I thought this would be a chance to give a little behind the scenes about the Pro Tour to let all of you into a piece of the game's past. But first let me ask the most pressing question:
 

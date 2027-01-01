@@ -68,7 +68,11 @@ render_recovery:
   - Tectonic Fiend
   occurrences: 23
 ---
+<div class="drop-cap">
+
 Jon Sonne and Osyp Lebedowicz were teammates on TOGIT and its variations for years. In fact, they likely counted themselves as friends once, but they had a serious falling out, and the pair have hardly spoken since. That's the background on this draft match of 4-0 Americans.
+
+</div>
 
 ### Game 1
 

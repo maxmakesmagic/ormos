@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/0e/4d/0e4d1badd88c4022e5714837d67155447805565fdd802483ab1204de305e3f4b.jpg)
 
+<div class="drop-cap">
+
 Both of these teams were at 24 points heading into the last round. As tiebreakers were not available, they were unsure if either or both of them were in contention for the top four. However, they just had to assume the best and play to win, hoping for good news about tiebreakers after the draft.
+
+</div>
 
 Truly Lazy Mean is a cross-Canada team with Gabriel Tsang from Toronto, David Rood from Montreal, and Terry Tsang from Vancouver. All have had success at the Pro Tour, with individual top eights for the Tsang "brothers" and a second place finish for Rood as a member of team 2020. Tim Aten is a popular writer for StarCityGames.com.
 

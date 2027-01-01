@@ -73,7 +73,11 @@ render_recovery: []
 ---
 ![Zendikar](https://i.ormos.uk/75/3c/753c71b8da5384f680a5dc4819214785c37d2730f14dec23c46d781dc216086d.jpg)
 
+<div class="drop-cap">
+
 As is our tradition for the Monday after a new set's prerelease events, today we post the full card list for the latest set right here on the front page of **magicthegathering.com**. Here is the sortable spoiler list for *Zendikar* and the complete visual spoiler for the entire set, in each of the nine languages it was printed in! Enjoy! 
+
+</div>
 
 **[Launch the *Zendikar* card list](/en/articles/feature/2009/09-24-zendikar-sortable-spoiler)**
 

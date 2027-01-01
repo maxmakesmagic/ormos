@@ -97,7 +97,11 @@ render_recovery:
   - Ultimate Price
   occurrences: 38
 ---
+<div class="drop-cap">
+
 Today's deck finished 2nd in a PTQ in Tokyo, Japan, and it's noteworthy for attacking the Standard format in a way very similar to what we've seen in another deck, but executed quite differently. This deck shares a philosophical origin with Bant Hexproof but leans primarily on the exalted mechanic rather than enchantments to make its large attackers.
+
+</div>
 
  ![Faith's Shield](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Faith%27s%20Shield&options=) 
 

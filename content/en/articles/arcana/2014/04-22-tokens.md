@@ -68,7 +68,11 @@ archive_source:
   sha256: f303a5e3ef31c0ee34e5df664ee1a4ddf3d1f323a45b57b0aee406e9f0050392
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There have been a number of you asking about the tokens for *Journey Into Nyx*, so here they are along with the cards which produce them!
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/6a/1a/6a1adeedd7e1e93926a2cce7c988831d8bcd308f5931b0f2d03fd9e1d6900574.jpg"></td><td><img src="https://i.ormos.uk/53/30/533040cdb3d9e6a98dea3a8652dad198c45dfb0acd42afda3fc118e0a487e27d.jpg"></td></tr></tbody></table>
 

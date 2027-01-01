@@ -69,7 +69,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The 2007 Magic: The Gathering World Championship will take place December 6 – 9, 2007 in New York, USA. The World Championship is the highest-level competition that Magic™ has to offer.
+
+</div>
 
 The **Magic Online** World Championship qualifier is a one-time opportunity which gives Magic Online players a chance to qualify and compete in the most exciting Magic: The Gathering Tournament of the year. Not only will the winner of the qualifier receive an invitation to compete, airfare and hotel in New York is included in the prize for those who qualify! [\*](https://web.archive.org/web/20071003000000/http://www.wizards.com/footnote1)
 

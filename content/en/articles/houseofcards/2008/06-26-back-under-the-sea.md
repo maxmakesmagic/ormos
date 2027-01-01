@@ -639,7 +639,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 As if the Merfolk tribe needed any more bolstering of their egos, here we are in the middle of a theme week dedicated to them. Fresh off recent Top 8 finishes in [Pro Tour–Hollywood](/en/events/2008/pthol08/gindy-puts-name-in-lights) and [a PTQ in Burlington](/en/articles/swimmingwithsharks/2008/06-19-winner-winner-winner-and-other-decks), those feisty fish people are certainly savoring the moment. It would appear, however, that a lot of the Merfolk combos have been either used up or already explored. Fortunately for Johnnies around the net, *Shadowmoor* has served up a couple of delectable strategies and build-around-me’s.
+
+</div>
 
 Just in case where you’re wondering where Chris is, he went on a submarine adventure to Atlantis to catch the live concert by the legendary Merfolk hero Bob Gillan. Unfortunately, his aquatic transportation device ran out of fuel and he wound up trapped in one of those paranoid kithkin douns. Since his dramatic escape by rock hammer has yet to come, I’m happy to fill in once again.
 

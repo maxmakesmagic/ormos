@@ -706,7 +706,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 So it's Arcane Week, huh? I guess that means I should construct decks with Arcane cards in them (as opposed to what I've been doing since *Champions of Kamigawa* was released). Let me get right on that: blah blah instant, blah blah splice, blah blah Dampen Thought. OK, now it's time for something more interesting.
+
+</div>
 
 Arcane (capital “a”) is a spell subtype. Arcane (lowercase “a”) means mysterious or obscure. Cryptic. Weird. I can do weird. I can do weird in my sleep.
 

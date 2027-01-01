@@ -84,7 +84,11 @@ archive_source:
   sha256: 0db9891c07dedf717978d70083ff699fbd17e6d2b7cd0f05ff7eb533418814ee
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Even though I started working here in R&D a couple years ago, it took me a while before I was formally included on any design or development teams. I was on exactly zero of the six teams that put the *Kamigawa* block together, so needless to say I was champing at the bit by the time I was asked to contribute to **Magic** again in any serious way.
+
+</div>
 
 My first task was the construction of *Ninth Edition* (with Brian Schneider), and then after that I dove in head-first into the upcoming *Ravnica* block. Mark Rosewater picked me to be a member of the awesome design team, and I was later the “design rep” on the development team. Add to that all the playtesting, theme deck testing, and the dash of creative work (a handful of last-minute card names) I did, and it's quite possible that I spent more hours working on *Ravnica* than anyone else in the company (at least that's what I tell myself). And I didn't stop there. I was a replacement for a drop-out on the *Guildpact* design team, and actually led the design of *Dissension*. I have also played the role of developer-on-demand for the two small sets, the last of which is just being finished this week. Needless to say, I can't wait for this set to be released. And not just to see players' reactions to the cards, but because *I* want to play with the darn things!
 

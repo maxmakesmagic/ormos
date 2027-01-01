@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 872f46c3d1f9dd285b539e8e8d40c89e5408cccd86a7fb53f0065d960b413e4c
 ---
+<div class="drop-cap">
+
 Like any good game, **Magic** is many things to many people. 
+
+</div>
 
   
   

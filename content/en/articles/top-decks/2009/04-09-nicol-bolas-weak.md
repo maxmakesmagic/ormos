@@ -152,7 +152,11 @@ render_recovery:
   - Elder Dragon
   occurrences: 107
 ---
+<div class="drop-cap">
+
 I'm going to need you to pretend for a moment.
+
+</div>
 
 I need you to pretend you are innocent.
 

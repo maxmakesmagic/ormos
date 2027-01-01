@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Before I get to exciting news for Tribal Wars fans and detail my Week 2 Natural Selection match, I'd like to point out some awesome information I received from Scott Larabee, DCI Program Manager that fans of both paper and Online **Magic** will be pleased to hear about. In case you haven't heard yet, here's the official info.
+
+</div>
 
 ### 2005 World Championship Qualifier for *Magic Online*
 

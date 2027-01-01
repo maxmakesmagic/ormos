@@ -78,7 +78,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/75/6a/756a8c17296320f32756f3536d813c96b37dbd44bf01c6caa812c67bd81c8d7c.jpg">&#10;      </div>&#10;      <div>&#10;        <i>For at least one of these players, this would be the final match of the event.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 When it comes to the pairings, sometimes you end up with a player who could possibly make the Top 8 playing someone who definitely could not. Going into the last round, Ryou Ogura was hoping for a win and some miracles involving his tiebreakers for a shot at the Top 8, while Willy Edel is looking for a shot at the Top 16. If Edel were to win this match, he would pocket a bit more money, and most people would never about it. But if Ogura were to pull off the win and his 'breakers were to break with him, then it would be the upset come-from-behind the Japanese spectators are looking to see.
+
+</div>
 
 Edel's Grim Lavamancer was very quickly starring down a Zombie Infestation thanks to a Chrome Mox from Ogura. The Lavamancer was capable of holding off the swarm of Zombies that would soon follow, but Ogura used the Infestation to bin a Golgari Grave-Troll and quickly had something like two thirds of his deck in his graveyard. Edel fought back at the incoming slew of Ichorids with Lava Dart, but was soon overwhelmed by the Army of the Undead. 
 

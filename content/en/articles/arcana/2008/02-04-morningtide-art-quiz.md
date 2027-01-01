@@ -105,7 +105,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The world of Lorwyn teems with life, and creatures are always cropping up in the backgrounds of cards devoted to something else. Using just the small visual cues below, can you name the *Morningtide* cards each of these creatures appears on?
+
+</div>
 
 <table><tbody><tr><td><a><img alt="Click for answer" src="http://www.wizards.com/magic/images/mtgcom/arcana1000/1518_ArtQuiz1.jpg" title="Click for answer"></a></td>&#10;<td><a><img alt="Click for answer" src="http://www.wizards.com/magic/images/mtgcom/arcana1000/1518_ArtQuiz2.jpg" title="Click for answer"></a></td>&#10;<td><a><img alt="Click for answer" src="http://www.wizards.com/magic/images/mtgcom/arcana1000/1518_ArtQuiz3.jpg" title="Click for answer"></a></td>&#10;<td><a><img alt="Click for answer" src="http://www.wizards.com/magic/images/mtgcom/arcana1000/1518_ArtQuiz4.jpg" title="Click for answer"></a></td>&#10;<td><a><img alt="Click for answer" src="http://www.wizards.com/magic/images/mtgcom/arcana1000/1518_ArtQuiz5.jpg" title="Click for answer"></a></td>&#10;</tr>&#10;<tr><td colspan="5"><i>After you guess, click the images above to see the full art</i></td>&#10;</tr>&#10;</tbody></table>
 

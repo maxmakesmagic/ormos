@@ -257,7 +257,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Here at Eternal Weekend in Philadelphia, it's been all about the old school. After fighting their way through a field of close to 400 players, it came down to Ari Lax and Osyp Lebedowicz in the finals of the Legacy Championships. After all of the hullabaloo made about the strength of Sneak and Show coming into this event, there were no Show and Tell decks that made it through to the elimination rounds. Instead, the tournament was dominated by the so-called "fair" decks of Legacy. Variations on Delver, Jund, and White Weenie managed to attack their way to victory in two point chunks, all day long. In the end, it was Ari Lax, eschewing his trademark Ad Nauseam Tendrils for the mono-white Death and Taxes, that won the day, taking home the impressive Wasteland and the title. 
+
+</div>
 
 Tomorrow is another day and another tournament. Bright and early, players will be returning to the Convention Center to upgrade to Vintage, where the real power lies. From Black Lotuses to Ancestral Recalls, the decks will be fun to watch, and the strategy will be intricate. Check back in the morning as Chris Pikula and Randy Buehler stream live video coverage of the Vintage Championships here at Eternal Weekend from Philadelphia! 
 

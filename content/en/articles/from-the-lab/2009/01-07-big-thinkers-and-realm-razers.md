@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Hello everyone, from the tall to the small, and welcome back to your (hopefully) beloved lab! In case anyone is confused, it's 2009! Hooray! A bright new year lies before all of us. Well, it's actually more like a newly tinted version of last year. Of course, the big draw of any waning December is struggling to come up with so-called "New Year's resolutions." Unfortunately (or perhaps not) in many cases these resolutions follow the lead of the many snowmen that are built in January: come spring, they've long since melted away.
+
+</div>
 
 ![](https://i.ormos.uk/e8/3d/e83d48c74086a070f43b6b5b843070a15e5f037889edfb3b2cd9d0fd1bec68c0.jpg)  
 

@@ -50,7 +50,11 @@ archive_source:
   sha256: b51dc82114cf91f22dcdbd04dab2ceca8cc7a4498fdae6a9e9c1329b2a13cb34
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Pro Tour–San Diego has come and gone. Which, when you think about it, is what happens to most things. But our coverage is still [right here](/en/events/2010/ptsd10/gortzen-goes-all-the-way-in-san-diego) with the whole story.
+
+</div>
 
 During the event, we also covered it via Twitter on @[magicprotour](http://www.twitter.com/magicprotour), but for the moment we want to talk about other people's tweets. The hashtag #ptsandiego let people post their own thoughts, observations, and one-liners. And here are some of the ones we particularly liked!
 

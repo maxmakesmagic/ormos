@@ -84,7 +84,11 @@ render_recovery:
   - Temporal Isolation
   occurrences: 47
 ---
+<div class="drop-cap">
+
 Welcome to the Quarterfinals, **Magic** fans. The undisputed marquee match of this Top 8 was guaranteed to occur as soon as the bracket was revealed, but unfortunately it would happen here in the quarters instead of the more dramatic final match. Regardless, any time you get a big money match with ten Pro Tour Top 8s between the two players, you have to be excited. 
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/2f/8b/2f8b92395d100ed7b152b0e06ec69564687f005c63f6316e8ddb31d902e5773f.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Masashi Oiso and Mark Herberholz are two standouts in a very impressive Top 8.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

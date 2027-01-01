@@ -65,7 +65,13 @@ render_recovery:
   - Clickslither
   occurrences: 9
 ---
-![](https://i.ormos.uk/ab/9f/ab9f9324e56c648886d3146700cd1ab22fa48aa5fa37f665e7dbc94052d0a025.jpg) Local hero Maxime and Vassilis Fatouros from Greece are both quite unexperienced. Vassilis competed at his first PT in San Diego earlier this month and Maxime never made a day 2 or won a PTQ before. Vassilis brings Goblins to the table whereas Maxime plays a mono red land dectruction deck.
+![](https://i.ormos.uk/ab/9f/ab9f9324e56c648886d3146700cd1ab22fa48aa5fa37f665e7dbc94052d0a025.jpg)
+
+<div class="drop-cap">
+
+Local hero Maxime and Vassilis Fatouros from Greece are both quite unexperienced. Vassilis competed at his first PT in San Diego earlier this month and Maxime never made a day 2 or won a PTQ before. Vassilis brings Goblins to the table whereas Maxime plays a mono red land dectruction deck.
+
+</div>
 
 ### Game 1
 

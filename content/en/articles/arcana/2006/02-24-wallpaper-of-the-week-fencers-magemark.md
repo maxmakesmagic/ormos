@@ -87,7 +87,11 @@ render_recovery:
   - Fencer's Magemark
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Brandon Kitkouski's **[Fencer's Magemark](https://web.archive.org/web/20060224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fencer%27s+Magemark)** from the *Guildpact* set. Enjoy.
+
+</div>
 
 
 

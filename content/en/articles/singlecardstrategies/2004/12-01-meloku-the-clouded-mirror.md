@@ -552,7 +552,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This last week I've been pretty sick, but not so sick that I couldn't find time to draft a bit. When it comes to **Magic**, it is always a good idea to stay versatile. Playing in a draft or sealed deck can sometimes give you great ideas for a new deck. Conversely, playing a game of Standard or Extended can sometimes fuel the fire for your limited skills. For those of us in the writing game, all of the above can help us with ideas of what we will next right about.
+
+</div>
 
 I had already had Meloku floating in the back of my mind because of States – I'd seen a couple of the top Blue/Green decks running Meloku to great effect. In this most recent draft, I picked up what seems like my third Meloku in as many drafts. The card kept finding its way into my draft decks, so I'm not too surprised that it has also lodged itself into my noggin.
 

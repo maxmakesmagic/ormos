@@ -70,7 +70,11 @@ archive_source:
   sha256: 37c4fa142a76a217bc440d7f319b33a7887870e985b06fc428cb7e331f097413
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Did you notice that the entire *Innistrad* set is visible on the [Card Image Gallery](https://web.archive.org/web/20110919000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/innistrad/cig)? Every single card! Except for the tokens, because those are right here!
+
+</div>
 
 We're going to skip the traditional "meaningless comment after each card image" this time out, except to note that there are two different Wolf tokens that are both created by Garruk Relentless. And there are three different Zombie tokens. Aside from that, you're on your own. Next time, to make up for that, we'll have comments that are twice as meaningless as usual!
 

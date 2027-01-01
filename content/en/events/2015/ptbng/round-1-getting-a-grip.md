@@ -55,7 +55,11 @@ render_recovery: []
 
 [Michael Hetrick vs. Stephen Mann](/en/events/2014/ptbng14/round-4-slippery-slopes)
 
+<div class="drop-cap">
+
 This is one of the best reasons to love European Pro Tours.
+
+</div>
 
 Olle Rade, one of the oldest of old school and a Hall of Famer in the inaugural class of 2005, doesn't play much professional **Magic** anymore. His last Pro Tour Top 8 was actually sixteen years ago and his first Pro Tour win was all the way back in 1996. There are players at this tournament who weren't even born then.
 

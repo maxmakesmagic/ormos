@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 After three weeks of previews in which the cards of **Magic**'s latest set trickled out, one droplet of infinity after another, the tidal wave finally crested on Monday. If you haven't checked out the complete [*Innistrad* Card Image Gallery](https://web.archive.org/web/20140217222036/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/innistrad/cig) yet, you probably should. The set represents two surges of excitement to me. It's crammed to bursting with delicious nuggets for Johnnies like me to toy around with, and it drips with gooey resonant horror flavor.
+
+</div>
 
 Reading through the cards in any new set, with the full effect of art and flavor text helping me along, is rather like traveling to the plane itself and seeing what spells speak to me. Since I'm about to have a big ole deckbuilding session, it's important to warm up, stretch out, and all that good stuff. *Innistrad*'s horrific qualities reek of a clearly new style when it comes to designing sets, and this shift to flavor- and story-based design is something I've been mentally pushing for a while. As if my mental pushing ability has any effect. On anyone.
 

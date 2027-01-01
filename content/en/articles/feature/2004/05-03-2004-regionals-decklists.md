@@ -61,7 +61,11 @@ render_recovery:
 ---
 ![/](https://i.ormos.uk/1f/03/1f03e11b8441cd48b39a6fdff37454ba65e17feaadaf7407ec21c88db3a0c4e8.jpg)
 
+<div class="drop-cap">
+
 The 2004 North American Regional Championships took place over the weekend of May 1st. These decklists represent *the* top decks in the current Standard metagame. Choose a region from the list below to view the Top 8 decks from that region; this list will be updated periodically as further results are reported.
+
+</div>
 
 ### Southern California
 

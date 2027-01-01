@@ -160,7 +160,11 @@ render_recovery:
   - Wooded Foothills
   occurrences: 168
 ---
+<div class="drop-cap">
+
 Two weeks ago, [I asked you](/en/articles/from-the-lab/2013/11-25-offense-and-defense) all to help me narrow down which sets to pull from for this article. The choices were widely varied, with over one third of all expansions receiving at least one vote. My assistant Shmigor has tallied them all up, and the winner is... 
+
+</div>
 
 What? A *five-way* tie? *Fallen Empires*? There must be some mistake. Shmigor, are you sure you did this right? You haven't been messing with the discombobulater again, have you? Alright, fine. We'll just have a tiebreaker vote, and in two weeks... Christmas? Isn't that that thing where people try to plant trees indoors and let a fat chimney sweep eat all their cookies? Okay, okay. We'll do it live! Five decks, coming up! 
 

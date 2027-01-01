@@ -708,7 +708,13 @@ render_recovery:
   - Tooth and Nail
   occurrences: 1
 ---
-![](https://i.ormos.uk/c7/f1/c7f1e93aec29f4f1858c967f8207a3390323809aa6219c66c0c0ac4531eaa6b2.jpg) With Olivier Ruel already secure in his spot in the finals there was the potential for a rematch between France and Japan in the finals of the Grand Prix. Ruel would be looking to avenge the loss of his countryman Gabriel Nassif last weekend in Kobe's finals.
+![](https://i.ormos.uk/c7/f1/c7f1e93aec29f4f1858c967f8207a3390323809aa6219c66c0c0ac4531eaa6b2.jpg)
+
+<div class="drop-cap">
+
+With Olivier Ruel already secure in his spot in the finals there was the potential for a rematch between France and Japan in the finals of the Grand Prix. Ruel would be looking to avenge the loss of his countryman Gabriel Nassif last weekend in Kobe's finals.
+
+</div>
 
 Chuen Hwa Tan had other plans. He had all the black cards that were missing from Gabe Walls' Top 8 deck. He even had the Blinding Beam that Walls' values so dearly. 
 

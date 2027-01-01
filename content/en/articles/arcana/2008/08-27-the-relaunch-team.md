@@ -60,7 +60,11 @@ archive_source:
   sha256: 05c6ef136a53aea5ba94448289ff5ef525d722fbee00c506cf00e6e59c41c669
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Mind if we toot our own horn for a second? You don't? Great! 
+
+</div>
 
 We're really happy about the website's new look. And for once, when we say "we", there's a specific set of people who were involved in the relaunch. And here they are!
 

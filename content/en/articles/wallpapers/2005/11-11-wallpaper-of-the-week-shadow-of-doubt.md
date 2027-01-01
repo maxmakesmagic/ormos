@@ -59,7 +59,11 @@ archive_source:
   sha256: a4c869c1e472aefff10c879cc760f94c7c7ecd94170c6c48e9fbaf4a73cfd0f6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is the *Ravnica: City of Guilds* card **[Shadow of Doubt](https://web.archive.org/web/20051111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadow+of+Doubt)** by Greg Staples. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/ff/5f/ff5f454c7d2962dbc3adcdfa22e7ab5dcd0db44d8f2bd0a6282e1211bfb9bf60.jpg)
 

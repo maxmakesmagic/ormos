@@ -57,7 +57,11 @@ archive_source:
   template: drupal
   sha256: a22ae3d030fdbb5122e8aa21e881f6e462affb1231c44c7b03b1f8dcbe9c5a4e
 ---
+<div class="drop-cap">
+
 Last weekend, Wizards of the Coast hosted the first [Super Sunday Series Finals](/en/events/2014/sss14/owen-smashes-first-ever-super-sunday-series) here in our building in Renton, which featured a variety of Limited formats, plus decks in the new Standard. It also featured another win by familiar victor, Owen Turtenwald. Congratulations, Owen! How much *Born of the Gods* is going to change Standard remains uncertain, but it's something you'll want to watch if you're interested in attending a Pro Tour Qualifier (PTQ), as the current season's format is Standard. Also! Starting today, *Born of the Gods* Prerelease Events are active all weekend on **Magic Online**. Find a PTQ near you with [this handy link](https://web.archive.org/web/20140214000000/https://archive.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/protour/qualifierlist#jou). Good luck; have fun! 
+
+</div>
 
 *   **Super Sunday Series Finals (Mixed)**
 

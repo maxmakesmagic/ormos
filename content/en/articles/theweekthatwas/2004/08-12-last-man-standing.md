@@ -448,7 +448,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to the first modern installment of The Week that Was (formerly Week in Review by Alex Shvartsman). This marks the fourth different column I have helmed for this site, and while that is indicative of something, I am not sure what it is. By now you have surely noticed that Mike Flores is [swimming with the sharks](/en/articles/swimmingwithsharks/2004/08-11-havoc-in-harrisburg) these days -- and I am as excited as you are to get a double dose of Mike Flores each week between his work for this site and Starcitygames.com. I anticipate a lot of interaction between Mike's column and my own, as he brings you the best decks from the competitive **Magic** scene while I bring you the stories of the players who wield them.
+
+</div>
 
 And for those of you fooled by [last week's format](/en/articles/theweekthatwas/2004/08-05-a-skull-in-the-snow), you can click on the "Original Format" link in the header to view the page in its modern design.
 

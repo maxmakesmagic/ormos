@@ -89,7 +89,11 @@ render_recovery:
 ---
 * * *
 
-T this week's desktop wallpaper is Greg Staples's **[Ghost Council of Orzhova](https://web.archive.org/web/20060331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Council+of+Orzhova)** from the *Guildpact* set. Enjoy.
+<div class="drop-cap">
+
+This week's desktop wallpaper is Greg Staples's **[Ghost Council of Orzhova](https://web.archive.org/web/20060331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Council+of+Orzhova)** from the *Guildpact* set. Enjoy.
+
+</div>
 
   
 

@@ -86,7 +86,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 *Innistrad* Limited is filled with opportunities to gain subtle advantages over your opponents. But in order to gain these advantages, you're going to need to keep an open mind about things while you're playing, drafting, and building your decks.
+
+</div>
 
 It's been a long couple of days, and I have a flight in a couple of hours, but before I take off, I wanted to make sure to share some of the lessons that I learned while doing coverage at [Grand Prix Santiago](https://web.archive.org/web/20111025000000/https://magic.wizards.com/en/events/coverage/ghoulcallers-chants-victory-chile-pinto).
 

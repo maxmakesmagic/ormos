@@ -79,7 +79,11 @@ archive_source:
   sha256: 9f55e4ab6cbb81f08542f9d4ca337c5bf67ac7efbd70d69b3fbdf3731d133cc5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When a plane is an unbroken urban landscape, what sense do terms like "forest" and "island" have there?
+
+</div>
 
 To help answer that question, this week in Magic Arcana we'll look at samples of the amazing basic land art from *Ravnica: City of Guilds*. Today we look at [Plains](https://web.archive.org/web/20050829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains) and [Island](https://web.archive.org/web/20050829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island).
 

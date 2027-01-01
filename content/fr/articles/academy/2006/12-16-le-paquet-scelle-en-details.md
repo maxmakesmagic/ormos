@@ -612,7 +612,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Bonjour, et bienvenue dans Magic Academy ! [La semaine dernière,](/en/articles/academy/2006/12-09-getting-better-at-sealed) je vous ai laissé une sélection de cartes de la *Neuvième édition*.
+
+</div>
 
 Si vous l'avez ratée, voilà ce avec quoi nous allons devoir faire un deck :
 

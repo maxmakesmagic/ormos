@@ -86,7 +86,11 @@ render_recovery:
 ---
 *Wizards of the Coast offices are closed for the Thanksgiving holiday. Last week's article is below in case you missed it, and we'll be back with new articles on Monday, November 29!*
 
+<div class="drop-cap">
+
 Hello and welcome back to the Lab! As always, I try to pay attention to the various theme weeks, embracing the restriction as any Johnny would. I was delighted to learn that this week would be Burn Week. Everyone has their opinions on aspects of **Magic** that they find fun, and for me, pointing a [Lightning Bolt](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) at something and destroying it is the **Magic**al equivalent of that warm, fuzzy feeling.
+
+</div>
 
 I suppose it's natural that I would be an advocate of burn, since at heart, I'm a red mage. Yes, it's true! I've gone on record saying as much in previous columns. And nothing else on the physical spectrum represents red like the twin elements of fire and lightning being harnessed through a spell to deal heavy damage to something.
 

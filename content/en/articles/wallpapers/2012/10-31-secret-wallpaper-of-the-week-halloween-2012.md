@@ -70,7 +70,11 @@ archive_source:
   sha256: d30a9a45f554e18d773d301a557dad9cc4698994e8a3b908c029e056234fcc99
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to the secret Halloween **Wallpaper of the Week**! On this night where Ghosts and Ghouls rampage across the globe, we're bringing you one of our favorites, the terrifying [Cryptborn Horror](https://web.archive.org/web/20121031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptborn+Horror) as imagined by Richard Wright. Have a safe and fun night.
+
+</div>
 
 Enjoy...if you *dare*!
 

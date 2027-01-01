@@ -101,7 +101,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The *Innistrad* [Card Image Gallery](https://web.archive.org/web/20130702103407/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/innistrad/cig) is complete! Now is the perfect time to get out your thinking cap and make a work of deckbuilding art. Standard will be unrecognizable with the upcoming rotation. Squadron Hawk, gone. Splinter Twin, rotated. Valakut, nope. It's a whole new world. A metagame does not exist. There aren't any tournament results yet, and nobody has any idea what decks are actually good.
+
+</div>
 
 Go forth, fledging deckbuilders! Build your masterpiece! Go to the next Standard tournament in your area. This is the best time to be original. The best time to be a deckbuilder.
 

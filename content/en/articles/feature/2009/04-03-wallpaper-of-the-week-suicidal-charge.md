@@ -60,7 +60,11 @@ archive_source:
   sha256: fa80739af5baf51e86fb47a1b59a241d5b21288e1538b9c317db3b5c4ac7afde
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is *Conflux*'s tribute to goblins everywhere, Daarken's **[Suicidal Charge](https://web.archive.org/web/20090403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suicidal+Charge)**. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/7d/28/7d287c00686470e6389fb224e0f0f500006c88806fff263fbcda08207ac0a131.jpg)
 

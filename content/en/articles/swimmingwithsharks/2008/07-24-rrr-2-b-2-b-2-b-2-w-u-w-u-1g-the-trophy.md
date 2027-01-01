@@ -658,7 +658,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 On the edge of your vision, they lurk. Behind your house or in a local park at night. Shambling forward in sinister silence. Emerging from a murky lake. Swooping across a haunted field, wings outstretched to obscure all hope, stealing your last few heartbeats in a white swath of pecking, tearing power and destruction. There they are at last: *Swans!*
+
+</div>
 
 Ok, real-life swans might not be quite as dangerous and powerful as that (in most neighborhoods). In **Magic**, however, Swans can be among the most explosive avians around. Specifically: Swans of Bryn Argoll. This past weekend Aaron Nicastri put the *Shadowmoor* Bird Spirits to good use, winning one of the first of a series of Standard-format Nationals events unfolding this summer: the 2008 Australian National Championships.
 

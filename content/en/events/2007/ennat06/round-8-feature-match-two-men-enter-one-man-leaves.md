@@ -89,7 +89,11 @@ render_recovery:
   - Void Maw
   occurrences: 90
 ---
+<div class="drop-cap">
+
 As the players reassemble for the second round of *Coldsnap* draft play, Ian Pirouet is the last undefeated player, sitting on six wins and a Round 1 unintentional draw. Jon Hopkins is on six wins, looking to break that streak.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/5a/d9/5ad9735f92cec6f0f046caa923ba440b6849374543f792ae9093cbe07d3a98cf.jpg"></div><div><i>Jon Hopkins adds it up.</i></div></td></tr></tbody></table>
 

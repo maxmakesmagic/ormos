@@ -88,7 +88,11 @@ render_recovery:
 
 *Well...*
 
+<div class="drop-cap">
+
 Make that "Attacking *in* Standard" (much more accurate).
+
+</div>
 
  
 

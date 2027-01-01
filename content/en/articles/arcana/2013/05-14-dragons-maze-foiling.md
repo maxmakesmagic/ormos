@@ -60,7 +60,11 @@ archive_source:
   sha256: 3d43825b212dca8e11c81ecf7a97bd45e26d0dbb32c9ea70ae60f112731d4ad0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 M**agic** is a complicated game to produce. From creating the cards, to localizing into eleven languages, to print runs and packaging - there's a lot of moving parts that come together before you bust open your booster pack. Premium foils are just another piece of complexity that it is easy to overlook.
+
+</div>
 
 On first glance, a foil card looks the same, just shiny. But if you look close you can see that the shinyness is not universally applied to the card - instead it's tiers of shinyness.
 

@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Cyril Van Der Haegen's **Grozoth** from *Ravnica: City of Guilds*. Enjoy.
+
+</div>
 
   
 

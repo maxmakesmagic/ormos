@@ -1625,7 +1625,11 @@ render_recovery:
   - Otherworldly Journey
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It has been a pretty cool week. I have been at the Wizards office in Renton for the past five days working on Hall of Fame matters, as well as fleshing out my role as the Pro Tour Historian. I have shared meals, stories, meetings, and drafts with the hard-working and passionate people who have the good fortune to make the game we all love. 
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/f6/0e/f60e3d341d53c353138a30d177b35c1be92c4ad7bfe118280e34c383d6d406a5.jpg">&#10;      <br>&#10;      <i>This is the tip of the video iceberg…</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

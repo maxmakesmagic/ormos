@@ -54,7 +54,11 @@ render_recovery:
 
 ![William Jensen](https://i.ormos.uk/18/ae/18ae2096ff095e479b856335784c8f2a82fb290eb3594f339caf43818890bf9d.jpg)
 
+<div class="drop-cap">
+
 These two were quick with the banter, starting their match-up with smiles and conversation.
+
+</div>
 
 "My deck is so awful!" - William Jensen
 

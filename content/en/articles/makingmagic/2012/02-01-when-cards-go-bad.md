@@ -72,7 +72,11 @@ render_recovery: []
 
 * * *
 
+<div class="drop-cap">
+
 In the first month of MagicTheGathering.com, I received numerous emails from many of you readers. Most of them said quite nice things while a few others were filled with, well, let’s just call it constructive criticism. I wanted to start this week’s column by stressing how much I appreciate all your mail, even the ones that call me names. One of the most important aspects of MagicTheGathering.com was to give all of you a chance to speak with the people who make **Magic**. As one of those people, I love hearing all your feedback.
+
+</div>
 
 I do feel obligated to stress that while my busy schedule (and large inbox) keeps me from replying to every post, I do in fact read all the email sent to me. So please, if you would like to have my ear, feel free to write to me at makingmagic@wizards.com. Every **Magic** player can have a voice. But I cannot hear what you do not say.
 

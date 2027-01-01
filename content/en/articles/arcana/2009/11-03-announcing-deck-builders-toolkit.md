@@ -70,7 +70,11 @@ archive_source:
   sha256: a9a3b780da33b5c1f3750023834c4fe93e79adbee63260793340e068b7b3c3d8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Do you have friends? And are you tired of them always complaining because they don't have enough cards to compete with you at the kitchen table? Alternatively, are you just starting out in **Magic**? Do you worry that *you* don't have enough cards to start building decks?
+
+</div>
 
 ![](https://i.ormos.uk/4c/68/4c68409dad370d51ed3908d1ca4258d74e513f14f2260245bea3c4288d7ffe8b.jpg) 
 

@@ -52,7 +52,11 @@ archive_source:
   sha256: a97547f4e88a51a5b1e1016f41563cd209e2a11ef2ae7ffe2bc847b3ffb2bb43
 render_recovery: []
 ---
+<div class="drop-cap">
+
 With the Swiss rounds over and the final standings posted, the Top 8 of Grand Prix Anaheim has proven to be an eclectic one. It has its share of stories - the hot youngster on a tear, the big mouth bad boy looking to back up his talk, the amateurs hungry for their chance at glory, and even a few grizzled veterans who'd seemingly dropped off the radar, only to show back up in a big way.
+
+</div>
 
 The big story of the tournament going into the top eight is Ben Stark. This is not only a back to back Grand Prix Top 8 for Stark, who finished third at GP Kansas City, but it's the second time in a row he's finished the Swiss in first place. Stark didn't lose an actual match all weekend - the only blemish on his perfect record came from a concession to teammate Peter Szigeti to ensure Magic's bad boy a seat in the Top 8. Many pros have spoken highly of Stark's abilities for quite some time, but it's only recently that he has seemingly caught fire. Stark lead his team "The Cutting Crew" - himself, Szigeti, and Brian Hegstad - to a 10th place finish in Boston before posting a top 32 performance of his own in New Orleans with a similar Tinker deck to the one he stormed the standings with this weekend. Add to this his recent Grand Prix domination and Stark is clearly a force to be reckoned with on the Pro Tour.
 

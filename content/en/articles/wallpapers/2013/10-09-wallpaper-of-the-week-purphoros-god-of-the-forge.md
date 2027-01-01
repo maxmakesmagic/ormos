@@ -52,7 +52,11 @@ archive_source:
   sha256: f19e5a4e3fe29971864b0c63649f083a88d430b31150f9987d36c68bfb786231
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Eric Deschamp's [Purphoros, God of the Forge](https://web.archive.org/web/20131009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Purphoros%2C+God+of+the+Forge) from *Theros*. Enjoy.
+
+</div>
 
 <table><tbody><tr><td><img alt="Purphoros, God of the Forge" src="https://i.ormos.uk/17/a4/17a4d2d3e175cbc024c157f5125a5a71334f34e76e6598d8eeef106448498f66.jpg"></td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Purphoros, God of the Forge" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Purphoros%2C+God+of+the+Forge"></div>&#10;			</div>&#10;			</td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

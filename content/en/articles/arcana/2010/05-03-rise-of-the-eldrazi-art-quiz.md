@@ -116,7 +116,11 @@ render_recovery:
   - Battle Rampart
   occurrences: 2
 ---
+<div class="drop-cap">
+
 R*ise of the Eldrazi* takes place on the plane of Zendikar, but something new has been added: Eldrazi. And that means it's now a world at war. How many of these snapshots of the war seen on *Rise of the Eldrazi* cards can you identify?
+
+</div>
 
   
 

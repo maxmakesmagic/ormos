@@ -89,7 +89,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Pour moi, ce que je trouve génial avec [cette chronique](https://web.archive.org/web/20080516110323/http://www.wizards.com/default.asp?x=mtgcom/columnarchive&column=MakingMagic), c'est que je peux parler de tout ce dont j'ai envie sur le jeu. Aujourd'hui, vous allez avoir droit à, tenez-vous bien, un article philosophique sur la conception des cartes. Pourquoi ça ? On va tâcher de vous résumer ça.
+
+</div>
 
 Il y a deux semaines (dans mon article '[L'épique mise en place de l'efficace système race/classe](/en/articles/makingmagic/2008/01-21-the-amazing-race-class)'), je vous ai dit que je pensais que le système race/classe avait un potentiel de conception énorme. Après avoir dit ça, j'ai reçu un certain nombre de courriers me demandant si, au définitif, ce système avait réellement créé un nouvel espace de conception. La lettre suivante devrait parfaitement résumer l'avis général :
 

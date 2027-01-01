@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 The most alluring piece of rules text is "you win the game." While there's an argument to be made for "target player loses the game," the truth is the former is much better than the latter.
+
+</div>
 
 Not all games are between just you and me.
 

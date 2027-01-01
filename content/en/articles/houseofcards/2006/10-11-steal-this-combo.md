@@ -785,7 +785,11 @@ render_recovery:
 
 <table><tbody><tr><td>&#10;<h3><i>&quot;Last week featured what was probably my most controversial article ever.&quot;</i></h3>&#10;</td></tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Welcome, Lesser and Greater Johnnies! Before I dig deep, peel back the layers, and expose the real amazing and fun combos, I’d like to clear up a little misunderstanding. Last week featured what was probably my most controversial article ever. I didn’t try to ruin **Magic**, or nerf your favourite colour, or play a deck with counterspells in the Casual Room. All I did was talk about a nifty two-card combo that could be used to kill creatures: Imagecrafter and Dwarven Demolition Team.
+
+</div>
 
 The controversy arose due to the fact that Dwarven Demolition Team says this:
 

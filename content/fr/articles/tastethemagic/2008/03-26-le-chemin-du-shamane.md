@@ -245,7 +245,11 @@ Le scandale pourrait ébranler le pouvoir des Azorius
 
 * * *
 
+<div class="drop-cap">
+
 La civilisation nous apporte des tas de choses excellentes. L’agriculture. L’art. Les navigateurs Internet ! Mais parfois, la civilisation peut aussi aller trop loin et déraper, et détourner les braves gens des vertus d’une vie simple. Aujourd’hui, nous allons nous intéresser à un type de créatures dont la spécialité est justement de manier une magie qui constitue le parfait remède aux maux de ceux qui sont trop civilisés : une magie faite d’émotions brutes, de forces primordiales, et obéissant à ses propres lois.
+
+</div>
 
 ### Les shamanes sont des mages
 

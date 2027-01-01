@@ -51,7 +51,11 @@ archive_source:
 ---
 ![](http://wizards.com//mtg/images/daily/events/gpdfw13/closing.jpg)  
 
+<div class="drop-cap">
+
 After Braving the Elements, along with nine rounds of Standard Constructed, Day One of Grand Prix Dallas/Fort Worth has come to a close. Many players made treks through hazardous roads and fickle flights to arrive, but only 128 players advanced into Sunday's six remaining rounds of swiss before the cut to Top 8. 
+
+</div>
 
 Leading the undefeated records is Seth Manfield, who has been on a major tear this year. The two-time Grand Prix champion earned his second Top 8 finish of the year at Grand Prix Toronto last weekend after ending Day One with an undefeated record, and he's started off this weekend the same, this time with Blue-White Control. Joining him in the undefeated circle is Haibing Hu and Christopher Burris, who both earned their 9-0 records with Mono-Black Devotion. 
 

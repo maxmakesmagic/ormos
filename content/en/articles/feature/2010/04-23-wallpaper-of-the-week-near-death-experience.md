@@ -60,7 +60,11 @@ archive_source:
   sha256: 41e4c18c36d80d1725187a83362139958759c682f8f4f6d3e29d6f595ea96213
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper feature Dan Scott's [Near-Death Experience](https://web.archive.org/web/20100423000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Near-Death+Experience) artwork from *Rise of the Eldrazi*. Enjoy.
+
+</div>
 
 ![Near-Death Experience](https://i.ormos.uk/fa/f3/faf3dbc2a5925b2ab04979f8a2679141c9a6a8c83c60583a744a45368d5e6617.jpg)
 

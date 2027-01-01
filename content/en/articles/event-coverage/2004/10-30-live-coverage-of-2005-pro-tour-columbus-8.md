@@ -43,7 +43,11 @@ archive_source:
   sha256: 4dbf5b8a0dd95d3a35202e87c78d68add175a074a2422ac5a915d99c940c3e9f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Jeff Garza has been making the climb from JSS Player to Pro this year. He won the JSS Championship at US Nationals this year, and followed it up with a victory at his first major event. Jeff defeated Brian Kibler in the finals of Grand Prix New Jersey to earn his invite to this tournament--his first appearance on the Pro Tour. He and Mike McGee spent all of Thursday lurking about the tournament site trying to glean information about what deck they should play, and after much research, they settled on a Reanimator build finalized in the wee hours of the evening before the tournament. Coming into this round Jeff had piloted the deck to a 9-3 record. ![](https://i.ormos.uk/86/97/86976a95b510dd383697d147308322aef876dba2d20ed966d1f741cea92d8f3b.jpg)*Jeff Garza, left and Shuhei Nakamura*
+
+</div>
 
 His opponent was Japan's Shuhei Nakamura who was playing Red Deck Wins as designed by Tsuyoshi Fujita, Osamu Fujita, and Masashiro Kuroda. Although he has not made a name for himself yet on the Pro Tour, Nakamura has the support of the strongest Japanese players. He consistently finishes in the Top 8 on the Japanese Grand Prix circuit, and with a 9-3 record coming into this round, was hoping to replicate that success on the next level.
 

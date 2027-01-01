@@ -70,7 +70,11 @@ archive_source:
   sha256: 2d4b52df1c18efad87b2c3f7f6783b24e42ac2ea2ab852958a39f177fa8239dc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Terese Nielsen's [Dryad Militant](https://web.archive.org/web/20121010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=+Dryad+Militant) from [*Return to Ravnica*](https://web.archive.org/web/20121010000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/returntoravnica) . Enjoy.
+
+</div>
 
 [![Dryad Militant](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/images/magic/daily/activity/da1078_thumb.jpg)](https://i.ormos.uk/ef/61/ef612581b7d4b3d69103679868914a0631b4e32f3c195339abbf2afae9e67738.jpg)
 

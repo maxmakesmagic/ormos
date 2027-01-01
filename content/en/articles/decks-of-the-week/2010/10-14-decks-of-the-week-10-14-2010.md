@@ -67,7 +67,11 @@ archive_source:
   sha256: 39d36c462d458ada2aace44cb9ed585f2f062630331d5fa006e0135df7e2a8fe
 render_recovery: []
 ---
+<div class="drop-cap">
+
 S*cars of Mirrodin* has hit the streets and the Limited environment looks much deeper than simply metalcraft vs. infect. Jeremy Neeman [won Grand Prix–Sydney](https://web.archive.org/web/20101014000000/https://magic.wizards.com/en/events/coverage/neeman-shatters-opposition-sydney) on the backs of an aggressive red-white draft deck, defeating Luis Scott-Vargas. The qualifier season for Pro Tour–Paris heated up with two more events featuring one winning decklist running the [Furnace Celebration](https://web.archive.org/web/20101014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Furnace+Celebration+) gambit while the other flexed the might of [Kuldotha Forgemaster](https://web.archive.org/web/20101014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kuldotha+Forgemaster+) and [Venser, the Sojourner](https://web.archive.org/web/20101014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Venser%2C+the+Sojourner). Find a qualifier near you and get your ticket punched to Pro Tour–Paris and the first **Magic Weekend** of 2011!
+
+</div>
 
 *   **Grand Prix–Sydney (*Scars of Mirrodin* Sealed/Booster Draft)**
     *   [Top 8](/en/articles/event-coverage/2010/10-10-grand-prix-sydney-top-8-decklists)

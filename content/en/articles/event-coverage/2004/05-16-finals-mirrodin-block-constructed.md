@@ -43,7 +43,11 @@ archive_source:
   sha256: 25d4a16438b077cd1e7543e4a2b91fc034803e226a3787d4d15a560ba1585d22
 render_recovery: []
 ---
+<div class="drop-cap">
+
 With Bob Maher up one format to none, the Magic Invitational Finals moved to *Mirrodin* Block Constructed. Both players were packing that pile of [Arc-Slogger](https://web.archive.org/web/20040516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc-Slogger)s, [Pulse of the Forge](https://web.archive.org/web/20040516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pulse+of+the+Forge)s, and [Fireball](https://web.archive.org/web/20040516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball)s knows as Big Red. Maher's version splashed green for extra artifact removal, although I wonder how necessary that is. The deck was already good against affinity, and the changes make it worse in the mirror match according to the pundits.
+
+</div>
 
 ### Game 1
 

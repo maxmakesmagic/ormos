@@ -97,7 +97,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 One of the unique challenges about writing for **magicthegathering.com** is that every other week, I have no clue what I'm writing about until My Dark Masters tell me. **Magicthegathering.com** loves its theme weeks, oh yes it does—and so I'll often find myself sitting in a dark room, staring at a blank Word document, waiting for the email to arrive to tell me what my next article will be. 
+
+</div>
 
 There's a small "ding!" as my inbox gets another mail. It's from Scott Johns or Kelly Digges, my editors. 
 
@@ -139,7 +143,11 @@ Here's what they had to say.
 
 *Todd Smith*
 
+<div class="drop-cap">
+
 Hi. I'm Todd. Let me start off by saying I am not the best player in our multiplayer group. In fact, I am way down on the list. You should probably focus on attacking Josh or the Ferrett tonight....
+
+</div>
 
 ....Oh wait. That's my "introducing myself to new players in our group" speech. 
 
@@ -244,7 +252,11 @@ And if you are wondering, yes, I give lessons in losing at **Magic**. If you pay
 
 *Ben Stark*
 
+<div class="drop-cap">
+
 Okay. So you read **magicthegathering.com** and all the other online strategy sites. You keep as close to the cutting edge of the metagame as possible. You tote netdecks to your local FNM every week and walk away with the first-place foil without breaking a sweat, and you try to attend every single PTQ within reasonable driving distance. 
+
+</div>
 
 But a few of your buddies from the card shop are talking about starting up a weekly *casual* playgroup, focusing on large multiplayer games. No sideboards, no entry fee, no rating changes, no Blue [Envelop](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Envelop)e... just a bunch of dudes sitting around a kitchen table, cracking wise and having a great time. 
 
@@ -302,7 +314,11 @@ No deck can answer everything, nor can any strategy be completely bulletproof. A
 
 [![Overtaker](https://i.ormos.uk/4b/fc/4bfc8900a6019cab86c1d22e69e1a0f4d94d550b6dc3b9b4ea5be6e5d5b4d81a.jpg)](https://web.archive.org/web/20070529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Overtaker)
 
+<div class="drop-cap">
+
 Hello, peons! I have come before you to reveal myself as *your ruler*!
+
+</div>
 
 Wow, that was a terrible first impression. Just awful. And the trouble is that I don't get a second chance to leave a first impression. **Magic** is the same way, and the impression you leave with your group can stay with you for a very, very long time.
 
@@ -583,7 +599,11 @@ Finally, remember that each card you play, each deck you play, leaves a lasting 
 
 *Ian Griffith*
 
+<div class="drop-cap">
+
 Chaos multiplayer is not a duel—and if you have the luxury of building decks specifically for chaos, then your chaos-designed decks should be different. How should they be different? Well, a comprehensive answer to this question should address why (and how) chaos is different from a duel. 
+
+</div>
 
 1. *Chaos takes longer.*
 
@@ -661,7 +681,11 @@ Now go kill each other!
 
 *Peter Risser*
 
+<div class="drop-cap">
+
 Here's a dirty little secret I'll share with you: I'd rather not play multiplayer. Ferrett talks about how much he likes "playing people" as much as playing the game, but I'm the complete opposite. I suck at poker and I'm worse at chess. There are too many options, too much player interaction, too much to keep in your head all at once.
+
+</div>
 
 No, I prefer the duel. The head-to-head, the mano-a-mano, the me vs. you. One battle, one opponent, and one highly crafted, finely tuned instrument of destruction. That's how I like it.
 
@@ -705,7 +729,11 @@ So I've been working at it. I'm slowly adjusting my decks, adding in a variety o
 
 *Robert Morris*
 
+<div class="drop-cap">
+
 I've been playing **Magic** for a long time; I started back with *Revised* and got really big into the game with the Rath cycle. (To this day, *Tempest* still stands as probably my favorite expansion.) And during my time as a player, I've gone through several dramatic changes in the way that I play the game, but one thing has always clearly stood out for me: 
+
+</div>
 
 I'm a casual player. 
 

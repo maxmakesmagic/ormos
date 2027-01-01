@@ -88,7 +88,11 @@ render_recovery:
   - Sever the Bloodline
   occurrences: 33
 ---
+<div class="drop-cap">
+
 This deck has the dubious honor of containing the worst card this week.
+
+</div>
 
  ![Corpse Blockade](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Corpse%20Blockade&options=) 
 

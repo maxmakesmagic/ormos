@@ -214,7 +214,11 @@ render_recovery:
 ---
 ### Round 1: Tim Aten vs. Quentin Martin
 
+<div class="drop-cap">
+
 Tim Aten, fresh off his Grand Prix–Chicago win with :B, squared off in round 1 vs. Quentin Martin, perhaps best known for advocating and popularizing the Dampen Thought deck archetype. Tim drafted a black/white deck full of flashy legends (Seizan, Perverter of Truth, Nagao, Bound by Honor, Tatsumasa Dragon's Fang, Sensei Golden Tail) and other assorted gas (Hideous Laughter, Kabuto Moth, Double Rend, Honden of Cleansing Fire, Swallowing Plague) -- more than a match for almost any other deck at his table; well, at least six of them.
+
+</div>
 
 <figure class="card-frame"><a><img alt="Dampen Thought" src="https://i.ormos.uk/51/dc/51dc27ee8b09a7b84cf5f5d644220cb1b29e82caad14f9a9469bd8c4cd1c1c2e.jpg"></a></figure>
 

@@ -120,7 +120,11 @@ render_recovery:
     card text.
   occurrences: 2
 ---
+<div class="drop-cap">
+
 The goal of [The Lexicon](https://web.archive.org/web/20081004190158/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive) is to teach players the meanings of some of the more obscure words we use in card names. While many of the offbeat names (like "Groffskithur") are simply made up, we often dig around dictionaries for real little-used and archaic words for inspiration. Check out these Lexicon entries drawn from *Mirrodin* cards.
+
+</div>
 
 * * *
 

@@ -102,7 +102,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 When aether vortices open up in the sky, it’s pretty common for drakes and dragons to be shown getting sucked up into them. Can you identify which is which? For each one of these four pieces of “unsummoning” art, name the card. *(Click the link below the art to reveal the answer.*)
+
+</div>
 
 ![Unsummon_640](https://i.ormos.uk/db/b6/dbb60bcf0812822498f1fffed0a1721bf65d3eb4d2cd1e98a959b77108387b86.jpg)  
 *Art by Ron Spencer*

@@ -43,7 +43,11 @@ archive_source:
   sha256: 841cc67e1c86ea266a77a89fa573adaa33c54eba9dd305e4ea31053f499c678d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The English National Championships is coming up fairly swiftly and its time to look at the runners and riders who might make a splash at this year's tournament. With a few of the more familiar names absent through a variety of reasons this year's Nationals marks a good opportunity for up and coming players to make a name for themselves.
+
+</div>
 
 So without much further ado let's list some of the names that might be expected to put in a strong performance.
 

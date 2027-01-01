@@ -87,7 +87,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/16/dc/16dc18ae92f46c08ee6fbb9c89904913a39a7e2fef5b5c5a311be892a0808c37.jpg)  
 
+<div class="drop-cap">
+
 Hey there, folks, and welcome back to another delightful Wednesday here at From the Lab. Er, sorry, Thursday. I'm still getting used to the column switcheroo, but I think I'll be fine. I'm traditionally quite bad with that sort of thing, you know. For example, one day at the office I was enjoying the relaxing feel of normal clothes, when a co-worker approached me and said, "It's Casual Friday! Not Casual Tuesday!" Needless to say, just like discovering the little arrow in the FedEx logo, this blew my mind. 
+
+</div>
 
 ![](https://i.ormos.uk/1f/33/1f337d7fb18686b748a402c3321d7eb5ff9ae559b030ee3f4f98bc80a25ba8ce.jpg)
 

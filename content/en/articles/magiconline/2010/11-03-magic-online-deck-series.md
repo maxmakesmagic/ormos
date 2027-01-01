@@ -76,7 +76,11 @@ render_recovery: []
 
 **Bringing Legacy to the Masses**
 
+<div class="drop-cap">
+
 The [Legacy format](https://web.archive.org/web/20101103000000/http://archive.wizards.com/Magic/TCG/Resources.aspx?x=judge/resources/sfrlegacy) allows players to play with cards from the entirety of **Magic**'s rich history. However, with thousands of cards to choose from, creating a deck for this incredibly deep format can be a bit overwhelming. 
+
+</div>
 
 Enter the **Magic Online** Deck Series. The new "Boltslinger" and "Exiler" decks give you exactly what you need to be immediately competitive. Fast enough to give any deck a run for its money, these aggressive decks allow you to jump right into Legacy games and experience this awesome format for yourself. 
 

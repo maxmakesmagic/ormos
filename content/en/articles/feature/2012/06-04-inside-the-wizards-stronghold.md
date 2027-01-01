@@ -68,7 +68,11 @@ archive_source:
   sha256: 226593cee61a24f947ce282dc88f5a344409077b59e3b0044390073ba5f9d6d1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 May 28, 2012
+
+</div>
 
 Dear Diary,
 

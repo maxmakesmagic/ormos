@@ -52,7 +52,11 @@ archive_source:
   sha256: b777596c5c6cf5d66371894114f253644778f66334ce9be251fdc650522f44a9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Waaaay back in 2013, Ryo Nakada battled his way past roughly 1,800 other contenders to take the title at the final Grand Prix of the calendar year, in [Shizuoka, Japan](https://web.archive.org/web/20140110000000/https://magic.wizards.com/en/events/coverage/nakadas-orzhov-army-marches-victory). Congratulations, Nakada-*san*! With his victory, Ryo Nakada will be competing in Pro Tour *Journey into Nyx* in May. If you'd like to go up against him in Atlanta in May, one way to do so is win a Pro Tour Qualifier. This season's format is Standard, so be sure to brush up on the Standard metagame! Find a PTQ near you with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#jou)! Good luck; have fun!
+
+</div>
 
 *   **Grand Prix Shizuoka (Standard)**
     *   [Top 8 Decklists](https://web.archive.org/web/20140110000000/https://magic.wizards.com/en/events/coverage/nakadas-orzhov-army-marches-victory)

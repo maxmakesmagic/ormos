@@ -1252,7 +1252,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 There was an interesting new development on the PTQ scene this past weekend—a couple in fact. I was at [Pro Tour Seattle](/en/events/2004/ptsea04/live-coverage-of-2004-pro-tour-seattle-19) providing some [blog-based coverage](/en/events/2004/ptsea04/event-coverage-daily-mtg-magic-the-gathering), confessing to murder on foreign soil, and—most importantly—collecting PTQ decklists. There were two PTQs, one on Friday and another on Saturday with 84 and 91 players respectively. I posted the Top 2 lists from the Friday event in my blog. Even before the results from Saturday came in I wrote myself a note reminding me to talk about Phil Freneau's list that finished somewhere in the middle of the pack of the first event.
+
+</div>
 
 When the Saturday event results came in I was able to crumple up that note since he won the tournament with it. Not only did he win, he didn't lose a match throughout the tournament. He went 7-0 in the Swiss and swept through the Top 8 in similar fashion. His deck? Blue-green Tooth and Nail or Counter-Tooth. 
 

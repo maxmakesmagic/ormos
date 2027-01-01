@@ -70,7 +70,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Demons don't have to have all the fun - there are plenty of other large black creatures in **Magic** with bad attitudes.
+
+</div>
 
 Take **Desecration Elemental** for example. You can see from the card text that it's an 8/8 Fear for ![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif). But take a closer look at the art by Pete Venters, and you can see the horrible truth of what this creature actually does.
 

@@ -153,7 +153,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Generally speaking, having a more powerful card means paying a higher cost, but sometimes you get more than you would normally pay for. When two different cards -- or two versions of the same card -- have different abilities for the same cost, the more powerful of the two is said to be *strictly better* (for example, compare [Grizzly Bears](https://web.archive.org/web/20031113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzly+Bears) and the strictly better [Wild Mongrel](https://web.archive.org/web/20031113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel)).
+
+</div>
 
 This comes up during the design and development of **Magic** sets, too. While R&D is developing a new card, that card's abilities and costs can change radically, often for the better. In today's Magic Arcana, we take a look at some playtest versions of *Mirrodin* cards that didn't change cost in their final forms, but that R&D made strictly better for that same cost. Thanks, R&D!
 

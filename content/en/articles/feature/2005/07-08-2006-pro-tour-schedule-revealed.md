@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ## Want to win a free trip to Hawaii? Click here to find out how ...
 
+<div class="drop-cap">
+
 For almost 10 years, the Pro Tour has been the crowning jewel of the **Magic** tournament system. This upcoming birthday has led a number of us inside Wizards of the Coast to ask ourselves how we might be able to make it even better. Rather than rest on our laurels, we'd much prefer to make sure that the Pro Tour (and **Magic** in general) will be even more successful in its second decade than it was in its first. Some of those ideas have already been implemented -- the [Players Lounge](/en/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-18), the [Hall of Fame](https://web.archive.org/web/20050708000000/https://magic.wizards.com/en/node/574031), and the [Pro Players Club](https://web.archive.org/web/20050708000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/263), for example. Now in this article I have the privilege of revealing more of our improvements, starting off with making it easier for you to get to the Pro Tour.
+
+</div>
 
 Beginning with this fall's qualifier round (feeding the first Pro Tour stop of the 2006 season), all PTQs in North America, Latin America, the United Kingdom and the APAC region will be switching over to the system already in place in most of Europe -- winners will receive plane tickets to the event instead of travel awards. We found that $250 or $500 just wasn't enough to get many players to most events, so instead we're taking care of your flight arrangements for you. In addition, with four PTs on the schedule now, each PTQ season will be extended by a few weeks so that the overall number of qualifiers each year can be kept constant. Between free airplane tickets and more ways to qualify for each event, hopefully many more players will be able to enjoy our new and improved Pro Tour.
 

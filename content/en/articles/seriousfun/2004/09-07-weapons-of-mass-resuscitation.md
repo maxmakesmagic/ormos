@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ## Previewing Reverse the Sands
 
+<div class="drop-cap">
+
 Eight mana is becoming something of a threshold in multiplayer **Magic**. [Akroma, Angel of Wrath](https://web.archive.org/web/20040907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%2C+Angel+of+Wrath) is arguably the most fearsome creature in the game. (Some might prefer [Verdant Force](https://web.archive.org/web/20040907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Force), which also costs eight.) Massive, game-changing effects like [Insurrection](https://web.archive.org/web/20040907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Insurrection) and [Reiver Demon](https://web.archive.org/web/20040907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reiver+Demon) come out for the same converted mana cost.
+
+</div>
 
 And most importantly for purposes of this article, [Biorhythm](https://web.archive.org/web/20040907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Biorhythm), a green *Onslaught* rare, does some fairly drastic life-tinkering for eight as well.
 

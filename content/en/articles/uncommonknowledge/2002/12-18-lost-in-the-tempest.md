@@ -862,7 +862,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Many people wrote last week correctly guessing (from my Shakespeare quote) that this would be *Tempest* Week here at MagicTheGathering.com. Others expressed concern about me quitting **Magic**. Well, I’m happy to report that it’s the former and not the latter—for now (more on this later).
+
+</div>
 
 Ah, *Tempest*. Those were the days when people couldn’t block (thanks to shadow), spells were used infinite times (thanks to buyback), and people put 2/2 haste, trample, first strike, flying, regenerating, pumpable on the front and back end, sacrificial lambs to draw you a card or make your opponent discard a card into play with a little help from their friends (the Slivers pumping up Mr. Metallic Sliver).
 

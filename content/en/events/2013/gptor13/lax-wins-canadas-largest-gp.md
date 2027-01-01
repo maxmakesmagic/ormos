@@ -247,7 +247,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 It's been a long time coming for Bostonian Ari Lax. The Gold-level pro has been seeking his first Grand Prix title for years, coming close in both Nashville back in 2010, and again in Providence earlier this year. Grand Prix Toronto marks his seventh Grand Prix Top 8, but more importantly, it also marks his first win. 
+
+</div>
 
 Ari Lax navigated a field of 1603 players this weekend, in what became Canada's largest Grand Prix ever held. The field of over 1600 players cut down drastically going into Day Two, until only eight players remained. The Top 8 featured five players who have had multiple Grand Prix Top 8 finishes in 2013, including Hall of Fame member William "Huey" Jensen. However, it was Ari Lax who inevitably took down the whole tournament with an unconventional green-black deck that sported oddball stars such as Bronze Sable and the Loathsome Catoblepas. 
 

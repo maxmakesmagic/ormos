@@ -366,7 +366,11 @@ render_recovery:
   - Goryo's Vengeance
   occurrences: 544
 ---
+<div class="drop-cap">
+
 A deck that can cast Emrakul by turn three? Not just put on the battlefield, but *cast*, getting the extra turn and everything? As always, Modern is full of exciting surprises—I never thought I'd build a deck that could do *this*! 
+
+</div>
 
 ![](https://i.ormos.uk/63/96/6396fcd8330d7b2cd02bece4e61fc510c8b3f2da4ac71490e122cb6d9fdd9bd0.jpg)
 

@@ -138,7 +138,11 @@ render_recovery:
   - Journey of Discovery
   occurrences: 103
 ---
+<div class="drop-cap">
+
 Hello all, and welcome back to the Lab! This week is a glorious theme week, centered upon the plane most in the spotlight these days. Mirrodin has now had five sets dedicated to it, with a sixth on the horizon. As such, it's important to examine the fun tidings contained in each!
+
+</div>
 
 Since its Mirrodin Week after all, I'll share some fond memories I have of the original *Mirrodin* block, way back in the fall of 2003. Back then my primary fellow planeswalker was my **Magic**al buddy Wes. (Happily, we still remain close **Magic**al buddies.) Coming off of the heels of *Onslaught* block (perhaps my favorite block), which was filled with tribal, morph-y, Dragon-y goodness, we were both floored when the upcoming set's major theme was revealed to be artifacts.
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: 0d185cf9f550b85d28e03117c65b26b797cef7223525ab4ad9314e5a0548a501
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The end of August is rapidly approaching, and with it, a lot of great memories are going to be stored away. The [World Championship](https://web.archive.org/web/20130823000000/https://magic.wizards.com/en/events/coverage/youth-served-flash) and [World **Magic** Cup](https://web.archive.org/web/20130823000000/https://magic.wizards.com/en/events/coverage/l%C3%A9vy-du-soleil-en-france) are history, with Shahar Shenhar and France being named champions, respectively. My birthday came and went in subdued fashion. Football (of both varieties) has returned to television. All of these are wonderful things. Yet nothing is quite as wonderful and bittersweet as the feeling that occurs as the lights drop on the last day of Gen Con.
+
+</div>
 
 Hi there, everyone. My name is Nate Price, and I am one of the lead writers for **Magic: The Gathering**'s Pro Tour and Grand Prix circuits. It has been my pleasure to bring you the happenings in the world of **Magic** for close to eight years now, from the Community Cup to the Pro Tour to the World Championship. As a resident of the fine city of Indianapolis, I am also uniquely suited to bring you an insider's view of the goings on during the best four days in gaming (i.e., I can attend Gen Con and sleep in my own bed at night).
 

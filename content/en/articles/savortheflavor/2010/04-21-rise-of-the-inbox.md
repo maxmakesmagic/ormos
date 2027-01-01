@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: f5132a8c3837c44d489c42006002e2040996500d522fc9e559cd186175173cf9
 ---
+<div class="drop-cap">
+
 *Rise of the Eldrazi* is just days from hitting the shelves, and frankly I'm not certain that the shelves are structurally capable of handling it. Here's hoping.
+
+</div>
 
 The set has been generating a lot of great, thoughtful mail. I thought about printing them all out and building a giant printer-paper [Kozilek](https://web.archive.org/web/20100421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek), in hopes that the discussion of *Rise of the Eldrazi* would cause it to lurch to life just like the Golem of legend, but I figured that was too likely to work, causing catastrophic harm to the world until I could build a giant paper [Eye of Ugin](https://web.archive.org/web/20100421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Ugin) and a kajillion origami hedrons, so I decided just to do a mailbag column instead.
 

@@ -76,7 +76,11 @@ render_recovery:
   - Devouring Greed
   occurrences: 25
 ---
+<div class="drop-cap">
+
 Welcome back to the second Draft at table 1 of GP Paris! Giuseppe Reale drafted a Green/White deck in pod 1 in the first draft and used it to sweep his three opponents while dodging the two Black decks sporting several Nezumi Cutthroats. Right now he is almost guaranteed to be in the top 8 as he only needs to draw one of the remaining three rounds. Trailing him are three players with 11-1 records: Raphael Levy, Marcio Carvalho and Bastien Perez. The other four remaining players - Arnost Zidek, Davide Fenu, Julien Goron and Yoan Malmont - are sitting at 10-1-1. The cut for top 8 is either going to be 13-2 or 12-2-1 with good tiebreakers. That means those eight players are all in a really good position to make it, but at least two of them, probably even three or four, are going to fall behind. ![](https://i.ormos.uk/ad/00/ad00507f43018ce9b5008194f96f92322ddf30413a88c90c4754409568abc15f.jpg)
+
+</div>
 
 The seating for the draft was the following:
 

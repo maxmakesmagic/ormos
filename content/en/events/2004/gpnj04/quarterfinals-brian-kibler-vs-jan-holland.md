@@ -83,7 +83,11 @@ render_recovery:
   - Wayfarer's Bauble
   occurrences: 52
 ---
+<div class="drop-cap">
+
 Jan Holland was an unexpected player with an even more unexpected deck. The German player came to the New York area to visit with a friend and decided to play in the conveniently scheduled Grand Prix here in "lovely" nearby Elizabeth, NJ. His deck was a cog deck with Auriok Salvagers, Spellbombs, March of the Machines, and Trinket Mages to search up tasty Engineered Explosives.
+
+</div>
 
 Brian Kibler is practically a fixture of Grand Prix Top 8s and the same can be said of his deck. This was his ninth such appearance for Kibler and he was piloting one of FIVE Vial Affinity decks in the Top 8 of this tournament. He was not sure what to make of the match up. "I can tell you seventy cards in any other player's deck in this tournament. I had no idea what he was playing until they showed us the deck lists. I can honestly say I have never tested against Trinket Mage." He did concede, "I have tested with it--a little. But never against it."
 

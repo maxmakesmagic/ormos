@@ -60,7 +60,11 @@ archive_source:
   sha256: 0d95cdeea34ac069939d6bb936e9c012731c2210d6dc9ac0b0a7c99fcc4619c2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The Premier Event Invitation Policy for **Magic: The Gathering** has been updated. The update contains a number of clarifications to existing policies as well as other additions based on previously announced **Magic Online**\- and Grand Prix-related items. The policy can be viewed [here](https://web.archive.org/web/20130409000000/http://www.wizards.com/wpn/Document.aspx?x=Magic_The_Gathering_Premier_Event_Invitation_Policy). 
+
+</div>
 
 ### Section 5—Planeswalker Points-based Invitations and Byes
 

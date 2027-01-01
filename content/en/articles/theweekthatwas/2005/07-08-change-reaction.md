@@ -78,7 +78,11 @@ render_recovery: []
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <p>&#10;        <b>PRO TOUR-LONDON PREVIEW</b>&#10;        <br> Brian David-Marshall scans the <i>Champions-Betrayers-Saviors</i> Limited scene for a <a href="/en/events/2005/ptlon05/pro-tour-london-preview">look at what to expect at Pro Tour-London</a>, where the complete <i>Kamigawa</i> block will be in action for the Booster Draft event.</p>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Thursday morning was a sobering reminder of the state of the world in which we live. Anxiety levels ran high early in the day as people worried about the players and personnel that were still unaccounted for as the horrible news of the London bombings began to sift through the various news outlets. While there were flight delays, three-hour taxi rides, and long walks across great expanses of city to make it to player registration, we're all thankful that there were no injuries within our small corner of the world. 
+
+</div>
 
 By the afternoon, everyone was ready to put the nastiness behind them and get down to the business they came here for in the first place – playing **Magic**. At the Last Chance Qualifier, 119 players registered for four remaining opportunities to qualify for this weekend's Booster Draft Pro Tour. Players already qualified for the event found other ways to occupy their time, since most sight-seeing was out of the question.
 

@@ -93,7 +93,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Normally by the time a Prerelease weekend ends, I'm seeing the new cards in my sleep. But before we dive into post-Prerelease discussion, some explaining is in order…
+
+</div>
 
 You see, I had a busy weekend. My good friend and former Neutral Ground columnist Toby Wachter was in town with his lovely girlfriend and I finally got to meet the much-ballyhooed – and rightfully so – Maureen. Ted Knutson also came up to the greater metropolitan area for the weekend for the New York **Magic** experience. He got to have sushi with Finkel but sadly there was no Toro and no Jon-drafting to be had. He did get to take part in a Neutral Ground session that served as an appetizer to the *Coldsnap* Midnight Prerelease, though.
 

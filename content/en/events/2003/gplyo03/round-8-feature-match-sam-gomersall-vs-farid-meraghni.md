@@ -81,7 +81,11 @@ Sam won his local 8 player booster draft last week and netted a very nice set of
 
 ### Game 1:
 
+<div class="drop-cap">
+
 Sam won the toss and choose to play.
+
+</div>
 
 ![Farid Meraghni](https://i.ormos.uk/4c/f1/4cf15e7b69df2e230cfe34493efef87301f829bb9eabd0620236d5912a1e3926.jpg "Farid Meraghni")
 

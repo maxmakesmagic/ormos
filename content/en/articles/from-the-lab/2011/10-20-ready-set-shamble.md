@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Welcome back to the Lab, surfers of the web. Thanks once again for stopping by my little corner of cyberspace. This week has thus far been dedicated to the undead, a term that seems to encompass all sorts of horrific beings. Zombies, vampires, horrors, oh my! Naturally, I'm going to be at my restrictive best and pick one of these tribes to examine today. Since I've been chomping at the bit to play around with the Zombies of *Innistrad*, I'll go with them. (And today's title gives it away, I guess.)
+
+</div>
 
 So, zombies. To me these nightmarish bags of flesh have always been compelling as "villains," although their lack of conscious thought and motivation (other than eating you) makes them almost pitiable. Especially when a member of your traveling band of survivors (heading across a blasted landscape with no real destination or hope, of course) falls victim to a bite. Sure, your group could bust out a kickass action scene and kill loads of those... things... but when you've all escaped, that one person is no less doomed. It's these sinking twists and moral weights (and kickass action scenes, as noted above) that have populated my DVD shelf with lots of zombie movies.
 

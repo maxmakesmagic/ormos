@@ -71,7 +71,11 @@ archive_source:
   sha256: cc2a3ffa1e100a9cdcfe8db4cdb82c931790f8602da5c1d4eda2d63bbd02a89a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hey there! Do you prefer to learn about new sets via the magic of video? Then prepare to receive good news, because we made these *Rise of the Eldrazi* videos just for you!
+
+</div>
 
 Take it away, Bill and Sam!
 

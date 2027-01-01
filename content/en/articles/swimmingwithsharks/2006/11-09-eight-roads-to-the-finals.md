@@ -1472,7 +1472,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The Finals: If you haven't heard of it, the Finals is Japan's most prestigious invitation-only event of the year. Like a mini-premiere event, sort of the Japanese All-Star Game, the Finals only allows a select few (108 last year, 94 in 2004) to participate... and when the smoke clears, what a select few they are!
+
+</div>
 
 ![](https://i.ormos.uk/82/9d/829d092624928f20c44a5019bf58fc5ae005ecdbe4abfab14a8a4a0aa10d6a50.jpg) Last year's The Finals finals was a battle between [Pro Tour - Kobe](/en/events/2004/ptkob04/live-coverage-of-2004-pro-tour-kobe) (the *other* Pro Tour - Kobe) Champion Masahiro Kuroda, with his tuned Eminent Domain deck, and Level 6 Mage Shuuhei Nakamura and his post-Worlds Hattori-Hanzo Tron. In the deciding match of the 2005 event, Kuroda's mana control was perfectly keyed to disrupt the center of Nakamura's core advantage - the UrzaTron - and turned it into a virtual mirror match...one where Kuroda had all the card advantage. The Finals in 2005 featured a star-studded Top 8 of Pro Tour Champion Shuu Komuro, Grand Prix dominator Masahiko Morita, and rogue flagbearer Akira Asahara. The coolest thing? Both Morita and Asahara played 240+ card Battle of Wits decks featuring lone copies of Wandering Ones!
 

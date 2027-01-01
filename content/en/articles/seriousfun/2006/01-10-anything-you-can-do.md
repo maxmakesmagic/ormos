@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ## The latest card – and mechanic – to keep multiplayer opponents on their toes.
 
+<div class="drop-cap">
+
 To start, I would like to inform the gentle reader that if you would like to make a copy of this article, you may automatically create a link by paying ![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg) as you read this.
+
+</div>
 
 ![](https://i.ormos.uk/9d/e7/9de7c07702f5b87ee4390d0b87ba926f9d6c4edb7133b19e34b79a76707ed6b0.jpg)
 

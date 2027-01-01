@@ -108,7 +108,11 @@ render_recovery:
   - Click here
   occurrences: 2
 ---
-Ifyou haven't yet read [the official announcement today](https://web.archive.org/web/20080602000000/https://magic.wizards.com/en/node/610616), there are some big changes coming to **Magic** with the *Shards of Alara* expansion. For this column I'll be walking you through what each of these changes means and why we feel they are important for the game.
+<div class="drop-cap">
+
+If you haven't yet read [the official announcement today](https://web.archive.org/web/20080602000000/https://magic.wizards.com/en/node/610616), there are some big changes coming to **Magic** with the *Shards of Alara* expansion. For this column I'll be walking you through what each of these changes means and why we feel they are important for the game.
+
+</div>
 
 ### The Play's the Thing
 

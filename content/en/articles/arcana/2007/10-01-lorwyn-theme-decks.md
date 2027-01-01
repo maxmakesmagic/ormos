@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
-The[*Lorwyn* release events](https://web.archive.org/web/20071001000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/releases) are coming up in less than two weeks! At that time you'll be able to pick up one of five *Lorwyn* theme decks. They're prebuilt and ready to play, and each one is built around a tribe of *Lorwyn*. They're not only chock full of tribal synergies, but also feature a few other surprises. You may or may *not* want to share these decklists with your friends before the release events! 
+<div class="drop-cap">
+
+The [*Lorwyn* release events](https://web.archive.org/web/20071001000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/releases) are coming up in less than two weeks! At that time you'll be able to pick up one of five *Lorwyn* theme decks. They're prebuilt and ready to play, and each one is built around a tribe of *Lorwyn*. They're not only chock full of tribal synergies, but also feature a few other surprises. You may or may *not* want to share these decklists with your friends before the release events!
+
+</div>
 
 ### Elvish Predation
 

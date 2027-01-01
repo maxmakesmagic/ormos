@@ -68,7 +68,11 @@ archive_source:
   sha256: b09945725024cb76be5645f1142c64206a72d4b2f425ed3c09afbefdda9e58e0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Did you attend a *Return to Ravnica* Prerelease last weekend for your first chance to check out the new cards? If not, now is your chance! Beginning today, *Return to Ravnica* is available for purchase all across the world. Until the end of the current season, all physical PTQs will conduct their Sealed and Draft events with cards from *Return to Ravnica* instead of ***Magic** 2013*. Find out more about the Pro Tour *Gatecrash* PTQ season [here](/en/events/2012/gatecrash13-qualifiers/qualifiers-for-pro-tour-gatecrash). Check out the Top 8 decklists from recent PTQs (including those on **Magic Online**)! Enjoy! 
+
+</div>
 
 *   **Pro Tour *Gatecrash* Qualifier Season (Standard)**
 

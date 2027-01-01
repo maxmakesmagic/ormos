@@ -84,7 +84,11 @@ render_recovery:
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>What is Oracle?</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>&#10;                    <b>Magic</b> is a game made up of over 10,000 interchangeable pieces—the cards. Over the years, we've felt the need to update the wordings of older cards, whether because we've introduced a new keyword, or a card was printed with a mistake, or we have a clearer wording for what a card does, etc. Rather than sneak into your room at night and change your cards with a magic marker, we keep a database of the &quot;modern wordings&quot; (what the cards would say if we printed them today) of every tournament-legal card ever printed. These wordings are considered the official wordings of the cards, and accurately reflect their functions.</p>&#10;                  <p>You can access a card's Oracle wording by looking it up in <a href="https://web.archive.org/web/20090129000000/http://beta.gatherer.wizards.com/pages/default.aspx">Gatherer</a>.</p>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 C*onflux* previews are in full swing, and the Prerelease is just days away, which means it's time for me to pop my head in and tell you all about the minor wording updates happening to *Arabian Nights* cards. I always said that my greatest strength was my ... um ... y'know ... timing. This article will detail all the changes that are being implemented in the Oracle card database and the Comprehensive Rules.
+
+</div>
 
 These updates happen *only* when a new set is released, so corrections or improvements that have come to our attention over the past few months are being implemented now. In addition, some rules changes are necessary to make the new cards work.
 

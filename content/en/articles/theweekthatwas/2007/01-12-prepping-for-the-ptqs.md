@@ -93,7 +93,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 [](/en/events/2007/yokohama07ptq/pro-touryokohama-qualifying-season-top-8-decklists-22)Manufacturers of packages of sleeves that come in quantities greater than 50 can finally pay their employees. After what seemed like season after season of Limited PTQs, the [Extended season for Pro Tour–Yokohama](/en/events/2007/yokohama07-qualifiers/pro-touryokohama-07-qualifiers) got under way this past weekend. As with every Constructed season you can rely on the Tournament Center for the most accurate snapshot of the past weekend’s metagame with Top 8 decklists from around the world. 
+
+</div>
 
 As of this writing there were only two sets of decklists submitted for the first weekend, but hopefully when we commence our organized campaign of shaming tournament organizers to do the required data entry it will fill up quickly. I took the opportunity this week to get to know the winners from Charleston and Minnesota and find out about their decks, their experiences, and their approach to the tournament.
 

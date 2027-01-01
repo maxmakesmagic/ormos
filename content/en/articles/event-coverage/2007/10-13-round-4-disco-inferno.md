@@ -43,7 +43,11 @@ archive_source:
   sha256: 8122cb0df58d2a515fb2e2d137aba3528e5931d60a71abd05c5f1fd4bc2ec359
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The players shook hands, wished each other good luck, and proceeded to go on with their match. Fujita won the die roll, and off they were. Both players had picked the aggro side of the deck argument, Fujita with Goblins and Raphael Levy with an update of his "[Gaea's Might](https://web.archive.org/web/20071013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Might) Get There," or more simply, Domain Zoo. The deck had already carried him to back-to-back Grand Prix wins in Dallas and Singapore. The question now was: Would the deck still be good? Raphael thought as much, including the obvious [Tarmogoyf](https://web.archive.org/web/20071013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) update. Fujita, meanwhile, was going aggressively red, with Goblins and a black splash being his weapon of choice.
+
+</div>
 
 ### Game 1
 

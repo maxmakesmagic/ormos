@@ -76,7 +76,11 @@ archive_source:
   sha256: 9c198f2f90efa2c23f3894a7da1df4991db8ed13c9650f2f53807f819127be69
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In some Draft formats, you will find obvious linear strategies to pursue. For example, in *Scars of Mirrodin* Limited, you could attempt to draft an infect deck or a metalcraft deck. And while there were certainly a lot of subtle interactions you could take advantage of when you were drafting those decks, you could go a long way toward drafting a successful deck by simply taking the best infect creature or artifact (respectively), out of most packs.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/li/li204_arctic.jpg)
 

@@ -82,7 +82,11 @@ render_recovery:
   - Neurok Familiar
   occurrences: 45
 ---
+<div class="drop-cap">
+
 Osyp figured himself for a large favorite in this match. He has double Icy and Crystal Shard - three broken artifacts to take control of the match. However, Rob did have a few answers in Annul, Goblin Replica, and Echoing Ruin.
+
+</div>
 
 Osyp mulliganed to start the first game, having only one land in his opening draw. He kept his second hand of Island, Swamp x2, Irradiate, Nim Shrieker, and Echoing Truth. Rob kept his initial seven.
 

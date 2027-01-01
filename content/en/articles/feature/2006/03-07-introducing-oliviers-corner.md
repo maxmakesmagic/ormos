@@ -60,7 +60,11 @@ archive_source:
   sha256: 2635f1f6665a1a740dd2b3e651767a61db95dcffd447bbae517f141c88392728
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to this new page, dedicated to you, the **Magic** community in Europe!
+
+</div>
 
 Why is it called Olivier’s corner? It’s probably not necessary to introduce Olivier Ruel, a well known Pro Player you might have bumped into as he seems to be everywhere **Magic** is being played.
 

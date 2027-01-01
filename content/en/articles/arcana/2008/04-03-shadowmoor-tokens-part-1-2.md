@@ -76,7 +76,11 @@ archive_source:
   sha256: 718f6c8acc108a502aaa50c14ea8bb5a4ef232e861a4538aba5017faa13d5a48
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The previews for *Shadowmoor* are going pretty well so far, don't you think? But so far we've only previewed the *cards.* How about some tokens?
+
+</div>
 
   
  ![](https://i.ormos.uk/48/da/48da068d7eabce841404f8a0e00c86d389c7ce6999d6975fb1c8339739fd4d30.jpg)

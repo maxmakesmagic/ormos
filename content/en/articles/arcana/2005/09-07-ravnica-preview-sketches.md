@@ -81,7 +81,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 You've only seen four *Ravnica: City of Guilds* preview cards this week, and already we're clamoring to show you their cool full-size art and the sketches that went into their creation.
+
+</div>
 
 On Monday you saw **[Agrus Kos, Wojek Veteran](/en/articles/feature/2005/09-05-life-in-the-big-city)**, a heroic investigator from the red-white Boros Legion. Here's the art behind it, by Donato Giancola.
 

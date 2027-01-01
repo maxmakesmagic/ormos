@@ -86,7 +86,11 @@ render_recovery: []
 ---
 [![Surge_of_Thoughtweft](https://i.ormos.uk/38/53/3853f37f69b11444ba7f927851e843be8b88af72a83182a633d10a9caeeba1a4.jpg)](https://web.archive.org/web/20071106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Surge%2Bof%2BThoughtweft)
 
+<div class="drop-cap">
+
 This week posed a terrible dilemma for me. You see, it's Kithkin week here at **magicthegathering.com**, and I'm not a fan. After going Kithkin whenever the opportunity presented itself in the many drafts that I've done since *Lorwyn*'s **Magic Online** release, I can safely conclude that they're weak. I can feel the build-up of public outrage, but quell yourselves, readers! Kithkin have two problems. First off, they do not work well together as a tribe and, secondly, all the cards that do work as a tribe are not very good. I will go into both of those statements in more detail later.
+
+</div>
 
 Kithkin are also, unfortunately, white's main tribe. This is a dire reflection on the colour as a whole. All the Merfolk cards, despite seeming to have white mana symbols on them, are in fact blue cards. The white Treefolk don't really add anything to a tribe I consider weak to begin with. This means the colour has a problem, making it the worst in *Lorwyn* (Merfolk cards aside).
 

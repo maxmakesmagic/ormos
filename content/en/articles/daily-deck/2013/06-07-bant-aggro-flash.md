@@ -102,7 +102,11 @@ render_recovery:
   - Unflinching Courage
   occurrences: 36
 ---
+<div class="drop-cap">
+
 Gerry Thompson's really been helping me with my homework this week, and this is another sweet deck he directed my attention to (something he's always good for, really).
+
+</div>
 
  ![Experiment One](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Experiment%20One&options=) 
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: b828fd0b522d3e4bc2c2e17958010e5ccfe23369aa87f185724c0a8a97d9545a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Here in our little corner of the Pit, the **Magic** web team has a full archive of *The Duelist*, the print magazine that kept **Magic** players up-to-date in the days of yore. Although we've reprinted articles from its pages now and then, the vast majority of that information remains in, well, exile.
+
+</div>
 
 Looking through the oldest *Duelist* issues, it's fascinating (at least for those who weren't around at the time) to watch both players and Wizards of the Coast grapple with the concepts and questions that would shape the game. Some of these things now seem quaint or strange; others are shockingly prescient about the course the game would take. 
 

@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: ed3095fb2e8819820a19fdb9878d87c2af676e0670dfba2069422bae1acb86d5
 ---
+<div class="drop-cap">
+
 Every time a new set comes out there are going to be a bunch of cards that challenge the way you think about **Magic** both inside and outside of games. *Zendikar* and *Worldwake* have both put a strong emphasis on lands, and that has been reflected in the way that we build our decks and craft our plays throughout games. In past Limited formats, the default would often be to play your excess lands unless you had a good reason not to, like a [Merfolk Looter](https://web.archive.org/web/20100209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter) or a [Wild Mongrel](https://web.archive.org/web/20100209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel) or some other card that allowed you to utilize extra cards in your hand for a significant effect. But in *Zendikar* Limited, the default is to hold your excess lands in anticipation of future landfall triggers. 
+
+</div>
 
 ![](https://i.ormos.uk/a1/e4/a1e4260e6405fd535d2ddb1e66b0a9c1803b97e5e01771e6de414663de5c3612.jpg)  
 

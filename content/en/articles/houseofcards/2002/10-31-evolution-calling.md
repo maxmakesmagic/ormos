@@ -837,7 +837,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Some prerequisite reading is needed for today's article. First, check out Bennie Smith's *Onslaught* [preview](/en/articles/singlecardstrategies/2002/09-27-scs-artificial-evolution) of Artificial Evolution. Bennie's article is an excellent foundation for the fun tricks involved with Artificial Evolution. When you're done there, read the results from [Deck Challenge 3](/en/articles/houseofcards/2002/10-17-an-onslaught-of-decks). Then, you'll know why I'm discussing Artificial Evolution today, and why I'm featuring decks made by readers. It'll take some time to plow through both of those articles, but I'll be waiting here for you when you're finished.
+
+</div>
 
 <figure class="card-frame"><a><img alt="Artificial Evolution" src="https://i.ormos.uk/63/ed/63eda4eed737350967b4c9e008a5d08fe9b749f4ad6dee1d6ac1631e2973998d.jpg"></a></figure>
 

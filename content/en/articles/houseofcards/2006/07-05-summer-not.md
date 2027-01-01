@@ -680,7 +680,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Whew, is it still Summer? My armpits tell me it is, but I thought I'd get a second opinion. I hope everyone had a good weekend. I know I did. When I wasn't talking to my armpits, I was celebrating Canada's birthday. The party was fantastic: I came second in the maple syrup chugging contest, third in the canoe race, and my Pierre Elliot Trudeau chainsaw-sculpture earned me the Most Improved Chainsaw Sculptor Award (which is very prestigious where I come from). Later on, I tried to sculpt some **Magic** decks with a chainsaw, with much less success. Eventually, I used ***Magic** Online* instead. Here's what I came up with.
+
+</div>
 
 ### The Swamp's the Thing
 

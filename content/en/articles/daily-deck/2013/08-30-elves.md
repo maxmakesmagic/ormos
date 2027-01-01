@@ -96,7 +96,11 @@ render_recovery:
   - Wellwisher
   occurrences: 37
 ---
+<div class="drop-cap">
+
 I've always had a [soft spot for Elves](/en/events/2008/ptber08/lsv-elves-equals-champion), and I have gotten good feedback on [the last](/en/articles/daily-deck/2013/08-22-an-enchanting-dream) few [Pauper lists](https://web.archive.org/web/20130830000000/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/1283) I've put up, so when I saw a ten-Forest Elf deck, I knew I had a winner. This is more of a beatdown Elves list than a combo list, but the Gitaxian Probes, Manamorphoses, and ten lands do indicate that a certain combo element is present. 
+
+</div>
 
  ![Elvish Visionary](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Elvish%20Visionary&options=) 
 

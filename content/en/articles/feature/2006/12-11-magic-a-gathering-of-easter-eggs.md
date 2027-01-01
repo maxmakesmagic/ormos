@@ -90,7 +90,11 @@ archive_source:
   sha256: 06c25712d4e3b9cbae01657c99c3bfafc554440f3fd37b335d81a9b81e63bf9b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 To the fighting game aficionado, it's the unlockable secret character. In software tech-writer lingo, it's the undocumented feature. Audiophiles know it as the hidden track at the end of the CD. It's the Easter egg, and it's in just about every entertainment medium. *Magic* is no exception; at its core, the Easter egg is as crucial to the creation of a *Magic* card as the cardboard. Secrecy yields surprise, which generates fun, which encourages fandom – and that progression is the key to what makes *Magic* more than a game, and greater than the sum of its parts.
+
+</div>
 
 We'll look at some examples of *Magic's* Easter eggs in action, and then I'll wrap up with why they're so important. But first, let's be sure we're straight on what we mean by “Easter egg” in this context.
 

@@ -63,7 +63,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 L***ejos del mundo metálico de Mirrodin, en una lejana esquina del multiverso, se encuentra Kamigawa, un mundo que se enfrentó en una guerra contra sus propios dioses.***
+
+</div>
 
   
 

@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Some combos are sneaky. They slip through the cracks of card evaluation with ease, moving like liquid into the shady corners of the ever-entangling threads that make up **Magic**. Like a swiftly thrown dart hitting the bull's eye, these combos smack the table and resonate. Not surprisingly, I enjoy discovering these combos on my frequent walks through the infinite.
+
+</div>
 
 Whenever a new set comes out, I try to read the Card Image Gallery many times, and draft the set if I can, to assimilate the existence of these new **Magic** cards in my mind's eye. Then, when I get to build decks every week, I use the new set as essentially jet fuel. I usually sputter out just as a new release hits (creating an interesting and sanity-bending roller coaster effect). At this point, I'm still riding on *Innistrad*'s waves. In fact, I've been sitting on some of these deck ideas for a while, since the last two nontheme weeks were devoted to contest results ([Part 1](/en/articles/from-the-lab/2011/09-29-magic-words-part-1), [Part 2](/en/articles/from-the-lab/2011/10-13-magic-words-part-2)). (By the way: Y'all want another contest? I love running them, because sifting through the numerous submissions is *sooooo* worth two weeks of getting to copy and paste—I mean, because reader participation is something this website strives for! Is that better?)
 

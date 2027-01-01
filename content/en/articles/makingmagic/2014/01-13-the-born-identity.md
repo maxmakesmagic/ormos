@@ -101,7 +101,11 @@ archive_source:
 render_recovery: []
 display_title: The <i>Born</i> Identity
 ---
+<div class="drop-cap">
+
 Welcome to the first week of *Born of the Gods* previews. *Theros* was just the first set in the block and this week we're going to kick off talking about the second. I have a design team to introduce, a brand-new expansion to explain, and a preview card to show off, so let's not waste any more time and get to it. 
+
+</div>
 
 ### *Born* and Raised
 

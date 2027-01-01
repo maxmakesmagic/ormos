@@ -60,7 +60,11 @@ archive_source:
   sha256: 2d410b43bbe5b6bac137ae5562c992693a55e389359588f3830b4699c60fc924
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You look like someone who would like to see the *Innistrad* Fat Pack. Right? Sure!
+
+</div>
 
 ![Innistrad Fat Pack](https://i.ormos.uk/45/e3/45e3b37e097df6800b8ac1d329bfb371dcc10312f183b9578bb7fb6f9a8fbe94.jpg)  
 

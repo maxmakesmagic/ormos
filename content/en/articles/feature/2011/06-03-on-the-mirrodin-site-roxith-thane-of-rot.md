@@ -60,7 +60,11 @@ archive_source:
   sha256: 09a9edc8befc179eacacda0fdd51150bf96cc7590afd4b7b9980362399fb00b2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to "On the Mirrodin Site," where we show off highlights from the [Mirrodin Site](https://web.archive.org/web/20140223104428/http://www.wizards.com/magic/mirrodin/). For months, Mirran and Phyrexian characters have been providing [field reports](https://web.archive.org/web/20140223104428/http://www.wizards.com/magic/mirrodin/#blogs) about the progress of the war. This week, we're going to share the entire story from one of the reports: Roxith, Thane of Rot.
+
+</div>
 
 ![](https://i.ormos.uk/58/18/58181d390f0c6181362424b70ef9b3637545293a07e6b4c99fbaeb86241f981a.jpg)  
 

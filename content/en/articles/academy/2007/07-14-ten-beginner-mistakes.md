@@ -222,7 +222,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 **Hello and welcome to Magic Academy!** This week we'll be looking at some common beginner mistakes, and how to avoid them.
+
+</div>
 
 <figure class="card-frame"><a><img alt="Miscalculation" src="https://i.ormos.uk/ad/ac/adac973fce989f0dc9bfd2a3192a313d46f1e4b3211046ff224c6676651e0a98.jpg"></a></figure>
 

@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 1dbe8254ec213e182779bf27df3478016a35fd9a46e9373775f3594fb7ee370e
 ---
+<div class="drop-cap">
+
 It is pretty rare that I get to write on-theme with the rest of the regular columnists, but as I prepared to write about this year's winners of the Player of the Year and Rookie of the Year trophies I could not avoid the theme even if I wanted to. Neither Player of the Year winner Owen Turtenwald nor Rookie of the Year winner Matthias Hunt came out of the very first event of the 2011 season with a win, but for each of them it was crucial step along the way to winning their respective trophies.
+
+</div>
 
 ![](https://i.ormos.uk/f9/9e/f99e9a9d3c6a1d2420eada2e123cc6abea4a7b2f7c5947e92803e3be0a880153.jpg)[![](https://i.ormos.uk/4b/b4/4bb4bddab2ce635541e9d126179678afbafeb42ccc3186be8f8db7b3c785a7a3.jpg)](https://web.archive.org/web/20111202000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/welcome)  
 

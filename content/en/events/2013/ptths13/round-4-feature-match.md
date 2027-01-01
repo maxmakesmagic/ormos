@@ -130,7 +130,11 @@ vs.
 
   
 
+<div class="drop-cap">
+
 Sweden's Joel Larsson has been making a name for himself ever since he burst onto the scene. Though he's still 21, he has four Grand Prix Top 8s and a Pro Tour Top 8 to his name. At this Pro Tour, his blue devotion deck strays from many other decks. Rather than staying mono-color, or adding white, Larsson' Dark Skies adds the value of black with Thoughtseize, Doom Blade, and friends (though he personal prefers to call the deck, "Merfolk in De Skies"). Larsson was also more devoted than other blue players with his devotion. Rather than staying at eight Flying Men (Judge's Familiar and Cloudfin Raptor) Larsson also added Galerider Sliver, which could not so incidentally give Mutavault flying. The deck plays great against Selesnya and Junk decks. And though Supreme Verdict and Jace, Memory Adept are still a problem, the counters and discard can disrupt just long enough to allow Larsson to steal a win. 
+
+</div>
 
 However, he was going up against a deck and a person from which it would be hard to steal anything. Bram Snepvangers and his Orzhov Midrange deck were Larsson's proverbial monsters. A Hall of Famer with the same amount of Pro Tour top finishes as Larsson has Grand Prix top finishes. Certainly Larsson had played imposing figures like Snepvangers before, still early in his **Magic** career, Larsson can't be too used to beating Hall of Famers quite yet. Snepvangers is playing an emerging white-black archetype that uses Underworld Connections and early disruption to power into a strong mid- to late-game with Desecration Demon, Alms Beast, and Obzedat, Ghost Council. 
 

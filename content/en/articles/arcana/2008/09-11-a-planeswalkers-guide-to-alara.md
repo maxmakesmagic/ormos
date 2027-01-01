@@ -68,7 +68,11 @@ archive_source:
   sha256: 4402b2350d9498178263e432d4cd52a72feacd15b76a9196edd3f6f164329fd3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We'd like to take a moment to introduce you to the authors of *A Planeswalker's Guide to Alara*. You might know them already. Say hello to Doug Beyer and Jenna Helland!
+
+</div>
 
 ![](https://i.ormos.uk/89/3a/893a45d0393807fa97520c4ab7a4b42d4488bae4bb818958769d3fceebb03807.jpg) 
 

@@ -83,7 +83,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Let's face it, my Internet face time is a shallow attempt to immortalize myself in the neverending fame known as Google searches. As a writer and as an insecure person, I continually strive to create a permanent marker on the world that will live on long after I cease to do the same. Will my [Riftstone Portal](https://web.archive.org/web/20030828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftstone+Portal)-[Nantuko Monastery](https://web.archive.org/web/20030828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Monastery) deck still be an active topic of conversation well into the next millennium? The odds are only 50-50. But today, I can truly say that all of my decks are legendary.
+
+</div>
 
 That was a long walk for a short joke.
 

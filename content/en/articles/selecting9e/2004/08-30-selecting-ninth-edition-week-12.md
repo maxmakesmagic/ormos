@@ -126,7 +126,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 As we work our way through the nearly *ten thousand* Flavor Text submissions, we're getting down to just the last couple votes at this point, so let’s get right to it! Last week’s card vote was Weird Harvest against Animal Magnetism. 
+
+</div>
 
 ![](https://i.ormos.uk/ab/29/ab29222ab9a3e28f2a10d44a40cfbd1da1849cc01ad8b69a1495009628743c48.jpg)  
 **Weird Harvest wins it!**  

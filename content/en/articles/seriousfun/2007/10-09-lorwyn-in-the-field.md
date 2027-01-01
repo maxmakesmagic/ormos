@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 *Lorwyn* is out! Well, not really. We all have a handful of cards from the Prerelease, and a [handy-dandy spoiler list](/sets/lorwyn/spoiler) from Wizards, but in terms of actual *Lorwyn* most of us have very little. Certainly not enough to build a deck with yet.
+
+</div>
 
 ....*Unless*, of course, you have a playgroup that says, "Hey, Ferrett writes for **magicthegathering.com**. We should let him get away with testing with badly scrawled proxies to find out how good the new cards are!" And thankfully, I *do* have that. 
 

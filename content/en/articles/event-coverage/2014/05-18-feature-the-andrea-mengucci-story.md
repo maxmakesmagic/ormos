@@ -43,7 +43,11 @@ archive_source:
   sha256: d2993195406026dca4d57fecd4612527c237430126b98087b0c2842eb75cf32e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 One of the most exciting stories from this Pro Tour was the stalwart fixture in the feature match area throughout Friday: Andrea Mengucci and his heroic stand as King of the Hill. After defeating the Pro Tour *Born of the Gods* champion, the No. 11 Ranked Player Shaun McLaren, in the very first round, Mengucci defended the throne for six more rounds. It took Pro Tour Hall of Famer and eventual Pro Tour *Journey into Nyx* Top 8 player Patrick Chapin to topple Mengucci from the throne. 
+
+</div>
 
 The story might have ended there: An incredible Day One run followed by average performance on Day Two to find a Top 100 – maybe better – final result. Mengucci, however, remained a contender for Top 8 by continuing to win. Midway through Day Two he even managed to steal back the King of the Hill title by defeating another Pro Tour *Journey into Nyx* Top 8 player, the No. 2 Ranked Player Reid Duke. While his second reign wasn't long, Mengucci had proven his meddle and might weren't just in passing. 
 

@@ -84,7 +84,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Practically the first *Shadowmoor* card everyone saw (when they first opened the [Preview Booster](https://web.archive.org/web/20080420232904/http://www.wizards.com/default.asp?x=mtgcom/preview/SHMPack)) was the Demigod of Revenge:
+
+</div>
 
 ![Demigod of Revenge](https://i.ormos.uk/1c/82/1c8296c87538e17a86238c67d3aa8ba917eb8f83e380b2e67e24a2b24ebe4b56.jpg)  
 ![Click on the Promocorder](https://i.ormos.uk/eb/e0/ebe065eed18d35eca8c98e4261b6447d7448d06fc5a82d7858c18f1da4b3b53e.jpg)

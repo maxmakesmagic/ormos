@@ -60,7 +60,11 @@ archive_source:
   sha256: b1b2896863c6749ba007a3e9957c1858de54b29f42d8f1d4c4642cd7ef0b66fc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Summer is here, and that means convention season for gamers. From huge gatherings like Origins and Gen Con to smaller conventions like DexCon, to one-day events organized by local fans, there is plenty to keep a gamer busy in these hot months.
+
+</div>
 
 New games rely on the larger conventions to generate interest. They hope that the most avid gamers will be excited by the new product at a convention and return to their local store with samples of the game, teaching it to the players there and creating a local community to support it.
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: 4d5f09aa7edbf529f218707c3ccc092738ed15501cc31bde94bfff5360d982e9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Day 2 is underway! Today the remaining one hundred and seventeen players in contention face a tough road. A whopping eight rounds of swiss and two more drafts mean that the night will be in full swing by the time we've decided on eight combatants for Sunday morning.
+
+</div>
 
 The long day begins with two rounds from yesterday's draft, and fortunately none of the players forgot their decks at the hotel. Still there was a bit of unease in the air as the players got used to the idea of kicking the day off with a round of play rather than the orderly progression of a draft.
 

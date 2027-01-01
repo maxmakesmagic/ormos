@@ -74,7 +74,13 @@ render_recovery:
   - Megatog
   occurrences: 41
 ---
-![Paul Russell](https://i.ormos.uk/5b/7b/5b7bd6ae052f03ecbca2e45da498bffeb0b7b3ececc73fd20334bc1341c98f6a.jpg "Paul Russell") Jeff Garza is the reigning JSS Champion from Massachusetts and is fresh off a top 8 finish at Grand Prix: Orlando. His strong showing here in New Jersey has continued a hot Constructed streak that started with his JSS victory in Kansas City back in June. Paul Russell is from Toronto and has had recent success with his team finishing top four in Pro Tour: Seattle, and also finished top 16 in Orlando. Paul is playing a Big Red deck versus Jeff's Tooth and Nail deck. Jeff has a very strong deck advantage in this match, since Big Red is built with heavy artifact removal to deal with Affinity, which means Paul will have plenty of dead cards game 1 versus Tooth. A key card in this matchup is Paul's Molten Rains, with can destroy Tooth's Cloudposts, thus preventing them from casting the expensive spells in their deck.
+![Paul Russell](https://i.ormos.uk/5b/7b/5b7bd6ae052f03ecbca2e45da498bffeb0b7b3ececc73fd20334bc1341c98f6a.jpg "Paul Russell")
+
+<div class="drop-cap">
+
+Jeff Garza is the reigning JSS Champion from Massachusetts and is fresh off a top 8 finish at Grand Prix: Orlando. His strong showing here in New Jersey has continued a hot Constructed streak that started with his JSS victory in Kansas City back in June. Paul Russell is from Toronto and has had recent success with his team finishing top four in Pro Tour: Seattle, and also finished top 16 in Orlando. Paul is playing a Big Red deck versus Jeff's Tooth and Nail deck. Jeff has a very strong deck advantage in this match, since Big Red is built with heavy artifact removal to deal with Affinity, which means Paul will have plenty of dead cards game 1 versus Tooth. A key card in this matchup is Paul's Molten Rains, with can destroy Tooth's Cloudposts, thus preventing them from casting the expensive spells in their deck.
+
+</div>
 
 ### Game 1
 

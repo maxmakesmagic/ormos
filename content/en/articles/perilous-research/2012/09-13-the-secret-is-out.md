@@ -194,7 +194,11 @@ render_recovery:
   - Stealer of Secrets
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome to another week of *Return to Ravnica* previews here on **DailyMTG**. This week, I'm going to reveal one of the bread-and-butter Limited commons from *Return to Ravnica*. I'll spend a bit of time discussing the strengths of the card and the decks wherein it works especially well. Afterward, we'll take a look at the **Magic Online** Standard metagame. This week was especially exciting for **Magic Online** Standard players. Delver has remained the dominant Standard archetype since ***Magic** 2013* was released on **Magic Online**. Delver could not, however, pull off the perfect season. What deck or decks put up better results than Delver? Keep reading to find out!
+
+</div>
 
 Ophidian was the best creature in Standard when I first started following competitive **Magic**. Players would bide time and set up empty boards to cast their Ophidians. The game basically ended once Ophidian started hitting the opponent. Cards like Counterspell and Forbid ensured that the stream of additional cards would be enough to prevent the opponent from escaping the prison.
 

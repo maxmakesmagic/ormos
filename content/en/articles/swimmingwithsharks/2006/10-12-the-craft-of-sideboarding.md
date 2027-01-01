@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 11
 ---
-WhenI started getting more serious about **Magic**, probably around 1995, I played out of an awesome little store called Mr. Cards & Comics in Lyndhurst, OH. Though the store would produce a number of Pro Tour players (most notably R&D's Worth Wollpert) and early Internet contributors, before the rules of engagement were solidified, we, like most local groups, worked out our own generally wrong-headed philosophies. The one that really sticks out in my mind a Deckade later is "Sideboards are for the weak; your main deck should really be able to stand on its own."
+<div class="drop-cap">
+
+When I started getting more serious about **Magic**, probably around 1995, I played out of an awesome little store called Mr. Cards & Comics in Lyndhurst, OH. Though the store would produce a number of Pro Tour players (most notably R&D's Worth Wollpert) and early Internet contributors, before the rules of engagement were solidified, we, like most local groups, worked out our own generally wrong-headed philosophies. The one that really sticks out in my mind a Deckade later is "Sideboards are for the weak; your main deck should really be able to stand on its own."
+
+</div>
 
 I'm afraid that many players approach the *notion* of sideboards and sideboarding from a similarly askew perspective. While there is nothing *precisely* wrong with the idea that you would want to play a singularly potent main deck, or that you might want to aspire to strong main deck matchups, not paying proper attention to your sideboard, and what exactly makes it – or *can make* it – such a uniquely significant tool, will only hurt your chances in competition (assuming the opponents are not similarly handicapping themselves). The goal of this article is to talk about some basic perspectives for sideboarding using expert-level strategy, technique, and design examples. Though this article ended up quite long, it is by no means exhaustive; I will probably visit Wish sideboards, which have different and related complexities, when we are closer to an Extended PTQ season.
 

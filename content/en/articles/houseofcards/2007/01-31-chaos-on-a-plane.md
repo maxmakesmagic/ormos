@@ -899,7 +899,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Prodigal Pyromancer" src="https://i.ormos.uk/c7/ec/c7ec644221c356bce4a2c4fda3f317b012b3ee6c17fcffce22d34b1372ac863b.jpg"></a></figure>
 
+<div class="drop-cap">
+
 Welcome, Johnnies, to Timeshifted Week II! It’s just like the first Timeshifted Week, but with a bigger budget, no plot, and the questionable use of anatomically correct costumes. The [last time](/en/articles/houseofcards/2006/10-04-tim-shifted) we explored this theme, I took the opportunity to build a whole bunch of decks around Tim, everyone’s favourite sorcerer prodigy. Since I’m such a fountain of ideas, a veritable geyser, I’m going to do something radically different this time. There’s a particular *Planar Chaos* timeshiftee that caught my eye, and I’d like to devote an entire column to the exploration of the plethora of deckbuilding ideas that it inspires. The card? Prodigal Pyromancer!
+
+</div>
 
 On second thought, maybe I won’t do that.
 

@@ -77,7 +77,11 @@ render_recovery: []
 *   A spin-down life counter featuring the *From the Vault: Dragons* expansion symbol.
 *   Includes Hellkite Overlord, a dragon from the *Shards of Alara* expansion which won't be available for sale until October 3rd 2008.
 
+<div class="drop-cap">
+
 A **Box of Awesome!** 
+
+</div>
 
 Celebrate the 15th Anniversary of **Magic: The Gathering** with the “*From the Vault: Dragons*” limited edition boxed set. Inside, you’ll encounter 15 dragon cards printed in distinctive foil, including a sneak preview dragon from the upcoming *Shards of Alara* expansion. 
 

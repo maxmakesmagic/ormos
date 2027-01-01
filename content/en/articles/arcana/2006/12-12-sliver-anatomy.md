@@ -71,7 +71,11 @@ archive_source:
   sha256: baf5d48589e1daea890788b5b80fbb3392f022c883a551cdee21c3a17e62b17c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 A sliver’s anatomy often reflects the adaptation that it transfers to the other members of its species.
+
+</div>
 
 Check out the brainy lobes on [Telekinetic Sliver](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Telekinetic+Sliver) for example:
 

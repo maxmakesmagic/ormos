@@ -68,7 +68,11 @@ archive_source:
   sha256: f5a092331e8351d2a5905a1f140ced998deeba877a7e8f8127bcec3be12453d1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's Mana Week, so let's talk about mana symbols! The basic five look, as you may already know, like this:
+
+</div>
 
 ![](https://i.ormos.uk/9e/38/9e382a075547678141907f65ccb5a11a113d00e5b3e12932af2ccd4e927d989a.jpg)  
 

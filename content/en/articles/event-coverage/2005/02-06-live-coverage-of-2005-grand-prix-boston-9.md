@@ -43,7 +43,11 @@ archive_source:
   sha256: c8bbdf0875f05af72723dd94ff510dd837b3136dc242275671bce442c80987b1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's the best nice way to start the second day of a Grand Prix. The undefeated American Osyp Lebedowicz, playing Desire, against one of the Japanese, Kenji Tusumura playing Scepter-Chant. So it should be the classic, tense battle between Combo and Control. ![](https://i.ormos.uk/7b/37/7b3732371de4070b87adaa3f7e0b856d4e60a34f658533dcf48fd8fbaf80ba5a.jpg)*Osyp set up his table.*
+
+</div>
 
 They started slowly with Osyp trying a turn two [Sapphire Medallion](https://web.archive.org/web/20050206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sapphire+Medallion). Tsumura had the [Counterspell](https://web.archive.org/web/20050206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) for it, but had no answer for the next turn [Sunscape Familiar](https://web.archive.org/web/20050206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunscape+Familiar). So he used [Cunning Wish](https://web.archive.org/web/20050206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish) to find one. The Familiar bit the dust with a techy [Last Breath](https://web.archive.org/web/20050206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Breath).
 

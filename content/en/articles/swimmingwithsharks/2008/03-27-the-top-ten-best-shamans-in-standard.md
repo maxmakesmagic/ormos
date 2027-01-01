@@ -84,7 +84,11 @@ archive_source:
   sha256: 1d2f73e9534e22e81e50b58a93a3a83295b75d8ac700a6c381e653dfaf6754c9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Before we get to the Top Ten Best Shamans in Standard, let's quickly visit the penultimate (antepenultimate?) Top 8 tally for the 2008 Extended PTQ season:
+
+</div>
 
 [![](https://i.ormos.uk/6d/94/6d9454a7d12c1c62f49afa4e9ab527e2367c0fa0931c82549482816bd6c69c23.jpg)](/en/articles/event-coverage/undated/pro-tourhollywood-qualifying-season-top-8-decklists)
 

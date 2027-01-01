@@ -78,7 +78,11 @@ archive_source:
   sha256: 9e0ec0305f0f980393da1431b777ad0f654a8201c22e92638a73b7e92cd48eb3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We've shown you some peeks at Wizards of the Coast meeting rooms in the past. [Mark Rosewater's 80,000 Words article](/en/articles/makingmagic/2006/08-07-80-000-words) showed a couple of the entertaining names, like "Graceland" and "The Bat Cave". But did you know that the meeting rooms actually contain themed artwork? Let's look!
+
+</div>
 
 ![Graceland](https://i.ormos.uk/81/86/81865955253cabeb75ef4c5eb767892b4e75b2668211cd9f08b86b3af810eebd.jpg)
 

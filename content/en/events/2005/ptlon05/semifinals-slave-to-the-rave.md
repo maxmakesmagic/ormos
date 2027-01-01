@@ -78,7 +78,11 @@ render_recovery:
   - Rend Spirit
   occurrences: 24
 ---
+<div class="drop-cap">
+
 Tsuyoshi Fujita is a legend of Japanese **Magic**. He's the current Japanese National Champion and is widely regarded as the best Constructed deckbuilder in the world, but for someone with "legend" status, you would think he would have a few more Pro Tour Top 8 appearances. In fact, the last appearance of the name Fujita on the list comes from Tsuyoshi's cousin Osamu - the Resident Genius himself hasn't been to a Top 8 since he broke Japan's curse at Pro Tour-Tokyo back in 2001. All of that changed this weekend and did so in unexpected style, as Fujita showed that his cousin isn't the only player with drafting skills in the family.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/d8/7e/d87e09009a6420c6230162a87a0c4b69003fb5881e0120707bfde382677424d4.jpg"></div><div><i>Malin and Fujita survived tough matches to make it to the semifinals.</i></div></td></tr></tbody></table>
 

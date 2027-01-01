@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/43/c0/43c00dd54cd6792b319dd2aced10c83ba7f1ffe0537374306a6ace70346f219c.jpg)
 
+<div class="drop-cap">
+
 Draft!
+
+</div>
 
 The call of the judge keeps time for competitors that have returned for Day 1 of Grand Prix Montreal. What started as a Canadian Grand Prix record of 1,622 players has been pared down to just 170. Among them are 7th-ranked Shahar Shenhar, 11th-ranked Alexander Hayne, and multiple Grand Prix Top 8 competitors David Ochoa and Gerard Fabiano - the latter who went undefeated on Day 1 alongside Daniel Fournier, Michael Ando, Philip Dettelis, and Geoff Risi.
 

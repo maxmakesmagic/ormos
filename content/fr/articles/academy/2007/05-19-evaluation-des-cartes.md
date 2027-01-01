@@ -134,7 +134,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 **Bonjour et bienvenue à Magic Academy !** Aujourd'hui, nous allons étudier la compétence d'analyse de qualité d'une carte, appliquée pendant un draft ou la construction d'un deck (en Limité ou en Construit). 
+
+</div>
 
 ![Deep_Analysis](https://i.ormos.uk/5e/a0/5ea0ebefd444f3f8a1fc59cc0c7b86963744ef6a008d1f5d11ece100bf8dba67.jpg)
 

@@ -71,4 +71,8 @@ archive_source:
   sha256: c53163b318884b8e02810ea13293e0a1d0e7812475bc3689b7ceef0c96776c7a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 On April 22, 2013, we will announce the Banned & Restricted changes for all **Magic** formats. The effective date of these changes will remain May 3, 2013. Previously, we had said that this announcement would take place on April 29, 2013. The reason for this change is due to the development cycle for **Magic Online**.
+
+</div>

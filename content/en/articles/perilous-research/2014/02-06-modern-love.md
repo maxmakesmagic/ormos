@@ -93,7 +93,11 @@ render_recovery:
   - Decklist
   occurrences: 7
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research, DailyMTG.com's exclusive [**Magic Online**](https://web.archive.org/web/20140206000000/http://archive.wizards.com/Magic/Digital/MagicOnline.aspx?x=mtg/digital/magiconline/newsandupdate) column. Since we last met, Modern's banned list [saw some changes](/en/articles/top-decks/2014/02-03-february-3-2014-dci-banned-restricted-list-announcement). [Deathrite Shaman](https://web.archive.org/web/20140206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman) was banned, while [Wild Nacatl](https://web.archive.org/web/20140206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl) and [Bitterblossom](https://web.archive.org/web/20140206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom) were unbanned. Sure, this is a small change in terms of size, but the implications are huge. With a Modern Pro Tour just around the corner, the effects of the new changes are far-reaching. *Born of the Gods* Prerelease events start in less than two weeks on **Magic Online**. Until then, we'll take a break from **Magic Online** metagame speculation in favor of more relevant subject-matter. Today, we'll be exploring some of the new possibilities in Modern with the recent changes to the banned list. 
+
+</div>
 
 Bitterblossom
 

@@ -71,7 +71,11 @@ archive_source:
   sha256: bf2ade9b7ad461689cf3ea5d08fdd878aff0b27f415eafae6da88a23187a2950
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Erica Yang's [Flusterstorm](/en/articles/feature/2011/05-25-magic-the-gathering-commander-card-image-gallery) from [***Magic: The Gathering** Commander*](https://web.archive.org/web/20110617000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/commander/productinfo), which goes on sale ... today! And the [Launch Parties](/en/articles/event-coverage/undated/magic-the-gathering-commander-launch-parties) go on all weekend. All the way to Monday in some locations! Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

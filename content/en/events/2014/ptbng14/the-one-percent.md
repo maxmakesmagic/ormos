@@ -65,7 +65,11 @@ render_recovery:
   - Bitterblossom
   occurrences: 8
 ---
+<div class="drop-cap">
+
 Going undefeated in any portion of the Pro Tour is something rare and special. The 3-0 draft, the 5-0 in Modern. Even better, the 6-0 or the 10-0, each stage harder to do than the other. In the ranks of Pro Tours, anyone who can dominate a single stage or format are the fortunate. The One Percent.
+
+</div>
 
 So it can't be some kind of coincidence that the Team One Percent fielded three players who buzzed through Modern with pristine 5-0 records, especially considering one of the three isn't even playing the same deck as the other two.
 

@@ -92,7 +92,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Even though only two of my last five deckbuilding series have involved taking a single preconstructed deck as a base and evolving it, I've seen some criticism of this column recently as too precon-focused. Some folks are starting to think of BOAB as a “one trick pony” and I've heard a few wistful sighs about Nate Heiss' approach of throwing out one deck per week.
+
+</div>
 
 Part of me can't help but react a bit defensively to the criticism. After all, I *have* been varying the precon focus in my experiments quite a bit since [the first Smackdown!](/en/articles/buildingonabudget/2005/06-27-interlude-boab-smackdown), and my Interludes - like the [recent Budget Dimir one](/en/articles/buildingonabudget/2006/01-09-interlude-the-budget-house-dimir) - routinely throw multiple decklists your way to make up for the one-deck-in-three-weeks thing. I still think that preconstructed decks are many players' first dip into Constructed **Magic**, and that using them as a base speaks to the widest possible audience. Besides, the decklists themselves aren't the point of the column. This column tries to use these experiments to expose the thinking *behind* deckbuilding, not to simply provide you with ready-made budget decks. Teaching fishermen versus catching fish, and all that.
 

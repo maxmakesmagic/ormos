@@ -50,7 +50,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 As I followed defending U.S National Champion Antonino De Rosa to his draft pod he insisted on telling me, your humble reporter, that he is the best Limited player in North America.
+
+</div>
 
 ![](https://i.ormos.uk/84/b6/84b658a686f1f18bf52fdf87da8e6111e4ba62ae77baa5f2d60f997331385d79.jpg)*De Rosa was all smiles after Friday's draft.*
 

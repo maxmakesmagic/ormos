@@ -76,7 +76,11 @@ archive_source:
   sha256: ba06e6514541133664815a744efd2698cd909589a786e1da3765b342c7b4a8cd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The best and brightest **Magic** players are coming to Valencia, Spain, in February, and you can be there to watch all the action, from the opening draft to the climactic finals. 
+
+</div>
 
 Held at the Ciudad de las Artes y las Ciencias in Valencia, Pro Tour *Born of the Gods* opens its doors to the public on Friday, February 21 at 8 a.m., one hour before the start of play. The Pro Tour begins Friday, February 21, and the event hall has been configured so that virtually every match will be played next to the rail. As a spectator, you'll be able to walk up to just about any player and watch him or her battle round after round! The hall will also have a seating area to watch the live video stream of the feature match tables. 
 

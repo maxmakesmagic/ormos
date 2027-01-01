@@ -98,7 +98,11 @@ render_recovery:
   - Timely Reinforcements
   occurrences: 32
 ---
+<div class="drop-cap">
+
 I'd like to wrap my retrospective of 2012 by declaring what I consider to be the most memorable and iconic deck of the year. Standard is the most-played format, and for most of the year, it was dominated by a constantly evolving deck called Delver. 
+
+</div>
 
  ![Delver of Secrets](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Delver%20of%20Secrets&options=) 
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: 6232dfa146b6ddfa2708b708e50f1b2d4472b5f32ad067b28e68746ac7a957e8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Neil Reeves made Top 8 last year, only to fall short of making the National team. Now he's one match away from a second chance. I asked Alex if he had any finishes I should know about, and he responded, "I made a Top 8 at Friday Night Magic" Reeves, always willing to get in a jab, responded, "Did you get a foil for that?"
+
+</div>
 
 There was a deckcheck before the round started, and as it took more time, Reeves began to lament that he'd be getting a penalty. Indeed, he got a game loss for listing Naturalizes in his sideboard when they were [Nantuko Vigilante](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Vigilante)s. Reeves took it in stride and told the story about how it happened- he had a hard time finding Vigilantes and only found them at the last minute, forgetting to change his registration sheet.
 

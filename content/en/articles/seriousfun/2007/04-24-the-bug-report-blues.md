@@ -76,7 +76,11 @@ archive_source:
   sha256: 30e9cd4e925be4b18f235cda5384105dcfc89e9ada8552c02da8000280820e8f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In case you haven't heard, I am the webmaster for StarCityGames.com—an independent site that discusses **Magic** strategy and sells **Magic** cards. Almost everything you see on SCG, from the shopping cart to the deck database, is something I have programmed myself.
+
+</div>
 
 The bane of my existence is, of course, The Bug.
 

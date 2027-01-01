@@ -104,7 +104,11 @@ render_recovery:
   - Tragic Slip
   occurrences: 50
 ---
+<div class="drop-cap">
+
 I write all the decks for each week during the previous week. Right now, I'm on a plane on my way to [Pro Tour *Gatecrash*](/en/events/2013/ptgtc13/martell-calls-down-reckoning-at-pro-tour) in Montreal. 
+
+</div>
 
 There's a good chance that Standard will look fairly different when you read this than it did when I wrote it, but this week I'm going to feature a variety of decks I considered playing for Pro Tour *Gatecrash*—or decks that teammates played. 
 

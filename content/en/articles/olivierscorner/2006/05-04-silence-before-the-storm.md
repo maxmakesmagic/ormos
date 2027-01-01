@@ -135,7 +135,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/8c/32/8c329439f41885d99be284dbbd0764cadba881e2e6b35aca8262baae4c1b6d3b.jpg)  
 
+<div class="drop-cap">
+
 P*T Prague starts tomorrow. After nearly one week of intensive playtesting, we are about to get into the real deal.*  
+
+</div>
   
   
   

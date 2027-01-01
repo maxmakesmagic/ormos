@@ -646,7 +646,13 @@ render_recovery:
   - Order of the Sacred Bell
   occurrences: 1
 ---
-![](https://i.ormos.uk/a5/cb/a5cbc085402f836d24de7138d7c3a150fcf8c4cd4c4ea28f9bd56ab016cfbabe.jpg) After last week's excursion into the world of *Unhinged* we're back to *Champions* Limited again this week. After dealing with the blue-white archetype, and the various types of green decks, this week I'm going to be tackling the last two colours on the wheel: black and red. Fortunately these two colours go very well together in this block and they're becoming one of the more favoured combinations to draft so I've got plenty to work with. 
+![](https://i.ormos.uk/a5/cb/a5cbc085402f836d24de7138d7c3a150fcf8c4cd4c4ea28f9bd56ab016cfbabe.jpg)
+
+<div class="drop-cap">
+
+After last week's excursion into the world of *Unhinged* we're back to *Champions* Limited again this week. After dealing with the blue-white archetype, and the various types of green decks, this week I'm going to be tackling the last two colours on the wheel: black and red. Fortunately these two colours go very well together in this block and they're becoming one of the more favoured combinations to draft so I've got plenty to work with.
+
+</div>
 
 There's a weekly show on TV here in the UK in which two presenters guide a couple through the process of buying a house. Its title comes from the age-old question: *“What are the three most important things to consider when purchasing property?”* The name of the show and the answer? *“Location, Location, Location”*. 
 

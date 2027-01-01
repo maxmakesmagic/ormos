@@ -455,7 +455,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Scott Johns sure blew it when he picked the theme for this week's articles. It obviously should have been Scoop Week here at **magicthegathering.com**. 
+
+</div>
 
 <table><tbody><tr><td><p><b>PRO TOUR-LONDON PREVIEW</b><br> Brian David-Marshall scans the <i>Champions-Betrayers-Saviors</i> Limited scene for a <a href="/en/events/2005/ptlon05/pro-tour-london-preview">look at what to expect at Pro Tour-London</a>, where the complete <i>Kamigawa</i> block will be in action for the Booster Draft event.</p>&#10;</td>&#10;</tr>&#10;</tbody></table>
 

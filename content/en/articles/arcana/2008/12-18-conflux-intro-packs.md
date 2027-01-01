@@ -68,7 +68,11 @@ archive_source:
   sha256: 666daa16556a6aca8292b3e808b613dc80a1a2117f1ff16cb1c986355d7e7eed
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let's talk about the *Conflux* Intro Packs for a second. Just like in *Shards of Alara*, we're not having 60-card Theme Decks. Instead, we have Intro Packs. Each one is a 41-card preconstructed deck. Why not forty? Because that extra card is a foil rare, that's why!
+
+</div>
 
 Each deck also comes with a strategy insert, a learn-to-play insert, and a 15-card *Conflux* booster pack. And they look like this:
 

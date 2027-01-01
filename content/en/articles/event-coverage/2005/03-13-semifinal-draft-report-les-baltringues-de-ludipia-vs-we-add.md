@@ -50,7 +50,11 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
+<div class="drop-cap">
+
 Les baltringues de Ludipia sat down across from We Add bright and early Sunday morning. Atlanta has been good to these two teams. Les baltringues de Ludipia (Benjamin Caumes, Nicolas Bornarel, and Camille Fenet), recorded an amazing 9-0-2 record on the weekend, while We Add's record in the Pro Tour was 9-1-1. We Add went 5-1 in the Last Chance Qualifier to even make it to Friday, meaning their record for the weekend is an astounding 14-2-1. These two teams drew in the last round of the Swiss but now they must face off to see which will continue onto the finals and a chance at Pro Tour stardom. ![](https://i.ormos.uk/d0/33/d033ad89fb817c4787713a4085cec227f503aa3e98034344cc2e4dff80969908.jpg)*We Add (Smith, Pacifico, Chambers) had their pick of bombs.*
+
+</div>
 
 We have listed all of the contents of the packs [here for you](/en/events/2005/ptatl05/pro-tour-atlanta-semifinal-draft-a-pack-list). Looking over the packs before the draft saw what would be a favorable draft for the Americans. Adam Chambers, Andrew Pacifico and Don Smith were happy to see their opening pack contain both a [Nagao, Bound by Honor](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nagao%2C+Bound+by+Honor) and a [Thief of Hope](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thief+of+Hope). The decided to have Pacifico go into white with Nagao while Chambers had to decide between the [Thief of Hope](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thief+of+Hope) and [Rend Spirit](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rend+Spirit). Not wanting to commit to creature-specific removal so early in the draft, he took the [Thief of Hope](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thief+of+Hope). The [Kodama's Reach](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach) got all the way around to Smith as he wheeled two green cards.
 

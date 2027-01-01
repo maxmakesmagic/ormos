@@ -68,7 +68,11 @@ archive_source:
   sha256: e4dfad92bf9eb99c47eebd2920f96df846f3f87bc5bec8a08b8089a11eb2f68e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's a familiar scene: you settle into your seat, get comfortable, lean your head against the glass, and watch as the landscape drops silently away or rolls serenely past your window. You sigh, surrendering to the inexorable illogic of stationary motion, and one thought suffuses your being as you sink drowsily into a book or a nap:
+
+</div>
 
 *Boring!*
 

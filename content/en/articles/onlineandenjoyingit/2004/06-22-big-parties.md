@@ -72,7 +72,11 @@ archive_source:
   sha256: 719c25dd56be96b1f1deef85664e9e145a9a50515297698657e3cffb1c630b33
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's getting harder to keep thinking of article titles that reflect this week's content but which don't let Zinger and the rest of the forum junkies guess what I'm writing about!
+
+</div>
 
 This time we're talking about two parties -- or events worthy of a party. 
 

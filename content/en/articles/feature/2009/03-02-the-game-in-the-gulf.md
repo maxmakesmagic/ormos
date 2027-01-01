@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I was out of breath, rushing around my apartment. Paranoia had set in, and I struggled to verify everything on my **Magic** Cruise checklist had been packed lest I forget the one thing you need on such an adventure.
+
+</div>
 
 "Did you get the biodegradable sunscreen?" my girlfriend Jess yelled from the bedroom. *Crap*, I thought to myself. *Did I?*
 

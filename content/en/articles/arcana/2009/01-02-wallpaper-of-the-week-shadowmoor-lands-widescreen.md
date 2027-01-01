@@ -121,7 +121,11 @@ render_recovery:
   reason: The archived link runs JavaScript. The preview kept its text.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 We've got something special for this week's wallpaper. Remember yesterday, when we looked at the *Shadowmoor* two-land diptychs? Well, today we've got all five allied-color double-wide images as widescreen wallpapers. Let's get it on!
+
+</div>
 
 ### Steve Prescott
 

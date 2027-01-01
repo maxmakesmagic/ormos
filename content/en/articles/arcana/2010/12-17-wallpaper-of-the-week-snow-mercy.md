@@ -71,7 +71,11 @@ archive_source:
   sha256: 6fa6240b7e476ca50e916239313a107625f33416c31c516d105cb14baa37fe73
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features rk post's artwork for **Snow Mercy**, this year's [holiday card](/en/articles/arcana/2009/12-11-wallpapers-of-the-week-holiday-cards). Enjoy.
+
+</div>
 
   
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: 6e396dd02b4f8271a14331782e910baa54a5b40de416b6b6bd28f5041411799a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I had the distinct pleasure of being on both the design team and the development team for *Alara Reborn*. We took a collection of distinct concepts, and molded them into what I consider to be a polished work of art.
+
+</div>
 
 ### Pieces of Gold
 

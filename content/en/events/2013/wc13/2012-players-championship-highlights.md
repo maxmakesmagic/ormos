@@ -59,7 +59,11 @@ archive_source:
   sha256: 15831a6668235af6fb5b74b0c4d204bf3bd9e8e286deff640efd76d5246ca90a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last year at the [Players Championship](https://web.archive.org/web/20130731000000/https://magic.wizards.com/en/events/coverage/watanabe-wins-magic-players-championship) , sixteen of the game's best players battled it out for big prizes, eternal glory, and a much-coveted trophy. Just like this year, the players got to play six rounds of Booster Draft and six rounds of Constructed, followed by a Top 4 playoff. With sixteen of the game's best players packed into a single tournament, we saw top-level **Magic** in every single match. We witnessed incredible bluffs, full usage of all available information, impressive timing, creative uses of cards, and many more reasons why they were considered the sixteen greatest players of that year. 
+
+</div>
 
 I selected three mind-blowing acts of brilliance from last year to give you an idea of what to expect this week during the 2013 **Magic** World Championship. 
 

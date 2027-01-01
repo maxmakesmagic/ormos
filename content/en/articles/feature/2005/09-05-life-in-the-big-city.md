@@ -76,7 +76,11 @@ archive_source:
   sha256: 5b9c82f307e5cad0c5695406183293cfdbd52572b232cad43a849c9a35347e3b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In the real world, big cities are synonymous with excitement and interesting dealings. **Magic** is no different. My jaw has been dropping regularly ever since I got my first glimpse into this block over a year ago. A lot of new stuff is going on in *Ravnica*, both mechanically and creatively, boasting just as much space for story as the *Kamigawa* block before it. I'm proud to be one of the first to show off what this world has to offer.
+
+</div>
 
 ![Ravnica: City of Guilds style guide image](https://i.ormos.uk/be/25/be25394e83fddc57d32ae2437acb672b05566daeb6af2026200671a6e1456efd.jpg)
 

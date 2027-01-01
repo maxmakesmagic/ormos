@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 9
 ---
+<div class="drop-cap">
+
 I haven't been as devoted to Standard recently as I'd like, so I decided to change that, and what better way than to take a look at what all the gods have been up to? I have a Grand Prix coming up in a few weeks, and a little divine guidance can't hurt.
+
+</div>
 
 ### Nylea
 

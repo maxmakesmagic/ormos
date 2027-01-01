@@ -43,7 +43,11 @@ archive_source:
   sha256: 96d05aed7aaf9dc174b530d3da7c7e491fad58c6f5f51977024278870c3f7562
 render_recovery: []
 ---
+<div class="drop-cap">
+
 After day 1 these are the only remaining undefeated players, both sitting on a 6-0-1 record. Neil's past include top eight's in Grand Prix Birmingham (1998 in tempest block constructed) and Manchester for which the format was Invasion Block limited. Steven Williams is a pleasant player, originally from the Isle of Wight he has been playing tournaments for a year or two, but has never achieved a top finish until now.
+
+</div>
 
 ### Game 1
 

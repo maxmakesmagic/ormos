@@ -90,7 +90,13 @@ render_recovery:
   - Arcbound Fiend
   occurrences: 75
 ---
-![](https://i.ormos.uk/5c/06/5c06f844c0658797ab5366ba557df0571090a50e7eeb2a0705a40ef4b0bb810b.jpg) After having drafted next to each other Eugene and Mike now had to play each other for the first round on Sunday. Mike enlisted the aid of onlookers to get his deck sleeved in time, and then won the die roll, choosing to go first. Both players kept their opening hands.
+![](https://i.ormos.uk/5c/06/5c06f844c0658797ab5366ba557df0571090a50e7eeb2a0705a40ef4b0bb810b.jpg)
+
+<div class="drop-cap">
+
+After having drafted next to each other Eugene and Mike now had to play each other for the first round on Sunday. Mike enlisted the aid of onlookers to get his deck sleeved in time, and then won the die roll, choosing to go first. Both players kept their opening hands.
+
+</div>
 
 Mike started the match with an Island and a Pyrite Spellbomb, giving Eugene a good look at his colors. Eugene answered with an Island of his own and a Steel Wall. Mike continued to build up with another Island and a Leaden Myr, while Eugene also developed with a Seat of the Synod and a Talisman of Dominance.
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: dca04b1200bd6e04352a567c8f78a504189947555ef3e522738d5190524952e3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's almost time for us to take our first eager strides into *Dragon's Maze*. The gates are open and the colored mana symbols are flying around everywhere in this crazy new environment. New combinations of colors, unleashed freedom from single guilds, and endless possibilities await us. The Draft format promises to be exciting, as all three sets are included in the Draft portion.
+
+</div>
 
 But we are getting a bit ahead of ourselves here. Today, we are going to cover some of the changes to expect with the new set. I'll also be giving some advice about the Prerelease.
 

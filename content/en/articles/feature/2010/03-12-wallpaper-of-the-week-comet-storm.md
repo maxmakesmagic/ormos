@@ -60,7 +60,11 @@ archive_source:
   sha256: c7b7605a9ae653a4028b37cdf2767914a4b001356176de3295f525cc391229e5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Jung Park's [Comet Storm](https://web.archive.org/web/20100312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Comet+Storm) art from *Worldwake*. Enjoy.
+
+</div>
 
 ![Comet Storm](https://i.ormos.uk/57/15/5715100dc8ffc72c10efbbd1175863e9dba6f99f9d98d603f9d997088a247f87.jpg)
 

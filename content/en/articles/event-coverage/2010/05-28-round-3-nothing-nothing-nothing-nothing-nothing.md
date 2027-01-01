@@ -52,7 +52,11 @@ render_recovery:
 ---
 ### Gabe Walls (Green-Blue Control) vs. Travis Woo (Red-Green Mana Denial)
 
+<div class="drop-cap">
+
 It was Brew versus Brew in Round 3. Perpetually jolly Gabe Walls was playing a mostly blue green-blue deck concocted with Gab Nassif, stocked with permission, an Oracle eight-pack ([Sea Gate Oracle](https://web.archive.org/web/20100528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sea%2BGate%2BOracle) AND [Mul Daya Oracle](https://web.archive.org/web/20100528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mul%2BDaya%2BOracle)) and backed up with six creature-stealing enchantments. Travis Woo (best known for his breakout [Living End](https://web.archive.org/web/20100528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+End) deck at GP–Oakland), was piloting an unorthodox red-green mana-denial deck. Woo's deck aims to punish the mana-hungry big players of the format through [Roiling Terrain](https://web.archive.org/web/20100528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roiling+Terrain), [Goblin Ruinblaster](https://web.archive.org/web/20100528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Ruinblaster) and [Lodestone Golem](https://web.archive.org/web/20100528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lodestone+Golem), accelerated out by [Lotus Cobra](https://web.archive.org/web/20100528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Cobra), [Nest Invader](https://web.archive.org/web/20100528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nest+Invader), and [Overgrown Battlement](https://web.archive.org/web/20100528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrown+Battlement). On the play it is capable of some cruel starts.
+
+</div>
 
 ### Game 1
 

@@ -83,7 +83,13 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[![](https://i.ormos.uk/d2/7f/d27f5368c08878c0274dd30aef983092bec46c30e5c324c47337fb83c4ca4941.gif)](https://web.archive.org/web/20050623000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/regionals)Traditionally I do archetype and match-up breakdowns about this time in the season, but I feel like I've already written that column. Personally, I haven't deviated much from the decks that I suggested in [Throwing Down the Gauntlet](/en/articles/swimmingwithsharks/2005/05-26-throwing-down-the-gauntlet), so this year I elected instead to approach the annual Regionals ramp-up in a little bit of a different way, hopefully in a way that will help out the many first-time Regionals competitors in the **magicthegathering.com** audience. Here goes:
+[![](https://i.ormos.uk/d2/7f/d27f5368c08878c0274dd30aef983092bec46c30e5c324c47337fb83c4ca4941.gif)](https://web.archive.org/web/20050623000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/regionals)
+
+<div class="drop-cap">
+
+Traditionally I do archetype and match-up breakdowns about this time in the season, but I feel like I've already written that column. Personally, I haven't deviated much from the decks that I suggested in [Throwing Down the Gauntlet](/en/articles/swimmingwithsharks/2005/05-26-throwing-down-the-gauntlet), so this year I elected instead to approach the annual Regionals ramp-up in a little bit of a different way, hopefully in a way that will help out the many first-time Regionals competitors in the **magicthegathering.com** audience. Here goes:
+
+</div>
 
 In the United States, Regional Championships are this weekend. If you have never played in a Regionals event, they are fairly enormous tournaments crowded by hundreds of players -- many Regionals are larger than some Grand Prix events, in fact -- where these legions of players battle for somewhere between two and eight invitations to the US National Championship. The atmosphere of Regionals is best described as... *heavy*. Playing in one is reminiscent of competing in a large PTQ, though the level of play is, as can be expected by the larger turnouts, a little lower. It is deceptive to think that because there are generally more slots available than at a PTQ, qualification at Regionals is automatically easier: the Swiss portion is longer, and you may have to accumulate the same number of actual match wins to qualify that you would at a *Kamigawa* Block one-slotter. These days, it is rare to play a legitimate name at a Regional Championship, though as recently as last year, PT Paris Champion Mike Long added a Southern California Top 8 to his storied resume… Watch out. You just might find yourself facing a superstar.
 

@@ -79,7 +79,13 @@ render_recovery:
   - Sundering Titan
   occurrences: 26
 ---
-![Dave Humpherys](https://i.ormos.uk/d8/81/d881b1fb84b913111458f77653d9e2f14bcca97213d51e18d5cee8d742b378a4.jpg "Dave Humpherys") If a major theme of this tournament is the emergence of the new generation of American Magic players, this match is a great example of the old guard against the new. Mitch Tamblyn has been on a roll lately, coming in the Top 16 of Pro Tour San Diego, and Top 8 at Grand Prix Oakland. His opponent, Dave Humpherys, needs no introduction. Worlds, Pro Tours, Team Pro Tours, Grand Prix tournaments- you name it, he's put up top finishes there. He has yet to be on a National team however, and is looking to change that this weekend. Both players came into this round with perfect 5-0 records, and are on their way to securing a seat for Sunday.
+![Dave Humpherys](https://i.ormos.uk/d8/81/d881b1fb84b913111458f77653d9e2f14bcca97213d51e18d5cee8d742b378a4.jpg "Dave Humpherys")
+
+<div class="drop-cap">
+
+If a major theme of this tournament is the emergence of the new generation of American Magic players, this match is a great example of the old guard against the new. Mitch Tamblyn has been on a roll lately, coming in the Top 16 of Pro Tour San Diego, and Top 8 at Grand Prix Oakland. His opponent, Dave Humpherys, needs no introduction. Worlds, Pro Tours, Team Pro Tours, Grand Prix tournaments- you name it, he's put up top finishes there. He has yet to be on a National team however, and is looking to change that this weekend. Both players came into this round with perfect 5-0 records, and are on their way to securing a seat for Sunday.
+
+</div>
 
 ### Game 1
 

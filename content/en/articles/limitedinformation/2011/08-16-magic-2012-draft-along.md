@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It's Feedback Week here at DailyMTG.com, and that means that it's time for us to draft along with the [***Magic** 2012* Booster Draft Simulator](https://web.archive.org/web/20130519051820/http://www.wizards.com/magic/tcg/Resources.aspx?x=mtg/tcg/resources/boosterdraftsimulator)!
+
+</div>
 
 While the Booster Draft Simulator isn't as exciting as sitting down for a draft with your friends, at a tournament, or on **Magic Online**, it's still a good way to hone your skills, answer some interesting questions, and experiment with new ideas—all without having to purchase three booster packs, or set aside two or more hours to draft, build your deck and play out your matches.
 

@@ -754,7 +754,11 @@ render_recovery:
   - Click to see just the number!
   occurrences: 10
 ---
+<div class="drop-cap">
+
 Greetings and salutations! Hopefully by now you've gotten a taste of your very own *Conflux* cards. You've cracked them in packs, traded them with friends, absorbed their flavor, and slung them on tables. Today I will relate to you stories about the makings of your *Conflux* cards from inside the hallowed halls of **Magic** R&D.
+
+</div>
 
 ![](https://i.ormos.uk/d4/c8/d4c8530284ca4247ddc5876b7fa065784dadd223ed85e8d96f23ffaad2d00889.jpg) 
 

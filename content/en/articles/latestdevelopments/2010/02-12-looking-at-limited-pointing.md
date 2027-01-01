@@ -127,7 +127,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Developers here in R&D play a lot **Magic**, and form opinions on all the cards in the card set. We need to condense all their opinions into something manageable so the lead developer of a set can have some understanding of what each developer thinks of each card. One way we do that is to numerically rate each card. We call this "pointing." For Limited environments such as Sealed and Draft, we rate on a scale from 0.0 to 5.0. Stronger cards get a higher rating than weaker cards.
+
+</div>
 
 ### The Why
 

@@ -122,7 +122,11 @@ render_recovery:
   - Fire-Lit Thicket
   occurrences: 207
 ---
+<div class="drop-cap">
+
 Hello, and welcome to another edition of Building on a Budget. You may recall my column [Shamans Trounce](/en/articles/buildingonabudget/2008/11-13-shamans-trounce) last fall. Shamans have had a soft spot in my heart ever since the printing of Rage Forger. I've been experimenting a lot recently with some of the new Shamans that have been printed since that column. This week I'd like to share my newest build of the deck. 
+
+</div>
 
  ![Colossal Might](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Colossal%20Might&options=) 
 

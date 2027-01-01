@@ -60,7 +60,11 @@ archive_source:
   sha256: 9f595f5fc867dcf74d1d712e11b115c3b9ee83a023aedf6742d4e5b03ef7e911
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The witch is a popular icon of Halloween that also has a place in the **Magic** multiverse. The term “witch” refers to a person who practices black magic, which has obvious usefulness in a game about spell-hurlers that has the color black as part of its identity. However, **Magic** strives to stay away from gender-specific terms in card names, or to use what are usually gender-specific terms for both genders. There are counterexamples, but in most cases, these are exceptions that prove the rule. Most of the time, a nonlegendary creature’s name does not imply whether the creature is male or female. [Llanowar Knight](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Llanowar%2BKnight) and [Vulshok Sorcerer](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vulshok%2BSorcerer) and [Viridian Shaman](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Viridian%2BShaman) in **Magic** can all be men or women.
+
+</div>
 
 The same is true of witches. To an English speaker, “witch” usually implies a *female* practitioner of the dark arts, but in **Magic** it’s a gender-neutral term. The art of various creatures named “witch” shows this is the case:
 

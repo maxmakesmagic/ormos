@@ -79,7 +79,13 @@ archive_source:
   sha256: eab47bed8cb64b012742d4aa836ff92db36ece5bd3cbe0efe779c4fff2956d24
 render_recovery: []
 ---
-[![Betrayers of Kamigawa](https://i.ormos.uk/27/b3/27b309936ab7ba622462e648d3079ad1862a08b0de81701f950c88ac80905f09.jpg)](http://www.magicthegathering.com/bok/) Because readers have sometimes had trouble finding the spoilers for new sets, or commented that they didn’t know when the spoiler would be going up on the site, we will now be posting the spoiler for each new set on the Monday after the prerelease event. To increase visibility we’ll be posting it in the Feature Article slot on the site’s front page. Here then is the sortable spoiler list for *Betrayers of Kamigawa*. Enjoy!
+[![Betrayers of Kamigawa](https://i.ormos.uk/27/b3/27b309936ab7ba622462e648d3079ad1862a08b0de81701f950c88ac80905f09.jpg)](http://www.magicthegathering.com/bok/)
+
+<div class="drop-cap">
+
+Because readers have sometimes had trouble finding the spoilers for new sets, or commented that they didn’t know when the spoiler would be going up on the site, we will now be posting the spoiler for each new set on the Monday after the prerelease event. To increase visibility we’ll be posting it in the Feature Article slot on the site’s front page. Here then is the sortable spoiler list for *Betrayers of Kamigawa*. Enjoy!
+
+</div>
 
 **[Launch the *Betrayers of Kamigawa* card list](/en/articles/card-checklists/2005/01-22-betrayers-of-kamigawa)** 
 

@@ -86,7 +86,11 @@ archive_source:
   sha256: 4012f49183087ea9e0f3db5d64e14556a3711642e87116e26a60d9c80640bd89
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Two weeks ago, [I started telling some card-by-card and cycle-by-cycle stories](/en/articles/makingmagic/2013/09-23-theroses-are-red-and-white-blue-black-and-green-part-1) about *Theros*. I didn't finish, and I promised a Part 2, so let's continue on. I believe we're up to N.
+
+</div>
 
 ![Nykthos, Shrine to Nyx](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nykthos%2C+Shrine+to+Nyx)
 

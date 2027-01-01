@@ -89,7 +89,11 @@ render_recovery:
 
 ![dawn_charm](https://i.ormos.uk/d3/ec/d3ec9d559f77b14dfa60312227bf740d6b7ef42de68a0ae338ee324ba15e50bd.jpg)
 
+<div class="drop-cap">
+
 En dehors de déterminer comment jouer votre main de départ et de choisir quoi jouer à chaque tour, l'aspect le plus complexe du format Limité, à l'inverse du format Construit, c'est la phase de combat. En Construit, vous avez presque tous les renseignements nécessaires pour deviner ce que votre adversaire vous réserve ; vous savez toujours quelles cartes seront jouées dans chaque archétype. Dans le format Limité en cours, rien qu’en blanc/vert, il existe 27 cartes qui affectent le combat. Mais autant vous rassurer tout de suite ; en fait, deviner quelles menaces vous guettent est bien plus simple que vous ne le pensez.
+
+</div>
 
 Souvent, quand j'observe des novices jouer en format Limité, je vois une table submergée de créatures, parce qu'ils pensent que la victoire s’obtient à grands coups de boutoirs. En fait, c’est très rarement le cas, au point que je n’ai jamais connu ça dans mes parties. Alors pourquoi cette erreur ? Les nouveaux joueurs ne comprennent pas la phase de combat. Ils ont peur de ce que l'adversaire leur réserve, ils ne savent pas déterminer le contenu de sa main à partir de ce qu’il joue ou quelles créatures ils doivent utiliser pour attaquer, et encore moins quelle sélection de bloqueurs l’adversaire va leur opposant, sans même tenir compte d'éventuelles ruses de combat.
 

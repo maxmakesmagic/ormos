@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![Your Move Games](https://i.ormos.uk/a6/88/a6884e15bf36586937e96602770000790bd18321b523c0a128efc1b4b7033c95.jpg)
 
+<div class="drop-cap">
+
 Two teams of legends meeting in round 5 of a tournament is usually only black or white -- meaning they usually seem to face off when they are undefeated or facing elimination. In this case it's the latter, as both teams are 2-2 right now, and one more loss would mean they would not be able to make day 2.
+
+</div>
 
 Arguably the highest-profile match of day one, the Phoenix Foundation-Your Move Games showdown started auspiciously for this intrepid reporter.
 

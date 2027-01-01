@@ -68,7 +68,11 @@ archive_source:
   sha256: 0067b05164dcf89caceae9225daec3c60efa45d32ad5e8024ec75361bd2ee5e9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Pretend you're at the PAX Party. If it helps, [reread yesterday's Arcana](/en/articles/arcana/2010/09-08-the-pax-party). As you enter, you're given a sheet of paper that says this:
+
+</div>
 
 ### Assault on Mirrodin
 

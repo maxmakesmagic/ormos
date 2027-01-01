@@ -60,7 +60,11 @@ archive_source:
   sha256: 2f76a319a8858676549ffe6523d7f3c43f5e72a14d8f863fb72f9ad9120ba782
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's time to look at the packaging for *Duel Decks: Izzet vs. Golgari*. So open your eyes and see!
+
+</div>
 
 ![](https://i.ormos.uk/e8/22/e8224c67b346257605c9d2228ee7b11c4d18481814e805172a20f25ec2db7c17.jpg)  
 

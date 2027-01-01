@@ -76,7 +76,11 @@ archive_source:
   sha256: a0297ead6fc45f9124a30c76557f221714c2e2d3929bc46836948336dd62af26
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Three weeks ago, at the end of [my preview](/en/articles/seriousfun/2008/07-08-the-colors-of-magic) of [Murkfiend Liege](https://web.archive.org/web/20080729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murkfiend+Liege), I asked all of you for help with a problem: My friend Laura wasn’t having fun, because she had no idea what was going on in our six-player Elder Dragon Highlander game. So I posed a question: What do you do when players in a casual group differ widely in experience, play skill, or card pool? How do you make sure that everybody’s having a good time, especially if you’re playing multiplayer? (Okay, that was two questions.)
+
+</div>
 
 I got a lot of great responses both in the forums and in email, so I decided to come back for a follow-up article and share them with all of you. No single suggestion is going to be right for everybody, but hopefully somewhere in here you’ll find something that strikes a chord.
 

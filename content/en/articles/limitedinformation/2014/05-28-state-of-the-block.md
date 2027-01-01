@@ -100,7 +100,11 @@ render_recovery:
   - Stormchaser Chimera
   occurrences: 30
 ---
+<div class="drop-cap">
+
 After [Pro Tour *Journey into Nyx*](/en/events/2014/ptjou14/chapins-journey-takes-him-to-pro-tour-title), I spent the week in Atlanta to cover [Grand Prix Atlanta](/en/events/2014/gpatl14/stern-stands-tall-in-atlanta), which took place on the weekend following the Pro Tour. The Grand Prix was a Limited event, featuring both full *Theros* block Sealed Deck and Draft. The Pro Tour featured two full block drafts. That's a heck of a lot of Limited for back-to-back weekends, and I got to watch all of it. 
+
+</div>
 
 I also did a fair bit of drafting myself during the week. After talking with a bunch of pros, watching a ton of high-level Limited **Magic**, and playing a lot myself, I learned quite a bit about this format. 
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: 34e39f9e9906b35f9c0778e53993603f61a7a645d159e0f60c460aa1e8a4dd12
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's rankings time once again here at DailyMTG.com, and it was [Grand Prix Atlanta](https://web.archive.org/web/20140529000000/https://magic.wizards.com/en/events/coverage/stern-stands-tall-atlanta)'s turn to add a twist to our Top 25 standings. Outside of a Pro Tour, Reid Duke and Jérémy Dezani have mostly plied their trade on opposite sides of the Atlantic, but both stayed in town after [Pro Tour *Journey into Nyx*](https://web.archive.org/web/20140529000000/https://magic.wizards.com/en/events/coverage/ptjour14) in search of additional Pro Points. Duke was out early, and, although Dezani earned himself $250, that wasn't enough to generate points in his bid to reclaim the No. 1 spot. 
+
+</div>
 
 The next four slots remain unaltered as well, with Stanislav Cifka closely followed by Josh Utter-Leyton, Owen Turtenwald, and Tom Martell. Next comes our big mover of the week, [Pro Tour *Born of the Gods*](https://web.archive.org/web/20140529000000/https://magic.wizards.com/en/events/coverage/ptbngs14) Champion Shaun McLaren, up five to No. 7, thanks to his Top 8 finish at the Grand Prix. Also benefitting from Top 8 finishes were Chris Fennell (up three to No. 15) and William Jensen (up four to No. 20). Other climbers this week were Yuuya Watanabe at No. 12 and Raphaël Lévy, now inside the Top 20 at No. 19. 
 

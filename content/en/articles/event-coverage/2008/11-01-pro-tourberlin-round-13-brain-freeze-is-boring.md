@@ -47,7 +47,11 @@ render_recovery: []
 
 ![](https://i.ormos.uk/a2/bd/a2bd1ba150348cce21d4e117af5d098bbb41414182ba619ee97582f945cbcd6d.jpg)*The look on Jan Brodzak's face speaks volumes about the Elves! mirror match.*
 
+<div class="drop-cap">
+
 Following a Top 8 berth in New York at 2007 Worlds, Yoshitaka Nakano has had a comparatively quiet season. Working with many of Japan's best players though, it is no surprise that he is well practiced and performing with the Elves! deck that has been the big breakout success of the tournament. The deck proved a popular choice and has put up good numbers thus far. One way or another, Elves would win this match, as Czech player Jan Brodzak was also playing the little blighters, and likely hoping to draw [Wirewood Hivemaster](https://web.archive.org/web/20081101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Hivemaster), a key player in the mirror.
+
+</div>
 
 ### Game 1
 

@@ -73,7 +73,11 @@ render_recovery: []
   
 ![](https://i.ormos.uk/b3/b3/b3b3c9df9e44b870bf3ecc750e01bf4ef5326358219ca468e64109543693ba0b.jpg)  
 
+<div class="drop-cap">
+
 Vdat. Iseq. Vcgt! 
+
+</div>
 
   
   

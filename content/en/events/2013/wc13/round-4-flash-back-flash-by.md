@@ -67,7 +67,11 @@ render_recovery: []
 
 * * *
 
+<div class="drop-cap">
+
 Watching Stanislav Cifka dismantle Pro Tour *Return to Ravnica* with his combo deck, "Sunny Side Up," it only made sense that he was a chess wizard. On camera, he displayed all the focus and precision that one would expect from someone whose official title was International Master. "But wait," said some Doubting Thomases, "Surely he can steer a combo deck, but what about the other facets of pro **Magic**? How can the student of chess thrive in our world of imperfect information?" To them I say, he may have earned his spot here this weekend by hoisting a Pro Tour trophy, but his performance throughout the season earned him the rights of being the captain for Team Czech Republic, narrowly edging out household name Martin Juza.
+
+</div>
 
 Historically, "Outperforming Martin Juza" has a high correlation with excellence.
 

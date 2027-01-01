@@ -237,7 +237,11 @@ render_recovery:
   - Tempered Steel
   occurrences: 607
 ---
+<div class="drop-cap">
+
 This past week showed the summer of 2011 a couple more National Championships. Their Top 8s featured a combination of established archetypes, new decks, and established archetypes trying new things and new cards.
+
+</div>
 
 Though Caw-Blade showed up multiple times in each National Championship Top 8, they were as a whole much more diverse than certain other Top 8s (say the [US National Championship](/en/events/2011/usnat11/float-like-a-sphinx-sting-like-ali), with six Caw-Blade decks), and there seemed to be a great variation in the choices made even within the contexts of established decks.
 

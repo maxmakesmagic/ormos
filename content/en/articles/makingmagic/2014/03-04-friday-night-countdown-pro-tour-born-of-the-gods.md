@@ -63,7 +63,11 @@ archive_source:
   sha256: 4863c82157def92c553f82f480991dc00ccc5ed0e51ccfd5d6cc942c0a8c7a3c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Rich and Brian look back at [Pro Tour *Born of the Gods*](https://web.archive.org/web/20140304000000/https://magic.wizards.com/en/events/coverage/mclaren-weaves-victory-valencia), analyzing the state of the Modern metagame, including closer looks at [Living End](https://web.archive.org/web/20140304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+End), [Amulet of Vigor](https://web.archive.org/web/20140304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amulet+of+Vigor), and many other decks from the tournament and its Top 8. They then recount Hall of Famer William “Huey” Jensen’s featured draft from Day One. Lastly, they discuss the new feature at the Pro Tour: King of the Hill.
+
+</div>
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)[.](http://www.youtube.com/embed/tSFFz9r8n3w)
 

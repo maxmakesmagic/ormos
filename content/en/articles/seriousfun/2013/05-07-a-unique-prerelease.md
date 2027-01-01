@@ -76,7 +76,11 @@ archive_source:
   sha256: 528211998d13a85cd88b431c0c460776ec2fc73c2e4d614b1a0a4f57c3c84285
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I'm not only a casual **Magic** player, I'm also a tournament organizer (TO).[1](#1) A small local store sponsors the tournaments I hold at the local community library. I've been doing this for a few years now, and I think my tournaments are somewhat unique.
+
+</div>
 
 Our prize structure is fairly flat. What I mean by "flat" is that I don't give out most of the prizes to the few players at the top. Everyone, no matter where they place, gets a free pack. For every match you win, you get another free pack. While this means that a player going 4–0 will only get five packs, it does mean that the players at 0–3 still have a chance to win a pack. I also offer what I call "Consolation Boosters." For every match a player loses (or ties), he or she receives a booster that includes ten older commons, three older uncommons, a rare, and a foil card. These cards are provided by me and players in my regular Thursday night play group. Many of the foil cards are promos that were left over from previous tournaments, so the occasional [Mayor of Avabruck](https://web.archive.org/web/20130507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mayor+of+Avabruck) or [Wurmcoil Engine](https://web.archive.org/web/20130507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wurmcoil+Engine) can end up in a pack you received for losing a match.
 

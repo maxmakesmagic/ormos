@@ -944,7 +944,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Last week I made plans to meet up with my friends Asher Hecht and Gabe Carleton-Barnes (who from hereon will be referred to as GCB) to get breakfast on our way to the Prerelease.
+
+</div>
 
 While we were finalizing our plans on when/where to meet I went to the Gray Matter Conventions (one of the premier tournament organizers for the North East) web site to check what time the main prerelease flight starts.
 

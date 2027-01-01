@@ -76,7 +76,11 @@ archive_source:
   sha256: 2f49043452582701d2bbb8c68d6647e291eff060fd6a0287c6010341ff98bb92
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Ever since we brought up Dave Guskin's [Menger Sponge](/en/articles/arcana/2008/04-15-menger-sponge) a couple of weeks ago, there has been a lot of interest in the concept. Well, "a lot" might be overstating it, but as far as topology is concerned, any amount of interest is good. Also, even a small amount of interest is isomorphic to a large amount, as long as both have the same amount of holes.
+
+</div>
 
 Topology jokes aside, people in the forums rushed to create their own sponges. Special credit goes to **FolkenFanel42**, **KingPoo**, and Ezra from New York for creating Level 2 Sponges:
 

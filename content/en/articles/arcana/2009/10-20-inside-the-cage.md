@@ -76,7 +76,11 @@ render_recovery:
   - Baloth Cage Trap
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Let's take a look at Baloth Cage Trap.
+
+</div>
 
   
 

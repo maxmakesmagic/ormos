@@ -67,7 +67,11 @@ archive_source:
   sha256: fd912a122a938c11fd843621817e4445710a295f5ed9f9e8ea6a86d791b76830
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The Eldrazi have fully risen! The new set featured prominently in last week's Sealed Deck/Booster Draft Grand Prix in Lyon, [won by Florian Koch](https://web.archive.org/web/20100513000000/https://magic.wizards.com/en/events/coverage/koch-wins-grand-prix%E2%80%93lyon-2010) thanks to a Top 8 draft deck featuring three Vendettas and two Surreal Memoirs. Last weekend there were also five more Pro Tour–Amsterdam Standard qualifiers, two Japanese national qualifier tournaments, and the debut of *Rise of the Eldrazi* on **Magic Online** at the MOCS Season 4 championship. This weekend is a big one for Standard as the United States, Canada, Australia, and New Zealand all hold their national qualifiers. If you're looking for the newest tech before heading to a national qualifier, you've come to the right place!
+
+</div>
 
 *   **Grand Prix–Lyon (*Rise of the Eldrazi* Sealed Deck/Booster Draft)**
 

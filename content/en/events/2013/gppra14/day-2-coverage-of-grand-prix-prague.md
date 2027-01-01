@@ -58,7 +58,11 @@ deck_sources:
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/gppra14/d2_opening.jpg)
 
+<div class="drop-cap">
+
 Play on Day Two of Grand Prix Prague has commenced. 1,396 players entered the tournament yesterday; only 185 of them managed to achieve a record of 7-2 or better to make it back today, for an additional six rounds before the Top 8 play-offs.
+
+</div>
 
 Starting the day, six players sit atop the standings with unblemished records of 9-0: Valentin Mackl, Bernhard Wurmitzer, Vjeran Horvat, Marcel Kachapow, Andrej Rutar, and Lukasz Szplit. But several big names are close behind: (15) Martin Jůza, Vincent Lemoin, Florian Pils, Joel Calafell, Alessandro Portaro, Lukas Blohon, Florian Koch, Pierre Dagen, Jan van der Vegt, and Emanuele Giusti are all 8-1 while, among others, (9) Jérémy Dezani and (10) Stanislav Cifka managed to squeeze into Day Two on 7-2.
 

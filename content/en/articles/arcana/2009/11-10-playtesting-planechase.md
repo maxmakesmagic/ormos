@@ -78,7 +78,11 @@ render_recovery:
   - Akroma's Vengeance
   occurrences: 1
 ---
+<div class="drop-cap">
+
 If you read **magicthegathering.com** regularly, you've probably seen R&D playtest cards. Sometimes they're hastily scrawled-on blanks, with just enough information to remind Future Future League playtesters which card they're looking at:
+
+</div>
 
 ![](https://i.ormos.uk/14/cb/14cb585b1fbd58f77d2ec381e2eef491cfe91aa2f712a03c1788d4780784bb47.jpg) 
 

@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 7129fedfcea77f45ae46964bb6292d9b08b89dd9da04346031b106e976c7bb27
 ---
+<div class="drop-cap">
+
 Hey, y'all. It's the first week of "***Magic** 2013* being on public display for all to feast their eyes upon"—the official title—so I wanted to carry forward the tradition of a card-by-card development crawl through the set a'la Rosewater. What rhyme or reason is there to the cards I choose to talk about? None whatsoever! Yay! First, though, I promised last week I'd talk a little more about the M13 development team, since without it the set wouldn't... well, be a set at all. Without further ado, then:
+
+</div>
 
 ![](https://i.ormos.uk/6a/2d/6a2dfd2fbe08ca3802bbdfcb713ff3ee5b59a73cc3885118225f5c2f298f25be.jpg)
 

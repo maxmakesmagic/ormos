@@ -64,7 +64,11 @@ render_recovery: []
 
 [Download **Magic Online**](https://web.archive.org/web/20131029000000/https://accounts.onlinegaming.wizards.com/) 
 
+<div class="drop-cap">
+
 Starting in a week, on November 5, and continuing for each Tuesday of November, you can take part in "Two Ticket Tuesdays" on **Magic Online**. It's a great way to get some play in and experiment with **Magic Online** if you haven't used it before!
+
+</div>
 
 These events will be scheduled every thirty minutes on each Tuesday in November! (Editor's Note: Initially we announced these events would run every two hours, the **Magic Online** team changed their schedule.)
 

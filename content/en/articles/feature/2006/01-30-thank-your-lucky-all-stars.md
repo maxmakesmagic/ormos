@@ -92,7 +92,11 @@ archive_source:
   sha256: ed33578ebe6dff780477649932b104e7e0363f8e9adcd1f87f96fa4eacbeda15
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In September of last year, my eldest (Rachel) began attending kindergarten. Nothing makes you feel older than watching your children hit milestones. Why do I bring this up? Because I'm here to announce the beginning of voting for the [Tenth Annual *Magic* Invitational](/en/events/2006/mi06/2006-magic-invitational-voting). You heard me, *Magic*'s all-star game turns ten. Ten! You see, while I've had my hands in all sorts of *Magic* behind-the-scenes type things, I've been instrumental in creating only two *Magic* institutions – magicthegathering.com (where I share credit with numerous other people) and the *Magic* Invitational (which I pretty much did by myself). So the fact that one of these two items is turning ten (and I have no doubt that magicthegathering.com will get there soon enough) makes me feel ancient.
+
+</div>
 
 If you want the full rundown on the history of the Invitational, I wrote a rather lengthy feature article (All-Star Studded”) several years ago that you can see [here](/en/articles/feature/2004/05-10-all-star-studded). For those that remember it or just don't want to bother, here's the quick summary. The Invitational (originally called the *Duelist* Invitational) was started as an event to hype in the magazine ( *The Duelist* was a Wizards of the Coast published magazine about *Magic*). It was left up to me to design the event and I always fancied the idea of *Magic* having an all-star game. If you want people to perceive you as a sport, I felt, act like a sport. And nothing felt more like a sport to me than an all-star game.
 

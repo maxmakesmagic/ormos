@@ -87,7 +87,11 @@ render_recovery:
   - Guardian Idol
   occurrences: 43
 ---
+<div class="drop-cap">
+
 Entering the last draft round, only Pat Sullivan, Mike Hall and Peter Swarowski had gone through the tournament without a Limited loss. Pat lost his bid to go undefeated by losing to Osyp Lebedowicz in the final round, and Mike Hall beat Peter Swarowski in a neighboring feature match to become the only player to go 7-0 in Limited this weekend. After the round was over, I talked to all three players about their strategies, and what it takes to be successful in the post-*Fifth Dawn* draft environment.
+
+</div>
 
 ### Mike Hall
 

@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 10
 ---
+<div class="drop-cap">
+
 Last week's PTQ Top 8 results were pretty unbelievable if you ask me. More or less since the release of *Ravnica: City of Guilds* this column (and its predecessor, Swimming With Sharks) has tried to promote the idea of diversity in competitive metagames.
+
+</div>
 
 ... But I don't know if I ever anticipated a set of performances like last week's!
 

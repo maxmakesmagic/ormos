@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 This past weekend was a busy one for **Magic** with four different National Championships taking place along with the Grand Prix in Kobe. I caught up with the winners of the four Championships and got them to participate in a Nationals roundtable. Seated for the virtual interview were U.S. National Champion Michael Jacob, Canadian National Champion Dan Lanthier, Italian Champion William Cavaglieri, and French National Champion Christophe Peyronnel. 
+
+</div>
 
 **BDM: First a little background: Age/Hometown/Occupation.**
 

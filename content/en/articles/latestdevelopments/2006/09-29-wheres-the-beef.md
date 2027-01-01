@@ -1392,7 +1392,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hello again! *Time Spiral* Designer/Developer/Duelist Devin Low here, subbing in for your regularly scheduled Aaron Forsythe. Today I'd like to pull back the curtain on an some important long-term shifts in the philosophy of **Magic** development: Why Green Fatties have often been worse in tournament constructed than other colors' fatties, why that's bad, and what R&D is doing to fix it. This article was spurred by some people on the boards wondering how Sporesower Thallid got to be such a fat ![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif) 4/4 at green uncommon with a significant advantage and no drawbacks.
+
+</div>
 
 We develop **Magic** on a lot of different scopes. Sometimes you're fine-tuning the timing of a single triggered ability. Sometimes you tweak a card to maximize its fun potential and minimize its annoyance Sometimes you work on a whole mechanic, discuss a whole set, or plan an entire Block. But the role of the green fatty in tournament play is an issue even bigger than that. It goes across multiple **Magic** Blocks, multiple people, and multiple years. Let's get right into it. 
 

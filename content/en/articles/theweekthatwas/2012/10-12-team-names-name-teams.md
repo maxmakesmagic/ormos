@@ -68,7 +68,11 @@ archive_source:
   sha256: 01472ab00496fee0936f66f4a1472417b8f6845b63af1ebfde2d638274ce3410
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Has it actually been seven years since the last 3-person Team Limited Grand Prix? 
+
+</div>
 
   
 

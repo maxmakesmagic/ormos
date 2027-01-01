@@ -76,7 +76,11 @@ archive_source:
   sha256: 08e6870726b2bc1ac0a37b32ea929b62e86efacddfbdd9cd006aafde01a05db4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 About eight or nine hours after this column goes live, the second half of the 2009 Pro Tour season will be officially underway as the Pro Tour comes to Texas. Pro Tour–Austin will fully chart the boundaries of *Zendikar* as the still newly released set will figure prominently in three different formats this weekend.
+
+</div>
 
 First up will be Standard. Standard was the format for the über-popular PTQs that fed this Pro Tour, and it is the format for the Last Chance Qualifier. The LCQ, as it is more commonly referred to, has not taken place as of this writing but will be in the books around the time this column hits your browser.
 

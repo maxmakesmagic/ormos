@@ -112,7 +112,11 @@ render_recovery:
 > 
 > —Brian Weissman
 
+<div class="drop-cap">
+
 Welcome back to Level One!
+
+</div>
 
 Over the past couple of weeks we have started to put together some of the basic principles that successful competitive Magic players use to plan for, and achieve, better results. To review, some of those are:
 

@@ -56,4 +56,8 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Can't make it to PAX East this weekend? Tune in right here for a complete recap of the **Magic: The Gathering** panel from Saturday. The panel kicked off previews for *Avacyn Restored* and featured senior creative designer Brady Dommermuth, development manager and Pro Tour Hall of Famer David Humpherys, developer Dave Guskin, and brand manager Paul Levy. *Avacyn Restored* card previews begin at DailyMTG.com at midnight Sunday ET.
+
+</div>

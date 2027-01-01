@@ -396,7 +396,11 @@ render_recovery:
   - Confusion in the Ranks
   occurrences: 1
 ---
+<div class="drop-cap">
+
 One of the first lessons a **Magic** player learns when shifting (some would say evolving) from duels to group games is this: *aggressive decks don't work in free-for-all games*.
+
+</div>
 
 Aggressive decks certainly include those decks well-known to tournament jockeys who specialize in doing a quick 20 to the dome – witness mono-Black "Hatred" decks of a few years ago, as well as goblins and other mono-Red strategies that end in Fireblasts or some other move involving significant sacrifice to wipe out the enemy. They also include a lot of quick, creature-based decks that might appear more conservative – old-school White Weenie decks, or simple Green fattie decks, or even mono-Blue "Fish" decks featuring a variety of merfolk.
 

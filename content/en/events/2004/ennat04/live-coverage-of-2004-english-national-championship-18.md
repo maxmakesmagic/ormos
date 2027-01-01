@@ -63,7 +63,11 @@ render_recovery:
   - Vine Trellis
   occurrences: 10
 ---
+<div class="drop-cap">
+
 Both players now have the relief of having Qualified for Worlds, although this match should still be hard fought. The pride of national team and the title of English national champion is still to be decided, as well as the small matter of cash prizes. John is Playing Tooth and Nail vs Jeremy's Goblin deck. John's deck is a very minorly modified version of a deck from the Junior supies, where as Jeremy's deck orriginates from Dave Humpreys and the winning deck from Japanese Nationals.
+
+</div>
 
 ![Goblin Sharpshooter](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Goblin%20Sharpshooter&options=)
 

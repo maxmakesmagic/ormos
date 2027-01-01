@@ -99,7 +99,11 @@ render_recovery:
   - Lucent Liminid
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Welcome to the second week of *Born of the Gods* previews. [Last week](/en/articles/makingmagic/2014/01-13-the-born-identity), I introduced the design team and the major mechanical components of the set. Today, I am going to be looking at the new things added and talk about why and how they got made. I also have another preview card for you before we're through. Sound good? Then let's get to it. 
+
+</div>
 
 ### Tribute
 

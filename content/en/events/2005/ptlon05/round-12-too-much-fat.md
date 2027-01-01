@@ -66,7 +66,11 @@ render_recovery:
   - Shinen of Fury's Fire
   occurrences: 23
 ---
+<div class="drop-cap">
+
 Though these players are coming from Pod 1, it's hardly smiles all around. With both players having gone 0-2 so far this draft, it's time to see who's getting the label of biggest loser from the winner's table. Matt Abrams is a member of the Taking Back Sunday squad (see BDM's "[Continental Drift](/en/articles/theweekthatwas/2005/05-06-continental-drift)" if that name's new to you). In addition to Abrams, that group also has Tim Aten and Adam Chambers at 8-3 and still looking to make the final day. Meanwhile, Craig Edwards is wearing the venerable colors of Your Move Games and looking to score another Sunday for the boys of the black and red.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/42/78/42785fa9592f7e9bb3d989a82802ee35c305b794c3b5bffa3cfa5a4777fa48de.jpg"></div><div><i>Craig Edwards, channeling his inner Humpherys.</i></div></td></tr></tbody></table>
 

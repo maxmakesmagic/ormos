@@ -96,7 +96,11 @@ render_recovery:
   - Arc-Slogger
   occurrences: 7
 ---
+<div class="drop-cap">
+
 Ah, the Spirit World. For the past two sets, its denizens have been manifesting themselves on the material plane as creepy-looking creatures with strange glowing objects floating around them.
+
+</div>
 
 Now, with the release of *Saviors of Kamigawa* looming, we see that some Spirits can manifest themselves in other ways, mimicking spell-like effects. Behold:
 

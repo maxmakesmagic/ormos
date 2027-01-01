@@ -132,7 +132,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to Akroma Week! As one of the numerous prizes for winning the [You Decide “Legends Head to Head” Competition](/en/articles/feature/2006/04-04-you-decided), this week's theme is dedicated to the lovely and victorious Akroma, Angel of Wrath. Stay tuned this week for all sorts of Akroma-themed fun. 
+
+</div>
 
 As I always stay on theme (okay, I strayed once... once; it was [Un-set after all](/en/articles/makingmagic/2004/04-05-unhinged-or-no)), this means that today's column is dedicated to Akroma. Being that this is the design column, it wouldn't take a rocket scientist (a quick aside: we had an all-Hasbro meeting earlier this year via teleconference where the head of Hasbro said that Wizards R&D was filled with rocket scientists – truth is we have only one, Henry Stern) to deduce that I'm going to talk about the design of Akroma. 
 

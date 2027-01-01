@@ -71,6 +71,10 @@ archive_source:
   sha256: e00fd06e459401534d7e69132b1c74e4a3c91749126e3284444ee0534dd266ee
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let's check in on Elspeth and Ajani, shall we? Wondering what they've been up to? The first part of [Gathering Forces](https://web.archive.org/web/20100916000000/http://archive.wizards.com/Magic/Multiverse/Article.aspx?x=mtgcom/feature2/108) will tell you! [Go](https://web.archive.org/web/20100916000000/http://archive.wizards.com/Magic/Multiverse/Article.aspx?x=mtgcom/feature2/108a)!
+
+</div>
 
 [![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/features/feature108c_thumb.jpg)](https://web.archive.org/web/20100916000000/http://archive.wizards.com/Magic/Multiverse/Article.aspx?x=mtgcom/feature2/108a)

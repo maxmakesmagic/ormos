@@ -43,7 +43,11 @@ archive_source:
   sha256: 2c5bf7481cb43acde0a1eb0d9ac1a3141d91e5b80fc145b4eb6e743cfd06023e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The two non-teenaged Europeans were facing off for this Top 8 match. Thomas Didierjean, hailing from France, was playing his first Pro Tour - and having a very successful one at that. His opponent this round was Pro Tour perennial Bram Snepvangers, hailing from the Netherlands. Both players drafted very strong decks with strong removal, early creatures, and late-game bombs. Thomas probably had the slight edge in the matchup with his pair of [Corpulent Corpse](https://web.archive.org/web/20061022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corpulent+Corpse), but don't count Bram out, with [Firemaw Kavu](https://web.archive.org/web/20061022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firemaw+Kavu), [Evangelize](https://web.archive.org/web/20061022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evangelize), and years of high-end Pro Tour experience. Both players shook hands, wished each other a sincere "good luck," and got down to business.
+
+</div>
 
 ### Game 1
 

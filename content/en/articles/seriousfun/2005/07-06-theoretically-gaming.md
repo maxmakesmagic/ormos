@@ -310,7 +310,11 @@ render_recovery:
   - Jennifer Scales and the Ancient Furnace
   occurrences: 4
 ---
+<div class="drop-cap">
+
 From time to time, this column makes a quick reference to game theory. Game theory is "the study of the ways in which *strategic interactions* among *rational players* produce *outcomes* with respect to the *preferences* (or *utilities*) of those players, none of which might have been intended by any of them" (source: Stanford Encyclopedia of Philosophy).
+
+</div>
 
 Put another way – game theory helps you figure out how people make decisions, and what comes out of those decisions.
 

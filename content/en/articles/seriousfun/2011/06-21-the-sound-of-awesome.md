@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: fc680586090f21e28ef1d62c1f1c0b19ff5f1bc72f7177d3b883a4beb3d4a6a8
 ---
+<div class="drop-cap">
+
 Like a shockwave pouring over the land, this past weekend was a flurry of stripped and crumpled packaging strewn across local game stores, kitchen tables, and computer desks. ***Magic: The Gathering** Commander* has been released, and it's *awesome*.
+
+</div>
 
 ![](https://i.ormos.uk/fa/d5/fad5b36159e24319ddff36d051f74157cbc8ddf605bcb3d55832a84e4580482d.jpg)
 

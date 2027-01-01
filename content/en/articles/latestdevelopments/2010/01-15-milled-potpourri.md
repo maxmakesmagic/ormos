@@ -138,7 +138,11 @@ render_recovery:
   - Sift Through Sands
   occurrences: 89
 ---
+<div class="drop-cap">
+
 This week is Milling Week at Daily MTG. Brainstorming for this article presented me with a strange problem: there were three things that I could think of to write about that were interesting, but I didn't think that any of the three would be enough for a full article. Rather than stretch any of them, I simply wrote three little articles. Here they are! 
+
+</div>
 
 ### Why People Like Milling
 

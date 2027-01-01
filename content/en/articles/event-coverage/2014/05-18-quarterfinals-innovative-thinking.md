@@ -51,7 +51,11 @@ render_recovery: []
 
 * * *
 
+<div class="drop-cap">
+
 This is how Patrick Chapin summed up his focus for this tournament, although it honestly wasn't this tournament that captured his main focus.
+
+</div>
 
 "There is only the win."
 

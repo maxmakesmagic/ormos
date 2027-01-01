@@ -52,7 +52,11 @@ archive_source:
   sha256: e2bf1ecb035685c4126672caf432f64645f81c7c275e05c0c4a33ecf0e67b961
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Raymond Swanland's [Defend the Hearth](https://web.archive.org/web/20131211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Defend+the+Hearth) from *Theros*. Enjoy.
+
+</div>
 
 <table><tbody><tr><td><img alt="Defend the Hearth" src="https://i.ormos.uk/42/0a/420aebdf8a4009f49f4b3a5aafeeaa9a0136b5e4b6cd54b28fb8a5079bf6c439.jpg"></td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Defend the Hearth" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Defend+the+Hearth"></div>&#10;			</div>&#10;			</td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

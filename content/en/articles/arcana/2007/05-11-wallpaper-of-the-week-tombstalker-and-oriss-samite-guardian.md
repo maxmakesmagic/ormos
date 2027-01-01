@@ -86,7 +86,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpapers are Aleksi Briclot's **Tombstalker** and Michael Komarck's **Oriss, Samite Guardian**, both from the *Future Sight* set. Enjoy.
+
+</div>
 
   
 

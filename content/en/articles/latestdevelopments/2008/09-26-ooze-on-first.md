@@ -76,7 +76,11 @@ archive_source:
   sha256: 5068cf05a6062d2d26f8c39dee72526b8ec54f7cb69823a50aa3b8a5d5ca1c4f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello!
+
+</div>
 
 I hope you have enjoyed the past three weeks of previews. We have seen some great cards, from the [ridiculously huge](/en/articles/seriousfun/2008/09-23-building-a-better-overrun) to [beautiful angels](/en/articles/makingmagic/2008/09-08-between-a-rock-and-a-shard-place) and [powerful Planeswalkers](/en/articles/feature/2008/09-09-alara-a-world-broken).
 

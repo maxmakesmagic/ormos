@@ -582,7 +582,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Greetings, Earthlings and/or beef and/or mutton! Summer is almost over in my neck of the woods. We're into the infamous “Dog Days of August,” which is fine place to be if you're a dog, I suspect, but it's not so great for human beings. Just below my neck of the woods, somewhere around, say, the collarbone, a cold front has moved in. Some might even call this “front” a “snap,” which is convenient, because *Coldsnap* (the set, not the snap) is finally available on ***Magic** Online*, and not a moment too soon.
+
+</div>
 
 ### Haakon, Haakoff
 

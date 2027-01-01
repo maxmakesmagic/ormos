@@ -79,7 +79,11 @@ render_recovery: []
 *Last week's "Best Of" rerun in this slot was a Multiverse-driven card story. This week heads toward the other end of the spectrum, with a broad historical look at the R&D thought process that goes into making "hate" cards for particular colors or strategies. Guest author and human tactical computer Erik Lauer delivered a clear and comprehensive look at R&D policy and vision concerning these often contentious cards. This article gave me added insight into how R&D makes these decisions, and that's speaking as someone inside the building. This one's definitely worth a second read.*  
 *–Kelly Digges, **magicthegathering.com** editor*
 
+<div class="drop-cap">
+
 Colors have been hating each other since Alpha. [Black Knight](https://web.archive.org/web/20090102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Knight) and [White Knight](https://web.archive.org/web/20090102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=White+Knight) have been cruising by each other, crashing into life totals since **Magic** started. Those creatures are always useful, and even better if your opponent happens to be playing the opposite color. Even the biggest green creatures seemed to [Terror](https://web.archive.org/web/20090102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Terror), until *Legends* brought us [Whirling Dervish](https://web.archive.org/web/20090102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirling+Dervish). 
+
+</div>
 
 But the set had far more devastating cards to show just how much these colors did not get along.
 

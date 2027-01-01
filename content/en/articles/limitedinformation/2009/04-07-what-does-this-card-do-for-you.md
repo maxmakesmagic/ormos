@@ -76,7 +76,11 @@ archive_source:
   sha256: fe91e2c5b8443abf73f63a2358e5827909f8d40aa0394446225e4c9b3f7684e2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The *Alara Reborn* prerelease is only a couple of weeks away, but that still leaves us with plenty of time to enjoy *Shards* / *Shards* / *Conflux* Limited. But no matter what format you're playing, when you are looking at a card in a draft pack or while you're building your deck, you have to ask yourself, "What does this card actually do for me?"
+
+</div>
 
 Sometimes the answer is pretty obvious; sometimes it might surprise you.
 

@@ -78,7 +78,13 @@ render_recovery:
   - Blinding Beam
   occurrences: 33
 ---
-![](https://i.ormos.uk/0f/13/0f13be631ca5f8833fc02a4ec9958e20532a8568341c49a57a2cfdbe60873a99.jpg) It wouldn't be a Spanish Grand Prix without Roc. He's practically part of the staff around here. Although he might not have a lot of top finishes in his curriculum he is still a force to be reckoned with in his home country. Sam is known, of course, from his Pro Tour results.
+![](https://i.ormos.uk/0f/13/0f13be631ca5f8833fc02a4ec9958e20532a8568341c49a57a2cfdbe60873a99.jpg)
+
+<div class="drop-cap">
+
+It wouldn't be a Spanish Grand Prix without Roc. He's practically part of the staff around here. Although he might not have a lot of top finishes in his curriculum he is still a force to be reckoned with in his home country. Sam is known, of course, from his Pro Tour results.
+
+</div>
 
 ### Game 1
 

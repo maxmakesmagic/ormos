@@ -60,7 +60,11 @@ archive_source:
   sha256: ea9772379205920d0b49685bc8920a18ea2dc0d8e45d242fb47dfe5963ae7ddb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There are a number of tokens in *Theros*, and we've already shown you a few, but now it is time to show them all to you.
+
+</div>
 
 ![](https://i.ormos.uk/60/a5/60a5d804313b19bf6925ece554946025d3e462d7e7398c3e74b52519484c2226.jpg)  
 

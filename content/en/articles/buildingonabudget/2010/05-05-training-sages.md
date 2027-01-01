@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Last week we explored [a defender-themed control deck](/en/articles/buildingonabudget/2010/04-28-defender-control). This week I'd like to share a little ditty that is sure to make all the Johnnies in the room jump for joy. [Training Grounds](https://web.archive.org/web/20100505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Training+Grounds) has proven itself to be a valuable Limited card in a devoted level up deck, but its applications in Constructed seem to be overlooked.
+
+</div>
 
 ![](https://i.ormos.uk/ef/1c/ef1c362d187f985761dc85c20bb4dc9e5a5535732b74e1ad6114b923e52fea5b.jpg)  
 

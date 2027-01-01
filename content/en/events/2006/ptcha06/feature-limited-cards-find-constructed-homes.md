@@ -92,7 +92,11 @@ render_recovery:
   - Sell-Sword Brute
   occurrences: 47
 ---
+<div class="drop-cap">
+
 In the pantheon of **Magic**, Limited and Constructed have always had cards that just didn't fit well on the other side. Early Harvest and Heartbeat of Spring are two cards that are simply horrid in Sealed, yet they've made some small impact on the Standard scene. Similarly, Vigean Hydropon and Boros Fury-Shield haven't broken into Pro Tour Constructed just yet
+
+</div>
 
 Wait, scratch that last one. In the *Ravnica* Block Constructed environment of plentiful mana and beefy bombs, average draft picks suddenly take on a whole new cast. Here are some cards, due to the unique constraints and opportunities of Team Unified Constructed, which have gotten a new chance at Pro Tour glory.
 

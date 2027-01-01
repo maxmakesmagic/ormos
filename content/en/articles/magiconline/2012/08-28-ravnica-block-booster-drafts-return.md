@@ -68,7 +68,11 @@ archive_source:
   sha256: ef4abe090c87a297073b7e332887c73ca76cd839e8981217277263eab53aaaed
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Experience one of the most beloved **Magic** blocks for the first time or return to the City of Guilds and rejoin the battle as powerful guilds vie for control of the plane. This is your chance to play with your favorite guild or experiment with different ones as you whet your appetite for the upcoming *Return to Ravnica* release in October. 
+
+</div>
 
  ***RAVNICA* BLOCK BOOSTER DRAFTS** 
 

@@ -84,7 +84,11 @@ archive_source:
   sha256: e042f7824312dab81a84ed9b86b1fb34f61f64ba05f08cd2b26329285edf5e75
 render_recovery: []
 ---
-Welcometo my three hundredth week writing Making Magic. Okay, okay, one could argue it's my two hundredth and ninety ninth week as I didn't technically have a column the first week as **magicthegathering.com** started on a Tuesday (It was January 2, 2002 for all you **magicthegathering.com** trivia buffs) but I wrote something that first week and, well, I count it. Longtime readers know that three hundred weeks means it's time for my next recap of my last hundred columns. Longtime fans would also know that that column would be entitled "Three Hundred and Counting," and as this one's called "And The Rest," something's amiss. You're right. I decided that using the Monday between *Lorwyn*'s prerelease and *Lorwyn*'s release to talk about something other than *Lorwyn* seemed wrong. What this means is that two weeks from now you'll get "Three Hundred and Counting." Today, you get more *Lorwyn*.
+<div class="drop-cap">
+
+Welcome to my three hundredth week writing Making Magic. Okay, okay, one could argue it's my two hundredth and ninety ninth week as I didn't technically have a column the first week as **magicthegathering.com** started on a Tuesday (It was January 2, 2002 for all you **magicthegathering.com** trivia buffs) but I wrote something that first week and, well, I count it. Longtime readers know that three hundred weeks means it's time for my next recap of my last hundred columns. Longtime fans would also know that that column would be entitled "Three Hundred and Counting," and as this one's called "And The Rest," something's amiss. You're right. I decided that using the Monday between *Lorwyn*'s prerelease and *Lorwyn*'s release to talk about something other than *Lorwyn* seemed wrong. What this means is that two weeks from now you'll get "Three Hundred and Counting." Today, you get more *Lorwyn*.
+
+</div>
 
 ### Marking One in the *Lorwyn* Column
 

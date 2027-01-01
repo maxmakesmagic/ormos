@@ -76,7 +76,11 @@ archive_source:
   sha256: b7e1cfee38296cf388f1b2f2364e03f32576c3ac7817b04756e6c5f2d717dd57
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Today I'm going to walk through some *Rise of Eldrazi* cards and share design and development stories with you. Development? Isn't this the design column? It is but I have to let you in on a little secret (okay, not exactly a secret since I [told you last week](/en/articles/feature/2010/04-12-on-the-rise-part-iii)): I wasn't on the *Rise of Eldrazi* design team, I was on the *Rise of Eldrazi* development team.
+
+</div>
 
 How did that happen? Well, I wasn't on the *Rise* design team because I was a little swamped with other design teams. For starters, I was designing back-to-back large fall sets (for the trivia buffs out there, I was the second person to do such; Mike Elliott did so with *Urza's Saga* and *Mercadian Masques*) as well as being on the *Worldwake* design team (it was Ken Nagle's first time as a lead, and I'm also on all sets of a designer's first lead, kind of like how your first parachute jump is normally a tandem jump).
 

@@ -84,7 +84,11 @@ archive_source:
   sha256: 78efe8d77aef1763ab8d9c13ef322841499b24dcce518ab562cb1b3614c9d819
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week in Making **Magic**, Mark Rosewater talked a bit about [how iteration helps design](/en/articles/makingmagic/2014/03-04-nuts-bolts-iteration), and some advice for people making their own sets. Development is, by its very nature, a process based on iteration, so in a similar vein, I wanted to give some advice to those same people, or to people working on Cubes, about how to better develop their own sets. This article will go over a few rules that I have learned over the last two years about developing **Magic** sets. 
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/ld/2014/ld_wk09_289_cardart_myrincubator.jpg)
 

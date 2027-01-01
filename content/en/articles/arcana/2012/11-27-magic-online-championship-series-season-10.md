@@ -76,4 +76,8 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 When a season of the **Magic Online** Championship Series ends, Rashad Miller reports on the championship. Don't believe us? Well, season 10 just ended, and here's Rashad!
+
+</div>

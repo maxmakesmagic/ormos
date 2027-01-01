@@ -67,7 +67,11 @@ archive_source:
   template: drupal
   sha256: 0dcbacda5b9fd94dfd456f7a7e825242d43d50aa1f660e275195f20bac0a46a0
 ---
+<div class="drop-cap">
+
 "It's evolution, not revolution."
+
+</div>
 
 No matter who I asked, the response seemed to be the same thing: the cards from *Theros* in Limited are a bit stronger on average than their counterparts in *Born of the Gods*. At this point, it's almost a broken record. Yet that does a poor job of explaining what it means for the format. We have seen before the warping effect that one set can have on a format once it's released. There have been decks that simply ceased to exist overnight. There have also been dominating new strategies that have appeared seemingly from thin air. In each of these cases, the disparity was so great that players couldn't help but take notice. It was a complete redefining of the state of Limited. With *Born of the Gods*, the cards may be a little weaker, but they aren't so drastically different in scope as to completely change the format. 
 

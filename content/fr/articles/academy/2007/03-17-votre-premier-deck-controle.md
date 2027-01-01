@@ -421,7 +421,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 La plupart des parties de Magic se résument des deux manières suivantes : une course ou un duel à l'usure. 
+
+</div>
 
 Dans une course, j'essaie de mettre mon plan à exécution (ma combo, mes 20 points de vie, mon verrouillage, ma créature implacable, vous voyez ce que je veux dire) avant que l’adversaire puisse le faire. Dans un jeu à l'usure, nous échangeons nos menaces et nos réponses (ses Grizzlis, mon Choc ; ma Stupeur, sa Fuite de mana ; sa Désintégration, mon Onguent de soin) jusqu'à ce que l'un d'entre nous se retrouve sans défense (souvent parce que ses menaces ont toutes été détruites et qu'il n'y a pas de bon moyen d'en récupérer d'autres) et que l'autre finisse de l'écraser.. 
 

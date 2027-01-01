@@ -212,7 +212,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Tomorrow might be Alexander Hayne's birthday, but today he's going to celebrate his first Grand Prix victory. 
+
+</div>
 
 With a Pro Tour victory already under his belt and a runner up finish at Grand Prix Montreal in 2011, Hayne has piled up an impressive resume just short of his nearly-here 25th birthday. Hayne may not be representing Team Canada at this year's World **Magic** Cup, but he's quickly becoming Canada's great Stetson-wearing hope. 
 

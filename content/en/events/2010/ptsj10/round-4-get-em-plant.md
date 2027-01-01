@@ -61,7 +61,11 @@ render_recovery: []
 ---
 ### Rich Hoaen (Red-White Koros) vs. Ben Rubin (Green-Blue-Black Landfall)
 
+<div class="drop-cap">
+
 Poor Ben Rubin. Despite being one of the true all stars of the Pro Tour, bursting on to the scene as a teenager on his way to a Hall of Fame career, Ben was left off the opening announcements informing the expo center of the (ten!) Hall of Famers in the main event this weekend. The good-natured American laughed off the faux pas with his California grin, but as he sat down against Canadian Rich Hoaen, he was all business. His opponent is better known for his drafting prowess than for Block Constructed. In fact, Hoaen is regarded as one of the top Limited players the Pro Tour has ever known.
+
+</div>
 
 ### Game 1
 

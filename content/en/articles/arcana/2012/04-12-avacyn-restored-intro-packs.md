@@ -70,7 +70,11 @@ archive_source:
   sha256: de0076b01af90177bf3c536e7fa14354cbac482c1fc6a26ed14920b06a301849
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Intro Packs are ready-to-play 60-card decks that include a foil premium rare and come packaged with a booster pack for the current set, a strategy insert, and a **Magic** "learn to play" guide. They're intended for beginning players who want to get a feel for the new set. The Intro Packs for *Avacyn Restored* will go on sale at the same time as the set on May 4, and the MSRP is $12.99. And here's what they'll look like!
+
+</div>
 
   
 

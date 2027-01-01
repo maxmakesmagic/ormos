@@ -98,7 +98,11 @@ render_recovery:
 ---
 *We're taking a two-week holiday break and will be back with new stuff on Monday, January 3, 2011. Until then, please enjoy our favorite Arcanas of 2010. This article originally ran July 14, 2010.* 
 
+<div class="drop-cap">
+
 Let's say you suddenly gain the ability to turn invisible. Naturally, the first thing you do is sneak into R&D so you can watch them playtest upcoming sets, right? It's every **Magic** player's dream to get behind the scenes and learn what's coming up!
+
+</div>
 
 Well, maybe. Because it turns out that R&D doesn't always use stickers for its playtests. When making constructed decks, some people like to take ... shortcuts. For example, check out these three ***Magic** 2011* playtest cards.
 

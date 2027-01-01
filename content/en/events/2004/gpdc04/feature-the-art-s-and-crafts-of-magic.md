@@ -52,7 +52,13 @@ archive_source:
   sha256: e18fae4ffa033a589dc37bf54380e62d2ac5616160137a68e6eedf4977845622
 render_recovery: []
 ---
-![](https://i.ormos.uk/1d/33/1d33575c0f2fb914a6a21f1d4fe8eddc96a103f88bf3107f10dcf29110ee3ad0.jpg) Donnie Gallitz has been retired from Magic since his crowd-pleasing Top 8 performance at Pro Tour San Diego a couple of year's back. He had barley touched a Magic card since then until the release of *Mirrodin* block. He now plays intermittently at the local store but only in friendly drafts--nothing too serious.
+![](https://i.ormos.uk/1d/33/1d33575c0f2fb914a6a21f1d4fe8eddc96a103f88bf3107f10dcf29110ee3ad0.jpg)
+
+<div class="drop-cap">
+
+Donnie Gallitz has been retired from Magic since his crowd-pleasing Top 8 performance at Pro Tour San Diego a couple of year's back. He had barley touched a Magic card since then until the release of *Mirrodin* block. He now plays intermittently at the local store but only in friendly drafts--nothing too serious.
+
+</div>
 
 Donnie had made the move to the "real world" as a high school teacher and basketball/soccer coach. Despite his casual relationship to Magic he could not resist the lure of a Grand Prix only twenty minutes from his house and the opportunity to see friends he had not seen in years. Donnie was the talk of the tournament when he brought the quilt his wife Rose had made for him to the event.
 

@@ -69,7 +69,11 @@ render_recovery:
 ---
  
 
+<div class="drop-cap">
+
 All right, Soldiers, here's our mission: We're going to engage a certain creature type and do it justice for all concerned Americans (and Canadians and Japanese and Turks and the good people of Cameroon and anyone else listening in). And here's the fifty-pound backpack: We're going to do it *without* using either white cards or any kind of Bird.
+
+</div>
 
 Let's make it a sixty-pound backpack, as red is too easy. We'll say red can't be more than half of any given deck's nonland cards. Since black has only three or four Soldiers, and they're stuck with shadow (I'm guessing that if it were ever to see reprint, [Dauthi Slayer](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dauthi+Slayer) would feel better as something *other* than a Soldier!), it looks like an unwinnable battle.
 

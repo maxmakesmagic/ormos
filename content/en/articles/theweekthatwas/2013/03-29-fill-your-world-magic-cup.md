@@ -76,7 +76,11 @@ archive_source:
   sha256: a3401541c016f4e5d7a555a1895d46fcfcf0ae8ff3d7fc38a8cab857d497e267
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Two of the most exciting tournaments during the past year were the Players Championship (now called the World Championship) and the World **Magic** Cup. Unless you have a bunch of Pro Points or are going to win Pro Tour Dragon's Maze there is little you can do to nab one of the coveted World Championship invites. The World **Magic** Cup, on the other hand, is just beginning to throw wide its invitation process as World **Magic** Cup Qualifier season gets started all over the globe on April 6-7.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw240_wmc.jpg)
 

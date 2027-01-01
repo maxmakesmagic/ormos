@@ -96,7 +96,11 @@ render_recovery:
   - Shock
   occurrences: 40
 ---
+<div class="drop-cap">
+
 The newest incarnation of Chandra, Pyromaster is apparently a force to be reckoned with, at least according to Chris VanMeter's [article on Big Boros](http://www.starcitygames.com/article/26747_Can-Big-Boros-Compete.html). As promised, the deck is a higher-curve take on an aggressive archetype, and lands squarely in midrange territory. 
+
+</div>
 
  ![Chandra, Pyromaster](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Chandra,%20Pyromaster&options=) 
 

@@ -217,7 +217,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Oh hello!
+
+</div>
 
 I'm Mike Turian, lead developer of *Morningtide*. Devin Low continues his trip in Malaysia for one more week, so I have once again been called into action! Bam!
 

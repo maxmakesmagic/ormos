@@ -96,7 +96,11 @@ render_recovery:
   - Geist of Saint Traft
   occurrences: 27
 ---
+<div class="drop-cap">
+
  *Avacyn Restored* preview season is here! And that means the Prerelease is right around the corner.
+
+</div>
 
   
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: f6e2cb58196f5d9d03b4341f87222126ba68ca0a1cfa93ce8cd909d87a7bfacc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Preparations for the 2011 **Magic Online** Community Cup are in full swing: invitations have gone out, plans have been made, formats have been created, and bold statements have been stated! Join us as the Wizards of the Coast team challenges the Community Team to a series of **Magic Online** events to determine who will victoriously hoist the Erik "Hamtastic" Friborg Memorial Trophy. 
+
+</div>
 
 Hosted at our Renton headquarters from June 15 through June 17, the 2011 Community Cup will feature three exciting formats: *Scars of Mirrodin* block draft, Standard and Modern. Both Constructed formats will use "Unified" deck construction rules.
 

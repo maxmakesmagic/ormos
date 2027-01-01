@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/f6/c6/f6c632778da19e8870957e059aa036a081f0726bff23aebcddac81924a8db609.jpg)
 
+<div class="drop-cap">
+
 And there you have it - the top 8. And once again Mattias Jorstedt and Jose Barbero are seated next to each other. Last draft their cooperation in the draft suited them well as they both made the necessary record to play this final draft. Being seated next to each other in the last draft probably taught them which deck the other one likes, setting up for a nice draft.
+
+</div>
 
 Mattias opened his first pack and was welcomed by what most people feel is the best equipment in the set, [Mask of Memory](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mask+of+Memory). The cheap carddrawing is gamebreaking, and as Anton Jonsson put it: "I don't think anyone has ever lost once [Mask of Memory](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mask+of+Memory) has hit once". This might be a slight exaggeration, but since the next best card was a [Myr Enforcer](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer) or a Tel Jilad Archers, Mattias didn't think long. Jose also had an easy pick mainly because his pack was just not as good. It contained [Skyhunter Cub](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyhunter+Cub), [Slith Ascendant](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slith+Ascendant) and [Fangren Hunter](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fangren+Hunter). Showing the distaste of most pro's for the green deck, he easily shipped the green fattie and just took the best white card. This caused a problem though as both players would now be in white, as Mattias, also not really liking green, took the Cub, which is of course ridiculous with the mask. Jose followed up his white pick with one of the best white spells in the set, [Blinding Beam](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Beam), and so two neighbours in the same colors were born. 
 

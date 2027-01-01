@@ -107,7 +107,11 @@ render_recovery:
   - Wild Pair
   occurrences: 50
 ---
+<div class="drop-cap">
+
 So we suppose you're wondering what cards are going to be in [*Premium Deck Series: Slivers*](https://web.archive.org/web/20130630091814/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/pdsslivers/productinfo), eh? Well, wonder no more!
+
+</div>
 
   
 

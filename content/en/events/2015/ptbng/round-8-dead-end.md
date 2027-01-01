@@ -64,7 +64,11 @@ render_recovery:
 
 [Nico Bohny vs. Melissa DeTora](/en/events/2014/ptbng14/round-10-seeing-red)
 
+<div class="drop-cap">
+
 As Day One drew to a close, three players clung to perfect 7-0 records, looking desperately to extend their undefeated streaks into Day Two. All three were playing unique combo decks, serving to both highlight the variety of Modern and illustrate the impact that Jund had in controlling the tide of combo. Germany's Patrick Dickmann and American Michael "ShipItHolla" Hetrick drew the short straw, forced to play each other and ensuring that one of the two of them would pick up their first loss on the weekend.
+
+</div>
 
  
 

@@ -71,7 +71,11 @@ archive_source:
   sha256: 0c235bbb7a608fef84129a1858f275115c14a2cd6ec6f34c6ba6d0c2b1e13149
 render_recovery: []
 ---
+<div class="drop-cap">
+
 N*ew Phyrexia* has 175 cards, which is more than usual for a small expansion. And today, we're going to show you ten of them. You've probably figured this out from the headline, or from your peripheral vision reporting the images immediately below this paragraph, but here it is anyway: *New Phyrexia* contains ten basic lands to show just how Phyrexian-ized the plane of Mirrodin has gotten. Let's take a look!
+
+</div>
 
 <table><tbody><tr><td><img alt="Plains" src="https://i.ormos.uk/7c/43/7c43c0e3f82acec55980eec7d0e86ca0d77686072aaf318f27608da19561d674.jpg"></td><td><img alt="Plains" src="https://i.ormos.uk/2c/e3/2ce3e7e3d9523189299abdd516af35ac9d7da0a7b56f21ca45fab250524ffe1a.jpg"></td></tr></tbody></table>
 

@@ -348,7 +348,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 For Jon Stern, Platinum appeared to be a hard-to-obtain goal. Going into this event, he was sitting at 32 Pro Points, and he would need a Top 16 finish or better in order to improve on his Pro Point total through a Grand Prix. 
+
+</div>
 
 This weekend, facing down a field of 1298 players and two days of *Theros* block Limited here in Atlanta, Stern decided to go a few steps further and win the whole thing instead. After going undefeated in Day One and drawing into the Top 8 after two impressive drafts, Stern had to battle through three rounds in the Top 8, defeating No. 24 Ranked Player and Hall of Famer William Jensen along the way. After some epic matches, Stern dispatched Tomoharu Saito in two quick games, earning him his second Grand Prix title. 
 
@@ -1221,7 +1225,11 @@ The top of the standings and the Top 8 was star-studded, featuring brilliant pla
     *by Mike Rosenberg*
   
 
+<div class="drop-cap">
+
 For No. 18 Ranked Player Chris Fennell, this Top 8 was a big one. Before this weekend, Fennell was sitting at 41 Pro Points, needing one more point to lock Platinum status for next season, his remaining 3 points locked by simply attending Pro Tour **Magic** 2015. 
+
+</div>
 
 However, Fennell now has a new goal in reach. This Grand Prix is already improving upon one of his Grand Prix finishes that's currently counting toward his seasonal total. A win here would improve on that finish by 4 points, locking up Platinum for him before the Pro Tour, and giving him the benefits that come with it at the next Pro Tour. Free flight, accommodations, and a hefty appearance fee is certainly a nice bonus to a Pro Tour you're already planning on attending, and Fennell only needed one more win to make it happen. 
 
@@ -1280,7 +1288,11 @@ Attacks on the next turn dropped Fennell to 2. Blood-Toll Harpy made that 1. Dro
     *by Olle Råde*
   
 
+<div class="drop-cap">
+
 In a Grand Prix top 8 where the players in total have over 50 previous Grand Prix top 8 among them this match would feature the most seasoned of them against one of the more unfamiliar faces. 
+
+</div>
 
 Japanese shop owner and Pro **Magic** player Tomoharu Saito has four Grand Prix wins and a Pro Tour win to his name. Vidianto Wijaya on the other hand, only has one Grand Prix top 8 finish, but has won 100 per cent of the ones he has made top 8 in, after lifting the trophy in Denver last year. 
 
@@ -1395,7 +1407,11 @@ To see this Semifinal in its entirety, check out the match below!
     *by Mike Rosenberg*
   
 
+<div class="drop-cap">
+
 Charley Murdock is more than happy to be here, just two matches away from a Grand Prix victory, in his first-ever Grand Prix Top 8. 
+
+</div>
 
 His opponent, Tomoharu Saito, is adding his eighteenth Grand Prix Top 8 to his resume. The Japanese pro has locked up his return to the Pro Tour with this Top 8 finish, ensuring that he will once again have a shot at Pro Tour glory. 
 

@@ -151,7 +151,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/90/28/902862142f0fd371cdb3777edc99e87254fd4eaeb00b0b9236c0cd0c3c191b33.jpg)
 
+<div class="drop-cap">
+
 Hey there, folks! It's that time of the week once again, when we collectively as **Magic** players of the quirkier mindsets (commonly known as Johnnies) come together to enjoy the latest fruits of my efforts. Happily, some of these efforts are actually *our* efforts, thanks to the wonderful entity called reader mail. Although this won't be a true mailbag column, one deck idea is certainly inspired by an electronic message, so there's that. 
+
+</div>
 
 Plus, I'll hopefully get some cyber interest in the contest I'm kicking off next week. Yes, I know I threw a plug for it in [last week's column](/en/articles/from-the-lab/2009/05-21-operation-grand-slam), but just consider this extra advertising. I was always a big fan of the Deck Challenges and Dares buried in the archives of House of Cards (the former title of this column, for those who don't know) and I figured I'd try to reignite this extinguished well of creativity.
 

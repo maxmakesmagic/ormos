@@ -141,7 +141,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Hello and welcome back to the Lab. The site has shifted back to ***Magic** 2013* and its array of new cards. I find many of them incredibly exciting so far, like the bombastic Worldfire (which is basically a sudden-death button) and the pastoral Boundless Realms (I smell a 35+ land deck in the near future). Diabolic Revelation, meanwhile, is screaming to assemble an entire multiple-card combo.
+
+</div>
 
 I've previewed a lot of psychotic blue spells (Infinite Reflection, Hive Mind, Laboratory Maniac) in this laboratory, a place where I essentially practice combining. The joining together of two or more forces into a thorough mix of both parts. My preview card today exists in similar company, and has stricken me so wistfully, it seems to my currently (and happily) addled brain that it encapsulates the art of combining things.
 

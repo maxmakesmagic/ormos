@@ -80,7 +80,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 We've got some video coverage today! In case you haven't noticed, there's a lot of **Magic** being played in tournaments these days. So we turned to Rashad Miller of GGslive.com for more in-depth looks at two recent events: Grand Prix Columbus and July's **Magic Online** Championship Series.
+
+</div>
 
 First up, we've got a new video feature called "The Final Match." Jacob Maynard won [Grand Prix Columbus](/en/events/2012/gpcol12/rookie-maynard-ravages-modern-in-columbus) recently, and he sat down with Rashad Miller to go over the final match in detail. Want to see what it takes to win in the finals of a Grand Prix? Here it is, straight from the champion's mouth!
 

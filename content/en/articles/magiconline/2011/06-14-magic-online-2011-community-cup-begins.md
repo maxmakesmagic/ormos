@@ -77,7 +77,11 @@ render_recovery:
   - Darksteel Relic
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The teams have been chosen and players are prepping vigorously for the [Community Cup](/en/articles/magiconline/2011/05-19-2011-magic-online-community-cup-details) that begins this Wednesday! While the [Community Team](/en/articles/arcana/2011/05-24-2011-community-cup-the-community-team) is confident, basking in the glory of two consecutive Community Cup wins, the [Wizards Team](/en/articles/arcana/2011/05-31-2011-community-cup-the-wizards-team) has gone old school: drafting while doing wind sprints on the beach, tweaking Unified Modern sideboards while pulling sleighs in the Russian steppes, and play-testing Standard decks in streets of Philadelphia. Queue inspirational theme music and training montage now.
+
+</div>
 
 Make sure you log to **Magic Online** anytime on June 15, June 16, or June 17 so you can receive your promotional Darksteel Relic when the Community Team loses (or invitation to a no-entry-requirement Planeswalker format tournament on July 3, should they win). 
 

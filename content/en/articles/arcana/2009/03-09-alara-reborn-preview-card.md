@@ -71,7 +71,11 @@ archive_source:
   sha256: fed823d80b8536a6c794606ef864fdc6adcbc647f58d47d2993e84aee898273a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 So we said "let's do an *Alara Reborn* preview card!" And the powdered wigs up in their ivory tower said "What?! I should say not! It's far too early for that sort of thing, what what!"
+
+</div>
 
 And then they reaffixed their monocles and straightened their silk ascots.
 

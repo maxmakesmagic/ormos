@@ -93,7 +93,11 @@ render_recovery:
   - Decklist
   occurrences: 8
 ---
+<div class="drop-cap">
+
 The PTQ season for Hollywood is receding into the distance and *Shadowmoor* is looming on the horizon. Before all thoughts turn to drafting the new set and the eventual impact on the Standard metagame for Pro Tour–Hollywood, let's take a look back at the Extended format and the cards that made up the 575 different decklists from the [Top 8 decklist page](/en/articles/event-coverage/undated/pro-tourhollywood-qualifying-season-top-8-decklists). (Yes, I know that 575 is not divisible by 8—some TOs submitted incomplete Top 8s.)
+
+</div>
 
 After some quality time with all 575 decklists, a calculator, and some quick fingers, we've skimmed the cream off the top to be left with some interesting Top 8 card lists from those Top 8s.
 

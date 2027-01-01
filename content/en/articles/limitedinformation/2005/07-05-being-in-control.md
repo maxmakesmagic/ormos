@@ -680,7 +680,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 [Last week](/en/articles/limitedinformation/2005/06-28-be-the-beatdown) I talked about beatdown decks and why you might want to draft them and the things you should think about when you did. I got a few emails asking me to do the same for control decks and I thought this was as good a time as any to go through the topic, especially with the beatdown theories still fresh from last week.
+
+</div>
 
 Control decks have been popular right since the very dawn of **Magic**. Even in Alpha there were many cards that supported constructed control decks – staples like Counterspell, Wrath of God and the Circles of Protection for example. Over the years control strategies have appeared in almost every constructed format and they're often the most popular type of decks for experienced players. If you believe you have a lot of skill playing the game you tend to want to play longer games to give yourself more opportunity to gain an advantage over your opponent. Control decks are typically harder to play though and it's much easier to make a bad decision when playing a control deck instead of a beatdown deck. 
 

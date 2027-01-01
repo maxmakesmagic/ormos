@@ -1486,7 +1486,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Akroma, Angel of Wrath is the perfect Timmy card. If this statement confuses you, I suggest checking out [Mark Rosewater's recent refresher on player types](/en/articles/makingmagic/2006/03-20-timmy-johnny-and-spike-revisited-3). 
+
+</div>
 
 I mean, Akroma clearly isn't a Johnny card. I asked Mark Gottlieb and Chris Millar if they wanted to write a three-author, House-of-Cards-reunion type article on Akroma for today's Feature Article. Gottlieb responded with something along the lines of “Bah. No time. Akroma's boring. She just attacks and blocks. No.” Chris was game, but none of his deck ideas actually included Akroma. In other words, Akroma, Angel of Wrath isn't a very House of Cards card. Johnnies can get inspired about anything, but Akroma inherently stifles a lot of their creative impulses.
 

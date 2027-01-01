@@ -806,7 +806,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to Hybrid Week! Boy, do you ever have a lot of options when "hybrid" is your theme. My first instinct was to write a "hybrid" column, half House of Cards, half post-game recap of the latest NBA playoff game between the Phoenix Suns and the San Antonio Spurs. Unfortunately for all the basketball fans out there, I scrapped the idea because it was much too depressing (my Suns lost) and because there really isn't much "colour pie" overlap between these two column types. Sad but true.
+
+</div>
 
 After reaching that disheartening dead end, I realized I could write about anything from hybrid cars to hybrid cards. The possibilities were endless. I could even co-write my column with a Prius just to double up on the hybridity! 
 

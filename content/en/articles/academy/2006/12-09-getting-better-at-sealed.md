@@ -78,7 +78,11 @@ archive_source:
   sha256: 7b316522e5a6455cd7ce04fa7815a72b0eba8b5278bc928db15f8e830fe8935c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week we're going to continue where we left off [last week](https://web.archive.org/web/20061209000000/https://magic.wizards.com/en/node/704951). So, now that you know the basics, what's next? What areas should we focus on to improve at Sealed Deck?
+
+</div>
 
 Sealed Deck is not a format where you can storm the field. You can't read the metagame, playtest, and then build a reactionary deck with a juiced sideboard. You can't decide one archetype (or deck type) is the best and then put a high priority on acquiring it, “forcing” it, like in draft. Sealed Deck is a format for tinkering and tweaking, for making good general decisions: what colors to play, what borderline cards to include, whether or not to include a splash. Everyone in the room gets a pool of random cards and has to sculpt them into a deck. How well they perform these tasks is what will determine whether their deck is tight and solid or loose and clumsy.
 

@@ -198,7 +198,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 It's an email I get about once every two weeks. The tone is thoughtful, but the writer definitely appears at wit's end. It usually goes something like this:
+
+</div>
 
 > *Dear Anthony,*
 > 

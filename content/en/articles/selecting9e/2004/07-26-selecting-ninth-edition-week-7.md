@@ -52,7 +52,11 @@ archive_source:
   sha256: 5d7182079561dca0e6bb9dffc60d66be9c64e1b9460b614b9934e96e7632b43b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It’s the seventh week of [Selecting *Ninth Edition*](https://web.archive.org/web/20040726000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/selecting9e/home), and the competition is heating up! [Last week](/en/articles/selecting9e/2004/07-19-selecting-ninth-edition-week-6-2) featured a three-way brawl of the fatties for Red Week, pitting [Balduvian Horde](https://web.archive.org/web/20040726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balduvian+Horde), [Goblin Goon](https://web.archive.org/web/20040726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Goon), and [Rathi Dragon](https://web.archive.org/web/20040726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rathi+Dragon) against each other. Yet again there was heated debate on the message boards but this vote too had a clear winner.
+
+</div>
 
 ![Rathi Dragon makes it into Ninth Edition!](https://i.ormos.uk/78/7a/787aaa0da237b1abca442ff00c1b487d4038da623c843fdb9d8d1160cccf0a30.jpg)  
 **[Rathi Dragon](https://web.archive.org/web/20040726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rathi+Dragon) makes it into *Ninth Edition!***  

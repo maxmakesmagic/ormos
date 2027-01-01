@@ -43,7 +43,11 @@ archive_source:
   sha256: 7b081a3694785a20b3857ad0a84f17ac9466658c48b10c8707e5ebd1554b0996
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Ever since Tsuyoshi Fujita made history at Pro Tour - Tokyo by becoming the first Japanese player to break into a Pro Tour Top 8, the quality of Japanese Pro Magic has been increasing. Katsuhiro Mori made the next step by becoming Rookie of the Year, and that season he and Jin Okamoto came close to adding a second Top 8 to the Japanese roster. Then came Venice. Newcomer Akihiro Kashima surprised everyone when he appeared at the top of the standings. The ball kept rolling from there. Masashi Oiso put the cap on a great season with a finals appearance at Yokohama, beating out countryman Tsuyoshi Ikeda in the semis, en route to taking the Rookie of the Year Title. At Worlds, Jin Okamoto finally earned a Top 8 and ran with it. Again, Japan were denied a title when he fell in the finals. Three consecutive singles Pro Tour Top 8's.
+
+</div>
 
 Now, with just one round of play, there are five Japanese players in the Top 16, all sitting 11-4 or better. What makes it even more shocking is that they're playing four different decks.
 

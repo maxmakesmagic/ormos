@@ -76,7 +76,11 @@ archive_source:
   sha256: 1f52963607efc87859798b8fa0cd1ab6d8ff850e9ee47f016ed8d1d7e8b67bd5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hey all! By now you may have heard about [**Duels of the Planeswalkers**](https://web.archive.org/web/20090623000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=Magic/Digital/DuelsOfThePlaneswalkers.aspx), the new **Magic** game for the Xbox 360. You might have read on this very site about [how its engine handles **Magic** game play](/en/articles/feature/2009/06-17-duels-of-the-planeswalkers-the-magic-engine-2), and [how its AI makes decisions](/en/articles/feature/2009/06-22-duels-of-the-planeswalkers-all-about-ai). I found the latter particularly interesting—basically, the AI uses parallel copies of the game engine to play a big game of, "So if I ... then you might ... which would mean ...."
+
+</div>
 
 ![](https://i.ormos.uk/fa/ea/faea1007eae76af3dfb9eca9b98fb11921ce1bff17bb654dca2494309e1e1a7b.jpg)  
 

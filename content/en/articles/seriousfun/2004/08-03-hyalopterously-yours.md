@@ -308,7 +308,11 @@ render_recovery:
 ---
 ### *Ice Age's* cutest darn little creature
 
+<div class="drop-cap">
+
 Every **Magic** player has a favorite card – maybe the first artwork that captured our imagination when we were new to the game, or the topdeck that won us our first local tournament, or the beatstick that always seems to persevere on the battlefield against four other players.
+
+</div>
 
 ![](https://i.ormos.uk/bc/07/bc075c573d921f0816ec21e8338bf1b04da0e328eb226754b2e24ccaa4f5d126.jpg)
 

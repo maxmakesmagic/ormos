@@ -68,7 +68,11 @@ archive_source:
   sha256: 35cded29818834eab408836e243822414096ed03b97fba8641090d3874b218a5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Back after a brief hiatus, the **Magic Online** Cube returns tomorrow, a week earlier than [previously announced](https://web.archive.org/web/20120925000000/http://community.wizards.com/magiconline/blog/2012/09/18/announcements-_sept_18,_2012) (more on that later). A big hit every time we have offered it, the **Magic Online** Cube is a challenging draft format that tests players with powerful cards and strategies from throughout **Magic**'s storied history.
+
+</div>
 
 ![Magic Online Cube Booster](https://i.ormos.uk/2f/61/2f61d3e7c2e4ba0be6c0577ab68f19189db45a65aac7b006374d81552dc8dd2d.jpg)
 

@@ -86,7 +86,11 @@ render_recovery:
   - Necropotence
   occurrences: 16
 ---
+<div class="drop-cap">
+
 Z*endikar* is a world full of places to go ...
+
+</div>
 
   
 

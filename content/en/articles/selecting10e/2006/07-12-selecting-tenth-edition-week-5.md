@@ -76,7 +76,11 @@ archive_source:
   sha256: 37df94bd0ef463328ed47c7ece3853c16bd817848cc91e89b2e22fed3f366bd9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week the first sketch vote results are in along with the winner for the equipment card vs. card vote, we finish up the final round of basic land art voting, we've got a new card vs. card vote we think will raise many eyebrows, and even more. All set?
+
+</div>
 
 Like the Week 3 vote, this card vs. card clash wasn't close.
 

@@ -83,7 +83,11 @@ archive_source:
 
 *This article originally ran on April 1, 2009.*
 
+<div class="drop-cap">
+
 The process of concepting, as I've mentioned before in this column, is the process of deciding what a bare-mechanics card design should represent in flavor terms, and then writing an art description (a set of visual instructions for the artist illustrating that card) for the card. Concepts often change from setting to setting. For example, what should a 2/2 white first striker be? In Alara, perhaps it would be a noble knight of Bant riding a leotau and brandishing a long pike. In Shadowmoor, perhaps it would be a kithkin tower guardian, or a spooky spirit with long, grasping claws. But sometimes, elements of concepts get repeated again and again, enshrined in trans-planar traditions.
+
+</div>
 
 ![](https://i.ormos.uk/0e/3d/0e3dc3cb57b9536bfdf8a5f3ea3f22751d61f716c87e5cc4cf09e4bce8ed5c2f.jpg)  
 

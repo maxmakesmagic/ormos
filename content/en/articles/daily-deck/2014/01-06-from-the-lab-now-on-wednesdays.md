@@ -58,4 +58,8 @@ archive_source:
   template: drupal
   sha256: 076a1e212c82e472a23dbdc2005925b818df440471b6f481e40f111d11bf5dae
 ---
+<div class="drop-cap">
+
 As part of some shifts in the schedule for 2014, Mike Cannon and From the Lab will now publish on Wednesdays as part of the DailyMTG.com lineup, alongside Uncharted Realms and Limited Information.
+
+</div>

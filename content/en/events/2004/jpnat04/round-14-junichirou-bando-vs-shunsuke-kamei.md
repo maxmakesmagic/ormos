@@ -68,7 +68,13 @@ render_recovery:
   - Bribery
   occurrences: 23
 ---
-![](https://i.ormos.uk/99/50/9950f134008fa6c86a43cd1a4976f3be4f8c188180b567446369297234d10e68.jpg) What would a big Japanese tournament be without a white-blue mirror match? This deck archetype remains perennially favored throughout Japanese Magic history, and even in environments with Caller of the Claw and Skullclamp, Japanese players find themselves drawn to the control. The winner of this match has a good shot at making top 8. The keys to winning this mirror match are breaking Eternal Dragon parity, truly vicious Mindslaver abuse, and big nasty Decrees of Justice. Both Shunsuke Kamei and Jun'ichiro Bando are relative newcomers to the high level tournament scene, but Kamei's Tokyo colleagues voted him the second most likely player in the Kanto region to win the National Championship. And at 9-3-1, he needs to win to make it into the top 8.
+![](https://i.ormos.uk/99/50/9950f134008fa6c86a43cd1a4976f3be4f8c188180b567446369297234d10e68.jpg)
+
+<div class="drop-cap">
+
+What would a big Japanese tournament be without a white-blue mirror match? This deck archetype remains perennially favored throughout Japanese Magic history, and even in environments with Caller of the Claw and Skullclamp, Japanese players find themselves drawn to the control. The winner of this match has a good shot at making top 8. The keys to winning this mirror match are breaking Eternal Dragon parity, truly vicious Mindslaver abuse, and big nasty Decrees of Justice. Both Shunsuke Kamei and Jun'ichiro Bando are relative newcomers to the high level tournament scene, but Kamei's Tokyo colleagues voted him the second most likely player in the Kanto region to win the National Championship. And at 9-3-1, he needs to win to make it into the top 8.
+
+</div>
 
 Aside from dropping land, not much happened at the beginning of Game 1. Thirsts for Knowledge happened on both sides, and every turn a land came into play. Both players managed to start Eternal Dragon plainscycling recursion. This regular rhythm was broken when Bando played a Dragon onto the table with five mana open. Kamei attempted a Duplicant, but his Rewind couldn't stop an Annul backed up by Mana Leak from countering the Duplicant. Both players went back and forth with Dragon recursion until Kamei used a Decree of Justice to churn out 7 Soldier tokens. He attacked and forced Bando to Wrath on his turn, leaving the hapless player open to a Mindslaver. Bundo untapped and played a Damping Matrix, forcing Kamei to sacrifice the Mindslaver right then and there.
 

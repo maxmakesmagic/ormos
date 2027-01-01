@@ -90,7 +90,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Set down your blue magic, throw aside your law-abiding mentality, and hop on your war indrik—it's Gruul Week! 
+
+</div>
 
   
   

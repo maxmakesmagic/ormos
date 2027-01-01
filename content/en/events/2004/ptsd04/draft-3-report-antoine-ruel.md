@@ -430,7 +430,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Antoine Ruel has been a fixture on the Pro Tour for some time now. He and his brother Olivier both have a number of strong finishes to their name. He's currently sitting pretty at the top table at 6-0 along with seven other undefeated players. Here's the seating order:
+
+</div>
 
 1 Salvin, Jean Charles \[FRA\]  
  2 Haim, Christopher \[FRA\]  

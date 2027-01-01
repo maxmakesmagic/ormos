@@ -75,7 +75,11 @@ archive_source:
   sha256: 46f70c74382bf69ac10c2bfe6b07531057d1c6e221f0a47208ea1931400b855e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 A few weeks ago, in this very column, we [wrote about](/en/articles/top-decks/2009/06-18-monster-of-the-week) our friend Matt Boccio battling through a star-studded (or at least contender-studded) Top 8 on the way to taking home a coveted Pro Tour invitation in Philadelphia, PA. His weapon of choice: Mono-White Kithkin. Matt said that part of his decision to go Mono-White Kithkin over Black-White Kithkin was that [Glorious Anthem](https://web.archive.org/web/20090702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorious+Anthem) is better than [Zealous Persecution](https://web.archive.org/web/20090702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zealous+Persecution). It seemed like such a good impetus to such a good deck decision at the time ... but in light of today's preview card? His reasoning goes from great to almost comical.
+
+</div>
 
 ![Honor of the Pure](https://i.ormos.uk/f9/42/f942e64cc07ce1304bbf80db80860c4a16b4d541f360db3fffdb9edcaee50d4d.jpg)  
 

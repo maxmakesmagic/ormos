@@ -66,7 +66,11 @@ render_recovery:
 ---
  ![Breakthrough](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Breakthrough&options=) 
 
+<div class="drop-cap">
+
 Do you remember when Dredge was known as Ichorid? Those were heady days, dumping some proportion of your deck into the graveyard, attacking for 3 and such. With Dread Return, Narcomoeba and Bridge from Below, the world changed, and suddenly Ichorid was the deck that you absolutely had to have a plan for, or you would just get demolished as it went for a terrifying combo kill.
+
+</div>
 
 We are now in a strange place for the Dredge deck, though. As a mechanic, it will be in Extended for a while, but as a deck it has undergone some fundamental changes, as many of the enablers that made the deck work have disappeared. There is no Putrid Imp or Breakthrough to get the cards you need into your graveyard, and no Cabal Therapy to clear the way or serve as a clutch discard outlet. 
 

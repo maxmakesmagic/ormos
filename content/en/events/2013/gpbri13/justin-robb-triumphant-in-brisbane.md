@@ -270,7 +270,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Local Hero Justin Robb came to Grand Prix Brisbane a relative unknown with an epic journey ahead of him\*.
+
+</div>
 
 (\*cue epic montage music.)
 

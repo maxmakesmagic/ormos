@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 4310b45f2b70eb83970e599cc777f2591e92e739340ccb8b5bdefbf67b65a7f6
 ---
+<div class="drop-cap">
+
 This weekend will see the Grand Prix train pull into [Providence, Rhode Island](https://web.archive.org/web/20110527000000/http://archive.wizards.com/Magic/tcg/events.aspx?x=mtg/event/grandprix/providence11) for what should be one of the largest GP turnouts ever in North America. The format for the event is Legacy, which will mark the seventh time that a Grand Prix has utilized the enormous format that allows players to use cards from all eras of the game. The format is in the midst of a renaissance thanks to the regular StarCityGames.com Legacy Open Series, and there seem to be even more people writing about the format these days than there are writing about Limited.
+
+</div>
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mental+Misstep)](https://web.archive.org/web/20110527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mental+Misstep)
 

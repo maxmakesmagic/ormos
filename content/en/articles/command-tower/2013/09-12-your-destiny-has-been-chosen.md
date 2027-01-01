@@ -168,7 +168,11 @@ render_recovery:
   - Star Compass
   occurrences: 158
 ---
+<div class="drop-cap">
+
 I don't believe in fate. 
+
+</div>
 
   
   

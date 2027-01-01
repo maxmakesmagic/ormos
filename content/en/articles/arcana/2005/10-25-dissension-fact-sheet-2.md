@@ -76,7 +76,11 @@ archive_source:
   sha256: b3abdcfe72a1fe0905625febf287fd7cac6d13f1f1967a10df610b981747148b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The third set in the [Ravnica Block](/en/articles/arcana/2004/12-16-ravnica-revealed) will be called *Dissension*.
+
+</div>
 
   
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: 87eedd2892d48fc2baeb50d9ef530e7af513431b26c511b173e914701ac4cba0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 What do you get for an aggressive one-mana creature in red? For much of **Magic**'s history, the benchmark was [Jackal Pup](https://web.archive.org/web/20120921000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jackal+Pup). He burst onto the scene in 1997 in *Tempest* with no peer for a mono-red deck. This little 2/1 came with a very real drawback, but you had a good degree of control over it. Backed with burn he was ferocious. He was just what an aggressively minded red mage was looking for. Simply put, a source of 2 damage a turn, starting on turn two, was exactly what aggressive red decks needed to thrive. It was the perfect complement to burn, either by swinging in uncontested long enough to go directly after a weakened opponent, or by having its path cleared by burn until that same burn could set up the eventual kill.
+
+</div>
 
 [Jackal Pup](https://web.archive.org/web/20120921000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jackal+Pup) had very few equals for the longest time. By branching to other colors, especially in formats with strong color-fixing, players already had access to [Kird Ape](https://web.archive.org/web/20120921000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape), but for anyone wanting to stay true to red, after the auto-inclusion of [Jackal Pup](https://web.archive.org/web/20120921000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jackal+Pup) they'd find themselves justifying the likes of [Mogg Conscripts](https://web.archive.org/web/20120921000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Conscripts), [Goblin Cadets](https://web.archive.org/web/20120921000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Cadets), or [Goblin Patrol](https://web.archive.org/web/20120921000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Patrol). It was hard to come by a genuine 2-power creature that didn't require you to jump through hoops, pay extra mana, or suffer some devastating drawbacks.
 

@@ -70,7 +70,11 @@ archive_source:
   sha256: d888ee1bed42e50e1a63270f838a093f4b7b52d8a037507d0d8a7e87868318f3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The big news from the past week in the **Magic** world was Luis Scott-Vargas's continued rise to dominance! He won his third premier-level event in as many months by storming Grand Prix–Los Angeles with his take on TEPS. You can read all about the event from the exclusive **Magicthegathering.com** coverage [here](/en/events/2009/gpla09/luis-scott-vargas-conquers-in-la). Of course, we've also got the Top 8 lists here on Decks of the week.
+
+</div>
 
 The Pro Tour Qualifier season for Honolulu continues plugging right along. We add three more events to our master list this week, a great place to start when trying to find the hottest Extended deck in the season. To find a PTQ near you, visit [here](/en/events/2009/honolulu09-qualifiers/pro-tourhonolulu-2009-qualifiers).
 

@@ -80,7 +80,11 @@ render_recovery:
   - Tormented Hero
   occurrences: 7
 ---
+<div class="drop-cap">
+
 Welcome to March 2014! Let's take a look ahead and see what FNM Promo you can earn if you hit your local game store this Friday, as well as a peek further into the future to see what is coming down the pipe.
+
+</div>
 
 ### March 2014
 

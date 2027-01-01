@@ -538,7 +538,11 @@ render_recovery:
 ---
 ### The unholy love child of Twilight's Call and Donate?
 
+<div class="drop-cap">
+
 OK, everybody. Get your jaws nice and loose. Stretch 'em out, relax the muscles. And now… *drop them!*
+
+</div>
 
 ![](https://i.ormos.uk/e1/b5/e1b55d75b87eda5357a56636daa0cd99a1059af12a968192ed730a4ae4e38bab.jpg)
 

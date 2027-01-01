@@ -71,7 +71,11 @@ archive_source:
   sha256: 6ae7ca467117385439f4b1041b8cd5a761883861b03aa565b99043d106ba0a15
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features a well-known face thinking about some other well-known faces: Karl Kopinski's [Distant Memories](https://web.archive.org/web/20110204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distant+Memories) artwork from [*Mirrodin Besieged*](https://web.archive.org/web/20110204000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/mirrodinbesieged). Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

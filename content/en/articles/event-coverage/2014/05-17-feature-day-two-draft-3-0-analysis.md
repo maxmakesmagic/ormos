@@ -43,7 +43,11 @@ archive_source:
   sha256: dda953bfe8b68b5a878925900a26ca98bda99d1777f7d6084a8626a860136abc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You didn't think we wouldn't come back to this, did you?
+
+</div>
 
 Earlier, if you'll recall, we looked at [some of the results from the first draft](https://web.archive.org/web/20140517000000/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/eventcoverage/ptjou14/day1analysis%5Danalyzed) to see if we could pick out some of the trends among the 3-0 draft decks.
 

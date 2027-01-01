@@ -85,7 +85,11 @@ render_recovery:
 ---
 ![Krark's Thumb](https://i.ormos.uk/f0/c3/f0c3c6aa3d410cf4b6b81e3c644745e5142ad0712860cc72b485ac79070b5fec.jpg)
 
+<div class="drop-cap">
+
 In preparation for my *Betrayers of Kamigawa* preview card, I'd like to take a trip over a year backwards in time. *Mirrodin* was the fresh-faced new set and Randy Buehler was still writing the Latest Developments column now helmed by Aaron Forsythe. Randy took the opportunity to share the story of how hard it was to find a good wording for [Krark's Thumb](https://web.archive.org/web/20050120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark%27s+Thumb). In his own words, “*Mirrodin* has a card that we turned into a legend mostly just because we couldn't figure out what would happen if there were two of them in play at the same time.” Randy elaborated:
+
+</div>
 
 > As the templating team carefully navigates a new card set through the rules minefield, R&D frequently … walks right up to what the rules experts know is the most suspicious-looking bump and prod it with our pointy sticks. BOOM! And that's what happened with [Krark's Thumb](https://web.archive.org/web/20050120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark%27s+Thumb). … What we really cared about was making sure players would know what to do if there were two of these in play at the same time. … The tricky bit was making the card both unambiguous and compatible with the **Magic** rules system.
 > 

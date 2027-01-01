@@ -78,7 +78,11 @@ archive_source:
   sha256: 9a8a51219ad94e0f988db0b2bd90da456475d72a44ed8b147df544eea99d0e36
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Apart from being a handy way to power up the [Magus of the Coffers](https://web.archive.org/web/20070219000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Coffers) or fuel a big [Tendrils of Corruption](https://web.archive.org/web/20070219000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tendrils+of+Corruption), *Planar Chaos*'s [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20070219000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urborg%2C+Tomb+of+Yawgmoth) is a haven for storyline. The presence of the dark lord Yawgmoth was a pox on Dominaria, and even now the site of his destruction plagues the land. Check out the art description for the card for some good backstory tidbits, and John Avon's sketch and final art below.
+
+</div>
 
 > *Color: Black*  
 > *Action: Show a wide shot of an expanse of Urborg, the famous dark land where the Phyrexian Invasion began and ended. The focus of the landscape should be a huge, sickly 'blast radius' -- the place where the dark lord Yawgmoth fell. From the pitch-black center, the stain on the land spreads outward like tentacles of black mana corrupting the land. In the background can be seen the shattered remains of Volrath's mountain stronghold, now with its metal cap mostly corroded away and no **Magic** emanating from it.*  

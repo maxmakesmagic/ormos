@@ -83,7 +83,11 @@ render_recovery:
   - B.F.M.
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Welcome to the second *Dragon's Maze* Preview Week. [Last week](/en/articles/makingmagic/2013/04-08-a-maze-ing-grace-part-1), I talked about all the challenges that went into the design of *Dragon's Maze*. I left out one challenge, though, because I said it was meaty enough for an entire article. Today is that article. So sit back and I'm going to tell you a little story about the eleventh mechanic of *Dragon's Maze*. 
+
+</div>
 
 ### What's the Problem?
 

@@ -60,7 +60,11 @@ archive_source:
   sha256: 6577300eaa659b1e5a161e977cee02d247a8c1711da572034b892e9ceaaf1f3c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Here we are on the cusp of a new month, so it's time for me to share with you a new FNM promo! You should already be aware of the July FNM promo, it is [Rakdos Cackler](https://web.archive.org/web/20130628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Cackler).
+
+</div>
 
 ![](https://i.ormos.uk/39/90/39903dfbb43dbd5063d8be8fb6987d959f3d105a0f2302754acfda1d8ff5d7bd.jpg)  
   

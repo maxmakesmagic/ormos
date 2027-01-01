@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 The United States **Magic** Championships is the longest-running Premier Event in the history of Organized Play. The tournament reaches back all the way to 1994—preceding the very first World Championships—and was originally held at the Origins gaming convention in San Jose, California (before finally settling down in Columbus, Origins was rather nomadic). Bo Bell was the very first person to hoist the trophy, playing a deck that featured cards likely to be played in the Vintage and Legacy Champs taking place this weekend.
+
+</div>
 
 Back then there was no Standard or Limited; there was just **Magic**. The rules for deck construction that are so familiar to us now had just been introduced earlier that year, as had the Banned & Restricted lists that has attempted to keep the degeneracy of Eternal formats in check. Fortunately for the first ever **Magic** Champion, cards from the hard-to-find **Magic** expansions were not allowed as he explained in an interview about his deck:
 

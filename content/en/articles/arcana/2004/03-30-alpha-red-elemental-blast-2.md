@@ -79,7 +79,11 @@ render_recovery:
   - Fourth Edition
   occurrences: 8
 ---
+<div class="drop-cap">
+
 Here's an "Alpha Oops" that ended up not being so.
+
+</div>
 
 In *Alpha*, **Red Elemental Blast** was mistakenly labeled an instant instead of an interrupt. 
 

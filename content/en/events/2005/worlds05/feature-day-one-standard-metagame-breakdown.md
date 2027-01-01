@@ -79,7 +79,11 @@ render_recovery:
   - Sunforger
   occurrences: 23
 ---
+<div class="drop-cap">
+
 This is a tough field to distill down to distinct archetypes. The multi-colored possibilities that were unleashed with the *Ravnica* duals and Ninth Edition's painlands encourage builders to color outside the lines.  
+
+</div>
 
 <table><tbody><tr><td><b>Archetype</b></td><td><b>Players</b></td></tr><tr><td>Jushi Control</td><td>57</td></tr><tr><td>Boros Deck Wins</td><td>43</td></tr><tr><td>Green-Black (some w/white) </td><td>38</td></tr><tr><td>Gifts Ungiven</td><td>33</td></tr><tr><td>GhaziGlare (one 6-0)</td><td>27</td></tr><tr><td>Black-blue-green</td><td>17</td></tr><tr><td>Fungus Fire </td><td>15</td></tr><tr><td>Red-white Control </td><td>8</td></tr><tr><td>Critical Mass Update (one 6-0)</td><td>7</td></tr><tr><td>Heartbeat</td><td>4</td></tr><tr><td>Magnivore </td><td>4</td></tr><tr><td>Eminent Domain</td><td>4</td></tr><tr><td>Zoo</td><td>4</td></tr><tr><td>Blue-red Tron (one 6-0)</td><td>3</td></tr><tr><td>Enduring Ideal </td><td>3</td></tr><tr><td>Rats </td><td>3</td></tr><tr><td>MonoBlack Control </td><td>3</td></tr><tr><td>Battle of Wits</td><td>2</td></tr><tr><td>Black-White Control </td><td>2</td></tr><tr><td>Blue-White Control </td><td>2</td></tr><tr><td>MonoRed Wins </td><td>2</td></tr><tr><td>Greater Good (one 6-0)</td><td>2</td></tr><tr><td>Counter Phoenix</td><td>2</td></tr><tr><td>Deep Weenie </td><td>1</td></tr><tr><td>Blue-black Eye </td><td>1</td></tr><tr><td>Total</td><td>287</td></tr></tbody></table>
 

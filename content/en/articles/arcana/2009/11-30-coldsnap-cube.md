@@ -67,7 +67,11 @@ render_recovery:
   - Click to change!
   occurrences: 2
 ---
+<div class="drop-cap">
+
 You're probably familiar with the usual swag that comes with new sets. For example, there's the ubiquitous lifecounter, shown here in its *Coldsnap* incarnation.
+
+</div>
 
   
 

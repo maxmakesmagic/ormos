@@ -68,7 +68,11 @@ archive_source:
   sha256: 8b0e7ac20ec0b6df26469a490b170a334a6e48f9024432b381ba99ecec7d0884
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Transformation Week. This week we'll be exploring this major theme of *Innistrad*. I've already written on the topic of the [double-faced cards](https://web.archive.org/web/20111128000000/https://magic.wizards.com/en/articles/archive/every-two-sides-has-story-2011-08-29-0), the highest profile take on transformation in the set. I thought about talking about the many other transformation mechanics we've done—flip cards, level-up, threshold, etc.—but the more I thought about them the more I got drawn in a completely different direction.
+
+</div>
 
 You see, today I'm going to talk about a transformation of something very key to **Magic**, but it isn't something you'll find on the cards. No, today's topic is about the transformation of something fundamental to the game yet something most players know very little about. My topic: the transformation of **Magic** R&D.
 

@@ -84,7 +84,11 @@ archive_source:
   sha256: fdb3793e3166bdd82d0d3a379200209172c24c06c801408cfb0a996c0f1373b9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Before we dig into *Conspiracy* let's take a look at the development team that helped make it happen. 
+
+</div>
 
 ![](https://i.ormos.uk/e0/df/e0df36a4eb6ba8cce02895d2bace13e9833e79e0dbd2f6f7bae7f4ad3f67fd37.jpg)
 

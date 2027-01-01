@@ -59,7 +59,11 @@ render_recovery:
   - Lightning Helix
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The second leg of the 2006 Pro Tour season gets under way May 5 with [Pro Tour-Prague](https://web.archive.org/web/20130630084650/http://www.wizards.com/default.asp?x=mtgcom/events/protour?x=protour/prague06/facts). I decided to steal a page from Bill Simmons, who recently did an NBA playoff preview using the music of Pearl Jam. I always find myself associating songs with **Magic** cards and this seemed like a good opportunity to shake off the standard Pro Tour preview format and trot out some songs that would be ineligible for JSS competition. 
+
+</div>
 
 ![](https://i.ormos.uk/b9/5f/b95f5ed431cefe612bd3839b25ef5cd9126a9459c93daf16b17e2a91015c13c9.jpg)
 

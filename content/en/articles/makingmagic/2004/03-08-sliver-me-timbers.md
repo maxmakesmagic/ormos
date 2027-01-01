@@ -84,7 +84,11 @@ archive_source:
   sha256: f762604d8b5f112e23dddc6e820428e14d4dbd528479114e1982d134eb5af19e
 render_recovery: []
 ---
-Welcometo Sliver Week! After several weeks of messing around, I felt its time to roll up my sleeves and give you a down and dirty design column. As its Sliver Week, my topic seemed pretty straight-forward. So, how did slivers come to be? Who designed them? How did they change? What unique challenges did they present? All that and more as I bring you:
+<div class="drop-cap">
+
+Welcome to Sliver Week! After several weeks of messing around, I felt its time to roll up my sleeves and give you a down and dirty design column. As its Sliver Week, my topic seemed pretty straight-forward. So, how did slivers come to be? Who designed them? How did they change? What unique challenges did they present? All that and more as I bring you:
+
+</div>
 
 ### “Slivers: The Untold Story”.
 

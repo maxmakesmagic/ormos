@@ -87,7 +87,11 @@ render_recovery:
   - Isperia the Inscrutable
   occurrences: 2
 ---
-T this week's desktop wallpaper is Greg Staples's **[Isperia the Inscrutable](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isperia+the+Inscrutable)** from the *Dissension* set. Enjoy.
+<div class="drop-cap">
+
+This week's desktop wallpaper is Greg Staples's **[Isperia the Inscrutable](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isperia+the+Inscrutable)** from the *Dissension* set. Enjoy.
+
+</div>
 
 
 

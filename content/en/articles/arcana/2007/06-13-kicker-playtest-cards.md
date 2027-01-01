@@ -100,7 +100,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 When R&D designers and developers playtest a set, they use printed stickers attached to older **Magic** cards to make internal playtest proxies. Today we take a look at some of those playtest cards for *Planar Chaos* (code-named "Crackle," of the "Snap-Crackle-Pop" block) that show how some early kicker cards evolved into their printed versions.
+
+</div>
 
 Some cards remained relatively close to their finished versions. The design team knew they wanted to do an alternate-reality spin on one of the *Planeshift* battlemages, but the precise abilities for the blue and black kickers were up for debate.
 

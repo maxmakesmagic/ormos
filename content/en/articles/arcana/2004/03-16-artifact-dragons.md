@@ -102,7 +102,11 @@ render_recovery:
 ---
  ![Clockwork Dragon](https://i.ormos.uk/46/da/46da5de5977fc9588e57ebde36acd7a3dfc2514097c3aa09a91bc249b2dd3803.jpg) 
 
+<div class="drop-cap">
+
 M*irrodin's* **Clockwork Dragon** is only the most recent member of an elite group: it is one of only four artifact creatures in **Magic** with the Dragon creature type. This illustrious gang of clanking lizards has been ravaging opponents' life totals since *Mirage*.
+
+</div>
 
 Illustrating an artifact dragon is an interesting challenge for an artist. How do you represent the creature's artifact nature while expressing the majestic and destructive power of a dragon? Today's Magic Arcana takes a close-up look at these four draconic automata in all their glory.
 

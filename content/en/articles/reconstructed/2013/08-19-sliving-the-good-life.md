@@ -66,7 +66,11 @@ render_recovery:
   - Decklist
   occurrences: 18
 ---
+<div class="drop-cap">
+
 The hive's grasp is strong... and even I can't avoid it. I've been wanting to talk about a Sliver deck ever since ***Magic** 2014* was announced—and this week, I finally have that opportunity. 
+
+</div>
 
 Today, we're going to take a look at a Slivers deck sent in by Antonio. Let's have at it:
 

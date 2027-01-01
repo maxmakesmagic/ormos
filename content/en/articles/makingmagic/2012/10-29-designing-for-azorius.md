@@ -84,7 +84,11 @@ archive_source:
   sha256: b2338512da869aa4ba2e5f5035209d779451fb1b00a7dce5c9925611103b6627
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Azorius Week. This is the second of our guild theme weeks for *Return to Ravnica* block. ([Selesnya Week](https://web.archive.org/web/20121029000000/https://magic.wizards.com/en/node/656456) was about a month back.) As I explained during Selesnya Week, we had a series of ten guild theme weeks during the original Ravnica block (you can see all my guild columns [here](https://web.archive.org/web/20131105013418/http://www.wizards.com/magic/magazine/features.aspx?tag=color%20pie)) where I talked about the color philosophy of each guild. This time out, I'm talking about what it takes to design for each color pair in general and for the guild specifically.
+
+</div>
 
 ![](https://i.ormos.uk/26/15/2615282b1ef8ee2265af9e8d469094fffe9b3db119d779642a52749356cc649b.jpg)
 

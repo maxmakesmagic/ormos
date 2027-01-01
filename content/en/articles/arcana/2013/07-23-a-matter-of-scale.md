@@ -76,7 +76,11 @@ render_recovery:
   - Millstone
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Scale can always be difficult to figure out when you're looking at art. Sometimes you have to pay close attention to realize that the specks in the art are actually people, or perhaps you have to look at the surroundings and realize that it's just a bit larger than you might realize.
+
+</div>
 
 First example is the new Dragon Egg from ***Magic** 2014*. Dragons are large creatures, so it makes sense their eggs would also be large. Sure, some see dragons starting out at lizard size and simply growing to some exponential size of its birth size, but that's always bugged me. I much prefer the big dragon egg. Let us see what the art description called for:
 

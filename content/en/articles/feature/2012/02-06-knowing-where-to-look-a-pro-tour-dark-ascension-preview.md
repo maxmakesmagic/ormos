@@ -76,7 +76,11 @@ archive_source:
   sha256: 27c968d4ea0df2f0eaf26abc1e7bd05d8119e9b6d5bef94c56fc601e66f31242
 render_recovery: []
 ---
+<div class="drop-cap">
+
 A long time ago, when I was a kid, coverage of major sporting events was *rubbish*. Soccer? You'd get one live match each *year*—the FA Cup final. The US Masters golf? A half-hour highlights package. Maybe *three weeks later*. An entire season of American football (or, to the initiated, just plain "football") was condensed into an hour, at the end of which ninety seconds sufficed to cover the Super Bowl. Getting the events I really cared about—the World Series, the NBA Finals—involved hanging out of an attic window with a $10 battery-powered radio, desperately trying to catch the crackling, distorted feed from American Forces Network Radio at the local US Air Base. Did I mention that coverage was *rubbish*?
+
+</div>
 
 ![](https://i.ormos.uk/e6/24/e624a91abc6f8b080320c0c147220b7d92cd23c32f6846647d676c4bdffa8e47.jpg)
 

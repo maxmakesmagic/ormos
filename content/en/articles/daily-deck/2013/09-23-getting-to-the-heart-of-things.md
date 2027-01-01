@@ -74,7 +74,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 *Theros* is here in full force and it's time to take a look at some new decks. It's always interesting to explore in the time before the new season really gets going. The unknown metagame means that anything is possible, especially if you believe in the heart of the Chimera, as this deck does. 
+
+</div>
 
 This list (from [Gerry Thompson's \[Premium\] article on StarCityGames.com](http://www.starcitygames.com/article/26951_Finally-Some-Semi-Tuned-Theros-Decks.html)) was actually built by [Jacob Van Lunen](https://web.archive.org/web/20130923000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Jacob%20Van%20Lunen), although Gerry did tweak it a little. It's a blue-red control deck at its core, with the pretty sweet kill condition of [Spellheart Chimera](https://web.archive.org/web/20130923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellheart+Chimera), although the one [Ætherling](https://web.archive.org/web/20130923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86therling) is handy in a pinch. 
 

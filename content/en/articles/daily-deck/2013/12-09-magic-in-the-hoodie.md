@@ -49,7 +49,11 @@ archive_source:
   template: drupal
   sha256: 44fdb7b319b3832d8ec2fea2fdb0f23362439a72a939931047aa0b866bc91a33
 ---
+<div class="drop-cap">
+
 In [today's Serious Fun article](/en/articles/seriousfun/2013/12-10-tis-the-season), Bruce Richard provides a buyer's guide for the **Magic** player on your list (or for you, if you hand the article to your loved ones!). One of the gift ideas he mentions are [mana hoodies](http://www.mtgmerch.com/catalogsearch/result/?q=hoodie) from [MTGMerch.com](http://www.mtgmerch.com/).
+
+</div>
 
 We wanted to bring these up because once they sell out they are gone for good. Also because they are quite awesome. Don't take my word for it, though; check it out: 
 

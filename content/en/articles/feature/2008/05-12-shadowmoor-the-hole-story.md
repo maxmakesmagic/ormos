@@ -84,7 +84,11 @@ archive_source:
   sha256: b460b8d4ce14463a01d9108342890243c58a2ba27a3fbd6e72c8589dd144692e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When I first joined the *Shadowmoor* development team (codenamed "Jelly" at the time), I wasn't sure what to expect. I had already put in some time on the "Doughnut" (now *Eventide*) design team, but this was my first development team. I was eager to try my hand at the development side of R&D, if for no other reason than to learn what exactly goes on during a set's development. I was somewhat surprised to learn that much of development is really just a different type of design, wherein many of the same skills get used.
+
+</div>
 
 To be fair, a lot of the development process is making sure that the power levels of a set are balanced, ensuring each color has a proper mana curve, and adjusting cards that prove to be too strong in FFL play. Yet all of these adjustments are a form of design. Adding one mana to a card's cost may make it fair, but it's not always the best tweak to make, nor is it an automatic decision. Sometimes subtly redesigning an ability is better; other times, balancing power, toughness, or other stats is correct. It takes development skills to recognize that a change needs to be made, but it takes design skills to properly craft a change. A lot of aesthetics go into tweaking cards en route to our desired power and mana curves.
 

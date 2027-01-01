@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 10
 ---
+<div class="drop-cap">
+
 I don't know why I called this article "Brains! Brains! (and Brisbane)" other than it is Undead Week (and zombies, a popular type of undead, like—in some media—to utter "brains / brains"... which is their favorite thing to eat), and it probably took a lot of brains to come up with some of these new decks, many of which showed up at [Grand Prix Brisbane](/en/articles/event-coverage/undated/neeman-stays-on-top-in-australia).
+
+</div>
 
 I don't have 100% of all the 2011s (State and Provincial Championships), but we nevertheless have quite a few deck lists to discuss from around these tournaments (and some from some pretty impressive players)... plus a Grand Prix. Let's start with that:
 

@@ -60,7 +60,11 @@ archive_source:
   sha256: c8b61d19b710b0c3dafb4eb8d2f8d3442c57e78f3aef42ec8d4f74a30b8eead5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let's get straight to it. Here's the card that will be given out at *Shards of Alara* Prereleases and Launch Parties!
+
+</div>
 
 ![Ajani Vengeant](https://i.ormos.uk/e3/6e/e36ef2d850abd77df4afb1a56742d6ab43e934fefc36a117821ab6dda946ed55.jpg)
 

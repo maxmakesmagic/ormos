@@ -79,7 +79,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/1e/4c/1e4c74fcaa2e3e51c51284c40ce28205b75f55a3b90a3120d2d8e8cd180f2184.jpg)
 
+<div class="drop-cap">
+
 [PAX Prime](http://prime.paxsite.com/) runs August 30 through September 2, 2013, and is just around the corner! For those of you who have your badges from our friends over at Penny Arcade, here's the low-down on everything you need to know about **Magic** at the convention.
+
+</div>
 
   
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: 57ffe307169a95986d908b639dd46192f089938a86d7cf31031d156b32b5ca28
 render_recovery: []
 ---
+<div class="drop-cap">
+
 How many players can a color support? In one of the craziest turns of events, the draft between Gabriel Nassif, Gab Tsang and David Rood vs. Osyp Lebedowicz, Gerard Fabiano, and John Fiorillo, the two teams had **five** red drafters out a possible six. Only Fabiano didn't play red, instead opting for a blue-white build.
+
+</div>
 
 ![Matsu-Tribe Sniper](https://i.ormos.uk/b0/e5/b0e5f8c7a1bffef602f34345da0929b651b2a2f2c1004dd8cd8159fcb9797888.jpg)
 

@@ -50,7 +50,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 The first format for the World **Magic** Cup competitors is **Magic** 2014 Team Sealed. With twelve boosters in total to build three decks out of, it is much more likely to get multiples of a certain card than in a six-booster individual Sealed event. Moreover, there tend to be more interesting synergies and combos to choose from. As I walked around the room during deck construction, I saw a bunch of sweet decks being built. Here are my highlights. 
+
+</div>
 
 <section class="archive-deck" data-deck id="spain_-_mario_zuigas_slivers">
 <h2>Spain - Mario Zuñiga's Slivers</h2>

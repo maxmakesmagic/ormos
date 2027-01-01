@@ -63,7 +63,11 @@ render_recovery: []
 
 ![](https://i.ormos.uk/e5/7f/e57f0cdbb8fc333650ca87f3baca810ef792e914a5c6b5c9905a1ac71365c4fa.jpg)*Yuuya Watanabe isn’t smirking, exactly ... Yeah, OK, he’s smirking.*
 
+<div class="drop-cap">
+
 Yuuya Watanabe is a Japanese standout and former Rookie of the Year. In an interview immediately following his receiving the trophy for that honor, he was quoted as saying he wanted to become Player of the Year some day. During the 2009 season, he has made that a very real possibility leading the race headed in to the weekend. His opponent, Sebastian Thaler, was a fellow former Rookie of the Year who, while not a leading contender for Player of the Year in 2009, was a considerable opponent with multiple Pro Tour Top 8s.
+
+</div>
 
 ### Game 1
 

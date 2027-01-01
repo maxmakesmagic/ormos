@@ -68,7 +68,11 @@ archive_source:
   sha256: bec8c2a95dc621d0571995f4ba056698dbb3e5a2c0171293494040aafb4e5dd7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The **Magic** Top 25 Pro Rankings got a thorough stirring this week thanks to two huge Grand Prix. In [Vienna](https://web.archive.org/web/20131205000000/https://magic.wizards.com/en/events/coverage/staciwa-wins-grand-prix-vienna), two Pro Tour champions—[Stanislav Cifka](https://web.archive.org/web/20131205000000/https://magic.wizards.com/en/events/coverage/ptrtr12) and [Jérémy Dezani](https://web.archive.org/web/20131205000000/https://magic.wizards.com/en/events/coverage/ptthr13)—both made the Top 8, sending Dezani into the Top 10 rankings and nudging Cifka up to No. 9. They're part of a cluster of pros within 5 Pro Points that cover Yuuya Watanabe at No. 7 down to Owen Turtenwald at No. 12. Speaking of which... 
+
+</div>
 
 There was plenty of excitement at [the largest Canadian Grand Prix ever](https://web.archive.org/web/20131205000000/https://magic.wizards.com/en/events/coverage/lax-wins-canadas-largest-gp). Owen was going for a historic three-peat of GP triumphs on successive weekends, while Sam Black was looking for a fifth-straight Top 8 appearance. Both attempts failed during an epic last round before the Top 8, but as Sam, who climbed yet another place to No. 6 this week, tweeted: 
 

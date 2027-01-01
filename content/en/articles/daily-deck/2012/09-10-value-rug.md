@@ -106,7 +106,11 @@ render_recovery:
   - Threads of Disloyalty
   occurrences: 37
 ---
+<div class="drop-cap">
+
 Almost two weeks ago, Yuuya Watanabe won the first-ever [**Magic** Players Championship](/en/events/2012/tpc12/watanabe-wins-magic-players-championship) in Seattle, Washington. With the World Championships changing to an all-team format with the [World **Magic** Cup](/en/events/2012/wmc12/chinese-taipei-claims-first-world-magic-cup), and the Player of the Year race seemingly becoming a thing of the past, this sixteen-person, invite-only tournament looks to be the only remaining event to crown a year-long champion. The event combined three different formats across three days to crown the first ever players champion.
+
+</div>
 
  ![Aether Vial](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Aether%20Vial&options=) 
 

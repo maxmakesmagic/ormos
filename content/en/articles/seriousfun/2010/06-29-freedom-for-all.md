@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 The principle of equitable justice applied to everyone is a common motivating factor for the color white. It's often the shining example to stand in contrast to its opposing colors red and black. Red's impulsive, abide-by-no-rule-but-my-own nature chafes with white's orderly cultural structure. Black's self-serving and individualistic nature rides against white's egalitarian goals.
+
+</div>
 
 But none of that is particularly new or interesting—it's all part of the hallmarks of our experiences with white. What *is* interesting is when white takes form like a villain. I'm not talking about grabbing a white-based deck for some *Archenemy* fun but actual adversarial "evil" white, such as the era of "holy" zealots who terrorized the true mages of Dominaria during the time after the [Golgothian Sylex](https://web.archive.org/web/20100629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgothian+Sylex) was detonated. I find the desire to see true white villains grow with every Elspeth and Gideon and Ajani that is revealed.
 

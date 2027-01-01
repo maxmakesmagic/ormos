@@ -60,7 +60,11 @@ archive_source:
   sha256: b96d0de333908896dcebd1b8cb068256143c8d77b70d109099b3acb2ae9c9726
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's time for the second chapter of *The Seeker's Fall*, in which—well, we wouldn't want to spoil the surprise, now would we?
+
+</div>
 
 Incidentally, if you want to see more of Tezzeret's adventures, you're in luck: *Agents of Artifice* comes out today. And there's a [special offer](/en/articles/arcana/2009/01-27-agents-of-artifice-promo-card)! That's another story, though. For now, sit back, relax, and enjoy part two of... [*The Seeker's Fall*](https://web.archive.org/web/20090127000000/http://magic.wizards.com/en/node/628166)!
 

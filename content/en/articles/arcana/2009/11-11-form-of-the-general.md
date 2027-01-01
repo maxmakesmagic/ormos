@@ -68,7 +68,11 @@ archive_source:
   sha256: 8daa78c3728bf13e72c761bb3c57083f33e85971c66b33d28a12935d52ebbf01
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Around this time last year, as you might recall, **Magic** Arcana hosted a tournament report of sorts from Matthew Tang about a crazy Halloween-themed event called "[Form of the Vanguard](/en/articles/feature/2008/11-10-form-of-the-vanguard)," with each player getting extra abilities based on a **Magic** Halloween costume.
+
+</div>
 
 Matthew and his crew at Wizard's Comics and Collectibles once again prepared a tricky treat for Halloween, this time with a format called "Form of the General." We can't put it better than Matt did, so once again, here he is!
 

@@ -71,7 +71,11 @@ archive_source:
   sha256: f814616203fad6c02a8b5af6ca4f09cfc3c03c309e71538fbbf0f0c5a5bf3d2d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Jason Chan's Avacyn, Angel of Hope from the [*Avacyn Restored*](https://web.archive.org/web/20120413000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/avacynrestored) set. Enjoy.
+
+</div>
 
 <table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/ca/8d/ca8d191be1d594820155243edbdb6fc58612dadd67f9eab87a8d15a88e4618fe.jpg">&#10;							<img alt="Avacyn, Angel of Hope" src="https://i.ormos.uk/f2/66/f26669d976334655a52f30bf0d21bc868b42589eba1d835b5a040696171dee0d.jpg"></a>&#10;					</td>&#10;					<td> </td>&#10;					<td><img alt="Avacyn, Angel of Hope" src="https://i.ormos.uk/cd/d6/cdd646bcad903d9666a264dd466ee9e8a8b9d1a0d4fe96deb945130f26830b86.jpg"></td>&#10;				</tr></tbody></table>
 

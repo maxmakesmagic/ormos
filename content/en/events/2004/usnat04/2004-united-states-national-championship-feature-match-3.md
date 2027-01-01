@@ -66,7 +66,13 @@ render_recovery:
   - Pulse of the Forge
   occurrences: 15
 ---
-![Zvi Mowshowitz](https://i.ormos.uk/48/64/486435d84cceecd7f3aec2289ca06c28dc4f9607a4d3da4dd0270e83e911917f.jpg "Zvi Mowshowitz") Goblins versus Big Red. Shvartsman versus Mowshowitz. Two old friends, Pro Tour teammates, playing two different strategies in an attempt to make the U.S. National team. Both players came into this round with two losses, so one more would put them precariously close to the edge of elimination. Shvartsman's success this weekend has surprised many observers, as he has been almost entirely focused on his business interests recently, reportedly at the expense of his play skills and deck testing.
+![Zvi Mowshowitz](https://i.ormos.uk/48/64/486435d84cceecd7f3aec2289ca06c28dc4f9607a4d3da4dd0270e83e911917f.jpg "Zvi Mowshowitz")
+
+<div class="drop-cap">
+
+Goblins versus Big Red. Shvartsman versus Mowshowitz. Two old friends, Pro Tour teammates, playing two different strategies in an attempt to make the U.S. National team. Both players came into this round with two losses, so one more would put them precariously close to the edge of elimination. Shvartsman's success this weekend has surprised many observers, as he has been almost entirely focused on his business interests recently, reportedly at the expense of his play skills and deck testing.
+
+</div>
 
 Alex: "One of my employees built Zvi's deck. I could go into my bag for the decklist and be a scumbag, but I am not going to do that."
 

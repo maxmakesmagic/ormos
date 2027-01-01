@@ -60,7 +60,11 @@ archive_source:
   sha256: a500d466b4fe5c4d7fd1db6cba07208f39e380aa41646201f8e8f3fb3b5a8a74
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper showcases **[Agrus Kos, Wojek Veteran](https://web.archive.org/web/20050909000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/283)** from this week's *Ravnica: City of Guilds* previews.
+
+</div>
 
 As a bonus, we bring you a wallpaper of **Crown of Convergence**, a *Ravnica* card we've not yet previewed, which happens to be the **Magic** art debut of the web team's own [Jen Page](/en/articles/arcana/2005/06-23-magic-dossier-jen-page). Enjoy.
 

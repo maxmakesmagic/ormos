@@ -52,7 +52,11 @@ render_recovery: []
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;&#10;&#10;&#10;&#10;&#10;<div id="storelocatorsearchbox274135262">&#10;    <img src="https://i.ormos.uk/c9/e4/c9e41ee7d109d164834d47223df87b017e93a0965ad3d739cbd986da58a03fab.png">&#10;    <div>Find a Prerelease Near You!</div>&#10;    <div>Find a Prerelease Near You!</div>&#10;    <img src="https://i.ormos.uk/aa/2d/aa2d856b8b1852be77c7f1ab5a2a8d77bb1a0a6905da307d9b4e020d21db0d65.png">&#10;    <div id="storelocatorinput274135262">&#10;        &#10;        <div id="storelocatorsearchbutton274135262"></div>&#10;    </div>&#10;</div>&#10;&#10;&#10;&#10;<div>&#10;&#10;</div></td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Are you ready for the debut of *Scars of Mirrodin*? The [prerelease event](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) is only two days away, and you can view the entire set in the [Visual Spoiler](https://web.archive.org/web/20130408094758/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/scarsofmirrodin/spoiler). As you prepare for how the new set will shake up Constructed environments, take a look at the deck lists from Brazil Nationals and a bushel of **Magic Online** deck lists below and get a head start on fine-tuning your favorite deck with the new cards.
+
+</div>
 
 *   **Brazil National Championship**
 

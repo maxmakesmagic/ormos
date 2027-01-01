@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 12
 ---
+<div class="drop-cap">
+
 Welcome to *Conspiracy* Week here on DailyMTG!
+
+</div>
 
 I must admit, when my editor came to me and let me know that we were oddly devoting an entire week in the middle of May to the *Mercadian Masques* card [Conspiracy](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conspiracy), I was a little surprised. But when life gives you unusual punches, you have to try and make a knuckle sandwich (...or something) and soon after that initial surprise came excitement!
 

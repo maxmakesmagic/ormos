@@ -70,7 +70,11 @@ archive_source:
   sha256: 014c0904d73ce18f52e2dfcd6f7e664adee2814cd3233d06e4c76c57fc73da27
 render_recovery: []
 ---
+<div class="drop-cap">
+
 And we're back! Another week of **Magic**, another week of **Magic** deck lists! First on the docket is Grand Prix-Bangkok, which Shingou Kurihara managed to take down through some tough competition. Fellow pros Ruud Warmenhoven, Martin Juza, Koutarou Ootsuka, and Yuuya Watanabe all gave him a run for his money, but Shingou was able to hold on! Of course, we've also got the latest Pro Tour Qualifier decklists for the Austin season, more Game Day lists, and don't forget, the latest from the digital realm of **Magic** on **Magic Online**.
+
+</div>
 
 Enjoy!
 

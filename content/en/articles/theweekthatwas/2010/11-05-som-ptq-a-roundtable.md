@@ -206,7 +206,11 @@ render_recovery:
   - Vigil for the Lost
   occurrences: 245
 ---
+<div class="drop-cap">
+
 The Pro Tour Qualifier season for the inaugural Pro Tour of 2011 is [several weeks old](/en/events/2010/paris11ptq/pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists-34) and it seems like we are learning something about *Scars of Mirrodin* Limited with each and every week that passes. At the close of each weekend a different draft archetype has been trumpeted as the best deck—from white-blue flyers, to infect, to Furnace Celebration decks. There are still two months of opportunities for players to earn an invite and airfare to compete in Pro Tour–Paris and who better to talk to than a handful of players who have already been the recipients of a metaphorical Blue Envelope. 
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/81/03/81034904e0dead96b937e28e393ba9afb264c0d35346eebb9ad02230c806f96c.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Tom 'The Boss' Ross</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

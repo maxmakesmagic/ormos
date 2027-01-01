@@ -79,7 +79,11 @@ archive_source:
   sha256: d7bfeb05af23300e0577a98a4c5a0d29ee04c540dc4ff1412168bc85449a4000
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Now *that* is a promo card.
+
+</div>
 
 ![DCI Promo Terror](https://i.ormos.uk/d0/ea/d0ea9e7251194eb06252b230c1efaeae87bc21426a55c1ecefba60e352c73ae6.jpg)
 

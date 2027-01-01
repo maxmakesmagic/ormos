@@ -80,7 +80,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/0c/69/0c697cb2c6ba3c2f53f1f85bc0558cf9c3e5b71c6f7d1d6b4d758d41c0f2ae72.jpg)
 
+<div class="drop-cap">
+
 The *Shards of Alara* block is built around five separate worlds, and including one planeswalker in the block for each shard felt natural. Brady Dommermuth's proposal was to include a planeswalker for each shard other than Grixis in *Shards of Alara* itself, then complete the pattern with [Nicol Bolas, Planeswalker](https://web.archive.org/web/20090410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas%2C+Planeswalker) in *Conflux*. He thought that the incomplete pattern would make players expectant for what was to come, and that it would build excitement for when we finally printed [Nicol Bolas, Planeswalker](https://web.archive.org/web/20090410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nicol%2BBolas%252C%2BPlaneswalker), the biggest, most badass planeswalker in the Multiverse. The developers and designers thought that this was a cool idea, so we agreed to go along with it.
+
+</div>
 
 When *Conflux* development began, we had to do our part to make sure that the payoff was worth it by making [Nicol Bolas, Planeswalker](https://web.archive.org/web/20090410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas%2C+Planeswalker) into an awesome **Magic** card. This was not easy and took a lot of people a lot of work. We had to ask ourselves many questions as we worked on it, and today I'll walk you through a few of them.
 

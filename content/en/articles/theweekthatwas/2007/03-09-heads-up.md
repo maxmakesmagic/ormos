@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 As I type this up I am sitting in a rather swanky hotel room in Amsterdam waiting for the kickoff of the 10th anniversary celebration of the Grand Prix tournament series. The very first Grand Prix was held right here on the March 23rd weekend of 1997 and was won by France's Emmanuel Vernay (file that fun fact away for some future trivia scenario), and featured a third-place finish by current Level 3 Mage Wessel Oomens - who near as I can tell must have needed to sit on a phone book to see over that Top 8 draft table. 
+
+</div>
 
 ![](https://i.ormos.uk/1c/0e/1c0e62f5e97021952d1dca78bb42a704a1aa937a6b075f3c488f8d49019fd6ba.jpg)*Emmanuael Vernay, winner of the first Grand Prix in Magic history.*
 

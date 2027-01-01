@@ -94,7 +94,11 @@ render_recovery: []
 
 * * *
 
+<div class="drop-cap">
+
 So, here's the deal. Whenever a set is released, Scott (Johns, magicthegathering.com's editor) contacts the lead designer of the set and has them write a feature article about that set's design. Why should *Ravnica* be any different? The only problem is it's kind of hard to write an entire feature article about design when I already do it weekly in my column. You know, the one on *Magic* design. (“[Making Magic](https://web.archive.org/web/20051226000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive)” for the three of you that don't know what I'm talking about. Check it out.)
+
+</div>
 
 But I liked the tradition of the lead designer article, so I decided that I would find something that was worthy of a feature article yet wouldn't conflict with all the design stories I had planned for my column. While trying to do this I started looking through the different documents I had on *Ravnica*. One of them was a document known as the “*Control* Design Philosophy” (*Control* was *Ravnica*'s codename, along with *Alt* and *Delete* for the small sets.)
 

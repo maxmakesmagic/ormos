@@ -99,7 +99,11 @@ render_recovery:
   - Tibalt, the Fiend-Blooded
   occurrences: 31
 ---
+<div class="drop-cap">
+
 As I mentioned before, when I was in New York City preparing for [Pro Tour *Gatecrash*](/en/events/2013/ptgtc13/martell-calls-down-reckoning-at-pro-tour), former R&D member [Zac Hill](https://web.archive.org/web/20130518231358/http://www.wizards.com/magic/magazine/archive.aspx?author=zac%20hill), who's since relocated to New York City himself, came by a few times [to try to help us out](/en/articles/daily-deck/2013/02-21-always-good). One evening, he was interested in trying a dedicated burn deck in Standard. 
+
+</div>
 
  ![Skullcrack](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Skullcrack&options=) 
 

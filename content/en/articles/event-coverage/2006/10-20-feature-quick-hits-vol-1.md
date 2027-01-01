@@ -43,7 +43,11 @@ archive_source:
   sha256: 041832923c1a4f98c4d16c02ece3b53062facf3994c2db6a7058b3995508af06
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In tribute of the timeshifted cards, we brought back the Quick Hits questions of coverages past. Check back later this weekend for more.
+
+</div>
 
  
 

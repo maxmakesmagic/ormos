@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It's Johnny Week, and Johnny is all about combos, so you might think that this theme doesn't apply to Limited Information. But in Limited, just like anywhere else, you can put two cards together for added value. Limited combos, like Constructed combos, are often at their best when they are composed of two cards that are good on their own.
+
+</div>
 
 ![](https://i.ormos.uk/44/c6/44c6a85138f08d4fbbad25658c842244042f65a25b3e130c061cc3187d302a54.jpg)  
 

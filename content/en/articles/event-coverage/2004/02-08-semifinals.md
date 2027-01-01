@@ -43,7 +43,11 @@ archive_source:
   sha256: d8e832758124632f898660e5334e933cc35432a49bfec542e7e1e507585a9acc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Mike and Dave got down to business rather quickly. They are both vets and have been in this situation before, still, they remain friendly as usual. Dave won the die roll and chose to play.
+
+</div>
 
 ### Game 1
 

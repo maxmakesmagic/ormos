@@ -43,7 +43,11 @@ archive_source:
   sha256: 4e0e55d517b54c7e5147f66ff9a39ec55faba2c09d13a3a361ffc891c7fed2ae
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Sixteen-player Constructed metagames are an interesting beast to tackle. When building for a wide-open format like Modern where you know hundreds of players have a wide selection of archetypes, figuring out the metagame can be particularly difficult, oftentimes rewarding a player for simply sleeving up the deck that they have the most knowledge of. 
+
+</div>
 
 But when it comes to sixteen-player tournaments, like this as well as the **Magic** World Championship, things change. The format is smaller, and time is of the essence, both in the time players can dedicate to one of four formats as well as in-game. **Magic Online**'s player timer also plays a part in deciding the decks that people play. While an archetype like Melira Pod may be one of the most popular options in paper **Magic**, gaining a ridiculous amount of life one trigger at a time becomes a lot more tedious in **Magic Online**, nor does it guarantee you have won the game, which can influence the decisions of which decks players represent. 
 

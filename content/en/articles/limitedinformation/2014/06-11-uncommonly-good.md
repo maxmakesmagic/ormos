@@ -76,7 +76,11 @@ archive_source:
   sha256: 569ee8ab23c2bd84b5bcf9b7825e6c389310b3d93ce95673e9f80f24dfff4f66
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week, *Vintage Masters* comes out.
+
+</div>
 
 There is a hushed silence in the hardcore draft circles in which I travel. The beginnings of mysterious ailments threaten work days and class days alike. Software updates and hard drive scans have been initiated. Twelve-packs of soda pop, bags of snacks, and eye drops: purchased.
 

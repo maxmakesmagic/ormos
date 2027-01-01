@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration//mtg/images/daily/events/gpbei14/sunday_opening.jpg)
 
+<div class="drop-cap">
+
 Day 2 of Grand Prix Beijing is underway! The record-breaking 1010 players who started the tournament have tested their mettle against the most skilful of their peers, and we have narrowed our quest for the weekend's champion down to a field of 128 hopefuls.
+
+</div>
 
 Sung-Wook Nam, Tung-Yi Cheng and Wang Chih Min are atop the list with undefeated records, but there are a whole host of other players hot on their heels, including a bevy of names familiar to anyone who reads coverage. Frank Karsten, Shuhei Nakamura, Raymond Tan, Yuuta Takahashi and Lee Shitian are all within blinking distance of the final tables. Who will pull through the final rounds to clinch a Top 8 spot? Which strategy shall reign supreme in Beijing? Stay tuned for the final rounds of Swiss, and, for the first time at a Chinese Grand Prix, live video coverage of the Top 8!
 

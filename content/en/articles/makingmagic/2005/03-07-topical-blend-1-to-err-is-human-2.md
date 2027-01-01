@@ -96,7 +96,11 @@ render_recovery:
   - click
   occurrences: 10
 ---
+<div class="drop-cap">
+
 Alot of people like to try and separate their work life from their private life. But as I often talk about in my column, I'm a holistic thinker. To me, everything interconnects. If you want to understand your mistakes you need to examine every part of your life. The things that lead me to make mistakes in my design are the same impulses that lead me to make mistakes in other parts of my life with, let's say, women as an example. For my column today I thought I'd take a look at some of my classic design blunders through a very different lens.
+
+</div>
 
 Here's how it's going to work. I'm going to start each section by relaying a story that involves my interaction with women in which I made a fundamental blunder. I will then show you the card whose design I believe I messed up on. Your job is to then figure out the one mistake I made in both circumstances. Sound easy enough? An interactive exercise where you can both learn about **Magic** design and laugh at my dating foibles. (Go ahead and laugh, it's okay. I've been happily married for six and a half years and I have three kids. I've reached the point where my stories are more funny than pathetic.) And sticking to my assigned topic, there will be ten cards discussed.
 

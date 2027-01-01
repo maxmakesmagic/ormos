@@ -43,7 +43,11 @@ archive_source:
   sha256: 679837d1199dfbc8bddc14a74984be18d0933c1ed39859a69c3ee740a18eeaf5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I've been a Tomohiro Kaji fan since I saw him finish second to Tomoharu Saito last November at Grand Prix-Yokohama. At that time, he was a relatively unknown Japanese youngster who was respected in Japan, but who nobody knew elsewhere. ![](https://i.ormos.uk/9f/b7/9fb7531570a8ae2fe80a6ccbcde78b9dd10a318c9afe0cbc2f40d697636016b6.jpg)*Kaji was in line with Geoffrey Siron and Masashi Oiso.*
+
+</div>
 
 This year has changed that a great deal for Kaji, as a Top 4 at Pro Tour-Atlanta and a 10-2 record going into the final draft has secured his spot amongst **Magic**'s rising stars. He needed a win, a loss, and a draw in his final table to make it to another Sunday. What follows are the relevant picks Kaji agonized over while sitting in Pod 1 with these gentlemen. We've also listed the color archetype of each player so you can better see how the draft sorted out, with Kaji's picks in bold.
 

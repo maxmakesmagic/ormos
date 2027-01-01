@@ -71,7 +71,11 @@ archive_source:
   sha256: 683b2106551bafba2d6dafb4df27756b0fea429afcdc2ee793fd30b040f778ea
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Ever looked at your graveyard and wished you could draw from there instead of from your library? Or wished you had a graveyard stocked full of goodies from your library? Well, even *before* the dredge mechanic, this was possible! **[Morality Shift](https://web.archive.org/web/20060315000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morality+Shift)**, one of *Judgment's* most out-there potential combo cards, swaps around your graveyard and your library.
+
+</div>
 
 ![Morality Shift](https://i.ormos.uk/09/f5/09f55f09f099cc319f3e16e1f2a78b7b4a233585d59c6717b4823de973673d5b.jpg)
 

@@ -92,7 +92,11 @@ archive_source:
   sha256: ccc617fdd5dd1fc305b9c48938affbeb262fc9a7ee3eebe761fa521a3a8c303c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last week was Hybrid Week, and I spent [the column](/en/articles/makingmagic/2008/04-28-mix-match-part-i) explaining the flavor behind half of the hybrid cards. While the idea of abandoning the last half of the hybrid cards and having a column that says "Part I" but doesn't have a "Part II" entertained me (after all I enjoyed "History of the World, Part I"), I feel I couldn't in a good conscience abandon it. After all, one of the key rules of design is to never to set up expectations that you don't plan to deliver on. With that said, let's get to the hybrid cards:
+
+</div>
 
 **#56) [Gravelgill Duo](https://web.archive.org/web/20080505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravelgill+Duo)**
 

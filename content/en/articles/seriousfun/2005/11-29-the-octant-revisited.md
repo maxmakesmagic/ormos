@@ -187,7 +187,11 @@ render_recovery:
   - JENNIFER SCALES AND THE ANCIENT FURNACE
   occurrences: 1
 ---
+<div class="drop-cap">
+
 About a [year and a half ago](/en/articles/seriousfun/2004/03-16-dictionary-formats), I took a random look at a word and built a non-sanctioned format out of it. Actually I took a look at four or five different words; but the one that really stuck was *octant*. 
+
+</div>
 
 ### An Octo-Licious Review
 

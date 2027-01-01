@@ -103,7 +103,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 It has become a running joke inside R&D that I never seem to pay any attention to the theme when it's a Theme Week on MagicTheGathering.com. I mean well, and I usually try to think about the theme, but what usually happens is that something interesting comes up during my week at work that I think you guys would be interested in hearing about.
+
+</div>
 
 This was one of those weeks, but I'll try my best to stay true to the theme anyway.
 

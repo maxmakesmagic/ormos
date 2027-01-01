@@ -308,7 +308,11 @@ render_recovery:
 ---
 ### Paul Rietzl (Academy Games) vs. Pete Guevin (Larry’s Comics)
 
+<div class="drop-cap">
+
 The two players at the feature match this round are among a dozen or so pros who qualified for the NAC. Paul Rietzl's star is definitely on the rise as he enjoyed a series of high finishes in recent professional events, including a pair of Grand Prix top 8's. Pete Guevin has been around forever, and although he keeps a lower profile than his brother Tom, he is an excellent player in his own right. The two players are teammates and friends, so the match promises to be very amicable.
+
+</div>
 
 <table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/nac04/aRietzl.jpg"><br><i>Paul Rietzl</i></td></tr></tbody></table>
 

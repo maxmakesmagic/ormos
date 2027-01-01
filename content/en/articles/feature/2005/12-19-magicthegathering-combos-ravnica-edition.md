@@ -76,7 +76,11 @@ render_recovery: []
 
 *This article originally appeared on October 24, 2005.*
 
+<div class="drop-cap">
+
 Hi folks. I know why you've come here—you want me to be funny. I'm sorry, but I don't do that anymore. I'm the **Magic** Rules Manager now. It's a very serious position. I'm serious about it. My monkey is serious about it. My army of genetically engineered nuclear mutant robot ninjas is serious about it. I used to be all supervillain this and bombo that. But now I'm all 418.5b this and characteristic-setting ability that. It's for the best. The doctors at the sanitarium think I'm much healthier this way. Of course, the doctors at the younger, sexier sanitarium I see on the side think I'm much crazier this way. (Have you *read* the **Magic** Comprehensive Rules?) The doctors at the third sanitarium don't really have much of an opinion on the matter, but that's because they think I'm a therapist named Phil and not a supervillain recruiting crazy henchmen from their maximum security ward. Zonko, Fleep, Yammerin' Tom—the walls are coming down at 11 PM on Saturday. Be ready.
+
+</div>
 
 ![It](https://i.ormos.uk/ee/ac/eeacf1424b92bc83d23f768cd0b645f60c27fd13aa0352b8d59acf68422e8d24.jpg)
 

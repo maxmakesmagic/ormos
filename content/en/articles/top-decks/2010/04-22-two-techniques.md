@@ -301,7 +301,11 @@ render_recovery:
   - Rise of the Eldrazi
   occurrences: 382
 ---
+<div class="drop-cap">
+
 This article is going to be a double feature as it were. The first part is going to be a brief discussion of mana curve, and the second part will be an exercise in card selection using mana curve as a contributing lens for deck design.
+
+</div>
 
 ### What Is the Mana Curve?
 

@@ -79,7 +79,11 @@ render_recovery:
   - Hand of Emrakul
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Let's consider [Hand of Emrakul](https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hand+of+Emrakul).
+
+</div>
 
   
 

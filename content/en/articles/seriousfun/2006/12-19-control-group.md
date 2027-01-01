@@ -93,7 +93,11 @@ render_recovery:
 
 <table><tbody><tr><td>&#10;						<br><i>Watch this space next week.</i>&#10;					</td></tr></tbody></table>
 
+<div class="drop-cap">
+
 The bad news is, I have no preview card this week. 
+
+</div>
 
 The good news is, next week I have a doozie of a control card. It may even be, dare I say, tournament-worthy. But whether it is or not, it inspired me to continue last week's theme of converting tournament decks into multiplayer decks – this time with control decks.
 

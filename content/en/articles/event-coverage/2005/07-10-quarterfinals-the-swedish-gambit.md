@@ -43,7 +43,11 @@ archive_source:
   sha256: 7dee632b850ffdfc503402a5ae00a8cdcb8d8ecbf1006cba9d32a5c06148e4d2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In David Larsson's very first Pro Tour he has been a phenomenon, tearing his way into the Top 8 in his first attempt. A graduate of **Magic Online** and its endless draft queues, he has successfully made the transition into real-life **Magic**. His opponent in the quarterfinals is fellow Swede Johan Sadeghpour, ensuring that one way or another Sweden will have a player in the top four. The two know each other from the Pro Tour Qualifier circuit level, but any sense of national solidarity will have to be put to one side for this match. ![](https://i.ormos.uk/f9/63/f963df1985c2467a3d5f2d665f3778693f61cfe6ea66ba9bc7a4e6e3467c414c.jpg)*Sweden was well represented in the Top 8.*
+
+</div>
 
 Each player has white as his primary colour, with Larsson having gone green to eschew the big fight for black cards that was going on at the draft table, while Sadeghpour chose to wade right on into it, and by all accounts did pretty well, netting himself a very powerful black-white deck sporting double [Scuttling Death](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scuttling+Death), a [Horobi's Whisper](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horobi%27s+Whisper) and a couple of [Okiba-Gang Shinobi](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Okiba-Gang+Shinobi), whose value has rocketed with the inclusion of *Saviors of Kamigawa* to the block.
 

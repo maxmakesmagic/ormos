@@ -60,7 +60,11 @@ archive_source:
   sha256: 2f1da4309fcd5d53df767e57aed545d0d7e8ab5cf52d8e24b3d294680372b8d2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 M***agic** 2014* is coming up next month, and here's a little sneak peek with a look at just what its packaging will look like! Your first chance to look at and play with a lot of new cards from ***Magic** 2014 Core Set* will be the upcoming ***Magic** 2014—Duels of the Planeswalkers*. We'll be going into previews for the set in a month for the first week of July and it will be on sale starting July 19, 2013!
+
+</div>
 
 ![](https://i.ormos.uk/f4/7d/f47d363742f8352f306fa7429dbef5b34893c65eb617f46811870524b0b4b14c.jpg)
 

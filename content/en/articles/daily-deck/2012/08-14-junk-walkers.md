@@ -105,7 +105,11 @@ render_recovery:
   - Oblivion Ring
   occurrences: 41
 ---
+<div class="drop-cap">
+
 Planeswalkers have lent themselves to interesting strategies ever since they were printed. They have such a unique impact on the game and survive so many sweepers that there are a lot of ways to abuse them. One of the popular strategies for Planeswalkers has always been to team a bunch of them up and try to get multiple going at the same time. Each Planeswalker has an ability that profits something equal to a card each turn, so when multiple walkers are activating every turn, things can get out of hand. We have seen a little bit of Esper Walkers from time to time, but nothing with green in it...
+
+</div>
 
  ![Ajani, Caller of the Pride](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Ajani,%20Caller%20of%20the%20Pride&options=) 
 

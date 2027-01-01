@@ -98,7 +98,11 @@ render_recovery:
   - Palisade Giant
   occurrences: 8
 ---
+<div class="drop-cap">
+
 Last week was [Modern Week](/en/articles/makingmagic/2013/06-17-modern-tales-part-1), so I decided I would tell one story from each of the ten blocks in Modern. One column wasn't enough space, though, so today is the second part of that article, where I'm going to share stories from *Shards of Alara* block through *Return to Ravnica* block. As with last week, I'm trying hard to tell stories I've never told before in my column. That said, less yapping, more story telling. 
+
+</div>
 
 ![](https://i.ormos.uk/6e/ab/6eabb51b521cd1847d37172635e4739850225d97b660c077a209ab1988102fbd.jpg)
 

@@ -78,7 +78,11 @@ render_recovery:
   - Deprive
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Over on @[dailymtg](http://twitter.com/dailymtg), the official Twitter feed of this very website, we are happy to receive requests. For exampe, we got this one last Friday from @[AffinityForBlue](http://twitter.com/affinityforblue):
+
+</div>
 
 > @dailymtg Any chance you guyscould share the art description for Deprive? maybe on an Arcana?
 

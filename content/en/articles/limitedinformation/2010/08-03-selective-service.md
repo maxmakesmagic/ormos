@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I know that it has been a long time, and I know that a lot of you have been asking for it, so I have decided to bring back the draft walkthrough. Seeing as this week is Feedback Week, I decided to do a walkthrough for a draft that we could all participate in: a ***Magic** 2011* draft with the [Draft Simulator](https://web.archive.org/web/20100803000000/http://www.wizards.com/mtg/flash/draftsimulator/magicDrafter.html).
+
+</div>
 
 [![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/li/li102_draftImage.jpg)](https://web.archive.org/web/20100803000000/http://www.wizards.com/mtg/flash/draftsimulator/magicDrafter.html)
 

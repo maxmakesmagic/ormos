@@ -66,7 +66,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Prerelease events for *Journey into Nyx* start this weekend, and players around the world will be experiencing the set for the first time. Since the Prerelease is a Sealed Deck event, there's not usually too many combos you can hope to put together. However, one new card enables a sweet combo you may be able to pull off, even in Limited.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/ftl/2014/ftl_wk16_296_cardart_beareroftheheavens.jpg)
 

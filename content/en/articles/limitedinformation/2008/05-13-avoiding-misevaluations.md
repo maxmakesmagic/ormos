@@ -94,7 +94,11 @@ render_recovery:
   - Decklist
   occurrences: 8
 ---
+<div class="drop-cap">
+
 One of the most important parts of Limited **Magic** is navigating your way around the combat phase. There are a lot of nuances that can come up during a combat, most of which either take place during attack and blocking or in anticipation of attacking and blocking. Persist and wither shake up normal attacking and blocking calculations considerably, but it shouldn't be too hard to take these changes into account as long as you frame them properly.
+
+</div>
 
 I'm not going to get too deep into general attacking and blocking theory in this article, though you should expect to hear more from me on the topic as I think it is one of the most interesting and important parts of **Magic**. For those of you who are interested in learning more about blocking and trading, I would strongly recommend that you check out [this excellent article](https://web.archive.org/web/20080513000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/academy/5) by Ted Knutson. 
 

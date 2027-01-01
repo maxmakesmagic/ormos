@@ -43,7 +43,11 @@ archive_source:
   sha256: 452b1c5286dee527536fd62111e03147afe53265b3aab5e0ccddf96f0accef02
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In case you missed it Friday, here is how the best players in the United States chose to go with their archetype choices:
+
+</div>
 
 <table><tbody><tr><td><b>Archetype</b></td>&#10;			<td><b>Number</b></td>&#10;			<td><b>Pct.</b></td>&#10;		</tr><tr><td>Tooth and Nail</td>&#10;			<td>45</td>&#10;			<td>25.57%</td>&#10;		</tr><tr><td>Aggro Red</td>&#10;			<td>36</td>&#10;			<td>20.45%</td>&#10;		</tr><tr><td>White Weenie</td>&#10;			<td>26</td>&#10;			<td>14.77%</td>&#10;		</tr><tr><td>UrzaTron Blue</td>&#10;			<td>12</td>&#10;			<td>6.82%</td>&#10;		</tr><tr><td>Medium Green</td>&#10;			<td>11</td>&#10;			<td>6.25%</td>&#10;		</tr><tr><td>Rats</td>&#10;			<td>9</td>&#10;			<td>5.11%</td>&#10;		</tr><tr><td>Flores Red</td>&#10;			<td>7</td>&#10;			<td>3.98%</td>&#10;		</tr><tr><td>Blue Control</td>&#10;			<td>6</td>&#10;			<td>3.41%</td>&#10;		</tr><tr><td>B/G Death Cloud</td>&#10;			<td>5</td>&#10;			<td>2.84%</td>&#10;		</tr><tr><td>B/G Rock</td>&#10;			<td>3</td>&#10;			<td>1.70%</td>&#10;		</tr><tr><td>R/G Medium</td>&#10;			<td>2</td>&#10;			<td>1.14%</td>&#10;		</tr><tr><td>U/G Rude Awakening</td>&#10;			<td>2</td>&#10;			<td>1.14%</td>&#10;		</tr><tr><td>Mono-Black Control</td>&#10;			<td>2</td>&#10;			<td>1.14%</td>&#10;		</tr><tr><td>4-5 Color Gifts</td>&#10;			<td>2</td>&#10;			<td>1.14%</td>&#10;		</tr><tr><td>Aggro Green</td>&#10;			<td>2</td>&#10;			<td>1.14%</td>&#10;		</tr><tr><td>Proteus Belcher</td>&#10;			<td>2</td>&#10;			<td>1.14%</td>&#10;		</tr><tr><td>Intruder Alarm</td>&#10;			<td>1</td>&#10;			<td>0.57%</td>&#10;		</tr><tr><td>B/G Beats</td>&#10;			<td>1</td>&#10;			<td>0.57%</td>&#10;		</tr><tr><td>Erayo</td>&#10;			<td>1</td>&#10;			<td>0.57%</td>&#10;		</tr><tr><td>5 Color [Long] Homebrew</td>&#10;			<td>1</td>&#10;			<td>0.57%</td>&#10;		</tr></tbody></table>
 

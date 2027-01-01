@@ -52,7 +52,11 @@ archive_source:
   sha256: ac3a2cb4e1983229d997bf504e9aa68e7e1434364e149226b86552161b89d309
 render_recovery: []
 ---
+<div class="drop-cap">
+
 [Sudden Impact](https://web.archive.org/web/20070711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Impact), finding its way back inside black borders in *Tenth Edition* [this weekend](https://web.archive.org/web/20070711000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/07gameday&dcmp=ILC-MTGARCANA) for the first time since *Tempest*, has had a lot of different illustrations through the years.
+
+</div>
 
 It gets yet another facelift for *Tenth Edition*, this time under the hand of master artist Wayne Reynolds. The concept for the card has been brought more in line with the savagery and impulse of the color red. Check out the art description provided to Wayne Reynolds for the project:
 

@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 011eb6ab4ed545995f0e107ee1ee321c4567936b6d28a68ceceaf335c905ef74
 ---
+<div class="drop-cap">
+
 Multiplayer **Magic** is on a whole different plane from the usual duel variety. Facing just one other player excludes a lot of things present in gaming in general, the most important of which is genuine cooperation. How can you work *with* your opponents when, at all times, they are your opponents?
+
+</div>
 
 That's the beauty of multiplayer: just because you have to beat them to win doesn't mean they're your opponent the whole time along the way.
 

@@ -199,7 +199,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 With the [full *Avacyn Restored* Card Image Gallery up](https://web.archive.org/web/20130519123929/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/avacynrestored/cig), the **Magic** world has turned into a deck-builder's paradise!
+
+</div>
 
 The new set brings plenty to the table, while posing several new questions: How strong are miracles? Can a Primal Surge deck work? Where does Tibalt, the Fiend Blooded fit best? And will we ever be able to stop the urge to say "soulbound" instead of "soulbond?"
 

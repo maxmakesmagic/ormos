@@ -92,7 +92,11 @@ render_recovery:
   - Makeshift Mannequin
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Shuhei. Gindy. Gindy won the only Pro Tour Top 8 he played in. Shuhei has five Sunday appearances, but no titles. Now they can both add National Champion to their respective resumes. Both piloted decks featuring Cruel Ultimatum through 17 rounds of **Magic** (albeit "only" 11 rounds of Constructed) and came out on top. While they chose the same deck, they were choosing a weapon for significantly different battlefields. 
+
+</div>
 
 ![](http://www.wizards.com/mtg/images/daily/features/feature50_playerCross.jpg) 
 

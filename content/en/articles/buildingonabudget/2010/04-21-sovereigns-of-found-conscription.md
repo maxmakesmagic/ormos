@@ -117,7 +117,11 @@ render_recovery:
   - Regress
   occurrences: 119
 ---
+<div class="drop-cap">
+
 Last week I discussed [a new Standard combo](/en/articles/buildingonabudget/2010/04-14-explosive-revelation) made possible by *Rise of the Eldrazi*. This week I'd like to continue my exploration of the new format. Last week I mentioned that I wanted to play with Eldrazi Conscription in the new Standard format. Eldrazi Conscription is an incredibly powerful spell. Its existence and playability completely changes the way your opponents need to play against you. It becomes extremely dangerous for your opponent to tap out if you have eight lands in play. Let's take a look at Eldrazi Conscription for a moment. With +10/+10, trample, and annihilator 2, it's very clear that this is the most powerful Aura card ever printed. Now we just need to find a way to abuse it.
+
+</div>
 
 ![](https://i.ormos.uk/03/ad/03ad1c21968ec2ef705f243b6c4ebddadba5c5ba0a544353739370356ea7d154.jpg) 
 

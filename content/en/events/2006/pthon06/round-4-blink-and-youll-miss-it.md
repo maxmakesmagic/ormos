@@ -136,7 +136,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Loxodon Hierarch" src="https://i.ormos.uk/79/aa/79aa59d65a7496bff6e53b8a084f9c8c3547a646ff868333e4d302f5a684c70e.jpg"></a></figure>
 
+<div class="drop-cap">
+
 The Pro Tour can be a fast-paced place. One second I'm tapping away at something for the blog, the next minute there is a feature match that needs covering, starting one minute ago. So here goes!
+
+</div>
 
 ### Game 1
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: 6e1f75dd32bdc0fff9d8b5ebed4116e7ff5849ca7380b02b9a67572c022ecce5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Enchantment Week! From time to time we turn our thematic sights on a card type. So far we've done Artifact Week ([Just the Artifacts, Ma'am](/en/articles/makingmagic/2005/02-28-just-the-artifacts-maam)), Instant Week ([Instant Winners](/en/articles/makingmagic/2003/06-23-instant-winners)) and Sorcery Week ([Slow and Steady](/en/articles/makingmagic/2004/04-19-slow-and-steady), the second one—I somehow used this title twice by accident). In addition, we've had a few subset weeks, including Enchant Creature Week ([Some Enchanted Creature](/en/articles/makingmagic/2002/04-15-some-enchanted-card-type)), Non-Basic Land Week ([This Land Is My Land](/en/articles/makingmagic/2003/03-31-this-land-is-my-land)) and more specific creature type weeks than you can throw a stick at ([Mons Made Me Do It](/en/articles/makingmagic/2002/10-07-mons-made-me-do-it) from Goblin Week is one of my all-time favorites). But we haven't done a card type week in a while, so it seemed like it was time to pick off one of the few that we hadn't done yet. (And I boldly predict you'll see another card type theme week before the end of the year. You know, since *Lorwyn* is adding one to the game.) 
+
+</div>
 
 I'm starting the second paragraph and all I've really established so far is that it's Enchantment Week. So what am I'm going to write about? Enchantments are required, and design is kind of a given, which means it's time to talk about designing enchantments. Here's how I've decided to handle it. I've chosen one enchantment that I've designed from each of the past ten blocks (the exact number of blocks I've designed enchantments for—I created a few cards for *Alliances* but none of them were enchantments). For each enchantment, I'm going to walk you through how (and sometimes why) the card got created as well as telling you any tidbits that seem relevant. I will then talk about a design lesson I got from the card.
 

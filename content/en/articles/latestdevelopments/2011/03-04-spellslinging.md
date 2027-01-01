@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Developers at Wizards of the Coast work to make their games more fun for people to play. Although we're all **Magic** players, we're not all the same **Magic** players as you are. That means that much of the time, we're making educated guesses about what's the most fun for everyone who isn't us.
+
+</div>
 
 When we're not occupied by making **Magic** fun, we sometimes travel to large **Magic** tournaments, like Pro Tours and Prereleases, where we sit down at a table and challenge any and all comers to games of **Magic**. In days of yore, we called this "gunslinging." These days, we're calling it by the more accurate name "spellslinging."
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: e7f051a50303282c90834c9c112927bb59ae5063de2018c391171bc277cc883e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Day two of Grand Prix Rimini is about to start, with just over 160 players returning to the Palacongressi Rimini for the first serious draft of ***Magic** 2014* Limited. Pretty shortly we'll have answers to questions about the viability of Slivers, [Blightcaster](https://web.archive.org/web/20130728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightcaster)s and [Act of Treason](https://web.archive.org/web/20130728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Act+of+Treason)s... or will an entirely unexpected strategy emerge? With players of the calibre of Ben Stark, Frank Karsten, Shuuhei Nakamura, and Olle Rade in the field we have a good chance of finding out, and seeing some fireworks along the way.
+
+</div>
 
 Leading the field after the first day of Sealed action are six players with impeccable 9-0 records; Zoltan Szoke and Tamas Glied of Hungary, German Raoul Zimmerman, Swede Rasmus Bjorklund, Spain's Chistian Retuerta, and Lorenzo Barnini flying the flag for the home country, Italy. A single defeat would cast any of those six leaders down into the mix along with some huge players hungry for a Top 8 berth, including Ben Stark, Denniz Rachid and the 2013 Rookie of the Year Felipe Tapia Becerra from Chile.
 
@@ -124,7 +128,11 @@ Let's find out!
 
  
 
+<div class="drop-cap">
+
 If there's a man you can rely on to have done his homework on a new format it's the number crunching phenomenon from the Netherlands, Frank Karsten – a man who probably even has his breakfast options sorted by pick order. Frank had eased into the second day of Grand Prix Rimini on 7-2 but his exhaustive work on ***Magic** 2014* draft placed him in good stead for a run towards the Top-8.
+
+</div>
 
 While Frank wanted to keep some secrets to himself, and admitted that he's still working out some of the wrinkles in the rankings with other Pros, he was willing to sit down and share an awful lot of his already vast knowledge of ***Magic** 2014* . Specifically, we wanted to know how the Commons ranked together.
 
@@ -227,7 +235,11 @@ Throughout the whole match, the black-red deck had to trade one for one again an
 
  
 
+<div class="drop-cap">
+
 Former Hungarian national champion Zoltan Szoke earnt a perfect 11-0 record by defeating Raoul Zimmerman of Germany 2-1 in a swift storm of Sliver synergies.
+
+</div>
 
 With both players suffering mana problems to trade losses in the second and third games the decisive win came in the first, with Szoke's lightning Sliver offense simply too quick for Zimmerman's slower U/W deck to contain.
 
@@ -255,7 +267,11 @@ The decisive game was deciding by the opening hands, with Zimmerman mulliganing 
 
  
 
+<div class="drop-cap">
+
 The reigning Rookie of the Year Felipe Tapia Becerra came all the way to Europe to lead the Chilean national team at next week's World **Magic** Cup. On his way he made a stop in Rimini for this Grand Prix and so far it looked as if the little detour was going to pay off. Going into the first draft of the day he was 8-1, in 19th place, well in contention for a Top 8 berth later in the day.
+
+</div>
 
 He opened a strong first pack including [Mutavault](https://web.archive.org/web/20130728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault), [Water Servant](https://web.archive.org/web/20130728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Water+Servant), [Deadly Recluse](https://web.archive.org/web/20130728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deadly+Recluse), [Essence Scatter](https://web.archive.org/web/20130728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Scatter), [Young Pyromancer](https://web.archive.org/web/20130728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer), [Chandra's Outrage](https://web.archive.org/web/20130728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Outrage), and a little surprise in the form of a second foil copy of [Chandra's Outrage](https://web.archive.org/web/20130728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Outrage). Outrage was arguably the best card here, but should he risk taking it and having his neighbor to the left take the other copy? A difficult decision, to be sure, but in the end he did take the Outrage (as did the player to his left).
 
@@ -290,7 +306,11 @@ All in all, the draft went extremely well and Tapia Becerra's deck looked amazin
 
  
 
+<div class="drop-cap">
+
 Wandering through the rows of tables during deck construction provides quite a few interesting sights. Take a look at a couple of the most interesting draft decks I could find!
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/gprim13/blog_look1.jpg)  
 *The famous mono-black deck, this time featuring double [Quag Sickness](https://web.archive.org/web/20130728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quag+Sickness) and double [Corrupt](https://web.archive.org/web/20130728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corrupt), as well as double [Blightcaster](https://web.archive.org/web/20130728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightcaster) with three enchantments* 
@@ -323,7 +343,11 @@ Wandering through the rows of tables during deck construction provides quite a f
 
  
 
+<div class="drop-cap">
+
 Five-time Hungarian national champion Tamas Nagy defeated his compatriot, former World **Magic** Cup teammate and namesake Tamas Glied 2-1 to virtually ensure a berth in the Top 8 of Grand Prix Rimini.
+
+</div>
 
 Nagy's powerful mono-black deck simply contained too much control for Glied's U/G deck, with Nagy's suite of [Swamp](https://web.archive.org/web/20130728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp)s making his [Nightmare](https://web.archive.org/web/20130728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightmare) and triple [Quag Sickness](https://web.archive.org/web/20130728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quag+Sickness) all the more powerful. While Tamas Nagy channelled [Swamp](https://web.archive.org/web/20130728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp)s Tamas Glied was channeling [Forest](https://web.archive.org/web/20130728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)s, unfortunately his [Howl of the Night Pack](https://web.archive.org/web/20130728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howl+of+the+Night+Pack) came up just one or two Wolves short in the final analysis as it was diluted by a couple of fateful [Island](https://web.archive.org/web/20130728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)s.
 
@@ -359,7 +383,11 @@ With Nagy's record it's a shame we don't see more of the Hungarian pro on the Gr
 
  
 
+<div class="drop-cap">
+
 The World **Magic** Cup in 2012 saw a solid Hungarian team get right to the very brink of glory, losing their Semifinal match to the eventual winners Chinese Taipei. With two of last year's team returning for this World **Magic** cup the Hungarians would be looking to improve on that result, and they were honing their skills well here in Rimini. No less than three of the top pod for the second draft were Hungarian, with Tamas Glied, Zoltan Szoke and the reigning national champion Tamas Nagy (who has actually won 5 out of the last 7 Hungarian national championships) all lined up for the final sprint finish to the Top 8.
+
+</div>
 
 We followed Nagy in the second draft, and after a rocky start the Hungarian champ ended up with what appears to be a powerful pool. Let's see how that happened.
 
@@ -493,7 +521,11 @@ With playable black cards coming all the way down to 13th pick the last booster 
   
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/gprim13/costa-rica-flag.jpg)
 
+<div class="drop-cap">
+
 Yesterday we met Canadian Jon Stern, who had travelled to Grand Prix Rimini as part of his preparation for next weekend's World **Magic** Cup. The Canadians are not here alone, however, and a strategic alliance has been formed with the Costa Rican team - the two teams have booked the same hotel in Amsterdam and will be working together to prepare for the challenges of the World **Magic** Cup.
+
+</div>
 
 This joint effort between Canada and Costa Rica has come about, partly, because the captains of the two nations are friends from the Pro Tour circuit. Having met Canadian champ Jon Stern already I sat down with the Costa Rican national champion Miguel Gatica, currently on 11-3 in the Grand Prix with a round to play, to find out more about this unlikely international alliance and what the World **Magic** Cup means for Latin America.
 
@@ -522,7 +554,11 @@ Miguel Gatica makes a powerful case for not discounting the players from Latin A
 
  
 
+<div class="drop-cap">
+
 With the Top 8 on the line, Emanuele Giusti combined [Blood Bairn](https://web.archive.org/web/20130728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Bairn) with [Tenacious Dead](https://web.archive.org/web/20130728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tenacious+Dead), [Canyon Minotaur](https://web.archive.org/web/20130728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Canyon+Minotaur) with [Shiv's Embrace](https://web.archive.org/web/20130728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shiv%27s+Embrace), and [Volcanic Geyser](https://web.archive.org/web/20130728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Geyser) with, well, with lands for a quick 2-0 victory.
+
+</div>
 
 The all-Italian feature match pinned two-time Grand Prix champion Emanuele Giusti, winner of the previous GP in Rimini, against newcomer Alberto Mattioli. Giusti was piloting red-black aggro with a small sacrifice theme, while Mattioli entered the fray with blue-black fliers.
 

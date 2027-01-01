@@ -76,7 +76,11 @@ archive_source:
   sha256: d3448c12815e2cdbb85e01011724be626931dd8de21cdbe10e58aa198ae3025c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Cast [Lightning Bolt](https://web.archive.org/web/20090708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt), and your fingers don't feel crispy afterwards. You get a rush, certainly, and your foe is dead, and you get to deploy its electric harm just as you would the real thing.
+
+</div>
 
 A game has rules, and playing the game under those rules can simulate experiences of, or evoke imagery of, elements of the real or imagined worlds. However, the game's rules don't recreate every detail of the imagined world; the game omits or abstracts away many details.
 

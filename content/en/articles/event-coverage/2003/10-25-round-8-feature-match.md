@@ -49,7 +49,11 @@ These two players both have a 6-1 record when facing each other in the eighth ro
 
 ### Game 1
 
+<div class="drop-cap">
+
 Baberowksi won the flip and chose to play first but had to trade in his opening hand for 6 new cards. He played out a turn 2 [Sun Droplet](https://web.archive.org/web/20031025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun+Droplet) as the first play of the match and added a [Skeletonal Shard](https://web.archive.org/web/20031025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skeletonal+Shard) and [Vulshok Gauntlets](https://web.archive.org/web/20031025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulshok+Gauntlets) to the board next, while Sagol played out an [Iron Myr](https://web.archive.org/web/20031025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iron+Myr) in order to accelerate into a [Vulshok Besterker](https://web.archive.org/web/20031025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulshok+Besterker). An [Empyrial Plate](https://web.archive.org/web/20031025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Empyrial+Plate) for the Berserker made sure that the pressure was on. [Deconstruct](https://web.archive.org/web/20031025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deconstruct) dealt with Sagol's equipment and Baberowski played out a [Sculpting Steel](https://web.archive.org/web/20031025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sculpting+Steel), copying Sagol's [Iron Myr](https://web.archive.org/web/20031025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iron+Myr). Sagol decided to keep the pressure on and played out an [Ogre Leadfoot](https://web.archive.org/web/20031025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ogre+Leadfoot) and [Megatog](https://web.archive.org/web/20031025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Megatog) during his next two turns, while Baberowski couldn't find a decent answer.
+
+</div>
 
 Sagol 1 - Baberowski 0
 

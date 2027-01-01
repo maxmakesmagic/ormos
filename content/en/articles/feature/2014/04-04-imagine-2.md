@@ -60,7 +60,11 @@ archive_source:
   sha256: 47e75e5e149ae630a123e7282faaed2c6b744ba1076791b29b2bfb764c08de6c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Imagination is one of those nebulous things that is hard to pin down in art. Often, artists represent imagination in ways that are unusual or, well, awesome ways. In today's arcana we look at the blue Archetype: [Archetype of Imagination](https://web.archive.org/web/20140404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=+Archetype+of+Imagination). Where, in the art description, the creative team gives Robbie Trevino license to "add some awesomeness."
+
+</div>
 
 ![Archetype of Imagination](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Archetype+of+Imagination)
 

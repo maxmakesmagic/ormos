@@ -83,7 +83,11 @@ render_recovery:
   - Previous
   occurrences: 4
 ---
+<div class="drop-cap">
+
 There's a card in ***Magic** 2013* called Courtly Provocateur. It looks like this:
+
+</div>
 
  ![Courtly Provocateur](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Courtly%20Provocateur&options=) 
 

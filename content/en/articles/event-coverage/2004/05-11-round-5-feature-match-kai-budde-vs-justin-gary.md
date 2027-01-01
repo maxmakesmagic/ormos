@@ -43,7 +43,11 @@ archive_source:
   sha256: e5810902912591575b467c9bb907245300751043be621dc3f8d496cbefc3c29a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This match pits two of the all-time greats against one another, playing decks that, well, let's just say that "all-time greats" is not a good choice of descriptions for them. Gary was packing the five-color John Avon special that usually wins via attrition (either [Millstone](https://web.archive.org/web/20040511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Millstone) or [Legacy Weapon](https://web.archive.org/web/20040511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Legacy+Weapon)). Kai was stuck with the Glen Angus deck, which was basically four [Spiritmonger](https://web.archive.org/web/20040511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiritmonger)s and a bunch of tenuous combos that revolve around changing creatures' colors.
+
+</div>
 
 Kai started with a mulligan, evening out the players' starting hand size. His six-card hand was also bad, but he had to keep it. "I parised a hand with [Collapsing Borders](https://web.archive.org/web/20040511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collapsing+Borders) into another one," he moaned, "How lucky."
 

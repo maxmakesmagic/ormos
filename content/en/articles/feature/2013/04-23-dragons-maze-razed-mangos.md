@@ -60,7 +60,11 @@ archive_source:
   sha256: 72f024a9744ead2276981dadc982144a38eeea96e667aae5f42060268d48a398
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Yesterday you got your first look at the entire *Dragon's Maze* contents, which means that today it's time to solve the anagrams! I've mixed up some card names and it's time for you to figure them out, good luck!
+
+</div>
 
 To soothe your parched puzzle throat, you need to figure out: [**Red Hiker Tint**](#)
 

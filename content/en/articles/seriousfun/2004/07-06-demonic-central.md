@@ -391,7 +391,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Infernal Spawn of Evil" src="https://i.ormos.uk/41/4d/414d08612d07bb28de8103cc323017f0d0732e0dfc06aaa1c7f4a05de7779d59.jpg"></a></figure>
 
+<div class="drop-cap">
+
 During [my angel week article](/en/articles/seriousfun/2004/06-22-what-you-havent-heard-on-high), I reviewed “seven heavenly cards” that don't see as much casual play as they probably should. In coming up with material for this week, I discovered I couldn't realistically take the same tack with demons – because there are only about ten demon cards *out* there; and if I take seven of them, Adrian Sullivan won't have spit to talk about tomorrow. (Maybe he could do something with Infernal Spawn of Evil.)
+
+</div>
 
 So instead, I decided to get to the center of what can make a demonic deck tick – the root of all evil, if you will. (And no, I'm not going to end up in a Root Greevil pun. You all deserve better than that.)
 

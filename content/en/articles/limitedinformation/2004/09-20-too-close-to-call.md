@@ -76,7 +76,11 @@ archive_source:
   sha256: 2fd8fe6a10bcc1e08f24fb7d15a865c17c341bf9b0a180a6a13bf1319a392df2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's Limited Information will be discussing the draft pick that I previewed [last week](/en/articles/limitedinformation/2004/09-13-limited-alternatives). As you all read this you may well have just spent the weekend at a *Champions of Kamigawa* pre-release. Hopefully I will have done the same as I'm in exactly the same situation as the rest of you – I don't get access to the set in advance just because I happen to write an occasional article for Wizards (much to my disappointment I might add!). As a result I won't be talking about *Champions* until I've seen the set and had a chance to play with the cards myself. This article will still be the last *Mirrodin* block draft pick I cover as *Champions* takes over from that block very soon but I just wanted to let you all know where we stood with regard to the introduction of the new set. If you have any suggestions as to the sort of article(s) you'd like to see covering the limited side of *Champions of Kamigawa* then please let me know via the message boards or the e-mail link at the bottom of this article.
+
+</div>
 
 Anyway, back to this week's topic. The situation was that you were opening up your *Fifth Dawn* booster in a *Mirrodin-Darksteel-Fifth Dawn* booster draft. Throughout *Mirrodin* and *Darksteel* you'd managed to accumulate the following playable cards:
 

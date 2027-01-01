@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The *Alara Reborn* Prerelease is drawing very near, and we've even started to see the first preview cards (I have to admit, I'm already excited to get the chance to play with [Terminate](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate) again). But before the Prerelease happens, let's take a look back at some of the lessons that we've learned during *Shards* / *Shards* / *Conflux*.
+
+</div>
 
 ### The Five-Color Menace
 

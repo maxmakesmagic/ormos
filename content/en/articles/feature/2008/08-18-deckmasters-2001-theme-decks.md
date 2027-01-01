@@ -62,7 +62,11 @@ render_recovery: []
 
 <h3 id="deck1"><img src="https://i.ormos.uk/1e/86/1e864dfb7a55f422e66a58bba6e0957929c15c4c094e83eaff66793e1bbd3044.jpg" alt="">Garfield</h3>
 
+<div class="drop-cap">
+
 **Richard: Why I built this deck and how to play it**
+
+</div>
 
 When I was first asked whether I would be interested in building a deck to challenge Jon, my reaction was simple: 'Absolutely. I can't lose!' What did I mean by this? Well, of course I'll lose. But it won't be a real loss, because no one really expects me to win such a matchup. After all, if the inventor of basketball were to take on Michael Jordan in a game of one-on-one, I know where the smart money would be. But if I do win, what a victory! I'll earn endless glory. So on one hand I'd have no real loss, and on the other, endless glory. Not bad.
 
@@ -98,7 +102,11 @@ I submitted my Plan B deck, which replaces two Burnouts, two Pyroblasts, and two
 
 <h3 id="deck2"><img src="https://i.ormos.uk/a6/e4/a6e490ffd86a822bd7985353e01cdebe0b0365e1778efb1c938eb8d2e2c348d6.jpg" alt="">Finkel</h3>
 
+<div class="drop-cap">
+
 **Jon: Why I built this deck and how to play it.**
+
+</div>
 
 The first thing I noticed when looking over this format was that white might as well not exist. How can this be? You may remember the old-school *Ice Age-Alliances* format and how dominant white was. Well, not really white in general, but Blinking Spirit, Swords to Plowshares, Disenchant, and Kjeldoran Outpost were dominant - especially our friend the Outpost. Given the predetermined rarity mix and Wizards reprint policy, there are maybe four playable white cards left, so I threw the whole color out the window.
 

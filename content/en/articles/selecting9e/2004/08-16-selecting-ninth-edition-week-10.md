@@ -62,7 +62,11 @@ archive_source:
   sha256: 737de2ed40f8b76c2af97aacd8a042245c1a8f89c80e4e9f4cee70195e7d985e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to the 10th week of [Selecting Ninth Edition](https://web.archive.org/web/20040816000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/selecting9e/home)! Last week's card vs. card vote was one of the closest this year. (The other two hotly contested votes so far were [Blinding Angel](https://web.archive.org/web/20040816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Angel) vs. [Dawn Elemental](https://web.archive.org/web/20040816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dawn+Elemental) and [Yawgmoth Demon](https://web.archive.org/web/20040816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yawgmoth+Demon) vs. [Havoc Demon](https://web.archive.org/web/20040816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Havoc+Demon).) So which rare red card will you be recurring from your graveyards come 2005?
+
+</div>
 
 ![](https://i.ormos.uk/66/14/6614da612b6e772bde39e3c9dfb0ccfb8d9b9f7a5ffeb9b547704c9ee7ad1ff4.jpg)  
 **[Shard Phoenix](https://web.archive.org/web/20040816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shard+Phoenix) takes it in a close one!**

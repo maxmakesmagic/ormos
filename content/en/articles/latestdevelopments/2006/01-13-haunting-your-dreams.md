@@ -84,7 +84,11 @@ archive_source:
   sha256: 0eef27790bc6b5ebb9e36194d7b201e599407568edea79b8f7d9750814f36647
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Ah, that minty new-set smell! *Ravnica: City of Guilds* brought some sauce to the table, but it's now time for the next course. Just in time for the Limited PTQ round.
+
+</div>
 
 You know how in *Ravnica* sealed deck, you tend to build red-white-green or blue-black-green most of the time? And how in Rav-Rav-Rav drafts there are like only four major archetypes and everyone knows how to draft all of them by now?
 

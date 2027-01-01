@@ -71,7 +71,11 @@ archive_source:
   sha256: d16d8bb5b59197f8f0f6037ba9af88cc8d03dac1d67b9cd9283adece35b953c4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 [Last week](/en/articles/arcana/2007/03-15-planar-chaos-token-art-1) we showed three of the five unique pieces commissioned for *Planar Chaos* token art. Today we'll look at the remaining two, plus a "little" something to whet your appetite for later. 
+
+</div>
 
 ### Soldier token
 

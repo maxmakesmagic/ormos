@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 11
 ---
+<div class="drop-cap">
+
 Today's deck is truly, well... *inspired*.
+
+</div>
 
 I love it when players use cards in ways you would never expect. Whether it's [Blistercoil Weird and Paradise Mantle](/en/articles/reconstructed/2013/02-26-somethings-weird-about-modern) or a [Horizon Chimera](/en/articles/reconstructed/2013/09-24-crazy-chimera-combo) combo, these odd uses of cards always put a smile on my face.
 

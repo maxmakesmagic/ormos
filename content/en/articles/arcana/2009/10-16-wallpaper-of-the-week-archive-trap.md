@@ -67,7 +67,11 @@ render_recovery:
   - Archive Trap
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Jason Felix's Archive Trap art from *Zendikar*. Enjoy.
+
+</div>
 
   
   

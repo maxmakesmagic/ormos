@@ -80,7 +80,11 @@ render_recovery: []
 
 *Of course, in the realm of **Magic**, "that time of year" means something else: the World Championships! Don't miss the [official coverage](/ja/articles/event-coverage/2008/12-11-japanese-coverage-of-the-2008-magic-world-championships), live from Memphis, all weekend here on **magicthegathering.com**.*
 
+<div class="drop-cap">
+
 In this article I'm going to go over some of the back story of Jund. I will talk about how it changed its major mechanic twice during development and reveal some of the comments we made to shed some light on why we did what we did. 
+
+</div>
 
 Before I do that, though, I want to give a little back story on some of the people who helped design and develop Jund. I was digging around for information on some of the R&D members and I happened upon their character sheets. I thought I would share them with you. Before I do I want to make it clear that this information is real, or at least was when it was recorded, and not just a silly but genius excuse for me to make fun of my co-workers ....
 

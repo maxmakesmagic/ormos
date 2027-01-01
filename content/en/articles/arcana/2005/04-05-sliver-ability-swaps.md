@@ -118,7 +118,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The [*Legions* slivers](https://web.archive.org/web/20050405000000/http://gatherer.wizards.com/default.asp?first=1&last=100&term=sliver&Field_Type=on&setfilter=Legions&colorfilter=All&output=summary&sort=name&x=43&y=17) took a lot of tinkering to reach their final forms -- they spent a lot of time on the Riptide Project drawing board, as it were. 
+
+</div>
 
 ![Blade Sliver art by David Martin](https://i.ormos.uk/68/c9/68c94fd2c62890cf7c5277542b1e0c1f70ccf9faf0541de066263bce942d854d.jpg)
 

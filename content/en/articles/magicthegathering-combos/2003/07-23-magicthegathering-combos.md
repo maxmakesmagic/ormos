@@ -79,7 +79,11 @@ render_recovery:
   - editor@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 This month, MagicTheGathering.Combos is focusing on reader submissions. Each of the *Scourge* combos listed below was sent in by one of our readers. While many people sent in the same ideas, I gave credit to the first person to send in any given combo. For their efforts, these ten people will be receiving *Scourge* deck protector boxes in the mail.
+
+</div>
 
 Before we begin, I want to go over a couple common misconceptions. Lots of people sent in combos that don't really work, so I'll explain why for the most popular ones.
 

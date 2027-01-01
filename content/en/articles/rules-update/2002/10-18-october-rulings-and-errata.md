@@ -82,7 +82,11 @@ render_recovery: []
 ---
 *\[Editor's note: This article is a hard-core look at recent rules updates. Some of it is very technical minutiae. If you aren't into that kind of stuff, I wouldn't worry about it. This is by no means required reading for the average player.\]*
 
+<div class="drop-cap">
+
 ### GENERAL RULINGS
+
+</div>
 
 **1) Wishes and Sideboards**  
  When you play one of the *Judgment™* [Living Wish](https://web.archive.org/web/20021018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Living%2BWish) in a DCI™-sanctioned tournament, you choose a card from the removed-from-the-game zone or from your sideboard to put into your hand. If you choose a card from your sideboard, the Wish card is put into your sideboard face up so that all players can see it. The rest of your sideboard remains face down.

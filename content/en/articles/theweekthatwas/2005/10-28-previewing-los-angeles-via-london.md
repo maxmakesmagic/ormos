@@ -1178,7 +1178,11 @@ render_recovery:
 
 <table><tbody><tr><td>&#10;<p><b>PT-LA: Deck Doctoring Without Borders</b></p>&#10;<p>Brian David-Marshall <a href="https://web.archive.org/web/20051028000000/http://www.wizards.com/default.asp?x=mtgevent/ptla05/preview">breaks down the field</a>, looks at the top players and potential top deck archetypes for Pro Tour-Los Angeles, where Extended undergoes a massive facelift!</p>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 It's not actually a preview per se, but late Wednesday night I received an email from Jason Howlett, our man in London. Jason ran a Grand Prix-Bilbao Trial at the Games Club in central London. The format? Freshly rotated Extended – the same one being utilized this weekend in Los Angeles. The players? Many of the same players who will be here, ostensibly playing very similar builds. 
+
+</div>
 
 Good news for those of you playing in this weekend's PTQs. Since the decklists from Los Angeles won't be posted until late on Saturday, this will be the first look at the new format before Round 1 pairings are posted in tournament locales all around the world. It was a good weekend for Stuart Wright, who also won London Champs on Saturday with his Green-red mana denial deck that touched black for Grave-Shell Scarab and blue for the ubiquitous Gifts Ungiven
 

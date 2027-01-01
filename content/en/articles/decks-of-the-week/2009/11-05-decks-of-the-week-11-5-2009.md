@@ -67,7 +67,11 @@ archive_source:
   sha256: 0d8238a12c3929b2e5caad169c4f9b804b71973646888dcc88c85fe6936cee13
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's a huge week for Decks of the Week! Why, you ask? First of all, we have a host of Pro Tour Qualifier lists from around North America. Of course, that's what we do every week. But on top of that we have *Zendikar* Game Day Standard lists from more than 20 locations around the world, the rest of the Pro Tour–Austin Extended lists, and a special announcement surrounding the **Magic Online** deck lists. 
+
+</div>
 
 Decks of the Week rounds up the biggest events from the digital world week in and week out, but if you can't wait for Thursday to roll around, you don't have to! With the debut of [www.mtgonline.com](http://www.mtgonline.com/), you can check out all the latest **Magic Online** deck lists each day! Plus, there's tons of announcements and other important information to be found on that page. So what are you waiting for? Check out the lists, and check back here and on the new **Magic Online** site often for more!
 

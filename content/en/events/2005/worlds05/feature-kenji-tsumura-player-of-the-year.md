@@ -52,7 +52,11 @@ archive_source:
   sha256: 3050e60fb2f956d2b443d5e3a96ac0d1038daa68cdefbbd3bf29e1b4c06606a1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The 2005 Magic Player of the Year weighs little more than 100 pounds, but he can usually be found in any crowd by searching for the tuft of spiky, multicolored hair atop his head. Even though he lost his last round here at 2005 Worlds, Kenji Tsumura had just enough points to surpass good friend Olivier Ruel and lock up the Player of the Year title by one whole point.
+
+</div>
 
 We sat down with Kenji, the very first Japanese player to win the coveted award, and asked him a few questions about his year and his success.
 

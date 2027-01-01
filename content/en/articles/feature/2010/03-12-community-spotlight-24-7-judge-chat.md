@@ -60,7 +60,11 @@ archive_source:
   sha256: 251a7c48ad7956e4d173b5d6d4c167a469511f3c658ed8ac5ea2043e8e5a06e4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let's say you're playing **Magic** in the middle of the night. So far, fairly realistic, right? But then you have a rules question. What do you do? *What* ... do you *do?*
+
+</div>
 
 Well, thanks to the worldwide DCI Judge community and especially Jason Lemahieu, there's an answer! Twenty-four hours a day, seven days a week, there's someone on the #mtgrules IRC channel waiting for your question. Rules questions in the channel are answered by volunteers from around the world. Certified judges (and other rules experts) just idle until a question comes. The fact that the volunteers are so spread across the globe is what makes it easy to be 24/7.
 

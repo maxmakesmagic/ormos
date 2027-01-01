@@ -76,7 +76,11 @@ archive_source:
   sha256: 264fa64d6c18d1805178a49ba313e52a1232d92034b38852d531f2c97a04215d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 R*eturn to Ravnica* is off to an exciting and, somewhat, different start from previous sets. Players were out in force picking guilds at the Prerelease. They were eager to play a new modified form of sealed deck, in which the sixth pack was replaced with a special guild specific pack of cards and their Prerelease promo which was, for the first time ever, playable in their sealed deck.
+
+</div>
 
 ![](https://i.ormos.uk/eb/e8/ebe849cd0fed508dca62c32520939e45d3790a05c5c967432bcaaaad1aa8e5fd.jpg)
 

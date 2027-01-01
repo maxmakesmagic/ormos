@@ -43,7 +43,11 @@ archive_source:
   sha256: fa034364d496d0fc953ceff65ad1589be91a8b807c5016a346b0df870f476cbf
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In a match that started worse than badly for Pro Tour clown prince Olivier Ruel, he must have wondered if his opponent's best creature was good enough to win with and move on to 5-0. ![](https://i.ormos.uk/eb/63/eb63ba893d3ca9af8d7e05c4bd2b6a56be1f43f0ec91f0bfd70fe167b8d68b95.jpg)*Gadiel Szleifer*
+
+</div>
 
 Playing Chicago's Gadiel Szleifer, Ruel could only look on in disbelief as a game 1 mulligan turned into a turn-one [Rorix](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rorix), thanks to Careful Study, followed by a Mox and Reanimate. The explosion left Szleifer with just one card in hand, but it was enough to take the opening game of their 4-0 feature match, with Ruel's Goblin-Bidding deck having no answers other than the much-too-slow Living Death.
 

@@ -164,7 +164,11 @@ render_recovery:
   - Momentary Blink
   occurrences: 165
 ---
+<div class="drop-cap">
+
 Hey all, and welcome back to the lab! Watch your steps this week: I've tracked a bunch of sludgy tar through the usually spotless lab atrium. Good thing I have more than one atrium, or atriums. (Atriui?) Anyway, the reason this sludge is ruining a perfect slate of cleanliness is attributed to a tricky trio of black rares that I've been studying lately. One of which, Thought Gorger, I've been juggling for a while now. Earlier this year I asked all you faithful readers to put your heads together and think up some cool ideas on Thought Gorger and Renegade Doppelganger. Now, while the Doppelganger has gotten two decks since, the Gorger simply hasn't gotten one.
+
+</div>
 
 Well, today's the day I even out the scales, by providing the two best reader produced Thought Gorger decks. In addition, I'll also cover two other black rares from *Rise of the Eldrazi* that haven't gotten their due in some form. These cards, Baneful Omen and Repay in Kind, are big, bulky, expensive, and thoroughly *black.* Let's swampwalk over to today's five examining tables. (Just imagine each paragraph is an examining table, with the deck as the main experiment. Hey, I am supposed to be a mad scientist, remember?)
 

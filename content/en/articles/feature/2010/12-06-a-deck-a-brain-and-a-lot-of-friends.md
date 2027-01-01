@@ -85,7 +85,11 @@ render_recovery: []
   
 ![](https://i.ormos.uk/75/82/758260ac0b9ec340884a8c9606762be52373ba2dd6a8e19546dfa50b7bc6dbc9.jpg)
 
+<div class="drop-cap">
+
 In preparing for this article, I spoke with top players about their ideas on multiplayer strategy. I heard many fun stories about multiplayer decks they played "back in the good old days" (mostly in Classic) but little in the way of good strategy. I came to the conclusion that **Magic**, is **Magic**, and good play carries over into all formats. Therefore, I have devoted much of this article to general **Magic** strategy and how to apply it to multiplayer situations.
+
+</div>
 
 ### First You Need a Deck
 

@@ -59,7 +59,11 @@ render_recovery:
 ---
 ![](http://wizards.com//mtg/images/daily/events/gpdfw13/opening2.jpg)  
 
+<div class="drop-cap">
+
 At Dallas-Fort Worth, 128 players have returned, skating across the icy roads to the Fort Worth Convention Center for the second day of competition here at Grand Prix Dallas/Fort Worth.
+
+</div>
 
 Leading the undefeated records for today is Seth Manfield, who has been on a major tear this year. The two-time Grand Prix champion earned his second Top 8 finish of the year at Grand Prix Toronto last weekend after ending Day One with an undefeated record, and he's started off this weekend the same, this time with Blue-White Control. Joining him in the undefeated circle is Haibing Hu and Christopher Burris, who both earned their 9-0 records with Mono-Black Devotion.
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: daccd336c1c60d735b023f2552aa2da6e1a95620bd47b0efc04d60d36eeb9517
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last month, eight people received a suspicious email inviting them to a mysterious meeting at Wizards. Gathering together in a secure location with Graham Stark of LoadingReadyRun, and some shadowy figures from the **Magic** brand team, they were presented with a unique opportunity. 
+
+</div>
 
 ![](https://i.ormos.uk/16/59/165992949199654e696b18ff1e050d2e6641b9e22a9579410065d22ea43af746.png)  
 

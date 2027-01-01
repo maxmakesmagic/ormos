@@ -1082,7 +1082,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Howdy, all. Now that *Shadowmoor* is very much out in the world, even appearing as far afield as [Jean-Claude Van Damme's hometown](/en/events/2008/gpbru08/cornelissen-claims-victory-in-brussels), I guess it's time to start talking about some of the set's combo potential. Oh, wait, we've been doing that for weeks already, and for good reason. As I've mentioned before, *Shadowmoor* ranks very highly on the Johnny scale that I probably made up at some point. In my mind, it's right up there with *Fifth Dawn*'s cog party and the Izzet-fueled wackiness of *Guildpact*. Lately, my inbox has been overflowing with mail from delighted Johnnies and lapsed Spikes who are eager to share the latest combos they've unearthed. Cards like Reaper King, who never met a mana symbol he didn't like, and weirder, more open-ended cards like Enchanted Evening have got people talking. They also had me talking, although I certainly neglected to bring up all the persist shenanigans you can pull off with the former and the Aura Thief shenanigans possible with the latter. Consider them brung up.
+
+</div>
 
 There's really a lot to discuss, but we have plenty of time. For now, I want to look at the one card that has inspired more mail than any other: Painter's Servant. Put on your berets and smocks, fellow Brushstroke Paintermages, because we're about to colour outside the lines.
 

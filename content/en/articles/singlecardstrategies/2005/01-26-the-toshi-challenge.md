@@ -646,7 +646,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 [Two weeks ago](/en/articles/singlecardstrategies/2005/01-12-toshiro-umezawa) I asked everyone if they would like the chance to try out a Reader Challenge on Toshiro Umezawa. Overwhelmingly, the answer to this question was “Yes," so it shouldn't be much of a surprise that my inbox was flooded with decks trying to make the most out of Toshi. I suspect that in the end, Toshi will live up to his expectations as a powerful card for constructed, and the great diversity of submissions for the challenge is surely some small proof of that.
+
+</div>
 
 What did come as a surprise was the quality of submissions. I'm not sure if it was simply inspiration from a great card or simply the extra week, but after I'd gone through everything twice, I still had almost twenty decks that I had to consider. Each pass through the final twenty, it became harder and harder to cull the lists down, but in the end, I did manage to bring things down to a few final decklists.
 

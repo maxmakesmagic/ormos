@@ -68,7 +68,11 @@ archive_source:
   sha256: 02a006797c1574e69c2c318941c297f215ce53284cbad2de8d438b20c859e5c4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 If you haven't heard, Legacy has become one of **Magic**'s most popular formats. Aaron Forsythe let you know it was coming in his [From the Director's Chair](https://web.archive.org/web/20100309000000/https://magic.wizards.com/en/articles/archive/directors-chair-2010-2010-01-04-0) article. And if you have been paying any attention to what has been happening in the [Legacy scene](https://web.archive.org/web/20100309000000/https://magic.wizards.com/en/events/coverage/m%C3%BCller-magical-madrid), then this announcement really isn't a surprise at all.
+
+</div>
 
 We are pleased to announce the Legacy Format will debut on **Magic Online** as a new Core Format following the scheduled downtime on Wednesday, March 31. At that time, Legacy 2-player queues, 8-player queues, Daily Events, and Premier Events will all be scheduled.
 

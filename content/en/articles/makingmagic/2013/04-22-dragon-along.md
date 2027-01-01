@@ -100,7 +100,11 @@ render_recovery:
   occurrences: 32
 display_title: <i>Dragon</i> Along
 ---
+<div class="drop-cap">
+
 The *Dragon's Maze* previews are over, so it's time to start talking cards or, in my case, stories about cards. Today, I'm going to flip through the Player's Guide and tell whatever stories of *Dragon's Maze* design that pop into my head. Hopefully, that sounds like fun. Let's get to it. 
+
+</div>
 
 ![](https://i.ormos.uk/1f/c8/1fc88f1db58944e077176abd0a39d0d770b9415b8e747bfb0f888ad300d67f69.jpg) 
 

@@ -89,7 +89,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hello and welcome back to Perilous Research, a metagame analysis of **Magic Online**. I received a lot of great feedback last week and it seems that most readers would appreciate more subjective commentary on the undefeated decks from last weekend's daily events. This week, I'm going to offer another in-depth analysis of all **Magic Online** formats' metagames, but I'm also going to take a closer look at some of the 4–0 decks that are particularly exciting. I have also decided to be more forthcoming about the decks that I would play in the coming week's events and include sample decklists I would be interested in playing.
+
+</div>
 
 ![](https://i.ormos.uk/bb/12/bb12662dd219c01c6b750f146b8573b4e3f48b33918b6a0bd139991e30777d53.jpg)
 

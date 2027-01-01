@@ -82,7 +82,11 @@ render_recovery: []
 
 You can access a card's Oracle wording by looking it up in [Gatherer](https://web.archive.org/web/20070926000000/http://ww2.wizards.com/Gatherer/Index.aspx).
 
+<div class="drop-cap">
+
 These changes will take effect on Friday, September 28.
+
+</div>
 
 **[Reef Shaman](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reef+Shaman) and friends**  
  Starting with the *Lorwyn* set, we have a simpler template for the [Reef Shaman](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reef+Shaman) ability. [Reef Shaman](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reef+Shaman) was printed with "{T}: Target land's type becomes the basic land type of your choice until end of turn." This was updated for two reasons. One, the land's type is technically "land." Its *subtype* is what's changing, but we didn't say so. Two, it didn't match templates like [Dreamwinder](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreamwinder)'s, which said "{U}, Sacrifice an Island: Target land becomes an Island until end of turn."

@@ -64,7 +64,11 @@ render_recovery: []
 
 [Download **Magic Online**](https://web.archive.org/web/20130925000000/https://accounts.onlinegaming.wizards.com/)
 
+<div class="drop-cap">
+
 When **Magic Online** comes back up from its downtime today players will be able to join Cube queues with prizes for the original *Ravnica* block! Cube will run until the *Theros* Prerelease begins on **Magic Online** which is 10 A.M. Pacific, Friday, October 4, 2013.
+
+</div>
 
 You might recall we ran a vote a few weeks ago asking what format you want paired with this Cube and 31.2% of the voters demanded the original *Ravnica* block! Second, with 26.9% of the vote, was triple *Innistrad*.
 

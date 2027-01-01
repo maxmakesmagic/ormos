@@ -222,7 +222,11 @@ render_recovery:
   - Lotleth Troll
   occurrences: 338
 ---
+<div class="drop-cap">
+
 Every Friday, tens of thousands of **Magic** players descend upon local gaming stores the world over for intense Standard action. [Friday Night **Magic**](/en/articles/event-coverage/undated/friday-night-magic-6), or FNM, is an opportunity to connect with other **Magic** players, improve upon your deck, and grow as a player through worthwhile brain exercise. Friday Night **Magic** gives us a chance to play in a low-stress tournament setting. I played FNM every week for many years of my life. The experiences I had at FNM helped me become a better player, while introducing me to some of my best friends. My favorite aspect of Constructed FNM is that it's often a different tournament for every player there; each player gets a unique experience of his or her choice: I like to play with crazy decks when I go to FNM; there's something really fun about infinite combos, making obnoxiously huge creatures, or playing Standard singleton control decks. Some players like to use FNM as a tool for improvement and practice when they're trying to better their results as competitive players. Still others use FNM to spend some quality gaming time with their friends. Each unique experience gives the player an opportunity to play **Magic**, and playing **Magic** is pretty much the best thing in the entire world. 
+
+</div>
 
 ![](https://i.ormos.uk/46/bb/46bb2c2864f1fbfa31edcff3a51d72700f50f602844c61b3236f526c332b710e.jpg)
 

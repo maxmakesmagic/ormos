@@ -68,7 +68,11 @@ archive_source:
   sha256: 72e06862b313bac477fd31331d527e015ec0fe426223d36f83d31fccd3116b81
 render_recovery: []
 ---
+<div class="drop-cap">
+
 W*elcome to Jamuraa, a land steeped in magical traditions that have existed for millennia. The northwest of the huge continent of Jamuraa is occupied by three nations: the militaristic kingdom of the Zhalfirins, the religious state of Femeref, and the trading province of the Suq'Ata empire.*.
+
+</div>
 
 ### *MIRAGE* BLOCK SEALED DECK TOURNAMENT I
 

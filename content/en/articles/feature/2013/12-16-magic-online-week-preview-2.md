@@ -66,7 +66,11 @@ render_recovery: []
 
 [Download **Magic Online**](https://web.archive.org/web/20131216000000/https://accounts.onlinegaming.wizards.com/) 
 
+<div class="drop-cap">
+
 It’s [**Magic Online** Week on DailyMTG.com](http://www.dailymtg.com/)! Every day this week, you’ll find new articles from key members of the **Magic Online** business and R&D teams that discuss all aspects of the game. You’re also going to find daily deck lists, downloadable art, and more. 
+
+</div>
 
 Here’s a preview of just a few items you’ll find this week:
 

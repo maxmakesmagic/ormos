@@ -60,7 +60,11 @@ archive_source:
   sha256: 0d2da07c27762fca4fccb2352e13bc14ab3f84d00a8bceb5f2cef915642cd7ce
 render_recovery: []
 ---
+<div class="drop-cap">
+
 France has long been a powerhouse in pro-level **Magic**, but the past two months have seen quite a resurgence in dominance over the world! 
+
+</div>
 
 In August, Pro Tour Hall of Famer Raphaël Lévy led Team France to victory at the [World **Magic** Cup](/en/events/2013/wmc13/levy-du-soleil-en-france). This victory was notable as it filled out the nation's collective trophy case with France's first team victory at the Pro Tour level. 
 

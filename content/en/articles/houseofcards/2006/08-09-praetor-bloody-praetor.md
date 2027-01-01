@@ -718,7 +718,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome Johnnies and lovers of all things inefficient! One thing you may not know about me is that I like **Magic** cards and, on occasion, I like to build **Magic** decks with **Magic** cards. Naturally, not all cards are created equal. Some cards just jump out at you, like the boogeyman of creativity, and scream to be used in decks. Judging by the mail I get, Thrumming Stone is a big hit with the wacky-deck-building crowd. Other cards are tougher nuts to crack. On my creatively titled “Nut Scale,” Thrumming Stone would fall somewhere between a walnut and a filbert, while the card I'm going to look at today would be more like a Brazil nut. We're only just now developing the technology to break easily into this South American delicacy. For now, just use a hammer.
+
+</div>
 
 <figure class="card-frame"><a><img alt="Netherborn Phalanx" src="https://i.ormos.uk/9a/55/9a557921b46705747ba3077a9b9e789fe63d72208badbd7e4aea8c2c33f390f3.jpg"></a></figure>
 

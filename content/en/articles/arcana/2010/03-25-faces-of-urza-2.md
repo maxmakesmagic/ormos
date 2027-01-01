@@ -60,7 +60,11 @@ archive_source:
   sha256: 287416255de66324b81615e7908b07248705f217351e1d0451d0e6ba191d5066
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There was a time when Urza was the most important unseen figure in **Magic**. He had [Urza's Tower](https://web.archive.org/web/20100325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Urza%2527s%2BTower), [Urza's Miter](https://web.archive.org/web/20100325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Urza%2527s%2BMiter), and [Sunglasses of Urza](https://web.archive.org/web/20100325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sunglasses%2Bof%2BUrza). But no one knew what he looked like.
+
+</div>
 
 Eventually, of course, he made an appearance on a card: [Mind Over Matter](https://web.archive.org/web/20100325000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Over+Matter), from *Exodus*.
 

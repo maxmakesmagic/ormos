@@ -98,7 +98,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Bonjour et bienvenue à Magic Academy ! 
+
+</div>
 
 Cette semaine, nous allons étudier le bluff à Magic. 
 

@@ -145,7 +145,11 @@ render_recovery:
   - Paralyzing Grasp
   occurrences: 129
 ---
+<div class="drop-cap">
+
 Hello again, everybody! Welcome back to my little slice of heaven for a continuation of our discussion on Sealed Deck. [A few weeks ago](/en/articles/feature/2012/11-05-price-of-progress-grading-homework), I set the stage, delivering the four biggest points to consider when evaluating cards in a Sealed Deck format. [A couple weeks ago](/en/articles/feature/2012/11-12-price-of-progress-playing-by-the-rules-part-1), I began our evaluation by looking through the first two points: determining the average stats on a common creature and evaluating the removal based on that fact. This week, we'll pick up where we left off and explore the final two points on our list. 
+
+</div>
 
 ### Mechanically Speaking
 

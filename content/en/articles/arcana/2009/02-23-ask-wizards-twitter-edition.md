@@ -75,7 +75,11 @@ render_recovery:
   - email form
   occurrences: 1
 ---
+<div class="drop-cap">
+
 You have questions about **Magic: The Gathering** or Wizards of the Coast. We have answers. This time, we're featuring questions that came in via our [Twitter feed](https://web.archive.org/web/20221006121341/https://magic.wizards.com/en/articles/archive/2012-07-10) (we're @dailymtg). If you have a question, feel free to ask it there or send it, along with your name and location, to us via this email form. The best place to go for rules questions is the [Rules Q&A Forum](http://forums.gleemax.com/forumdisplay.php?s=&forumid=154).
+
+</div>
 
 And remember that the complete [Ask Wizards archive](https://web.archive.org/web/20090223000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?tag=askwizards&description=ask%20wizards). is always available, featuring years of questions that have already been asked and answered!
 

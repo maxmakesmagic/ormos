@@ -463,7 +463,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 When I first received my assignments for the *Scourge* previews, I was happy that Rush of Knowledge was scheduled to be the last card I would have to reveal to the **MagicTheGathering.com** readership. That might sound like I was saving the best for last, but truth be told, I had no idea what to make of this card. Rush of Knowledge is one of a series of cards that exploits the mana cost of cards in play—in this case allowing you to draw cards equal to the highest converted mana cost among permanents you control.
+
+</div>
 
 ![Rush of Knowledge](https://i.ormos.uk/46/5d/465dbb63f3b5fffe274f0c82b8477f411da43c2ca150b2fd9581762857a3c2a9.jpg)
 

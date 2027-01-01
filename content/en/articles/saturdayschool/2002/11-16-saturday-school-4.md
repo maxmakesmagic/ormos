@@ -72,7 +72,11 @@ archive_source:
   sha256: e230ec0b40b892b0fb7a6073e3064ac2dc6594c09a27db302e1c21f1c30744d0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Because Rune had to head judge the recent Pro Tour, his batch of questions is a little smaller this week. The full-sized version will return next Saturday.
+
+</div>
 
 Keep sending in those questions!
 

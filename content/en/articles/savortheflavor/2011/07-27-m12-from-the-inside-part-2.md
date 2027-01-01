@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: d992f4960e46c041ed1fe54a174e1fc4a1229c20aa0e6a4e414b79b1c2793e05
 ---
+<div class="drop-cap">
+
 A fortnight ago, we were nibbling on the freshly-baked batch of cards from the ***Magic** 2012* Core Set, and I was opening up my recipe box to [tell you the tales](/en/articles/savortheflavor/2011/07-13-m12-from-the-inside-part-1) of what went into each one. Today we complete our review of this year's core set from the point of view of a flavor-obsessed M12 designer .
+
+</div>
 
 ![](https://i.ormos.uk/38/b9/38b95ce0d003250b014d4a758a22afdc019baabdf10285bf673ee1dde9ced08e.jpg)![](https://i.ormos.uk/05/c0/05c04ded624bb83fee1eb480b65b26f7ee02170dc39d31e98ed90311a70dee39.jpg)
 

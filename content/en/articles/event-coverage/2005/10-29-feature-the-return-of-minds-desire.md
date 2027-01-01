@@ -43,7 +43,11 @@ archive_source:
   sha256: 8d6bb46524ba66fff3caedc398f32e7efc70e8e249d414f3622d8a814713e6b8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Some cards never die. Offer to let someone flip over lots of cards and play them for free and players sense the potential for unfairness miles away. Throw in the fact that [Mind's Desire](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Desire) can't be countered (even if it can be [Stifle](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stifle)d) and it gets even better.
+
+</div>
 
 ![Mind's Desire](https://i.ormos.uk/f0/fd/f0fd23eddee6bc4d278684a12318d83a029317a68b9948b4e7c2e8ec533d412d.jpg)
 

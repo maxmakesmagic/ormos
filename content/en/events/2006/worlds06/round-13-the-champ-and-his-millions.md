@@ -78,7 +78,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/3f/f6/3ff68c3dfbb3b39e755c7b2c7b88181c95a06e064638bedd0428111d46b35b7c.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Hall of Famer Olle Råde and his Goblins face off against Paul U.S. National Champion Paul Cheon with Gifts Rock.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Olle Råde has been on a tear this weekend, going 4-2 in Standard with a crazy Building on a Budget deck, and then bettering that performance yesterday with a sterling 5-1 record in draft. Today he faces the toughest format for someone who hasn't been deeply involved in the game - Extended. What deck does one play if one doesn't know the format? Why, Goblins, of course! Olle's opponent this round is the U.S. National Champ, Paul Cheon. Cheon said that the two decks he was trying to choose from were Affinity and Gifts Rock, but with a heavy Boros presence a certainty, he decided to take the safer route and pick good ol' Rock.
+
+</div>
 
 ### Game 1
 

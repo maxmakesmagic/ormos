@@ -43,7 +43,11 @@ archive_source:
   sha256: f139128fa3e8e888999e0271af1208d241714e1c28be27ec5b58371d4e134bcd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When the second Rochester draft of the day began for Osyp Lebedowicz at Table 1, things were looking good. Starting with the very first pack, Osyp was able to establish himself as the red player, and it quickly looked like he would have two chairs in either direction between him and any other players drafting the red cards. Given Osyp's opinion that red is likely the strongest color in the format, it's an enviable position in which to find oneself. ![](https://i.ormos.uk/4f/9a/4f9a34bf978ca7a8a4a1cb11a51593a5ca572423c68c6c6f8ce9cb452ad51c4b.jpg)*Not the face of a happy drafter.*
+
+</div>
 
 And yet, half a draft later, frustrated by repeated hate-drafting from the players on both sides of him, Osyp found himself hate-drafting a [Cage of Hands](https://web.archive.org/web/20050128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cage+of+Hands) to draw a line in the sand -- ripping the card in half and leaving the pieces on the table in front of him.
 

@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 45f7420a46d9dcb71c14117e52932c49fce1d668c4667f832ec2437f1ad65105
 ---
+<div class="drop-cap">
+
 Today we have a banquet of Ally-centric Magical flavor for you. We'll nibble on a few creative-team design stories relating to those linearly linking land-explorers, feast on some backstory on every single one of the Allies printed to date, and sweeten things up with some tasty art. 
+
+</div>
 
 I Cannot Tell Ally
 

@@ -155,7 +155,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Saludos y bienvenido a la Academia Magic. Soy Ted Knutson, y seré vuestro anfitrión en este placentero viaje semanal desde la ignorancia hasta la iluminación. Es la primera vez que llevo una columna semanal aquí en **magicthegathering.com**, pero muchos de vosotros quizás me conozcáis por mis artículos para los reportajes de torneos online, por mi trabajo en [StarCityGames.com](https://web.archive.org/web/20060715000000/http://www.wizards.com/leaving.asp?url=http://www.starcitygames.com/&origin=mtgcom_academy_1) o porque debido a mi condición de Underdog's Savoir Faire, estoy en todos lados. Aquellos de vosotros que no me conozcáis, ya me he presentado, así que ya está bien. Estoy encantado de que nos hayamos conocido.
+
+</div>
 
 ![Wizard_Mentor](https://i.ormos.uk/4d/a1/4da16b4fd6490768d321bbf03735056834b50d221e82f17a562fa089e6f097e2.jpg)
 

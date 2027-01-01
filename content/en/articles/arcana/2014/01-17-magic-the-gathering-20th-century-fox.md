@@ -70,7 +70,11 @@ archive_source:
   sha256: 115d93e171c669ca5e945850079fe38cffc8aa88d78795df92405521cb9e583d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You might have heard it already but let's remove any doubt about it:
+
+</div>
 
 > **LOS ANGELES, Calif. & PAWTUCKET, R.I. January 14, 2014** -- Twentieth Century Fox and Hasbro, Inc. (NASDAQ: HAS) have joined forces to make a series of films based upon Hasbro’s Wizards of the Coast’s fantasy-adventure property, *MAGIC: THE GATHERING*. Simon Kinberg (*X-Men: Days of Future Past*), whose Genre Films banner is based on the Fox Lot, will serve as the franchise’s creative steward and produce in close partnership with Hasbro.
 

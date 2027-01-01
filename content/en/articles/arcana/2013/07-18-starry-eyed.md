@@ -75,7 +75,11 @@ render_recovery:
   - Ajani's Chosen
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Yo yo yo, I'mma let you finish. But Ajani has the best team uniform of this core set. What, you don't believe me? Check this out. Ajani's Chosen is a new rare in ***Magic** 2014* and they have the coolest team uniforms yet.
+
+</div>
 
  ![Ajani's Chosen](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Ajani%27s%20Chosen&options=) 
 

@@ -84,7 +84,11 @@ archive_source:
   sha256: f2a8972e8efe257db94757391ee0833ae2251e6bdf926c77c24e4d4e5040e19a
 render_recovery: []
 ---
-Welcometo Puzzle Week! This week we've decided to try something way, way off the beaten path and try a very untraditional theme. (Puzzles if you didn't catch the subtle hint in the title.) So I thought long and hard about what kind of puzzle would allow me to interweave **Magic** design stories. And then Mark Gottlieb suggested doing an acrostic. You see, Mark has a bit of a past with puzzle-making (way too extensive for me to summarize here, but if it involves puzzles, Mark's probably done it).
+<div class="drop-cap">
+
+Welcome to Puzzle Week! This week we've decided to try something way, way off the beaten path and try a very untraditional theme. (Puzzles if you didn't catch the subtle hint in the title.) So I thought long and hard about what kind of puzzle would allow me to interweave **Magic** design stories. And then Mark Gottlieb suggested doing an acrostic. You see, Mark has a bit of a past with puzzle-making (way too extensive for me to summarize here, but if it involves puzzles, Mark's probably done it).
+
+</div>
 
 For those unfamiliar with acrostics, here's how they work. The goal of the puzzle is to figure out a quotation. (This one is by me as there's not a lot of historical quotes about **Magic** design as it relates to puzzles.) Each letter of the quotation is assigned a chronological number. The letters from the quotation are then broken up and rearranged to spell a number of words (twenty-three for this puzzle). Each word is then given a clue. Solve the clues and you can start piecing together the quotation. Sound simple enough?
 

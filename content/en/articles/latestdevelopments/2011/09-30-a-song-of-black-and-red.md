@@ -76,7 +76,11 @@ archive_source:
   sha256: b83bec0e163db93b6b7377fcaeeee9f6fb704f82fd6e5267e367897bddad76cb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The color pie is one of the most important things to **Magic**'s sustained success. Among other benefits, the color pie makes the decision of what color to play feel meaningful, and it adds variety to the play experience. The average blue-red deck is quite different from the average black-green deck, and those differences are what make **Magic** so compelling over the long run.
+
+</div>
 
 Keeping that feeling of difference up over time is important, but it is also challenging. A few pairs of colors often drift close to one another, and we have to be careful to keep them separate. In Constructed, the two colors that drift toward one another are green and white. Both colors like to play creatures in large quantities, are good at making tokens, and get [Overrun](https://web.archive.org/web/20110930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun)-style mass creature pumping effects. That, however, is an article for another day. Today's topic is the most problematic color pair in Limited: black and red.
 

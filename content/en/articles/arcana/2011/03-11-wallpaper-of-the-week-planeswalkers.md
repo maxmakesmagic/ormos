@@ -70,7 +70,11 @@ archive_source:
   sha256: 2d21c0f8a9495e915d64ed4382e54e7d7576652036dbe993df59c56a96aac88d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Before we get to today's wallpaper, how about a quick announcement? Yes!
+
+</div>
 
   
 

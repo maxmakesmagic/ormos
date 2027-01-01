@@ -43,7 +43,11 @@ archive_source:
   sha256: 7326d7d97ed831a9ae899906ef430327aa647c68a30cdd8576eb70e5863622b3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Not just a wonderful phrase, the [Wild Pair](https://web.archive.org/web/20070419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Pair) deck has made it to Pro Tour-Yokohama, and the Japanese players who are running it, including Naoki Shimizu, are rather hoping that it isn't just a passing phase. They have chosen to eschew the "Timon and Pumba" pairing of [Verdeloth the Ancient](https://web.archive.org/web/20070419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdeloth+the+Ancient) and [Krosan Tusker](https://web.archive.org/web/20070419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Tusker) (due in no part to the fact that Pumba isn't in this block), and have a better plan. 
+
+</div>
 
 ![Wild Pair](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wild+Pair)
 

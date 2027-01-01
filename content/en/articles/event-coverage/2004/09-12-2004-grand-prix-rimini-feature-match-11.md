@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/1c/20/1c20eb280a686b66e069c63e6635d84eaf195749df3b1fd3cb198589bd9c2860.jpg)
 
+<div class="drop-cap">
+
 With the *Mirrodin* block looking pretty much played out it's refreshing to see a different deck kicking around. Rather than play any of the usual suspects Austrian amateur Andreas Jagereder brought a novel blue-red [March of the Machines](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=March+of+the+Machines) deck with him to the tournament. It's doing rather well for him as he played the last round on the top table for the honour of finishing day one with a perfect record. That didn't happen but he's still keeping pace with the leaders. His opponent, the Italian Andrea Paselli, has the much more conventional Affinity deck.
+
+</div>
 
 Jagereder led off with [Mountain](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s and traded removal, an [Electrostatic Bolt](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrostatic+Bolt) and [Magma Jet](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet), for Paselli's [Arcbound Worker](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Worker) and [Frogmite](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite). A [Thoughtcast](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtcast) found a bit more juice as a Ravager entered play.
 

@@ -1373,7 +1373,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The column title might make no sense to you, and to make it even more bizarre I am going to start with a quick quiz. I'll give you two flavor texts and you have to guess the two cards they appear on.
+
+</div>
 
 > *1\. "I feel in them a sense of duty and commitment, yet I can feel nothing else. It is as if their duty is to an empty void." —Razia  
 >  2. "Four parts molten bronze, yes . . . one part frozen mercury, yes, yes . . . but then what?"*

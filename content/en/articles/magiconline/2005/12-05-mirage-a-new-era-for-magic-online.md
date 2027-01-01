@@ -80,7 +80,11 @@ render_recovery: []
 ---
 ### Who Let The Flankers Out?
 
+<div class="drop-cap">
+
 [](https://web.archive.org/web/20080514155721/http://www.wizards.com/default.asp?x=magic/expansion/mirage,0)On December 5th the players of ***Magic** Online* will receive a nice present from Wizards of the Coast just in time for the holiday gift-giving season. For the first time, an out-of-print set will be released in its entirety on MTGO and the set brings with it a tremendous windfall for all digital card players. Now there will be some paper **Magic** players, especially the old-schoolers, who will say “Wait, there's nothing new about *Mirage*, it's all old cards we've already seen.” While this is technically true, the release also brings a slew of new *Mirage*-related formats *exclusive* to MTGO. And, by setting *Mirage* loose in the current online environment, players not only get 300+ black-bordered cards (foils too!) never before seen on MTGO, they also get the unique opportunity to mix these cards with the current Extended card pool. That's quite a bit of cool and exclusive stuff just for MTGO'ers! 
+
+</div>
 
 The newly matured Classic format will very likely become the standard format for all casual and multi-player formats like 2HG (2 headed-giant), 3HG, FFA (free for all), Emperor 1/1/1 and everything else. Plus the 1-on-1 constructed format may very well become the Vintage of MTGO, except this time we all have a shot at the powerhouse cards. Thus the scope of the formats and the number of players affected by *Mirage's* release is quite significant. And hopefully after we re-reveal a few of the set's many intriguing cards, you the reader will get some interesting deck ideas of your own. 
 

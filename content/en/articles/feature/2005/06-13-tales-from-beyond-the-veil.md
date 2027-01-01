@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ### Behind the flavor text of Saviors
 
+<div class="drop-cap">
+
 You can thank me for Arcane Week. Scott Johns is letting each of the "non-employee" columnists like AA, Mike Flores, Scott Wills, etc. choose some of the theme week topics in the coming months. I'm first, and my task was to pick a theme that would tie to this Feature Article on *Saviors of Kamigawa* flavor text. So... what to choose? Flavor Text week? [Did it](/en/articles/houseofcards/2002/12-26-clash-of-the-empires). *Saviors* Week? The previous theme week was Fire Week in honor of [*Saviors'* code name](/en/articles/feature/2005/05-30-suppressing-fire-how-we-designed-saviors-with-an-axe) and besides... seems sort of obvious. How about Spirit Week? [Did that too](/en/articles/intotheaether/2004/10-12-intotheaether-invokes-the-ultimus-principle). Man, choosing these theme weeks is tough.
+
+</div>
 
 The reason I decided on Arcane Week is that, crazily enough, it's a theme we haven't covered despite it being one of the key mechanics in Kamigawa Block. It ties into today's flavor text article too, because *Saviors* is the point in the story when the Kami War, the [ongoing battle between the mortal world and the world of the kami](/en/articles/feature/2005/05-09-saving-grace-taking-a-last-look-at-kamigawa), reaches its dramatic conclusion. Since arcane cards generally refer to "kami magic" spells from the kami's otherworldly plane, it turns out to be a pretty decent link from my article to the week's overall theme.
 

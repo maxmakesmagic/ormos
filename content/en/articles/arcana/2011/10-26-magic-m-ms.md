@@ -66,7 +66,11 @@ Find an FNM Near You!
 
 ![](https://i.ormos.uk/aa/2d/aa2d856b8b1852be77c7f1ab5a2a8d77bb1a0a6905da307d9b4e020d21db0d65.png)
 
+<div class="drop-cap">
+
 We've got something interesting to show you today, if you're in the United States. If you're not, go ahead and skip this Arcana. Go read [Savor the Flavor](/en/articles/savortheflavor/2011/10-26-deathtrap) instead. It's good!
+
+</div>
 
 Okay. Monday, as you may know, is Halloween. And this Friday is a special Halloween-themed edition of [Friday Night **Magic**](/en/articles/event-coverage/undated/friday-night-magic-6)! While retailer participation may vary, there ought to be cool decorations and special prizes. In particular, we'd like to highlight this item:
 

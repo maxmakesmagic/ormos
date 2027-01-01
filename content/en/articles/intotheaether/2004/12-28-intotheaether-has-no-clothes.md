@@ -1080,7 +1080,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/97/95/97954b72ae1049a2f05165e8200b2892b8ce838380572b81134ca9f04f9d8a6e.jpg)
 
+<div class="drop-cap">
+
 Wow (to steal a [line](/en/articles/feature/2004/09-01-the-end-of-time) from Mike Flores). 
+
+</div>
 
 I'm impressed with the turnout for my three days of [Emperor FunTM](/en/articles/intotheaether/2004/09-07-intotheaether-invites-you). Thank you all for showing up, both while I was there and throughout other parts of the day. I apologize to those folks who complained that the only time I could reliably find time to play started at 9pm Pacific. Thankfully, though, by all accounts it sounds like people started countless Online Emperor games of 2-2-all throughout last week. I've received dozens of testimonials from people who said that their Emperor experience during my "days of fun" was some of the most enjoyable **Magic** they've played. As a result of the turnout and good times, there will definitely be more crazy, experimental events like this in the future. Next time, too, Alongi promised to get a ***Magic** Online* account.
 

@@ -630,7 +630,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Cette semaine, nous allons reprendre où nous nous sommes arrêtés [la semaine dernière](/fr/articles/academy/2006/12-02-votre-premiere-partie-en-paquet-scelle). Alors, maintenant que vous connaissez les bases, quelle est la suite ? Sur quels points devons-nous porter notre attention pour progresser en Paquet Scellé ?
+
+</div>
 
 Le paquet scellé n’est pas un format que vous pouvez ‘’ casser ‘’. Vous ne pouvez pas maîtriser le metagame, tester tous les decks et, ensuite, construire le deck qui sera pile en avance sur le metagame, accompagné d’une réserve bien sentie. Contrairement au draft, vous ne pouvez même pas décider de favoriser un archétype en particulier et le forcer. Le paquet scellé est un format de compromis et de bricolage, où l’on doit prendre sur le moment les bonnes décisions. Tous les joueurs de la salle reçoivent un assortiment aléatoire de cartes et doivent sculpter un deck à partir de cette matière brute. La qualité de cette sculpture va déterminer s’ils vont finir avec un deck solide et fiable ou avec un sombre truc bancal. 
 

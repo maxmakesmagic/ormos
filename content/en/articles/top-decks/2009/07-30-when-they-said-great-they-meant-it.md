@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 10
 ---
+<div class="drop-cap">
+
 Three more National Championships have hit the books, and in light of these and other recent tournament events, we can start to make some pretty bold claims. Like: "Five-Color Control is the best deck in the format."
+
+</div>
 
 Skeptical?
 

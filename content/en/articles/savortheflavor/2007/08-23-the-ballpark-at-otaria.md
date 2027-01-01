@@ -84,7 +84,11 @@ archive_source:
   sha256: 9581dbc8661c8b1d6556a64b8e271a7af84176d16b5d46fa02a9e936e1800cf5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I must admit I struggled to find a topic to focus on during this *Onslaught* Week article. When I thought back to what flavors tickled my palate I could not really think of what *Onslaught*'s "thing" was. In fact, I found myself getting *Onslaught* and *Odyssey* confused. This should not be all that surprising, since they're both big sets that start with the letter "O" and take place on the continent of Otaria. Still, for me, neither set really stands out from the other, or from all other **Magic** sets for that matter. Looking back at these two sets makes me feel really good about where **Magic** has gone since then. Each block since *Onslaught* has had a very distinct message that is delivered in name, packaging, cards, and storyline. *Mirrodin*—Artifacts. *Kamigawa*—Japanese history and folklore. *Ravnica*—City world. *Time Spiral*—Temporal chaos. Even little *Coldsnap* hitched its reins to an older set with a distinct, frozen dessert-like flavor.
+
+</div>
 
 But this is *Onslaught* Week, and so I will dig a little deeper to find some tasty morsels. If the big picture does not provide us with a feast, let's zoom in and look for bite-sized pieces. One step closer we see that *Onslaught* was the first "tribal" block—with sets that focus on a few choice races and classes. Beast, Elf, Bird, Wizard, Cleric, Zombie, Goblin, and Soldier (with Illusions sprinkled in as a catch-all.)
 

@@ -60,7 +60,11 @@ archive_source:
   sha256: e27d98b1d5aa27c6ad01add04e7ef18e70c7e6c7d9df306a69878ed4388f712c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's Thursday, which means that tomorrow is Friday. And *that* means that tomorrow night is [Friday Night **Magic**](https://web.archive.org/web/20110901000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=events/magic/fnm)! And since it's the first Friday in September, there's a new card being given out at FNM. Check it!
+
+</div>
 
 ![Teetering Peaks](https://i.ormos.uk/88/87/8887904eb3b0624fd92c2b153688ea5157cf845152b690b968888c730b806fcc.jpg)  
 

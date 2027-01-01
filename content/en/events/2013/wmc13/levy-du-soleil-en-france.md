@@ -80,7 +80,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 With a thrilling comeback rarely seen at this level of competition, France returned to the forefront of **Magic**'s international stage by defeating Hungary in the finals of the World **Magic** Cup. 
+
+</div>
 
 While France has never claimed any form of international team trophy, it has long been recognized as one of **Magic**'s powerhouse nations. Led by Hall of Famer Raphaël Lévy, the French contingent came to the World **Magic** Cup with a dream of returning home with the trophy for the first time. Over the course of three days, thirteen rounds of Swiss, and three elimination rounds, they have fulfilled that dream and now head back to a proud nation with the World **Magic** Cup trophy. 
 

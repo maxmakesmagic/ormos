@@ -77,7 +77,11 @@ render_recovery: []
 ---
 [![](https://i.ormos.uk/ba/a3/baa3b3e3d8c727614c3456fd654fe9e3d3683e7d93784a0a6a75c56b00dfdac8.jpg)](http://en.wikipedia.org/wiki/All_your_base_are_belong_to_us)
 
+<div class="drop-cap">
+
 Welcome to Landfall Week!
+
+</div>
 
 Actually, never mind.
 

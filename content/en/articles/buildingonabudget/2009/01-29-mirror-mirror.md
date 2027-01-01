@@ -123,7 +123,11 @@ render_recovery:
   - Burrenton Forge-Tender
   occurrences: 216
 ---
+<div class="drop-cap">
+
 It's been a year since the *Lorwyn* Prerelease. I remember the tournament well, though. I opened a card that got me really excited.
+
+</div>
 
  ![Mirror Entity](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Mirror%20Entity&options=) 
 

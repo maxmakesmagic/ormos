@@ -83,7 +83,11 @@ render_recovery:
   - Click here
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Would you like to see something neat about Kindercatch? If not, stop now! Look away, I implore you! Because if you stay, you may never see Kindercatch the same way again!
+
+</div>
 
 Okay, now that we've gotten rid of the timid and weak of mind, we can continue. Here's Kindercatch:
 

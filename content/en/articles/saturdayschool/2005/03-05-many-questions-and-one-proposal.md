@@ -79,7 +79,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to **Magic** Rules Manager John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20050305000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20050305000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 Ah, the smell of a fresh new format. In case you didn't hear, [Standard is getting a facelift](https://web.archive.org/web/20050305000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/announce/dci20050301a) to the tune of no more [Arcbound Ravager](https://web.archive.org/web/20050305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager), [Disciple of the Vault](https://web.archive.org/web/20050305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Vault), or artifact lands. R&D looks forward to seeing what you can come up with in the new Standard.
 

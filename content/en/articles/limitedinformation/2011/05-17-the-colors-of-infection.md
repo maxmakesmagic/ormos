@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: b86427e9196ca95f1e4070cd54218aa9f4d0f927d0b4b83d21c19a4b429ef9ad
 ---
+<div class="drop-cap">
+
 I did my first *New Phyrexia / Mirrodin Besieged / Scars of Mirrodin* draft last week. Going into the draft, I had was looking to build a hyper-aggressive deck, but I didn't end up getting anywhere near enough two-drops in my *New Phyrexia* pack so I had to scrap that idea. In the end I wound up putting together a solid, but somewhat unremarkable, green-red dinosaur deck.
+
+</div>
 
 ![](https://i.ormos.uk/4a/0e/4a0e754ef08e9d803ba43429069af2ccac8b786feab612381c458251e2045d60.jpg)
 

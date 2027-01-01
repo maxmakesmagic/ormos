@@ -406,7 +406,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 *Invasion* Week. Oh, *Invasion* Week.
+
+</div>
 
 When Scott Johns announced *Invasion* Week to the writers, my heart did a little jump of joy. For me, *Invasion* was a major pinnacle **Magic**-wise. While *Invasion* was in rotation, I made a ton of great decks, and in limited excelled to one of the highest points in my career. **Magic** was doing great in Madison as well. Bob Maher was still regularly playing with abandon, Dustin Stern and Mike Hron were still very interested in the game, and we had **Magic** players from all parts of the country visiting us to playtest limited. Getting sixteen people with numerous Pro Tours under their belt together for drafts wasn't atypical, and for one moment, I think I could make the argument that Madison was the best place on Earth for draft. Sure, it would be an argument, but it could be made.
 

@@ -124,7 +124,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 About a year ago, I wrote an article entitled “[Topical Blend #1: To Err Is Human](/en/articles/makingmagic/2005/03-07-topical-blend-1-to-err-is-human)”. For the three people out there that haven't seen it yet (I believed it's the most self-referenced column I've done that doesn't include [color philosophy](/en/articles/makingmagic/2004/07-19-seeing-red), an explanation of [bad cards](/en/articles/makingmagic/2002/07-29-when-bad-things-happen-to-good-cards), or a link to [fifty links](/en/articles/makingmagic/2004/10-18-elegance-66)), in it I connect ten of my top ten design mistakes with my top ten dating mistakes. The large and overwhelming positive feedback I received on the article stressed how much you enjoy when I connect my personal life with my professional one. (And if you don't like that, I'm warning you now so you can stop reading.) Today's column is my spiritual continuation (Part II of the “Mark Chronicles” if you will).
+
+</div>
 
 Instead of dating foibles, I decided that today I was going to take a look at ten key moments in my life where I learned a valuable lesson that helped shape how I look at life and, by connection, how I look at design. (Note that I'm avoiding the dating ones, since I already did that in the previous column.) As I've said many, many times, I'm a holistic thinker. I don't believe that people can successfully compartmentalize different parts of their life. If something affects them in one place, it is inevitable that it spreads to all aspects of their life. 
 

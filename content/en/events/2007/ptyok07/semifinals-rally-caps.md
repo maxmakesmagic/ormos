@@ -86,7 +86,11 @@ render_recovery:
   - Terramorphic Expanse
   occurrences: 204
 ---
+<div class="drop-cap">
+
 Both Mark Herberholz and Guillaume Wafo-Tapa had beaten red-green big mana decks in the Quarterfinals, and they found themselves in a pseudo-mirror for the semis. Each of their decks focuses on getting maximum value out of Mystical Teachings, finding the appropriate answer at the appropriate moment, and eventually grinding out a card-advantage win.
+
+</div>
 
 ### Game 1
 

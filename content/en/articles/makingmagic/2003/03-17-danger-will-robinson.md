@@ -84,9 +84,13 @@ archive_source:
   sha256: ec6b2dc9e3870eee15de856103603a8ce6b9d2849a0b13d8492133ba6181877b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 *Fool me once, shame on you.  
 Fool me twice, shame on me.  
 Fool me thirteen times, let's make a theme week about it.*
+
+</div>
 
 Welcome to Card Drawing Week! This week we'll be talking about the many ways in **Magic** to fill up your hand.
 

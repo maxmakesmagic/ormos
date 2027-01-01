@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Mark Zug's **Doran, the Siege Tower** from the *Lorwyn* set. Enjoy.
+
+</div>
 
   
 

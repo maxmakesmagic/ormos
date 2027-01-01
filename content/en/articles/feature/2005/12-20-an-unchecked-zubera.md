@@ -62,7 +62,11 @@ render_recovery: []
 ---
 ***Magicthegathering.com** is running "best of" content during the holidays, and will return with new content January 4, 2006. This Magic Arcana originally ran February 15, 2005.*
 
+<div class="drop-cap">
+
 The color green is home to many creature-pumping effects. The flavor of these pump effects is often the literal growth of the creature in question -- the creature becomes giant-sized and is thereby better equipped to stomp things into oblivion.
+
+</div>
 
 ![Giant Growth](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Giant+Growth)
 

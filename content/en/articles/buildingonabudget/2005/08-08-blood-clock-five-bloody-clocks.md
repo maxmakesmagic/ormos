@@ -936,7 +936,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Somehow it always surprises me that the Message Boards don't predict poll results. I thought Truth Seekers or Soratami's Wisdom was going to win the Saviors precon poll based on the Boards, but it was [Spirit Flames instead](/en/articles/buildingonabudget/2005/07-25-spirit-flames-hana-kami-freedom). I was sure Eternal Dominion would win last week's poll, but instead the silent majority chose:
+
+</div>
 
 <table><tbody><tr><td colspan="3"><b> Poll: Which card will be the feature of Jay's next series?</b></td>&#10;</tr>&#10;<tr><td>Blood Clock</td>&#10;<td>4760</td>&#10;<td>40.3%</td>&#10;</tr>&#10;<tr><td>Eternal Dominion</td>&#10;<td>1871</td>&#10;<td>15.8%</td>&#10;</tr>&#10;<tr><td>Maga, Traitor to Mortals</td>&#10;<td>1825</td>&#10;<td>15.4%</td>&#10;</tr>&#10;<tr><td>Sekki, Season's Guide</td>&#10;<td>1295</td>&#10;<td>11.0%</td>&#10;</tr>&#10;<tr><td>Skyfire Kirin</td>&#10;<td>1254</td>&#10;<td>10.6%</td>&#10;</tr>&#10;<tr><td>Kiyomaro, First to Stand</td>&#10;<td>819</td>&#10;<td>6.9%</td>&#10;</tr>&#10;<tr><td><b>Total</b></td>&#10;<td><b>11824</b></td>&#10;<td><b>100.0%</b></td>&#10;</tr>&#10;</tbody></table>
 

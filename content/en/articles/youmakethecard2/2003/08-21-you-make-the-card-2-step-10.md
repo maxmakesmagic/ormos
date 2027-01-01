@@ -71,7 +71,11 @@ archive_source:
   sha256: 9235f3054d988544eccaefe344bf5104d67cbba911d7d8665ff7c7b096ecc893
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You Make the Card #2” is quickly moving along. We now have an artist – Ron Spencer. He won in a relatively close vote over Christopher Moeller.
+
+</div>
 
 While Mr. Spencer is drawing up sketches for you to review, it’s time for us to move onto the card’s name. Remember that "Gazarsgo’s Plow" is just a temporary design name. It’s time for us to pick the real name. That means we need you to start sending in suggestions. Due to the volume of responses we’ve been getting, we are going to have to limit each of you to one suggestion. So make it good.
 

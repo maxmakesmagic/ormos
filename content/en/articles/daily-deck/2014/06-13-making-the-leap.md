@@ -101,7 +101,11 @@ render_recovery:
   - Whip of Erebos
   occurrences: 24
 ---
+<div class="drop-cap">
+
 In [a previous Daily Deck](/en/articles/daily-deck/2014/05-29-theros-block-beatdown), I highlighted a successful *Theros* Block Constructed Deck from [Pro Tour *Journey into Nyx*](/en/events/2014/ptjou14/chapins-journey-takes-him-to-pro-tour-title). Oftentimes, good Block Constructed decks eventually become good Standard decks, but it generally takes some time (and often a rotation). This deck, however, has almost immediately made an impact in Standard after its success in Block Constructed. 
+
+</div>
 
  ![Gnarled Scarhide](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Gnarled%20Scarhide&options=) 
 

@@ -192,7 +192,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Dwarves in **Magic** are known for mining, blowing things and themselves up, and traveling in groups. But they may be known best for their skills in war, including crafting armor and weapons to pump other creatures.
+
+</div>
 
 Dwarves, with the exception of Dwarven Strike Force (and that famous Witch/Inquisitor, Soldier/Deserter, and Pirate/Ninja Mistform Ultimus) are generally small creatures, but their skill in weapon- and armorsmithing combined with their fierceness in battle makes them formidable opponents.
 

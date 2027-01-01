@@ -83,7 +83,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 A little over seven years ago, then-Latest Developments author Aaron Forsythe wrote an article entitled [Skeletons in R&D's Closet](/en/articles/latestdevelopments/2004/02-20-skeletons-in-r-ds-closet). In it, he shared Multiverse comments that developers left on some of **Magic**'s most famously broken cards: [Survival of the Fittest](https://web.archive.org/web/20110325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Survival+of+the+Fittest), [Oath of Druids](https://web.archive.org/web/20110325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Druids), [Tolarian Academy](https://web.archive.org/web/20110325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolarian+Academy), [Yawgmoth's Will](https://web.archive.org/web/20110325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yawgmoth%27s+Will), and others. Here's how he ended that article:
+
+</div>
 
 > Of course, nobody's perfect. I'm sure ten years from now a new group of developers will look back at some of the cards we've made in recent years and say, "What were they thinking?!" I just hope they don't write an article about it.
 

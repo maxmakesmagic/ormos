@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/da/bd/dabd1194cfc4a85a8567fec1829d93732373a4d228e38ef702dd9ba733db55e5.jpg)
 
+<div class="drop-cap">
+
 The *Zendikar* Prerelease is right around the corner, and I'm excited.
+
+</div>
 
 Whenever a new set comes out we're presented with a whole new world to explore. This new Limited format is fun and exciting, but it's still **Magic: The Gathering**. And how different can it be, really?
 

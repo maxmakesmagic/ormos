@@ -59,7 +59,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/96/81/9681ea4e355face870456fd3b51bb1afe78ed03c48d005844a63cd8d93a91c81.jpg)  
 
+<div class="drop-cap">
+
 Yesterday, 1463 players entered Day 1 of Grand Prix Vienna 2013 to show off their skills in Standard Constructed. It was a day of intense competition and great **Magic**. We saw the continued dominance of Mono Blue Devotion and Mono Black Devotion, and the revitalisation of Azorius Control and Esper. At the end of the day, six players were sitting on top of the standings with perfect 9-0 records: No. 13 Jeremy Dezani from France, Piotr Wald from Poland, Andreas Ganz from Switzerland, Marcin Staciwa from Poland, Dominik Prosek from the Czech Republic, and Marcello Calvetto from Italy. 
+
+</div>
 
 Today, they and 199 others have earned the right to compete for the title of Grand Prix Vienna Champion. Join us here for more text and video coverage as we see who can successfully navigate through six more rounds of Standard to make it to the Top 8! 
 

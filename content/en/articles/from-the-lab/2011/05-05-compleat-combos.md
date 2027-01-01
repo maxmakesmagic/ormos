@@ -138,7 +138,11 @@ render_recovery:
   - Spread the Sickness
   occurrences: 106
 ---
+<div class="drop-cap">
+
 Hello all, and welcome back to the Lab. Judging by the amazing response to last week's call for deck ideas, you all are as pumped about *New Phyrexia* as I am. The Johnny River has been flowing lately in recent design, and *New Phyrexia* seems to be a whirlpool of creativity. All sorts of new strategies have sprung up now that the Great Work is *compleated*. I can't wait to take the new cards for my first test sling this weekend. I imagine my first painful payment of Phyrexian mana will result in some nervous laughter, both to commemorate the moment and to freak out my opponent.
+
+</div>
 
 ![](https://i.ormos.uk/5f/5b/5f5b64422c8407dc2ff84e5492801b2675ac769fb9e4ef019e3344d914203451.jpg)
 

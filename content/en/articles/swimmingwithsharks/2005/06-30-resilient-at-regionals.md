@@ -76,7 +76,11 @@ archive_source:
   sha256: b08beab79a5d7293c36dfd810ccf64436c3fa5f1e0f29406c2f1cbff2f32dd6e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 First up, this week's unofficial tally:
+
+</div>
 
 |   |   |
 | --- | --- |

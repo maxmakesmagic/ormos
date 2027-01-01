@@ -84,7 +84,11 @@ archive_source:
   sha256: 50c102bb97db020bdd13bb7c78329de1e29a26ef16ac23ffda61e12e4c07c870
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The [*Coldsnap* prerelease](https://web.archive.org/web/20060707000000/http://archive.wizards.com/Default.asp?x=mtgcom/prerelease/coldsnap) is essentially upon us all! Hopefully at this point, playing the cards is quickly becoming a priority for all of you as opposed to just reading about them, so I'll try to split the difference by *writing* about stuff that will help you *play* the cards this weekend!
+
+</div>
 
 Here, then, is my very own condensed, annotated *Coldsnap* FAQ, complete with last-minute preview card…
 

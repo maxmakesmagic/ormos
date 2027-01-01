@@ -107,7 +107,11 @@ render_recovery:
   - Torpor Orb
   occurrences: 51
 ---
+<div class="drop-cap">
+
 I find that Angel's Grace continues to interest me in Modern, and I found another sweet deck that takes advantage of the "can't lose" clause. I've actually played today's deck a fair amount, albeit not in the last three years. Before [Pro Tour Amsterdam in 2010](/en/events/2010/ptams10/rietzl-sweeps-to-victory-in-amsterdam), Team [ChannelFireball](http://store.channelfireball.com/landing) (before we were a proper team, even) tested the Angel's Grace plus Ad Nauseam combo. 
+
+</div>
 
  ![Ad Nauseam](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Ad%20Nauseam&options=) 
 

@@ -127,7 +127,11 @@ render_recovery:
   - Celestial Colonnade
   occurrences: 269
 ---
+<div class="drop-cap">
+
 I've received a lot of email asking for a post–*New Phyrexia* version of "Rareless and Careless," a deck I had worked on a few months ago. A lot of newer players may be wary of entering the fray of Constructed **Magic** without access to powerful spells like Jace, the Mind Sculptor or Primeval Titan.
+
+</div>
 
 ![](https://i.ormos.uk/10/70/1070baeb4d91242c1021931776e534f5e685089394aa15afdbbbff2105276ad0.jpg)
 

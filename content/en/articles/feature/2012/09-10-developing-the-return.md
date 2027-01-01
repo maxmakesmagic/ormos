@@ -68,7 +68,11 @@ archive_source:
   sha256: a6da8509edfca94f5b1996b0a53d6f8494f07a0387d537047842b7dd8f033938
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello! I'm Erik Lauer. I was the lead developer on *Return to Ravnica*. This is my fifth development lead, following ***Magic** 2010*, ***Magic** 2011*, *Mirrodin Besieged*, and *Innistrad*. I was very excited to lead development for our return to Ravnica.
+
+</div>
 
 ![](https://i.ormos.uk/a5/b1/a5b1ae2e7ddb97dd5642ac4eb92dd6f378d736ccc9280100b53441a8039c28c0.jpg)
 

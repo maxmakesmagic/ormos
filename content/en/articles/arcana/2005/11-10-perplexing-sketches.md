@@ -70,7 +70,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The blue-black transmute spell **Perplex** represents House Dimir's harsh idea of countermagic. Since Dimir guildmages are dedicated to secrecy, the choice they provide to their victims is simple: stop your activities, or lose your mind.
+
+</div>
 
 <figure class="card-frame"><a><img alt="Perplex" src="https://i.ormos.uk/4e/5e/4e5ecd6847b5f46351f18eeadb51d50cdfdee84b5c071add8e1961ffffa65d36.jpg"></a></figure>
 

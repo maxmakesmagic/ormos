@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Reid Duke is having a pretty sweet season of **Magic** that started with him competing in the [**Magic** Players Championship](https://web.archive.org/web/20121207000000/https://magic.wizards.com/en/events/coverage/watanabe-wins-magic-players-championship) . While he finished last in that event, he got to rack up some exclusive chase-rare Pro Points in the process. From there he went to [Pro Tour *Return to Ravnica*](https://web.archive.org/web/20121207000000/https://magic.wizards.com/en/events/coverage/ptrtr12) and finished in the Top 64 before rattling off [two](/en/articles/event-coverage/undated/bolding-thunders-to-victory-in-charleston) Grand Prix [Top 8s](https://web.archive.org/web/20121207000000/https://magic.wizards.com/en/events/coverage/lytles-zombies-big-texas) after a Top 16 at [GP Chicago](/en/articles/event-coverage/undated/jacob-wilson-is-first-in-the-second-city). He has racked up a healthy amount of points early in the year and looks to be a fixture on the Pro Tour for the foreseeable future. 
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw224_reid.jpg)
 

@@ -60,7 +60,11 @@ render_recovery:
 amp;channel=magicamp;auto\_play=falseamp;start\_volume=25"/> '; orb = orb.replace('orbject','object'); $('videowrapper').replace(orb); });  
  -->![](https://i.ormos.uk/c8/1e/c81e1fba5b3f889afee31a6edabeedc62b43a27e8291765cfc3e0bf767077da5.jpg)  
 
+<div class="drop-cap">
+
 Nine rounds have done their cruel work, and where once there were over a thousand, now only 128 remain. Standing tall over them are our three undefeated players, Matt Sperling, Travis Boese, and Ryan Bemrose. They'll have a leg up on the field, but they shouldn't expect an easy road. Eight of the Top 25 Ranked Players will be in the hunt as well. Further complicating things are the nineteen players with fewer than twenty-one points who have snuck in to Sunday. So few players had byes this weekend, that we only had 109 7-2's! 
+
+</div>
 
 We are in the twilight of this Standard Constructed environment as we head towards the release of *Born of the Gods*, and common wisdom has it that the Three Big Decks are Mono-Black, Mono-Blue Devotion, and [Sphinx's Revelation](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) decks of various colors. They seemed to be the most numerous in Day 1. Still, there are a thousand flowers blooming out there. What decks can navigate this wide-open metagame? Will Canada keep the GP Trophy on home soil? Will the Top 25 grab the Top 8? Day 2 begins at 9am local time. Tune in for all the action! 
 

@@ -59,7 +59,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 People often ask me if, as a Wizards of the Coast employee, I miss playing in sanctioned events. While I can't honestly say no to that question, I can say that I appreciate and enjoy events in a completely different way as an official spellslinger. As a **Magic: The Gathering** brand manager, I am allowed to attend events at stores and participate in a unique way. Spellslinging is a term that means a Wizards of the Coast employee sets up a table at a sanctioned tournament and challenges the community to individually battle him or her in one game for a prize. Being able to engage with the community in this way is one of the many reasons I love my job. Not only do I get to play my favorite game of all time, test out the new set, and meet awesome people, but I get to see firsthand how the community is connecting with the product that I've seen so much work go into.
+
+</div>
 
 So, what did this mean for *Gatecrash*?
 

@@ -79,7 +79,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to **Magic** Rules Manager John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20050423000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20050423000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 Best of luck to everyone at the two [Grand](/en/events/2004/detroit05/grand-prix-detroit) [Prix](/en/events/2005/lisbon05/grand-prix-lisbon) this weekend. Two weeks from now is a Pro Tour in Richard Garfield's (and my) old stomping grounds -- [Philadelphia](/en/events/2005/philadelphia05/2005-pro-tourphiladelphia). And two weeks after that it's time for *Saviors of Kamigawa* prereleases all over the world. Back to things were in Seattle though…
 

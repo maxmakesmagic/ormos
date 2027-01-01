@@ -91,7 +91,13 @@ render_recovery:
   - Gatherer card database
   occurrences: 1
 ---
-![](https://i.ormos.uk/a8/35/a8355ae3e88c4bb3be0a6a7c587c014bb26ef31bf59ffdc61fdd12d4df5f9fbd.jpg) Many months ago, I took a tour through the sparse Multiverse records of the *Urza* block (“[Skeletons in R&D's Closet](/en/articles/latestdevelopments/2004/02-20-skeletons-in-r-ds-closet)”). This week, I'm diving back into the vaults for a look at the more tame *Masques* block (*Mercadian Masques*, *Nemesis*, and *Prophecy*). Development was definitely on the upswing, and the people working on the set did a better job of identifying the power in the set than in the previous block.
+![](https://i.ormos.uk/a8/35/a8355ae3e88c4bb3be0a6a7c587c014bb26ef31bf59ffdc61fdd12d4df5f9fbd.jpg)
+
+<div class="drop-cap">
+
+Many months ago, I took a tour through the sparse Multiverse records of the *Urza* block (“[Skeletons in R&D's Closet](/en/articles/latestdevelopments/2004/02-20-skeletons-in-r-ds-closet)”). This week, I'm diving back into the vaults for a look at the more tame *Masques* block (*Mercadian Masques*, *Nemesis*, and *Prophecy*). Development was definitely on the upswing, and the people working on the set did a better job of identifying the power in the set than in the previous block.
+
+</div>
 
 In the spirit of my previous list of Multiverse comments from *Darksteel* (“[Which Ten Cards?](/en/articles/latestdevelopments/2004/04-16-which-ten-cards)”), I'm not going to tell you what cards I'm talking about… you have to guess. Some are easier than others. Often times the comments tell the whole story, but sometimes the developers—Henry Stern, Bill Rose, Mike Elliott, Charlie Catino, Mark Rosewater, and former employees William Jockusch and Paul Peterson—start rambling or go down a strange path (as we all often do), and you have to extract the important info.
 

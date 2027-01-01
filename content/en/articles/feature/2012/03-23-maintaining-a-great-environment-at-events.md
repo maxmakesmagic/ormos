@@ -71,4 +71,8 @@ archive_source:
   sha256: 680ff205c79caf9569066337c78144b461e06400af9ddd5fb71cf3a83885f7d0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It is important for us to maintain a courteous and respectful environment at all Magic events. Participants are expected to demonstrate appropriate conduct towards others, whether they are players, spectators, judges or tournament officials. Disrespectful, harassing or bullying behavior, whether onsite or online, is not welcome at Magic events and violates Magic tournament floor rules.
+
+</div>

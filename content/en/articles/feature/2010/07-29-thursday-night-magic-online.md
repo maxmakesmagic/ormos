@@ -60,7 +60,11 @@ archive_source:
   sha256: 03349031e9e456d21763372532f0da02a78a5e9ecbd48db4bc0b47c4f29e1f2d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Now you can practice for [Friday Night **Magic**](/en/articles/event-coverage/undated/friday-night-magic-6) from the comfort of your own home with Thursday Night **Magic Online**! Each Thursday beginning August 5, these casual 3-round Swiss pairing events provide a great way for inexperienced players to try out tournaments or for veteran players to try new strategies. As an added bonus, everyone who participates in a Thursday Night **Magic Online** event gets a digital copy of the monthly Friday Night **Magic** promo card!
+
+</div>
 
 Want to double the fun and test your skills at your friendly local game store? Find a [Friday Night **Magic** location](https://web.archive.org/web/20100729000000/http://ww2.wizards.com/storeandeventlocator/default.aspx?link=true&returnparammapzoom=10&returnparammapsearch=wizards%20of%20the%20coast&returnparammode=play&returnparamcheckedproducts=&returnparamcheckedevents=1:9%3b&returnparamcheckedeventbrands=1:x&returnparamtablepage=1&returnparamlastdirectionsquery=null) near you. 
 

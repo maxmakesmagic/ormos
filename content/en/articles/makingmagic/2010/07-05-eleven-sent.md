@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: f9d3ddc48e8a56a9f7c94fb38f18985a1d7457cd97c4ce78f6c66a8abf9f4c09
 ---
+<div class="drop-cap">
+
 Welcome to ***Magic** 2011* Preview Week 2. I talked about the challenges of designing ***Magic** 2011*[last week](/en/articles/makingmagic/2010/06-28-magic-goes-to-eleven). This week is a little more of a potpourri. I'm going to talk about different issues that came up during the design. And yes, I have a preview card. If that sounds like fun, on to the next paragraph.
+
+</div>
 
 And Then There Were Two
 

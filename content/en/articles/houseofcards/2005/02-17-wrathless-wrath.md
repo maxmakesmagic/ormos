@@ -582,7 +582,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Last week, my column was [about mistakes](/en/articles/houseofcards/2005/02-10-mistake-identity). The message I was trying to get across was “Don't sweat the small stuff.” If you notice an error, well, now *you* know about it. Isn't that the only person who really needs to know? You know to ignore it, or what the right thing to do is.
+
+</div>
 
 Why do I bring this up again? Because that column had three mistakes in it, and I got a ton of mail about it.
 

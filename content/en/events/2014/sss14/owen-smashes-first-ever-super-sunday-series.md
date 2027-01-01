@@ -344,7 +344,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 The first ever Super Sunday Series Championship is in the books, and inveterate face-smasher No. 12 Owen Turtenwald is your champion. We watched Owen battle through *Born of the Gods*-*Theros*-*Theros* draft, six rounds of *Born of the Gods* Standard, and a *Modern Masters* Top 8, topping it all off by beating No. 13 Makihito Mihara in the finals in spectacular fashion. Owen raised his plaque high here at the Wizards of the Coast headquarters—the **Magic** mecca—and he ticked another notch into his well-worn belt. 
+
+</div>
 
 We saw some amazing things this weekend. The entrance of *Born of the Gods* certainly shakes up the Standard format considerably. There was nary a Mono-Blue Devotion deck in sight! The draft format has some new wrinkles added (as some of the pros have been saying, it makes red a truly playable color outside of the White-Red 15-land Aggro deck). We were also reminded that *Modern Masters* is awesome. 
 

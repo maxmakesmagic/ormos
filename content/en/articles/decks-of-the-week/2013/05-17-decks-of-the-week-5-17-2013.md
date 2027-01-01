@@ -50,7 +50,11 @@ archive_source:
   sha256: 4da8d97fad618af46355a6ea026a5779449a7008b06fc03be1445dde4c806328
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Congratulations to Quan Zhou for his win at [Grand Prix Beijing](/en/events/2013/gpbei13/zhou-brings-back-beijing) and to Sam Pardee for his victory at [Grand Prix Portland](/en/events/2013/gppor13/its-pardee-time)! Both Quan and Sam are now invited to Pro Tour *Theros*, and if you would like to compete against them there you can do so by winning a Pro Tour Qualifier event! Find a PTQ near you with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#theros)! Good luck; have fun! 
+
+</div>
 
 *   **Grand Prix Portland (Modern)**
 

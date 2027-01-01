@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![Darkblast](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Darkblast)
 
+<div class="drop-cap">
+
 How appropriate that this week on magicthegathering.com it was Golgari week and all its Dregde-y goodness. Not since last year, when Pierre Canali took Affinity and won Pro Tour-Columbus, has a new mechanic made such an impact on Extended.
+
+</div>
 
 The [Dredge](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dredge) mechanic works well with Extended decks in two ways. First, it allows access to the same spells time and again. In a format filled with disruption cards such as [Cabal Therapy](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) and [Duress](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress), being able to get back your spell time and again can be valuable to always have a threat available. [Darkblast](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darkblast), [Night](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Night)mare [Void](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Void) and [Life](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life) from the Loam all fill this role.
 

@@ -80,7 +80,11 @@ render_recovery: []
 
 ![](https://i.ormos.uk/a0/f5/a0f5fb93daf5f417c6499e95235383aaefd0aec0b0a3fedae407f909f7586470.jpg)*[Gravebane Zombie](https://web.archive.org/web/20040810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravebane+Zombie), art by Gary Leach*
 
+<div class="drop-cap">
+
 As I do with many specific topics about multiplayer (e.g., emperor, three-player, etc.), I'd like to spend more than one off-theme week on the idea of large multiplayer groups. I got some good feedback from the [article two weeks ago](/en/articles/seriousfun/2004/07-27-primed-for-seven-to-eleven), so I thought I'd share an idea or two on how to get larger groups to play shorter games.
+
+</div>
 
 From Simon Cassell, a “zombie” format. In the past I've suggested similar formats that either reanimate players or involve sub-games, but this is a nice blend of both:
 

@@ -88,7 +88,11 @@ render_recovery: []
 
 [Download **Magic Online**](https://web.archive.org/web/20131208000000/http://archive.wizards.com/Magic/Digital/MagicOnline.aspx?x=mtg/digital/magiconline/download)
 
+<div class="drop-cap">
+
 The end of the year is rapidly approaching, and 'tis the season for the **Magic Online** Holiday Cube! The fun starts on Wednesday, December 18, 2013, and runs through Wednesday, January 8, 2014.
+
+</div>
 
 The "Cube" refers to the stack of cards selected for the format—in face-to-face **Magic** the stack resembles a cube composed of as many as 540 cards with no duplicates. The **Magic Online** Cube is made up of digital cards, and these are randomly divided into fifteen-card Cube booster packs used for drafting. Cube Draft encompasses many of the most enjoyable aspects of **Magic: The Gathering**, combining elements of both Constructed and Limited play, trading, and playing the game with friends.
 

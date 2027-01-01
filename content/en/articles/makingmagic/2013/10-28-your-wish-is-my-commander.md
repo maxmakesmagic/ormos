@@ -91,7 +91,11 @@ render_recovery:
   - Blood
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Welcome to Commander Week. This week, we'll be talking all about the new *Commander* (2013 Edition) supplemental product. And as this is the design column, I'm going to talk about how it was designed. I'll talk about how this product came to be, introduce you to the design team, and walk you through the set's design. Sound good? 
+
+</div>
 
 ### Same Time Next Year
 

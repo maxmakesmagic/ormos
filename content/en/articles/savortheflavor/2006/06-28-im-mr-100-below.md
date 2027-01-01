@@ -80,7 +80,11 @@ archive_source:
   sha256: 68c76953373f643e086c30107393dba861e0cdf4cc71884c8710b3ca5e742914
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It has come to my attention that Taste The Magic has been functioning with a small communication handicap. It’s not a huge deal, but it’s one that lead to some confusion regarding last week’s TTM article. 
+
+</div>
 
 <table><tbody><tr><td>&#10;							<br><a href="https://web.archive.org/web/20060628000000/http://gatherer.wizards.com/?term=cavotta&amp;Field_Artist=on&amp;printingfilter=on">Peek at Some Pictures</a>&#10;						</td></tr></tbody></table>
 

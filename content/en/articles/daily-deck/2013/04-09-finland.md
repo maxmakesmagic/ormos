@@ -106,7 +106,11 @@ render_recovery:
 ---
 [![](https://i.ormos.uk/71/5d/715d6aeaf2100f25708e57122234f2cb76b132f901283f65ba2902725904e050.jpg)](/en/events/2012/qualifiers/2012-world-magic-cup-qualifiers)
 
+<div class="drop-cap">
+
 The Finnish WMCQ is significant not only because it was won by a relatively new and interesting deck, but because Sami Häggkvist won both the WMCQ and the PTQ with essentially the same deck! That deck was a WBR deck that somehow closely resembles both an *Innistrad* Block Constructed deck (a control deck that used Liliana of the Veil and Faithless Looting to discard Unburial Rites, Griselbrand, and Lingering Souls played by Tom Martell in [Grand Prix Anaheim](/en/events/2012/gpana12/x-marcs-the-spot)) and the WBR Midrange deck that's popular on **Magic Online** in *Return to Ravnica* Block Constructed. 
+
+</div>
 
 Sami's deck uses the same core flashback cards, but instead of trying to set up the ambitious play of reanimating Griselbrand, this deck settles for returning a creature that costs a mere four or five mana. But it's still usually good enough to win the game, anyway. 
 

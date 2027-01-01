@@ -97,7 +97,11 @@ render_recovery:
   - Thunderbolt
   occurrences: 33
 ---
+<div class="drop-cap">
+
 As you may already be aware, the sixty-card, all-foil *Fire & Lightning* deck is coming out on November 19. That's only eleven days away! And you might be wondering what exactly is in it. Well, there's all-new art for Jackal Pup, for one thing.
+
+</div>
 
   
 

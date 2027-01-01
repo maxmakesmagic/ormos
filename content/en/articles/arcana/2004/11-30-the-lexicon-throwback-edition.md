@@ -71,7 +71,11 @@ archive_source:
   sha256: e39748b8e6f17926d812f395a972ea60c80f54868a6d3cea3cc5ac1591852755
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to a Throwback Week edition of [The Lexicon](/en/articles/thelexicon), in which you can learn the meanings of some of the more obscure words we use in the names of older cards. While many of the offbeat names (like "[Tyrranax](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tyrranax)") are simply made up, we often dig around dictionaries for real little-used and archaic words for inspiration. Check out these Lexicon entries drawn from cards printed in 1997 and before. 
+
+</div>
 
 ![Aeolipile](https://i.ormos.uk/d0/13/d013fce567cd84ca186eba1e53dd17243a9be557161548e670dcd869c8819f3a.jpg)
 

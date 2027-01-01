@@ -102,8 +102,12 @@ archive_source:
   sha256: 23087f79485bad8c41d47e6e466cd122a2de37f70785c1d12a85ba55952793b2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello **and welcome to Magic Academy**!  
 Today we’ll be looking at the basics of tournament play.
+
+</div>
 
 Tournament play is an exciting aspect of Magic. If you’re used to playing only with friends, tournaments are a chance to play against new opponents and to become exposed to fresh ideas. A formal environment is also a great place to improve your game. People show up on time, come prepared, abide by a firm set of rules, play for a while, and all strive seriously for a defined goal. Everyone tries. In this sort of dynamic, even in defeat, there’s a lot to reflect on afterwards, and these reflections provide guidance. Besides all this, most people just find competitive play really fun.
 

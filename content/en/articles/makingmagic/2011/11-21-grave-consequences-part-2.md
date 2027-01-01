@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: b472e21c5f489ff0dec84da373be445bd58ec72311161c39f918e586bdc8eb9b
 ---
+<div class="drop-cap">
+
 Last week was Graveyard Week, so I decided to start talking about the design of some graveyard cards, mechanics and sets I've done. Turns out that I'm kind of fond of the graveyard and have done more than my share of graveyard cards, enough that I wasn't able to fit it all into one column. Today I'll talk about some more contributions I've made to graveyard-based strategies.
+
+</div>
 
 ![](https://i.ormos.uk/c7/c5/c7c5dee9da8159cc2fd171c57b78aeaca67cb72bcdba9162439f79611ea9674a.jpg)![](https://i.ormos.uk/b5/1c/b51c1eea25562f2f7a6221ad8c7e926944342fcfe07dccc635ff987626c0e8e0.jpg)
 

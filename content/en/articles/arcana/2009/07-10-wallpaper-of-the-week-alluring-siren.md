@@ -84,7 +84,11 @@ render_recovery:
   - Reveal the fate of the final two.
   occurrences: 2
 ---
+<div class="drop-cap">
+
 The [***Magic** 2010* Prerelease](/en/articles/event-coverage/undated/magic-the-gathering-prereleases-3) is just around the corner! Unless you're reading this on the weekend, in which case it's happening *right now*! This doesn't really have much to do with this cool wallpaper, but we just thought we'd mention it. Anyway, here's Alluring Siren by Chippy. Enjoy!
+
+</div>
 
 And be sure to scroll down for the final installment of Core Set Survivor!
 

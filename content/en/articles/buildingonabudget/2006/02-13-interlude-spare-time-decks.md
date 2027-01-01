@@ -920,7 +920,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 I had originally intended to call this article “More Decks That Weren't,” thinking of it as a continuation of my “[Decks That Weren't](/en/articles/buildingonabudget/2005/10-24-interlude-decks-that-werent)” piece in October. The more I worked on the article, though, the more I realized that “Decks That Weren't” discussed decks that I made right before Standard underwent a dramatic shift. Thus they were decks that had run out of time before I had a chance to properly showcase them. My previous article was a way to explore whether these deck ideas could survive in the brave, unknown world of the new Standard.
+
+</div>
 
 Today is a bit different. The Standard environment isn't changing much with the addition of *Guildpact*, at least in terms of the total card choices available to deckbuilders. Instead, I simply find myself with few decks I'd like to share and today seems like a good time to share them. Since I'm just now exploring *Guildpact* for Constructed, this is also a good chance for me to ponder what new cards might make their way into my various deck ideas. Consider each of these decks as potential launching pads for your own wacky deck concoctions.
 

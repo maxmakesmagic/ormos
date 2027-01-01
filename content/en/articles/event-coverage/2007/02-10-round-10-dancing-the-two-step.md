@@ -43,7 +43,13 @@ archive_source:
   sha256: 4697cd674aa6dc56e7bf051e5cd9128c4b973f19f6fab727ffbcb60d229c3574
 render_recovery: []
 ---
-![](https://i.ormos.uk/cd/6e/cd6e6f6237afd6f4c3a5847f763d1ff3e434fdc090695782ce2674f1b94f77cb.jpg)*When things look bad, Pierre Canali just undoes another button.*Ben Rubin is back on the Pro Tour with his Hall of Fame year fast approaching, and after a rough journey to Switzerland, he's proving that a little time hasn't taken the edge off his game. The two-time Masters Series winner is still well in contention for a Top 8 following his extended break, and after a sleepy but successful day on Friday, he is hoping for more of the same, only a little more awake. His opponent, Pierre Canali, was charged last night by BDM with the task of winning the Pro Tour. After his breakthrough performance in Columbus, Pierre has been building a name for himself on the tour, not just as "Pedro" the salsa dancing ladies' man, but also as a formidable drafter - good enough that he is in BDM's picks for Top 8.
+![](https://i.ormos.uk/cd/6e/cd6e6f6237afd6f4c3a5847f763d1ff3e434fdc090695782ce2674f1b94f77cb.jpg)*When things look bad, Pierre Canali just undoes another button.*
+
+<div class="drop-cap">
+
+Ben Rubin is back on the Pro Tour with his Hall of Fame year fast approaching, and after a rough journey to Switzerland, he's proving that a little time hasn't taken the edge off his game. The two-time Masters Series winner is still well in contention for a Top 8 following his extended break, and after a sleepy but successful day on Friday, he is hoping for more of the same, only a little more awake. His opponent, Pierre Canali, was charged last night by BDM with the task of winning the Pro Tour. After his breakthrough performance in Columbus, Pierre has been building a name for himself on the tour, not just as "Pedro" the salsa dancing ladies' man, but also as a formidable drafter - good enough that he is in BDM's picks for Top 8.
+
+</div>
 
 ### Game 1
 

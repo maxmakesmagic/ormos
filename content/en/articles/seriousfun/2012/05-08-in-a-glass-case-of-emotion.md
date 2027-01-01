@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Can I tell you a secret? If I do, will you promise to not let it go to your heads? Yeah? Good. Alright, here goes: *you are all, collectively, very smart.*
+
+</div>
 
 Awesome, right! But what do I mean? I mean that despite my best efforts and careful planning, there's usually an idea (or several) that I love presented to me after the fact. Between Twitter, email responses, and the forums, the unique and powerful insights that get chucked at me can actually make me feel pretty small. In hindsight, *everything* looks obvious.
 

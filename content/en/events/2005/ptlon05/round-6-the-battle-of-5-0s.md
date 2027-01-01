@@ -77,7 +77,11 @@ render_recovery:
   - Swamp
   occurrences: 47
 ---
+<div class="drop-cap">
+
 Richard Hoaen is known in many circles as a Limited master. Ever since Pro Tour-Chicago (January 2003), where he finished in 22nd, he has finished in the top 16 of every single Limited Pro Tour. Add a Top 8 from Yokohama, and he has one of the most impressive Limited resumes of any player today. On top of that, he is currently 5-0 and hasn't lost a single game all day long. With a solid monoblack deck at his fingertips, it seemed like things were unlikely to change
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/b2/1a/b21a0ff4e038de262ecbcabe2840f204acc943ca35731445f39723e063d9cb88.jpg"></div><div><i>One player would be saddled with his first loss.</i></div></td></tr></tbody></table>
 

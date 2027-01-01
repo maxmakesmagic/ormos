@@ -76,7 +76,11 @@ archive_source:
   sha256: b9f629628ef927d4b91145af807a0cf5a230f672fed1a8136897c51ed69eeb1b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Adventure Week! So what exactly is Adventure Week? To quote editor Kelly Digges: "This is a totally open-ended theme week about going on journeys, pushing comfort zones, and having fun." I always write on theme so I began my adventure by figuring out what exactly I was going to do.
+
+</div>
 
 I knew I wanted to do something a little untraditional. Also, I hadn't done a really offbeat column in a while, and those types of columns are definitely an adventure from a writing standpoint. All that remained was to figure out what kind of adventure I was to undertake. So I dug in deep and channeled my own favorite adventure hero ...
 

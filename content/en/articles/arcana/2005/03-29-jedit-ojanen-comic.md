@@ -127,7 +127,11 @@ render_recovery:
   - Beasts of Bogardan
   occurrences: 1
 ---
+<div class="drop-cap">
+
 You may know [Jedit Ojanen](https://web.archive.org/web/20050329000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jedit+Ojanen) as a 7-mana blue-and-white legend from *Legends*: 
+
+</div>
 
  ![Jedit Ojanen](https://i.ormos.uk/55/39/5539950fdd9cbd28c89c5688abe52b054a953b69253bb7ef3d34f20f4ad29c38.jpg)
 

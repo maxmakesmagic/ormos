@@ -86,7 +86,11 @@ archive_source:
   sha256: 564f6f82baac2e3de0e2b58378f2a49bceba0ec5383b80a7e69df03427735e83
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I think Mark was right when he cut straight to the chase on Monday … here’s your preview card:
+
+</div>
 
 ![](https://i.ormos.uk/fd/3f/fd3f0a44a96b2fe68658e721e544028438d88ad6b8332251d6de947de9f73da2.jpg)
 

@@ -60,7 +60,11 @@ render_recovery:
   - Grim Lavamancer
   occurrences: 15
 ---
+<div class="drop-cap">
+
 Coming straight off of his Top 8 performance at the Limited format Pro Tour-London, Arnost Zidek was set out to prove that he could go both ways. He played Boros Deck Wins, a deck choice which we have been seeing a lot of at the top tables Saturday. His particular version was developed with two other Czech team members. All of them made Day Two, but Arnost has the best record of the three at 8-3.
+
+</div>
 
 Fresh off a Top 8 at the last Constructed Pro Tour (Philadelphia), Mark Herberholz showed up to the event with a deck from Nick West. Nick made Top 8 in the Extended format Pro Tour-Columbus. Nick gave Mark a Gifts Domain deck designed by Stewart Wright. Mark was looking to improve on his 27 Pro Tour points this year.
 

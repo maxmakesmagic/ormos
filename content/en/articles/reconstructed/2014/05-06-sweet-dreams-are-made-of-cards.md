@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 17
 ---
+<div class="drop-cap">
+
 Mmmm... delicious dreams.
+
+</div>
 
 Those uncultured zombies prefer brains, just eating the entire peach whole. For such mindless creatures, they have the right idea. But we civilized beings in the know are fine shedding the pulpy exterior and getting at the delicious center: the sweet dreams of our enemy.
 

@@ -934,7 +934,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 It's *Mirrodin* Block Hidden Gems Week! That means that this week, I'm supposed to pluck out some overlooked, underappreciated cards from *Mirrodin* or *Darksteel*—cards that have flown under the radar because they don't fit into cookie-cutter tournament decks like Ravager Affinity or Red Deck Wins—and build compelling yet twisted little decks around them.
+
+</div>
 
 This is different from what I do every other week how?
 

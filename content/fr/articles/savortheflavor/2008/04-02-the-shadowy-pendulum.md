@@ -158,7 +158,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Il y a bieeeen longtemps en [septembre 2007](/en/articles/savortheflavor/2007/09-13-a-taste-of-lorwyn) je vous avais parlé des retours de balancier dans **Magic** que représentait *Lorwyn* (et de quelle façon ils me faisaient un peu saliver). L’information à l’époque était que nous laissions les balanciers de l’ambiance, de l’objectif, et de l’émotion revenir d’eux-mêmes dans une nouvelle direction. *Lorwyn* – un éloignement de l’ambiance lugubre e post-apocalyptique du bloc *Time Spiral*. C’est une pause loin du gore, du mal diabolique et des crises d’envergure mondiale. C’est un souffle d’air frais dans les illustrations de **Magic**, laissant pour une fois quelque temps sous les projecteurs des choses fructueuses. C’est une espièglerie au cœur léger ayant lieu à travers bois dans un jeu qui parle habituellement du meurtre de mages ennemis à travers les dimensions.
+
+</div>
 
 Oui, l’environnement de *Lorwyn* était tout cela. Mais voici le moment des aveux : c’était aussi autre chose. C’était la prise d’élan nécessaire à un ample mouvement du balancier.
 

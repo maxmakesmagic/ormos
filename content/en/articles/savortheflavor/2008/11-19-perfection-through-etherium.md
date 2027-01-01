@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 4e543c86fb43705fc2692c94c0ab431bb2f439886305683489c34e6acab987ff
 ---
+<div class="drop-cap">
+
 First things first—go read the finale of "[Fuel for the Fire](https://web.archive.org/web/20081119000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/13b)," the Jace and Chandra comic, that appeared on the site today. Then consider judiciously and carefully whether the spell-hurling, adventure-blasting thrill of its eye-delighting graphicality might not just convince you that procuring a theme-relevant copy of [*Duel Decks: Jace vs. Chandra*](https://web.archive.org/web/20081119000000/https://magic.wizards.com/magic/tcg/productarticle.aspx?x=mtg_tcg_jacevschandra_productinfo), now available in your favorite local game store, might not just be a joy-enhancing and immediately implementable idea. Consider!
+
+</div>
 
 I thank you, and so does your local gaming store proprietor. 
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: 82ed92a91a36fd021575f1fef0996d3f84e3fea9e29af63c08f994f3a6070595
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Nine months ago at Grand Prix-Chicago, Antonino De Rosa introduced me to teammate Alex Lieberman with the words, "You probably don't know him yet, but he's going to be great."
+
+</div>
 
 About a month ago in Minneapolis, the world was introduced to Alex as well as he took first in that particular Grand Prix, and Alex has a real chance to put his mark on the **Magic** world this weekend if he can just get one more win and make it to the Top 8 of U.S. Nationals.
 

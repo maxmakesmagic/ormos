@@ -68,7 +68,11 @@ archive_source:
   sha256: 0f6230994dd655a63b36a22079dc338d9194b9524c0d9d0a1ffbbe2f847cfec9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 N*othing ever changes in Ravnica. For countless millennia, cities have covered the entire plane. Eventually, they ran together into one vast megalopolis -- a patchwork of grand halls, decrepit slums, ancient ruins, and layer upon layer of stonework structures. Of the world's countless civic centers, one looms above all others: the City of Ravnica, a metropolis so vast that its name has become synonymous with the world itself. It is here -- amid mazes of streets and towering gothic spires -- that the guilds vie for power and control.* 
+
+</div>
 
 Play with a favorite classic block and compete for great prizes!
 

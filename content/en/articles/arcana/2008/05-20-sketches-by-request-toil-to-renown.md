@@ -81,7 +81,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome a special edition of [Sketches](https://web.archive.org/web/20080510150332/http://www.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches): by request! We got an email from a gentleman by the name of "Bo". We assume he's a gentleman, anyway; in our imaginations, all readers of **magicthegathering.com** are very refined and are probably wearing top hats and monocles. And even when you yell at us in the forums, we like to imagine that you delicately cock your pinky in the universal signifier for refinement.
+
+</div>
 
 ### 1\. Art Description
 

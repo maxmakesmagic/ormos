@@ -186,7 +186,11 @@ render_recovery:
   - Blasphemous Act
   occurrences: 336
 ---
+<div class="drop-cap">
+
 Pro Tour *Gatecrash* will soon be upon us! 
+
+</div>
 
   
   

@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
+<div class="drop-cap">
+
 Because of Two-Headed Giant State Championships last weekend, we have only one PTQ Top 8 to share this week. Not surprisingly given the general direction this nevertheless still diverse format has taken, the winner of the said was the mighty Aggro Loam.
+
+</div>
 
  
 

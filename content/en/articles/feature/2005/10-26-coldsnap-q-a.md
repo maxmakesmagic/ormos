@@ -84,7 +84,11 @@ archive_source:
   sha256: 1f0d1ee7349e29d55650ffab698b3115249360c580fd85ca6a254e876dfa5c7e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It turns out that there are more stories coming out of WotC's move across the street than just [a giant Dragon stopping traffic](/en/articles/arcana/2005/10-17-the-wotc-dragon-moves). While I was helping to pack up R&D, I emptied out a filing cabinet in Richard Garfield's old office (now an R&D conference room known as "The Danger Room"). It looked as if the cabinet had been moved intact from Wizards' last move ten years ago. Inside I found a bunch of old folders. The bottom of which was cryptically titled "Rock & Roll". Curious, I blew the dust off the file and peeked inside. I had no idea what I was about to uncover.
+
+</div>
 
 I've worked in R&D for over five years, so I had heard the rumor. Rosewater's been spouting off about it for years, but like many things he says no one believed him. But as I began to read through the file I started seeing words like "Kjeldoran" and "Wiitigo", I realized that I might have just uncovered one of the great unsolved mysteries of R&D. Yes, in my hand was the lost *Ice Age* expansion!
 

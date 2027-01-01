@@ -96,7 +96,11 @@ render_recovery: []
 
 *By Splice*
 
-Letme start by stating that this is not another mechanic tell-all hack piece designed to make a profit at the expense of truth and decency. I'm writing this book because I want to share my story with the world. I want to explain how a little mechanic from *Fifth Dawn* design made it all the way to keyword status in *Champions of Kamigawa*. It is my hope that I can inspire all those mechanics sitting around in design files to dream that someday they can make it to the Big Game.
+<div class="drop-cap">
+
+Let me start by stating that this is not another mechanic tell-all hack piece designed to make a profit at the expense of truth and decency. I'm writing this book because I want to share my story with the world. I want to explain how a little mechanic from *Fifth Dawn* design made it all the way to keyword status in *Champions of Kamigawa*. It is my hope that I can inspire all those mechanics sitting around in design files to dream that someday they can make it to the Big Game.
+
+</div>
 
 ### Chapter 1 – Two Mechanics Come Together
 

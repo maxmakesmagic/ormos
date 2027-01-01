@@ -92,7 +92,11 @@ render_recovery:
 
 <table><tbody><tr><td> Dragon Wars! In this five part series, Ben builds a Standard-legal deck around each of the five <i>Planar Chaos </i> Legendary Dragons. <ul><li>Week 1: <a href="/en/articles/buildingonabudget/2007/08-06-dragon-war-intet-the-dreamer">Intet, the Dreamer</a></li>&#10;								<li>Week 2: <a href="/en/articles/buildingonabudget/2007/08-06-dragon-war-intet-the-dreamer">Numot, the Devastator</a></li>&#10;								<li>Week 3: <a href="/en/articles/buildingonabudget/2007/08-06-dragon-war-intet-the-dreamer">Teneb, the Harvester</a></li>&#10;								<li><b>Week 4: Oros, the Avenger</b></li>&#10;								<li>Week 5: Vorosh, the Hunter</li>&#10;							</ul></td>&#10;					</tr></tbody></table>
 
+<div class="drop-cap">
+
 Hello everyone, and welcome back to Building on a Budget! This week's deck revolves around [Oros, the Avenger](https://web.archive.org/web/20070903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oros%2C+the+Avenger). He is everyone's favorite white-based Dragon Legend from *Planar Chaos*. Before we delve into this week's article, I have an announcement to make:
+
+</div>
 
 I am back in town, moved in, happily married, and therefore able to get back to responding to most posts made in the forums of my articles—check out last week's forum thread (around post 50 or so) for my (8-page in Word) reply to your thoughts, feelings, and opinions!
 

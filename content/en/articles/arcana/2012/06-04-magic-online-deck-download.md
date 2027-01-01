@@ -70,7 +70,11 @@ archive_source:
   sha256: 5ecdc446886c2b99ec6cff3f947d2406c8284ed7fadb6a3232a29ea43356bfc4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week, Monty's off on a boat stranded in the ocean cruising toward Alaska, so I've been left to mind the Arcana for the week. Today I'm going to point out a nifty new (old) feature for the decklists you see on **Wizards.com**!
+
+</div>
 
 You can now easily download any decklist for use on **Magic Online**!
 

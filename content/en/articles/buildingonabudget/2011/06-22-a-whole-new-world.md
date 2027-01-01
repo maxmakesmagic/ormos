@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 I can't seem to get this smile off my face. The latest [Banned & Restricted List](/en/articles/feature/2011/06-20-june-20-2011-dci-banned-restricted-list-announcement-2) change announcement was released earlier this week. [Jace, the Mind Sculptor](https://web.archive.org/web/20110622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) and [Stoneforge Mystic](https://web.archive.org/web/20110622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) will no longer be legal in Standard as of July 1 (with a small exception for [Stoneforge Mystic](https://web.archive.org/web/20110622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) in the preconstructed "War of Attrition" Event Deck). You can read more about this [here](/en/articles/feature/2011/06-20-standard-bannings-explained). It's strange. I've been playing a format that was so focused on [Jace, the Mind Sculptor](https://web.archive.org/web/20110622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) that I've almost forgotten how to evaluate the available card pool without him.
+
+</div>
 
 <table><tbody><tr><td>&#10;						<div><div><img alt="Jace, the Mind Sculptor" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Jace%2C+the+Mind+Sculptor"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Stoneforge Mystic" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Stoneforge+Mystic"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 

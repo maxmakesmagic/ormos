@@ -90,7 +90,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Remember [last month](/en/articles/arcana/2011/10-25-alternate-mayors) when we looked at the regular and prerelease versions of Mayor of Avabruck (and Howlpack Alpha) and had a good time thinking about the differences in the way two artists interpreted the same art description? Let's do that again! This time, we'll use the *Innistrad* Launch Party card, which also gives us double-faced alternate fun.
+
+</div>
 
 ### Ludevic's Test Subject
 

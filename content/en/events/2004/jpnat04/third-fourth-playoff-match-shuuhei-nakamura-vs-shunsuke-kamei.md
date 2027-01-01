@@ -414,7 +414,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/20/e7/20e7c680fd80c16f84764429943118d8020af2e7547198a679c175d1fadb3dcb.jpg)
 
+<div class="drop-cap">
+
 Even though on the surface this is just a match for third place, it means a lot more than that. The winner will be a member of the Japanese National team at Worlds in San Francisco, while the fourth place finisher will be an alternate. Additionally, members of National teams are guaranteed at least $1,000, so there's a little extra financial incentive to win this match. Shuuhei Nakamura went on a tear during the swiss rounds of this event, and ended up as the first seed going into the Top 8. Unfortunately, there's a chance that his great run may end here, one match short of the National team. His opponent, Shunsuke Kamei, is playing a Blue-White control deck that can give Affinity fits. Between Damping Matrix, Akroma's Vengeance, March of the Machines and the usual control elements, no board will be a sure thing for Nakamura. In order to win, he'll need to get quick draws, and beat Kamei before he can stabilize. On Nakamura's side is the fact that his threats are all cheap and efficient, while Kamei will need time to get his strategy going.
+
+</div>
 
 ### Game 1
 

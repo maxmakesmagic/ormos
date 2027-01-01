@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/2c/2e/2c2ef13a7f54f20cdf079d7e2f6ac63382e98ac3cb8067f5b30d451b4393afe5.jpg)
 
+<div class="drop-cap">
+
 Isn't it always the way?
+
+</div>
 
 You travel all the way to a big event like a Grand Prix and you get paired in the first round with someone you traveled there with. It may have been round four for everyone else but when you have the resume that these two guys are sporting it is rare for your round one to be any earlier that the fourth round at a Grand Prix.
 

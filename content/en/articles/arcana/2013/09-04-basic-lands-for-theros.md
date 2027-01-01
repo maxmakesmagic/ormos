@@ -60,7 +60,11 @@ archive_source:
   sha256: 9d66dff52a8910dc7bcde9498170af74e9de35bd65384aa4e443d0c0fb4c7c80
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The lands of Theros are, simply put, gorgeous. But you don't have to take my word for it, check them out yourself!
+
+</div>
 
 ### Plains
 

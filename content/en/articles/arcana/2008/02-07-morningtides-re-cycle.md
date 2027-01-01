@@ -52,7 +52,11 @@ archive_source:
   sha256: 01f31cb82ca89f84b6d41fca9053af46daa5b97720284b0abca862ec4168904b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Re-deem the Lost. Re-search the Deep. Re-vive the Fallen. Re-lease the Ants. Re-cross the Paths. Five *Morningtide* cards that re-cursively re-ward you for re-peatedly clashing.
+
+</div>
 
 ![Morningtide's Re-Cycle](https://i.ormos.uk/a8/4f/a84ffff1508024d6c17d01eb04cba803ca11bfb9de05509e3d9a398ce8abab0d.jpg)
 

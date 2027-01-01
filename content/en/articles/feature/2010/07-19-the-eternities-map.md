@@ -81,7 +81,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 People play different games, for different reasons.
+
+</div>
 
 **Magic**'s success as a game stems from, among other things, its balance of opportunities: fictional, creative, competitive, logical, etc. That balance ebbs and flows, and *Planechase* represented the first**Magic** product from Wizards in some time to target primarily social players. It's primarily social because it increases the random element in **Magic** games. That variety enriches the play experience, but some players prefer more opportunities to manipulate the outcome in their games. That means more planning and less chance.
 

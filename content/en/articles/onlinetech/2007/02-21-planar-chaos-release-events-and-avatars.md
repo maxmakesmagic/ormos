@@ -430,7 +430,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hello everyone. Today I have the usual metagame breakdown for Standard and Extended, and then I'll say a few words about the *Planar Chaos* release events and build decks with the new avatars. Here is last week's **Magic** *Online* Premier Event Standard recap:
+
+</div>
 
   
 

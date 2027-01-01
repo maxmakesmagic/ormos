@@ -78,7 +78,13 @@ render_recovery:
   - Shrapnel Blast
   occurrences: 37
 ---
-![Brian Kibler even looks like a new man!](https://i.ormos.uk/e6/6d/e66de7f9094d9e030b15ebc88cc6bd9b8d5e2aac0f0a6b96a94d4781e0e88a3b.jpg "Brian Kibler even looks like a new man!") At the end of day 1, Brian Kibler was actually complaining that he hadn't played well in about a year. Then he spent the evening after day 1 hanging out with out with his ex-girlfriend in NYC, and he was like a new man virtually overnight. Jeff Garza is like a new man in the sense that he's only sixteen and fresh off of a win at the JSS Championships and a top 8 appearance at Grand Prix: Orlando. Jeroen Remie remarked upon Garza's success in the semifinals, telling Jeff that he might just be "the future of U.S. Magic."
+![Brian Kibler even looks like a new man!](https://i.ormos.uk/e6/6d/e66de7f9094d9e030b15ebc88cc6bd9b8d5e2aac0f0a6b96a94d4781e0e88a3b.jpg "Brian Kibler even looks like a new man!")
+
+<div class="drop-cap">
+
+At the end of day 1, Brian Kibler was actually complaining that he hadn't played well in about a year. Then he spent the evening after day 1 hanging out with out with his ex-girlfriend in NYC, and he was like a new man virtually overnight. Jeff Garza is like a new man in the sense that he's only sixteen and fresh off of a win at the JSS Championships and a top 8 appearance at Grand Prix: Orlando. Jeroen Remie remarked upon Garza's success in the semifinals, telling Jeff that he might just be "the future of U.S. Magic."
+
+</div>
 
 Brian Kibler took his Vial Affinity deck to a 7-2 record on day 1 before he ran the table on day 2, finally drawing in the last round with Chris McDaniel to secure his place in the top 8. Garza is piloting the other story of this weekend, G/R Tooth and Nail, a deck that uses Red to only splash for Electrostatic Bolt. Jeff actually got his deck from Gabriel Nassif via way of Huey Jensen. Apparently they were talking before the tournament, and Jeff mentioned that he liked Tooth, but complained that the Big Red matchup was giving them problems. Huey explained that Nassif figured out you could drastically improve the matchup by adding Electrostatic Bolt to the main, and voila! three G/R Tooth decks in the top 9.
 

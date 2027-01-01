@@ -525,7 +525,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 If you're as avid an “Ask Wizards” fan as I am, you've probably seen this recent entry:
+
+</div>
 
   
   

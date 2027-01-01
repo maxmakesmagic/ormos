@@ -78,7 +78,11 @@ render_recovery: []
 ---
 *Welcome to Mimic Week! All this week on **magicthegathering.com**, the regular columns will appear as usual… but with a twist. Your eight regular writers, plus at least two guest authors who've written for the site before, are hiding in the ten regular column slots—maybe even their own—under a clever pseudonym: The Mimic! Can you figure out who actually wrote each article? Tune in Monday, July 28 for the answers!*
 
+<div class="drop-cap">
+
 My job is primarily about words, so it’s very refreshing to talk about images. From time to time, we run artist interviews on Taste the Magic. When I looked back at many of those interviews, I realized that we spent a lot of time talking about the artist. Today I’m going to try something different.
+
+</div>
 
 “Art Appreciation” is a new segment in which I talk with artists about their art for **Magic**. I’ll choose a number of illustrations by the artist and ask one question about each piece. The questions will all be about the art itself and will ask why the artist made some of the choices he or she did.
 

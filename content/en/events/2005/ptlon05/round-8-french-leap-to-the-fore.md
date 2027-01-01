@@ -68,7 +68,11 @@ render_recovery:
   - Spiraling Embers
   occurrences: 24
 ---
+<div class="drop-cap">
+
 With a Round 6 exit from the Pro Tour on Friday, Player of the Year frontrunner Olivier Ruel has opened the door to his would-be challengers, including two of his countrymen sitting in the feature match area.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/2c/28/2c280bd5d7581e20f7df9e837668b2a90a21f47ee71465fa9bbd82c61a14eba5.jpg"></div><div><i>Antoine Ruel was still playing Saturday, unlike his brother.</i></div></td></tr></tbody></table>
 

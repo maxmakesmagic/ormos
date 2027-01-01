@@ -88,7 +88,13 @@ render_recovery:
   - Hallow
   occurrences: 38
 ---
-![](https://i.ormos.uk/bb/26/bb26acfe59c386d30276c93c48c9a7400b869c47c1f204e358d5ccbedd66b6b5.jpg) This round saw Newfoundland's Rahul Chandra square off against Ontario PTQ regular Jingpeng Zhang. Chandra's weekend has been exceeding expectations: He ground in on Thursday and then managed a 5-1 Day 1. Zhang was no slouch either, with 4-1-1. Both won their first round today.
+![](https://i.ormos.uk/bb/26/bb26acfe59c386d30276c93c48c9a7400b869c47c1f204e358d5ccbedd66b6b5.jpg)
+
+<div class="drop-cap">
+
+This round saw Newfoundland's Rahul Chandra square off against Ontario PTQ regular Jingpeng Zhang. Chandra's weekend has been exceeding expectations: He ground in on Thursday and then managed a 5-1 Day 1. Zhang was no slouch either, with 4-1-1. Both won their first round today.
+
+</div>
 
 Chandra led with Viridian Longbow after Zhang showed him Wayfarer's Bauble. That let him accelerate into a third-turn Rustspore Ram on the Longbow. Chandra, meanwhile, wasn't going anywhere, as his deck had decided that two mountains were all that he needed. He watched as Zhang spilled Spikeshot Goblin and Pteron Ghost onto the board. Then came Ingot and Auriok Glaivemaster, increasing the anemic beats.
 

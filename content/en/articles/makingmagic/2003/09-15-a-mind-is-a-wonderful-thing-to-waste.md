@@ -84,7 +84,11 @@ archive_source:
   sha256: 59ac175947b90898d7280b5d3ec50c0c396cf1ac81c68d6b2edaeee23d0e95f3
 render_recovery: []
 ---
-Inmy ["In a Teapot" column](/en/articles/makingmagic/2002/12-16-in-a-teapot) about *Tempest* design from December 16, 2002, I wrote:
+<div class="drop-cap">
+
+In my ["In a Teapot" column](/en/articles/makingmagic/2002/12-16-in-a-teapot) about *Tempest* design from December 16, 2002, I wrote:
+
+</div>
 
 > **[Helm of Possession](https://web.archive.org/web/20030915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helm+of+Possession)**—There's a great story about the design of this card that I can't tell until after "Bacon" (the code name for the 2003 fall large expansion) is released. All I can say is, the story will involve the following words: Gleemax, concession, **Magic: The Puzzling**, marquee, and *Unglued 2.* The current card, incidentally, was one of the first two cards ever designed by Henry Stern (the other *Tempest* card being [Excavator](https://web.archive.org/web/20030915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Excavator)).
 

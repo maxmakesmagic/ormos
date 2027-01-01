@@ -60,7 +60,11 @@ archive_source:
   sha256: af844cb67fc141e223b27b88607c9670ecf07421e16d19addcb66cd6dce78f89
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The LoadingReadyRun crew gets ready for Game Day and the Battle the Horde Challenge Deck. Alex and Cam work out the ultimate tribute card, then join Graham to battle the minotaur horde. Kathleen takes her mono-black deck to face the horde alone. 
+
+</div>
 
 Talk about this series on Twitter with the [#FridayNightsMTG](https://twitter.com/search?q=%23fridaynightsmtg) hashtag and be sure to follow [@loadingreadyrun!](https://twitter.com/loadingreadyrun) 
 

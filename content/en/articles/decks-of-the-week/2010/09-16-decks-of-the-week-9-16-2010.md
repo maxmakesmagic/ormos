@@ -63,7 +63,11 @@ archive_source:
   sha256: dbe531ae19a886019a8699fac3cb6a54eaf18b360d142853ac4da61eced5a732
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The long summer season of premier events is almost at an end. A record crowd of 1,371 players made their way to Portland, Oregon to take their last shots in a ***Magic** 2011* Limited Grand Prix, with Martin Juza emerging victorious over Thomas Kiene. The pre-*Scars of Mirrodin* event season comes to a close this weekend with the Brazil National Championship, with coverage beginning Saturday morning right here on DailyMTG.com. After that, all eyes will be on the [*Scars of Mirrodin* Prerelease](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) on September 25-26.
+
+</div>
 
 *   **Grand Prix–Portland**
 

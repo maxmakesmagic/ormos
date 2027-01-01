@@ -338,7 +338,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to Treefolk Week. This week is dedicated to the gnarliest creatures in all of **Magic**. As it turns out, the timing is perfect because this last week I had a chance to play a Treefolk deck in a non-sanctioned tournament. In said tournament, I did something that I have never done (and most likely will never do again). Today's column is about that little feat. 
+
+</div>
 
 ### I've Got the Whole Worlds in my Hand
 

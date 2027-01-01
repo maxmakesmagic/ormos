@@ -50,7 +50,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-With*Saviors* being relatively new to the format, there's been a lot of talk this event about all the players that tested online in countless drafts for hours on end day in and day out. Not Eugene Harvey. When I asked him about his online preparation for this Pro Tour he smiled almost embarrassedly and said that he hadn't done a single draft on **Magic Online** this time around. Instead he'd been getting his practice in person, but hadn't had the time to do as many drafts as he would have liked. ![](https://i.ormos.uk/cb/71/cb71512fed41d509a6fbb52ce88a8f354fd31553dfbb8ea5b20b8cd428ef6418.jpg)*Eugene Harvey found himself next to Masashi Oiso in Pod 3.*
+<div class="drop-cap">
+
+With *Saviors* being relatively new to the format, there's been a lot of talk this event about all the players that tested online in countless drafts for hours on end day in and day out. Not Eugene Harvey. When I asked him about his online preparation for this Pro Tour he smiled almost embarrassedly and said that he hadn't done a single draft on **Magic Online** this time around. Instead he'd been getting his practice in person, but hadn't had the time to do as many drafts as he would have liked. ![](https://i.ormos.uk/cb/71/cb71512fed41d509a6fbb52ce88a8f354fd31553dfbb8ea5b20b8cd428ef6418.jpg)*Eugene Harvey found himself next to Masashi Oiso in Pod 3.*
+
+</div>
 
 But even when he's perhaps under prepared, there's always a plan for the one they call the Eugenius. Because he knew he wasn't going to be able to get as much practice in as he wanted, he made a conscious effort to focus on green and become an expert on the archetypes that used the color. Feeling that green was underappreciated by many pros, Eugene was able to get a lot more done in the time he has by becoming a specialist by just practicing drafts focused on that color. It's not an ideal strategy for someone with the time to test more extensively, but when time's limited it can be very effective. Eugene has so much talent that he's still going to be perfectly fine drafting other colors when needed, particularly since in those situations the presumption is that there are good enough cards coming to sway him from his preferred color.
 

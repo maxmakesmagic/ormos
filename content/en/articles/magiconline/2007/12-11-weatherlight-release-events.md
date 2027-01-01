@@ -64,7 +64,11 @@ render_recovery: []
 
 Note: Due to load and stability issues, we are not going to run championships for the *Weatherlight* Release events. Instead, we will give away Online sets to the winners of the 2x and 4x events. See the event information below for more details.
 
+<div class="drop-cap">
+
 On Wednesday, December 12th at 9:00am PST, *Weatherlight* goes on sale in the Magic Online store.
+
+</div>
 
 NOTE: *Weatherlight* becomes legal in ALL Classic-based Constructed formats the day it goes on sale (December 12). The Classic-based formats are Classic, Tribal Wars (Classic), Classic with Vanguard, Prismatic, Singleton, and Freeform.
 

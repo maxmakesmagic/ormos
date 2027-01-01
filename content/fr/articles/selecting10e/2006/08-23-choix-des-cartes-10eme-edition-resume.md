@@ -311,8 +311,12 @@ render_recovery:
 
 ![](https://i.ormos.uk/91/59/915908f634096091de33c0c35bef5e205af56f8f8636e880aeff35e03ef3962c.jpg)
 
+<div class="drop-cap">
+
 Les dés sont jetés, la nouvelle édition est sur le point de voir le jour, les dernières versions des images pour lesquelles vous avez voté ont commencé à arriver ici, chez Wizards of the Coast. Après dix semaines de vote, le moment est venu de choisir la *dixième édition* ! Cette semaine, on donne tous les résultats de la semaine dernière en y incluant les listes complètent de toutes les cartes afin de connaître les résultats de chaque image en compétition. A la fin, nous révélerons également le dessin final de la Fountain of Youth choisi par les lecteurs.  
  Comme lors des deux éditions précédentes, la *Dixième édition* a créé beaucoup d’engouement. Sur les forums, les avis des lecteurs étaient parfois sans appel concernant telle ou telle carte (accusant même parfois Wizards d’orienter les choix) mais au final, il y a eu de nombreuses surprises lors des résultats. Les votes sur les images en ont dérouté plus d’un. Malgré les allégations faites contre Wizard prétendant vous montez les uns contres les autres je peux vous dire que la plupart des votes se sont terminés différemment de ce qu’on imaginait. Mais c’est ça la beauté de ces événements promotionnels. Il ne s’agit pas de ce que l’on veut, le but est de vous donner la chance de dire ce que *vous* voulez ! 
+
+</div>
 
 ### Choix des cartes
 

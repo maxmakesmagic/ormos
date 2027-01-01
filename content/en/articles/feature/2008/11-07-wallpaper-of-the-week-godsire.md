@@ -60,7 +60,11 @@ archive_source:
   sha256: bee1e4e93f94b526e533ae0d654f15a71fc5c67ca845c862161ba0fe13fd414f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Jim Murray's **Godsire** from the *Shards of Alara* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/f6/4e/f64ef734656d6e2ce79959c4ff8bd57e2a3abf7c81ed28ed484a922388e0a884.jpg)
 

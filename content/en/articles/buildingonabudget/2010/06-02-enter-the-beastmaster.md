@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 I was lucky enough to play in the Pro Tour in San Juan Puerto Rico this past weekend. I played an exciting deck built around [Beastmaster Ascension](https://web.archive.org/web/20100602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beastmaster+Ascension) that had been designed by Zvi Mowshowitz then tested by Sam Black, Brian Kowal, Alex West, Matt Ferrando, Christian Calcano, and myself. My Pro Tour was not a huge success, but two people playing my deck managed to make the Top 8.
+
+</div>
 
 ![](https://i.ormos.uk/ea/68/ea689a6121edd11b5d4ca870c4f6185b3dcfb6757005e1d0aefad2b4709751b5.jpg)
 

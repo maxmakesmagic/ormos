@@ -133,7 +133,11 @@ render_recovery:
   - Cosi's Trickster
   occurrences: 67
 ---
+<div class="drop-cap">
+
 Some mulligan decisions appear very straightforward, but when you dig beneath the surface you might discover that there is a lot more going on than you had initially anticipated. 
+
+</div>
 
 If you showed me a hand that consisted of two-five drops, a six-drop, a card that doesn't come online until turn five, and three lands without giving me any additional information, then I would say you should mulligan it. (Unless one of those five-drops was a Wrath of God effect. Then I might be singing a different tune.) 
 

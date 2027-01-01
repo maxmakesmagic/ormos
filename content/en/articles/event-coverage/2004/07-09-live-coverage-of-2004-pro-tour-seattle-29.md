@@ -43,7 +43,11 @@ archive_source:
   sha256: 4dbdcee596825c394f574ed44d87bada7718b64b002bf5b40055dcf3e03a383e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Both round-six feature matches focused on teams on the brink of elimination. Both the Brockafellers (Matt Linde, William Jensen and Brock Parker) and Ready Go!! (Takuya Osawa, Katsuhiro Mori, and Masashi Oiso) had 3-2 records going into round six. Last Team PT The Brockafellers won on the back of their captain Jensen but in Seattle Jensen brought a 1-4 record into the round. Luckily for their team both Linde and Parker had been doing lots of winning. Ready Go! featured both last year's Rookie of the Year Oiso and Rookie of the Year from the 2000-2001 Mori. This year their final player (Osawa) has a shot of becoming the third Japanese Rookie of the Year.
+
+</div>
 
 ### Game 1
 

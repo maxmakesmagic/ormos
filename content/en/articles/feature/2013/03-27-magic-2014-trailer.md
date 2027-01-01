@@ -60,7 +60,11 @@ archive_source:
   sha256: 727510c541339ef1b0ddf12159d52d94e78eafdc4186ed13e6a6642fb336609e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The trailer video for [**Magic 2014—Duels of the Planeswalkers**](https://web.archive.org/web/20130327000000/https://magic.wizards.com/en/node/648576) was debuted at PAX East this past weekend; check it out!
+
+</div>
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
 

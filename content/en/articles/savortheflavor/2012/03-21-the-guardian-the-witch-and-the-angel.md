@@ -76,7 +76,11 @@ archive_source:
   sha256: e9017a02f24d1dbf956ec58be97a771a2416fa3ea2747f1976f6bc87eeda584c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Disarmed. Disheartened. Dying.
+
+</div>
 
 The people of Innistrad are in trouble. With its protector, the archangel Avacyn, trapped in the [Helvault](https://web.archive.org/web/20120321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helvault), the Avacynian Church has no way to fight back. Humanity is dying out. The vampires, werewolves, ghouls, and other monstrosities of the plane have no plans to sustain humanity as their prey—they're playing for keeps. If nothing changes, humanity will lose forever, and Sorin's worst fears of a world without humans will be realized.
 

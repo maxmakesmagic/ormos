@@ -72,7 +72,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/f4/a4/f4a4bf17153c76a6027c379010f5d520d3c53dd721a1a4469fd3a8dd9b4827ef.jpg)
 
+<div class="drop-cap">
+
 Are some of your friends getting left behind when you head to [Friday Night **Magic**](/en/articles/event-coverage/undated/friday-night-magic-6)? Are they stuck at the kitchen table while you're out meeting new friends, winning cool foil prize cards, and having truckloads\* of fun? With Event Decks, the can easily get involved!
+
+</div>
 
 But wait, maybe you're one of those players. Are you looking for a competitive deck right out of the box? Are you ready for truckloads\* of fun? With Event Decks, you can easily get involved!
 

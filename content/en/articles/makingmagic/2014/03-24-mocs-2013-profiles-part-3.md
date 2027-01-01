@@ -282,7 +282,11 @@ render_recovery:
   - Vampire Nighthawk
   occurrences: 225
 ---
+<div class="drop-cap">
+
 We're down to the wire, and the **Magic Online** Championship Series is only days away! Without further ado, here are the final five participants in the 2013 finals. 
+
+</div>
 
 ![](https://i.ormos.uk/d9/a1/d9a1cf89f348949e81131a54914644433e1dfc5d175428f9f3f4ccad9579d800.jpg) 
 

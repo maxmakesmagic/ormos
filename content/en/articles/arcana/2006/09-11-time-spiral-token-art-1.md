@@ -80,7 +80,11 @@ render_recovery:
   - Last one for today.
   occurrences: 3
 ---
+<div class="drop-cap">
+
 *Time Spiral* cards generate token creatures.
+
+</div>
 
 A *lot* of them.
 

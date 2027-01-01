@@ -70,7 +70,11 @@ archive_source:
   sha256: 7d3d5fb294e243e3b709c75d425de52a75b8a4226a13c0fab44602233be3bcfd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Jason Chan's [Thassa, God of the Sea](https://web.archive.org/web/20131016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thassa%2C+God+of+the+Sea) from *Theros*. Enjoy.
+
+</div>
 
 <table><tbody><tr><td><img alt="Thassa, God of the Sea" src="https://i.ormos.uk/bf/53/bf53ca82f13884516553bb432be5647cd918d5c8d45dbae5b2d753ffaaa0efae.jpg"></td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Thassa, God of the Sea" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Thassa%2C+God+of+the+Sea"></div>&#10;			</div>&#10;			</td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

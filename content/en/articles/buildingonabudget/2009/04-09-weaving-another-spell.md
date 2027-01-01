@@ -510,7 +510,11 @@ render_recovery:
   - Eternal Witness
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hello and welcome to another edition of Building on a Budget. [Last week](/en/articles/buildingonabudget/2009/04-02-a-bit-of-a-stretch) I began to examine Spellweaver Helix in Extended. This week I'd like to further explore our options.
+
+</div>
 
 ![](https://i.ormos.uk/42/2d/422dbc31ad21335c80352ff917250b3d536470e234b40164f11180a0d96273d2.jpg) 
 

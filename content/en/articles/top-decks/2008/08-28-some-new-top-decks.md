@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 9
 ---
+<div class="drop-cap">
+
 For the beleaguered columnist, as well as for the simply intellectually curious, this week is a joy. I speak of course of intellectual diversity. No, no, not the new column name (not the column name specifically, anyway), but the second-to-last (or so) week of *Lorwyn* / *Shadowmoor* Block PTQ results:
+
+</div>
 
 <table><tbody><tr><td>Kithkin</td><td></td></tr><tr><td>Merfolk</td><td></td></tr><tr><td>Faeries</td><td></td></tr><tr><td>Quick 'n Toast</td><td></td></tr><tr><td>Mono-Green</td><td></td></tr><tr><td>Mono-Red</td><td></td></tr><tr><td>Kelpie</td><td></td></tr><tr><td>Tokens</td><td></td></tr><tr><td>Burnt Toast</td><td></td></tr><tr><td>Elementals</td><td></td></tr><tr><td>Multicolor Quillspike</td><td></td></tr></tbody></table>
 

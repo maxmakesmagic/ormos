@@ -76,7 +76,11 @@ archive_source:
   sha256: c9cf5e9ad4eec32475b043e8665e91abc74bae8a6d8c2ff411b0b55ae7cb4c09
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In today's [Savor the Flavor](/en/articles/savortheflavor/2012/03-21-the-guardian-the-witch-and-the-angel), Doug Beyer talks about the *Innistrad* block's story so far. And in today's Arcana (the thing you're reading right now), we've got a video that tells you where *Avacyn Restored* picks the story up!
+
+</div>
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
 

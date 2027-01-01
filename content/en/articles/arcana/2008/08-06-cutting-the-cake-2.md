@@ -76,7 +76,11 @@ archive_source:
   sha256: f9ab8e8d12ad0b65941d90bf46788f6ff4f6a364e81bde9d8278d5801eb261cd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 On August 2, two people named Morgan and Kristen were married in Fayetteville, Arkansas. Why do we mention that? Well, because of this:
+
+</div>
 
 ![The Groom's Cake](https://i.ormos.uk/87/91/87917080b3d7eb2b6204179a0e99a99353e4a35e5df5c467093f155faf70686e.jpg "The Groom's Cake") 
 

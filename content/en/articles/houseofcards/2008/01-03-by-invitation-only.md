@@ -2111,7 +2111,11 @@ reprint_of:
 
 * * *
 
+<div class="drop-cap">
+
 I'm just as shocked as you are. 
+
+</div>
 
 Never in a million years would I think that I could be playing in the **Magic** Invitational. In the past, the Writers' Pick was a slot determined *by* writers. For whatever reason, the event organizers decided that this year, the Writers' Pick would be given *to* a writer. While I qualify as a writer, I never expected to win. It was, as they say, an honour just to be nominated. Luckily for me, it seems that the fans of Jamie Wakefield, John Rizzo, JMS, and Mark Gottlieb (among others) were gone fishing the week of the voting. 
 

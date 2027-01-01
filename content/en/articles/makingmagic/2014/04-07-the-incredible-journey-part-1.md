@@ -92,7 +92,11 @@ render_recovery:
   occurrences: 1
 display_title: The Incredible <i>Journey</i>, Part 1
 ---
+<div class="drop-cap">
+
 Welcome to the first week of *Journey into Nyx* previews. All this week and next, we'll be previewing the third and final set of the *Theros* block. As I write the design column, it seems like perhaps I should tell the story of how *Journey into Nyx* got designed. It even ties directly into my preview card. Convenient how that all works out. There's a lot to talk about, so let's get started. 
+
+</div>
 
 ### Journey: The Band
 

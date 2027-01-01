@@ -688,7 +688,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/d8/d4/d8d4d837b2bd05521bb0c0f0df8f1edaeea6f693665acaf7015130aa3174d0e7.jpg)
 
+<div class="drop-cap">
+
 Jin Okamoto is known as the Last Emperor. The Japanese player was the last winner of the now defunct APAC championships. When they canceled that tournament he was given his royal nickname. Jin has kept a low profile since his finals appearance at Worlds at the end of last season and was hoping to nab a Top 8 this weekend.
+
+</div>
 
 Albertus Law made the Top 8 at Pro Tour Barcelona. When asked about it the Singapore player rolled his eyes, "It was a long time ago…Invasion block booster draft." Albertus was coming off of a money finish in Kobe where he piloted a Big Red deck. He and Nick Wong were responsible for introducing the deck to the YMG team the day before the Pro Tour and it resulted in a money finish for Jordan Berkowitz as well.
 

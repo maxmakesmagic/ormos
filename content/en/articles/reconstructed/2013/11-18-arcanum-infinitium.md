@@ -66,7 +66,11 @@ render_recovery:
   - Decklist
   occurrences: 20
 ---
+<div class="drop-cap">
+
 I asked for combo decks, and you all certainly delivered. 
+
+</div>
 
   
   

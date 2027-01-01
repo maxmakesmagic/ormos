@@ -70,7 +70,11 @@ archive_source:
   sha256: 666b56ec9f8db2da3f24cb62682fa9f19041f4ad6d04db26c15bc9901ef868df
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Mathias Kollros's [Hover Barrier](https://web.archive.org/web/20121017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hover+Barrier) from [*Return to Ravnica*](https://web.archive.org/web/20121017000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/returntoravnica) . Enjoy.
+
+</div>
 
 [![Hover Barrier](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/activity/da1083_thumb.jpg)](https://i.ormos.uk/70/cb/70cb1f11e414d6953b1047f8608f77781471e841d0312148292cf0a6d2057ddf.jpg)
 

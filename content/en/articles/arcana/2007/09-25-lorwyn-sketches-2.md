@@ -62,7 +62,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 [Last week](/en/articles/arcana/2007/09-17-lorwyn-sketches-1) we took a look at the sketches behind the art of some of **magicthegathering.com**’s *Lorwyn* card previews. Today we take another foray into the black-and-white stages of *Lorwyn* art. Enjoy. (Mouse over each sketch to see it transform into the final art.)
+
+</div>
 
   
 

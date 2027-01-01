@@ -60,7 +60,11 @@ archive_source:
   sha256: fcd6c44ce3787663be8b49d726f7599d6f740b16c3172c29f87c72029c271aea
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Todd Lockwood's **Kiss of the Amesha** from the upcoming *Shards of Alara* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/ad/2c/ad2ce0d46619a42e6c72d176cc5c5598b806640bfba337e5dc7fc9058b132fe8.jpg)
 

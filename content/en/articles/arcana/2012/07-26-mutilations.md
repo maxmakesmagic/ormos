@@ -71,7 +71,11 @@ archive_source:
   sha256: 2887a7042be1b886df2fde15b056f15382177895b8a1cfaece0fbea013d6e423
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The card [Mutilate](https://web.archive.org/web/20120726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=35194) made its appearance in *Torment*, where it looked like this.
+
+</div>
 
 ![](https://i.ormos.uk/0f/2e/0f2ef955aab28ef860dab2d361555b0f07d453bfa3425c508bc7f282bc5bd0f7.jpg)
 

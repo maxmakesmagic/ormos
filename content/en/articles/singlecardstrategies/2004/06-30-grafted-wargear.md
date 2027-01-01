@@ -472,7 +472,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/94/8f/948f932606c8eab21f67185c6fb2588b3a0b4e70834d23363ea96dc29e8d2613.jpg)
 
+<div class="drop-cap">
+
 A bit of exposition first - If you've looked at the art for Vulshok Berserker and Grafted Wargear as many times as I have, maybe you've asked yourself the same question. Before he put on that Wargear, was the Berserker a 0/0?
+
+</div>
 
 With the release of *Mirrodin*, equipment quickly became one of my least favorite elements of the new set. I was playing a bit of Sealed Deck, and the powerful equipment seemed to put things way on tilt. In a sense, it was a lot like playing against Pro-Tour Jank back in the 1997 tournament scene. The specific cards in the deck aren't too important if you aren't familiar with the deck, as the point is that here was a deck that asked you to do everything. You had to have cards to kill their creatures. But wait, you had to be able to deal with their Cursed Scroll. But wait, you had to be able to deal with Mishra's Factory. Keep a high enough life total to avoid being burned! Pro-Tour Jank was one of the first aggressive decks that asked you to answer nearly everything, and at the right time too. You couldn't be content to just be good at handling creatures, but you had to be able to Disenchant as well.
 

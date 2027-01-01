@@ -79,7 +79,13 @@ render_recovery:
   - Vault of Whispers
   occurrences: 41
 ---
-![](https://i.ormos.uk/2a/2d/2a2d5e2e2d5a8ff005ce1c66d82d0d5ae3451cc640aa865da427a1eff176fd06.jpg) This season, France has truly shined in the realm of constructed. At Pro Tour New Orleans, it was the French Goblin Charbelcher/Mana Severance "Clock" deck that was the most successful, putting three of its players into the Top 8. Two of those competitors were Gabriel Nassif, and Nicolas Labarre. The French haven't disappointed once again, as many are playing a Tooth and Nail deck that generated quite a bit of buzz yesterday. Using mana acceleration and land tutors for Cloudposts, the deck can cast Tooth and Nail to get board dominating creatures like Darksteel Colossus and Platinum Angel into play, or can simply hard-cast them from the hand. Nassif is playing the deck this weekend, while Labarre is running the more typical Affinity deck. Both players come into this round at 6-2, and are looking for a win to bring them one step closer to another constructed Pro Tour Top 8.
+![](https://i.ormos.uk/2a/2d/2a2d5e2e2d5a8ff005ce1c66d82d0d5ae3451cc640aa865da427a1eff176fd06.jpg)
+
+<div class="drop-cap">
+
+This season, France has truly shined in the realm of constructed. At Pro Tour New Orleans, it was the French Goblin Charbelcher/Mana Severance "Clock" deck that was the most successful, putting three of its players into the Top 8. Two of those competitors were Gabriel Nassif, and Nicolas Labarre. The French haven't disappointed once again, as many are playing a Tooth and Nail deck that generated quite a bit of buzz yesterday. Using mana acceleration and land tutors for Cloudposts, the deck can cast Tooth and Nail to get board dominating creatures like Darksteel Colossus and Platinum Angel into play, or can simply hard-cast them from the hand. Nassif is playing the deck this weekend, while Labarre is running the more typical Affinity deck. Both players come into this round at 6-2, and are looking for a win to bring them one step closer to another constructed Pro Tour Top 8.
+
+</div>
 
 ### Game 1
 

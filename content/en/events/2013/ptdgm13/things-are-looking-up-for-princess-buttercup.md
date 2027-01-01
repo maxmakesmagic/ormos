@@ -59,7 +59,11 @@ archive_source:
   sha256: ad92c98097d75ad89146377d7ffa06dfd7a0199e55f0e03f4c73828ce021e0e4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 His friends call him Princess Buttercup, but, if things keep going as they have been, they may have to start calling him "Pro Tour Top 8 Competitor Princess Buttercup."
+
+</div>
 
 Sitting pretty at 10-0, it's not farfetched for Rob Castellon, playing in his first Pro Tour, to start thinking about a Top 8. Not that he would.
 

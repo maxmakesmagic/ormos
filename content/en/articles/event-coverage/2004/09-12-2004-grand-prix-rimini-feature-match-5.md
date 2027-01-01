@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/61/b6/61b67c9337df9bbc2e8c06e5d29a88c6a18229d15ee532fccf23a5cd532ffa12.jpg)
 
+<div class="drop-cap">
+
 Both players are running Affinity so expect a few quick brutal games.
+
+</div>
 
 Paselli won the die roll and elected to play first. He opened with only a [Tree of Tales](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tree+of+Tales). A second [Tree of Tales](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tree+of+Tales) followed and powered out an [Arcbound Ravager](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager). Gesiot matched with an AEther Vial and then an [Arcbound Worker](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Worker). Paselli went for a [Moriok Rigger](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moriok+Rigger) and Gesiot zipped out a Disciple through a Vial in response. The Ravager came in for only 1 damage as both players kept it cagey.
 

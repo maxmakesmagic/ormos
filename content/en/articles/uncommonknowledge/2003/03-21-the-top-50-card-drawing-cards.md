@@ -91,7 +91,11 @@ render_recovery:
   - Decklist
   occurrences: 8
 ---
-Welcometo the second in a series of my top fifty cards of all time list. Last time around we went through the [Top 50 White Cards](/en/articles/feature/2012/02-01-the-top-50-white-cards) of all time. Now that I'm working for [StarCityGames](http://www.starctygames.com/magic.php) as their **Magic** Card manager, I've been immersed in a world of Magical cards 24-7. I eat **Magic**, dream **Magic**, and play ***Magic*** *Online* obsessively. Yes, I've finally lost all semblance of a life during my fourteen hour shifts. Luckily, I've invented hours number twenty-five through twenty-eight in order to bring you the top 50 Card Drawing Cards of all time list!
+<div class="drop-cap">
+
+Welcome to the second in a series of my top fifty cards of all time list. Last time around we went through the [Top 50 White Cards](/en/articles/feature/2012/02-01-the-top-50-white-cards) of all time. Now that I'm working for [StarCityGames](http://www.starctygames.com/magic.php) as their **Magic** Card manager, I've been immersed in a world of Magical cards 24-7. I eat **Magic**, dream **Magic**, and play ***Magic*** *Online* obsessively. Yes, I've finally lost all semblance of a life during my fourteen hour shifts. Luckily, I've invented hours number twenty-five through twenty-eight in order to bring you the top 50 Card Drawing Cards of all time list!
+
+</div>
 
 As with last time, we're going to need to establish some rules. Don't complain to me because you haven't read these rules, because you can't deny the fact that they are below.
 

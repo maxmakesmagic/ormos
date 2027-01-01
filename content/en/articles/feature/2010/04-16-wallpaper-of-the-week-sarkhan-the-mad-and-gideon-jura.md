@@ -60,7 +60,11 @@ archive_source:
   sha256: 28ffa21e403d5fa525ea1a49cec75c445b97199e1d933000730ffabf318c6b3b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's two desktop wallpapers feature Chippy's [Sarkhan the Mad](https://web.archive.org/web/20100416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarkhan+the+Mad) and Aleksi Briclot's [Gideon Jura](https://web.archive.org/web/20100416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon+Jura) planeswalker artwork from *Rise of the Eldrazi*. Enjoy.
+
+</div>
 
 ![Sarkhan the Mad](https://i.ormos.uk/7a/2f/7a2f8343089d1eddb632ffb80f775fcbc37cb8f471762ba247460fda7138b2f6.jpg)
 

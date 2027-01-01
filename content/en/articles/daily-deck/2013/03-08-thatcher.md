@@ -97,7 +97,11 @@ render_recovery:
   - War Priest of Thune
   occurrences: 33
 ---
+<div class="drop-cap">
+
 The extremely aggressive Blitz version of Naya Humans has been popular on **Magic Online**. Today's deck is evolved from the same school but pushes it in some interesting ways. 
+
+</div>
 
  ![Thatcher Revolt](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Thatcher%20Revolt&options=) 
 

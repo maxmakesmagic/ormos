@@ -79,7 +79,11 @@ render_recovery:
 ---
 ![Whiteout](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Whiteout)
 
+<div class="drop-cap">
+
 Like the undead, some of my favorite **Magic** cards come back from the graveyard. One of my all time faves is a card most people have never even heard of: [Whiteout](https://web.archive.org/web/20030305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whiteout) from *Ice Age*. While I have actually used its primary ability to ground a creature with flying in combat, I was originally attracted to this card's ability to return to your hand from your graveyard if you sacrificed a snow-covered land. I tried it in every possible deck that had an ability that required discard. I tried it with [Mesmeric Trance](https://web.archive.org/web/20030305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mesmeric+Trance), which would essentially allow you to sacrifice a land to draw a card, but I never found a deck in which that engine felt right. Shortly after the emergence of a deck known as Bugbind, I finally found a home for the unassuming green instant.
+
+</div>
 
 <section class="archive-deck" data-deck id="snow-bind">
 <h2>Snow-Bind</h2>

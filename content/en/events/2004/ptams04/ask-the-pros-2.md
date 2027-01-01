@@ -136,7 +136,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Tooth of Chiss-Goria" src="https://i.ormos.uk/65/df/65df960adbe338aa3c02d1637f47332e02f7d7a25d836959fbe05c050109fa82.jpg"></a></figure>
 
+<div class="drop-cap">
+
 Walk up to any player at this Pro Tour and utter these three words, "Tooth or Scale?", and I guarantee that not only will they know what you are talking about, they'll also have an opinion. I've asked countless pros this question and I have yet to run across one who doesn't have a ready answer. What *am* I talking about, you ask? The Chiss-Goria cards, of course.
+
+</div>
 
 Tooth of Chiss-Goria costs three mana, has Affinity for Artifacts, can be played as an instant, and can tap to increase target creature's power by one until end of turn. Scale of Chiss-Goria is the exact same card except that it adds a point of toughness instead of power. Now, you would think that would be no debate about which of these two cards is the better one to have in your deck. Any reasonable player knows that power is better than toughness, right? Consider Alpha Myr and Omega Myr. The former gets at least some amount of respect and is certainly at least considered to be playable. Not so for Omega Myr, the downtrodden brother of the pair, and the one with the extra point of toughness.
 

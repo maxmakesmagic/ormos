@@ -68,7 +68,11 @@ archive_source:
   sha256: 8a8e85de2aac502aadde28c9dadc3c28d9c3c1d10492515ffeff20dc2b0a1ff2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I have been waiting for the release of ***Magic** 2012* for a year now, and it is now just about upon us! I can't wait to show you what a great set this will be. But first, let me introduce me and my team.
+
+</div>
 
 **Mark Globus (lead)**
 

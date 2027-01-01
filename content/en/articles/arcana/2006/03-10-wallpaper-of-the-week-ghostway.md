@@ -89,7 +89,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Jim Murray's **[Ghostway](https://web.archive.org/web/20060310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostway)** from the *Guildpact* set. Enjoy.
+
+</div>
 
   
 

@@ -102,7 +102,11 @@ render_recovery:
 ---
 [![](https://i.ormos.uk/a7/8c/a78c87a271e1495cc050e5d0c1b9dd3b16ae64d47ee79adbc5bc631d4336abdc.jpg)](https://web.archive.org/web/20081030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape)
 
+<div class="drop-cap">
+
 Today you are going to read this issue of Top Decks, which is about the Extended [Pro Tour–Berlin](https://web.archive.org/web/20081030000000/https://magic.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/berlin08). You are going to go night-night. When you wake up, it is very likely Pro Tour–Berlin will be well underway, and you can tune in here to **magicthegathering.com** and follow along with what promises to be a Wild West of [Kird Ape](https://web.archive.org/web/20081030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape)s and [Arcbound Ravager](https://web.archive.org/web/20081030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager)s.
+
+</div>
 
 So this article is going to try to give you a little context as to what you might see starting tomorrow.
 

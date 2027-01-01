@@ -70,7 +70,11 @@ archive_source:
   sha256: 078039e201b52efeb3a70c144e639e73cdd863f107e8f82cda5115430be58c9c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Are you ready? Weeks of spoilers have all led to the big day, just 48 hours from now. The *Magic 2010* prerelease! But first, how about your weekly dosage of **Magic** deck lists from around the world! Japan's Regionals season is inching to a close and we've got one more entry in that category from Kochi. If you're looking for what's been winning on the Pro Tour Qualifier circuit for Austin, check out the archived PTQ Top 8 lists. And for **Magic Online** Premier Events? All of them from the past week are here for your perusal!
+
+</div>
 
 (And if you're looking for a Prerelease near you, check out [the *Magic 2010* product page](https://web.archive.org/web/20100118183352/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/magic2010).)
 

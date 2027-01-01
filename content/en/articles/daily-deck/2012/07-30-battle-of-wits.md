@@ -136,7 +136,11 @@ render_recovery:
   - Terminus
   occurrences: 72
 ---
+<div class="drop-cap">
+
 It was four or five years ago now. The setting was a Denver PTQ. The format was Extended and Dredge was the best deck by a mile. Turn-two kills were commonplace and the format was very unforgiving. Meanwhile, with a deck reaching 250 cards high sat a kid playing on the verge of a Top 8. The deck featured just about every cool card of the format, from Pernicious Deed to Enduring Ideal, and was a blast to play. Of course, at the core of all of this madness sat Battle of Wits, one of the most iconic build-arounds of all time.
+
+</div>
 
  ![Battle of Wits](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Battle%20of%20Wits&options=) 
 

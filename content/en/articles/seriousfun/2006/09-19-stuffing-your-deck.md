@@ -334,7 +334,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 For those of you who haven't seen today's preview card… well, how the hell did you get here? Anyway, here it is:
+
+</div>
 
 ![](https://i.ormos.uk/2c/cf/2ccf39ebe6745d5f60ef37f2c57c92f719ea6848ebaf6e95c70bf146d09ed3a0.jpg)
 

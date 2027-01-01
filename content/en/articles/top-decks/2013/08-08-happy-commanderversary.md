@@ -59,7 +59,11 @@ archive_source:
   sha256: 674d080fc8f5a3f59bb5f2ba8b3d4afb18970330f8dc1d9fe7cff85333e5e536
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week is 20th Anniversary Week, a chance to look back and celebrate the past two decades of **Magic**. From [everything that was going to destroy the game](/en/articles/makingmagic/2013/08-05-twenty-things-that-were-going-to-kill-magic) to the [triumphant return of the writers of yesteryear](/en/articles/seriousfun/2013/08-06-a-little-help-from-my-friends) , this week is full of surprises and history within twenty years of gaming. 
+
+</div>
 
 It's a shame Commander has only been around for half of that, more or less.
 

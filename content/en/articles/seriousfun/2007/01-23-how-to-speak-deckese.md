@@ -76,7 +76,11 @@ archive_source:
   sha256: 43c3521699b8ff754cafc001632c8fb13c04c13c543a4895c3fdea79dc803feb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When you get five guys around a table to play a little **Magic** together, there's gonna be a lot of talking. Oh, I suppose you could have a table full of silent men, their eyes as cold and hard as chunks of ice, grimly flipping the cards as they angle their way towards victory….
+
+</div>
 
 …but what fun is that? You're here to enjoy yourself. You want conversation-free games, go play on **Magic** Online.
 

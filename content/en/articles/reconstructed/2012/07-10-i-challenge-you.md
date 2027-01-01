@@ -320,7 +320,11 @@ render_recovery:
   - Surgical Extraction
   occurrences: 467
 ---
+<div class="drop-cap">
+
  *You win the game.* 
+
+</div>
 
   
 

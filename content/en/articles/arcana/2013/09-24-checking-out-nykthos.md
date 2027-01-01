@@ -73,7 +73,11 @@ Find an FNM Near You!
 
 ![](https://i.ormos.uk/99/2a/992a23607a652585b77e78194c845817398a9d553e5a0697b602f070dc562f84.png) 
 
+<div class="drop-cap">
+
 This week's Friday Night **Magic** is going to be awesome. *Theros* hits the shelves and you can take part in the second phase of the Hero's Path! At your store you'll find a slightly altered poster of Nykthos, Shrine to Nyx, and it is in the alteration that you'll have to seek the aid of the gods of Theros for help on your quest.
+
+</div>
 
 The art in *Theros* is truly stunning and this card is a great example of it. The unobstructed view of Nyx is noted in the art description as "sacred ground, the place where worshippers can see their gods most clearly." And looking at this art, it is clear why. The Nyx sky is breathtaking to behold even in card form; imagine seeing it in person!
 

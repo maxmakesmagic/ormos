@@ -68,7 +68,11 @@ archive_source:
   sha256: 1cfbaf09c5bb2a7b23d3babcb7d6d811a8d67f724c276182a4bc5b6dbfb787d0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Congratulations to Mikaela Mielke, winner of the Cedar Rapids PTQ for Pro Tour *Return to Ravnica*, coming to Seattle in October. To find out more about qualifiers for Pro Tour *Return to Ravnica* [here](/en/articles/feature/2012/03-15-qualifiers-for-pro-tour-return-to-ravnica-in-seattle). World **Magic** Cup Qualifiers are also being held right now all across the world, in preparation for the tournament taking place at Gen Con, in Indianapolis. Find out more about the World **Magic** Cup Qualifiers [here](https://web.archive.org/web/20120427000000/http://archive.wizards.com/www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/worldmagiccup/qualifiers). 
+
+</div>
 
 *   **Pro Tour *Return to Ravnica* Qualifier Season (Standard)**
 

@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/a5/3f/a53fd80aecae255aea4c8380c2061b7cfef5273331a38b418c51bc7797388cec.jpg)*Rich Hoaen carries a powerful Limited reputation.*
 
+<div class="drop-cap">
+
 When I wrote my preview for this tournament, there were two clear favorites coming into the weekend - Anton Jonsson and Richie Hoaen. Scott Johns covered Anton's draft while I perched behind Richie (with an eye on Josh Ravitz, who was stationed one player removed to Richie's right). Hoaen and I had a friendly wager going for this weekend as to who was going to finish higher in the standings, Josh or Nicolai Herzog, and I was going against the man Mike Flores has dubbed "Rabbit."
+
+</div>
 
 Despite Ravitz being far more prepared than Herzog, I was not prepared to bet on his luck versus Herzog's luck. Plus, Herzog had won the last two Limited Pro Tours he had deigned to show up for. To give you an idea of where Herzog's Limited game was at that point, he was qualified for this event on rating despite going a combined 3-7 in Limited at his Nationals and at Worlds. Still, Richie wasn't going to leave anything to chance.
 

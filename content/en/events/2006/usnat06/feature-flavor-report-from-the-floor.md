@@ -79,7 +79,11 @@ render_recovery:
   - Hatching Plans
   occurrences: 24
 ---
+<div class="drop-cap">
+
 Magic isn't just a game of math skills, measured odds and draft orders - it's a game of reality-bending planeswalkers clobbering each other with the most devious spells they can muster. The Standard and *Ravnica-Guildpact-Dissension* draft portions of Day One showed off some of Magic's flavor in resounding fashion, conjuring up decklists, board-states and improvised-yet-vicious combos to tickle the Vorthos-minded.
+
+</div>
 
 ![Court Hussar](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Court%20Hussar&options=)
 

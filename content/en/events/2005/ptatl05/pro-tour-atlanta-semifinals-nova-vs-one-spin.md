@@ -79,7 +79,11 @@ render_recovery:
   - Loam Dweller
   occurrences: 46
 ---
+<div class="drop-cap">
+
 One Spin have come a long way since their Top 4 at Grand Prix-Osaka in January. This team of close friends seems to love to game together, and they had an awesome instructor for this tournament in Japanese Team Rochester master Itaru Ishida.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/e5/ad/e5ad7d0531d5987a3a4522f27c4e8ea3dbfe8cc75aed95b15746fe9eaa8459db.jpg"></div><div><i>Tomoharu Saito had a tough matchup against Nassif.</i></div></td></tr></tbody></table>
 

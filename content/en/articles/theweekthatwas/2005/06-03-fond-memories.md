@@ -76,7 +76,11 @@ archive_source:
   sha256: f69ca8d641a4f3e1a09ce2ec1c76c427e5471501c6af4982c508ee963bd10b0f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 With Pro Tour-Philadelphia well into our rearview mirrors, the summer season of Regionals, Nationals, and Grand Prix yet to start and the next PTQ season still three weeks away, this past week allowed for some quiet reflection on the game and how it has affected so many lives.
+
+</div>
 
 This weekend marks the 10-year anniversary of Neutral Ground, the tournament center I founded in 1995 with my wife Karla and two partners, Jim Pernicone and Glen Friedman. The last original partners sold off their interest in the store in 2001 to pursue other opportunities, but the store is still a fixture of the New York **Magic** community. Sometimes it seems that I spend more time there now than I did when I owned the place.
 

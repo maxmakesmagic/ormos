@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Welcome back to the Lab. Finally, a reprieve of sorts. After the triple whammy that was *New Phyrexia*, ***Magic: The Gathering** Commander*, and ***Magic** 2012*, I've finally calmed down some. Summer's supposed to be relaxing anyway.
+
+</div>
 
 Around this time last year, I wrote a column called [Authority Figures](/en/articles/from-the-lab/2010/07-15-authority-figures), which dealt with the cool planeswalker referencing cards in ***Magic** 2011*. ***Magic** 2012* carries this tradition one year further, although there are already some slight changes. The first big change was the actual 'walker lineup for this summer. I had always privately speculated on which of the original planeswalkers would get rotated out. When I saw the ***Magic** 2012* feature poster (with [Gideon Jura](https://web.archive.org/web/20110714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon+Jura) dead center, and [Sorin Markov](https://web.archive.org/web/20110714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin+Markov) lurking in the background), I figured the rest had survived the cuts.
 

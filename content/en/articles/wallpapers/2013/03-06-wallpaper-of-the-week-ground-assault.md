@@ -70,7 +70,11 @@ archive_source:
   sha256: 52e12b47851ad6bba6d5bc8c7850211925902f7b441b5baa11ed68d7f391563b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Karl Kopinski's [Ground Assault](https://web.archive.org/web/20130306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ground+Assault) from *Gatecrash*. Enjoy.
+
+</div>
 
 <table><tbody><tr><td><a href="https://i.ormos.uk/b5/e8/b5e83693e7c259b78deb6ace7d93329268b153fbc9ed24dcd098e4c78aa7a513.jpg"><img alt="Ground Assault" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/wallpapers/da1183_thumb.jpg"></a></td>&#10;			<td> </td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

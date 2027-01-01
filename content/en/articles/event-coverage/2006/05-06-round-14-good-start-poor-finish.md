@@ -43,7 +43,11 @@ archive_source:
   sha256: 41c824b4f51f7c435400da48303aa3b75cf08a144ae773555e3c5828cf6bb2d5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 For readers of the **Magic** website Brainburst, it seems like Paolo Vitor Da Rosa has been writing forever, but in reality he's only an 18-year-old college student from Brazil. He was in contention for a Top 8 slot in Hawaii right up until the last round, and is once again in the hunt here in Prague, proving at least when it comes to **Magic**, he swings both ways. Da Rosa's opponent is the ubiquitous Frenchman Olivier Ruel, who hasn't been outside a Top 8 hunt in the final rounds of a Pro Tour since about the time the Mayflower landed.
+
+</div>
 
 ### Game 1
 

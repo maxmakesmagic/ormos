@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/4b/b3/4bb38c0e5b2a42e3edeb4ad6dc7850f2594cade925ad1a9a5c9724028f9192b6.jpg)
 
+<div class="drop-cap">
+
 Louie Boileau was playing [Tooth and Nail](https://web.archive.org/web/20040702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail). The Montreal player made a name for himself with Top 8 appearances in Grand Prix Detroit and Montreal as well as a Top 16 finish at Pro Tour Nice. Murray "The Mauler" Evans burst onto the Canadian Magic scene when he finished second at 2001 Nationals. He appeared on the Pro Tour six times before a Top 64 at Amsterdam, which was followed by a disappointing San Diego. Murray was splaying Affinity and both players were 2-0.
+
+</div>
 
 ### Game 1
 

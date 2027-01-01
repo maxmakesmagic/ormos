@@ -71,7 +71,11 @@ archive_source:
   sha256: 4163c57cd361d72a0e8d3d3966cf86b64b677c7106da571fd04c539fc62e4805
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The "Friday Night Countdown" videos take the events of a Pro Tour (like last weekend's Pro Tour *Return to Ravnica*) and distill the events down to information that you can use at Friday Night **Magic**. The pros have played all these games, and now it's time to find out what we've learned!
+
+</div>
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)[.](http://www.youtube.com/embed/jSchXldoMnA)
 

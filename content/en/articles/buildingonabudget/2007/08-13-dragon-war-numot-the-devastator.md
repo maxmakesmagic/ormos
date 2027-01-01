@@ -778,7 +778,11 @@ render_recovery:
 
 <table><tbody><tr><td> Dragon Wars! In this five part series, Ben builds a Standard-legal deck around each of the five <i>Planar Chaos </i> Legendary Dragons. <ul>&#10;<li>Week 1: <a href="/en/articles/buildingonabudget/2007/08-06-dragon-war-intet-the-dreamer">Intet, the Dreamer</a></li>&#10;<li><b>Week 2: Numot, the Devastator</b></li>&#10;<li>Week 3: Teneb, the Harvester</li>&#10;<li>Week 4: Oros, the Avenger</li>&#10;<li>Week 5: Vorosh, the Hunter</li>&#10;</ul>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Hello everyone, and welcome back to Building on a Budget! We're moving to the second week of the Dragon War! This week's featured dragon? Numot, the Devastator. Before I start building my Numot deck, let me address a couple of concerns from last week's article.
+
+</div>
 
 First of all, some people are concerned that the Intet deck didn't feature much of Intet's activated ability. Guys, let's be realistic here—if you're smashing your opponent in the face with a 6/6 flying monster, activated abilities aren't going to do much to swing the game (especially if they are giving you one free card for three mana). If you're connecting with that Dragon, chances are you're going to win the game on the back of a 6/6 creature, not on that creature's ability. 
 

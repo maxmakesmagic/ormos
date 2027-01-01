@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Brandon Kitkouski's **Rites of Flourishing** from the *Future Sight* set. Enjoy.
+
+</div>
 
   
 

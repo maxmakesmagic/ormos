@@ -808,7 +808,11 @@ render_recovery:
 
 [![Magic Pro Tour Hall of Fame](https://i.ormos.uk/00/1f/001f40b2b7f920761f79e5da81f2daf4a7b30c397764152467a90768f6716cbe.jpg)](/en/articles/event-coverage/undated/tournaments-events-trading-card-game-magic-the-gathering-2)
 
+<div class="drop-cap">
+
 It began with a little tease in Randy Buehler's announcement for the Players Club. Hidden among the appearance fees, player levels, and paid airfare and accommodations was a single line of text that created almost as much buzz as the announcement of the Players Club itself:
+
+</div>
 
  *"Pro Tour Hall of Fame members automatically receive Level 3 benefits."* 
 

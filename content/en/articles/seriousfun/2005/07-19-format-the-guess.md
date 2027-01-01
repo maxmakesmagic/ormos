@@ -182,6 +182,10 @@ I loved the *Seinfeld* episode that did this. If you haven't seen it, you should
 
 Don't worry if you're not good at puzzling things like this out – just read it all the way through (perhaps a couple times), and if you're confused, I imagine you'll find more helpful information on the message boards. That's where I'll post any explanation, if necessary.
 
+<div class="drop-cap">
+
 I have something new for my readers to try this week. Bear with me: I'd like to try a format where *you guess what it is*. I just leave you clues. It's possible the way I will write the column is one of those clues – but I don't want to give anything away just yet!
+
+</div>
 
 *Anthony has been playing multiple **Magic** formats for over seven years, and has been writing far longer than that. His new fantasy young adult novel, [Jennifer Scales and the Ancient Furnace](http://www.jenniferscales.com/), was co-written with his wife MaryJanice Davidson, and comes out August 2005 from Berkley Books.*

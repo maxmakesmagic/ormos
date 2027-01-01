@@ -84,7 +84,11 @@ archive_source:
   sha256: f764249e9de40c081c365300a35d3a2a5c76faf16d270268a25ca0c95cedb423
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's been a year since we made any big modifications to the [**Magic** rules](https://web.archive.org/web/20040712000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules) – the last time was the *Eighth Edition* changes in July 2003. Recently, we've tried to limit major rules changes to once every two to four years, but sometimes, someone comes up with an idea that we absolutely must implement. In this case, the idea was to design and write official rules for playing multiplayer **Magic** games.
+
+</div>
 
 ![A new chapter for the Magic Comprehensive Rules](https://i.ormos.uk/cf/07/cf07480c1ceca64c72857920a97059ba2b34f86a8047a369a0d7053c5b8b07c6.jpg)
 

@@ -71,7 +71,11 @@ archive_source:
   sha256: 77e8b0800c2f2b249ce8e54366a02838d3bba8e86ea98fdfd7bc7d0fe324101d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Eric Deschamps's malefic [Balefire Dragon](https://web.archive.org/web/20111209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balefire+Dragon), from [*Innistrad*](https://web.archive.org/web/20111209000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/innistrad). Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

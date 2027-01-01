@@ -67,7 +67,11 @@ archive_source:
   sha256: 126d9104c47ccbbd80731238d85cdd7a11649a88301f42a1b57e7460de459102
 render_recovery: []
 ---
+<div class="drop-cap">
+
 How's this for a full menu of **Magic** decks? Let's start with *Scars of Mirrodin* Booster Draft at Grand Prix–Bochum and the current Pro Tour qualifier season as an appetizer. Then dig in to the new Standard metagame with 35 *Scars of Mirrodin* Game Day Top 8s plus a slew of **Magic Online** events featuring the new set. If you still have room for dessert, treat yourself to the rest of the formats that **Magic Online** brings to Decks of the Week every week. Dig in!
+
+</div>
 
 *   **Grand Prix–Bochum (*Scars of Mirrodin* Limited)**
     *   [Top 8](https://web.archive.org/web/20101104000000/https://magic.wizards.com/en/events/coverage/juzas-safe-pair-hands) (Booster Draft)

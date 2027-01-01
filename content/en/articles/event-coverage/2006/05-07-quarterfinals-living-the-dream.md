@@ -43,7 +43,11 @@ archive_source:
   sha256: fafb776b1d5f93fe851b658c74b1f4d464d6d5db5e01234ae771bfcfb3d63338
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Sitting under the lights, Rasmus Sibast played against Aaron Brackmann in this quarterfinal of Pro Tour-Prague, the city that has been one of the inspirations for Ravnica. The set draws lots of inspiration from the Eastern European mythology, and much like Eastern Europe after the demise of the Soviet Union, Ravnica block drafting was shaken up by *Dissension*. Both Rasmus Sibast, the Danish national champion, and Aaron Brackmann, German Nationals finalist, have found good footing in this shook-up world of multicolor madness.
+
+</div>
 
 Brackmann was very content with his deck, having drafted green-blue with a red splash. He liked his chances in the match, having Drowsing Shaman with both [Seal of Fire](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Fire) and [Seal of Doom](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Doom) in his 40 cards, as well as [Electrolyze](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrolyze) and [Steamcore Weird](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steamcore+Weird) for additional removal. His curve tops out with [Gleancrawler](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gleancrawler), and his mana base is supported by three [Silhana Starfletcher](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silhana+Starfletcher)s.
 

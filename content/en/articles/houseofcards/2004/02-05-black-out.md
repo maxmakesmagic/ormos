@@ -598,7 +598,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to the penultimate day of Black Week. Or, to be more accurate (in a less accurate way), Black Week #3. If you’ve been following along since the beginning, you may have noticed that Black Week popped up later than it should have. I’m partially to blame for that. It was originally scheduled for sometime in November, but I argued that it shouldn’t appear so close on the heels of Black Week #2, otherwise known as [Halloween Week](/en/articles/houseofcards/2003/10-30-tricks-treats). Check it out for decks featuring kooky, spooky, and utterly ooky critters. But that wasn’t the first time I dedicated a week to nothing but black decks. My first week as a columnist was [Zombie Week](/en/articles/houseofcards/2003/03-06-bringing-in-the-dead). Not much ![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif) action that week. 
+
+</div>
 
 So that leaves me with a challenging task: Create decks that showcase the diabolical skills of black without stepping on my own toes from before. No Zombie decks. No ghoulish monster decks. Just evil, evil, evil decks (to which you may add a halfway-evil sideboard). I can do that.
 

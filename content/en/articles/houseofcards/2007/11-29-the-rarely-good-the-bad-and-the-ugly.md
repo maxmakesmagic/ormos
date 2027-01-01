@@ -1270,7 +1270,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome back to House of Cards! It's been a while, dear Johnnies, so I'm sure you're ready to build some casual decks with strange cards. Heck, you're probably champing, chomping, possibly even chimping, at the bit, so let's cut the chit-chat, scrap the preamble (and the postamble too, while we're at it), and get down to business.
+
+</div>
 
 *Lorwyn* has been out for several weeks now, which is plenty of time to decide whether or not some of our friends with gold expansion symbols deserve the self-esteem-crushing label "reject rare." The cards I'm going to talk about aren't "rejects" as much as simply "under the radar." But "under-the-radar rare" just doesn't crush the self-esteem in quite the same way. No one said I was "under the radar" in high school, for example.
 

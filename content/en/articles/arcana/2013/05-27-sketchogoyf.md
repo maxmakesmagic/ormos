@@ -67,7 +67,11 @@ render_recovery:
   - Tarmogoyf
   occurrences: 1
 ---
+<div class="drop-cap">
+
 You already know about a few cards from *Modern Masters*, and as this week proceeds you will learn even more (so keep checking the [Card Image Gallery](https://web.archive.org/web/20130711222108/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/modernmasters/cig)). [The first card revealed](/en/articles/arcana/2012/10-22-announcing-modern-masters-2) for the set came as the large and moving Tarmogoyf, originally printed in *Future Sight*. And hey, look, it has new art! 
+
+</div>
 
 ![](https://i.ormos.uk/a6/5b/a65b11f58252a651a6fbec4467ce9c8fd79d51c29e5d39433990952f46b25c69.jpg) 
 

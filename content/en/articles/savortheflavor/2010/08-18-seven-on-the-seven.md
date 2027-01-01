@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: a9e10b8eedac5458311329e8d06ded5e9c7e38f272bf63e3d85755ab19d77503
 ---
+<div class="drop-cap">
+
 I shuffled my brain for a while, and now I am fanning out seven things before me, the seven things I have to tell you about opening hands.
+
+</div>
 
   
 

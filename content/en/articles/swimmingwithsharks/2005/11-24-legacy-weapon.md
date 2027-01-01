@@ -668,7 +668,13 @@ render_recovery:
 
 * * *
 
-![](https://i.ormos.uk/d4/75/d47587caeaa83b9210e9c21a28e59c0e56519dbe3e3cc8a2b96e133ca14980f8.jpg) Jon Sonne -- a longtime Pro Player and already a Grand Prix Champion -- may have taken the top honors at [last week's big event](https://web.archive.org/web/20090602091754/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpphi05/welcome) in Philadelphia, but the story for much of the Grand Prix was the surprising performance of Chris Pikula and his B/W homebrew deck. Eschewing a traditional archetype, Chris, an original member of Team Deadguy, not to mention the smiling face that greets players on Christopher Moeller's Meddling Mage, has spent the last couple of years away from competitive **Magic**, putting his spellcraft aside in favor of "real life" concerns like marriage, family, and career.
+![](https://i.ormos.uk/d4/75/d47587caeaa83b9210e9c21a28e59c0e56519dbe3e3cc8a2b96e133ca14980f8.jpg)
+
+<div class="drop-cap">
+
+Jon Sonne -- a longtime Pro Player and already a Grand Prix Champion -- may have taken the top honors at [last week's big event](https://web.archive.org/web/20090602091754/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpphi05/welcome) in Philadelphia, but the story for much of the Grand Prix was the surprising performance of Chris Pikula and his B/W homebrew deck. Eschewing a traditional archetype, Chris, an original member of Team Deadguy, not to mention the smiling face that greets players on Christopher Moeller's Meddling Mage, has spent the last couple of years away from competitive **Magic**, putting his spellcraft aside in favor of "real life" concerns like marriage, family, and career.
+
+</div>
 
 But nobody, as they say, leaves forever.
 

@@ -78,7 +78,11 @@ render_recovery:
 ---
 *We're taking a two-week holiday break and will be back with new stuff on Monday, January 3, 2011. Until then, please enjoy our favorite Arcanas of 2010. This article originally ran May 18, 2010.* 
 
+<div class="drop-cap">
+
 Let's consider Hand of Emrakul.
+
+</div>
 
   
 

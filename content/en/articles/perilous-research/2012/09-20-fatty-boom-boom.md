@@ -193,7 +193,11 @@ render_recovery:
   - Melira, Sylvok Outcast
   occurrences: 201
 ---
+<div class="drop-cap">
+
 Hello and welcome to another week of *Return to Ravnica* previews here on DailyMTG.com. I'll get into some metagame analysis after we take a look at the latest preview card. Today's preview card is one of the biggest fatty boom booms ever printed for its cost. I've always like gigantic monsters that threaten to take over the game by themselves. But sinking a lot of mana into a big creature is risky; you end up spending a lot of resources to accomplish nothing if your opponent has the right kind of removal. However, your opponent won't always have the correct removal spell. The right kind of gigantic monster can take over a game if it goes unanswered.
+
+</div>
 
 Remember Broodmate Dragon? Getting 8 points of flying power for six mana is a great deal, but the fact that Broodmate Dragon's power was split between two separate bodies made it a much more powerful card. Broodmate could play offense and defense at the same time, it required multiple removal spells in order to be dealt with, and it ended the game very quickly if it went unanswered. For months, Broodmate Dragon was the premier win condition for control decks.
 

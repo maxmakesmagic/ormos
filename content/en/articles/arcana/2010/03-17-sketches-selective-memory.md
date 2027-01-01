@@ -78,7 +78,11 @@ render_recovery:
   - Selective Memory
   occurrences: 6
 ---
+<div class="drop-cap">
+
 Today, we're going to look at Jace Beleren, as seen in the *Worldwake* card Selective Memory. The original sketch came from a different angle than the final version.
+
+</div>
 
   
 

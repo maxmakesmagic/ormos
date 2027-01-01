@@ -84,7 +84,11 @@ reprint_of:
 ---
 *This article originally ran on February 10, 2009.*
 
+<div class="drop-cap">
+
 Ah, new sets. A fertile ground of Arcana topics, you might think. And you'd be right, too!
+
+</div>
 
 Since it's Domain Week, let's start with [Worldly Counsel](https://web.archive.org/web/20091221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worldly+Counsel), shall we?
 

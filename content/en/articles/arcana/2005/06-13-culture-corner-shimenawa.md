@@ -87,7 +87,11 @@ render_recovery:
 ---
 <figure class="card-frame"><a><img alt="Mikokoro, Center of the Sea" src="https://i.ormos.uk/0f/f7/0ff7fc61f3de7149076fe635ba8c08cee7bc9660fb7c732d02e44a65acb5284f.jpg"></a></figure>
 
+<div class="drop-cap">
+
 We've already described on magicthegathering.com how the world design of Kamigawa was informed by considerable research by R&D into Japanese myth and culture. 
+
+</div>
 
 Today we look at one example from a John Avon-illustrated, card-drawing land in *Saviors of Kamigawa*: **[Mikokoro, Center of the Sea](https://web.archive.org/web/20050613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mikokoro%2C+Center+of+the+Sea)**.
 

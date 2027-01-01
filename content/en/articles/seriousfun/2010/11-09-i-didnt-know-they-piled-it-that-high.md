@@ -76,7 +76,11 @@ archive_source:
   sha256: a2a30a130c4ba7110bd6e0e14a91d0bf5c8f6ee7116d913af0a048be8007f4ab
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It was just about a year ago when I shared something that is simultaneously both obviously simplistic and richly entertaining: [the Stack](/en/articles/seriousfun/2009/11-24-the-stack-and-back). And just a few months back I answered some of your questions about [building a Stack](/en/articles/seriousfun/2010/05-25-bouncing-back-for-you). The two together give a rough idea of how the whole deal works and will give you a solid start if you're already working to build one.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/sf/sf116_labcoat.jpg)  
 

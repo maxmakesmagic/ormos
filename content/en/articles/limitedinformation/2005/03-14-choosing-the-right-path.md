@@ -76,7 +76,11 @@ archive_source:
   sha256: 32bc4e2971c02cd712a18de4f842eb6a46e809803247c50cedf9d5b384c4b4a2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's article is being written slightly ahead of my usual schedule as tomorrow - Wednesday 7th as I write this - I fly out for [Pro Tour Atlanta](/en/articles/event-coverage/undated/nova-burns-brightest-in-atlanta-2)! It'll be my 11th or 12th PT event I think (plus or minus two, I really have no idea these days) but I'm much happier with my perspective going into this one. I think my understanding of the Limited game and this format is as good as it ever was, if not better, but at the same time I don't really have that burning desire to win any more. If this wasn't a team event I'm fairly sure I would skip it but luckily it IS a team event and the worst that can happen is that I get to spend some time with some great friends who I don't get to hang out with very often. It's a win-win situation for me really! We've done zero practice drafts so far as we all live quite far apart from each other and all lead very busy lives that don't leave a lot of time for **Magic**. All that means is that we have no expectations for the event, and likewise we don't feel that there's any pressure on us to perform. All-in-all I'm looking forward to the weekend immensely!
+
+</div>
 
 Like many players I enjoy reading the coverage so if you want to check out how we performed and who won the big event be sure to check out [the PT Atlanta coverage](/en/articles/event-coverage/undated/nova-burns-brightest-in-atlanta-2).
 

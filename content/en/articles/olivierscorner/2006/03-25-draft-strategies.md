@@ -70,9 +70,13 @@ render_recovery: []
 ---
 ![Mr Olivier Ruel](https://media.magic.wizards.com/image_legacy_migration/magic/images/ads/Be%20Olivier.jpg)
 
+<div class="drop-cap">
+
 On every Saturday, I'm going to discuss here about draft strategies. It might be about one specific pick in a draft, a color association or even about a full draft.  
  For today, I decided to go for the last option, as I was drafting online with my friends **Quentin Martin** (UK) and **Jose Barbero** (Argentine), and with my brother **Antoine** staying behind me and commenting my pick.  
  Of course, *Dissension* is not out yet, but it is still interesting to draft RRG, to discuss the strength of the cards as well as to practice the game itself.
+
+</div>
 
 ### First draw
 

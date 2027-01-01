@@ -57,7 +57,11 @@ render_recovery: []
 
 * * *
 
+<div class="drop-cap">
+
 Hello once again, faithful readers. Today we are going to cover perhaps the most important strategic decision I can impart to you during our brief time each week
+
+</div>
 
 > *Just sit right back and you'll hear a tale,  
 >  A tale of a fateful trip.  

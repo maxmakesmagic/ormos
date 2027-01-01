@@ -80,7 +80,11 @@ render_recovery:
   - Umezawa's Jitte
   occurrences: 96
 ---
+<div class="drop-cap">
+
 Coming into Round 10, both Stuart and Dan are sitting comfortably on 7-2 records. Stu is playing the Magnivore deck he's championed for what seems like an age, Dan is hoping to get the jump with a Zoo deck packed with efficient weenies and burn.
+
+</div>
 
 Stu won the die roll, and kicked things off with a tapped Steam Vents. Dan had the turn one Kird Ape, but sadly had to take pay 2 life to cast it without even getting a Forest for his trouble, with Sacred Foundry coming down to pay for the monkey. This gave Stu a moment's pause, before he dropped an Island and played Pyroclasm, taking out the 1/1 Ape before Dan could play a Forest. Dan untapped for turn 2, then laid an untapped Temple Garden.
 

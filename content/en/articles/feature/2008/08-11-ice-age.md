@@ -85,7 +85,11 @@ Mechanics introduced in *Ice Age* include:
 
 (For the Ice Age FAQ, see the [Magic Set FAQs page](https://web.archive.org/web/20080512023950/http://www.wizards.com/default.asp?x=magic/rules/faqs).)
 
+<div class="drop-cap">
+
 I**ce Age continues the story of Terisiare, the setting for the conflict in Antiquities.**
+
+</div>
 
 Thousands of years after the explosion at Argoth ended the Brothers' War, a severe Ice Age has descended over Dominaria, changing the face of the land and reducing the civilizations of Terisiare to scattered tribes. The strong have turned to barbarism. The weak have died. Their struggle is against more than the snow: the people of Kjeldor must battle against the mighty necromancer Lim-Dûl, and his demon lords Leshrac and Tevash Szat.
 

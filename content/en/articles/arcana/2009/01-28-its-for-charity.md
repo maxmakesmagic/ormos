@@ -72,7 +72,11 @@ render_recovery: []
 ---
 [![](https://i.ormos.uk/21/0f/210fda7cc49f3f16943a308941073389d54fc512773da2534eea7ae4218f811e.jpg)](http://www.childsplaycharity.org/)
 
+<div class="drop-cap">
+
 Every year, Penny Arcade runs [Child's Play](http://www.childsplaycharity.org/), a charity devoted to rounding up toys, games, and money for children's hospitals. And one of the key events is the annual [Charity Auction](http://www.childsplaycharity.org/cpdinner.php), at which various cool gaming-related things are auctioned off.
+
+</div>
 
 We bring this up because this year, the "tour of Wizards of the Coast and **Magic** R&D" went for $1,900 (which, the **Magic** brand team would like us to point out, is $300 more than the D&D tour went for), and the tour happened on Monday, conducted personally by Mark Rosewater. Congratulations to Aaron Doukas:
 

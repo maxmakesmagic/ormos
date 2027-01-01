@@ -51,7 +51,11 @@ archive_source:
   sha256: fd01266188e29babe8ebb6fb5b366351a51330abce056f5173f338b9d01afcb0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Modern is a pretty big format, drawing its power from thirty-two different sets. Interestingly, the metagame contains decks that draw from all of those sets. Taking a look at some of the cards being played from each set, you get a sense of the breadth of the metagame, and of *Magic* as a whole, seen through the lens of this one format.
+
+</div>
 
 ![](https://i.ormos.uk/52/c7/52c75ef6e8f1b9aa20237fcd7666103561b3abcee1b2b08fb0fbbc0ff175feed.png)
 

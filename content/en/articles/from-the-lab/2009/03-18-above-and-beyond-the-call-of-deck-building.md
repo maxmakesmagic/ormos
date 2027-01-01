@@ -161,7 +161,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/95/37/9537daba84e273417f228fc964998d1e591cc3efcc8dbfd442db5eee021e922f.jpg)
 
+<div class="drop-cap">
+
 This week, as per the title, we'll be going above and beyond the call of deckbuilding—or, as it is commonly abbreviated, A and B the C of D, wot! The D usually stands for "Duty," but as it goes in my friendly laboratory (well, my friendly antechamber), crazy deck-building is my solemn duty. I'm coming at you all today with a special four-pack of *Conflux* decks based around cards that have slipped out of the mainstream for one reason or another.
+
+</div>
 
 Two of these decks will be based around certain cards with gold symbols that haven't gotten much attention or playtime. In short, reject rares. They're funny things, reject rares. They vary from the promising (Vicious Shadows) to the mediocre (Twinning Glass) to the downright awful (the Mudholes, Pale Moons, and Moonlaces of the world.) Yet somehow, all three of these sub-categories carry within them a strong appeal to rogue Johnny deckbuilders, who would like nothing more than to see an unused card get some love. Reject rares have even spawned their own draft format (the straightforwardly titled Reject Rare Draft) that is a surprising blast to take part in.
 

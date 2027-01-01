@@ -80,7 +80,11 @@ render_recovery: []
 
 [Download **Magic Online**](https://web.archive.org/web/20130909000000/https://accounts.onlinegaming.wizards.com/)
 
+<div class="drop-cap">
+
 The **Magic Online** Cube returns Wednesday, September 25, following the downtime.
+
+</div>
 
 This Cube changes things up a bit. Besides introducing new cards as we usually do-- this time we've swapped in eight new cards--we've also boosted the prizes for both Cube formats and changed the entry options. Read on for the full details!
 

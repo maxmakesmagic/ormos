@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![Rakdos Augermage](https://i.ormos.uk/3d/7a/3d7a8b773558c89d9553fb63b4e23f13c059669b287f313f8c26bc1be8a90bf2.jpg)
 
+<div class="drop-cap">
+
 Malaysia's Terry Soh is best known for dominating last year's **Magic** Invitational, where he earned the right to appear in the art of the Invitational card he designed: the gruesome [Rakdos Augermage](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Augermage). Terry has proved equally adept at RAV-GPT-DIS draft, posting ten wins out of 12 rounds. Needing only a 1-1-1 record to make Top 8, Terry planned to stick to the same combination he'd taken in all four previous drafts: the popular Blue-Green-Red. For this draft we recorded all of the picks by each player, so once we've got it online you'll be able to use the [Draft Viewer](https://web.archive.org/web/20060506000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=5_6_2006_6_20_40_0) to follow the draft yourself!
+
+</div>
 
 Many players are drawn to UGR largely for the synergistic combination of UG's Graft and RG's Bloodthirst, aka "Bloodgraft," but not Soh. He analyzed the format by identifying Izzet and Simic as the strongest guilds, then deciding that to get them every single time, he was willing to give up on having any *Ravnica* guild to draft at all. Gruul ends up being the natural third guild in the trio. As a large set, *Ravnica* has enough monocolored cards and hybrid cards to fill out a third of his picks even without any guilds in his colors. While he'll use the Graft/Bloodthirst combo if it comes up, Soh prefers to use graft to increase the size of his blue fliers - especially the aggressive three common Simic fliers in *Dissension*: [Assault Zeppelid](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assault+Zeppelid), [Helium Squirter](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helium+Squirter), and [Silkwing Scout](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silkwing+Scout). *Guildpact*'s burn and *Ravnica/Guildpact*'s numerous blue card advantage tools round out the archetype.
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: 34ae4733783ec8e6c64e80372b5f1ea7dcfbd9c07c5b4ef434966511bb9fac1c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 What tournament **Magic** player doesn't dream of representing his or her country at the World **Magic** Cup? For [qualified players](https://web.archive.org/web/20130531000000/http://www.wizards.com/wpn/News/Article.aspx?x=2013_03_01_WMCQ), this is your last chance to round out your National team. Three of the four slots have already been determined in seventy-one countries and each and every one of those countries will be hosting [World **Magic** Cup Qualifiers](https://web.archive.org/web/20140610104018/http://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/worldmagiccup/qualifierlist) Saturday or Sunday. Two of the filled slots on each team came via WMCQs and the third was settled throughout the nineteen rounds of [Pro Tour *Dragon's Maze*](https://web.archive.org/web/20130531000000/https://magic.wizards.com/en/events/coverage/ptdrm13) .
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw249_gatica.jpg)
 

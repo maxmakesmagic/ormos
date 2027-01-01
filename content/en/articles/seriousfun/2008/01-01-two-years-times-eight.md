@@ -82,7 +82,11 @@ render_recovery: []
 
 *This article originally ran February 27, 2007*
 
+<div class="drop-cap">
+
 Considering that Pro Tour Cleveland 2007 marks the second anniversary of Multiplayer as a sanctioned format, I thought I'd interview Scott Larabee about the origins of Professional Multiplayer and its success and controversy as it's evolved. 
+
+</div>
 
 *So how did Multiplayer get established as an official PTQ format?* 
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: fdfdef780300e972d2328bd195915940fb9bc0975d919e7f1f896d0f1d44b3b2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 A select few cards, such as [Lightning Bolt](https://web.archive.org/web/20120418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt), are good in the majority of situations that come up in Limited. If your opponent is at 3 life, you can use [Lightning Bolt](https://web.archive.org/web/20120418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) to just win the game. If there's an evasion creature that you need to deal with, you can burn it right out of the sky. If you want to keep your offense going, you can use [Lightning Bolt](https://web.archive.org/web/20120418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) to take out a key blocker. All for only one mana!
+
+</div>
 
 But most cards aren't going to be all-stars in any deck you put them in. Some cards, like Sigarda, Host of Herons, are amazing when you cast them—but have very strict mana requirements. Tandem Lookout is great in a deck full of removal spells—or when paired with a Wingcrafter (or just about any other evasion creature)—but if you don't have any good way to break through your opponent's defenses you might be better off replacing it with a bigger body.
 

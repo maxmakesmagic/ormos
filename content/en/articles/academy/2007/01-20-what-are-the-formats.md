@@ -78,7 +78,11 @@ archive_source:
   sha256: 46193cbcdd695ad32d60f4ef94d8d0fc4a35dab0cd90f1882a31fd8f17d2aa05
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello and welcome to Magic Academy! Today we'll be looking over the various Constructed formats used in competitive play.
+
+</div>
 
 ![Reshape](https://i.ormos.uk/a9/f0/a9f06011389bc9b57beca230cba49d10fd8caa166850aa5a12064cfc4e21528e.jpg)
 

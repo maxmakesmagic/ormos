@@ -147,7 +147,11 @@ render_recovery:
   - Viral Drake
   occurrences: 116
 ---
+<div class="drop-cap">
+
 Pro Tour Nagoya is [this weekend](/en/events/2011/nagoya11/magic-weekend-nagoya-event-information). Some of the finest players in the world will get a chance to show off their skills at *New Phyrexia/Mirrodin Besieged/Scars of Mirrodin* booster draft and their newest concoctions for the relatively unexplored *Scars of Mirrodin* block constructed format. 
+
+</div>
 
 ![](https://i.ormos.uk/b2/5a/b25a8d5293b84538b8a2483a47a408d9ac81f0011fe9e2cead14bbd884971dab.jpg)
 

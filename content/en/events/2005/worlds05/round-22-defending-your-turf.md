@@ -84,7 +84,11 @@ render_recovery:
   - Sunhome Enforcer
   occurrences: 36
 ---
+<div class="drop-cap">
+
 It takes a very specific set of circumstances, but the Slovak Republic is within shouting distance of the team finals. First, America has to beat Norway, because if they draw, the best Slovak Republic can get is third. So if America beats Norway, then all the Slovak Republic has to do is win its match against Japan. Sounds easy, right?
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/02/8c/028ce0bfed5ad226f6b4ad3076948438b463ffacd8cf6a955f233765800b93b3.jpg"></div><div><i>The Slovak Republic had a chance to make it to the finals.</i></div></td></tr></tbody></table>
 

@@ -52,7 +52,11 @@ archive_source:
   sha256: 0b8aa7a31c45b26e2352e977f81c15b4a9768e4e5c1b1cfc1f1469fa08545452
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Is this the beginning of the end for Kai Budde?
+
+</div>
 
 Last year, for the first time in what seems like forever, Budde failed to win the Pro Tour Player of the Year. In finishing a distant 8th (28 points behind winner Gabriel Nassif), Budde -- widely considered the greatest player of all time -- admits the end may be near.
 

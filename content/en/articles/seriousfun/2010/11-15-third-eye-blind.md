@@ -58,7 +58,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 If the thick haze of a smoldering, pock-mark littered battlefield didn't tip you off already, it's Burn Week and you should be warned: it gets hotter than the kitchen in here.
+
+</div>
 
 ![](https://i.ormos.uk/0e/53/0e53b678fec60e2d3e38525f8f899f1f354f0e6fbce6edf1ac6776e103ecd452.jpg)
 

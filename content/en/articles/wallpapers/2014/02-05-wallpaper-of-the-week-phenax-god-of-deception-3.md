@@ -52,7 +52,11 @@ archive_source:
   sha256: cd7bc3cff20f7b949c02836bc6d9feb12ddfe3db5660878ba454fcdb9a3d28e9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Ryan Barger's Phenax, God of Deception, from *Born of the Gods*. Enjoy.
+
+</div>
 
 <table><tbody><tr><td><img alt="Phenax, God of Deception" src="https://i.ormos.uk/5f/6c/5f6cb629bc69c4f54504c8c5cf45c4fc7eb5b8864c5aab426b1879ab6c086e8e.jpg"></td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Phenax, God of Deception" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Phenax%2C+God+of+Deception"></div>&#10;			</div>&#10;			</td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

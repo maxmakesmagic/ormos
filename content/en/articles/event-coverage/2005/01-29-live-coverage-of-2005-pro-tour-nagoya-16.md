@@ -43,7 +43,11 @@ archive_source:
   sha256: beeeedc26591c0581caf04dc1b4a08e3240fcd32ac755a9dc614c21c19a18a82
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In the beginning of the *Champions of Kamigawa* season, one of the most contentious issues before the **Magic** community was the proper pick order for the white commons.
+
+</div>
 
 The three best were clearly [Kabuto Moth](https://web.archive.org/web/20050129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kabuto+Moth), [Cage of Hands](https://web.archive.org/web/20050129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cage+of+Hands) and [Kitsune Blademaster](https://web.archive.org/web/20050129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitsune+Blademaster), and *everyone* had a strong opinion about their ranking. As the season progressed, most pros gravitated toward the ranking of [Kabuto Moth](https://web.archive.org/web/20050129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kabuto+Moth) first, with Blademaster and [Cage of Hands](https://web.archive.org/web/20050129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cage+of+Hands) following second and third (or third and second, depending on your deck).
 

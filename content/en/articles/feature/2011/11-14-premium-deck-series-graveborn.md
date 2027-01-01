@@ -172,7 +172,11 @@ render_recovery:
   - Diabolic Edict
   occurrences: 167
 ---
+<div class="drop-cap">
+
 When Aaron Forsythe asked me last year to figure out who should work on the next *Premium Deck Series* featuring a Reanimator-style of deck, I was quite happy. I knew just who I wanted to have work on it: me!
+
+</div>
 
 ![](https://i.ormos.uk/ff/b1/ffb13f6a5ad3e9495daabf52570fab431add7fc2684ea52287f941546b8f208b.jpg) 
 

@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab! Since that sentence had rebound (thanks to my preview card [Cast Through Time](https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cast+Through+Time)), it'll repeat itself on my next upkeep (which would presumably be next week.) Of course, since I start each column with a friendly greeting, I've apparently had [Cast Through Time](https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cast+Through+Time) on the battlefield this whole time. I've heard of the Future Future League (which itself has a rebound in its name), but this is ridiculous.
+
+</div>
 
 All kidding aside, welcome to Rebound Week. You may be wondering what tricky rebound cards I'll be experimenting with today. Of course, we'll get to that after the introduction, but I thought I'd take some time to talk about my first impression of rebound. When I first scanned the text of [Cast Through Time](https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cast+Through+Time), I was a bit confused. Where could a new keyword for instants and sorceries go that flashback, retrace, replicate, and others haven't already gone? I also misread the card at first, believing the initially played rebound spell to be exiled without effect, rather than being cast first (I missed the resolve trigger.)
 

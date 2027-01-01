@@ -84,7 +84,11 @@ archive_source:
   sha256: 32bf8803a73fb07d874bb58d885882d40a959ac3050b339b960f74cd26161ca8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's been a while since you've been home. This was not unexpected, of course. You're a planeswalker who is constantly hungry for more power and knowledge, and one does not discover new spells and sources of mana by sitting around. However, you've recently seen a lot of chaos even for planeswalker standards. You watched a plane flip polarity in front of your very eyes, then soon after you observed the chaos when five different planes collapsed onto one another. You aren't sure how many planeswalkers have seen even one planar event of that magnitude, let alone two back-to-back. However, all that change got a little tiring, and you've chosen to come home to relax for a while before going on your next adventure.
+
+</div>
 
 You came home to get a break from worlds in flux. No plane is safe from change, however, and things are not exactly as you remember them. The townspeople chatter about mysterious nighttime disappearances and refuse to leave their homes after dark. The newly chosen captain of the watch invites you to join a band of men and women trying to uncover the source of these disappearances, but you decline.
 

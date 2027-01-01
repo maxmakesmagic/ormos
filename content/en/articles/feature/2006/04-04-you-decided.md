@@ -91,7 +91,11 @@ render_recovery:
   - click here
   occurrences: 2
 ---
+<div class="drop-cap">
+
 After 64 different match-ups and over half a million (583939) votes, we've at last got a winner. It all started back on Friday, February 10, with a special lead-on vote between first mate Vhati *il*-Dal and Commander Greven *il*-Vec to see who would get the last open slot in the contest and the chance to face [Sliver Queen](https://web.archive.org/web/20060404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Queen) in the first round of bracketed voting. This match-up actually came from the storyline, where Vhati tries to take Greven out by firing the *Weatherlight's* cannons at his commander. Failing to get the job done, Vhati is then thrown overboard to his death by Greven. In the fan vote, however, Vhati got his revenge, and with that, the latest You Decide! was underway.
+
+</div>
 
 This time around, for several reasons, R&D wanted to get a gauge on which legends the readers were most interested in. With such a nebulous goal, "You Decide!" made perfect sense, since there wasn't any one criteria R&D was looking for beyond "which legends do the readers like?"
 

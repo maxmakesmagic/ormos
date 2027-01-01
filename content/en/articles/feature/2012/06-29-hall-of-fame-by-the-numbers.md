@@ -68,7 +68,11 @@ archive_source:
   sha256: a06d326a9a476cc2339e6e13693b5f94573a9fff0fd2ef46a04a2c37404dbdd4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 A Hall of Fame means many things to many people. Is it a way to congratulate and honor those who have excelled at a game over their career? But what if that career wasn't very long? Can excellence during a single year—or even a single event—warrant enshrinement from an otherwise undistinguished career? Different people will rally for those who contributed to the game from the outside, or at least away from the actual competition. Many want a large Hall, honoring anyone who was ever recognizable. Others favor a small Hall, reserving the nominations for only those who were truly legendary.
+
+</div>
 
 [![](https://i.ormos.uk/57/cc/57cca9c43d91f55b1c6b33e41bd5178c7d1c45cd893654a30df80524510179e1.jpg)](https://web.archive.org/web/20120629000000/https://magic.wizards.com/en/node/574031)
 

@@ -494,7 +494,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 There we were, playing Two-Headed Giant in the old games library that used to serve as headquarters for the **Magic** creative team. Each of us had a deck comprised of one of each card from a particular *Ravnica* block guild, lands, and enough non-guilded cards to bring the total to 60. Across the table sat Brandon Bozzi with Dimir cards and Matt Cavotta with Selesnya. I was wielding Azorius and my teammate, the distinguished Mark Rosewater, was controlling the Simic Combine.
+
+</div>
 
 <figure class="card-frame"><a><img alt="Soulsworn Jury" src="https://i.ormos.uk/2c/fd/2cfd74d03d67da59ffd7a628ef5d44d0387f21d9401add67a163a863e259c766.jpg"></a></figure>
 

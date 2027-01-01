@@ -86,7 +86,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 You like Steve Argyle's Admonition Angel, right?
+
+</div>
 
   
 

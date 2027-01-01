@@ -78,7 +78,11 @@ render_recovery:
   - Murasa Pyromancer
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Welcome to another edition of Sketches! Today, we take a look at Murasa Pyromancer.
+
+</div>
 
   
 

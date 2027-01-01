@@ -229,7 +229,11 @@ render_recovery:
   - Skirsdag High Priest
   occurrences: 380
 ---
+<div class="drop-cap">
+
 Usually, cards that can kill in one hit are given some kind of disadvantage that makes them easy to remove. A small body. Some kind of drawback. *Something*, so that, when it gets active, your opponent isn't just dead. 
+
+</div>
 
 *Usually.* 
 

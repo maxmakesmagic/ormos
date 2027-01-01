@@ -1136,7 +1136,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/c3/0a/c30a22f69949d166a96cce84a73dab6a2b8c90abb3bf6a19ba852f7bc7090bf9.jpg)
 
+<div class="drop-cap">
+
 One of the joys of writing an outsider column is that, unlike certain Monday and Friday colleagues, I'm still allowed to muck around with my fellow mortals in honest-to-goodness sanctioned events. Did I say allowed? I mean encouraged.
+
+</div>
 
 > From: Scott Johns(xxx@Wizards.com)  
 >  To: Noah Weil(xxx@gmail.com)  

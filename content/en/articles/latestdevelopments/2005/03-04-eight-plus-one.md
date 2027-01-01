@@ -88,7 +88,11 @@ archive_source:
   sha256: dae098eb8b89cc083477f362b89f82553d1a38b81d710d154f597ef439025d75
 render_recovery: []
 ---
+<div class="drop-cap">
+
 First things first, there are three things I'm *not* going to talk about in this column—the banning of [Skullclamp](https://web.archive.org/web/20050304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp) in Singleton, the lack of changes to the Legacy and Extended formats, and the legalization of *Portal* and *Starter* cards. The first because it's pretty obvious, and the other two because there are bigger fish to fry. I plan to follow this column up with a catch-all next week, and I'll go over those topics there. On to the big news…
+
+</div>
 
 ### The Standard Bannings
 

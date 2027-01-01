@@ -84,7 +84,11 @@ archive_source:
   sha256: d191ee9992ed8e7ecb9f331e971b17771cbf599a15adcdcc3e70e376d928b0b4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I have been kind of disappointed with my email service for the past couple of weeks. Messages have been getting to me hours, days, and even weeks after people send them. After it caused me to miss a drafternoon at Neutral Ground, I was even considering switching to another service. Then it all started to even out. I started getting emails from hours, days, and even weeks into the future. Fittingly, they were almost exclusively about the *Future Sight* Prerelease events this coming weekend.
+
+</div>
 
 Chalk it up to variance, spookiness, or just a need for a hook for this column, but I was getting messages from the future and the signal was loud and clear. If you have never been to a Prerelease tournament before, there is no time like the present to start (because if you went back into the past to play and mana-screwed one of your grandparents, who knows what effect that would have on the time-space continuum?).
 

@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Hello and welcome to - *sniff!* - my last Building On A Budget article. I have a few parting thoughts, but I'll wait to share those until I'm actually parting. For now, there's a deck I've left unfinished that needs some attention.
+
+</div>
 
 [Three weeks ago](/en/articles/buildingonabudget/2006/02-27-charge-of-the-boros-swift-and-tender) I began with the Charge Of The Boros preconstructed deck, slowly evolving it into a fun, respectable, budget deck. [Two weeks ago](/en/articles/buildingonabudget/2006/03-06-charge-of-the-boros-concerted-stubbornness) I continued that evolution, feeling my way through some double strike cards and other combat triggers. Here is where I left off:
 

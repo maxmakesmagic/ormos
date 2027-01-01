@@ -76,7 +76,11 @@ archive_source:
   sha256: 2fbe0e4aa282500ddba15168abd3f4f08138f701c7fddc403f24b5f06070ba5e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's been a long time coming, but I'm very happy to announce that the new **magicthegathering.com** is right around the corner. In this article I'll give you some first looks at what the new site will look like, how it's set up, and some of the new tools, activities, and other features we can't wait to set you loose on.
+
+</div>
 
 Ready to go? Click here to start it up!
 

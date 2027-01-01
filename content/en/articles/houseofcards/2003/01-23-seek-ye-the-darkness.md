@@ -505,7 +505,11 @@ render_recovery:
 
 <table><tbody><tr><td><img alt="Spirit of the Night and the Nightstalkers" src="https://i.ormos.uk/38/9a/389ac9157dfe29511514ee41e59bffa57d6192fb3d81b0446c41bf6a720e9f47.jpg"><br><i>Spirit of the Night, from the </i>Mirage<i> set, can be put into play directly from your library by sacrificing Breathstealer, Urborg Panther, and Feral Shadow.</i></td>&#10;</tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 I was one of the many **Magic** players who, during the *Mirage* days, desperately tried to make a deck in which Urborg Panther, Breathstealer, and Feral Shadow united in sacrificial glory to bring Spirit of the Night directly into play.
+
+</div>
 
 Most of the graveyard recursion during those times was of the "Enchant Dead Creature" variety, like Animate Dead and Dance of the Dead—enchantments that would "conveniently" fall off of a reanimated protection from black Spirit of the Night. Getting the Spirit into play was not easy; the thrill back then was partly in finding the correct pieces of the puzzle and partly in the thematic idea of Nightstalkers heralding a nigh-unstoppable avatar of death onto the table. The Nightstalkers and Spirit of the Night have a huge coolness factor.
 

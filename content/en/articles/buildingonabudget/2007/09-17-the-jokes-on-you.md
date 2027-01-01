@@ -88,7 +88,11 @@ render_recovery:
 
 ![beep](https://i.ormos.uk/2b/70/2b705ae390bca644bae768c6a5c0b5505df6e71d180dda120c0b321cb896c8d6.jpg)
 
+<div class="drop-cap">
+
 *Attention Fleshlings! I am BoaB, the Building on a Budget robot. I am a budget-deck creation automation, built for the sole purpose of calculating the best budget decks for your eye socket consumption. I have been bribed with the finest of oils and petroleum products to fill in for Ben today. He is busy previewing Lorwyn cards at [StarCityGames.com](http://www.starcitygames.com/) Ben is a naughty hew-man and will not let me out when he is around, so I have taken liberties to finish this column for him. We will consummate a budget deck now. I will bring my friends.* 
+
+</div>
 
  
 

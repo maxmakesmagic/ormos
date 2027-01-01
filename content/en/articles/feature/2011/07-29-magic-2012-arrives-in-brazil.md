@@ -62,4 +62,8 @@ render_recovery: []
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;&#10;&#10;&#10;&#10;&#10;<div id="storelocatorsearchbox679562839">&#10;    <img src="https://i.ormos.uk/03/1e/031ef36d5421a5674bcc5ea783e917e36bb825e67a341419561418e180326bf7.png">&#10;    <div>Find a Prerelease Near You!</div>&#10;    <div>Find a Prerelease Near You!</div>&#10;    <img src="https://i.ormos.uk/aa/2d/aa2d856b8b1852be77c7f1ab5a2a8d77bb1a0a6905da307d9b4e020d21db0d65.png">&#10;    <div id="storelocatorinput679562839">&#10;        &#10;        <div id="storelocatorsearchbutton679562839"></div>&#10;    </div>&#10;</div>&#10;&#10;&#10;&#10;<div>&#10;&#10;</div></td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Wizards of the Coast is excited to announce that ***Magic** 2012* has reached Brazil and is now available at local retail stores. To celebrate the release, WPN locations in Brazil are holding [prerelease events](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) throughout the country this weekend (July 30-31), and Devir will be providing additional boosters to the prize pool for these events. Gather your allies and head to your local retail store this weekend!
+
+</div>

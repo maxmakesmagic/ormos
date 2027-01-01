@@ -95,7 +95,11 @@ render_recovery:
   - Mother of Runes
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The art of *Unhinged* is full of **Magic** in-jokes, including some card illustrations that are direct parodies of older cards. In most cases, the original artist was commissioned to re-do their original piece for the *Unhinged* set's devious purposes.
+
+</div>
 
 * * *
 

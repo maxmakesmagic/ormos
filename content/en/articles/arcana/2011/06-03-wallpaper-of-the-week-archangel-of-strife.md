@@ -71,7 +71,11 @@ archive_source:
   sha256: 145a35f094a9c7f67d14dd4bcb816a88712238845feb67222f4e8ea90704aba2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Greg Staples's [Archangel of Strife](/en/articles/feature/2011/05-25-magic-the-gathering-commander-card-image-gallery) from [***Magic: The Gathering** Commander*](https://web.archive.org/web/20110603000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/commander/productinfo). This seems like a good time to mention that previews of that fine product start on Monday, June 6. Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

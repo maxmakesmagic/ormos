@@ -60,7 +60,11 @@ archive_source:
   sha256: 403d643ce4d7861ee63f8e2efa723ece9cb2467317777e4aabbfa88f581fe7ac
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The *Dissension* release for ***Magic** Online* is right around the corner! The set features four new pieces of art commissioned for the latest crop of token-generating cards. So, while you drool at the prospect of picking up your [Momir Vig](https://web.archive.org/web/20060525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Momir+Vig) and Lyzolda avatars (see [Bennie Smith's article today](/en/articles/intotheaether/2006/05-25-mtgo-iii-news-and-more) for more on those), here's an exclusive look at the new token menaces you'll be summoning up shortly. 
+
+</div>
 
 ![Snake token art](https://i.ormos.uk/ee/1b/ee1b8269db7500da8949a5ac2993e4d7cb645dfccc098e1c14436453e33a79bd.jpg)  
 *Dissension Snake token art (for [Patagia Viper](https://web.archive.org/web/20060525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patagia+Viper)) by Christopher Moeller*

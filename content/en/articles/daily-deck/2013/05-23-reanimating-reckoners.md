@@ -100,7 +100,11 @@ render_recovery:
   - Slaughter Games
   occurrences: 55
 ---
-TToday's deck is a clever hybrid of Junk Rites and Act 2. Those aren't really decks I'd think to put together, because the mana involved in ![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif) (for Grisly Salvage) into ![Red or White Mana](http://www.wizards.com/images/Symbols/Symbol_RW_mana.gif)![Red or White Mana](http://www.wizards.com/images/Symbols/Symbol_RW_mana.gif)![Red or White Mana](http://www.wizards.com/images/Symbols/Symbol_RW_mana.gif) (for Boros Reckoner) is a little tricky, but usokui3 found a clever way to make it work and managed to find a number of clever synergies between the two shells. 
+<div class="drop-cap">
+
+Today's deck is a clever hybrid of Junk Rites and Act 2. Those aren't really decks I'd think to put together, because the mana involved in ![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif) (for Grisly Salvage) into ![Red or White Mana](http://www.wizards.com/images/Symbols/Symbol_RW_mana.gif)![Red or White Mana](http://www.wizards.com/images/Symbols/Symbol_RW_mana.gif)![Red or White Mana](http://www.wizards.com/images/Symbols/Symbol_RW_mana.gif) (for Boros Reckoner) is a little tricky, but usokui3 found a clever way to make it work and managed to find a number of clever synergies between the two shells.
+
+</div>
 
  ![Boros Reckoner](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Boros%20Reckoner&options=) 
 

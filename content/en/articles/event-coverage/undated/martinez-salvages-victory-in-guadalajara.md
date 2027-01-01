@@ -50,7 +50,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/0c/a0/0ca02b254e511ff438368bb094fc6e2a21cb842590e8c02b59d4759ca7ffd89e.jpg)
 
+<div class="drop-cap">
+
 In two days, Mexico City resident Andres Martinez went from local **Magic** player to the nation's newest **Magic** celebrity, navigating his innovative take on Junk Reanimator to a victory in Grand Prix Guadalajara.
+
+</div>
 
 Martinez's deck choice, which included multiple copies of [Acidic Slime](https://web.archive.org/web/20200710161932/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acidic+Slime) in the [Unburial Rites](https://web.archive.org/web/20200710161932/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unburial+Rites) deck that has had a prominent place in Standard, proved to be fruitful. The 2/2 deathtouch creature closed out game after game after game, as the Slime proved pivotal in his wins against all three of his opponents in the Top 8. The Slime quickly became the deciding card against Brazilian pro Willy Edel in the third game of the Finals, where three triggers of [Acidic Slime](https://web.archive.org/web/20200710161932/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acidic+Slime) left Edel without lands and without a way to mount a comeback.
 

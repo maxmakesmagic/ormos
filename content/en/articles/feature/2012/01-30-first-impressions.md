@@ -68,7 +68,11 @@ archive_source:
   sha256: f089fb6c0fb79413952146f1196d0d52622f356eea29e50dc3d71bcd2c529e73
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hopefully, many of you had the chance to partake in a *Dark Ascension* Prerelease over the weekend. We're curious to hear your stories about the event and to know what has you most excited.
+
+</div>
 
 We're also eager to find out what you thought of the mini-game of monsters turning Humans into their respective factions. Did people use the stickers? Was it fun? Did it better immerse you into the flavor of the event? This is a nibble of things to come from us to make a Prerelease feel more like a special event tied into the storyline of the set it unveils.
 

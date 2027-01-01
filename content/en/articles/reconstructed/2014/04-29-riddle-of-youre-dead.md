@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 13
 ---
+<div class="drop-cap">
+
 Your opponent smugly passes the fifth turn back to you. You have nothing in play, and his board is full of monsters. [Polukranos, World Eater](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polukranos%2C+World+Eater) and [Stormbreath Dragon](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon) are breathing down your neck, both tapped and having hit you for 9 this turn. Your opponent's mouth is practically salivating at the signs of this easy victory, mentally chalking another round up in the win column for monsters. 
+
+</div>
 
 But you happen to know something he doesn't. You have a full overview of the true ruse that's going on here. And appropriately enough for Theros, his hubris would signal his downfall. 
 

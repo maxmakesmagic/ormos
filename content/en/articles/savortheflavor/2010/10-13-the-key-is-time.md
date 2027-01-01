@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: a7ce3cd141378a175e13c2b151f9f6d055ebc5ff5c6c25d2e396a02788d4b9f8
 ---
+<div class="drop-cap">
+
 In the spirit of a great game called [*You Have to Burn the Rope*](http://en.wikipedia.org/wiki/You_Have_to_Burn_the_Rope), I'm going to tell you right now the key to this article:
+
+</div>
 
 > > The Key is Time
 

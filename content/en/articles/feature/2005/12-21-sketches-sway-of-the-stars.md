@@ -62,7 +62,11 @@ render_recovery: []
 ---
 ***Magicthegathering.com** is running "best of" content during the holidays, and will return with new content January 4, 2006. This Magic Arcana originally ran February 24, 2005.*
 
+<div class="drop-cap">
+
 Welcome to another edition of [Sketches](https://web.archive.org/web/20051221000000/http://archive.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:)! This time we take a behind the scenes look at the illustration of *Betrayers of Kamigawa's* insane blue reset button, **[Sway of the Stars](https://web.archive.org/web/20051221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sway+of+the+Stars)**. But first, some background on the artist, Randy Gallegos.
+
+</div>
 
 [![Struggle for Sanity](https://i.ormos.uk/aa/03/aa031ceae1d3f2f4995b0a3f9689d910ae463eb29933cb7e57ccf98e46d3c466.jpg)](https://web.archive.org/web/20051221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Struggle%2Bfor%2BSanity)
 

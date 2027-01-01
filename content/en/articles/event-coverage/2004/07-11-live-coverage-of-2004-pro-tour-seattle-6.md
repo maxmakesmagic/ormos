@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/1d/15/1d151a51ad732dfef85e83371cf5cc56e3b7516cea12b8e07c1c3aeb7025636a.jpg)
 
+<div class="drop-cap">
+
 As Jeroen Remie sat down for his match, he patted down his pocket and found a toothpick. When asked if he was paying homage to Neil Reeves, he grunted, "I am a big fan of Neil Reeves but I am honoring myself. I have been doing this for a long time now."
+
+</div>
 
 Remie was playing a nearly mono-red deck. He left cards such as [Chittering Rats](https://web.archive.org/web/20040711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chittering+Rats) in the board to get maximum efficiency out of his [Slith Firewalker](https://web.archive.org/web/20040711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slith+Firewalker) and two [Oxidda Golem](https://web.archive.org/web/20040711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oxidda+Golem)s. He is just touching black for [Terror](https://web.archive.org/web/20040711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror), [Echoing Decay](https://web.archive.org/web/20040711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Decay), and [Lose Hope](https://web.archive.org/web/20040711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lose+Hope). These are just a few of the spells he can imprint on his [Isochron Scepter](https://web.archive.org/web/20040711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isochron+Scepter) -- a card he anticipated would be very good in this matchup.
 

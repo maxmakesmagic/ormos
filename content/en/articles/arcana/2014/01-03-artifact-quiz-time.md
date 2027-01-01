@@ -85,7 +85,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Quiz time has come once again and this time we're looking at artifacts in the game of **Magic**. Everyone knows artifacts, everyone loves artifacts, and everyone plays artifacts. But how much do you actually know about artifacts? It's time to find out.
+
+</div>
 
 **1.** What is the cheapest artifact printed in last year's ***Magic** 2013*?
 

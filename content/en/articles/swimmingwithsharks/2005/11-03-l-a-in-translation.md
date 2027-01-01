@@ -1230,7 +1230,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/58/22/5822bdede095c30ded208cc95764b05218ec4c56a41755b6e79f8ac846412d40.jpg)
 
+<div class="drop-cap">
+
 At the time of this writing, [Pro Tour-Los Angeles](/en/events/2005/ptla05/a-starring-role-for-antoine-ruel) has been over for less than 24 hours. Meanwhile, for the first time in recent memory, we are in the midst of a Constructed PTQ format that is *exactly the same* as the format of the aforementioned Pro Tour. If you're interested in picking up a Blue Envelope for Honolulu, sit back and pay attention: not only are we breaking ground on this one, the format is already moving fast enough to be confusing.
+
+</div>
 
 ### The L.A. Metagame
 

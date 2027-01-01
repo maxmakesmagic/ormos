@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Hello and welcome to the Lab. This week continues the smorgasbord of coverage, with the focus hovering over **Duels of the Planeswalkers** 2013 for now. Some exciting ***Magic** 2013* previews escaped their tethers last week, and it seems their cohorts will be similarly released to the public eye next week. I know I'm pumped to continue learning about the latest core set.
+
+</div>
 
 ![](https://i.ormos.uk/1b/34/1b34ade1ea687c058492a54a0191db7864781d188aea86f1119e16cc047f9198.jpg)*Odric, Master Tactician | Art by [Michael Komarck](https://web.archive.org/web/20120621000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Michael+Komarck%22%5D)*
 

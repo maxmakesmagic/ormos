@@ -92,7 +92,11 @@ render_recovery:
   - Decklist
   occurrences: 15
 ---
+<div class="drop-cap">
+
 Happy New Year!
+
+</div>
 
 Welcome to the second half of my Year in Review. To read the first part, point that little mouse right [here](/en/articles/theweekthatwas/2004/12-16-2004-the-year-that-was-part-i) and click. If you make it through to the end, you may even find some relevant Extended and Standard decklists waiting for you. So where were we…?
 

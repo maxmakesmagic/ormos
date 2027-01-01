@@ -356,7 +356,11 @@ render_recovery:
   - Forest
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Below are the solutions for [this puzzle](/en/articles/feature/2005/04-04-magic-the-puzzling-betrayers-edition).
+
+</div>
 
   
 

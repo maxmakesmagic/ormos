@@ -68,7 +68,11 @@ archive_source:
   sha256: 48bf3e6264b6815179fdaf6493369f8882784cc094ceab209849a8f5f8084d3f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Ethan Fleischer. The man, the myth, the designer. Competitor in Great Designer Search 2, and lead designer of *Journey into Nyx*. He held an AMA on the [/r/magictcg](http://reddit.com/r/magictcg) subreddit, answering questions about the latest **Magic** set, his experience in GDS2, and even what sort of pants he wears. Here are a few of my favorite questions and answers from Friday's AMA:
+
+</div>
 
 > **Q: Why isn't King Macar's inspired ability mandatory? - AgentOfDimir**  
 > *We tried various versions of King Macar's ability. One triggered on combat, but opponents were never dumb enough to block or be blocked by it, so it never triggered. SO we tried a mandatory inspired trigger, but that was pretty un-fun if your opponent didn't control creatures and you did. So we compromised a bit on the flavor to enable more-fun gameplay.*

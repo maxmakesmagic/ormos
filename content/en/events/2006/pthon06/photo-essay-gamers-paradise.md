@@ -55,7 +55,11 @@ render_recovery: []
 ![](https://i.ormos.uk/fa/22/fa221c2516faad8e64aa3741a8fc91da8e4e09b7fa266310c8c44b06666df4c4.jpg) 
 
   
+<div class="drop-cap">
+
  One of the most talked about stories of this Pro Tour actually began months ago. According to Gabe Walls, it all started when Jelger Wiegersma heard the news from Wizards that the 2006 season would be kicking off from Hawaii.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/be/74/be7425c462d1488af1803f19ca93bd9ae967c66d34400cf3bd722a89804385b3.jpg"></div><div><i>Gabe Walls, one of the six main men from the Hawaii House</i></div></td></tr></tbody></table>
 

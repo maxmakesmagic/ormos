@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Before I kick off this article, I want to make a few comments about [last week's article](/en/articles/buildingonabudget/2004/05-07-weird-puzzle) (Weird Puzzle). That article contained an error where I stated that you could pay life with [Zur's Weirding](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zur%27s+Weirding) to veto your own draw step. It turns out that you cannot do this, since the card says "any other player may pay 2 life" with the "other" meaning "not you". You can still prevent decking with [Words of Worship](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Words+of+Worship) – which is a good add to the deck anyhow since it goes right along with the combo. I recommend trying the [Words of Worship](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Words+of+Worship) out. Thank you to the infinite amount of people who emailed me about this mistake…readers love to catch a good mistake.
+
+</div>
 
 Back to the task at hand…attacking.
 

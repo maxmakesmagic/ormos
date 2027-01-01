@@ -78,7 +78,11 @@ render_recovery:
   - Sphinx's Revelation
   occurrences: 13
 ---
+<div class="drop-cap">
+
 The leader of the Azorius guild is the sphinx Isperia, currently appearing in *Return to Ravnica* as Isperia, Supreme Judge. But Isperia first appeared in *Ravnica: City of Guilds* as Isperia the Inscrutable.
+
+</div>
 
  ![Isperia the Inscrutable](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Isperia%20the%20Inscrutable&options=) 
 

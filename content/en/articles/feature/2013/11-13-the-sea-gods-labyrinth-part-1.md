@@ -78,7 +78,11 @@ render_recovery: []
 ---
 *Diary of Solon—Scholar, Athlete, and Champion of Oxus*
 
+<div class="drop-cap">
+
 Ihave travelled seven days south of my home, a small city on the outskirts of Meletis, at first following the coastline of the Siren Sea, but gradually veering inland for the past two days. I left the last remains of civilization yesterday, when the road ended at the small village of Phaela. I traded four pieces of copper for a bag of dried meat and two loaves of dense black bread. From there, I walked a footpath southwest into the hills. As the sun set, I crested a grassy hill and came upon the great labyrinth.
+
+</div>
 
 ![](https://i.ormos.uk/b3/17/b317048ced7b566205789a395c5dcc6cc7290397b7a405782b352333c8394c43.jpg)
 

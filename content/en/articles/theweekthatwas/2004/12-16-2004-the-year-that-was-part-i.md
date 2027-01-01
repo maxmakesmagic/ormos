@@ -76,7 +76,11 @@ archive_source:
   sha256: 6da732edece7174214b179e945945738a73bdf553cc701ab754a68aa2d1572f1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 What? Reprint articles for the next two weeks? That doesn't leave me any time before we delve headfirst into *Betrayers of Kamigawa*. I guess that means I have to do my Year in Review this week . . . I was going to share my all-common Standard deck that has an 80% matchup against Affinity in Game 1, but we'll have to table that article and look back at the plays, players, and the played of 2004. We'll start with the first six months this week, and then wrap up the nostalgia the first week of January.
+
+</div>
 
 It was the a transition year for the Pro Tour as the powers-that-be decided to gently nudge the Pro Tour calendar to coincide with the actual calendar. An extra team Pro Tour was added to the schedule to stretch out the year. It is a slow process that will only become visible at the end of the coming season. The 2006 season will actually start in January of that year . . .but we're getting ahead of ourselves. The year in question in 2004, and when it kicked off we were two events into the 2003-2004 Pro Tour season.
 

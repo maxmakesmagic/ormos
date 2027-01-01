@@ -84,7 +84,11 @@ archive_source:
   sha256: bed631ea0f8cf67065d925f656a2d86b8927c8fa693c328e4411992a7a8a74c7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The plan for this week was to assemble a group of situations that involved playing against what you either suspected or outright knew was a mass removal spell, whether it was [Wrath of God](https://web.archive.org/web/20060214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God), [Pyroclasm](https://web.archive.org/web/20060214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm), [Earthquake](https://web.archive.org/web/20060214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earthquake), [Pernicious Deed](https://web.archive.org/web/20060214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed) or anything else. For each, I would then explain how I'd go about deciding how to go about trying to deal with the situation, choosing an approach and how to implement it. Unfortunately, while I got plenty of feedback on the article, I didn't get what I was looking for. For that reason, I'm going to postpone the example article until I can assemble enough good examples. Please send in game situations where you're worried about what choice to make in the face of an opponents' removal. Instead, our topic this week will addres a card I noticed came up in a frighteningly large number of responses.
+
+</div>
 
  
 

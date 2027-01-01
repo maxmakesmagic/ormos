@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Have you ever been overwhelmed by options? Say, for example, you sit down in a diner. It's a 24-hour joint, so you can order breakfast, lunch, dinner, or dessert any time of day. Let's also say you're traveling to a **Magic** event (perhaps for [Grand Prix Minneapolis](https://web.archive.org/web/20120515000000/http://archive.wizards.com/Magic/tcg/events.aspx?x=mtg/event/grandprix/minneapolis12) this weekend, or [Grand Prix Anaheim](https://web.archive.org/web/20120515000000/http://archive.wizards.com/Magic/tcg/events.aspx?x=mtg/event/grandprix/anaheim12) next weekend, as I am) so you won't be back again. You have one chance to sample something you might never see again.
+
+</div>
 
 ![](https://i.ormos.uk/6b/6e/6b6e23af41d680b6da9374cd2f91db9645684155290a717b3ded57fc3c3b1fe9.jpg)
 

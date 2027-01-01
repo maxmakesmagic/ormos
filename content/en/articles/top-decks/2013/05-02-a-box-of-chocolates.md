@@ -67,7 +67,11 @@ archive_source:
   sha256: 8cd0963827dfbacf3f715b192b7612fc801411c3fc26c6a4a24f17f08eed4161
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The delightful yet simplistic catch phrase of 1994's hit movie [*Forrest Gump*](http://en.wikipedia.org/wiki/Forrest_Gump) —"Life is like a box of chocolate. You never know what you're gonna get."—became a meme for describing situations where good and bad are mixed, apparently at random, and disappointment is bound to happen.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/ct/ct245_emmara.jpg)
 

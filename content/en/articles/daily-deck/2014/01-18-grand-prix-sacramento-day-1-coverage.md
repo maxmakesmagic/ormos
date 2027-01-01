@@ -51,7 +51,11 @@ archive_source:
 ---
 ![](http://wizards.com//mtg/images/daily/events/gpsac14/day1_closing.jpg)  
 
+<div class="drop-cap">
+
 Day 1 of Grand Prix Sacramento is in the books. 1855 players came to the River City this morning with dreams of striking gold. After nine grueling rounds of Sealed Deck, only 206 players will return tomorrow to battle *Theros* Draft in an effort to be crowned Grand Prix Sacramento Champion. Eric Pei, Michael Bonacini, Philip Yam, Daniel Cecchetti, and John Jacobs proved their mastery of *Theros* Sealed Deck with undefeated records in the first day of competition. Will these players continue to dominate? Or will an unlikely hero rise to the challenge? Stay tuned to dailymtg.com for continuing coverage of Grand Prix Sacramento. 
+
+</div>
 
   
   

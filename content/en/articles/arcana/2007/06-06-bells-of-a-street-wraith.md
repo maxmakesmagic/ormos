@@ -52,7 +52,11 @@ archive_source:
   sha256: 3acd390c17fa518f1c285e1641234942379148675796521c11cde09f56028dbf
 render_recovery: []
 ---
+<div class="drop-cap">
+
 [Street Wraith](https://web.archive.org/web/20070606000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Street+Wraith)—thinning decks and enabling graveyard strategies for zero mana since 2007—is an undead menace from a possible future setting. A wraith in **Magic** is a spectral undead, often shown wearing a hooded cloak that partially obscures its face (or lack thereof).
+
+</div>
 
 Note that [Street Wraith](https://web.archive.org/web/20070606000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Street+Wraith) wears bells that dangle from its cloak. If you look closely, you can see that the bells are very sinister in shape and origin. Mouse over the image below to enhance the detail of one of the wraith's bells.
 

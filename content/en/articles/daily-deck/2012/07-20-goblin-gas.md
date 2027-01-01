@@ -93,7 +93,11 @@ render_recovery:
   - Seething Song
   occurrences: 25
 ---
+<div class="drop-cap">
+
 If you are not familiar with Legacy as a format, you are missing out on some of the coolest interactions and decks in **Magic**. The biggest thing separating Legacy from newer formats, though, is power level. Once you combine cool interactions and flashy finishers with speed and precision like Legacy has access to, dangerous things can come about. For example, did you know there is a deck that wins on the first turn more than half the time, if left unchecked?
+
+</div>
 
  ![Goblin Charbelcher](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Goblin%20Charbelcher&options=) 
 

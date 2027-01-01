@@ -69,7 +69,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Hey! No time to talk! We've got *Mirrodin Besieged* Intro Packs to talk about! Here they are! Look! The card links won't work until we put the new set into Gatherer! Sorry! We'll do it soon! We might even have done it before you read this! In which case, never mind!
+
+</div>
 
 ### BATTLE CRIES
 

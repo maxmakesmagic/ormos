@@ -1197,7 +1197,11 @@ render_recovery:
 ---
 ### A calm before the PT storm
 
+<div class="drop-cap">
+
 The coming weeks are going to be a flurry of **Magic** happenings. This weekend marks the introduction of not only the Ninja creature type in *Betrayers of Kamigawa*. It is also the official start of the race to be the one millionth person to make a Mutant Ninja Turtle joke about Mistform Ultimus. A winner is expected to be announced by Sunday.
+
+</div>
 
 <table><tbody><tr><td><b>Extended PTQ season</b><br> Start polishing your Extended decks, because the new season is right around the corner. The next PTQ season <a href="/en/events/2005/philadelphia05/pro-tour-tm-philadelphia-05-qualifiers">starts Jan. 29</a>, which could be your first step toward playing in Pro Tour–Philadelphia. In addition, <a href="https://web.archive.org/web/20050207091750/http://www.wizards.com/default.asp?x=grandprix/schedule">Grand Prix</a> in Boston, Eindhoven, Seattle, and Singapore offer the format. </td>&#10;</tr>&#10;</tbody></table>
 

@@ -86,7 +86,11 @@ render_recovery: []
 ---
 ### The Elusive Overlap
 
+<div class="drop-cap">
+
 [](https://web.archive.org/web/20050916000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/ravnica/dimir)For being “allies,” blue and black don't have too much in common. Just look at the other allied pairs. Blue and white excel at flying, toughness, stall tactics, and utility creatures. White and green both have good weenies, life gain, enchantment destruction, pump spells, and token generation. Green and red share mid-range bulky creatures plus artifact and land destruction. Red and black excel at creature destruction and aggressive creatures with drawbacks.
+
+</div>
 
 But black and blue? They seem to go well together, but they share little. Blue bounces, counters, and steals. Black does none of those things. Black kill creatures, makes opponents discard, and brings things back from the dead—all things blue never does. Black can sometimes emulate blue's card drawing via a life payment, and they both can summon decent mid-range fliers, but the obvious “shared space” is not really there.
 

@@ -72,7 +72,11 @@ render_recovery: []
 
 ### The Making of *Tempest*
 
+<div class="drop-cap">
+
 The following members of Wizards of the Coast's Research and Development team worked hand-in-hand on the *Tempest* expansion. Here's a look at who they are and what makes them tick (*in alphabetical order*).
+
+</div>
 
 ### Charlie Catino
 

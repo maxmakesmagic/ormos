@@ -147,7 +147,11 @@ render_recovery:
   - Wayfarer's Bauble
   occurrences: 119
 ---
+<div class="drop-cap">
+
 Hello and welcome to the last new From the Lab of the year! The holiday season is about to be in full swing, and this website will likewise close for the holidays. Don't worry, though, I'll be carefully selecting two weeks' worth of reruns from the past year. 
+
+</div>
 
 With the business end out of the way this early (how often does that happen?) I can dive right into the exciting theme of ... darksteel! I'm not exactly caught up on the flavor of this strange organic metallic material, but I do know that it has something to do with indestructibility. Just check out some choice cards from *Scars of Mirrodin* to see what I mean. Darksteel Axe and Darksteel Myr both carry the mysterious metal in their monikers. 
 

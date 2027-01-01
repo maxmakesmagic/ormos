@@ -58,7 +58,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 I got *problems*, man.
+
+</div>
 
   
 

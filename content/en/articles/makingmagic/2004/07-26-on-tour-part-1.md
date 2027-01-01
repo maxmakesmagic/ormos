@@ -100,7 +100,11 @@ render_recovery:
   - Windfall
   occurrences: 12
 ---
+<div class="drop-cap">
+
 My primary role in R&D is designing **Magic**, but over the years I have had a few other responsibilities. One of my favorites has been my involvement with the **Magic: the Gathering** Pro Tour. [Pro Tour Seattle](/en/events/2004/ptsea04/live-coverage-of-2004-pro-tour-seattle-19), earlier this month, was the 50th Pro Tour. I currently hold the record for Wizards employees as I have attended forty-six of the fifty. But with the recent addition of my twins, I have had to cut back on my travel, so I will not being going to all the Pro Tours anymore. 
+
+</div>
 
 I thought I'd use my column today for a little detour from the design talk to take a fond look back at the first fifty Pro Tours. My hope with this column is to give readers unfamiliar with the Pro Tour an introduction to the rich Pro Tour history, and for the rest a nostalgic look back. I'll even throw in a few personal stories. Be warned that this column is going to be a little longer than normal.
 

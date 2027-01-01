@@ -60,7 +60,11 @@ archive_source:
   sha256: 920f6258cc803526f64ae72265c8d19d641249fa4ce2d9c9b8a573c85890953e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 With *Theros* going on sale today, we wanted to also let you know about some new shirts that are available on [MTGMerch.com](http://www.mtgmerch.com/).
+
+</div>
 
 [![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/arc1335_gods.jpg)](http://www.mtgmerch.com/hsb-theros-5-character-tee.html)  
 

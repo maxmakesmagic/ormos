@@ -94,7 +94,11 @@ render_recovery:
 ---
 * * *
 
-T this week's desktop wallpaper is Anthony S. Waters's **[Mountain](https://web.archive.org/web/20060324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)** from the *Ravnica: City of Guilds* set. Enjoy.
+<div class="drop-cap">
+
+This week's desktop wallpaper is Anthony S. Waters's **[Mountain](https://web.archive.org/web/20060324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)** from the *Ravnica: City of Guilds* set. Enjoy.
+
+</div>
 
   
 

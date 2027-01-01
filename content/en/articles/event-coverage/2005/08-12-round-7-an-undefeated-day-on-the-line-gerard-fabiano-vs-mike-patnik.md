@@ -43,7 +43,11 @@ archive_source:
   sha256: 20560acd343c885220a98a6b2b44e55e4c097fd30fe7b4ec9b7b9cc0d10e4607
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Standing atop the field at a perfect 18 points is Mike Patnik. Rewarded with a 3-0 performance from his White Weenie deck, Mike went into Round 7 in first place. A graduate of Pitt (the University of Pittsburgh, aka an institution attended by Magic's grand poobah, Randy Buehler - though he is technically still on sabbatical), Patnik is currently a graduate student in electrical engineering at CMU. He had no satisfactory answer when asked why he had yet to be recruited into Wizards' R&D.
+
+</div>
 
 ![](https://i.ormos.uk/63/74/6374b572e57167659d4f8a339b4ae6e954a035a52899327a7ce5efb4b5b744da.jpg)*Gerard Fabiano, left, and Mike Patnik sat near the top of Friday's standings.*
 

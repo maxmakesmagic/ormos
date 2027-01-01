@@ -71,7 +71,11 @@ archive_source:
   sha256: 79dbb0ecb1626ddd6830d24f1ee4f478ef7f2d1f685375ef274ec6db2213a73d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The *Rise of the Eldrazi* card [Splinter Twin](https://web.archive.org/web/20100520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) calls back to a long history of duplicates standing together in **Magic** art. Behold!
+
+</div>
 
 ![](https://i.ormos.uk/98/2c/982c743d6ce819f7baebd5014ae6ae79b6506194b2cc3876ab1588d40e4b1027.jpg)
 

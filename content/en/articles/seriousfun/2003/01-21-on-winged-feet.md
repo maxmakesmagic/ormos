@@ -437,7 +437,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 In Roman mythology, Mercury (Hermes to the Greeks) was the god on winged feet, who moved so quickly and played so many tricks that among other things he was known as the Patron of Thieves. In his youth he was washed by nymphs at the mountain Tricrena, which sounds like a decent gig, and then went on to marry Venus (Aphrodite), Goddess of Love.
+
+</div>
 
 Apparently unsatisfied with his resume, Mercury also got an element named after him, known informally as "quicksilver." Which brings us to the day's card:
 

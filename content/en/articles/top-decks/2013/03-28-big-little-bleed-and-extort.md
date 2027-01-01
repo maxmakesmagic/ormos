@@ -192,7 +192,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 When [Mark Rosewater](https://web.archive.org/web/20130921125310/http://www.wizards.com/magic/magazine/archive.aspx?author=mark%20rosewater) first introduced the Orzhov some seven years ago, he described what R&D called a "bleeder" deck—one exemplified by cards like Pillory of the Sleepless or One Thousand Lashes... cards that could neutralize the opponent while generating an incremental advantage. This kind of a description of the Orzhov—what the Orzhov might be before we ever drew cardboard off our libraries—might have been more along the lines of The Rock. 
+
+</div>
 
 *Was this good?* 
 

@@ -72,8 +72,12 @@ archive_source:
   sha256: c1a0b80627f6feb732d5e8482d5ac49d44aadb87bdd79504e450794f70681c99
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I*’ve received a lot of emails from readers asking me what to do in order to become a better player. I'm going to try and answer that difficult question, based on my own experience.  
  At first, have a look at [this](/en/articles/olivierscorner/2006/04-20-details-do-matter) article I wrote a month ago which describes several ways to make you win more games without necessarily improving your skills.*
+
+</div>
 
 Now, let's go to the crucial point, what should you do to become a good player? There is nothing such as a straight method to make casual players become pros. But sometimes, triggers get you to the upper level. Based on my experience, here are my tips to help you reaching the top. 
 

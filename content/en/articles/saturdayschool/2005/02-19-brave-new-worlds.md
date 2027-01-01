@@ -79,7 +79,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to **Magic** Rules Manager John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20050219000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20050219000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 The *Betrayers of Kamigawa* questions keep rolling in now that more and more people are getting their hands on more cards. People seem quite excited by [Aaron Forsythe's hinting](/en/articles/latestdevelopments/2005/02-11-the-tale-of-two-formats) at announcements for March 1st to Standard's banned list. It's a brave new world just around the corner, but ignorance is not strength.
 

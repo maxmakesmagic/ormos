@@ -76,7 +76,11 @@ archive_source:
   sha256: 615e2dd2697f4a9bf686aae2e9081d9de979fc3bd9d32a6b392e57fa8850a778
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In **Magic**, lands—places, environments, terrains—are the ultimate source of mana. The type of terrain determines the color of mana they generate. I wanted to show off some of this mana generation in action by stepping out my door, but from my desk at Wizards of the Coast I can only see a little courtyard and a concrete parking lot. I think I can only generate, like, dishwater gray mana around here.
+
+</div>
 
 ![](https://i.ormos.uk/5e/dd/5edd8089e3ddd94892f03c3768ba48bba5221786c0c6a2f62bee99eae77333e9.jpg)  
 

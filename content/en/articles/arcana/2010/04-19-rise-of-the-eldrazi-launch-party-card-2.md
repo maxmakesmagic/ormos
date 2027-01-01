@@ -60,6 +60,10 @@ archive_source:
   sha256: 2536a1b5a62ea900cc3506ad2053c3adf760cb630de24145acf26846724da550
 render_recovery: []
 ---
+<div class="drop-cap">
+
 R*ise of the Eldrazi* had its prerelease last weekend. That means that it's going be officially on sale this Friday. And *that* means that it's [Launch Party](https://web.archive.org/web/20100419000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/releases) time! And if you play in a *Rise of the Eldrazi* Launch Party (and supplies hold out), you'll get one of these!
+
+</div>
 
 ![Lord of Shatterskull Pass](https://i.ormos.uk/02/58/0258485122d47c278c1790db293fb12623f724109d2d001003d739dab0d813f4.jpg)

@@ -100,7 +100,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/8c/93/8c93433e3b36fbabcbe55b39d5ef0a31f56ce5253af900997711552a4307a19c.jpg)
 
+<div class="drop-cap">
+
 In a reality not far from the one we live in, a player slowly opens his first pack of *[Planar Chaos](https://web.archive.org/web/20070130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Planar+Chaos)*, savoring the anticipation of seeing an entirely new set. His eyes hungrily devour the first few commons, appreciating the art, the ability, the power and toughness before moving on to the next. He's sliding the third card downward to reveal what's underneath, when suddenly he stops, taken aback. The color of the next card isn't white, or green, blue, red, or even black, it's…
+
+</div>
 
 Purple?
 

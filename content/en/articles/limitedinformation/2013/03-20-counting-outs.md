@@ -68,7 +68,11 @@ archive_source:
   sha256: 8911d59ae78b37487a5a573d70fd114db1acc1bb2703337135ceb2e7c63f4180
 render_recovery: []
 ---
+<div class="drop-cap">
+
 By now, we’ve had some time to get to know each other. I know you want to learn and improve at Limited. And you know I love value and [Cloudfin Raptor](https://web.archive.org/web/20130320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudfin+Raptor)s.
+
+</div>
 
 Great.
 

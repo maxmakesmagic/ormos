@@ -60,7 +60,11 @@ archive_source:
   sha256: fd11539daad56539f5a54adb5b34fd8aacee9c332fe59023377196791f16c42a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Anthony Francisco's [Maelstrom Pulse](https://web.archive.org/web/20090515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maelstrom+Pulse) from *Alara Reborn*. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/17/a5/17a57d25165155f89fda426062924fed2d11cfec3e7a752b3587b8d6b93815b5.jpg)
 

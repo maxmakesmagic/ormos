@@ -121,7 +121,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Today I'm trying out a new subcolumn. Usually with every set there are questions that come up. I try to answer as many as I can with my column, but some questions fall through the cracks or require additional comments as the questions are in response to my answer of a different question. Unanswered Questions is a catch-all feature where I answer the most asked but unanswered questions. Today's questions are obviously about the set that's just come out, *Innistrad*.
+
+</div>
 
 **There have been a few blue Zombies in Magic's past. Why didn't you repeat any of them?**
 

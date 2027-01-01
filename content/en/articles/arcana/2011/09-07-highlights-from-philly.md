@@ -60,7 +60,11 @@ archive_source:
   sha256: c639829790a015449328b9bf287011c1fe7fd5c9ba55d883a8c6916c81ffaded
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This past weekend was Magic Weekend Philadelphia, which we covered in [extensive detail](https://web.archive.org/web/20110907000000/https://magic.wizards.com/en/events/coverage/estratti-starts-modern-revolution-philly). If you're just getting to it now, you might miss some of the details. Luckily for you, we have a handy list of the highlights. Right here!
+
+</div>
 
 ### General
 

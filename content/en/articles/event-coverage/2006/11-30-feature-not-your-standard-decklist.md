@@ -50,7 +50,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 In my [Swimming With Sharks column](/en/articles/swimmingwithsharks/2006/11-30-swimming-in-the-seine) yesterday I included a handful of decklists, including Gabriel Nassif's MartyrTron and Guillaume Wafo-Tapa's Dralnu in the Louvre but teased at a third French list dubbed Project X. It turns out that the deck is actually Belgian in origin and was designed by Geoffrey Siron and Vincent Lemoine. The highest finishing player on Wednesday who played the deck was Hall of Famer Raphael Levy. 
+
+</div>
 
 Here is the decklist that he could conceivably be bringing to the table for the Top 8 on Sunday should he run the table on Friday (he was 8-4 after two days of play). 
 

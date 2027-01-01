@@ -79,7 +79,13 @@ render_recovery:
   - Forest
   occurrences: 33
 ---
-![](https://i.ormos.uk/cb/c8/cbc86c8ab9423f29ef7fcf9bedd813b8d9214b2840d7e7026f4c386faddcbb19.jpg) As the competitors sat down, I asked the young Julien Nuijten about his 6-0 run on draft day. Eventually Nassif, looking pointedly at Kamiel Cornelissen at the next table, spoke up, "I would have been 6-0 but some people are very lucky…"
+![](https://i.ormos.uk/cb/c8/cbc86c8ab9423f29ef7fcf9bedd813b8d9214b2840d7e7026f4c386faddcbb19.jpg)
+
+<div class="drop-cap">
+
+As the competitors sat down, I asked the young Julien Nuijten about his 6-0 run on draft day. Eventually Nassif, looking pointedly at Kamiel Cornelissen at the next table, spoke up, "I would have been 6-0 but some people are very lucky…"
+
+</div>
 
 "You lost to him?" Nuijten questioned.  
  "I lost to him, and Antoine after that," answered Nassif.

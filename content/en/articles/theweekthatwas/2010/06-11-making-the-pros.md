@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Just a couple of months ago I did [an interview with DCI Program Manager Scott Larabee](/en/articles/theweekthatwas/2010/04-02-what-is-the-wpn-championship) to discuss the Wizards Play Nnetwork Championship Qualifiers that were feeding a tournament in San Juan for a free trip to Pro Tour–Amsterdam for the winner and the tournament organizer of the event that player qualified in. It was the second iteration of this event following up on an open version of the tournament that was held at Pro Tour–San Diego which was won by Tom Raney. If the goal of these WPN events is to get players to come to Pro Tours, play in public events, and use the experience as a stepping stone to higher levels of competition, then Tom is the poster child for the program—or poster-twenty-four-year-old-Oracle-programmer. 
+
+</div>
 
 Tom has been playing **Magic** since the release of *4th Edition* but it was not until the last couple of years that he began to pursue the more competitive aspects of the game. 
 

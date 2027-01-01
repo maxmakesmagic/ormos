@@ -80,7 +80,11 @@ render_recovery:
 ---
 *We're taking a two-week holiday break and will be back with new stuff on Monday, January 2, 2012. Until then, please enjoy our favorite Arcanas of 2011. This article originally ran July 20, 2011.* 
 
+<div class="drop-cap">
+
 Isn't it great that there are new cards in core sets now? Why, just check out Warstorm Surge here:
+
+</div>
 
  ![Warstorm Surge](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Warstorm%20Surge&options=) 
 

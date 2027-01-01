@@ -60,7 +60,11 @@ archive_source:
   sha256: 693a6be2488debede67209490594ca1095b24bc75bfef6a8035bbfd8904e44b5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This weekend is the kickoff for a whole new year of **Magic**. When players at worldwide Prerelease tournaments crack their *Champions of Kamigawa* packs this weekend, it will also open the door to a host of new formats. Of course every constructed format is altered whenever a new set is released, but none more so than Standard with the start of each new block.
+
+</div>
 
 ![Exalted Angel](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Exalted+Angel)
 

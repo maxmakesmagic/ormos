@@ -72,11 +72,19 @@ render_recovery: []
 
 *—DailyMTG Staff*
 
+<div class="drop-cap">
+
 Hello and welcome to another Arcana quiz! This quiz focuses on *Theros* and its top-down mythology influences. To do well on this quiz you should be up to date on the cards we've revealed from *Theros*, so be sure to visit [the card image gallery](https://web.archive.org/web/20140609081522/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/theros/cig) and have some knowledge of ancient Greek and Roman mythology before you dive into this quiz. Good luck!
+
+</div>
 
 A few quick notes! First off, this quiz debuts the text entry capability! So you're be able to type in the card name for the first time! Unfortunately it is English only, and spelling matters—so be careful.
 
+<div class="drop-cap">
+
 Q**1\. Wild and Wonderful** - The goddess Diana was the Roman goddess of nature. *Theros*'s gods are their own unique beings with different personalities and domains. However, the green god, carrying a quiver of four arrows—one for each season—is closely related to Diana. What's her name?
+
+</div>
 
   
 [Hint](#) | [Reveal](#)
@@ -87,7 +95,11 @@ Wrong, keep guessing!
 
  
 
+<div class="drop-cap">
+
 Q**2\. Gifts Unwanted** - The Trojan War has numerous stories that have ascended into myth, including the one of the Trojan Horse. The polis of Akros came up with a similar strategy, which is represented by a new artifact creature in *Theros*.
+
+</div>
 
  
 
@@ -100,7 +112,11 @@ Wrong, keep guessing!
 
  
 
+<div class="drop-cap">
+
 Q**3\. Firey McFireson** - Where does fire come from? It's such a universal tool that almost every culture in history has an origin story of where it came from. The Greek's believed it was brought by the titan Prometheus against the will of the gods. What card represents Prometheus?
+
+</div>
 
  
 
@@ -113,7 +129,11 @@ Wrong, keep guessing!
 
  
 
+<div class="drop-cap">
+
 Q**4\. Circe has a Temper** - What card from *Theros* best represents the story of Circe and Odysseus's crew's *tail*?
+
+</div>
 
  
 
@@ -126,7 +146,11 @@ Wrong, keep guessing!
 
  
 
+<div class="drop-cap">
+
 Q**5\. Styx and Stones** - What card from *Theros* best represents a fateful adventure which may or may not include meeting Charon, but definitely involves crossing a river?
+
+</div>
 
  
 

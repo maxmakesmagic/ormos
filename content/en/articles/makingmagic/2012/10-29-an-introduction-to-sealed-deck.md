@@ -76,7 +76,11 @@ archive_source:
   sha256: 767fdfb47489a2b7114bce08420de998628d0e4c62193940c2af29c6acc516eb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hi there, everyone! My name is Nate Price, and for those of you who have no idea who I am (which I'm going to assume is many of you), I have been a coverage reporter on the Grand Prix and Pro Tour circuit [for about seven years now](https://web.archive.org/web/20131204090520/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Nate%20Price). In that time, I have covered dozens of events and have had the chance to watch and write about countless hours of **Magic** being played at the highest level.
+
+</div>
 
 You may be wondering what the hell I'm doing here instead of peering at you over a laptop from the Feature Match area. Fortunately, I have a pretty good answer to that one: I'm here to talk to you about how to build Sealed Decks. I have lost track of the number of Limited Grand Prix I have covered over the years, but they remain among my favorite events to cover. There is something about the skillsets of Limited that I really enjoy, from Sealed Deck to Booster Draft, and discussing Sealed Deck theory with the top pros at these events is one of the highlights of my weekend.
 

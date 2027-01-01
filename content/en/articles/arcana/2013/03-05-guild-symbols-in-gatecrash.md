@@ -71,7 +71,11 @@ render_recovery:
   - Coerced Confession
   occurrences: 10
 ---
+<div class="drop-cap">
+
 The city-plane of Ravnica is full of guilds. And it's also full of guild symbols. And from that it follows that *Gatecrash*, being set on Ravnica, has guild symbols in card art.
+
+</div>
 
 Sometimes, the symbol is prominent, in the fashion of the Boros Truefire Paladin.
 

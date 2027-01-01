@@ -1760,7 +1760,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The 2005 Auction of the People decks have been chosen! Recapping the format: Each deck is build around a specific word. That word (or an inflected form) must appear in the name, type line, rules text (including reminder text), or flavor text of an Online Extended version of every card in the deck. Basic lands are free, and each deck must contain at least 24 lands.
+
+</div>
 
 ![](https://i.ormos.uk/a7/fb/a7fb55856d46833ac61288256a983488f21c326295b5e627899fdc4a4e58267a.jpg)
 

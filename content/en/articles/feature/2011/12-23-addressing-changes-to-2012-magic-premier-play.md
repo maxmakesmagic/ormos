@@ -68,7 +68,11 @@ archive_source:
   sha256: 4e60b5795c2032a6df94e30777bdaf47ef877a552cc1586bfac3b4dc45a73dec
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hi, this is Helene Bergeot, Director of Organized Play for Wizards of the Coast. Today we're announcing some changes to our Organized Play offerings ([read the specifics here](/en/articles/feature/2011/12-23-revamped-premier-play-coming-in-2012)), and I want to take the time to explain the goals and driving forces behind these recent decisions.
+
+</div>
 
 We initiated the changes to our Premier Play program with the following goals in mind:
 

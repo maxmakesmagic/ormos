@@ -73,7 +73,11 @@ render_recovery:
 
 ![Puppet Conjurer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Puppet+Conjurer)
 
+<div class="drop-cap">
+
 Whether you're the Timmiest of Timmies or the Spikiest of Spikes, a normal, everyday Melvin or an Über-Melvin, or even if you're someone who just plain loves just plain [Grizzly Bears](https://web.archive.org/web/20081027000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzly+Bears), *Shards of Alara* has some choice bits reserved especially for you. I could be (am) wrong, but I think [Elvish Visionary](https://web.archive.org/web/20081027000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Visionary) was designed specifically to make me happy (Elf + "Draw a card" = Win!). I'm going to start calling it Solipsistic Elf.
+
+</div>
 
 For those unfamiliar with the SCS MO, my job today will be to take a single card—in this case, [Puppet Conjurer](https://web.archive.org/web/20081027000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puppet+Conjurer)—and discuss some of the strategies (and tactics!) that it can be a part of in your future games, hopefully spurring some fun deckbuilding of your own. I guess all that was obvious from the title. Less obviously, the chosen card has traditionally been an interesting uncommon, making a playset more accessible to more players than a rare while still maintaining that build-around-me potential. Selecting a suitable card from *Shards* was a little tricky, since so many of the exciting uncommons are "French vanilla" creatures like [Rhox War Monk](https://web.archive.org/web/20081027000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhox+War+Monk), "French vanilla" creatures with a double-shot of espresso like [Fire-Field Ogre](https://web.archive.org/web/20081027000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire-Field+Ogre), or Swiss Army-style utility cards like the Battlemage and Charm cycles. All fine cards, but my strategy advice wouldn't be much more than "Play 'em!" After narrowing the field down to a few finalists, I opted for [Puppet Conjurer](https://web.archive.org/web/20081027000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puppet+Conjurer) for one major reason:
 

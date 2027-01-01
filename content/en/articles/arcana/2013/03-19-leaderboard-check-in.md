@@ -68,7 +68,11 @@ archive_source:
   sha256: 5af1850d41070656a42cbf5ccee96ec9442bdec39bd32e7dbe8c646637672277
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The guilds of Ravnica are still racing on [PlaneswalkerPoints.com](http://www.planeswalkerpoints.com/). Hopefully you've joined the race by picking your guild on [PlaneswalkerPoints.com](http://www.planeswalkerpoints.com/). Doing so joins your points to your guild of choice and allows you to earn guild related achievements!
+
+</div>
 
 It's been a few months since we checked in on how the guilds are doing, so here's how [the leaderboard](https://web.archive.org/web/20130520061111/http://www.wizards.com/Magic/PlaneswalkerPoints/Guild) looks:
 

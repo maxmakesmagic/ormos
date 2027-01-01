@@ -67,7 +67,11 @@ archive_source:
   sha256: 0a7d74d0116a8c4cb0eacc9e6bb2fdaab11e153de537c6401b8863b92e316408
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Extended is upon us! Four players earned invitations to Pro Tour Nagoya via qualifiers last week, with another 16 qualifiers being played around the world this weekend. [Find a qualifier near you](https://web.archive.org/web/20110113000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/nagoya11-qualifiers) and take the first step toward earning a trip to Japan!
+
+</div>
 
 *   **Pro Tour Nagoya Qualifier Season (Extended)**
     *   [All](https://web.archive.org/web/20110113000000/https://magic.wizards.com/en/events/coverage/pro-tour-nagoya-qualifier-season-top-8-extended-deck-lists)

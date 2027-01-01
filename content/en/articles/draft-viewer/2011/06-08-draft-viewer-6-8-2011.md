@@ -319,7 +319,11 @@ render_recovery:
   - Wing Puncture
   occurrences: 343
 ---
+<div class="drop-cap">
+
 Welcome back to the Draft Viewer! Today we've got a *New Phyrexia / Mirrodin Besieged / Scars of Mirrodin* draft from the Top 8 of the [**Magic Online**](https://web.archive.org/web/20110611024029/http://www.wizards.com/Magic/Digital/MagicOnline.aspx?) Championship Series Season 6 Draft on **Magic Online**. You can check out the full **Magic Online** PTQ schedule here.
+
+</div>
 
 [![](https://i.ormos.uk/3e/62/3e629cecef591ffb961dda10d0a448310788a9df48764d69adf59ff6ea9562d2.jpg)](https://web.archive.org/web/20110608000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=mtgo2442998)
 

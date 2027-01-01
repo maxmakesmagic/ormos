@@ -75,7 +75,11 @@ render_recovery: []
 
 [![Kamigawa Block legend vignettes](https://i.ormos.uk/20/4a/204aa6e8067b5c0470045b22a0a264fed1d3d896eac07f7b6207c2ee5d2e5000.jpg)](https://web.archive.org/web/20080509092726/http://www.wizards.com/default.asp?x=magic/kamigawa/vignettes)
 
+<div class="drop-cap">
+
 S*aviors of Kamigawa* is finally in stores -- so today we take a moment to look back. We [introduced](/en/articles/arcana/2004/04-08-announcement-the-kamigawa-block-2) Kamigawa as "a world that waged a brutal war against its own gods." Three sets and over a year later, we've seen twenty short stories set in the context of that struggle between Kamigawa's mortals and kami. 
+
+</div>
 
 Did you enjoy the "Meet the *Champions/Betrayers/Saviors*" vignettes on **magicthegathering.com**? Ever wish you could see one big list of all those legend-riffic vignettes in one place?
 

@@ -59,7 +59,11 @@ archive_source:
   sha256: 5e4e66fb47e56e7c10522e6792a0944f8d96aaf7c847fc7bc80340c06fcf8584
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Franz Vohwinkel's **[Evacuation](https://web.archive.org/web/20070803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evacuation)** from the *Tenth Edition* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/0a/28/0a28f7ea1295d939c590c0664c78bec62a5ec41a3c40b0acf32a6f4efa8724a7.jpg)
 

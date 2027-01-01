@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Maverick is a GW Legacy deck that can compete with blue decks in the format on library manipulation to always have the cards it wants, which is unusual for those colors.
+
+</div>
 
 Every now and then, green or white gets a powerful tutor of some kind, and when you get to add the best of them from throughout history, it creates a powerful package.
 

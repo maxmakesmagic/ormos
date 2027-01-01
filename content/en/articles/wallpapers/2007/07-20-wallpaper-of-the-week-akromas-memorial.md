@@ -59,7 +59,11 @@ archive_source:
   sha256: b65703c45ee3246e8eacc0e5a8e9237a65ec47df0f8560d8168a68aec4c1dfa1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Dan Scott's **[Akroma's Memorial](https://web.archive.org/web/20070720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%27s+Memorial)** from the *Future Sight* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/44/da/44da1e9fdfea12928a8cca3b13fda175a7d308b03798441c799025c7c2744512.jpg)
 

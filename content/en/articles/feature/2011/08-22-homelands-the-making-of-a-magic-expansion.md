@@ -87,7 +87,11 @@ render_recovery: []
   
 *This article originally appeared in* Duelist #7 *in 1995.*  
 
+<div class="drop-cap">
+
 In April 1994, Scott Hungerford and Kyle Namvar sat together in Kyle's house, sorting through the new shipment of *Antiquities.* Kyle, head of the Customer Service Team at Wizards of the Coast, was collecting card sets to use as reference for rules questions. It would only be a short time until Scott would join the CST; he had been a **Magic** player from the beginning.
+
+</div>
 
 At that time, expansion sets were a relatively new addition to **Magic**. Kyle, looking at the game mechanics of the set, was convinced that *Antiquities* could have been stronger. But Scott felt that *Antiquities* set a strong precedent, because it had a coherent theme that each card developed. It introduced characters that had substance and history, and suggested tales that lent depth to the entire set. Their conversation turned away from *Antiquities* itself toward what could be built from the hints in the existing flavor text and card titles.
 

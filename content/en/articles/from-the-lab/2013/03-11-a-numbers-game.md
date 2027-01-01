@@ -114,7 +114,11 @@ render_recovery:
   - Woodland Cemetery
   occurrences: 139
 ---
+<div class="drop-cap">
+
 Most games at their core are all about numbers. Although coated in layers of art, flavor, and game play mechanics that make this great game what it is; deep down, **Magic** is a numbers game. Your opponent starts with 20 life, sixty cards in the library, and ten not-having-a-poison-counters. Your goal is to subtract from one of those numbers until it reaches zero before your opponent does the same to you. This week at the Lab, we'll be looking deeper at some other numbers that will help you defeat your opponent. 
+
+</div>
 
 ### Fifteen
 

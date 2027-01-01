@@ -73,7 +73,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;            <hr>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;      &#10;      &#10;      &#10;      <div>&#10;        <div>&#10;          <img src="https://i.ormos.uk/3c/d5/3cd5da3a541a5154e5073b45f4f8460281b64a7f95fdd4182169161b78f50ae5.png">&#10;          <p>Find a Prerelease Near You!</p>&#10;        </div>&#10;        &#10;        <img src="https://i.ormos.uk/99/2a/992a23607a652585b77e78194c845817398a9d553e5a0697b602f070dc562f84.png">&#10;      </div>&#10;      &#10;      <hr>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 The *Gatecrash* Prerelease is this weekend! And since this Arcana will be on the front page of DailyMTG the whole time, that could mean that the Prerelease is happening *right now*!
+
+</div>
 
 This provides us the perfect opportunity to highlight the foil alternate-art cards that are in the guild packs. They're like regular Prerelease cards, except that (just like at the *Return to Ravnica* prerelease) you can play them in your Prerelease decks! Here are all five, juxtaposed with their regular *Gatecrash* versions.
 

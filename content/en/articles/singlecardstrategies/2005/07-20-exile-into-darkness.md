@@ -558,7 +558,11 @@ render_recovery:
   - Pithing Needle
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Sometimes our first try at something can be a bit off. I think of my own first try at making the Kiki-Jiki deck from this year's State Championship tournament. There were a ton of flaws that needed hashing out, and tons of inefficient card choices. I remember my Pain Kamis and my struggle to fit in Intruder Alarms. So we try again. Sometimes on the second try we get farther away from where we should go, and sometimes we get closer - my second draft of Kiki-Jiki included Sensei's Divining Top solely as a way to find the Intruder Alarm (there aren't all that much in the way of enchantment tutors in green and red in Standard). 
+
+</div>
 
 The first time I noticed Exile Into Darkness was when I glanced at the spoiler. I was looking for elim spells, and I pondered it before discarding the idea. "Too expensive," I thought. I would later play around a bit with one of my favorite deckbuilding collaborator's newest deck; Ben Dempsey had been working on control, and he had concluded Exile Into Darkness was awesome. I trust Ben, but had a few bad games with the deck, again concluding that Exile was just too expensive. 
 

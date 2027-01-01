@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 2da3acc0fc45384221c8cbbbf229a887afb73d8ad128c7836f93909917cb3bbc
 ---
+<div class="drop-cap">
+
 Welcome to Imprint Week. This week we'll be talking about one of my all-time favorite mechanics. Interestingly, even though this is the second block (making it the fourth set) to feature imprint, we've yet to have an Imprint Week! Well, that all gets fixed today.
+
+</div>
 
 Just because there hasn't been an Imprint Week doesn't mean there hasn't been an imprint column. I was so excited about [imprint](/en/articles/makingmagic/2003/09-01-someday-my-imprints-will-come) that it was the very first thing I talked about during the first *Mirrodin* Preview Week. That means if you are interested how imprint was created, I'd hit the link and go check it out. So how did it get into *Scars of Mirrodin*? We were returning to Mirrodin and I just said it was one of my all-time favorite mechanics. There was never any doubt in my mind it was coming back. 
 

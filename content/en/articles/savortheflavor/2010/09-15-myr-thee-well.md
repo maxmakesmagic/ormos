@@ -76,7 +76,11 @@ archive_source:
   sha256: 094c5268f953ceb2f63542ecef82276a8a61128853118154a4b94bdd8a857c85
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Who doesn't love a myr? So wholesome! So huggable in their single-minded, autonomous devotion to duty! So what if they were creations of [Memnarch](https://web.archive.org/web/20100915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnarch), the control-freakish former overseer of Mirrodin who went mad and tried to [Leveler](https://web.archive.org/web/20100915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Leveler) everybody. That's not the myr's fault! They're little metal automatons who carry out tasks. You summon them and they do what they're told. 
+
+</div>
 
 Wholesome.
 

@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 When *Theros* first came out, W/R [Purphoros, God of the Forge](https://web.archive.org/web/20140422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Purphoros%2C+God+of+the+Forge), decks were all the rage. Cards like [Assemble the Legion](https://web.archive.org/web/20140422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assemble+the+Legion) and [Elspeth, Sun's Champion](https://web.archive.org/web/20140422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion), allowed you to pump out tokens really quickly, triggering Purphoros or hitting them with Purphoros later. As devotion decks took over, the Purphoros decks were deemed a little too slow. As it turns out, once you add green for mana acceleration, the deck gets a boost and might be a contender. 
+
+</div>
 
 ![Scion of Vitu-Ghazi](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scion+of+Vitu-Ghazi)
 

@@ -1428,7 +1428,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 It's taken me a long time to get used to drafting *Lorwyn*. It has been one of those formats that just takes getting used to. Somehow, just like triple *Champions of Kamigawa* felt, it's very hard to place your finger on exactly what makes decks win and when your draft picks are actually correct and insightful and not just what you think is best. My win ratio for the first forty or so drafts was way worse than normal and I was losing rating points like a split rice packet.
+
+</div>
 
 <figure class="card-frame"><a><img alt="Stinkdrinker Daredevil" src="https://i.ormos.uk/95/30/95301b8dc82800b915cec2135ccac9b35798499ce055784bedf1e5dcfc5c80da.jpg"></a></figure>
 

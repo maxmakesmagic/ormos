@@ -92,7 +92,11 @@ archive_source:
   sha256: 95671a94ce98914b5c9aaef660e2d7475bd807a4f4d33cd8b40db5d665a7a67f
 render_recovery: []
 ---
-Welcometo *Morningtide* Preview Week, Part II: This Time It's Personal. Last week I explained *Morningtide*'s "class matters" theme and the kinship mechanic. This week I'll be talking about everything else going on in the set. This, of course, includes another preview card. And, if you haven't have the good fortune of checking out [the *Morningtide* minisite](https://web.archive.org/web/20080114000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/morningtide/home), this will be a preview heaven as I'm going to use a number of cards previewed elsewhere (in magazines and such, all compiled on the minisite) to illustrate what I'm talking about.
+<div class="drop-cap">
+
+Welcome to *Morningtide* Preview Week, Part II: This Time It's Personal. Last week I explained *Morningtide*'s "class matters" theme and the kinship mechanic. This week I'll be talking about everything else going on in the set. This, of course, includes another preview card. And, if you haven't have the good fortune of checking out [the *Morningtide* minisite](https://web.archive.org/web/20080114000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/morningtide/home), this will be a preview heaven as I'm going to use a number of cards previewed elsewhere (in magazines and such, all compiled on the minisite) to illustrate what I'm talking about.
+
+</div>
 
 Before I jump into it, I want to stress that I'm showing off a bunch of stuff (although nothing that hasn't already been officially previewed in some media outlet). Still I'm giving away a bunch of info and I know there are people who want to walk into the Prerelease knowing as little as possible. My hat's off to you. If you are one of these people, please stop reading now and come back after you go to the [Prerelease](https://web.archive.org/web/20080114000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/prereleases-mor) this Saturday and/or Sunday. For those who are unsure whether to continue, please note that I will be talking about the different areas the set will be covering but I will not be giving away all the details. Yes, you will see specific cards, but I will try my best to hint at what remains rather than just tell you.
 

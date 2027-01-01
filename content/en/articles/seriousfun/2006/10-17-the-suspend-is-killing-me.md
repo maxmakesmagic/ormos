@@ -529,7 +529,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 A few weeks ago, I got this email from Scott Johns, editor-in-chief of **magicthegathering.com**: 
+
+</div>
 
 > *Hey Ferrett,* 
 > 

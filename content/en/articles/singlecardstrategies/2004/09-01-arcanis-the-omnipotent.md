@@ -526,7 +526,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 There are a lot of Legends out there. Soon, thanks to *Champions of Kamigawa* [there will be even more](/en/articles/makingmagic/2004/08-30-now-with-added-flavor). They weren't fooling around when they named Arcanis “the Omnipotent” – some Legends cast spells like Overrun, some cast Break Open. Arcanis actually casts Ancestral Recall.
+
+</div>
 
 <figure class="card-frame"><a><img alt="Arcanis the Omnipotent" src="https://i.ormos.uk/4c/52/4c5276cb73c84d138890bdeb88f197c2e014fbe329d49b52ffa2ce42a2a72da9.jpg"></a></figure>
 

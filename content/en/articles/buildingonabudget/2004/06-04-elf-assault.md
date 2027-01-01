@@ -335,7 +335,11 @@ render_recovery:
 ---
 ### A new take on Elves
 
+<div class="drop-cap">
+
 Before I start this article, I would like to apologize for last week's article. Several of you emailed me (probably half the magic players on the planet) wondering about the use of Dwarven Shrine in my deck. This was a grievous error on my part and I did all I could do to correct the error after the fact, posting an alternative deck in the forums that used solely the Nantuko Shrine. In effect, I managed to make a budget deck that was only good at killing the player playing the deck…bad eggs indeed.
+
+</div>
 
 This deck, unlike the last, has no chance of accidentally killing you.
 

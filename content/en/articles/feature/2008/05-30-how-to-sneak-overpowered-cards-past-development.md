@@ -451,7 +451,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Muhuhahahaha! Sometimes doing evil just feels so good! It's time to let you in on a little secret: when all those goody-two-shoes **Magic** developers go home for the night, they don't realize that a dark duplicate squad of EVIL **Magic** Developers creeps into the building to type changes into Multiverse and ruin **Magic** for everyone! As prime evil developer for **Magic**, I concoct my dark plans with a variety of evil twin **Magic** developers including evil Aaron Forsythe, evil Erik Lauer, evil Matt Place, evil Mike Turian, and, well, Mark Gottlieb.
+
+</div>
 
 There's only one problem standing in our evil way. No matter how many flawed block plans, bad costs, junky keywords, and broken combos we type into the sets every night, those accursed good twin developers keep taking them out!
 

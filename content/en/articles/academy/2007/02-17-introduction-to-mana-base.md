@@ -94,7 +94,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 **Hello, and welcome to Magic Academy!** This week we'll look at the aspect of deck construction known as the mana base.
+
+</div>
 
 The term *mana base* refers to the mana producing cards (primarily land) in a given deck; the means by which a deck is able to cast spells. Every deck has its own certain needs, and there are many ways to construct a mana base that will facilitate these needs. More or less land can be played. Greater or fewer different colors of land can be played (and be either basic or multi-colored). Colorless lands with special abilities can be played. *Acceleration* can be played (mana producing non-land permanents). *Fixing* can be played (mana-selecting spells). These decisions are motivated by the deck at hand. At the same time, if a deck demands too much of a mana base (with inadequate space for land, or overly difficult color requirements), then it may have to be adjusted. This is a back-and-forth that regularly occurs.
 

@@ -61,7 +61,11 @@ render_recovery: []
 ---
 ***Magicthegathering.com** is running "best of" content during the holidays, and will return with new content January 4, 2006. This Magic Arcana originally ran April 15, 2005.*
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Hideaki Takamura's excellent piece, **[Yomiji, Who Bars the Way](https://web.archive.org/web/20051223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yomiji%2C+Who+Bars+the+Way)** from *Betrayers of Kamigawa*. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/fc/dc/fcdca09f6b4fba64a98df12348181811050c7adccd1e1db756f2eed13f06b983.jpg)
 

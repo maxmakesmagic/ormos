@@ -939,7 +939,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
  *His is a story all about how my life got flipped, turned upside down. How it became unmorphed, if you will. I’d like to take a minute, just sit right there, and I’ll tell you how I became the designer of an ancillary **Magic: The Gathering** product called Duel Decks: Phyrexia vs. the Coalition.* 
+
+</div>
 
 ![](https://i.ormos.uk/cb/e8/cbe8d94c6048fa83596ed437e5067131ca316f7920ec2e46e0f2f0c5c13ccd03.jpg) 
 

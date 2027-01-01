@@ -43,7 +43,11 @@ archive_source:
   sha256: 297ca1d94d20540ac17ac663550006522d42204f499eb75d7f3f74088dae9d4f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 After serving as Head Judge of Pro Tour-San Diego, Toby Elliott was back in stripes this weekend for U.S. Nationals. While the red stripes were worn by Scott Marshall this time, Toby, as always, played a vital role in making the event go very smoothly. After Nationals was over, Toby learned he was getting promoted, moving up to the rarefied air of Level 5. This puts him in quite exclusive company, as there are only five other L5s in the world (Sheldon Menery, Mike Guptil, Collin Jackson, Jaap Brouwer, and Gis Hoogendjik). 
+
+</div>
 
 ![](https://i.ormos.uk/57/93/57930ac76da793a9ef825c4b9432eb9c07c2bd76603cc9527f808c85f62fb713.jpg)*After wearing the red stripes in San Diego, it was time for Elliott's promotion to Level 5.*
 

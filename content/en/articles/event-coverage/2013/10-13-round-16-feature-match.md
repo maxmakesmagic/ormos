@@ -58,7 +58,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 With one round left to go in the Swiss, the Top 8 of the Pro Tour had been decided. But this didn't mean that there wasn't still something to fight for. Plenty of players near the top of the tournament still had qualifications to earn and were fighting for those coveted spots in the Top 25.
+
+</div>
 
 That wasn't something that needed to bother either of these players. As a Hall of Famer, Jon Finkel has a free pass to every Pro Tour. His opponent, Owen Turtenwald, is a perennial top finisher, Platinum-level professional player, No. 16 ranked player, and sits as the current sixteenth-ranked player in the world. Qualifying for the Pro Tour is the farthest thing from their minds. That said, Pro Points still matter, especially if Turtenwald wants to retain his Platinum statue, or if either player has aspirations of returning to the World Championships this year.
 

@@ -84,7 +84,11 @@ archive_source:
   sha256: 28e9fefe1310028062992a622d063226a577336269bfe3a69ba0d22ff3161be2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to the second, and last, *Alara Reborn* Preview Week. Last week I talked about the difficulties of an all-gold design (once again let me stress that by "gold" I am referring to traditional multicolor cards requiring two or more different colored mana to cast). This week I am going to explain how the team solved these problems. And somewhere in the middle of me doing this, I'll show off a preview card. Sound good? Then let's get to it.
+
+</div>
 
 ![](https://i.ormos.uk/bd/70/bd70c7a670e87f9197f2e983d0d41f86e4857ca95cf7e16e5951c4351c40a58e.jpg)  
   

@@ -84,7 +84,11 @@ archive_source:
   sha256: cfc1be977fc4963dc14568a1a5746c2f38bde6198d8317554ae53a523a763a06
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's *Giant Week* at **magicthegathering.com**, and I thought about writing this all in very big letters, like a giant. But then I realized how *silly* that would be. After all, if it's Giant Week, then I should write the column... 
+
+</div>
 
 like a Giant would *see* it. Can you imagine being a Giant mailman, traipsing through the happy fields of Lorwyn? All of the addresses would look this small! You'd probably get Giant-sized eyestrain trying to read mail like that. But on the plus side, assuming you could read text that small every day, and your big, Volkswagen-sized fingers could pick up the teeny, teeny mail of the Kithkin, you could probably cover your entire route in just three or four steps. That's what a Giant does. Covers lots of space. And then, at the end of the day, you'd probably have to spend a good hour
 

@@ -75,7 +75,11 @@ render_recovery:
   - Jaya Ballard, Task Mage
   occurrences: 23
 ---
+<div class="drop-cap">
+
 I had the chance to walk the floor during deck construction for the first draft. The first player who caught my eye was Antoine Ruel from France, sitting in front of a black and red removal pile. He had Dark Withering, Rift Bolt, Sulfurous Blast, Tendrils of Corruption, Assassinate, a Fire Whip and other assorted goodies, but Antoine was sitting there and shaking his head. "These decks never win," he claimed.
+
+</div>
 
  ![Sulfurous Blast](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Sulfurous%20Blast&options=) 
 

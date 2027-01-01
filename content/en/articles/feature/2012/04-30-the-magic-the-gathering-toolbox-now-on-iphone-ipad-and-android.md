@@ -60,7 +60,11 @@ archive_source:
   sha256: ccab453364f77aa5d080f2df7744ea79e69a751a25e2d11c493e7118b0678c63
 render_recovery: []
 ---
+<div class="drop-cap">
+
 With the *Avacyn Restored* release happening at your local game store in a few short days, now is the perfect time to download the **Magic: The Gathering** Toolbox! A no-cost download that is now available for iPhone, iPad, and Android, the **Magic: The Gathering** Toolbox includes a life counter, a deck builder, an event finder, and more. Any players who download the app for the first time will have access to the *Avacyn Restored* set included with their download. 
+
+</div>
 
 ### iPad Screenshot
 

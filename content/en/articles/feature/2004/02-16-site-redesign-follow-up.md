@@ -77,7 +77,11 @@ archive_source:
   sha256: 478dacc75b43362b97550e94759569a8180adcc4c8cca795d2523cbfef91547e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I'd like to start off by congratulating the **magicthegathering.com** writers for a great first week of content. I'm a voracious **Magic** content devourer myself; I'm as happy as anyone that we've doubled the number of weekday columns (and that Ask Wizards, Magic Arcana and Card of the Day are smoothly back to daily updates again, thanks to the organizational powers of one Mr. Scott Johns). I'm proud to work for such a strong source for Magic information. So, like, go us.
+
+</div>
 
 I'm back in the hot seat this week to follow up on my article [last week](https://web.archive.org/web/20040216000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/196) on the changes to **magicthegathering.com**. (Don't worry, I'm not a Monday regular. After today, this is it for web-developer-guy-writes-**Magic**-columns for a long while: some guy named MIKE is on tap for next Monday.) If you're bored with talk of the redesign of the site, then great, we're done here: go [write Mark some email](/en/articles/makingmagic/2004/02-16-talk-to-me) or something. If you've followed the [thread](https://web.archive.org/web/20040216000000/http://boards1.wizards.com/showthread.php?s=&threadid=177962) from last week's article and are curious what we've been thinking and doing for the last seven days (which is a long time on the Web), read on. 
 

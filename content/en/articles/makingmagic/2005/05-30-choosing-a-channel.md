@@ -145,7 +145,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 [Two weeks ago](/en/articles/makingmagic/2005/05-09-epic-struggles), I talked about the epic spells. [Last week](/en/articles/makingmagic/2005/05-16-the-sunll-come-out-to-maro) I talked about the Maros and the wisdom (aka hand size matters) theme. This week, I thought I'd handle another new *Saviors of Kamigawa* mechanic, channel. Where did it come from? How was it created? Who's responsible? And when I started writing this column I had the huge handicap of not knowing the answer to any of those questions.
+
+</div>
 
 ### Reading the Designs
 

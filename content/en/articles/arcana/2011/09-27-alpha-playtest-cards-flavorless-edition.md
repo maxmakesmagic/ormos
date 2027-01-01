@@ -67,7 +67,11 @@ render_recovery:
   - Click to see!
   occurrences: 8
 ---
+<div class="drop-cap">
+
 It's time to look at some more playtest cards from back before **Magic** was **Magic**! This time, we're going to show off some fairly generic cards that got more specific when they were printed in *Limited Edition Alpha*.
+
+</div>
 
 Can you guess which cards these Alpha playtest cards became? Click on each card to find out.
 

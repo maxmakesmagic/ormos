@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Greg Staples's **Colossus of Sardia** from the *Tenth Edition* set. Enjoy.
+
+</div>
 
   
 

@@ -80,7 +80,11 @@ render_recovery: []
 
   
 
+<div class="drop-cap">
+
 The Duelist premiered in January of 1994, six short months after **Magic: The Gathering** made its big splash at GenCon. Five years and 33 issues later, they took a multifaceted look at the history of the most popular game in the world.
+
+</div>
 
 A little over ten years after that, we take a look back at their retrospective in honor of Origin Stories Week. These articles, some republished here for the first time, follow the early life of **Magic**—from a hurried pitch by an excited grad student to the development of the Pro Tour and more.
 

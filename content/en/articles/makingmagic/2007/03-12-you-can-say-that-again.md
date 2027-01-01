@@ -146,7 +146,11 @@ render_recovery:
 
 **If You're Interested in Working for Wizards of the Coast, Make Sure You Check Out the End of This Column.**
 
+<div class="drop-cap">
+
 Welcome to Echo Week!... to Echo Week… Echo Week… Week. This week is all about the little *Urza's Saga* mechanic that could. We'll be revisiting echo's past and we'll catch up with what it's up to nowadays. I promise you no column this week will have more factoids about echo. (For example, did you know that a duck's quack will not echo? Oh, factoids about the **Magic** echo mechanic. My bad.) Okay, let's start with this factoid. Echo was not designed for *Urza's Saga*. It was in the original design file for *Tempest*. How did that happen and how did it end up in *Urza's Saga*? A fine place to start our story.
+
+</div>
 
 ### The Coming Storm
 

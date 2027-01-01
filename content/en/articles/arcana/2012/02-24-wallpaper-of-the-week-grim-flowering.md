@@ -71,7 +71,11 @@ archive_source:
   sha256: c024238651ae032e2918724fec043d735833ae403dcc7b4641f1b2039cc2ef7f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Adam Paquette's [Grim Flowering](https://web.archive.org/web/20120224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Flowering), from *[Dark Ascension](https://web.archive.org/web/20120224000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/darkascension)*. Enjoy.
+
+</div>
 
 <table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/21/30/2130664ad7ab9dbed2faf356dd2ddf3c975921432e8d5e4e9a975078e7c8a243.jpg">&#10;							<img alt="Grim Flowering" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/915_thumb.jpg"></a>&#10;					</td>&#10;					<td> </td>&#10;					<td><div><div><img alt="Grim Flowering" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Grim+Flowering"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 

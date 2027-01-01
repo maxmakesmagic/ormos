@@ -83,7 +83,11 @@ render_recovery: []
 
 *This article originally appeared on March 4, 2002.*
 
+<div class="drop-cap">
+
 By now, people interested in **Magic: The Gathering** know its history, they know the name Richard Garfield, and they know the card game changed the face of gaming. The concept behind the **Magic: The Gathering** expansion *Legends* began way back in the early ‘90s when Wizards of the Coast was still operating out of Peter Adkison’s basement. The base concepts and many of the cards were designed before **Magic** was released... Wait! I’m getting ahead of myself.
+
+</div>
 
 My name is Steve Conard and I’m one of five founders of Wizards of the Coast and co-designer of the **Magic: The Gathering** expansion *Legends*. It sounds a lot more impressive then it really is -- be assured of that. My friends and I have always loved games -- we're probably no different than countless millions of other gamers around the globe. In high school, we attended private boarding academies and excelled at exchanging sleep for the pursuit of gaming excellence. After graduation, we found ourselves at the same college; we majored in game entertainment with minors in game design (not really, but it sure felt like it). Class scores in studies unrelated to games suffered tremendously. School loans mounted. Games would either be our salvation or our ruin. We eventually forced our way through college. (The story of our college careers is an entirely different beast that should be left for a different time.)
 

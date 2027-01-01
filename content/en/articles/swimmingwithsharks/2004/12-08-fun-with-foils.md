@@ -1544,7 +1544,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Several different kinds of decks have shown themselves to be playable contenders in today's Standard format. Affinity is the clear leader, generally followed by various G/x decks, including *Mirrodin* Block-style U/G and R/G decks, Tooth and Nail, and B/G decks playing a mix of *Mirrodin* Block and *Champions of Kamigawa* threats. White Weenie has emerged, and shown a degree of viability on the back of Isamaru, Hound of Konda and especially Samurai of the Pale Curtain. Mono-black (in both beatdown and control varieties) has shown its ability to fight the bad fight with Horobi, Death's Wail, a dominating suite of anti-creature cards, and efficient racers. At least three styles of mono-Red Decks have burned and blasted their ways to solid finishes, utilizing the speed of Slith Firewalker, many times commingling strategies with the unsportsmanlike Molten Rain. Kiki-Jiki, Mirror Breaker found its way into both a supporting role in Tooth and Nail and swimsuit model centerpiece in brand new wacky Weapon of Choice. My favorite deck, mono-blue control, won multiple Champs events, and with game against every other deck type, is sure to be a contender for months to come.
+
+</div>
 
 Why list so many different decks, especially when we can't really push, shove, and harass every single specific build into a single article? For once, we are going to talk not just about the decks themselves, as they have been built and presented by players thus far, but about what makes them tick, and how to take them out. Standard is currently representing with decks of every color, meaning that while the threats are wide and various… the answers can come out of any mage's bag of tricks.
 

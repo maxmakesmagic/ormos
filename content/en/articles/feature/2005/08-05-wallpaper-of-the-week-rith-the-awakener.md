@@ -60,7 +60,11 @@ archive_source:
   sha256: 879b4c3771fe2238510c73cf396f543d983bc7664f44a8390c0adf686c78dcd8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Carl Critchlow's **[Rith, the Awakener](https://web.archive.org/web/20050805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rith%2C+the+Awakener)** from the *Invasion* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/96/c6/96c665c22005809fe8a869f3bd4c799e63afda63010d7b9b4275608701a306f4.jpg)
 

@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 15
 ---
+<div class="drop-cap">
+
 Welcome to ReConstructing on a Budget!
+
+</div>
 
 With [Building on a Budget](https://web.archive.org/web/20120724000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?tag=Building%20on%20a%20Budgetamp;description=Building%20on%20a%20Budget) retired, I've seen many of you clamoring for something to fill that hole. Two weeks ago, I put out the call for budget decks to see if this could be a popular recurring feature. All I can say is wow—the response was incredible! I'll definitely be taking a look at budget decks again in the future.
 

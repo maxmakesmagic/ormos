@@ -80,7 +80,11 @@ archive_source:
   sha256: 65f294c891fd5b0792dd2457a09f7a803c6c6b410ce339b18df7fba12b39fc65
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Since the beginning of **Magic: The Gathering**, there have been creatures that give specific creature types bonuses just by being in play. The first of these were [Goblin King](https://web.archive.org/web/20021113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+King) (Goblins), [Lord of Atlantis](https://web.archive.org/web/20021113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Atlantis) (Merfolk), and [Zombie Master](https://web.archive.org/web/20021113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombie+Master) (Zombies). All three of these creatures are creature type Lord. This means that they don't pump themselves at all. Hence the nickname "lords."
+
+</div>
 
 The definition of creature lords has come a long way since the days of Alpha, as many of the lords pump themselves quite nicely. Others still do not. Either way, this week is a look at the lords of **Magic**.
 

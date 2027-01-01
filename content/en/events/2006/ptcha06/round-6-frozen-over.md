@@ -62,7 +62,11 @@ render_recovery:
   - Demonfire
   occurrences: 19
 ---
+<div class="drop-cap">
+
 The penultimate round for Day One of Pro Tour-Charleston saw two teams facing elimination in the Feature Match area. Antarctica was one of the most dominant teams on the face of the planet when team play was introduced. When Jon Finkel was inducted into the Hall of Fame, he decided to get the gang together - a special perk of being in the Hall of Fame - and see if they could still hit the high notes.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/cd/6a/cd6abe346b2ffd02fa1e4a638b8c72fc3f53083c16efafcac5d897282815cb76.jpg"></div><div><i>Steve OMS, Jon, and Dan OMS had battled back from an 0-3 start.</i></div></td></tr></tbody></table>
 

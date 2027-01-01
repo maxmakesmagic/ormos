@@ -974,7 +974,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The top draft table on Day Two of Worlds featured some heavy competition - as you would expect at a tournament of this magnitude. Sitting at the table right in a row were Pro Tour-Nagoya Top 8 competitor Frank Karsten, Atlanta Top 8 competitor Tomohiro Kaji, and Pro Tour-Los Angeles winner Antoine Ruel. Also sitting at the table were Grand Prix-Matsuyama winner Katsuhiro Mori, Japanese National Champion Takuma Morofuji, and former World Champion Carlos Romao.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/8b/cc/8bccedb9a229400efe344eaa9df93ca4f6866427c4ab7fdbe59ad30bd70f295e.jpg"><br><i>A formidable table came together to start the draft.</i></td></tr></tbody></table>
 

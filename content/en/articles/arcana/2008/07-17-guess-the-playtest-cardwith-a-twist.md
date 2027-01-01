@@ -86,7 +86,11 @@ render_recovery:
   - Forward
   occurrences: 16
 ---
+<div class="drop-cap">
+
 It's time to mix things up a little. You remember the idea behind "[Guess the Playtest Card](/en/articles/arcana/2008/06-24-guess-the-playtest-card)", right? It's simple: we show you some playtest cards, and you guess what real-life card they became.
+
+</div>
 
 Well, something new has been added. Playtest cards exist as stickers on old cards, right? And sometimes, enough of the old card is visible that it's identifiable. So we've taken four playtest cards that we *think* have identifiable original cards. It's not just "Guess the Playtest Card"; it's also "Guess What Card the Playtest Card Is Made Out Of!"
 

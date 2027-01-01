@@ -85,7 +85,11 @@ render_recovery:
 *Kelly Digges*  
 *Daily MTG Editor, **magicthegathering.com***
 
+<div class="drop-cap">
+
 Hello, friends, and welcome to another edition of Building on a Budget. I'm happy the two weeks preceding last week's preview went so well. I feel I have a much better understanding of what my readers are looking for. This is the first part of a two-part column. Everything that is not covered here will be explained in next week's column.
+
+</div>
 
 ![](https://i.ormos.uk/1e/64/1e645e2324e14e0ccbf9a86266fe8df963a3cc88a32ab663ef9e6c06d48be39e.jpg)  
 

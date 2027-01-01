@@ -76,7 +76,11 @@ archive_source:
   sha256: 81375edc20549b069c9ca7df75723113bc10db95cd2b9269848ec1f288cd4ef6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Have you been playing **Duels of the Planeswalkers** 2013? It's fun, right? And are you curious about whether there will be an expansion later this summer? Maybe one where you get to play more multicolored decks? There will be! And here's the rest of the information you seek:
+
+</div>
 
 * * *
 

@@ -77,7 +77,11 @@ render_recovery:
   - Ogre Arsonist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The latest issue of the **Magic: The Gathering** comic book came out yesterday! It's the third issue of the "Path of Vengeance" story. And here's more information about it!
+
+</div>
 
   
 

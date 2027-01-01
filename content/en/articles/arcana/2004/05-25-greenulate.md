@@ -97,7 +97,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The art for *Fifth Dawn's* artifact-destruction spell **[Granulate](https://web.archive.org/web/20040525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Granulate)**, by Brian Snoddy, was originally a lot greener. The goblins in the art were losing their weapons to a green mold-like effect (see smaller image below), similar in concept to [Oxidize](https://web.archive.org/web/20040525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oxidize) or [Creeping Mold](https://web.archive.org/web/20040525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Creeping+Mold).
+
+</div>
 
 ![Granulate - in green?](https://i.ormos.uk/55/4c/554cd1816ddd0dde7ae8b70119a5edea49eed8fec340a2c468e417b2f0f2d9b3.jpg)  
 *Brian Snoddy's [Granulate](https://web.archive.org/web/20040525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Granulate) gets a color touchup*

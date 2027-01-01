@@ -70,7 +70,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/da/64/da64cdc869363a9f7c2ad1c12ba9187698f1b07663f438f311bbf366315ebccd.jpg)
 
-T his weekend features three prominent **Magic** countries battling in their National Championships, with invitations to the 2010 World Championships in the balance. The action begins in Australia, with Ray "blisterguy" Walkinshaw bringing you all the inside stories. It continues in France with Emilien Wild reporting on one of the true powers of European **Magic**. Finally, the attention turns to Canada, where Josh Bennett is on site.
+<div class="drop-cap">
+
+This weekend features three prominent **Magic** countries battling in their National Championships, with invitations to the 2010 World Championships in the balance. The action begins in Australia, with Ray "blisterguy" Walkinshaw bringing you all the inside stories. It continues in France with Emilien Wild reporting on one of the true powers of European **Magic**. Finally, the attention turns to Canada, where Josh Bennett is on site.
+
+</div>
 
 These events mark the debut of ***Magic** 2011* in premier-event play. What will be the new set's impact on Standard? What draft archetypes are tops in M11 Booster Draft? Tune in all weekend for 24-hour coverage across three time zones!
 

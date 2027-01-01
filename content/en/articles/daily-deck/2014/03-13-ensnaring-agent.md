@@ -105,7 +105,11 @@ render_recovery:
   - Torpor Orb
   occurrences: 35
 ---
+<div class="drop-cap">
+
 It doesn't take long after a big tournament for the masses to find a deck that is well-positioned against the field. I think today's deck might be it for Modern. Reminiscent of Gabriel Nassif's deck from the [first Modern Pro Tour](/en/events/2011/ptphi11/estratti-starts-modern-revolution-in-philly), MildyNZ's Tezzeret deck utilizes Ensnaring Bridge and Chalice of the Void to put the lockdown on opponents. 
+
+</div>
 
  ![5124](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&MultiverseId=5124&options=) 
 

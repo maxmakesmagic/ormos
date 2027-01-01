@@ -84,7 +84,11 @@ archive_source:
   sha256: eed6a895d0c2e68fceef748b1d5e93be2854422d2171af55a02e4d4a60bed85d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to the first episode of the Great Designer Search! For those of you that haven't been paying attention to our audition process, let me explain what's going on. R&D realized that it wanted to hire a design intern, but we didn't know exactly where to look. At that point, I suggested that we turn to one of our most valuable resources, the readers of **magicthegathering.com**. 
+
+</div>
 
 But my suggestion didn't stop there. Not only could we hire one of our readers to become a paid design intern in R&D (the first ever, by the way – all the previous interns were for development), we could make it a show to let everyone else watch. (It turns out I'm a fan of reality shows.) And that "show" starts today.
 

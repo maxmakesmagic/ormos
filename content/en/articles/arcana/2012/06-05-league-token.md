@@ -71,7 +71,11 @@ archive_source:
   sha256: 3a7166dcd457bd955b841241b9855979eb4d36328641694f6808b84e6d40b4be
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Starting with the upcoming ***Magic** 2013* league, players will be able to win an exclusive token! For this upcoming league the token is:
+
+</div>
 
 ![](https://i.ormos.uk/e3/67/e36738e94dafeecbc64c8f00565fbaeea0bdaad3e1ddf736870961e8bcaa169e.jpg)\
 

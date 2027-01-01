@@ -99,7 +99,11 @@ render_recovery:
   - Pithing Needle
   occurrences: 40
 ---
+<div class="drop-cap">
+
 Yesterday, I wrote about Yuuya Watanabe and Jund in the 2012 [**Magic** Players Championship](/en/events/2012/2012/2012-magic-players-championship). I indicated that wasn't the last we'd see of either the player or the deck, and, in fact, at the very next [Pro Tour](/en/events/2012/ptrtr12/cifka-savors-pro-tour-breakfast-of-champions), we almost witnessed a repeat performance by the same player and deck. Ultimately, though, he was defeated in the finals by Stanislav Cifka playing a Second Sunrise–based combo deck with a hotly contested name. 
+
+</div>
 
  ![Faith's Reward](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Faith%27s%20Reward&options=) 
 

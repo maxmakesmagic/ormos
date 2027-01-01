@@ -69,7 +69,11 @@ render_recovery:
   - Putrefy
   occurrences: 26
 ---
+<div class="drop-cap">
+
 The impact *Shards of Alara* would have on the new Extended format had been much talked about coming in to the weekend. As the current round finishes in the background, it has become clear what level that impact has been: profound.
+
+</div>
 
 Perhaps the most important card to come from the set so far has been Wild Nacatl. The unassuming 1/1 receives a huge power boost in Extended where it's joined by *Onslaught*'s sac lands and *Ravnica*'s dual lands. Combined, they allow Wild Nacatl to easily attack as a 3/3 on the second turn of play. That means Zoo players the world over have a new weapon to add to their arsenal after losing Gaea's Might to the set rotation. Without a doubt, Zoo is the runaway hit of the weekend popularity-wise, making up nearly a third of the field with 126 players (27.75%) playing a version of the deck.
 

@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 The position of **Magic** developer is a very powerful one. Those who hold it have the final say on the power level of the cards we print, and we also decide how we want each color to feel in tournament environments. Recently, we have been receiving complaints about the perceived weakness of the color blue. Specifically, those complaints talk about blue card drawing, blue counterspells, and the overall power level of blue decks in Standard. This article will address all three of these points.
+
+</div>
 
 Blue Card Drawing
 

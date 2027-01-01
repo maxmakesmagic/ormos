@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is the blue legendary enchantment from *Champions of Kamigawa*, Martina Pilcerova's **Honden of Seeing Winds**. Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

@@ -51,7 +51,11 @@ archive_source:
   sha256: a5c24c0853b62b44e94a410a1deefdfd9e12eda4ff747bf20d705483f22a8f52
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Sometimes second sets provide seismic shifts for draft formats, upending everything and rewriting the way the limited format functions.
+
+</div>
 
 *Born of the Gods*, on the other hand, is more of a subtle switch from *Theros*. The strategies are largely the same. The archetypes changed a bit but didn't get complete overhauls, and there are a number of cards in *Theros* with close analogues in *Born of the Gods* (think [Wingsteed Rider](https://web.archive.org/web/20140221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingsteed+Rider) and [Akroan Skyguard](https://web.archive.org/web/20140221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroan+Skyguard)).
 

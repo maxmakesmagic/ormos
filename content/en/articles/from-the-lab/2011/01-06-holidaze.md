@@ -142,7 +142,11 @@ render_recovery:
   - Remand
   occurrences: 86
 ---
+<div class="drop-cap">
+
 After two weeks of merrymaking and indulgence in all things snow, presents, family, music, friends, delicious food, and lampshades on heads, I'm quite thrilled to emerge from the 2010 holiday season and into a fresh new year—2011, to be exact. There's always something exciting about a new year; a brand new twelve months of time, the contents of which will reveal themselves, second by second. It's even more exciting when you're slinging banter with close friends at various festivities. My favorite fragments of wordplay on New Year's Eve were "Finally, a prime number!" and "You know, now that we're in the twenty teens, we can't have those glasses with the double zeros anymore ... bummer."
+
+</div>
 
 ![](https://i.ormos.uk/a1/11/a1110ea724de18dd1493bd9695fa6b3e769628f0df7adab7df65cd13de9eb371.jpg)
 

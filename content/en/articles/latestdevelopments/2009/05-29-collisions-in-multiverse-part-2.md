@@ -230,7 +230,11 @@ render_recovery:
   - Filigree Angel
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Four weeks ago, I began exploring the Multiverse comments that we made while developing *Alara Reborn*. Today we'll see more of them. Just like [last time](/en/articles/latestdevelopments/2009/05-01-collisions-in-multiverse-part-1), I'll introduce each person the first time he or she makes a comment. Let's begin right where I left off!
+
+</div>
 
 ### Zealous Persecution
 

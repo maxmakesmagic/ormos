@@ -91,7 +91,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Transform cards have added an entirely new element to game play. Consequently, players who are able to react appropriately are able to gain all sorts of advantages while playing *Innistrad* Limited.
+
+</div>
 
 This week, let's take a closer look at the things that you should be thinking about when you're drafting and playing with (and against) transform cards.
 

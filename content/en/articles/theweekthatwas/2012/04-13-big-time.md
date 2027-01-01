@@ -82,7 +82,11 @@ archive_source:
 
 —Peter Gabriel, "Big Time"
 
+<div class="drop-cap">
+
 What does a Spider token gotta do to tussle with the creatures that keep getting unrolled each day in these *Avacyn Restored* previews? How is a Spirit token going to get past the likes of Gisela or Sigarda? What does a lowly townsfolk do against a stampeding Craterhoof Behemoth and his cohorts? These *Avacyn Restored* creatures are big and domineering once they hit the board. What can the decks with smaller, more abundant creatures do to compete with the Beasts, Angels, and Demons throwing their weight around in the coming weeks?
+
+</div>
 
 I love the token generation available in the first two sets of this block and have tried playing with virtually every token generator from [Lingering Souls](https://web.archive.org/web/20120413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls) to [Spider Spawning](https://web.archive.org/web/20120413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spider+Spawning) in Constructed decks. I have gathered townsfolk and displayed increasing devotion, spawned spiders and haunted at midnight, and kept bloodlines going and been politically active on behalf of the mayor's office. (Yes, that last one was quite a stretch, but I do think [Mayor of Avabruck](https://web.archive.org/web/20120413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mayor+of+Avabruck) is a card that could do big things in a sixty-card deck!)
 

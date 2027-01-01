@@ -60,7 +60,11 @@ archive_source:
   sha256: 3440db7a3e2d59fe0df7d163fe61aada67e5924197b7a941ac2e21ea4b0ac3ce
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let's take a look at what the packaging for *Born of the Gods* looks like! You might recognize some of these faces, but you'll learn in the coming weeks about the others you don't know yet.
+
+</div>
 
   
 

@@ -64,7 +64,11 @@ render_recovery:
   - Krark-Clan Ironworks
   occurrences: 8
 ---
+<div class="drop-cap">
+
 Randy Buehler is attending U.S. Nationals this year to "get out amongst the people," as he says. "I think it's important to get out and see the people who are actually buying and playing our products, and watch them in action." We decided to sit and chat with Randy and find out his thoughts on the banning of Skullclamp, why *Fifth Dawn* was not legal for U.S. Nats, and what he thought players would find interesting about the new set.
+
+</div>
 
 *Why wouldn't you emergency ban Skullclamp?*  
  It's important for DCI to set up rules that people can understand and can remember. There was no emergency ban, because the formats always change on the 20th of the month. We were simply keeping with the standard policy of the DCI with regard to the banning, and it's a little unfortunate that that particular date doesn't affect U.S. Nationals, but it's not an issue we are willing to make an exception for.

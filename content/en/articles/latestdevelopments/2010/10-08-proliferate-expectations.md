@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 1c276ad8b9b1f79ad41050df89a28386ea08a01f305bcaa0b04b3cba46bda5e8
 ---
+<div class="drop-cap">
+
 Welcome to the last day of Proliferate Week. Before I begin, a warning: if you've got any -1/-1 counters or are getting close to ten poison counters, I suggest that you click on your back button before anything bad happens to you. You're not safe here.
+
+</div>
 
 Okay, that's better. If I'm not mistaken, I even see a few planeswalkers in the crowd. Those of you lucky enough to have a spark should enjoy this quite a lot. Let's go!
 

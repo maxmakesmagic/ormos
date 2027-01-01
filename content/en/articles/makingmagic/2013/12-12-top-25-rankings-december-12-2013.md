@@ -68,7 +68,11 @@ archive_source:
   sha256: 98c4784e99693a145fdd2e937f53a3234cb5d8cd900d43761a7380ff9013e472
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to the latest look at the **Magic** Top 25 Pro Rankings. A snowy [Grand Prix Dallas](https://web.archive.org/web/20131212000000/https://magic.wizards.com/en/events/coverage/gutierrez-seizes-victory-fort-worth) was the setting for the latest tussle at the top, with both No. 1 Ben Stark and No. 2 Josh Utter-Leyton looking to sit atop the **Magic** pile. 
+
+</div>
 
 Things looked good for the former No. 1 and reigning Player of the Year Utter-Leyton, as he powered his way into Day Two, and ultimately fell just short of the Top 8. Stark, though, didn't let the Swiss rounds spell the end of his tournament. He made it all the way to the elimination rounds, where he beat Eric Centauri in the quarterfinals before missing out on yet another Grand Prix final when losing to eventual champion, Marlon Gutierrez.
 

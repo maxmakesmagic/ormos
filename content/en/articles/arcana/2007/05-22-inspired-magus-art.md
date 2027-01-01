@@ -71,7 +71,11 @@ archive_source:
   sha256: eb4b1065fce75f213dd870faa0cb1fa0e9f3ef1ae0203963f08423577bd158aa
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The background of [Magus of the Future](https://web.archive.org/web/20070522000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Future) shows the Escherian landscape of multidirectional stairs also seen on the Magus's inspiration card, [Future Sight](https://web.archive.org/web/20070522000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Future+Sight). In the art of that enchantment, Ixidor is shown in his castle seeing visions of future actions: pleading with Akroma, battling the furious Kamahl, facing Phage.
+
+</div>
 
 [![Magus of the Future](https://i.ormos.uk/0d/40/0d40f0d9d952317019689b24c548a32f3db8f1876a8afd2864fe425c21ae04d9.jpg)](https://web.archive.org/web/20070522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Magus%2Bof%2Bthe%2BFuture) *[Magus of the Future](https://web.archive.org/web/20070522000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Future) art by Anthony Francisco*
 

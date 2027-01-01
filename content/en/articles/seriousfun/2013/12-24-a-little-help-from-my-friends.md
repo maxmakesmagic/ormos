@@ -75,7 +75,11 @@ archive_source:
 
   
 
+<div class="drop-cap">
+
 While deciding what to write for **Magic**'s 20th anniversary, nostalgia came into play. I thought about the history of **Magic**, and [Serious Fun](https://web.archive.org/web/20131224000000/http://archive.wizards.com/Magic/magazine/archive.aspx?tag=serious%20funamp;description=serious%20fun), in particular. This column has seen its focus shift as each writer has made the column his own. Rather than tell you about it myself, I thought it would be best to bring back the writers so they can tell you themselves! 
+
+</div>
 
 ![](http://wizards.com//magic/images/mtgcom/authorpics/authorpic_anthonyalongi.jpg)[Alongi](https://web.archive.org/web/20131224000000/http://archive.wizards.com/magic/magazine/archive.aspx?author=anthony%20alongi).  
 

@@ -99,7 +99,11 @@ reprint_of:
 
 *This article originally appeared on July 19, 2002.*
 
+<div class="drop-cap">
+
 Some artists have styles that are both unique and accessible, yet not easily defined. A player may be a fan of a particular artist without being able to say exactly why. The foundation of John Avon's style is twofold: He uses a computer at the conceptual stage, and then uses paint and airbrushing to impart light and atmosphere into his work. It's this unique visual stamp that let's you know you're looking at a John Avon piece, whether it's the glow of Slithery Stalker or the brilliant lightning on Pyrotechnics.
+
+</div>
 
 John, who was born in Wales, fondly remembers his first childhood sketches. "From a very young age, my sister and I would sit together drawing and painting. I recall lots of ships, aircraft, and all the usual boyish-type things. My parents always encouraged us to be creative, and being born in 1961, there was much less emphasis on television and more left to the imagination. I have memories of getting totally lost in painting, and when my knowledge of a subject would run out, I would just go 'weird.' I loved to juxtapose two totally disparate objects. It was a big day when I first saw a book on the bizarre Salvador Dali." 
 

@@ -90,7 +90,11 @@ render_recovery:
   - Fling
   occurrences: 14
 ---
+<div class="drop-cap">
+
 The ***Magic** 2011* Prerelease is [this coming weekend](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments). This is going to be a very special event for me, as ***Magic** 2011* is the first set for which I was a member of the design team, development team, and creative text team. As my handprints are all over the set, I'm quite excited to see it finally come out. Today I'll share with you a few of my favorite things about the set. My first order of business today, though, is to formally introduce the ***Magic** 2011* development team.
+
+</div>
 
 ![](https://i.ormos.uk/62/d7/62d7e2c9ff49bab730e0151784d179a3178e53289b8a9fd4e5f808c086ac4351.jpg)
 

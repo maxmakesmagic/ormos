@@ -59,7 +59,11 @@ archive_source:
   sha256: 2d544c373e3a29589f9c5c8688a9495b9060dc0eee8c83b22935fb03e2673376
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Greg Staples's **[Squee, Goblin Nabob](https://web.archive.org/web/20070824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squee%2C+Goblin+Nabob)** from the *Tenth Edition* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/8e/38/8e38a0304b9d80c1bacec682c6012501154d8bbda382b8b040f634dc845d18be.jpg)
 

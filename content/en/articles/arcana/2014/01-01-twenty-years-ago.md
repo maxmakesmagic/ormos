@@ -78,7 +78,11 @@ render_recovery: []
 
   
 
+<div class="drop-cap">
+
 Did you know that **Magic** turns twenty years old this year? It's true! Back in 1993, Wizards of the Coast first unleashed **Magic** on the world.
+
+</div>
 
 But that didn't happen until the summer. If you were to go back exactly twenty years from *today* and arrive at January 23, 1993, you'd find a very different world. There wasn't a World Wide Web yet, and the Internet mostly consisted of FTP sites and Usenet newsgroups. Wizards of the Coast was a small publisher of RPG supplements.
 

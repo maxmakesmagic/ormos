@@ -60,7 +60,11 @@ archive_source:
   sha256: 293f147fc98248a4395b4e685d6b760c680ac09642bbeff52ab39f4e301ddf53
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Clone and its variants leave much up to the Fates. When you put a card that copies another card in your deck, you hope for something impressive. You think of the fantastic creatures you have put in your deck, and imagine copying one of them, leaving your opponents despairing over having to face multiple versions of your most powerful creatures. You may even think about copying the cards your opponents play. Matching an opponent's Kozilek with your Kozilek. Matching an opponent's [Chromanticore](https://web.archive.org/web/20140311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromanticore) with your [Chromanticore](https://web.archive.org/web/20140311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromanticore). 
+
+</div>
 
 <table><tbody><tr><td>&#10;						<div><div><img alt="Kozilek, Butcher of Truth" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Kozilek%2C+Butcher+of+Truth"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Chromanticore" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Chromanticore"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 

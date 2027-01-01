@@ -73,7 +73,11 @@ render_recovery: []
 ---
 ![Conflux](https://i.ormos.uk/87/b8/87b8314e83f45ec86e2fe6962080258790d7945a526c893b124936dbbed7a9a6.jpg)
 
+<div class="drop-cap">
+
 As is our tradition for the Monday after a new set's prerelease events, today we post the full card list for the latest set right here on the front page of **magicthegathering.com**. Here is the sortable spoiler list for *Conflux* and the complete visual spoiler for the entire set, in each of the nine languages it was printed in! Enjoy! 
+
+</div>
 
 **[Launch the *Conflux* card list](/en/articles/feature/2009/01-29-conflux-sortable-spoiler)** 
 

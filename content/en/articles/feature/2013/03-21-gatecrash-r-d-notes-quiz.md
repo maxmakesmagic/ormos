@@ -60,7 +60,11 @@ archive_source:
   sha256: 358bbdc9a977bc0fd4ac5419ab97f02bd21c8be0bef5804121ad653da7e72d73
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Quiz time! Let's look at some developer notes and try to figure out what *Gatecrash* card they're talking about. If you need a hint, select the text next to the word "Hint!"
+
+</div>
 
 > DH: Did the more complicated but hopefully very flavorful change to its unblockability. Spy vs Spy!  
 >  TML: This is hilarious.  

@@ -76,7 +76,11 @@ archive_source:
   sha256: 4359cd6c8e77718db5bebc968dd9620bdf78a803afe6225ab1246cc787a5c73b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 *Time Spiral* has got us all thinking about the old days. For some of us, those days were just a few sets ago. But for others, like me, the old days were before some of you were born. For the newer folks out there, *Time Spiral* can make you feel “on the outside.” While everyone is slinging references to cards you’ve never seen, making puns with words you’ve never heard, and riffing on combos with cards you’ve never used, you’re out in the cold, not getting any of the jokes. You’re in a nostalgia blackout. There are two ways we can address this. 1) Not talk about old cards at all, or 2) Look at old cards, but talk about them as if they’re new to us. Since you’re going to be hit with nostalgia all through *Time Spiral*, I think it’s wiser to choose #2.
+
+</div>
 
 ![](https://i.ormos.uk/0e/76/0e761d07ada11480c2129975ad7bd7791339a23f0de9424c56371a514ff4b0ef.jpg)
 

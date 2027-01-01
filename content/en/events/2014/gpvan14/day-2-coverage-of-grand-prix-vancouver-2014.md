@@ -60,7 +60,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/9f/ed/9fed496885bea6e912f4a91a31df013af03267d3590421f35f18073aba73b5e0.jpg)
 
+<div class="drop-cap">
+
 A total of 128 mages emerge from the early morning fog that hangs over Vancouver, and silently file in to the Convention Center. They face a gauntlet of six rounds of mortal combat. Only those who survive will reach the promised land - The Top 8.
+
+</div>
 
 It's a star-studded Day 2. Eight of the Top 25 Ranked players are still in the hunt, with plenty of other big names besides. The format is Standard Constructed, and it looks like a metagame where the Big Three decks - Mono-Black, Mono-Blue Devotion, and Blue-White-based Control - have left enough room for innovation. The variety of decks on display is staggering.
 

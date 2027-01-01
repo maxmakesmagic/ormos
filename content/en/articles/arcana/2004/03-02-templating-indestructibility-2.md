@@ -52,7 +52,11 @@ archive_source:
   sha256: 6a2f51f2a89af5b10aa2889cd5521339edcb853a0910809d882ca4a0633e600e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Templating, in the context of **Magic** R&D, is the process of bringing the wording of a **Magic** card's rules text into alignment with the text of similar cards, or coming up with sensible wording for new rules text.
+
+</div>
 
 The indestructibility mechanic took some serious templating.
 

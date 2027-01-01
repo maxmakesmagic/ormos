@@ -71,7 +71,11 @@ archive_source:
   sha256: 5ec869f33d32df21ba7367ff2e8749db926c811eb24d46072ec11abb411c984b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Web Comic Wednesday returns, for the thrilling conclusion of *Flight of the White Cat*! Of course, this being the internet, Parts [One](/en/articles/arcana/2008/10-08-flight-of-the-white-cat-part-1) and [Two](/en/articles/arcana/2008/10-15-flight-of-the-white-cat-part-2) are at your fingertips. But this is no time to think about the past! It's onward into the future, and a key moment in the life of Ajani Goldmane.
+
+</div>
 
 We hope you enjoy part three of... [*Flight of the White Cat*](https://web.archive.org/web/20081022000000/https://magic.wizards.com/en/node/627616)!
 

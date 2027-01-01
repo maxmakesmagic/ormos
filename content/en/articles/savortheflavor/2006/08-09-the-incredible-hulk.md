@@ -80,7 +80,11 @@ archive_source:
   sha256: e736f4727350da056433d58156b74d84e46d35365c7bb770add6e108b6dc41d7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The weeks in between theme weeks are blank canvasses for the writers here at **magicthegathering.com**. While that may seem like a big party, it's actually quite tough at times to come up with a topic worthy of a whole weeks worth of words. I was at a loss for a topic this week, until I remembered that next week is the last of the guild weeks. That made me think that it might be the last of the *Ravnica* block themes altogether. So I cracked open my *Dissension* Player's Guide to hunt down some healthy flavor to serve up to you today. And that's when I saw her again.
+
+</div>
 
 When I said “healthy flavor,” I really meant it. This gal is literally packed with flavor. She's near and dear to my heart, for reasons that will become obvious in a moment. She's the [Protean Hulk](https://web.archive.org/web/20060809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Protean+Hulk).
 

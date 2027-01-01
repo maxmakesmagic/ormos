@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpant13/closing.jpg)
 
+<div class="drop-cap">
+
 A whopping 1600 players made the journey to Belgium's beautiful city of Antwerp, making this one of the largest Modern Grand Prix of all times. They had to fight through 9 rounds of Swiss today, with only 4 players remaining undefeated at the end of the day: Fabrizio Anteri, Ron Cadier, Alexandre Bonneau and Rasmus Björklund, sporting the established archetypes Tron, Jund and [Living End](https://web.archive.org/web/20131026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+End) (both Bonneau and Björklund).
+
+</div>
 
 Still, many other players that want to show that there's still room for innovation in the diverse Modern format that spans almost 10 years of **Magic** history are in hot pursuit. Among them France's Raphael Levy who is bringing the Merfolks to the table. Also still in competition are household names Shahar Shenhar, Louis Deltour, Michael Bonde, Arjan van Leeuwen as well as Lino Burgold, all sporting respectable 8 - 1 records. So things will definitely get interesting again tomorrow.
 

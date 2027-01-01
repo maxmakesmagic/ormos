@@ -95,7 +95,11 @@ render_recovery:
   - Darksteel Axe
   occurrences: 26
 ---
+<div class="drop-cap">
+
 Wednesday evening on Twitter, I asked ...
+
+</div>
 
   
 

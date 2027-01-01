@@ -50,7 +50,11 @@ archive_source:
   sha256: 94dc84338c7ec6aac89228b5c558206ff59c2a1566c9410d9107bb3cbc9001a7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to "On the Mirrodin Site," where we show off highlights from the [Mirrodin Site](https://web.archive.org/web/20130905180724/http://www.wizards.com/magic/mirrodin/). This week, we're going to take a trip into the past to show off all the *Mirrodin Besieged* wallpapers you might have missed. If you like wallpapers, this is a good time to stock up!
+
+</div>
 
 ### Bonehoard
 

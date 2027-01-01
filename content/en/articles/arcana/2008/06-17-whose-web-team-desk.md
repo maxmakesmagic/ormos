@@ -68,7 +68,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Remember when you got to [pretend to be in R&D](/en/articles/arcana/2008/03-31-whose-desk), and it took the form of trying to guess which desk was which? We're doing it again, except that this time you get to be a member of a really prestigious team: the web team! I hear those guys are really cool.
+
+</div>
 
 You will be taking the role of a new member of the team. Your first challenge: find your own desk!
 

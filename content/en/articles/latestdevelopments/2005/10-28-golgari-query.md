@@ -276,7 +276,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/54/7a/547aba0ebee557dee5d641027a3065446cf71c706da8fb04a480a72a93c8cf1c.jpg)
 
+<div class="drop-cap">
+
 For each “guild” theme week, I'm discussing how development handled that particular guild. My article on the Selesnya Conclave can be found [here](/en/articles/latestdevelopments/2005/10-07-completing-the-conclave). As most of our decisions regarding this guild revolved around the dredge mechanic and how it eventually would end up working, this article will focus primarily on the development of that keyword and its respective cards.
+
+</div>
 
 ### Dredge: Not Just a Bad *Invasion* Card
 

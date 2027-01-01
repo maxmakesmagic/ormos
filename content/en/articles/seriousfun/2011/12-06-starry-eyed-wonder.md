@@ -172,7 +172,11 @@ render_recovery:
   - Galvanic Arc
   occurrences: 177
 ---
+<div class="drop-cap">
+
 I think I have a problem, you guys. I like to do something repeatedly. I don't mean riding the same rollercoaster twice, or planning to go back to the same vacation destination down the road. I mean doing the exact same thing, again, repeatedly. I'm talking about a format *du jour*, a way to play you just can't shake.
+
+</div>
 
 Sometimes I get a little too excited about something new. This is one of those times.
 

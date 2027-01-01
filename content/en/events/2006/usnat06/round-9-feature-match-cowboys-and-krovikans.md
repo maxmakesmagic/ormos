@@ -62,7 +62,11 @@ render_recovery:
   - Frozen Solid
   occurrences: 16
 ---
+<div class="drop-cap">
+
 The Ben Zoz came in at 7-0-1, with an attractive shade of pinkish sleeves, while Owen Turtenwald brought 7-1 to the table and felt confident in going commando with his cards.
+
+</div>
 
 Both players drafted at table 1 alongside luminaries such as Gabe Walls, Billy Moreno, and Day One leader Luis-Scott Vargas, and are eager to 4-0 the table and strengthen their position to make a run at Day 3.
 

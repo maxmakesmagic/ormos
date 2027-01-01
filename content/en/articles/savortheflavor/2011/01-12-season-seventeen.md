@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 2740a46126cb9b171f2c4e4e213fa0d539957fe1ad2a6a81e982069cb1f1aba2
 ---
+<div class="drop-cap">
+
 There will never be another card named [Lightning Bolt](https://web.archive.org/web/20110112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt).
+
+</div>
 
   
 

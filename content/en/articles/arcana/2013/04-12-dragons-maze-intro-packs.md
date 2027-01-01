@@ -68,7 +68,11 @@ archive_source:
   sha256: 39082d29a63c8c2b66ad586f579a82e600b1500e6dddb4ffdf5b889e032fcb67
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Time to look at the Intro Packs for *Dragon's Maze*! Yesterday we got to see all the *Dragon's Maze* promos and tokens; today we get to see the five new Intro Packs featuring five of the set's maze runners.
+
+</div>
 
 Inside each of these packs is a ready-to-play sixty-card deck with a foil premium rare (the one you see pictured) and two sealed fifteen-card *Dragon's Maze* booster packs, as well as a insert with the deck's strategy and a **Magic** "learn to play" guide.
 

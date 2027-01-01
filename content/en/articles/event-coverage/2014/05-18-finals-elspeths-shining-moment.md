@@ -49,7 +49,11 @@ render_recovery: []
 
 * * *
 
+<div class="drop-cap">
+
 Patrick Chapin has been around **Magic**: the Gathering for a long time, longer than most people playing today. Finding his first success on the now defunct Juniors circuit, the Hall of Famer's first Pro Tour Top 8 came at Pro Tour New York in 1997. His second came two years later in Los Angeles.
+
+</div>
 
 Since then, he's picked up two more Top 8s and a handful of Top 16s on his way to becoming one of the best known and longest-lasting players and writers in the game. He's the rare kind of player who somehow has more Pro Tour Top 8s than Grand Prix Top 8s because he spends so much of his time dedicated to focusing on only the highest levels. With his legacy secured and his ticket punched to the Pro Tour for all time, Chapin has just one thing on his mind: winning his first Pro Tour.
 

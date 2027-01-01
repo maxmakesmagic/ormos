@@ -43,7 +43,11 @@ archive_source:
   sha256: 413ba774abaad95d908a3fcdd1fc5a111b3e4c83e42df1c3c1730668f5e62a69
 render_recovery: []
 ---
+<div class="drop-cap">
+
 France's long tradition as a **Magic** power came into the foreground as veteran Olivier Ruel squared off with rookie Pierre Canali. The two had never met before the weekend, but Saturday they became well acquainted -- they played on Day 2, with Ruel (who believed himself a little lucky), walked away with the victory. After Olivier stole the judge's quarter, the two gave one another a high five and got down to business
+
+</div>
 
 ### Game 1
 

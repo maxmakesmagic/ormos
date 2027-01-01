@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Welcome to the Lab! It's Modern Week here on DailyMTG, so I decided to take some inspiration from the first block of the Modern format: *Mirrodin*. *Mirrodin* was a gold mine of interesting rares, brimming with cool artifacts fit for any number of awesome combos. Today I'll be taking a number of cards from throughout the block and combining them into some great combo decks. 
+
+</div>
 
 Brain Damage
 

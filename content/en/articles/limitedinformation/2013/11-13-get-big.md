@@ -99,7 +99,11 @@ render_recovery:
   - Karametra's Acolyte
   occurrences: 42
 ---
+<div class="drop-cap">
+
 My former podcast co-host and now Wizards R&D member [Jon Loucks](https://web.archive.org/web/20131113000000/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Jon%20Loucks) used to design **Magic** cards for fun. Being a talented game designer by trade, he was especially good at it. One of my favorite designs of his was more of a joke than anything. The keyword mechanic was called "Big." The idea was a creature would be, say, a 3/3 for four mana. If it had Big, though, it was a 4/4. He didn't take it much further than that, but I was always amused that he made the mechanic. 
+
+</div>
 
 It wasn't enough that the creature gets +1/+1, it was that it was Big. As it turns out, while Jon and I were having fun with his designs, the R&D machine was working on their own version of Big. But instead of Big, they went monstrous.
 

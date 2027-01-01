@@ -83,7 +83,11 @@ archive_source:
   template: contentful
   sha256: eb675ac725e27af3fd44ec6d9002a5b8258dfded65487cf32fbdb3270972a6cd
 ---
+<div class="drop-cap">
+
 The candle flickered.
+
+</div>
 
   
   

@@ -162,7 +162,11 @@ render_recovery:
   - Sorin's Vengeance
   occurrences: 96
 ---
+<div class="drop-cap">
+
 I have one thing to say about these Duel Decks: they're *a lot* of fun. I know this conclusively because my opponents and I all had a fantastic time as I lost over and over, no matter which of the decks I played. I don't know why; I can't explain it—but I did. I lost every single game I played with Sorin and with Tibalt. 
+
+</div>
 
 ![](https://i.ormos.uk/81/93/8193ef431d96f0cd8908b61c5ffaf1de3d1b9a1e39be7cfc40755bfb73c9079e.jpg) 
 

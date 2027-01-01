@@ -190,7 +190,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Taking Back Sunday is not your father's **Magic** team. TBS - their name is taken from the band of the same name -- first came to light in the days leading up to Pro Tour-Philadelphia via a feud with the other American team, TOGIT. When Gadiel Szleifer won Pro Tour-Philadelphia by defeating Japan's Kenji Tsumura, the team lived up to its name.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/04/18/04186f8e14779e0f022c1211f2a7fdbe5b4380fddba9882a8d50f0f0d808b6f2.jpg"><br><i>Gadiel hopes to take back another Sunday.</i></td></tr></tbody></table>
 

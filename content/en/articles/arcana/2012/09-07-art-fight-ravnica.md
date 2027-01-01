@@ -78,7 +78,11 @@ render_recovery: []
 
   
 
+<div class="drop-cap">
+
 What if there was a way to see cool *Return to Ravnica* art and get exclusive wallpapers? And what if you got to earn points for your guild and eventually reveal a preview card? 
+
+</div>
 
 And what if it was Art Fight: Ravnica on Facebook? 
 

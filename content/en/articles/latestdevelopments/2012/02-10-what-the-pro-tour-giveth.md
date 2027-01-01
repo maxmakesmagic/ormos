@@ -97,7 +97,11 @@ render_recovery:
   - Obstinate Baloth
   occurrences: 11
 ---
+<div class="drop-cap">
+
 Welcome to Pro Tour *Dark Ascension* Week!
+
+</div>
 
   
 

@@ -206,7 +206,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 So what are you going to do if you lose?" asked Antoine Ruel. "I don't want to kill you."
+
+</div>
 
 "Bah, even if I lose, life goes on," responded Craig Jones. "I know this is heavily in my favor, but you can't take anything for granted." 
 

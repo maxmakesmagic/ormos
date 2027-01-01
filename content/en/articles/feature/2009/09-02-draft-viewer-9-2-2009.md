@@ -60,7 +60,11 @@ archive_source:
   sha256: e4d7763ca046df9722a1a2023f23f33b0bd6a004f7677c72be04b48d75aa3b1f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to the Draft Viewer! Today, we've got the Top 8 draft from Season 5 of the **Magic Online** Championship Series! The complete coverage is [here](https://web.archive.org/web/20090902000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/eventcoverage/mocs2009s5), or you can dive straight into the Draft Viewer. Enjoy.
+
+</div>
 
 [![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/activity/act268_ss.jpg)](https://web.archive.org/web/20090902000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=m10-532377)
 

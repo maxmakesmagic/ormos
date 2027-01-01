@@ -78,7 +78,11 @@ render_recovery:
   - Ohran Yeti
   occurrences: 36
 ---
+<div class="drop-cap">
+
 Nebraskan Ben Zoz is on an 8-0-1 run at US Nationals. His *Coldsnap* draft deck is an Illusion-packed evasion-fest, sporting five Krovikan Mists and a Phobian Phantasm for the illusionary beatdown, and a not-to-be-forgotten pair of Blizzard Specters and other evasive men.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/4f/5c/4f5c7797443cf04ca53193eca69eb521ff39b5ff8a3a69257dbb34c811cd7cb4.jpg"></div><div><i>Moreno, left, and Zoz drafted very different decks.</i></div></td></tr></tbody></table>
 

@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 For the many of you who have taken time to respond to me via email - fear not, your concerns and ideas are heard (or read as the case may be). Many readers are eager to send in budget creations of their own, and some spark my interest enough to write about. This week's deck comes from a fellow who identified himself only as the mysterious "Rubba Ducky".
+
+</div>
 
 Well, Rubba Ducky, I salute you.
 

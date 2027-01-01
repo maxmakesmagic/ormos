@@ -98,7 +98,11 @@ render_recovery:
 
 *This article originally appeared on March 10, 2006*
 
+<div class="drop-cap">
+
 As we finish working on one block here in R&D and begin working on the next, we often have discussions about what Standard will lose when the new set rotates in (knocking out the block two previous), and what the new block will want to do to compensate. Will red be lacking good small creature? Is the best countermagic leaving? Will colors other than green lose their ability to accelerate? Basically we want to make sure things never get too out of whack.
+
+</div>
 
 In these discussions, we sometimes talk about what the “ideal” Standard deck should look like. Not what colors it is or whether it wins fast or slow, but rather where its cards come from.
 

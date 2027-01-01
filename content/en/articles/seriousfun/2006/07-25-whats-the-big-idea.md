@@ -85,7 +85,11 @@ render_recovery:
   - Fists of Ironwood
   occurrences: 17
 ---
+<div class="drop-cap">
+
 Having recently played **Magic** in public, beyond the bounds of our modest play group, for the first time in several months, I noticed something I hadn't noticed before. You may have seen it already, or you may be on the lookout for it the next time you're at a Qualifier or Prerelease.
+
+</div>
 
 ![Ideas_Unbound](https://i.ormos.uk/84/cf/84cf6f1ea3a6f3dbca387920e7080a4e5bc6695b14b443daf4e8d09e7726a808.jpg)
 

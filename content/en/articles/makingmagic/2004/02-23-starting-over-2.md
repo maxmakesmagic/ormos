@@ -91,7 +91,11 @@ render_recovery:
 ---
 ### “Starting Over”
 
+<div class="drop-cap">
+
 Welcome to Mulligan Week! (For those that care, I actually called “dibs” on that joke in e-mail when Scott announced to the group of writers that Mulligan Week was coming up. Playfully quirky or terribly sad, you decide.) It’s time to talk about mulligans. So I thought I’d use my column this week to fill you in on a little history, a behind-the-scenes mulligan story, and then end with a little discussion about a myth concerning mulligans.
+
+</div>
 
 Before I jump in, let me define the term “mulligan” for my readers that are unfamiliar with the term. At the beginning of the game, you draw your hand of seven cards. If you are unhappy with those cards, the rules allow you to shuffle your hand back into your library and draw one less card. (And as you will see, this is actually the latest in a line of mulligans.) In competitive play, mulligans are very important. Pro Tours have swung on players properly or improperly mulliganing. In casual play, things often are much looser. (“Don’t like your hand? Ah, just shuffle it back in and draw seven.”)
 

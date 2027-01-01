@@ -71,7 +71,11 @@ archive_source:
   sha256: a0925c9a8cc1365ec50a825d7ff863614e544ff1d95bb2c604bbddca1fa37c8b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 By now, you are aware that *Alara Reborn* is coming. Right? Because if you weren't, let us help you get on the trolley: *Alara Reborn* is coming! And when it comes, it's bringing intro packs with it!
+
+</div>
 
 First up, we have *Legion Aloft*, a saucy little blue-white number.
 

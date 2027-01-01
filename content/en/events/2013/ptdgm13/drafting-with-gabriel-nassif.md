@@ -82,7 +82,11 @@ render_recovery:
   - Launch Party
   occurrences: 49
 ---
+<div class="drop-cap">
+
 Three Riot Pikers. 
+
+</div>
 
 You couldn't help but notice the triplet two-drops after Gabriel Nassif's first draft of the weekend. Many players have soundly dismissed the 2/1 first striker as virtually unplayable, a victim of its own "must attack" clause. 
 

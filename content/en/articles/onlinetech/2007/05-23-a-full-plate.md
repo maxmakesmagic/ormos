@@ -1180,7 +1180,11 @@ render_recovery:
 
 ![Overwhelm](http://wizards.com/magic/images/cardart/RAV/Overwhelm.jpg)
 
+<div class="drop-cap">
+
 Welcome back to Online Tech! Today I have a lot of different topics in store for you. I will start by covering the online Tribal Wars 4x Premier Event. Then I will zoom in on Standard, show a new blue-red storm deck, and talk about the impact of *Future Sight* on Standard. I will also discuss my [Grand Prix–Strasbourg](/en/events/2007/gpstra07/saitou-seizes-strasbourg) experience shortly. And I'll finish by announcing the *Future Sight* release events on **Magic Online** and the associated new Vanguard avatars. 
+
+</div>
 
 ### Tribal Wars 4x Open Premier Event
 

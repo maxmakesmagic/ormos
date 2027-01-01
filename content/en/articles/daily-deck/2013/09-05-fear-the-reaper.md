@@ -175,7 +175,11 @@ render_recovery:
   - Tezzeret the Seeker
   occurrences: 116
 ---
+<div class="drop-cap">
+
 I haven't featured a five-color Commander deck yet, mainly because I really like focused decks, and the five-color decks often end up as a mishmash of powerful cards and mana fixing. There's nothing wrong with that by any means, but I like building Commander decks around cool interactions and strong themes, so most decks with five-color commanders don't appeal to me quite as much. However, the deck I found for this week ([built by hatriarch](http://magic.tcgplayer.com/db/deck.asp?deck_id=1148483)) might make me eat crow. 
+
+</div>
 
  ![Reaper King](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Reaper%20King&options=) 
 

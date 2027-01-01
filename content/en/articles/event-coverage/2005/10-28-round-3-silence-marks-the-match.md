@@ -43,7 +43,11 @@ archive_source:
   sha256: 663b45376f8fd1f99734f34bfdb8dcfc45aced17d2953dd161eb813a740639f0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As those who were having their [Battle of Wits](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+of+Wits) lists deck checked watched on, the competitors in this match shuffled up in silence. Both players have played in many Tours and have emerged as true professionals. Where younger, more care-free players would engage in witty banter and wear the game state on their faces, these two were all business. A majority of the words spoken might have been "go" as both took everything in stride and kept their heads in the game. ![](https://i.ormos.uk/16/66/16668a14ed6cdd3b653abbea99560103f94f25dcff4cb90300d2d6cbbee0da02.jpg)*Veterans of the game, Jeff and Itaru played on in quiet concentration.*
+
+</div>
 
 ### Game 1
 

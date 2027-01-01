@@ -73,7 +73,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/e1/42/e14225c5282c1f13222a563fe43c3104dfa6f87cf2930579c31ec47b3f3a3ca8.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Takuya Oosawa and Shuuhei Nakamura are neck and neck in the Player of the Year race.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Both of these Japanese players come into this round at 3-2 with hopes of ending the day at a reasonable 4-2. However, this match goes much farther than "just" Worlds. As Worlds begins, Shuuhei is second in the Player of the Year race with 52 points, just 6 points behind Yasooka Shouta. With Shouta sitting at a 2-3 record on the day with one round to go, every match point is critical in the tight race to take the title. And that's not just on the mind of Shuuhei. Takuya is right there too at a tie for fourth place, so this match has huge implications for the Player of the Year race depending on how things play out both here and over the rest of this week's event. 
+
+</div>
 
 For this match both players are running blue-white 'tron decks splashing black for the flashback power of Mystical Teachings and its synergy with Teferi. Synergies continue with Academy Ruins + Triskelavus for late game tricks, as well as the brutal power of Spell Burst when powered off the truckloads of mana this explosive deck can generate. Recently christened "TriscuitTron" it's a powerful archetype able to customize itself to the game as needed when handled by an experienced pilot, which both of these players certainly are. 
 

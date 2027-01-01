@@ -77,7 +77,11 @@ archive_source:
   template: drupal
   sha256: 37807ff47304636c8c9c7297010ec6fb783b1af5cfa1e4854dd0abfe75fcc49a
 ---
+<div class="drop-cap">
+
 Nicol Bolas is impressive by any measure. As an [Elder Dragon Legend](https://web.archive.org/web/20090407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elder+Dragon+Legend), he was easily the best of his brethren, slamming hands into the graveyard with ease. As a [planeswalker](https://web.archive.org/web/20090407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=planeswalker), he is truly formidable, offering tremendous board control, a punishing ultimate, and a huge 8 loyalty out of the gate if you immediately use his +3 ability. He remedies Grixis's lack of a planeswalker in spectacular fashion.
+
+</div>
 
 ![](https://i.ormos.uk/ad/5b/ad5b526f68ffe63d09e09cdd0185f9487d7493fb8376d9deb6e3d8f4dbe60d0a.jpg)  
 

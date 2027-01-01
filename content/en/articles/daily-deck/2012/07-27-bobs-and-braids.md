@@ -109,7 +109,11 @@ render_recovery:
   - Obstinate Baloth
   occurrences: 48
 ---
+<div class="drop-cap">
+
 It is generally the case that most Standard formats have some reigning king that holds control of an era. Right now, we are in the Delver of Secrets era in Standard. You can follow the string back in time, though, through Caw-Blade to Faeries to Affinity. Each of these decks defined Standard for a significant portion of time. If you have ever been the victim of a Blightning, though, you can quickly name a deck missing from that list.
+
+</div>
 
  ![185053](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&MultiverseId=185053&options=) 
 

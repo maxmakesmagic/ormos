@@ -74,7 +74,11 @@ archive_source:
   template: drupal
   sha256: 04375173553447f0baad475d084566315b1d1dce04df09a58e8165a6b859ec55
 ---
+<div class="drop-cap">
+
 At the point that you're reading this, the *Scars of Mirrodin* Visual Spoiler will already be complete, and the time for new card previews will be over ... but the conversation over this powerful new set will have just begun.
+
+</div>
 
 ![](https://i.ormos.uk/59/33/5933a8607603766754cca1e405c301250afe0a5d30b8bf0cb15a45c06eedb679.jpg)
 

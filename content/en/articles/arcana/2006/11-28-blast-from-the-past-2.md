@@ -60,7 +60,11 @@ archive_source:
   sha256: 674befd394bdc0ea5746367e931b28852fd91616ad73a4a2991bea01fcf4de55
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It’s “The Past Returns” Week on **magicthegathering.com**, so of course we have to say a little bit about this card:
+
+</div>
 
 ![Blast from the Past](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blast+from+the+Past)
 

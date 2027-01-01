@@ -43,7 +43,11 @@ archive_source:
   sha256: 1a1fe136cd7246cd77589ac03ac5d091075ebf037c87ade5b3587057cc9252c9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Prior to the beginning of this event, there was a rumor floating around the Pro community that Austrian Grand Prix superstar Helmut Summersberger was able to drag Kai Budde -the German Juggernaut, the man with seven Pro tour titles, the man with the most lifetime winnings - out of retirement to be on his team. While Budde fans may be sad to realize that didn't happen, Summersberger can't be dissatisfied with the results his actual team - "Servus", featuring former European champion David Brucker and GP Barcelona Top 8'er Sebastian Aljiaj - were putting up: four wins, zero losses. ![](https://i.ormos.uk/d9/ba/d9ba5a2d0be090d2cbdcfb21be7811d6ad5147a4314635f1166c8520110ea4ed.jpg)*Servus's face paint shows off their national pride.*
+
+</div>
 
 Perhaps their colorful face paint - each of the three wore the flags of their native countries (Austria, Germany, Germany) on their cheeks, most likely in support of the ongoing World Cup - was striking fear in the hearts of their opponents. In any event, their opponents in Round 5 would certainly not be susceptible to any form of intimidation.
 

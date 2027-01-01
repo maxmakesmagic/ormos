@@ -60,7 +60,11 @@ archive_source:
   sha256: ce4f498602b13cb35a7898ed37836d9be21608aacb6bbc4c8ccb8968bdd38465
 render_recovery: []
 ---
+<div class="drop-cap">
+
 C*hampions of Kamigawa* contains within it a three-part ritual to summon a powerful legendary kami. Though you dare not speak its name, you could instead utter these three spells:
+
+</div>
 
   
 

@@ -72,7 +72,11 @@ archive_source:
   sha256: 3858685133676008557e354f87fe3410ec2840229c85c00c17af4894824690c4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Ihe [t's time for another update to the *Worldwake* Product Section](https://web.archive.org/web/20100404020242/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/worldwake)! There's a new puzzle! A new setting preview! And there's the Visual Spoiler, an archive of all preview cards that have been officially released. Have you missed any cards? Here's one we showed on the @[dailymtg](http://www.twitter.com/dailymtg) Twitter feed yesterday:
+
+</div>
 
 ![Abyssal Persecutor](https://i.ormos.uk/9d/61/9d61fb0b598b2d107462e83da6a134537b263e9d81150fc855d2db253c53f5b1.jpg "Abyssal Persecutor") 
 

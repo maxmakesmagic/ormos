@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Wow.
+
+</div>
 
 I guess I should have gone to the PTQ instead of watching the Giants try to play a game of professional football without the use of any actual linebackers. 
 

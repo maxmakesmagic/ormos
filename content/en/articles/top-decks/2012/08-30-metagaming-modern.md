@@ -228,7 +228,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/d1/ed/d1ed430fbdfd70b8cb33e919e3f658ea3671daccc894962a91abaf761d254cef.jpg)
 
+<div class="drop-cap">
+
 This week is the inaugural **Magic: The Gathering** Players Championship. Sixteen of the Pro Tour's brightest stars—from Rookie of the Year Alexander Hayne; to maybe the greatest player of our era, Luis Scott-Vargas; to maybe the greatest player *of all time*, Jon Finkel—will battle in a sixteen-man brawl to determine 2012's Player of the Year.
+
+</div>
 
 Of the various formats where these titans of **Magic** will test their mettle, only one involves seventy-five-card decklists that so deeply concern Top Decks: and that format is Modern. Now, lucky for us fans of the game, we just had a different mega-tournament featuring Modern marvels (the [World **Magic** Cup](/en/events/2012/wmc12/chinese-taipei-claims-first-world-magic-cup)) that might give us a window into what we might see in the Constructed portion. By the time you are reading this, the **Magic** Players Championship will be underway (and truth be told, the first round of Modern will already be in the history books)... but the playoffs will (also) be Modern. What are some of the possibilities we can borrow from the World **Magic** Cup?
 

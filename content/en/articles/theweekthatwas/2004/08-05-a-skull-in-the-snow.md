@@ -93,7 +93,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 This was a very exciting week for the **Magic** community as a new era of the game was kicked off when the first Professional tournament in the history of the game took place this past weekend. Wizards of the Coast was out in New York in full force and took over downtown Manhattan's Puck Building to oversee players from eighteen different countries competing for a staggering and unprecedented $60,000 in cash and scholarships.
+
+</div>
 
 <table><tbody><tr><td><br><i>From left, Alexander Blumke, Mu Luen Wang, Mark Justice, and Henry Stern on the Staten Island Ferry</i></td>&#10;		</tr></tbody></table>
 

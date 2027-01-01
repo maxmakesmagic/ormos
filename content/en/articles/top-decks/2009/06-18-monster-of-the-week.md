@@ -188,7 +188,11 @@ render_recovery:
   - Twilight Mire
   occurrences: 313
 ---
+<div class="drop-cap">
+
 There is a deep tradition in some wings of episodic television to introduce one-use antagonists—typically called "monsters of the week"—to be discovered and dealt with by our intrepid heroes ... only to be replaced by some other monster the next week. For example, in the third season of *Ben 10*, young Ben Tennyson thought he was bit by a werewolf in one episode, then had to deal with variations on a the mummy and Frankenstein's monster in successive adventures before going head-to-head with a ghost-like alien as the "big bad" of the season. Very old school.
+
+</div>
 
 ![](https://i.ormos.uk/18/d9/18d91c5b13983b315febe1ec94c0b9d652768e8de744d9b080f45b9d4c27ede0.jpg) 
 

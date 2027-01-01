@@ -78,7 +78,11 @@ archive_source:
   sha256: d4e7b08da0dfa93741a395d65de12bc1569aa1358b74fb4df605ecfe77cf2d1e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Nowadays, everyone's giving their opinions on everything.
+
+</div>
 
 It's always been part of human nature to tell someone what you think – but never has it been easier. Technology like Internet message boards and video blogs makes sounding off a snap. Got something to say? There are hundreds, and often thousands or more, of people who'll listen.
 

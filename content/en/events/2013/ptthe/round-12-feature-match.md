@@ -66,7 +66,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 This round saw the battle between two giants of the game, the No. 2-ranked player in the world against the No. 5-ranked player, both currently on scores of 8-3 and thus on the brink of elimination from Top 8 contention. It was also a showdown between the two top teams in recent history. New Hall of Famer Ben Stark entered the fray sporting the ChannelFireball logo, with Reid Duke representing Team StarCityGames.
+
+</div>
 
 Last but not least, it was a fight between the elements, as Stark was piloting his team's mostly red devotion deck, while Duke brought his team's Mono-Blue Devotion deck.
 

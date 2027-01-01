@@ -60,7 +60,11 @@ archive_source:
   sha256: 0d14b06e35b69dc4eae6d30b875e055f65bd30f87f69edd803acdeeec2de0eeb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Celebrate and rejoice! The Magic Online cube returns after today's Magic Online downtime! We initially announced its return on the Magic Online blog, but here's a quick review.
+
+</div>
 
 *START TIMES:* On demand beginning after the downtime on Wednesday, May 1, until the downtime on Wednesday, May 8.  
 *LOCATION:* Limited Queues room.  

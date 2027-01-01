@@ -91,7 +91,11 @@ archive_source:
   template: contentful
   sha256: cc5c8bb44ed79a3e97bb999d1e840871a81a9eebf643293dfe8dae09e96826b3
 ---
+<div class="drop-cap">
+
 Welcome to Cycling Week! Wait, you say, didn't we already have a Cycling Week in late March of 2004? Very good, we can't get anything by you. We did. But much as cycling was the first "block" keyword to be repeated so too is Cycling Week the first theme week to be repeated. (I can already see the letters pointing out all the other repeat theme weeks we've done.)
+
+</div>
 
 Speaking of repeating things, before I dive into today's topic, I want to encourage all of my readers who have any interest in what we're doing with this year's core set (and we're doing a few things unlike any previous core sets) to check out [Aaron Forsythe's feature article](https://web.archive.org/web/20090223000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/27a) today. While my column should be a fun read, Aaron's article is what everyone's going to be talking about. Seriously, check it out.
 

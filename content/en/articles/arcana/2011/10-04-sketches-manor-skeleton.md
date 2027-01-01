@@ -60,7 +60,11 @@ archive_source:
   sha256: ae17fb0a6cfa459ce34f6aab28df295f415ac6c0e658f3afdbd3be1e311072f3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to another edition of Sketches! Today we're looking at one of *Innistrad*'s skeletons: Eric Deschamps's [Manor Skeleton](https://web.archive.org/web/20111004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manor+Skeleton).
+
+</div>
 
 ### Artist Portfolio
 

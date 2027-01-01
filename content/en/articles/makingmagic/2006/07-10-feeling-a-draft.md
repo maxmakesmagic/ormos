@@ -102,7 +102,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to the first week of non-*Coldsnap* previews. Yes, today I have no preview card for you. That isn't to say I don't have a column all about *Coldsnap*. Come on, the set's due any day now, what else am I supposed to write about? Anyway, today's column is about a particular aspect of *Coldsnap*. Any rocket scientists reading (come on Henry, I know you are) will probably have deduced the topic (I knew naming my columns would come back to haunt me). Yes, today I will talk about one of the greatest challenges of designing and developing *Coldsnap* – dealing with draft. Sound interesting? Keep on reading. If not, see you next week. (No really, you don't need to feel bad; not every week's for every reader.)
+
+</div>
 
 ### Life Draft
 

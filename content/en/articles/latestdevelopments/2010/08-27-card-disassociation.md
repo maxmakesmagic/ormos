@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: de75ee594048c29277dddfbfebf78a0d8fa097fe39baa1c763cad290bb2afc37
 ---
+<div class="drop-cap">
+
 Although it feels to me like we just started talking about ***Magic** 2011* yesterday, we're getting close to *Scars of Mirrodin* previews. Next week is a theme week, and then we start talking about the new set. I'm not quite ready for that to happen; ***Magic** 2011* is one of my babies, as I was part of both the design team and the development team, and I could say so much more about it. Unfortunately, I've only got this one article left. What follows is some disassociated thoughts about random cards in ***Magic** 2011* that I'll share with you before I lose the chance to do so.
+
+</div>
 
 Assault Griffin
 

@@ -79,7 +79,11 @@ archive_source:
 
   
 
+<div class="drop-cap">
+
 To say that I am excited about the [release of the back end of the 2012 Grand Prix schedule](/en/articles/feature/2012/04-06-team-grand-prix-coming-in-october) is something of an understatement. There is a lot to be excited about—just take a look for yourself...
+
+</div>
 
 <table><tbody><tr><td><b>City</b></td><td><b>Country</b></td><td><b>Dates</b></td><td><b>Format</b></td></tr><tr><td>San Jose</td><td>Costa Rica</td><td>September 15–16, 2012</td><td>Sealed (<i><b>Magic</b> 2013</i>) </td></tr><tr><td>Moscow</td><td>Russian Federation</td><td>September 15–16, 2012</td><td>Sealed (<i><b>Magic</b> 2013</i>) </td></tr><tr><td>San Jose, CA</td><td>USA</td><td>October 13–14, 2012</td><td>Team Sealed (&quot;Hook&quot;) </td></tr><tr><td>Philadelphia</td><td>USA</td><td>October 27–28, 2012</td><td>Sealed (&quot;Hook&quot;) </td></tr><tr><td>Lyon</td><td>France</td><td>November 3–4, 2012</td><td>Modern </td></tr><tr><td>Auckland</td><td>New Zealand</td><td>November 3–4, 2012</td><td>Standard </td></tr><tr><td>Chicago</td><td>USA</td><td>November 10–11, 2012</td><td>Modern </td></tr><tr><td>Charleston</td><td>USA</td><td>November 17–18, 2012</td><td>Standard </td></tr><tr><td>Bochum</td><td>Germany</td><td>November 17–18, 2012</td><td>Standard </td></tr><tr><td>Taipei</td><td>Taiwan</td><td>November 24–25,2012</td><td>Sealed (&quot;Hook&quot;) </td></tr><tr><td>San Antonio</td><td>USA</td><td>November 24–25,2012</td><td>Standard </td></tr><tr><td>Lisbon</td><td>Portugal</td><td>December 1–2, 2012</td><td>Sealed (&quot;Hook&quot;) </td></tr><tr><td>Toronto</td><td>Canada</td><td>December 8–9, 2012</td><td>Modern </td></tr><tr><td>Nagoya</td><td>Japan</td><td>December 8–9, 2012</td><td>Standard</td></tr></tbody></table>
 

@@ -72,7 +72,13 @@ render_recovery:
   - Glimmervoid
   occurrences: 30
 ---
-![](https://i.ormos.uk/81/da/81daa14faf80d6a2ef26a83d78467289c7f1ca5a5fe3a700caa0585c3957cfbe.jpg) The winner is in top 8, the loser top 16, as simple as that. Last time those two played, Bernardo tried to end Kai's thirteen win streak in GP Madrid but failed. So it's either revenge time... or Ravager time.We'll find out soon enough.
+![](https://i.ormos.uk/81/da/81daa14faf80d6a2ef26a83d78467289c7f1ca5a5fe3a700caa0585c3957cfbe.jpg)
+
+<div class="drop-cap">
+
+The winner is in top 8, the loser top 16, as simple as that. Last time those two played, Bernardo tried to end Kai's thirteen win streak in GP Madrid but failed. So it's either revenge time... or Ravager time.We'll find out soon enough.
+
+</div>
 
 Crowd: "Allez la Belgique!!!!!!"
 

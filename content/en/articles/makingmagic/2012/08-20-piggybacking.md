@@ -84,7 +84,11 @@ archive_source:
   sha256: 79e835459b867ba33e536ab95fa76b0add3463b634d8de9aa398dbb87878a0e8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Several weeks ago, we had a few visitors to Wizards of the Coast: a man named George Fan, his wife Laura Shigihara, and their friend Rich Werner. To game fans, these people might be better known as the designer, composer, and lead artist of *Plants vs. Zombies*. For those unaware of *Plants vs. Zombies*, it's a video game by the company PopCap where a series of plants protect their owner from an invading horde of zombies. In game terms, it's a mass market (aka simplified) tower defense game (aka a game where you have to use resources to stop an invading force from attacking your home base).
+
+</div>
 
 ![](https://i.ormos.uk/ca/e7/cae7a7255249ab02a5b7d5eea834966ac4911b6afbe020268bd38dd970949ad7.jpg)
 

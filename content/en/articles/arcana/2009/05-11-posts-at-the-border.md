@@ -116,7 +116,11 @@ render_recovery:
   - Wildfield Borderpost
   occurrences: 2
 ---
+<div class="drop-cap">
+
 The *Alara Reborn* Borderposts are many things. They're multicolored cards, they're artifacts, they're manafixing, and so on. But have you taken a close look at them? Because it turns out their flavor is also central to the theme of the block.
+
+</div>
 
 Take Fieldmist Borderpost, which provides both white and blue mana. It stands literally on the border between Bant and Esper, as you can tell from the terrain on either side of the art:
 

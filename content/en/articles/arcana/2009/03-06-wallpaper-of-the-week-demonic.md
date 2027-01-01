@@ -68,7 +68,11 @@ render_recovery:
   - Demonic Tutor
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is *two* wallpapers! As a special preview of *Duel Decks: Divine vs. Demonic*, we're going to show you two of **Magic**'s most demonic cards: Lord of the Pit (by Chippy) and Demonic Tutor (by Scott Chou)! Remember, you can get your hands on the actual cards with *Duel Decks: Divine vs. Demonic* hits stores on April 10!
+
+</div>
 
   
 

@@ -77,7 +77,11 @@ archive_source:
 ---
 ![](https://i.ormos.uk/a8/dd/a8dddf129ec9e98cdc37c03464731ee084e7d3a34f1626987df4fd8c24c8acca.jpg)  
 
+<div class="drop-cap">
+
 The Conflux has brought the shards together in a violent collision, a collision that has shaken not just the physical planes but the cultures and ideologies within them. Today we take a look at how the Conflux has affected one shard's struggle to survive and adapt.
+
+</div>
 
 *Interior, chambers of SHARUUM. XORIN, human archmage of the wizard's sect known as the Architects of Will, speaks to SHARUUM, wise sphinx and the Hegemon of all of Esper.*
 

@@ -76,7 +76,11 @@ archive_source:
   template: drupal
   sha256: 0f1779349d5e7c9199f0bd4400df7d5cbf65f3111deea8b2f55bdc52ff1b8d55
 ---
+<div class="drop-cap">
+
 Remember [Kavu Titan](https://web.archive.org/web/20090910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Titan)?
+
+</div>
 
   
 ![](https://i.ormos.uk/c3/7b/c37b2770eefae25f96bca167c720d52b3b97c0b68f3c1562c4dd652d65759897.jpg)  

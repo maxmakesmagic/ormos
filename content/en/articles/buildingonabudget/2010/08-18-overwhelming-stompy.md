@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Aggressive green decks that finish with [Overrun](https://web.archive.org/web/20100818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun) have been a part of casual and competitive **Magic** since the release of *Tempest* back in late 1997. [Overrun](https://web.archive.org/web/20100818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun) has always been one of the most powerful Limited cards available in any given set that it has been printed in. The new core set introduces the latest, perhaps greatest, [Overrun](https://web.archive.org/web/20100818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun) effect. [Overwhelming Stampede](https://web.archive.org/web/20100818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overwhelming+Stampede) is a beautifully designed card. The flavor is spot on, the effect is powerful enough for Constructed play, and the artwork makes every old-school player remember that they used to play 8/4 trample creatures for eight mana and be happy about it. (Remember *Mirage*?)
+
+</div>
 
 ![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/images/magic/daily/boab/boab104_over.jpg)
 

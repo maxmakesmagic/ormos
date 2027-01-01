@@ -76,7 +76,11 @@ archive_source:
   sha256: 7e3e7a1b5dd1511d9be54305e4955257f9d394c6976a56432a9ae1e8aa5e40a9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 One of the more common things I hear from readers – especially after I do an article that mentions my love for limited formats – is that they “don’t do tournaments”. This assertion comes in varying degrees of defiance, from younger players who just don’t feel they’re good enough yet to grizzled casual veterans who feel some sort of moral imperative.
+
+</div>
 
 I don’t judge people’s preference for the tournament atmosphere – if you don’t wanna go, don’t go! – but I do have some advice for any casual player who wants to try something fresh: *learn how to play limited formats.*
 

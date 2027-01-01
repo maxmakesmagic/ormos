@@ -68,7 +68,11 @@ archive_source:
   sha256: e243bea2a36bc6358e284b3a46a7c556417de7493cad5de7befa33eb43811639
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last weekend saw the largest **Magic** event ever held: 2,693 competed at [Grand Prix Charlotte](/en/articles/event-coverage/undated/skarrens-skarrg-rampage-in-charlotte)! Congratulations go to Frank Skarren for his Gruuling victory there! Up the coast a ways, Nico Christiansen won [Grand Prix Québec City](https://web.archive.org/web/20130301000000/https://magic.wizards.com/en/events/coverage/turn-three-take-fourteen-christiansen-mauls-quebec-city) in Standard with Naya Humans. Frank and Nico will be going to Pro Tour *Dragon's Maze* and you can too! One way to get there is to win a PTQ, which are using the Modern format this season. Find a PTQ near you with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#dgm) and check out recent PTQ results to see what you might face! Good luck; have fun! 
+
+</div>
 
 *   **Pro Tour *Dragon's Maze* Qualifier Season (Modern)**
 

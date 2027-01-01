@@ -86,7 +86,11 @@ render_recovery:
   - Stir the Pride
   occurrences: 46
 ---
+<div class="drop-cap">
+
 Matt has been a regular on the Pro Tour circuit since his victory at US Nationals in 1999, where he piloted his white weenie deck to the top, and repeated his win at PT Boston 2003, where Brock Parker and William Jensen joined him on the podium. Tim Aten has a less impressive resume, but is as recognizable due to his writings for StarCity -Games. Both were 5-0.
+
+</div>
 
 Neither player had any dice with them, so Tim held out two cards, saying, "Find the Chimney Imp." Matt picked the left hand, and uttered "Yes!" as the Imp was revealed. He chose to play first, and both players kept their opening hands.
 

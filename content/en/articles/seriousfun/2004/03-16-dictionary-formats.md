@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ### Lingering Sliverocity
 
+<div class="drop-cap">
+
 I got great (and mainly positive) feedback on last week's “[Chronic Sliverocity](https://web.archive.org/web/20040316000000/https://magic.wizards.com/en/articles/archive/serious-fun/chronic-sliverocity-2004-03-09)” article. One suggestion I'd like to make from that feedback is that you make the disease apply *only* to non-token creatures.
+
+</div>
 
 Also, I think I replied too quickly to one or two of you who suggested cards like [Barbarian Outcast](https://web.archive.org/web/20040316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barbarian+Outcast). Since cards that make you sacrifice the card itself normally refer to themselves by name (“When you control no Swamps, sacrifice [Barbarian Outcast](https://web.archive.org/web/20040316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barbarian+Outcast)”), and since I did make the rule that names didn't transfer onto the new creatures – well, that means it doesn't work. Apologies to the unlucky few I misled before I got my head on straight. Call it a symptom of a very complex, very confusing disease.
 

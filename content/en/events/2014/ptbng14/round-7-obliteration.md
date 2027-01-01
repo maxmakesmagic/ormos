@@ -118,7 +118,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 There were whispers before the Round started of No. 13 Ranked Player Makihito Mihara doing some ridiculous, ridiculous things with his Kiki-Pod deck, one of them revolving around a pair of Summoning Traps allowing him to go off from an empty board when is opponent made the "mistake" of Remanding a spell. 
+
+</div>
 
 Sitting down for his feature match against No. 3 Ranked Player Reid Duke, the former world champion Mihara assured me the story was quite true, that he had cast the first one to find a Spellskite, the second one to get an Eternal Witness to get back the Trap, that Trap got a Restoration Angel (conveniently resetting Witness to get trap back), and the final Trap found Kiki-Jiki, Mirror Breaker for the full combo. 
 

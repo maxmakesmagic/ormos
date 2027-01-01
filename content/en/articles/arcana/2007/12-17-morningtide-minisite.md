@@ -64,7 +64,11 @@ render_recovery: []
 
 [![Morningtide](https://i.ormos.uk/30/9c/309c8f401fae95e861feb8f42820cc235fa3a9844ac319708abc9f778771dc57.jpg "Morningtide")](https://web.archive.org/web/20080503094145/http://www.wizards.com/default.asp?x=magic/morningtide/home)
 
+<div class="drop-cap">
+
 *Morningtide*, the second set in the two-set *Lorwyn* Block, hits shelves February 1st. *Morningtide* card preview articles come to **magicthegathering.com** beginning on January 7, 2007, but now you can see the *Morningtide* minisite, a resource for previews, art, flavor, and information about the set. 
+
+</div>
 
 ![](https://i.ormos.uk/f6/78/f6789b415c98436a4fcc9a5aeaf085b9d108b11104d95299c7ceae25c8b21190.jpg)The *Morningtide* minisite contains: 
 

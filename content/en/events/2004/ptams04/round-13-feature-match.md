@@ -74,7 +74,13 @@ render_recovery:
   - Solar Tide
   occurrences: 23
 ---
-![](https://i.ormos.uk/78/e3/78e341a2dd42eed8a7d0cd0ef4c8c367872b03838461d4bc6e948b5e88db16b2.jpg) The countdown to Mike Turian's retirement has begun. His fiancee Rachel took a job as a programmer at Wizards and by DCI rule he will no longer be able to play in sanctioned Magic tournaments once they move in together. Now that is love boys and girls!
+![](https://i.ormos.uk/78/e3/78e341a2dd42eed8a7d0cd0ef4c8c367872b03838461d4bc6e948b5e88db16b2.jpg)
+
+<div class="drop-cap">
+
+The countdown to Mike Turian's retirement has begun. His fiancee Rachel took a job as a programmer at Wizards and by DCI rule he will no longer be able to play in sanctioned Magic tournaments once they move in together. Now that is love boys and girls!
+
+</div>
 
 Many people have speculated that this menat Mike would have to win this Pro Tour. He had a tough road to climb, needing two wins in his final three rounds to even get a shot at winning the whole thing. His foe this round was no slouch.
 

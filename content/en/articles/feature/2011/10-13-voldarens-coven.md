@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Cassidy Silver unveiled this look at Olivia Voldaren for Commander in [an article](http://magic.tcgplayer.com/db/article.asp?ID=10050) on TCGPlayer.com.
+
+</div>
 
 <section class="archive-deck" data-deck id="cassidy_silvers_voldarens_coven">
 <h2>Cassidy Silver's &quot;Voldaren's Coven&quot;</h2>

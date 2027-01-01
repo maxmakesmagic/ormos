@@ -471,7 +471,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Lots, and I mean lots, of stuff to talk about today. One, we just posted a B&R list change. Two, its Izzet Week. Three, Pro Tour—Honolulu starts today (I'm in Hawaii right now… try not to feel sorry for me. Last week, one of my wife's friends asked me what I did for a living, and I said, “I make card games, and then go watch people play them… *In Hawaii*.”). Four, I have to announce my Invitational votes for the Writers' Ballot. On to business…
+
+</div>
 
 ### Dead Horse: Beaten
 

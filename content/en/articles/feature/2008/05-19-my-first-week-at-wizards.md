@@ -92,7 +92,11 @@ archive_source:
   sha256: 2d6b329ea24873bdc1daca8c3ea550b388a2f08d0b010c8e6a0aa9afff698335
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Working at Wizards of the Coast.... For many of us it's the type of job we've dreamed of since we were kids. "Just think!" we imagine, dazing off in the back of Mrs. Lyon's English class. "Playing **Magic** ALL DAY! *And* you get paid for it! What could possibly be better?"
+
+</div>
 
 Of course, when I got an email from coverage manager Greg Collins a month ago asking if I had plans for the summer and whether I would like a shot at an internship with Wizards, a few different self-doubting thoughts raced through my mind. Would I be able to hack working behind the scenes instead of just *playing* games? Was I willing to travel 2,000 miles across the country for a six-month job? What would happen if Mark Rosewater didn't *like* me?
 

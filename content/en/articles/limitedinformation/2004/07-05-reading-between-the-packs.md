@@ -76,7 +76,11 @@ archive_source:
   sha256: 963a58e8ac22c705b62f4ea6f9f1bb54ea9736293a591504b6af3c6a4ed30cae
 render_recovery: []
 ---
+<div class="drop-cap">
+
 From time to time I get requests from readers asking for specific topics to be covered in this column. The columns on [signalling](/en/articles/limitedinformation/2004/05-17-sending-signals) and the [team sealed format](/en/articles/limitedinformation/2004/05-03-team-sealed-101) are examples of this and came about at least in part because I received several requests for such an article.
+
+</div>
 
 Today's topic also comes as a result of reader requests and is primarily aimed at the less experienced drafter although I hope everyone will find some useful advice here. The following is a quote from an e-mail I received from Peter Niemeyer that'll explain what I'll be talking about today:
 

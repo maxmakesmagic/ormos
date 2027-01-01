@@ -79,7 +79,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to Level Four Judge John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20051119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20051119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 I hope everyone enjoyed 2HG weekend last week. I was glad to see so much interest in such a fun and sociable format. Even with the added strategy of simultaneous combat and decks designed to work together, the rules questions that came up where I was generally were just me confirming what players expected--a sign that playing 2HG is easy to do, though it may be hard to master.
 

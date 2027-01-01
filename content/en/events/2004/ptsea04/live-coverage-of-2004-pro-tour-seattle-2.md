@@ -88,7 +88,13 @@ render_recovery:
   - Nuisance Engine
   occurrences: 41
 ---
-![](https://i.ormos.uk/6f/3d/6f3d380625642325924aa4e8d6289aec40d8cbc3b74f5c3ca7c036b82ae86437.jpg) For this match, I chose to sit in on the Gary Wise/Jin Okamoto showdown. Partly it was because Gary's a funny guy who tends to talk a lot during matches, and it doesn't hurt that he and I used to play together. Plus there's the whole record he's going for today (first player to land four Sunday appearances in Team Limited). Mostly, however, it was because they were at the end of the table, and that's where my chair was. Inertia rules.
+![](https://i.ormos.uk/6f/3d/6f3d380625642325924aa4e8d6289aec40d8cbc3b74f5c3ca7c036b82ae86437.jpg)
+
+<div class="drop-cap">
+
+For this match, I chose to sit in on the Gary Wise/Jin Okamoto showdown. Partly it was because Gary's a funny guy who tends to talk a lot during matches, and it doesn't hurt that he and I used to play together. Plus there's the whole record he's going for today (first player to land four Sunday appearances in Team Limited). Mostly, however, it was because they were at the end of the table, and that's where my chair was. Inertia rules.
+
+</div>
 
 ### Game 1
 

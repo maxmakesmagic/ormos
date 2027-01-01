@@ -70,7 +70,11 @@ archive_source:
   sha256: 584390041fcd2c9aac5ac67078a0d280ef3db08ead66c30e35f98b1d7d4866a0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Week three of the [Pro Tour Qualifier–Kyoto](/en/events/2008/kyoto08-qualifiers/pro-tourkyoto-2009-qualifiers) season has come and gone and some 2,600 players battled between two Grand Prixs. Check out the coverage for [Grand Prix–Kansas City](/en/events/2008/gpkc08/heroics-in-the-heartland) and [Grand Prix–Paris](/en/events/2008/gppar08/arjan-van-leeuwen-devours-paris), and of course scope out the Top 8 lists below.
+
+</div>
 
 After that we've got your weekly PTQ update, the Worlds Qualifier on **Magic Online**, and your Premier Event lists too. Enjoy! (And don't forget, *Shards of Alara* has been released on **Magic Online**. Find out how you can get involved with casual drafts, Release Events, and more [here](/en/articles/magiconline/2008/10-13-shards-of-alara-release-events).)
 

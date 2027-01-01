@@ -78,7 +78,11 @@ render_recovery: []
 ---
 For my second favorite column, I picked my favorite "design philosophy" column of the year. If you are at all interested in really understanding trading card game design, this column is fundamental.
 
+<div class="drop-cap">
+
 Being that this is a **Magic** design column, I like to occasionally talk about, you know, **Magic** design. Today is such a day. (Note that the column that I hinted at last week is being put off for a few weeks as I figure out the logistics to make it work; but don't worry I promise you'll like it once its done.) My goal today is to let you in on an aspect of **Magic** design that most players don't think about. In fact, I think it's something that many players feel we do out of necessity or laziness rather than as a conscious choice. What am I talking about? Repetition.
+
+</div>
 
 I'm as much a **Magic** internet junkie as anyone. (And I lurk like nobody's business so if you say something about **Magic** I just might read it. Of course, I do read all my e-mail so there's always an easier way to catch my ear.) I like to see what people say about the game. And there's one theme that pops up from time to time. Did you ever notice that Card A is just really Card B dressed up in new clothing? And we did it the year before as Card C, and Card D before that. And hey, why do we trot out the same effects every year to stick on the new block mechanic? Can't we come up with anything more original?
 

@@ -71,7 +71,11 @@ archive_source:
   sha256: d7ab5258708ac435454a626caa41ab56c4276cb50adae662d1b9b140d13e2eaa
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The [Prerelease](/en/articles/event-coverage/undated/magic-the-gathering-prereleases-3) for *[**Magic** 2011](https://web.archive.org/web/20101018201132/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/magic2011/productinfo)* is on July 10 and 11. This is helpfully embossed on the card that you can get if you go to one and play. It looks like this!
+
+</div>
 
 ![](https://i.ormos.uk/77/0d/770dcf015caaf14b59e4516b8a2b0e21ea547c77a25068d02df2ceace4307a5a.jpg)
 

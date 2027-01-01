@@ -54,7 +54,11 @@ render_recovery:
 
 ![Danger really *is* his middle name.](https://i.ormos.uk/d6/44/d64475fe9a5211d35c9106cd84daeffc173395a891c0bffc570a2a4f8903d1a6.jpg)
 
+<div class="drop-cap">
+
 Eric "Danger" Taylor (EDT) has been around for what seems like forever. He's one of a rare breed of older players who hang out with a younger crowd and it absolutely seems like they belong. His opponent, Carlos Romao, won the World Championships in 2002 and has since been doing quite well for himself on the Tour.
+
+</div>
 
 ### Game 1
 

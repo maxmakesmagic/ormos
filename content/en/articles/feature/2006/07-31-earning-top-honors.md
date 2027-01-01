@@ -76,7 +76,11 @@ archive_source:
   sha256: d787f9bb2432269ff06296da65df2e53b8b8c47566e758328fd61ca8e89fb6a9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 [](/en/articles/event-coverage/undated/tournaments-events-trading-card-game-magic-the-gathering-2)I love **Magic: The Gathering**. 
+
+</div>
 
 Since the very first moment I picked up the game, way back in that last millennium, it has been a part of my life. It may even be a longer relationship than that. During the summer of 1994, when a handful of gamers prowled the streets of Manhattan looking for even one crummy booster of the new game, I found myself drawn to the game even as I was being shaken by an anguished stranger desperate to find packs. There was an almost audible click in my mind as I realized this game was something special. 
 

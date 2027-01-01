@@ -86,7 +86,11 @@ Shahar Shenhar
 
   
 
+<div class="drop-cap">
+
 Reid Duke's whole year has been leading up to this one match. After a heartbreaking 2-10 performance at last year's Players Championship, he was devastated. But he didn't let that feeling linger long. He turned it into a motivation: He would earn the Pro Points needed to return to the 2013 **Magic** World Championship and overwrite his 2012 performance. It came down to his last match of the season, but he did it. That was the easy part. Next came head-to-head combat against fifteen of the best players in the world. No problem. He started off 5-0 and paced the field, finishing first overall. Last round he dispatched reigning Player of the Year Josh Utter-Leyton. One player would be his last test.
+
+</div>
 
 That would be Shahar Shenhar. At 19-years old, his pro career is just hitting its stride, but already he has three Grand Prix titles to his name. Everyone who has worked with him agrees, it's only a matter of time before he becomes a fixture in Pro Tour Top 8s. In the , he dogged Duke's heels and cruised to the Top 4. He didn't get time to rest, though. As captain of Team Israel he had to play in the World **Magic** Cup. They struggled through Day One, barely making pool play with a 4-3 record. They escaped Stage 1, but the wheels came off in the Top 16. Their run ended with a disappointing 0-3 finish. Shenhar shrugged it off and turned his attention back to his individual Top 4, dispatching Hall of Famer Ben Stark in the semifinals.
 

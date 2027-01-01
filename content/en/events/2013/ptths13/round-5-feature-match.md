@@ -111,7 +111,11 @@ vs.
 
   
 
+<div class="drop-cap">
+
 This Round 5 match-up between inaugural Hall of Famer Olle Råde and Team StarCityGames's resident deck-building genius and 25th Ranked Player Sam Black encapsulates one of the key elements of the newest incarnation of Standard: the presence of very clear, very focused hate cards. Råde's Gruul Monstrous Midrange deck features one of the newest of those, Mistcutter Hydra, a card that is very clearly a bane in the side of every deck featuring Islands. Black, who happens to be running one of those Island decks, comes with his own hate in the form of Tidebinder Mage (hits virtually all of Råde's creatures) and Master of Waves (offense and defense in one complete package). These cards utterly defined the play of this match, forcing both players to take note of them and deal with them in short order, or be destroyed. 
+
+</div>
 
 "I love when Tidebinder Mage has text," Black remarked after one game in this match. When Råde responded that it often does in this format, Black was forced to agree. 
 

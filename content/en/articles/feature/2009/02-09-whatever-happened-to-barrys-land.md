@@ -84,7 +84,11 @@ archive_source:
   sha256: 0d81da869b4f0546e1e4e7b2d69f3d8e4ccaae3320eb7443ab2a49029f385a78
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Domain Week! This week we'll be exploring a mechanic from *Invasion* block that returns in *Conflux* with its nickname upgraded to a full-blown ability word. In design, we referred to the domain mechanic as "Barry cards" (I'll explain why shortly). One Barry card never saw the light of day but has grown in legend—a land simply known as Barry's Land. When I knew domain was returning, I was sure that the number one question I would get in my mail would be: Whatever happened to Barry's Land? Today, I will answer that question. Unfortunately, the answer isn't "It's in *Conflux*." What Barry's Land is, how it came to be, why it didn't get printed in *Invasion* block, why it didn't get printed in *Shards of Alara* block, and where in the world the domain mechanic came from in the first place will all be addressed today. So just sit right back and you'll hear a tale, a tale of a fateful card ....
+
+</div>
 
 ### Domain Man
 

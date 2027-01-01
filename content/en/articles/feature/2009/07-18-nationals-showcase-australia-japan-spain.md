@@ -72,7 +72,11 @@ render_recovery: []
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img alt="Nationals" src="https://i.ormos.uk/da/64/da64cdc869363a9f7c2ad1c12ba9187698f1b07663f438f311bbf366315ebccd.jpg" title="Nationals">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <img alt="Magic 2010" src="https://i.ormos.uk/a9/00/a900c7afc853dc186281979bf486292011f60f9e5447658ccbbc1787b1159210.jpg" title="Magic 2010">&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 The Road to Worlds begins in earnest for three major **Magic**-playing countries this weekend. Invitations to Rome and the opportunity to represent your country on the biggest **Magic** stage are up for grabs. How will ***Magic** 2010* change Standard? With Pro Points on the line for top finishers, these are sure to showcase exicting play by some of the biggest names in **Magic**. Follow along all weekend for the top stories from the feature match pits, the shifts in the metagame, and much more!
+
+</div>
 
 ### [Mackintosh, Elves Capture Australian National Title](/en/events/2009/aunat09/mackintosh-makes-it)
 

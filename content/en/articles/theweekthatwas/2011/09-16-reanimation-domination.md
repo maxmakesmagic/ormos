@@ -81,7 +81,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Do you get that same antsy feeling I do as you wait for Prerelease weekend to finally get here? Time seems to pass more slowly with each inexorably passing day as we wait for our chance to pull back the sheet and watch Mark Rosewater's fiendish creation spark to life to shake up Standard, Limited, Legacy, and villagers everywhere.
+
+</div>
 
 ![](https://i.ormos.uk/a1/75/a1751ed94074e594ff41f61989889ab9f60e3d26d516a713b639a6b83727d72f.jpg)  
 

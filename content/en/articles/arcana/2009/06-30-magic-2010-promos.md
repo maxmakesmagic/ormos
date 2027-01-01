@@ -82,7 +82,11 @@ render_recovery:
   - Reveal Howling Mine's fate!
   occurrences: 2
 ---
+<div class="drop-cap">
+
 M***agic** 2010* is only a few weeks away. If you play in the prerelease (July 11-12), you'll get this:
+
+</div>
 
 ![](https://i.ormos.uk/8b/a8/8ba8bd83a9ac101899727e3ab5baaa6bdcaeaa5c8efaf0d5aee2168a651003f1.jpg) 
 

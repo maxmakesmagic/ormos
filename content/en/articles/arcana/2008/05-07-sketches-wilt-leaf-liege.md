@@ -70,7 +70,11 @@ archive_source:
   sha256: b7dd5cfa5cb98936ef2ee25e499988246a669bfebe232a56fabc41e6caf9ee2d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to another edition of [Sketches](https://web.archive.org/web/20080507000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/fullarchive&tablefilter=sketches)! You know, not all sketches come in the traditional "pencil on paper" format. Some artists, like Jason Chan, deliver color sketches that are closer to a final version. Sometimes, they even give us more than one option!
+
+</div>
 
 ### 1\. Art Description
 

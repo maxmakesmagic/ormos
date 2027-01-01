@@ -76,7 +76,11 @@ archive_source:
   sha256: 00c1ee75f4a76b28a82a72dc50b259e48c90d06b7fd3660b70b5647fc77e0331
 render_recovery: []
 ---
-S[Silverskin Armor](https://web.archive.org/web/20110301000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Silverskin%2BArmor)? Why should I draft and/or play that?"
+<div class="drop-cap">
+
+[Silverskin Armor](https://web.archive.org/web/20110301000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Silverskin%2BArmor)? Why should I draft and/or play that?"
+
+</div>
 
 Because you are looking to get metalcraft in a deck that doesn't have a ton of artifacts, or because you are desperate for additional pieces of Equipment.
 

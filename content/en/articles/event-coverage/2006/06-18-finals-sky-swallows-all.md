@@ -43,7 +43,11 @@ archive_source:
   sha256: 3bea3270f3124ee36386554bacf520df723fda362b91510e9abea0e3da058452
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Round 16 had come for these two teams. That's the final round for those counting at home. In the A seat we had Tomohiro Kaji, whose unusual deck choices had inspired a lot of respect for his unique take on green-black-blue control. [Moroii](https://web.archive.org/web/20060618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moroii), [Clutch of the Undercity](https://web.archive.org/web/20060618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clutch+of+the+Undercity), and [Twisted Justice](https://web.archive.org/web/20060618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twisted+Justice) weren't cards seen in very many Pro tour decks this weekend. Yet those cards, and his self-proclaimed MVP [Bound/Determined](https://web.archive.org/web/20060618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bound%2FDetermined) from the side, had taken Kajiharu80 to the finals and possibly a Pro Tour victory.
+
+</div>
 
 Opposing was one Celso Zampere of Raaala Pumba. He too was playing green-black-blue, but was with a more conventional build focused on the aggro matchups. Starting triple [Ribbons of Night](https://web.archive.org/web/20060618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ribbons+of+Night), Celso's MVP was this weekend's most imposing creature: [Simic Sky Swallower](https://web.archive.org/web/20060618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Sky+Swallower).
 

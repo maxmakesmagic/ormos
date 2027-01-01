@@ -71,7 +71,11 @@ archive_source:
   sha256: 14e52262a1a2511251d0e98224d024e6950e7ac3e5c1395a415b3611e4fd964c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 ***Magic** Online* Version 3.0 was demoed at last weekend’s [Penny Arcade Expo (PAX)](http://www.pennyarcadeexpo.com/), a convention run by the guys behind the [Penny Arcade web comic](http://www.penny-arcade.com/). Visitors to the Bellevue, Washington convention got to see screenshots of V3 and see the interface in action.
+
+</div>
 
 <table><tbody><tr><td><a href="http://www.pennyarcadeexpo.com/"><img src="https://i.ormos.uk/42/b2/42b2dd1eb82d615473e66e2768069cff31da0f0c069fc8d3332726cdc85be5e4.jpg"></a></td>&#10;						<td><img src="https://i.ormos.uk/77/61/77617b11bcababb885ba6dbe9acd8a08b3c808ab427fd0c7e997df5cc6f88623.jpg"></td>&#10;					</tr></tbody></table>
 

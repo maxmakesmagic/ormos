@@ -157,7 +157,11 @@ render_recovery:
   - Sorin Markov
   occurrences: 156
 ---
+<div class="drop-cap">
+
 Welcome back to From the Lab, **Magic** players of all shapes and sizes. I'm your ever-so-handsome host this Thursday (just like every Thursday), and today we're going to go on a quest or two together. No, not some sort of spiritually enlightening pilgrimage to a far off place, but a magically enhanced quest to some sort of ascending platform.
+
+</div>
 
 I speak, of course, of the cycle of Ascensions that can be found in **Magic**'s latest set, *Zendikar*. I'm slightly familiar with these enchantments, being one of the first casual players to lay eyes on Pyromancer Ascension (my preview of which can be found [here](/en/articles/from-the-lab/2009/09-17-start-the-quest-tivities).) My co-columnist and this site's editor Kelly Digges has [talked](/en/articles/seriousfun/2009/09-08-killer-angels) at [length](/en/articles/seriousfun/2009/09-22-are-you-the-beastmaster) about two other Ascensions, Luminarch Ascension and Beastmaster Ascension. Since I rarely feel comfortable riffing on a card that's already been well riffed, we'll pass on those three for now. Instead I really want to focus on the blue and black Ascensions, which haven't been as widely covered. These two Ascensions, Bloodchief Ascension and Archmage Ascension, seem at opposite ends of the spectrum: One requires a relatively easy three quest counters, the other a whopping six.
 

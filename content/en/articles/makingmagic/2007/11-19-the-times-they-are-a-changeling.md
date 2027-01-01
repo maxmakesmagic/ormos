@@ -193,7 +193,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to Changeling Week! Wow, I just got the weirdest sense of déjà vu. This week we'll be talking about everything concerning the mechanic that makes creatures everything. (Although with the recent [creature type update](/en/articles/feature/2007/09-26-the-grand-creature-type-update) everything isn't what it used to be. Sniff. Goodbye, Harlequin. Goodbye, Poltergeist. Cow, I think I'm going to miss you most of all.) So what am I going to be talking about? Three things. First, how exactly did changeling come about (aka how was Mistform Ultimus created)? Second, why did we decide to do changeling in *Lorwyn*? And third, why'd we do it to Mistform Ultimus? What did it ever do to us? Okay, other than mess up lots of trivia questions. If all this sounds interesting, read on. If not, well, it's Changeling Week, what do you expect from the design column other than the design of the mechanic? For all of you, see you next week. Everyone else, it's time for a changeling.
+
+</div>
 
 ### More than an Illusion
 

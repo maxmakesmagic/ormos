@@ -88,7 +88,11 @@ render_recovery:
   - Erhnam Djinn
   occurrences: 1
 ---
+<div class="drop-cap">
+
 This summer, you could win a trip to the PAX of your choice in 2014. How, you ask? Audition to become a Planeswalker by submitting a photo at [igniteyoursparkcontest.com](http://igniteyoursparkcontest.com/)! 
+
+</div>
 
   
  ![](https://i.ormos.uk/8d/c0/8dc0fd0138945c4cd002f863c846258a907d6d7502ef449d6de8b87884708e17.jpg)\

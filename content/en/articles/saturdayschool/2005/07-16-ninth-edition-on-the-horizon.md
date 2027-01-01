@@ -79,7 +79,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to Level Four Judge John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20050716000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20050716000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 July 29th is the release date for *Ninth Edition*. [Scott Johns](/en/authors/scottjohns) has been doing a series of "preview" feature articles here on **magicthegathering.com**, and in case you haven't been paying attention, it's hot. I'd get distracted if I started talking about the set (like the guy on the box!), so let's go right to the questions.
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: d72f1d2df07dcde06bd58a1b8fac2876547f85767e8f14b64b546242bb5aa758
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Just as Anton Jonsson and Nicolai Herzog were considered to be the masters of *Mirrodin* Block, Shu Komuro is quickly building his resume as the master of *Champions* Block Limited. A little over a month after winning Pro Tour-Nagoya, he has brought his team, Gatas Brilhantes within a round of Top 4. His teammate, Ichirou Shimura, had great success with team S.A.I. before joining Gatas Brilhantes. S.A.I. made it to the Top 4 at the last Team Pro Tour in Seattle before losing to [www.shop-Fireball.com2](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=www.shop-Fireball.com2). The last team member, Tomohide Sasagawa, has made two Grand Prix Top 4s in Team Limited. ![](https://i.ormos.uk/22/79/227957039411fb54dea56849293a5b9872052248314f3230da8f64383ffd440b.jpg)*Nassif, left, and Shimura were ready for a titanic battle.*
+
+</div>
 
 Sitting across the draft table from them is a man who needs no introduction, but will get one anyway. Gabriel Nassif was last season's Player of the Year. He made three Top 8s, including one at Worlds, to lock up that award. Only one thing eludes Nassif, his first Pro Tour win, but first he must win this round to even have that opportunity.
 

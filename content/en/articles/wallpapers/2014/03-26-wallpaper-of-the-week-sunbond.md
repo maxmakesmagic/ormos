@@ -63,7 +63,11 @@ archive_source:
   sha256: 94b8d1a8a3d1515ea14be9685fa9347b8f1c90c321b96a6d59c474e2c355e017
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Noah Bradley's [Sunbond](https://web.archive.org/web/20140326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunbond) from *Born of the Gods*. Enjoy.
+
+</div>
 
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/3a/bb/3abbf97b90f82a720c2f4503dff1e386b922aff60debdcd0d09b0d0f759318b5.jpg"></td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Sunbond" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sunbond"></div>&#10;			</div>&#10;			</td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

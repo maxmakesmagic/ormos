@@ -277,7 +277,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/61/2c/612c2eff8ae2537ec402791f4929b6d1c55c5c50084010d0f9c5c168df137677.jpg)
 
+<div class="drop-cap">
+
 At the time this column goes to "press" *Conflux* will have been officially on the shelves for a full week. Launch Parties took place all over the world and if you are anything like me you were struggling to keep your focus on the game at hand as you began extrapolating what kind of roles the cards in your 40-card decks could play in your 60-card decks—and even your 100-card decks, as we shall soon see. 
+
+</div>
 
 The first high-profile opportunity for players to show off their *Conflux*-flavored constructions will happen next Saturday in Richmond, VA when Star City Games kicks off their 2009 tournament season with the first of ten [$5K Standard Opens](https://web.archive.org/web/20090213000000/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://forums.starcitygames.com/viewtopic.php?t=314744&origin=). Extended will get a jolt of *Conflux* immediately. You will see the results on the [Top 8 decks page](/en/events/2008/honolulu09ptq/pro-tourhonolulu-qualifying-season-top-8-decklists) when [Pro Tour–Honolulu qualifier](/en/events/2009/honolulu09-qualifiers/pro-tourhonolulu-2009-qualifiers) results begin to roll in from this weekend. Despite all the Constructed deck activity it will still be a fresh, relatively unexplored set when the Tournament Center set is erected in [Kyoto](/en/events/2009/kyoto09/pro-tourkyoto-event-information) to examine the latest Standard Deck techs and chart picks for highly anticipated Draft Viewers.
 

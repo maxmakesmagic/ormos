@@ -84,7 +84,11 @@ archive_source:
   sha256: a20ad512e456f9d280e4a9d055ee49f599854e343d0eb32f50ff7b823de78eae
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The Reaper King is not for you. You are not good enough for him. He is beyond your ken and outside of your narrow range. You can't wield his power because you don't *get* him. You can't even touch His Scarecrowness because you don't have the intestinal fortitude to withstand him. You'd better leave well enough alone. You'd better click away and hope you open something else at the [Prerelease](https://web.archive.org/web/20080416000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/prereleases). Because you *just aren't worthy*.
+
+</div>
 
 Unless perhaps... you are?
 

@@ -71,7 +71,11 @@ archive_source:
   sha256: dd03193c3f92ffd0a62047b79fc0e325d55a76607bfe18561fe29f497e6806ca
 render_recovery: []
 ---
+<div class="drop-cap">
+
 **Patron of the Orochi**, as [previewed on Saturday](/en/articles/saturdayschool/2005/01-15-betrayal-just-around-the-corner) by John Carter, is a hulking 7/7 kami representing the spirit of the snakefolk race.
+
+</div>
 
 As you can see in the art detail below, Christopher Moeller painted orochi faces and bodies right into the structure of the Patron's body -- a cool and somewhat creepy depiction of the relationship of the race to the legendary spirit. 
 

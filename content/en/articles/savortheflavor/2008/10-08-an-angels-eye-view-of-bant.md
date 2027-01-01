@@ -80,7 +80,11 @@ render_recovery: []
 
   
 
+<div class="drop-cap">
+
 Brady Dommermuth, Jeremy Jarvis, Richard Whitters, Jenna Helland and I were in a meeting room at Wizards, dumping ideas onto a white board about *Shards*. It was a serious meeting; Brady had unearthed his secret stash of dry erase markers. It was early in the process; each shard had a smattering of thoughts scribbled under it, each world getting its own color of marker. The team of amazing concept artists had yet to be assembled, other than Richard, who doodled as we all talked. 
+
+</div>
 
 The identity of each shard was still forming out of raw ideas, like the Earth slowly cooling after its fiery origins. Bant was coming along—we had a few solid details set down for it—but I still didn't feel as if we had captured its essence yet. We knew a lot of its trappings, its costuming, but we didn't know its soul. It was as if we had been stalking Bant from afar, taking lots of photos of it, but we had never walked up and asked it what its story was.
 

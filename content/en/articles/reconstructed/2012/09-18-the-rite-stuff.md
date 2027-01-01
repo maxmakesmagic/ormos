@@ -210,7 +210,11 @@ render_recovery:
   - Deathrite Shaman
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Some cards are previewed and it's immediately clear where you're supposed to put them. Call of the Conclave? Sure, I'll make a 3/3 token to start attacking with and populating in my Selesnya decks. Abrupt Decay? Yeah, all right, I'll put it into my Golgari decks to blow up troublesome permanents. Pyroconvergence? Rumor has it that card *might* be good with multicolored spells.
+
+</div>
 
 Other times it's a bit trickier. Some cards are build-around cards, like Epic Experiment, that stretch how you build decks to entirely new levels and make you look at cards you never would have considered in a whole new way. (Boundless Realms, anyone?) But even those cards give you some sort of road map, telling you what to appropriately fill your deck with.
 

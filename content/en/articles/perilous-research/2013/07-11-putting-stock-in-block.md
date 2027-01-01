@@ -189,7 +189,11 @@ render_recovery:
   - Mutavault
   occurrences: 239
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research, DailyMTG.com's exclusive [**Magic Online**](https://web.archive.org/web/20140217125411/http://www.wizards.com/Magic/Digital/MagicOnline.aspx?x=mtg/digital/magiconline/download) column. This week, I'd like to take a look at *Return to Ravnica* Block Constructed. I've been receiving a lot of emails from players looking to get involved in Constructed on **Magic Online**. Most newcomers have concerns about huge swaths of their newly purchased deck rotating when *Theros* comes out in a few months. Don't fret! Getting involved in *Return to Ravnica* Block Constructed on **Magic Online** ensures that your collection's relevance will be maintained after rotation and the practice you get will actively set you up for success in Standard this coming Autumn. 
+
+</div>
 
 Around this time last year, Jund decks were dominating *Innistrad* Block Constructed tournaments on **Magic Online**. Since then, Jund is really the only archetype in all of Standard (one could make an argument for Mono-Red) that has maintained a healthy competitive footing in the format. Historically, the most successful Block Constructed decks from the prior season are well-poised for the following Standard season. 
 

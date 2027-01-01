@@ -76,7 +76,11 @@ archive_source:
   sha256: 4a26fe270940241c8b2602a139a0670d50cefb798520d4e5e48e7d926c4bb75f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 First, I would like to gloat over my amazing [predictive powers](https://web.archive.org/web/20050815000000/https://magic.wizards.com/en/articles/archive/serious-fun/what-2005-will-bring-2005-01-04). A [sanctioned multiplayer format](/en/articles/theweekthatwas/2005/08-05-two-is-better-than-one)? *Really?* Cool!!! I swear I had no idea this was going to happen. Nor do I believe I had any influence whatsoever on the process. These crazy cats at Wizards – who knows what they'll do next? Wait, I know, I'll make a prediction: they'll misprint a check to me for $1,000,000! (Hey, it can't hurt.)
+
+</div>
 
 While I'm giddy about the new format – I think it's a great move for Wizards, and for players – they don't pay me to love everything they do without question. Two-headed giant as a sanctioned format comes with complications. Remember how I told you all, years ago, about how you should be careful what you wish for?
 

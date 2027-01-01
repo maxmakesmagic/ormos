@@ -78,7 +78,11 @@ render_recovery:
 ---
 *This Arcana originally appeared on March 29, 2012.* 
 
+<div class="drop-cap">
+
 Years ago, there was a magazine called *Duelist*, and it was all about **Magic**. Its covers were frequently adorned with brand new paintings, like this alternate view of Phyrexian Negator by [Carl Critchlow](https://web.archive.org/web/20121225000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22carl+critchlow%22]):
+
+</div>
 
 ![](https://i.ormos.uk/ea/8e/ea8e9b3d1459c12ea0444cf3e4f0927df149d6ceb99bc2fdc6680a1701afe036.jpg) 
 

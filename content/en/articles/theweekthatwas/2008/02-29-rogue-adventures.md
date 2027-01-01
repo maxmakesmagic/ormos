@@ -92,7 +92,11 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
+<div class="drop-cap">
+
 Welcome to the close of Rogue Week. What better way to celebrate roguishness—on Leap Day no less—than by me actually handing in a column on theme? I know that most of the other on-theme columns have talked about Rogues as a creature classification, but I wanted to look at the deck classification. People always talk about rogue decks but what does that mean? How far off from the norm does a deck need to be considered rogue? 
+
+</div>
 
 Take Paul Cheon's winning deck from [Grand Prix–Vancouver](/en/articles/event-coverage/undated/cheon-conquers-canada-2) this past weekend. Dubbed Previous Level Blue, the deck breaks off from the herd of [Counterbalance](https://web.archive.org/web/20080229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance)/[Sensei's Divining Top](https://web.archive.org/web/20080229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) decks that kill with [Tarmogoyf](https://web.archive.org/web/20080229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) by eschewing the *Coldsnap* enchantment for honest to goodness [Counterspell](https://web.archive.org/web/20080229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) and the unexpected [Force Spike](https://web.archive.org/web/20080229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Spike). 
 

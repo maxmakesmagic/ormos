@@ -103,7 +103,11 @@ render_recovery:
   - Triumph of Ferocity
   occurrences: 39
 ---
+<div class="drop-cap">
+
 Earlier this season, I finished 9th at [Grand Prix Charleston](/en/events/2012/gpcha12/bolding-thunders-to-victory-in-charleston) with Green-White Humans. 
+
+</div>
 
   
 

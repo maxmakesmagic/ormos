@@ -308,7 +308,11 @@ render_recovery:
   - Mindbreak Trap
   occurrences: 648
 ---
+<div class="drop-cap">
+
 Last weekend saw two, Two, TWO Constructed Grand Prix events—one in [Japan](/en/events/2012/gpnag12/okitas-glorious-rise-in-nagoya) and one in [Canada](/en/events/2012/gptor12/edel-tops-toronto). Two formats. Two winning decks that put new spins on already good ideas. Modern might (still) largely be about Jund, but Grand Prix Toronto just taught us that "Jund" can be a lot more than four letters implying a Bloodbraid Elf. For its part, the current Standard looks to be one of the most dynamic formats in memory; nary a week goes by without the unexpected appearance of a Door to Nothingness, hard-cast Omniscience, or... apparently Chronic Flooding. Chronic Flooding! 
+
+</div>
 
 ![](https://i.ormos.uk/b9/e9/b9e9838745d4f0d0d8703a25ee36060ecb153f8aee5053d585388c719a44dd9b.jpg)
 

@@ -81,7 +81,11 @@ render_recovery: []
 Kelly Digges  
  Daily MTG Editor, **magicthegathering.com**
 
+<div class="drop-cap">
+
 I have found on my journey of writing names and flavor text for Wizards of the Coast that there are many aspects of the job that I really relish.
+
+</div>
 
 I am still fascinated how these delightful snippets give me an opportunity to ponder grave and preposterous things, from the consciousness of angels to the eating habits of goblins, from the quizzical machinations of a master mage to the mindless hunger of the [Lord of the Undead](https://web.archive.org/web/20100503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+the+Undead). I have to get inside these strange worlds and somehow embody fantastical creatures to try and catch a glimpse of what these realities would actually be like. It's a lot of whacked-out fun.
 

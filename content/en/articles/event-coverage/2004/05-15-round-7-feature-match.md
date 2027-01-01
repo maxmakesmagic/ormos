@@ -54,7 +54,11 @@ render_recovery:
 
 ![Nicolai Herzog](https://i.ormos.uk/32/37/323729a82dbf125403cde12672206bf28e7ae2de66b2000e8428659dc70929d9.jpg)
 
+<div class="drop-cap">
+
 After spending years on the competitive Magic circuit with an impressive number of top finishes, Nicolai Herzog finally won a Pro Tour last season, beating Osamu Fujita in the finals of Amsterdam. In fact, Herzog has been cleaning up in Limited Pro Tours, placing in the Top 24 of every one since Barcelona. With a 5-1 start so far, his consistency shows no signs of faltering. Jin Okamoto, "The Last Emperor", played in the Invitational a few days ago, and is also on his way to another strong finish thus far. Japanese Magic has been growing in strength with every passing event, and Okamoto, who came in second at Worlds last summer, is definitely a candidate to carry that trend even further.
+
+</div>
 
 ### Game 1
 

@@ -1630,7 +1630,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The skies parted. The venue flooded. Graveyards got washed away. The Pro Tour went on. 
+
+</div>
 
 ![Flood](https://i.ormos.uk/de/4a/de4ad29e57510fc6cb37a5ba1615f87974364543b5587b5d6e09f355974547b4.jpg "Flood")
 

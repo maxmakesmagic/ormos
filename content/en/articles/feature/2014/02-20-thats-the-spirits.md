@@ -60,7 +60,11 @@ archive_source:
   sha256: b4975895c883e0a295e2e783d6d20fe2e33c087d144563a2c10801f32c257006
 render_recovery: []
 ---
+<div class="drop-cap">
+
 If you read [Card of the Day](https://web.archive.org/web/20130707011042/http://www.wizards.com/Magic/Magazine/Archive.aspx?tag=cardoftheday&description=Card%20of%20the%20Day) you know by now that I enjoy delving into [Gatherer](https://web.archive.org/web/20140220000000/http://gatherer.wizards.com/Pages/Default.aspx) to find you interesting facts about cards. And if you read [Arcanas](https://web.archive.org/web/20140217232320/http://www.wizards.com/Magic/Magazine/Archive.aspx?tag=arcana&description=arcana) (like you are right now!) you know that we like to show off our beautiful art. And in both venues, we share bits of worldbuilding information. So for today's Arcana, let's do all three!
+
+</div>
 
 ### Art
 

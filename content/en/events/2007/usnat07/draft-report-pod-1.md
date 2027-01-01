@@ -140,7 +140,11 @@ render_recovery:
   - Emberwilde Augur
   occurrences: 120
 ---
+<div class="drop-cap">
+
 Looking for a little analysis to go along with the [Draft Viewer](https://web.archive.org/web/20130702223121/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=7_27_2007)? Each coverage reporter shares his thoughts on the player they were watching for the first draft of the 2007 U.S. Nationals.
+
+</div>
 
   
   

@@ -151,7 +151,11 @@ render_recovery:
   - Searing Meditation
   occurrences: 141
 ---
+<div class="drop-cap">
+
 Why do we play games?
+
+</div>
 
 I don't mean games of Magic. And I don't just mean "to have fun." Let me get a little Rosewater on you here:
 

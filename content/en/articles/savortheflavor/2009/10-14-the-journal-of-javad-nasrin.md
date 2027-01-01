@@ -77,7 +77,11 @@ archive_source:
 ---
 ![](https://i.ormos.uk/23/40/2340e87fd8f615e96347939b4f07fce8aed4842cbea24a4527af8c91f984a47c.jpg)  
 
+<div class="drop-cap">
+
 We set out from Kabira today, trailing two horses extra, and a hurda packbeast to carry the rations, trapfinder's gear, barter for the crossing, machetes, and the relic itself, should we prove successful. The sun was relentless all this first day, carving a searing line in the sky over the hedron-strewn flats of Agadeem, its disk like the gaze of an unshuttered eye. Rather than skirt the coast, we set out on the northern road, hoping to reach the shores of the mainland, and the thickets of Turntimber, by month's end.
+
+</div>
 
 ![](https://i.ormos.uk/2b/e2/2be2f053a231ac0cdc8cdbf4c2b9b8819edf3b4e94ce2bc6335985cef399f946.jpg)  
 
@@ -87,18 +91,30 @@ The terms are standard for relic hunters: what we find is mine by rights, and I 
 
 ![](https://i.ormos.uk/cd/09/cd093c6e94263b10cf0125229aa0d64cdcdade6ac5cab5aa07d685482267c928.jpg)  
 
+<div class="drop-cap">
+
 The sun mocks us, finding its way around our defenses. We all wear hats or headdresses, and Sali Oran applies some sort of salve to her scales, but the white stone hedrons scattered across this dry-grassed country reflect the sun, casting its rays back into our eyes. In the afternoon we let the hurda lope along on the western side, granting us some measure of shade. Still, I long for the dense, spiraling trees of the forest ahead, and hope Turntimber holds the item, and the answers, that I seek.
+
+</div>
 
 ![](https://i.ormos.uk/30/12/3012fe821b26a079bba5341ad29662512eab6640707cf974aaf9907eff444957.jpg)  
 ![](https://i.ormos.uk/29/06/29065a06e60f88047cd9618008919c70e343e54a36f97820dcc2d89d2829d55a.jpg)  
 
+<div class="drop-cap">
+
 We've survived a thrice-unfortunate encounter today. We first chased off a lynx who had attacked our stores of smoked meats, which caused the hurda to bolt, nearly crushing Keeda (who thankfully lived up to his speedy reputation) and necessitating a wasteful chase to recapture the pack animal. In the chase we stumbled upon the lair of the antlered cat, a felidar, a famous resident of the polar regions of Sejiri but here golden-furred to blend in with the savannah. Its den was a cavern formed by the leaning shapes of two immense hedrons, and as our hurda lurched hysterically into its shadows, we heard only a swift crack as the felidar defeated its prey. Ghazzan slew the great cat with grand strokes of his longaxe, aided by my own not inconsequential sword-work, but we had to shove on without our pack giant. We loaded the rations and supplies onto the two spare horses, too much open grassland lying between us and our origin at Kabira to consider returning to purchase another hurda.
+
+</div>
 
 The road has long since abandoned us now, but we march on almost due north, and should meet some of the marshlands that surround the famous Crypt soon, and then the northern coast. Sali Oran objected to our route, calling it a "fool's course," but I reminded her of my years of experience traveling the continent of Ondu, and of her contract.
 
 ![](https://i.ormos.uk/fa/53/fa5350aa8df7fea295f02172080de55c2708c11226df620dcd550208bdb880f8.jpg)  
 
+<div class="drop-cap">
+
 We've kept to the shade of the great hedrons for the midday, and have conducted the majority of our travel when the sun lies low to the horizon. The steeds object to the increased weight, but seem eased by the cooler temperatures of the mornings and evenings, and have borne the hurda's load so far. 
+
+</div>
 
 Keeda the goblin has a strange approach to riding, crouching in the saddle on his bare feet and grasping the mane of his pony, using his knees to cushion against its bouncing gait. Every hour I'm convinced I'll see him fall off the animal, twisting an ankle, or worse, injuring his trap-finding fingers; but so far, those futures have not come to pass, and he has stayed nimbly atop it.
 
@@ -108,7 +124,11 @@ Tomorrow we journey into the deep ravine that separates the hedron fields from t
 
 ![](https://i.ormos.uk/57/0b/570bbbc9e4e82f5e3539cc703e40a173384264fa397cea0d4681f81492d64acb.jpg)  
 
+<div class="drop-cap">
+
 Ghazzan died today. For six days we've been beset by the hazards of the marsh: the slimy cliffs of the ravine; the treacherous footing through the swamp route, which we had to navigate on foot, leading the horses; the gloomhunter bats and giant insects and other plague-bearing winged creatures; and the salivating marsh-maw traps, which only went hungry due to our trapfinder's uncanny intuition. The great minotaur had fended our company bravely throughout our time in the marsh, singlehandedly slaying seven large predators that would have dined on our flesh, and countless others that would have proved an annoyance; but in the end our axeman perished.
+
+</div>
 
 ![](https://i.ormos.uk/26/6c/266c80791015b4b741789fed8df6177b98236354e08fd289019d3b93cb773530.jpg)  
 
@@ -116,18 +136,30 @@ The tale was this. Last night the Roil disturbed the land as we slept, moving us
 
 ![](https://i.ormos.uk/b9/9c/b99cec6b6422ceab75c25ce40ae7c8b4ac4b56f189fcb46bd6aa85bf3c443e94.jpg)  
 
+<div class="drop-cap">
+
 We made satisfactory time on a hard march since the Crypt, putting the remainder of Agadeem behind us and making grateful acquaintance with the northern coast. We are now aboard the *Serpentcutter*, having bartered our furs and Ghazzan's longaxe to its captain, and a friendlier sun ricochets off of the thin strip of the Silundi Sea between us and the mainland of Ondu. Our lullmage swims alongside the skiff at times, her scales and fins and hair glinting green and magenta through the wind-tossed waters; I can already make out the thin line of the far shore, glistening in colors that match hers. Whether this day was clear by fickle chance or by the imposition of her calming influence I cannot tell. After the marsh, despair threatened to take hold of my mind, but today I am cheered; if we speed at this rate, then there shall be time before the solstice for me to reach my goal.
+
+</div>
 
 ![](https://i.ormos.uk/c4/c5/c4c504b7aeaf9948a38409994b59d0024e6cf6ead9712ba1fd4197b408c3dff2.jpg)  
 ![](https://i.ormos.uk/2f/aa/2faa669fb60076f0e7db4727335fb505ae075c821cc5dde8a7141c7f92fa1fac.jpg)  
 
+<div class="drop-cap">
+
 The sun mocks us once more, sending spears of light down through the canopy of Turntimber, dappling the ground in misleading patterns and confusing the meager trail. The snakes have kept away so far, which is a blessing, but the serpentine shapes of the trees surround us in an almost constrictive manner, and their creaking voices are dire. Sali Oran remarked, and so I have heard it said, that the trees of Turntimber follow unseen forces in their shapes and growth, which set one's mind to hidden things, and to personal peril.
+
+</div>
 
 The elves here are wild, and swift of foot and bow, but they and their wolves have kept merciful distance for now. We follow the way that was told to me, renewing our bearings with landmarks as best we can, not letting the ink dry on our maps. Truth to tell, there's only one instrument whose guidance I trust; it is not a sphinx's riddle, nor a bardic saga, but what lies ahead of us in the heart of Turntimber.
 
 ![](https://i.ormos.uk/c3/40/c34065f98009f07dd1a8af5f37eaf5c11416d93986f0dd8a66771343a21d65d0.jpg)  
 
+<div class="drop-cap">
+
 Let it be known that I am thankful to Keeda the goblin, once of the Lavastep warren, for his contributions to our expedition. His instincts were enough to save us from the pit of vipers, but not enough to prevent him from falling into it himself, nor to prevent the release of the basilisk that followed; without him, we too would be naught but forgotten casualties to Turntimber.
+
+</div>
 
 ![](https://i.ormos.uk/05/ca/05ca7e3be001e81ae8abba50ceefa6976a034a64f469594c933836b4732d1042.jpg)  
 
@@ -135,11 +167,19 @@ Sali Oran told me that the omens were poor, and that Keeda's demise, combined wi
 
 ![](https://i.ormos.uk/35/40/354058d37c03d9cf74500ab308987d7cd75bd7b592cf81b941dea94ddae7f609.jpg)  
 
+<div class="drop-cap">
+
 It has been a span of seemingly ceaseless days and unsatisfying nights as the solstice makes its inevitable march toward us. Sleep has become nearly impossible, and we have had to abandon all but two of our weary horses, as the way has provided us no way to keep them watered. We carry only a trace of the supplies we loaded back at Kabira, and only Sali Oran's grace and calmness of purpose has kept my spirits aloft and my limbs mobile. I have seen such death in one short journey that my mind would drown in a misery of remembered images. I know now that the answers cannot be worth the cost, even were I able to pay my debts from my own flesh.
+
+</div>
 
 ![](https://i.ormos.uk/82/2e/822e3e1a2f6c2b6f9c040508dcdcc7934c06bbc45266061668a77c0bdd8a2ced.jpg)  
 
+<div class="drop-cap">
+
 It was on the day of the solstice, on a stone dais on a hilltop, overlooking the expanse of Turntimber like a lighthouse overlooking a sea of green waves, that we found the device. It was the Seer's Sundial, a massive stone hemispherium whose style and encircling metalwork projected shadows over a rune-inscribed bowl. The sundial was ancient, perhaps older than most of the forest around us, yet the creases in its huge basin were as crisp as sword-blades, the lichens unable to obscure its purpose. The sun cast sharp black shadows in the bowl, and Sali Oran and I gazed down into it as well. We watched the lines dance across the curves, studying the messages they carved and scribing diagrams of their likeness on parchment, hardly speaking. 
+
+</div>
 
 The day has ended, and our journals and minds are full. It has become clear that, in some sense, the voyage was a success, in that the Sundial had given us answers; but the sun could not chase a chill from my mind, as we found answers to which we scarcely had questions. Careful work will have to be done to decipher what exactly we have seen in the Sundial's shadow; Sali Oran knows relic researchers at Sea Gate whom she believes can help in that regard, although the journey there will be many times as far and arduous. But I can see in her eyes what I feel in my heart: that we have grasped the significance of the Seer's Sundial well enough, and that it portends a future that holds the true measure of darkness, for us and for all people under the sun. In this expedition I sought to know how I would fare in my future days as a relic-seeker, self-interested as that now seems, and I learned that and far more; I learned more things, indeed, than I cared ever to know.
 

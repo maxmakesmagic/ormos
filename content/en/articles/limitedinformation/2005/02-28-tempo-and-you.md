@@ -76,7 +76,11 @@ archive_source:
   sha256: 998a3895684c29222f1fd5a4e7b9b2bbf0656cb30d7c1beeabf5f01aa236bcd0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Many times over the last few months you will no doubt have read various writers, including myself, talking about the *Kamigawa* limited format as one which is very tempo oriented. For some **Magic** players that phrase is an obvious one, and one which they feel they understand well. I have had a few e-mails recently asking for a more in depth explanation of what tempo is, and how it can be used, gained and lost. That will be the topic of today's article.
+
+</div>
 
 ### What is tempo?
 

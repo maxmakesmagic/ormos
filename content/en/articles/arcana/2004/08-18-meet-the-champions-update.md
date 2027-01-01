@@ -73,6 +73,10 @@ render_recovery: []
 ---
 [![Click to read the tale](https://i.ormos.uk/fc/09/fc095096f254dd03c98834e6d10700213d1e130b7922f3cbf5207f7c97470f0a.jpg)](https://web.archive.org/web/20040818000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/chk/kumano)
 
+<div class="drop-cap">
+
 I*n one far-flung corner of the Multiverse lies a plane full of countless stories: Kamigawa. Starting today on the [*Champions of Kamigawa* site](https://web.archive.org/web/20040818000000/http://archive.wizards.com/magic/displayexpansion.asp?set=chk&page=1&lang=en), you can read just a few of those stories about Kamigawa's heroes -- and in the process, you'll see many depictions of the world of Kamigawa, from concept art to card illustrations.* 
+
+</div>
 
 This week's story is "**[Mountain Secret](https://web.archive.org/web/20040818000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/chk/kumano)**," by flavor text writer, published author and deckbuilder extraordinaire [Jay Moldenhauer-Salazar](/en/authors/jaymoldenhausersalazar). It's the story of an encounter between a gifted lone warrior and some of the mysterious lords of the Sokenzan Mountains. Enjoy.

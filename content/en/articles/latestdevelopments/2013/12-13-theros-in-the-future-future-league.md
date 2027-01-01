@@ -209,7 +209,11 @@ render_recovery:
   - Unflinching Courage
   occurrences: 217
 ---
+<div class="drop-cap">
+
 As you probably know, the [Future Future League](/en/articles/latestdevelopments/2013/06-14-days-of-future-future) is our internal league where we test cards for future Block and Standard. Our goal isn't to break the metagame—if our handful of developers were able to solve the metagame in the time the set was in the FFL, then the people in the real world would do it in a matter of weeks—instead, we want to provide a large number of strategies that are about even power, and allow for room in the metagame to shift as certain decks gain or lose popularity. This means our main job is to try out as many cards and combinations of cards as possible, and to give the overall strategies enough to make things interesting—not to pinpoint balance everything against each other. We do this by building decks, playing them against each other, finding out what (if anything) we want to change, and playing some more. 
+
+</div>
 
 The last time [I posted some of our historical FFL decks](/en/articles/latestdevelopments/2013/08-16-days-of-future-future-part-2), I got a lot of positive feedback, so I hope to make it a more regular part of this column. I do want to make a note about looking at the decklists in context, though—playing with cards while they are in development is quite different than playing with them in the real world, since we have the power to change cards. Our goal is to make the format as a whole more fun, and that often means making individual cards less fun, and certainly less powerful, than they could be. 
 

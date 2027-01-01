@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: a1e53467797b23f09bfbf66175fb65c049165f240cea0d9eaa18d5aa3cfc01b5
 ---
+<div class="drop-cap">
+
 I sprained my ankle once.
+
+</div>
 
 It hurt so bad, I thought all the nerve endings in my leg had turned into exclamation marks. I was playing intramural basketball in high school. I went up for a rebound, came down on my foot sideways, and rolled it.
 

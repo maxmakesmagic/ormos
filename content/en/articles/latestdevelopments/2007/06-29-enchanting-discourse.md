@@ -84,7 +84,11 @@ archive_source:
   sha256: ce2398328a241c28aac287247b540423e713ee384ab97d9ac9fc905329f1fb14
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Here , in no particular order, are my ten musings on enchantments:
+
+</div>
 
 ![](https://i.ormos.uk/56/62/5662ac4a92360358902e93582b2f62e0d044b95a20b2c581010061315f952e85.jpg) 1) Enchantments come in two types, Aura and, well, “non-Aura.” Aura is a relatively new term, introduced for *Ninth Edition*. For a decent amount of the game’s life span, Auras were called “local enchantments” (as they affect a small area of the game, namely the permanents they enchant) and non-Auras were called “global enchantments” (as they tend to affect the whole game). See the printed versions of the *Mirage* cards [Serene Heart](https://web.archive.org/web/20070629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serene+Heart) and [Tranquil Domain](https://web.archive.org/web/20070629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tranquil+Domain) for this terminology in action. These days, R&D does use the word “Aura” in conversation quite a bit, but we still often use “global enchantment” for lack of a better term.
 

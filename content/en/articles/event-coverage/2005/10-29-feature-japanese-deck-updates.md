@@ -43,7 +43,11 @@ archive_source:
   sha256: f2a9e828c1d67d243e459caecc179ff64d9f057c22667c892cd9b28b988361ba
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Tsuyoshi Fujita and Itaru Ishida are two of the most well-respected deck designers to emerge from the Japanese Magic scene. They have both been playing Magic since before the game was even available in their language - Ishida used to play with an English/Japanese dictionary - and have recently experienced success in the Extended format prior to the rotation. ![](https://i.ormos.uk/29/57/29576528d45863668a4183d0eb78ce02bb7dccb7c6eed3b19c030c6dc1fdaea9.jpg)*Tsuyoshi Fujita has been steamrolling through other Day 2 decks.*
+
+</div>
 
 Both players designed updated versions of their most successful old Extended decks within the new parameters. Tsuyoshi Fujita finished ninth in Columbus and his Red Deck Wins listing propelled Shuhei Nakamura into the Top 8 of that same tournament. Updating a deck that relied on [Jackal Pup](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jackal+Pup)s, [Wasteland](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland), and many other rotated-out staples daunted more than one Pro team attacking this format but not Fujita.
 

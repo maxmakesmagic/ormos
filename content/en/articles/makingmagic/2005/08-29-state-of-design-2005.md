@@ -76,7 +76,11 @@ archive_source:
   sha256: 174a24c17b5cc00289b819a88c13039b8bfe3354991c82053dcdcad1f2826c44
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In December of 2003 I took over the reins of Head **Magic** Designer. During that first month I spent a lot of time thinking about what things I wanted to do as Head Designer. One idea came very quickly. Once a year I wanted to have a "State of Design" column. Much like the US president's State of the Union speech, it would give me a chance to let all the players know how I, the guy in charge, saw the state of **Magic** design.
+
+</div>
 
 I liked the idea but I realized that it needed to be delivered at the beginning of the “**Magic** year” which happens at the end of the summer/beginning of the fall (the time right before the start of a new block). And last summer I was all ready to write my column when Randy Buehler brought up a very important point. R&D works a year ahead. If I talked about design as it applied to R&D, I would be talking about things that the players wouldn't see for an entire year. As soon as Randy pointed this out I realized that I had to wait a year to start. 
 

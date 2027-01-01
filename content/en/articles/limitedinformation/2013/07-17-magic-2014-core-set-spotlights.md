@@ -104,7 +104,11 @@ render_recovery:
   - Shimmering Grotto
   occurrences: 51
 ---
+<div class="drop-cap">
+
 Last week, I took the liberty of writing about something that [I feel is important](/en/articles/limitedinformation/2013/07-10-prerelease-prerogatives) for the **Magic** community. I have received a good reception for the article, and I'm appreciative of that. This week, though, we'll be diving deeper into some cards from the new set, ***Magic** 2014 Core Set*. 
+
+</div>
 
 ![](https://i.ormos.uk/d3/eb/d3eb3232dc556462cb4d5d19772cf995974da49a3fe912b336ed0cae5f2913e5.jpg)
 

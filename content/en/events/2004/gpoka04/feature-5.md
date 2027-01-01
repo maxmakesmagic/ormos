@@ -59,7 +59,11 @@ render_recovery:
   - Intuition
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Following the broken environment that occurred at Pro Tour New Orleans, the DCI banned a massive amount of cards in an effort to slow down the Extended metagame. Did it work? This is the first major event to use new Extended environment, so asking the players themselves who have been in the trenches all day may be the best way to gauge the state of the format. Almost everyone agreed that the format is still fast and combo oriented, but opinions regarding whether or not this is a good thing were mixed.
+
+</div>
 
 *Translation by Ron Foster*
 

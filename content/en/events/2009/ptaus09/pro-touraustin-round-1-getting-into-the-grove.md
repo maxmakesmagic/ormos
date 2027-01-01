@@ -61,7 +61,11 @@ render_recovery: []
 ---
 ## Mark Herberholz (Burnwillow Control) vs. David Williams (Burnwillow Control)
 
+<div class="drop-cap">
+
 The first match of the day at Pro Tour–Austin got underway, and in the arena it was a feature whopper! Former Pro Tour champion Mark Herberholz squared off against international superstar David Williams. The two Americans had traveled to the event early to prepare with some of the game's biggest names, and they were playing deck lists that differed by only 5 cards out of their 75. For Williams it was an especially sweet Pro Tour: He is a native of Texas, so the big event marked a homecoming for both the player and his state. To punctuate that point, he offered a die roll to his opponent with custom dice featuring Texas where the single pip would normally be.
+
+</div>
 
 The two got underway, and Williams murmured under his breath, "I guess it's whoever doesn't draw the most [Wrath of God](https://web.archive.org/web/20091016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God)s ...."
 

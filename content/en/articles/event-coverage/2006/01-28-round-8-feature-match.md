@@ -45,8 +45,12 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/60/cd/60cd87cf5617a3912d39664c6d08fc07699ac0f5fb2943617339ad5469019013.jpg)*Olivier Ruel is somewhere in there, honest*
 
+<div class="drop-cap">
+
 Both players are good friends of each other and so we should be in for a fun match here.  
  We decided to cover Olivier again because both him and Quention are such clowns so we couldn't let this one pass.
+
+</div>
 
 ### Game 1
 

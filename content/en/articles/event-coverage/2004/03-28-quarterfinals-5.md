@@ -43,7 +43,11 @@ archive_source:
   sha256: 1675ab46ca42de35f66f6e57a2edd7919c5d12f735d272aae729cd6a0ad390ff
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Chatting with Kate before the match, she explained that she was going to lose this match in two very fast games because teammate Craig "That Bastard" Krempels hooked her draft. Apparently Krempels passed her two [Deconstruct](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deconstruct)s in Pack 1 before dipping into heavy Green himself, weakening her deck and wrecking her favorite draft strategy. The deck she ended up with was a relatively weak W/G/r monstrosity, featuring platinum hits like [Viridian Acolyte](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Acolyte) and [Battlegrowth](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlegrowth) in the main deck.
+
+</div>
 
 "What would you say the odds are of making you dinner any time soon, Craig? I'd say they are pretty slim," she jawed at Krempels, who was at the adjacent Feature Match table. Krempels just smiled sheepishly, knowing that he had probably crushed Kate's draft, but he was unable to do anything about it at this point, and had his own match to win. After looking at Turian's deck, it might not have mattered anyway, since Mike's deck was a W/R tempo deck that one observer politely described as "insane."
 

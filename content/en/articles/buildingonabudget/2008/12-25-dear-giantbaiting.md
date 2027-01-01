@@ -80,7 +80,11 @@ render_recovery:
 
 *I sat down at my computer to work on it at 7 p.m. on Monday and didn't get up from my chair until 6 a.m. the next day. Even after the article was sent out I kept playing games with the deck. It was so much fun; I was winning 8-person Constructed tournaments on **Magic Online** with a deck that cost me about seven tickets to put together.*
 
+<div class="drop-cap">
+
 So I was sitting earlier this week at my desk with some commons that I wanted to build a deck with. I awkwardly rocked back and forth with my knees and elbows pressed together. I glanced over at [Giantbaiting](https://web.archive.org/web/20081225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giantbaiting). I quickly looked down and thought to myself, "Was it looking back at me? All my friends think [Giantbaiting](https://web.archive.org/web/20081225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giantbaiting) is ugly. What would they think?"
+
+</div>
 
 \[pause\]
 

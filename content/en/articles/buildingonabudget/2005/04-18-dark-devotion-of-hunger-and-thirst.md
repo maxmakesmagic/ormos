@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Greetings and welcome to the beginning of another preconstructed evolution!
+
+</div>
 
 Before we get there, though, a couple of notes about [last week](/en/articles/buildingonabudget/2005/04-11-interlude-hidden-gems-in-betrayers). People seemed to enjoy the “junk rare” look of my first Interlude. Actually, you all *flooded* me with e-mail piling on further suggestions. Most ideas fell into two buckets:
 

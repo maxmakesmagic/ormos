@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/events/2014/gpmos14/empty-venue.jpg)
 
+<div class="drop-cap">
+
 It's been an exciting and surprisingly quick Day 1 at Grand Prix Moscow in the Elektrifikatsiya center. More than 500 Magicians showed up to prove their skills against some of Russia's finest players as well as some international competition that was trying to lock up Silver or in some cases even Platinum at one of the last Grand Prix of the season.
+
+</div>
 
 The familiar archetypes, most notably Black Devotion decks as well as Jund Monsters, put up strong numbers today, proving once again that you need to have them on your radar when you're preparing for a Standard tournament. Their firm grip on the metagame left very little room for innovation, making it hard for creative deck builders to come up with something unique that could make a lasting impression in the Russian capital.
 
@@ -566,7 +570,11 @@ Make sure to check back tomorrow and until then, we say "спокойной но
 
  
 
+<div class="drop-cap">
+
 I sat down with Moscow residents Phillip Larin, who works at the [Club Portal](http://vk.com/portalmoscow), and Artem Voshchennikov, a single card vendor, to learn a little bit more about the unique challenges of running a store in Russia. You will be surprised to hear that there are quite some differences when you're comparing your typical hobby store in Moscow to one in Western Europe or America.
+
+</div>
 
 **Artem, you're usually selling single cards, yet you've teamed up with "Club Portal" this weekend. How come?** 
 
@@ -628,7 +636,11 @@ Well, thank you both for these great insights into the Russian community! We're 
 
  
 
+<div class="drop-cap">
+
 Looking at the standard decks here in Moscow and talking to some of the players, it becomes more and more clear that four contenders battle for the title of best deck in Standard. Until ***Magic** 2015* , and the rotation this fall, the top players seem to agree that the decks to beat this weekend are Black Devotion, with a splash of Green, Blue White Control, Red White Burn and the rather newly tuned Jund Monster deck.
+
+</div>
 
 Neither of the decks may be strangers to Standard veterans, but for those not as familiar I thought I'd introduce the decks that we think are the top contenders for the trophy at Grand Prix Moscow. And since my own reference these days is from **Magic Online**, this is where I will find some of the lists, rather than only from a recent Grand Prix.
 
@@ -920,7 +932,11 @@ Esper control also made the top 8 at Grand Prix Phoenix, but since the deck has 
 
  
 
+<div class="drop-cap">
+
 In the 532-headed crowd here at Grand Prix Moscow the variety of decks is surprisingly small. Although we haven't looked through all the deck lists. One deck does stand out as a favorite among both player and judges – Black Devotion. Either mono Black or with a small touch of Green.
+
+</div>
 
 It's such an easy deck list to count the cards on, explains Swedish judge Tobias Fjellander, who has counted quite an number today, making sure everyone have gotten their 60 cards in printing.
 
@@ -976,7 +992,11 @@ More metagame on Sunday, when we have a detailed breakdown of all Day 2 decks fo
 
  
 
+<div class="drop-cap">
+
 Alexey Isupov's day started a little more than an hour ago thanks to his 2 Byes. The Russian was able to boost his confidence with a quick win, but he would now have to put in some extra work to maintain it; he got paired against Germany's Patrick Dickmann - one of the most accomplished players as of late. Dickmann has already amassed 39 Pro Points this season thanks to strong finishes at both the Grand Prix and the Pro Tour stage including an excellent third place at Pro Tour *Born of the Gods*!
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/events/2014/gpmos14/fm4-Alexey-Isupov.jpg)  
 *Alexey Isupov now had to go up against Patrick Dickmann!* 
@@ -1041,7 +1061,11 @@ Isupov then added [Vraska the Unseen](https://web.archive.org/web/20140614000000
 
  
 
+<div class="drop-cap">
+
 If tables could speak, they would probably make more sense to a confused coverage reporter than these two Siberian players battling it out in round 6 at Grand Prix Moscow.
+
+</div>
 
 **Magic Online** cover boy, and 2012 **Magic Online** champion Dmitriy Butakov lives in Barnaul in Siberia. And although his 25-year-old opponent Maxim Balaev "only" lives 1500 kilometers away, in Kurgan. The players weren't acquainted before the match.
 
@@ -1232,7 +1256,11 @@ Singapore superstar Chapman Sim is currently sporting 16 Pro Points, just like M
 
  
 
+<div class="drop-cap">
+
 Antonino De Rosa sat down and he started the match with some friendly banter, asking his opponent Arsen Arushanyan whether he's been playing a lot of Standard (which could also be a clever move to get some extra information heading into the game).
+
+</div>
 
 "I play mostly Standard, but also some Modern. I just started, so I'm not a very experienced player, though", Arushanyan admitted. De Rosa on the other hand needs no introduction; he's advanced to the Top 8 of a Pro Tour back in 2006 in Prague and he's also won four Grand Prix while he advanced to the Top 8 of an additional 9.
 

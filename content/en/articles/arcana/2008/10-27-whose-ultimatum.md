@@ -100,7 +100,11 @@ render_recovery:
   - Violent Ultimatum
   occurrences: 2
 ---
+<div class="drop-cap">
+
 One of the biggest, splashiest cycles in *Shards of Alara* is the five-card [Ultimatum](https://web.archive.org/web/20081027000000/http://ww2.wizards.com/gatherer/index.aspx?term=ultimatum&field_name=on&field_rules=on&field_type=on&setfilter=allsets&colorfilter=all&typefilter=all&output=spoiler&sort=name) cycle. Today, we look at the planeswalkers responsible for four of them.
+
+</div>
 
 ### Brilliant Ultimatum
 

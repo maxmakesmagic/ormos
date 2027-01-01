@@ -57,7 +57,11 @@ render_recovery:
   - Fated Infatuation
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Winona Nelson's Fated Infatuation from *Born of the Gods*. Enjoy. 
+
+</div>
 
   
 

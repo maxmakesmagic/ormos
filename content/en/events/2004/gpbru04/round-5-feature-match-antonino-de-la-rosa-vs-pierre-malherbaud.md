@@ -70,7 +70,13 @@ render_recovery:
   - Pyroclasm
   occurrences: 20
 ---
-![](https://i.ormos.uk/0e/a4/0ea4e6344ef64234afa965aa13994398d0fc9027921b251b8023203df833c5b5.jpg) During shuffling Antonino asked Pierre what he thinks of the format to which Pierre just shrugged and replies:" I quit playing magic a couple of months ago so I have no clue. I didn't even playtest."
+![](https://i.ormos.uk/0e/a4/0ea4e6344ef64234afa965aa13994398d0fc9027921b251b8023203df833c5b5.jpg)
+
+<div class="drop-cap">
+
+During shuffling Antonino asked Pierre what he thinks of the format to which Pierre just shrugged and replies:" I quit playing magic a couple of months ago so I have no clue. I didn't even playtest."
+
+</div>
 
 ### Game 1
 

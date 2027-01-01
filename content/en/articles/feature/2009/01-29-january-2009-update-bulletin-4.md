@@ -53,7 +53,11 @@ archive_source:
   sha256: 16ac88704cfc3019a259842ab3efd273404d1f171db85b0a35b62a98a633b1d6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 C*onflux* previews are in full swing, and the Prerelease is just days away, which means it's time for me to pop my head in and tell you all about the minor wording updates happening to *Arabian Nights* cards. I always said that my greatest strength was my ... um ... y'know ... timing. This article will detail all the changes that are being implemented in the Oracle card database and the Comprehensive Rules.
+
+</div>
 
 These updates happen *only* when a new set is released, so corrections or improvements that have come to our attention over the past few months are being implemented now. In addition, some rules changes are necessary to make the new cards work.
 

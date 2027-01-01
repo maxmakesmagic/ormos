@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Congratulations to (16) Owen Turtenwald on winning [Grand Prix Albuquerque](/en/articles/event-coverage/undated/owen-runs-it-back)! 
+
+</div>
 
 <section class="archive-deck" data-deck id="owen_turtenwald">
 <h2>Owen Turtenwald</h2>

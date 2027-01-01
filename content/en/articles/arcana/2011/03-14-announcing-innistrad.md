@@ -63,7 +63,11 @@ archive_source:
   sha256: cb99e02514891a71b468a2cd27a166d656d3613cd2d59dde4fbfefe3ab14cc3b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 **Magic**'s September 2011 large set, code-named "Shake," is called *Innistrad*.
+
+</div>
 
 ![](https://i.ormos.uk/35/32/3532a2281b2c4f14cd7828cae2ae3a0a99229622479266532e97d4c0c40c3ea7.jpg)
 

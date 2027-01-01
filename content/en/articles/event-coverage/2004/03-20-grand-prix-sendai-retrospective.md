@@ -43,7 +43,11 @@ archive_source:
   sha256: 64e87357e0f2e8064d3ca031e01d6015414e7531af3ec1a37f7ac8ef75e5a5e0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This weekend marks the third time the city of Sendai has played host to a premier Magic event. Sendai, the largest city in the Touhoku region, has become like Yokohama or Kyoto—a familiar stop on the Grand Prix circuit.
+
+</div>
 
 While we're waiting for the competitors to build their decks, let's take a stroll down memory lane and look back at the previous two Grand Prix held in this northern city.
 

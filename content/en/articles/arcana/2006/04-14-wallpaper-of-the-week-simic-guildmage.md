@@ -86,7 +86,11 @@ render_recovery:
   - Simic Guildmage
   occurrences: 1
 ---
-T this week's desktop wallpaper is Aleksi Briclot's **[Simic Guildmage](https://web.archive.org/web/20060414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Guildmage)** from the *Dissension* set. Enjoy.
+<div class="drop-cap">
+
+This week's desktop wallpaper is Aleksi Briclot's **[Simic Guildmage](https://web.archive.org/web/20060414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Guildmage)** from the *Dissension* set. Enjoy.
+
+</div>
 
 
 

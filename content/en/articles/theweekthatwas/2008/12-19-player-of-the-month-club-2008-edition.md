@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 11
 ---
+<div class="drop-cap">
+
 Where did an entire Pro Tour season go? Can 12 months have possibly passed since last year's inaugural edition of The Year That Was? Let's take a look back at the players who stood out each month in 2008. 
+
+</div>
 
 January – The Easiest Month in the Race
 

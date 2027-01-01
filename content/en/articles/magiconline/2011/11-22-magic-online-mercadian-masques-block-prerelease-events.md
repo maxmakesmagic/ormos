@@ -68,7 +68,11 @@ archive_source:
   sha256: b50e118dfe36854791fefc31d3f28aa315afa9a3a99c8e653f2d53abc0dfba86
 render_recovery: []
 ---
-F ollow the crew of the *Weatherlight* as they crash-land on the plane of Mercadia. After becoming entangled in the intrigues and conflict of Mercadia City, Gerrard and the crew uncover a Phyrexian plot to invade Dominaria. Time is of the essence as the heroes race to repair their ship and stop the destruction of Dominaria. 
+<div class="drop-cap">
+
+Follow the crew of the *Weatherlight* as they crash-land on the plane of Mercadia. After becoming entangled in the intrigues and conflict of Mercadia City, Gerrard and the crew uncover a Phyrexian plot to invade Dominaria. Time is of the essence as the heroes race to repair their ship and stop the destruction of Dominaria.
+
+</div>
 
 The *Mercadian Masques*, *Nemesis*, and *Prophecy* sets come to **Magic Online** on December 5, 2011, in the form of *Mercadian Masques* Block Booster Packs! Each Masques Block booster pack contains 15 random cards (1 rare, 3 uncommon, 10 common, and 1 basic land) drawn from throughout the entire block. Release Event Packs containing 6 Masques Block Booster Packs and 6 Event Tickets will also be available.
 

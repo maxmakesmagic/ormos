@@ -71,7 +71,11 @@ archive_source:
   sha256: a392e173768c036412cd30b0f7935e2fe1374cc72c39eeb562235d55ac1c94af
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Every piece of great **Magic** art started with a great sketch. Here are some of the *Morningtide* pieces from the preview weeks:(Mouse over each sketch to see it transform into the final art for the card.)
+
+</div>
 
 Here's the sketch of [Leaf-Crowned Elder](https://web.archive.org/web/20080128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leaf-Crowned+Elder)
 

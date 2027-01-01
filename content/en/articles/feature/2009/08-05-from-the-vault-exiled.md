@@ -70,7 +70,11 @@ render_recovery: []
 *   Full-color collector's insert with information about each *Exiled* card
 *   A unique spin-down life counter featuring the *Exiled* expansion symbol
 
+<div class="drop-cap">
+
 It is said there were once fifteen **Magic: The Gathering** cards so potent, they were banned or restricted from the known realms of competition. But in the years that have passed, the game has evolved and these elder cards are once again in play. Master these weapons from ages past and give your opponent a beating of historic proportions.
+
+</div>
 
 *From the Vault: Exiled* features 15 premium foil cards, each one having been banned or restricted from organized play at some point in **Magic**'s history. Grab your copy of this limited-edition box of power, on sale for a limited time beginning August 28, 2009.
 

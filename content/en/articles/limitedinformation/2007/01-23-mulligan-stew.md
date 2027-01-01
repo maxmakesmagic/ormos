@@ -402,7 +402,11 @@ render_recovery:
 
 ![Parallectric_Feedback](https://i.ormos.uk/0c/b3/0cb32874ef7fae9246ac72b1f86f6fcd8dab49f7290ee47e3412d44dfec88bf2.jpg)
 
+<div class="drop-cap">
+
 One of the singular pleasures in writing an Internet column is prompt and abundant interaction with the readers. Instant responses help immeasurably in determining what resonates with an audience and what doesn't. Of course the writer likes to think he has a bead on what you guys appreciate. But there are surprises, and it's the online forum and speedy e-mail that lets the author adjust to unexpected public sentiment and query.
+
+</div>
 
 For example, since starting the new job people have been constantly asking what it's like to work with Aaron Forsythe. Well here you go: Aaron's a lovely person and likes his latte skim, extra hot. But that's not the topic of discussion today. 
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: c91cdbab508d288a25ab53422f507988325a050a8864f8788a2c9f48f347aeff
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Billy Moreno smiled as he opened with a [Careful Study](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Study) discarding [Basking Rootwalla](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basking+Rootwalla) and [Deep Analysis](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis). These were uncharted waters for him. As far as he was concerned, after his amazing comeback in the semifinals the pressure was off and he was happy to be here. ![](https://i.ormos.uk/58/22/5822bdede095c30ded208cc95764b05218ec4c56a41755b6e79f8ac846412d40.jpg)*Pro Tour experience sat in the seat of Antoine Ruel, but Moreno had shown a few tricks over the weekend.*
+
+</div>
 
 Antoine Ruel smiled as he studied his opponent and mugged his t-shirt's advertising slogan for the cameras. He was an old pro here on business; Force Spiking a second-turn [Aquamoeba](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquamoeba) and then using [Counterspell](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) on a third-turn [Merfolk Looter](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter). He had held off Moreno's madness outlets and left him with only a pair of [Basking Rootwalla](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basking+Rootwalla)s but Ruel did not have a [Psychatog](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog).
 

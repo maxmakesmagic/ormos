@@ -195,7 +195,11 @@ render_recovery:
   - latestdevelopments@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The *Tempest* set includes what I think is the worst **Magic** mechanic ever: shadow.
+
+</div>
 
 ![No Shadow](https://i.ormos.uk/31/7b/317bd73e01f9f31486c3d1a410351f3175c21bd0f95aea61ed6f1d78487db90f.jpg)
 

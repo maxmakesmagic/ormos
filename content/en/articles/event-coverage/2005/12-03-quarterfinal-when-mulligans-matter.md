@@ -43,7 +43,11 @@ archive_source:
   sha256: d00bde247cc604167b47e2f44e5327d06bb733351597f059c8187c90dc5eb116
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's Sunday at Worlds, and that means time for single-elimination matches, best-of-five style. André Coimbra is playing in his first Pro Tour ever, but he's coming off what had to have been a very frustrating Saturday, where his Portuguese national team started off in second place but lost all four rounds of Team Rochester draft. Coimbra is playing a homebrew blue-black-green aggro-control deck that uses [Birds](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds) and Elves to power out Specters and [Dimir Cutpurse](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+Cutpurse)s, with removal and countermagic to bring it home.
+
+</div>
 
 ![](https://i.ormos.uk/34/59/3459b754b24212361c9b54e112fd3ad524cba0b4cf2582a0ba051feb1e3122fd.jpg)*Kaji and Coimbra were both new to the Top 8 stage.*
 

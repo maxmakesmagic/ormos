@@ -60,7 +60,11 @@ archive_source:
   sha256: f63a555f6c661595507e58ce7b7b3d881b20f39721a92a0489a439a0f415ad1a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 FNM is the place to be every Friday! And here's your look at next month's promo, September's promo, and even... October's promo!
+
+</div>
 
 ### August
 

@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab, a place I share with all of you as a haven for manic Johnny twirling. Sometimes I think of it as my weekly getaway from the bristly strands of the real world. I find it fun to hop into these words each week and see what I can rustle up. Occasionally I have the twinkle of a theme week to guide my stride. This week, for example, contains the first website-sanctioned whiff of *Planechase* (2012 Edition), a product that definitely snuck up on me.
+
+</div>
 
 I mean, *Avacyn Restored* is not exactly fading into my rearview mirror. The set still jumps with energy from my point of view, and I'm sure I'll find a blank week or two soon to continue discussing its merits. (Time will tell if this year's warm-weather releases match the madness of last year's *New Phyrexia*—*Commander*—***Magic** 2012* coolness overflow.) For now, though, I've got a couple of fun-looking cards to preview from *Planechase* today. Yep, that's two previews in one day!
 

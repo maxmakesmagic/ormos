@@ -121,7 +121,11 @@ render_recovery:
   - latestdevelopments@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The 2002 **Magic** Invitational starts today so I thought now would be a fine time to tell the story of last year’s card. The story begins in Capetown, South Africa, where Kai Budde Tinkered out a Jeweled Bird to [win the deciding third game](about:blank) of the deciding fifth match of a marathon finals against Dan Clegg.
+
+</div>
 
 ![Kai Budde, last year's Invitational winner](https://i.ormos.uk/ff/77/ff77337aed97eb3ea4599e5ab166115d53142d0f24909b49618f90b1683877db.jpg)
 

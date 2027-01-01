@@ -70,7 +70,11 @@ archive_source:
   sha256: 349841217b68bdae3c9d8aa52d6e72d31462e955bda122fedf1b4ac732bf14ee
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello. I'm Greg Leeds, President of Wizards of the Coast. I know that you don't hear from me often, but I feel that this message is an important one to address to you personally.
+
+</div>
 
 Unfortunately, our plans and communication on the future of **Magic** organized play have upset many in our community. Our intentions are good—we want more people around the world having fun playing **Magic** at every level. However, it is obvious now that we have not given enough information on exactly what the new plan will look like to reassure our most dedicated and important players that the changes are positive ones.
 

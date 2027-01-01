@@ -99,7 +99,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 For an excellent Pro Tour, you will need the following ingredients:
+
+</div>
 
 ![](https://i.ormos.uk/c3/fa/c3faa573cea0ef13bddf31928e4e8b8120749e6c66a15038b7731892f826d51d.jpg)
 

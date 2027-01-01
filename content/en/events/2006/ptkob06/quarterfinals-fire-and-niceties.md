@@ -79,7 +79,11 @@ render_recovery:
   - Basalt Gargoyle
   occurrences: 69
 ---
+<div class="drop-cap">
+
 The two non-teenaged Europeans were facing off for this Top 8 match. Thomas Didierjean, hailing from France, was playing his first Pro Tour - and having a very successful one at that. His opponent this round was Pro Tour perennial Bram Snepvangers, hailing from the Netherlands. Both players drafted very strong decks with strong removal, early creatures, and late-game bombs. Thomas probably had the slight edge in the matchup with his pair of Corpulent Corpse, but don't count Bram out, with Firemaw Kavu, Evangelize, and years of high-end Pro Tour experience. Both players shook hands, wished each other a sincere "good luck," and got down to business.
+
+</div>
 
 ### Game 1
 

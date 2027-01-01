@@ -71,7 +71,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Se non avete ancora letto [l'annuncio ufficiale di oggi](/en/articles/feature/2008/06-02-changes-as-of-shards-of-alara), il mondo di **Magic** sarà sottoposto a importanti modifiche a partire dall'espansione *Frammenti di Alara*. In questa rubrica vi illustrerò personalmente ogni modifica effettuata, nonché il motivo per cui l'abbiamo ritenuta indispensabile. 
+
+</div>
 
 ### Il Punto È il Gioco
 

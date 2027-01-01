@@ -127,7 +127,11 @@ render_recovery:
 ---
 ### Balduvian Horde vs. Goblin Goon vs. Rathi Dragon
 
+<div class="drop-cap">
+
 Welcome to the sixth week of [Selecting *Ninth Edition*](/en/articles/selecting9e/2004/06-13-selecting-ninth-edition)! [Last week](/en/articles/selecting9e/2004/07-12-selecting-ninth-edition-week-5-2) saw the battle of Persuasion vs. Rewind and Confiscate. Though the dialogue was heated on both sides on the message boards, the actual result was a blowout! 
+
+</div>
 
 ![Confiscate and Rewind win](https://i.ormos.uk/04/00/0400c7df35308bc5960cae0ef8b3c64620a7a437bcd3ae9f43d90c893738f1a0.jpg)  
 **Confiscate and Rewind win the vote!**  

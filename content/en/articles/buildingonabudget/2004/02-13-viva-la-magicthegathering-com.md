@@ -311,7 +311,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The winds of change bring the seeds of **Magic**. Once again, the Wizards website has been reborn. 
+
+</div>
 
 My series of Building on a Budget articles has been imported from the old ***Magic** Online* site. It deals with the more casual side of the competitive spectrum, and is a great aid to players who want to play and win, yet do not want to spend a large amount on single cards to build their decks. While these decks are not the cutting edge and will not win every tournament, they are decks that have mild success and are a lot of fun to play.
 

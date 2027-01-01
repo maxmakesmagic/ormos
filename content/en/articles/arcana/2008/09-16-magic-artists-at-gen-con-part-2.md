@@ -60,7 +60,11 @@ archive_source:
   sha256: 06f08f7473fdd07ad1d8f796f02faf7dc6b8a1572b61ad6dcf6285d2dbe7725b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Following [yesterday's collection](/en/articles/arcana/2008/09-15-magic-artists-at-gen-con-part-1) of **Magic** artists at Gen Con, we have... more artists at Gen Con!
+
+</div>
 
 ![Steve Belledin](https://i.ormos.uk/26/a1/26a129091d68b731c8cc5e679efc0066d16b696eaeb64c3c3fee3ea7c910f062.jpg "Steve Belledin") 
 

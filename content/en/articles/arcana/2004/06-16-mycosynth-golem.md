@@ -95,7 +95,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Mycosynth Golem -- in rules terms -- is an artifact creature that grants the "affinity for artifacts" ability to your other artifact creatures. In flavor terms, it's a six-armed, eight-eyed golem in charge of commanding armies of mechanical minions. Let's take a closer look at the art of Mycosynth Golem for more inside information.
+
+</div>
 
 ![Mycosynth Golem art by Paolo Parente](https://i.ormos.uk/2a/04/2a049838e9e54e87258d7d8136393fb6ebbae15d2525b48230dca2fe1c1cd02d.jpg)  
 ***Mycosynth Golem** art by Paolo Parente*

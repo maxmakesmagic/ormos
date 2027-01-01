@@ -84,7 +84,11 @@ archive_source:
   sha256: 1038798bd910a6939f69d75083061049d494b5c11dc7ee0209a72619544a401a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to the second and final week of *Dissension* previews. Last week I showed off a certain [legendary ooze mutant](/en/articles/makingmagic/2006/04-10-seeds-of-dissension). This week I have something equally exciting. But rather than tease you for the length of the column, I thought I start off by just showing you the preview.
+
+</div>
 
 ![](https://i.ormos.uk/84/00/8400d7746cea9b3c6be93a78c9f01a59439e48ef71c4cbbbe530ee1796e23276.jpg)
 

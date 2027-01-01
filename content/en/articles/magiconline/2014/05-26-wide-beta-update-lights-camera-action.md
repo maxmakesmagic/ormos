@@ -80,7 +80,11 @@ render_recovery: []
 
 [Download ******Magic** Online****](https://web.archive.org/web/20140526000000/https://accounts.onlinegaming.wizards.com/) 
 
+<div class="drop-cap">
+
 Greetings **Magic Online** players!
+
+</div>
 
 I wanted to give a quick update on the Wide Beta, including initial Spotlight results, and share some more information regarding Leagues.
 

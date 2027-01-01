@@ -75,7 +75,11 @@ render_recovery:
   - Stolen Identity
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Citizens of Ravnica aren't all that different from you and me. They deal with corruption in government, disease, rampaging hordes of marauders, and even identity theft! That's right, just as it is something we have to keep an eye out for, they do too!
+
+</div>
 
  ![Stolen Identity](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Stolen%20Identity&options=) 
 

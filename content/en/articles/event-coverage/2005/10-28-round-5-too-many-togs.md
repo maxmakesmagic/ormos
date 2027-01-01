@@ -43,7 +43,11 @@ archive_source:
   sha256: 34402f0d9df7f55c0b9b64ef7fc4a0d2d4e7d0de8fe64ddaf32b3d6f71da8c06
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Reigning Player of the Year Gabriel Nassif faced off versus Itaru Ishida in the round five feature match area. Both players came in with a 3-1 record but this round would be a crucial one. Since winning Pro Tour-Atlanta with Nova, Gab hasn't made a peep on the Pro Tour scene. Itaru has finished in back-to-back 64th places (in Philadelphia and London), but as any gravy trainer will tell you it's the Top 8s that are the reason to compete. ![](https://i.ormos.uk/5c/b1/5cb111f7713af394ad182f07dcbd81b42a9259ea32adab80400ec51cefafc5c6.jpg)*Nassif ramped up early in Game 1*
+
+</div>
 
 ### Game 1
 

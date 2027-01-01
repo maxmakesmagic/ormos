@@ -76,7 +76,13 @@ archive_source:
   sha256: aa4f036500e63d0ae9dd69dfd6faf0277c1cf3be22ebc8f244a2833482fb1d63
 render_recovery: []
 ---
-[First Come, First Served](https://web.archive.org/web/20070604000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=First%2BCome%252C%2BFirst%2BServed)Welcome to Theme Week Week. Okay, okay, that was actually last week. So why am I talking about it today? Because I missed out. Stupid Memorial Day. But as I always write in theme, I couldn't miss out on one of the coolest theme weeks ever, so for once I'm batting clean-up. 
+[First Come, First Served](https://web.archive.org/web/20070604000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=First%2BCome%252C%2BFirst%2BServed)
+
+<div class="drop-cap">
+
+Welcome to Theme Week Week. Okay, okay, that was actually last week. So why am I talking about it today? Because I missed out. Stupid Memorial Day. But as I always write in theme, I couldn't miss out on one of the coolest theme weeks ever, so for once I'm batting clean-up.
+
+</div>
 
 My goal was to come up with a theme week that I really wanted to see and then give all of you enough of a taste that you might bother Scott to actually do it. My choice: Parody Week. Yes, the idea is that every column that week would be written in the style of something else. Since I have a design column, I chose a column that would allow me to give design advice. 
 

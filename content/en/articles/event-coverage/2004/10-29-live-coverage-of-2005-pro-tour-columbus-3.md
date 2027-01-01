@@ -43,7 +43,11 @@ archive_source:
   sha256: 0420fda162b969d68e4344f34eaecc40b6f96b3f350d886f1847de39f87c369c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Pro Tour Columbus Day One wrapped up with a bang. With so many players sitting precariously on the bubble to advance to Saturday, here's a glimpse at some of the key matches.
+
+</div>
 
 After time for the round had expired, Antoine Ruel sat across from Alexander Dick. Both players were trying their hardest to make Day Two. Ruel had brought a [Mind's Desire](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Desire) deck versus Dick's Red Deck Wins. The first game saw Ruel eventually breaking out from Dick's land destruction to pull off the [Mind's Desire](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Desire) combo. Game 2 went to Dick.
 

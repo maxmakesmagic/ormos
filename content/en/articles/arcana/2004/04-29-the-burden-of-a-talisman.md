@@ -80,7 +80,11 @@ render_recovery: []
 ---
 ![Burden of Greed](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Burden+of+Greed)
 
+<div class="drop-cap">
+
 D*arksteel's* **[Burden of Greed](https://web.archive.org/web/20040429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burden+of+Greed)** is a black instant designed to punish mages who rely on too many artifacts: it causes a player to lose 1 life for each tapped artifact he or she controls.
+
+</div>
 
 And what colors does a black mage enjoy punishing most? Why, its enemy colors on the color wheel: green and white.
 

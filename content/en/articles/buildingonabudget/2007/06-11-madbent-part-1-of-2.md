@@ -738,7 +738,11 @@ render_recovery:
 
 <table><tbody><tr><td><ul>&#10;<li>Building on a Budget is dedicated to making decks that cost 30 tickets or less on <b>Magic Online</b>. Weekly deck testing is done using <b>Magic Online</b>.</li>&#10;<li>This week's format? Standard. This includes <i>Ninth Edition</i>, <i>Ravnica</i>, <i>Guildpact</i>, <i>Dissension</i>, <i>Coldsnap</i>, <i>Time Spiral</i>, <i>Planar Chaos</i>, and <i>Future Sight</i>.</li>&#10;<li>Playtesting will resume for next week's article!</li>&#10;</ul>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Hello everyone, and welcome back to Building on a Budget! In this week's article, I'm going to take the lessons of some decks from the past, a couple from the present, and grind them into a deck for the future—namely next week's column. I present for you— the evolution of Madbent!
+
+</div>
 
 Let's rewind a couple of weeks. I wrote an article entitled [Little Big Black](/en/articles/buildingonabudget/2007/05-21-little-big-black), which centered around budgetizing a deck that Mark Rosewater had used to gunsling (played for fun against attendees) at a major event. 
 

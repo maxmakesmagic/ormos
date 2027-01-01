@@ -52,7 +52,11 @@ archive_source:
   sha256: 0d0f7f75a9ef22a3c3462f6d7273a3e10b59c6704b9e4666dc66100be40be35d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As one of the *Tenth Edition* cards that got new art, [Commune with Nature](https://web.archive.org/web/20070726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Commune+with+Nature) was initially a blank canvas. The creative team wanted a new direction from the [commune with nature](https://web.archive.org/web/20070726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=commune%2Bwith%2Bnature), which depicted a blind kannushi (monk or druid) communing with an eagle familiar, and wanted to emphasize the sense that a player who cast it could end up with one of a variety of creatures.
+
+</div>
 
 They got what they were looking for. The new art shows a powerful scene: a druid performs a nature ritual over a circle of animal skulls, trying to call for aid from some beast of the forest. A large kavu (such as *Tenth Edition's* [Kavu Climber](https://web.archive.org/web/20070726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Climber)) answers the call, its essence flowing through the tree behind her.
 

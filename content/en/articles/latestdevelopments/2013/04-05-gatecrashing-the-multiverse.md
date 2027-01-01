@@ -89,7 +89,11 @@ render_recovery:
   - Chronozoa
   occurrences: 60
 ---
+<div class="drop-cap">
+
 For the last few months, Latest Developments has been handled by a number of different developers working on weekly columns. As of this week, I am taking over as the main author of the column, with others jumping in from time to time when they have something they want to say. I'm very excited for this opportunity and look forward to bringing you a behind-the-scenes look at what happens on the development side of the Pit. If there are things any of you out there reading this would like to see, send me an email and I may be able to put an article together in the future. 
+
+</div>
 
 With that out of the way, it's time to move on to what the French call "[*content*](http://fr.wiktionary.org/wiki/content#Anglais)." 
 

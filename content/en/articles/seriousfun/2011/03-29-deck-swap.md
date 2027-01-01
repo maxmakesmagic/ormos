@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Building decks can be tricky business. Some of you are incredibly creative players with a real knack for the new. Whether it's Commander, Two-Headed Giant, Standard, or just vanilla multiplayer, the decks others have cooked up and fleshed out are the decks I usually admire most.
+
+</div>
 
 [The other week](/en/articles/seriousfun/2011/03-01-bands-with-other-gamers) I suggested trying other player's deck as a way to break up aggression or monotony within a play group. What I didn't do a very good job in conveying is exactly how much fun it is to give someone else's deck a try.
 

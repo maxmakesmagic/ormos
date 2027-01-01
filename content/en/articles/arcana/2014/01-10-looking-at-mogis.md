@@ -78,7 +78,11 @@ archive_source:
   sha256: 80b0856e0a28e68c6b020492cb5efb5b58d9aa1e69ed9d96ac8924340f68294a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This past Wednesday we revealed a handful of pieces of art in the [Creative Team's Planeswalker's Guide for *Born of the Gods*](/en/articles/feature/2014/01-08-planeswalkers-guide-to-born-of-the-gods). Among those pieces was the first look at the Theran god Mogis.
+
+</div>
 
 ![](https://i.ormos.uk/ba/4e/ba4e4424f5bbcc95d83c4e83106cb93406fc5047c18a4fefd052bb7ac630961a.jpg) 
 

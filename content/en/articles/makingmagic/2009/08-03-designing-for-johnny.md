@@ -85,7 +85,11 @@ archive_source:
 ---
 **If you're interested in working for Wizards of the Coast, make sure you check out the end of this column.**
 
+<div class="drop-cap">
+
 Welcome to Johnny Week, part two of our series of player psychographic theme weeks. (The first one, Timmy Week, was back in March—you can see my column on designing for Timmy [here](https://web.archive.org/web/20090803000000/https://magic.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/mm/29).) If you're not familiar with our player psychographics, I suggest checking my most recent article on them ([Timmy, Johnny, and Spike Revisited](https://web.archive.org/web/20090803000000/https://magic.wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/mr220b)). Once you've caught up on all the required reading (do any other columns you read require homework?), it's time to jump into the meat of this week's column. As I did during Timmy Week, I am going to spend my column explaining how we design for the psychographic in question. This time, of course, it's Johnny's turn.
+
+</div>
 
 Here's Johnny
 

@@ -93,7 +93,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Let's get back to the world of Kamigawa. In other words, let's talk legends. In a previous article—“Three of Kamigawa's Champions”—I discussed the development of three of the legendary creatures from that set. With *Betrayers* now in the mix, it only makes sense that I do the same for three of that set's prominent figures, all of whom happen to be 2/2 creatures.
+
+</div>
 
 ### Hokori, Dust Drinker
 

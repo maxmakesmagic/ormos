@@ -96,7 +96,11 @@ render_recovery:
   - Slaughter Games
   occurrences: 35
 ---
+<div class="drop-cap">
+
 Well that was a mouthful, now wasn't it? For the past few months in Standard, we have seen an uprising (or rising, depending on your desired amount of zombie-themed lingo) of various Zombie strategies in Standard. There was a pretty big debate over whether blue or red was the best complement to black, which was widely agreed upon as the primary color. Geralf's Messenger wants the deck to be able to cast it on turn three, but you lose a lot of value when you stay mono-black. 
+
+</div>
 
  ![Falkenrath Aristocrat](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Falkenrath%20Aristocrat&options=) 
 

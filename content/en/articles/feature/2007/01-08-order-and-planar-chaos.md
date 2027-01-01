@@ -76,7 +76,11 @@ archive_source:
   sha256: 36d27d448458a9953e339e76cd0e6a8ea1108d8c749dc5bf01bfe654aed27448
 render_recovery: []
 ---
+<div class="drop-cap">
+
 For the second set of the *Time Spiral* Block, **Magic** is gonna give players new cards… by giving them cards they already know. Confused? Be glad you’re not Teferi and his crew! But here’s more explanation for you non-Dominarians: *Planar Chaos* will shake things up by putting a twist on familiar elements and settings. All the weirdness you’ve come to expect with *Time Spiral* is ratcheted up in this new set. Once again, new players will get a taste of the past, while veterans will have the chance to remember old favorites – but it won’t be quite as simple as reprints this time. Prepare to have all your preconceptions seriously tested!
+
+</div>
 
 ![](https://i.ormos.uk/d3/f4/d3f4eb0a45bf44002682e5ca1bbaf1a1433cdb5baa602d6f63576d8fd584612d.jpg)
 

@@ -1080,7 +1080,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The Message Boards from [last week's article](/en/articles/buildingonabudget/2005/11-21-interlude-the-budget-selesnya-conclave) were diverse enough that I honestly didn't know which card would get picked in the poll. I readied myself to play Bloodletter Quill in a Black/Blue life-drain deck. I dreamed of using Polymorph on a Genju for Mindleech Mass. I thought of Cerulean Sphinx in a dedicated Blue/Black control deck with (gasp!) counterspells. Spawnbroker readied his Dizzy Spell and Imaginary Pet. All offbeat ideas, and all ideas I was prepared to make work.
+
+</div>
 
 Instead, you all let me off easy...
 

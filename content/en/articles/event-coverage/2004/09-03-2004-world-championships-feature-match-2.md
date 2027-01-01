@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/d0/26/d026db5f285f4a5dedec5d05f1927ce9f7bd3f8f7417f77aa01e00d6ea9579e8.jpg)
 
+<div class="drop-cap">
+
 While the United States has garnered most of the headlines over the first 10 years of Worlds, one cannot deny the tradition of excellence employed by the Dutch. Tom Van de Logt won the individual title in 2001. Jelger Wiegersma, Kamiel Cornelissen, and Jeroen Remie won this year's Pro Tour-Seattle. Noah Boeken, Bram Snepvangers, Frank Karsten, Victor van den Broek…these are names that ring through the Pro Tour's history.
+
+</div>
 
 This year, we've seen the beginning of a new chapter. At 15 years of age, Julien Nuijten came into this tournament armed with a prepubescent voice, a wicked 'do and the confidence of a champion. He was described repeatedly as seeming American in his willingness to trash-talk the more experienced players viciously and described by countrymen as an incredible talent. His future looked bright in light of his second-place finish at Nationals. The future, for both Julien and the Netherlands, is now.
 

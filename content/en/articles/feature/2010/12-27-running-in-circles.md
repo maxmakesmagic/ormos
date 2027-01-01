@@ -82,7 +82,11 @@ render_recovery: []
 
  
 
+<div class="drop-cap">
+
 When the *Scars of Mirrodin* design team first met, we discussed the goals for the set and block, and laid out the items that were expected to be in the final design. At that time, we already knew it would be Mirrodin against Phyrexia, that poison would return, and that artifacts would matter. When the set hit the printers, it contained Mirrodin throwbacks, Mirran cards, Phyrexian cards, poison, and tons of cards that made artifacts matter.
+
+</div>
 
 What transpired between those two endpoints was surprisingly complex—even with this specific vision, *Scars of Mirrodin* had more iteration and dead ends than any other design team I've been on. What follows is my attempt to describe just how much work goes into a set that never makes it onto a single printed card.
 

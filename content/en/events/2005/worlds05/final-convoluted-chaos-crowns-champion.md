@@ -306,7 +306,11 @@ render_recovery:
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/4b/48/4b48cdc1cb7afa684a816b698dffeb2bdd38eb12145a4833c519421fac498865.jpg"><br><i>Katsuhiro Mori wanted to complete the Japanese sweep.</i></td></tr></tbody></table>
 
+<div class="drop-cap">
+
 After five days and 26 rounds of competition, we're left with two men standing. Frank Karsten of the Netherlands continues his swath of destruction through opponents that face his Gifts/Dragons/Greater Good combo-control deck. One of four undefeated players on Day One, Karsten has now pushed that streak to 8-0, leaving two defeated Top 8 competitors in his path.
+
+</div>
 
 Facing him is Katsuhiro Mori, piloting the popular green-white Ghazi-Glare deck so many of the Japanese have had success with this week and hoping to cement a Japanese sweep of Teams, Player of the Year, and World Champion. These players have met twice already at this event as they battled their way to the Top 8. Karsten took the match in Extended, and Mori got the win in Booster Draft. They're 1-1 on the week, and whoever wins this one is taking home a giant pile of cash, Pro Tour fame, and the title of Best in the World. 
 

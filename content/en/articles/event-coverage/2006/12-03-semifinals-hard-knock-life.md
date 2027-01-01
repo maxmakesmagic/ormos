@@ -43,7 +43,11 @@ archive_source:
   sha256: 223617036a56050737322084a9c011583ee929e1c0a0bf0008634aa3660e9962
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Makihito asked 'high roll?' as the way to determine who would play first. He then proceeded to roll snake eyes, compared with Nassif's seven, a number that matches his total number of Pro Tour Top 8s. Nassif has been Player of the Year, but the title of World Champion has thus far eluded him.
+
+</div>
 
 Mihara is known as the designer of the CAL Solitary Confinement deck in Extended. He played it this weekend and went with [Dragonstorm](https://web.archive.org/web/20061203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonstorm) in Standard, citing the deck as being easy to play and explosive. Given that the deck has a mathematical chance of winning on the first turn, he's certainly not wrong there.
 

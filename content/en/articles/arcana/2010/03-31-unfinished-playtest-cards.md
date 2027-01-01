@@ -70,7 +70,11 @@ archive_source:
   sha256: e052fca68caa4e7f077c7ce9d2c7151c112272a2d855390783740a50cd48fe46
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Here at **Magic** Arcana Headquarters, we have vast stores of old promotional material and playtest cards that we dip into to provide you with joy on a daily basis. Today, though, we've got some playtest cards that you were never meant to see.
+
+</div>
 
 Based on certain textual clues, we think these were probably cards that had to be added to the playtest file before the design process had been completed. Enjoy!
 

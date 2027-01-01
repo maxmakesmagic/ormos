@@ -68,7 +68,11 @@ archive_source:
   sha256: ab861057dad7c2aba01de884f550854dd97626f1960e5f6eed33b5ea2a40147e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Come to Atlanta and witness the culmination of the *Theros* block at Pro Tour *Journey into Nyx*. Held May 16–18 at the Cobb Galleria Centre, the Pro Tour provides the opportunity for **Magic** fans to see the best players in the world up close and personal as they battle on the game's biggest stage. 
+
+</div>
 
 The hall layout for Pro Tour *Journey into Nyx* is configured both with a viewing area to watch the live video stream and with significantly more rail space in the main play area. This allows fans to be able to watch their favorite players every round, getting incredible access to see the full *Theros* block in action in both the *Theros* Block Constructed and *Theros*/*Born of the Gods*/*Journey into Nyx* Booster Draft formats. 
 

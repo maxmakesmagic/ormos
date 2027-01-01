@@ -70,7 +70,11 @@ archive_source:
   sha256: 266e164e8c1526d84a67772b84a5106e4e9febda1c16e15ff0897c4596009b9a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As you might expect, there will be tokens in *Mirrodin Besieged*. And sure enough, token cards will appear in packs. Well, some packs, anyway. The ones that don't have Rules Tip cards. Look, the point is that if you open a *Mirrodin Besieged* pack, you could be faced with this happy little face:
+
+</div>
 
   
 

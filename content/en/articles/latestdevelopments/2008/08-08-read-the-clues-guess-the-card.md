@@ -274,7 +274,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 In honor of Enemy Color Week, I'm going to give you a guessing game where all the answers are enemy color cards. In previous weeks, I have sometimes shown you a card, then shown you some of the development comments from our Multiverse database. But this week, there's a twist. I'm going to show you a mystery *Eventide* card's Multiverse comments, then have you use those clues to guess the mystery card.
+
+</div>
 
 Some of these will be easy, and others will be hard. Remember, cards change often during the development process, and even if the comments on a certain day say the card is a blue 2/2, it may have ended up printed as a blue-green 3/3. Many of the biggest card debates happen in development team meetings, and never make it into Multiverse comments at all. I'll omit some of the comments that would completely give away the mystery, and I'll omit some of the comments that discuss former designs deleted from these slots long ago.
 

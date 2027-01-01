@@ -90,7 +90,11 @@ render_recovery:
   - Thought Scour
   occurrences: 38
 ---
+<div class="drop-cap">
+
 Constructed can often be hard to get cards for, so to combat that I'm taking a look at Travis Woo's latest Standard deck, Izzet Blitz. [In this article](http://www.channelfireball.com/articles/woo-brews-izzet-blitz-updated-and-budgeted/), he talks about a budget version of the deck he's been playing, which you can assemble pretty easily. 
+
+</div>
 
  ![Nivix Cyclops](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Nivix%20Cyclops&options=) 
 

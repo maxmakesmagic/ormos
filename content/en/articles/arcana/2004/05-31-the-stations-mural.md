@@ -80,7 +80,11 @@ render_recovery: []
 ---
 ![Grinding Station](https://i.ormos.uk/79/6c/796c049add1273fb0062bc17dc4c8f7f011b23cefb0bd49cb852171bcb8cd26e.jpg)
 
+<div class="drop-cap">
+
 The four *Fifth Dawn* Stations, as seen in [Aaron Forsythe's article](/en/articles/latestdevelopments/2004/05-28-deus-ex-machina) on Friday, have art that lines up to form one long mural.
+
+</div>
 
 An interesting story behind the "Stations mural" is how it came to be painted by two different artists. When it was decided that the art for the Stations should connect up, there was no one artist at the time who was available to do four paintings. Steve Tappin and Greg Staples were both promised two cards from *Fifth Dawn*, and as it happened, **Magic** art director Jeremy Cranford knew they were good friends. Jeremy asked if they were willing to work together to create a giant "artifact machine," and they were game.
 

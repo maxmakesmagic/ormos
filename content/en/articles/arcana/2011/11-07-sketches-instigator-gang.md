@@ -81,7 +81,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome back to another edition of Sketches! Today we're looking at a card from *Innistrad* that changed a bit as it worked its way through the art process: Greg Staples's [Instigator Gang](https://web.archive.org/web/20111107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Instigator+Gang).
+
+</div>
 
 ### Artist Portfolio
 

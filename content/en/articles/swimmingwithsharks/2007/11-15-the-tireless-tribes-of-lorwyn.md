@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 12
 ---
+<div class="drop-cap">
+
 By now you probably know that *Lorwyn* Constructed play was designed with very definite, linear, *tribal* themes in mind. Each of the several tribes has a unique flavor, building power via synergies and raw numbers, each deck truly a more significant object than the sum of its component cards. While the past couple of weeks we have looked at a variety of largely non-thematic builds—from black-green midrange [Garruk Wildspeaker](https://web.archive.org/web/20071115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk+Wildspeaker), to big green-red [Garruk Wildspeaker](https://web.archive.org/web/20071115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk+Wildspeaker) + [Fertile Ground](https://web.archive.org/web/20071115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fertile+Ground), to the latest blue counterspell deck from Resident Genius control specialist Guillaume Wafo-Tapa—to date, Swimming With Sharks has touched only lightly on the tribal decks made possible by this great new set. This week, we correct that, and focus on the new set's local heroes, the tireless tribes of *Lorwyn*!
+
+</div>
 
 ### Goblins
 

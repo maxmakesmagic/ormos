@@ -526,7 +526,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Here are the solutions to [Monday's Magic: The Puzzling puzzles](/en/articles/feature/2006/06-05-magic-the-puzzling-dissension-edition).
+
+</div>
 
   
   

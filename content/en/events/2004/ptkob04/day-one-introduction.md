@@ -63,7 +63,11 @@ render_recovery:
   - Tooth and Nail
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Historically, the Japanese Pro Tour is always the least attended. Travel costs being what they are, it's difficult to justify the expense of a yearly jaunt to the Land of the Rising Sun. That means that this weekend's field is a scant two hundred and thirty-nine. Fifty-five of those are Japanese players. If Japan is up on its tech, this could be the year that Japan finds its first Pro Tour title.
+
+</div>
 
 *Mirrodin* Block Constructed looks like a fast-paced format. Everyone knew, going into this event, that Affinity was the deck to beat. However with the introduction of Arcbound Ravager in Darksteel things have gotten a lot scarier. With Disciple of the Vault and a lowly Ornithopter in play it's a short walk to drag your opponent from twenty to zero. Other decks are going to have to work hard to beat this powerhouse.
 

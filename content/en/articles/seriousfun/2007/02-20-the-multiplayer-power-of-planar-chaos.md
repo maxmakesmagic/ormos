@@ -1729,7 +1729,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Two weeks ago, I asked you to vote for the most powerful card in *Planar Chaos*. Many of you did - though interestingly enough, overall voting was down a little from *Time Spiral*. 
+
+</div>
 
 <figure class="card-frame"><a><img alt="Teferi, Mage of Zhalfir" src="https://i.ormos.uk/52/db/52dbc0083681609b1055797d2385b668984fc0fd060497641699a23feda88295.jpg"></a></figure>
 

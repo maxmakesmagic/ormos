@@ -80,7 +80,11 @@ archive_source:
   sha256: 62d373d2dcbb0582e339b881ce6caddcf54d3d3d14c5a2971da42a5bec4978bd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Right around the time of *Tempest* (1997), the powers that be realized that there were too many creature types in **Magic**. No, scratch that. This story begins a few sets earlier in *Homelands* (1995), the most maligned of **Magic** expansions. Right around the time of *Homelands*, the players realized that there were too many creature types in **Magic**, and the powers that be concurred. 
+
+</div>
 
 <table><tbody><tr><td><br><i>Goldilocks and the Floral Spuzzem? What is Beast Week coming to?</i></td></tr></tbody></table>
 

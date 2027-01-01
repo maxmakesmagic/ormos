@@ -1056,7 +1056,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Following is basically the scariest deck in the history of **Magic: The Gathering**:
+
+</div>
 
   
   

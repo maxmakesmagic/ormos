@@ -59,7 +59,11 @@ archive_source:
   sha256: e52d32975f8083da5c7cfbcf6f55611c0d13d703247dec285585fbf1b4fee960
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Chippy's **[Augur of Skulls](https://web.archive.org/web/20070525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Augur+of+Skulls)** from the *Future Sight* set. Enjoy.
+
+</div>
 
 ![Augur of Skulls (1280x1024)](https://i.ormos.uk/5f/ac/5fac33dca81430b9958a68cee724f44dbb79d1497cca9ae74c859d205604a742.jpg)
 

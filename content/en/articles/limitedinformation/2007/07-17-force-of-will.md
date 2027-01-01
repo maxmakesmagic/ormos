@@ -80,7 +80,11 @@ render_recovery: []
 > 
 > *Bearing this in mind, what would you say are the relative merits and pitfalls of sitting down to a draft with a strong plan (be it colour preferences or something more specific) before even looking at your boosters? Is the extra practice with a specific plan worth the potential train wreck if the cards don't pan out to allow it?"*
 
+<div class="drop-cap">
+
 This was an excellent question that Tim Willoughby, of coverage fame, posed to me last week. It linked hand in hand with my thoughts about what I had intended to write about. So much so, in fact, that I have deleted my initial introduction and used his email instead! Maybe because it reminds me so much of the essay questions I used to have to answer...
+
+</div>
 
 Brought back into light by the newest PT winners forcing Slivers, this is a draft theory of great depth. On the surface, it seems like it is an all-or-bust play. Given that so much of drafting hinges on your subjective reaction to the drafter on your right, the obvious conclusion is that forcing will only work if it does not conflict with the dominant player to your right.; if he is in the colours, or theme, and you are forcing, then you are, seemingly, doomed. This analysis is the simplest theory to apply to the various strategies of forcing. It will, taking into account slightly more complex factors, show you whether or not forcing a particular idea is something you might be interested in.
 

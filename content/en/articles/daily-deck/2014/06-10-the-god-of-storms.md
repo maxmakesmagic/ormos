@@ -106,7 +106,11 @@ render_recovery:
   - Negate
   occurrences: 37
 ---
+<div class="drop-cap">
+
 Purphoros demands devotion to red. As it turns out, so do many of the other gods on Theros. Keranos, God of Storms also takes advantage of devotion to red, giving a red devotion deck a heavy incentive to find as many red mana symbols on permanents as possible. 
+
+</div>
 
  ![Keranos, God of Storms](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Keranos,%20God%20of%20Storms&options=) 
 

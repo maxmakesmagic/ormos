@@ -73,7 +73,13 @@ render_recovery:
   - Duplicant
   occurrences: 29
 ---
-![](https://i.ormos.uk/e4/37/e437deadd4dc665a55e6e6943a9bbd4d221b19cbdbb28fa642b3abc39592d33c.jpg) Nassif has quietly become one of the most consistent players on the Pro Tour, with top finishes in Pro Tours, Grand Prix, and even a finals appearance in the last Masters. He had a Top 8 this season at New Orleans, and is looking to get another today. His opponent this round is Masashiro Kuroda, a top Japanese player who went undefeated yesterday. Unfortunately, Kuroda has had a trend in his career where he will go undefeated on day one of a major tournament, and then not do very well on the following today. Today, that trend has continued, as he is 2-3 on the day heading into this round. Unless he can return to yesterday's form, he'll have to deal with another event where he started off with a spectacular record but couldn't keep the momentum going.
+![](https://i.ormos.uk/e4/37/e437deadd4dc665a55e6e6943a9bbd4d221b19cbdbb28fa642b3abc39592d33c.jpg)
+
+<div class="drop-cap">
+
+Nassif has quietly become one of the most consistent players on the Pro Tour, with top finishes in Pro Tours, Grand Prix, and even a finals appearance in the last Masters. He had a Top 8 this season at New Orleans, and is looking to get another today. His opponent this round is Masashiro Kuroda, a top Japanese player who went undefeated yesterday. Unfortunately, Kuroda has had a trend in his career where he will go undefeated on day one of a major tournament, and then not do very well on the following today. Today, that trend has continued, as he is 2-3 on the day heading into this round. Unless he can return to yesterday's form, he'll have to deal with another event where he started off with a spectacular record but couldn't keep the momentum going.
+
+</div>
 
 ### Game 1
 

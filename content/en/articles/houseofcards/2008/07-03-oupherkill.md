@@ -885,7 +885,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Howdy, all! It's that time of year again. We're nearing the halfway point of the *Eventide* preview season and I have to say it's about time we previewed an Ouphe. The bar has been set pretty high after *Shadowmoor* brought us a pair of nice utility Ouphes, the card-drawing Dusk Urchins and the life-gaining and pun-loving Kitchen Finks. Joining Spellwild Ouphe as Ouphes who don't particularly care about the activated abilities of artifacts (ignoring for now the Brownie defectors), these new tribe members showed that just because your creature type sounds incredibly silly doesn't mean you can lay the beats and provide hours of entertainment for the whole family. (I guess Tarmogoyf already proved that.) Like Dusk Urchins and Kitchen Finks, my preview card expands our definition of what an Ouphe can do. I've never seen an Ouphe like this before:
+
+</div>
 
 ![Gilder Bairn](https://i.ormos.uk/a0/11/a0113e5ea68ff104ca63671f1d58ab683bb364454a62f805bc2d0c21bcc26f2a.jpg "Gilder Bairn")
 

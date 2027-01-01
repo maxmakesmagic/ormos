@@ -894,7 +894,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 One of the elements of deck design that is talked about almost not at all, despite being a key element of multiple tournament winning designs, is the idea of choosing your creatures based on the format's *high-water mark*. Typically we focus on only two elements of creature efficiency: power-to-mana cost ratio and the arbitrary notion of whether or not a creature has a ridiculous ability (or just a pretty good ability for its mana cost)… but creature valuation does not end with these two values. In many constructed formats, we can point to a particular number, say two or three, with the knowledge that *that* number represents the amount of damage done by the default (generally Red) removal spell of a particular class. 
+
+</div>
 
 ![](https://i.ormos.uk/e5/c5/e5c5688580982c2a778273d6c72489ae8ff3740712b81c9d9ebd665438095813.jpg)
 

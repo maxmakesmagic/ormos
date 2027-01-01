@@ -88,7 +88,11 @@ Grand Arbiter Admits Wrongdoing
 
 Scandal May Damage Azorius Bid for Greater Powers
 
+<div class="drop-cap">
+
 Civilization brings us a lot of excellent things. Agriculture. Art. Web browsers! But sometimes civilization can spin out of control, turning good people away from simpler virtues. Today we take a look at a creature type that is all about weaving magic that's the perfect remedy for the ills of the overcivilized: a magic of unrefined emotions, primordial forces, and individual prerogative.
+
+</div>
 
 ### Shamans are Mages
 

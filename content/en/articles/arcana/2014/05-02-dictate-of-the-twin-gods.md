@@ -85,7 +85,11 @@ render_recovery:
   - Dictate of the Twin Gods
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Siblings can be a royal, or in this case, godly, pain in the butt. Am I right? I've got five siblings and they can drive me crazy. However, that being said–none of them are deities and none of them are part horse (or bull).
+
+</div>
 
 Iroas and Mogis are as different in appearance as they are in personality. In the launch promo you can get if you go to your local game store (while supplies last) you get an awesome look at the two twins having a bit of a disagreement.
 

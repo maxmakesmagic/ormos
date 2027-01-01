@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
+<div class="drop-cap">
+
 This week we are going to look at the [last three Pro Tour Qualifiers](https://web.archive.org/web/20110203000000/https://magic.wizards.com/en/events/coverage/pro-tour-nagoya-qualifier-season-top-8-extended-deck-lists) posted here on **MagicTheGathering.com**. 
+
+</div>
 
 As with the season as a whole, all different kinds of decks won PTQs, lots more made Top 8 ... and Faeries remained the most popular and successful archetype overall.
 

@@ -47,7 +47,11 @@ render_recovery: []
 
 ![Ben Seck](https://i.ormos.uk/3f/e1/3fe19ac44d412c6df20b796f8a02cddb1784a850ccde3587d54ccd22f0998dd2.jpg)
 
+<div class="drop-cap">
+
 Both players were 5-0 at this point. Seck was sitting to Fabiano's right in the [draft](/en/articles/event-coverage/2004/05-14-draft-2-report-ben-seck), and both had great decks. They had looked through each other's decks prior to the match, and Seck believe Gerard to be a significant favorite.
+
+</div>
 
 ### Game 1
 

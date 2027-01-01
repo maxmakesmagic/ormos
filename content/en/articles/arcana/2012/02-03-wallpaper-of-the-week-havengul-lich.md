@@ -71,7 +71,11 @@ archive_source:
   sha256: 023ddbdf18ea2d0b79ed6759c34e9734f7d0c36a38b7f168e6fc459836e9c71b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features James Ryman's undead [Havengul Lich](https://web.archive.org/web/20120203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Havengul+Lich), from *[Dark Ascension](https://web.archive.org/web/20120203000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/darkascension)*. And we'd like to call your attention to the new wallpapers dimensions we're offering! The new ones are 1920x1080 (which is widescreen and will also work for 1366x768), 1024x1024 (for iPad), and 851x315, for Facebook covers. That's for those of you that have switched to the Facebook timeline look! Enjoy.
+
+</div>
 
 <table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/1d/d4/1dd42d679d724feb98eaf8f02da63915845425f942d466f96cb366976acb97ba.jpg">&#10;							<img alt="Havengul Lich" src="https://i.ormos.uk/b9/ee/b9ee786c370307ae2a403d78fcc9b99d6e7e079849ec6e9aa565553a321fc165.jpg"></a>&#10;					</td>&#10;					<td> </td>&#10;					<td><div><div><img alt="Havengul Lich" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Havengul+Lich"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 

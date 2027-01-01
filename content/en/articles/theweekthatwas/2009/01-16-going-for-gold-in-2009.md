@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Looking back to the end of 2008, one of the most anticipated tournaments at the World Championships in Memphis was the Win Gold tournament which awarded the winner—and only the winner—$10,000 in solid gold. The gold was on display throughout the event waiting for qualified competitors to sort out who would be going home with the bounty via a Sealed Deck tournament with a Top 8 booster draft on Sunday. 
+
+</div>
 
 ![](https://i.ormos.uk/1d/02/1d021d46a51e64160d4c3040b3750ab5694cfd32ec0191ba633aee38f826b1a4.jpg)  
 

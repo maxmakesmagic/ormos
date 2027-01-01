@@ -76,7 +76,11 @@ archive_source:
   sha256: 20a8abca15ebe293d93a32810418ee1207d0f509700a3101f6bf527fe038e1cb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 [Four weeks ago](/en/articles/seriousfun/2006/02-07-hail-hail-the-gangs-all-here), this column took on the topic of "ganging up" in free-for-all formats. The feedback from that article led to an article [two weeks ago](https://web.archive.org/web/20060307000000/https://magic.wizards.com/en/articles/archive/serious-fun/end-alpha-2006-02-21) on a special case many readers brought up – when the ganging happens toward a perceived "best player".
+
+</div>
 
 As I stated back then, tagging the "best player" is often a sign of good decision-making. Yes, it can be taken too far – but players in most group play situations are like a wolf pack, and the alpha is always going to be fending off challenges. You can't become #1 without knocking out #1.
 

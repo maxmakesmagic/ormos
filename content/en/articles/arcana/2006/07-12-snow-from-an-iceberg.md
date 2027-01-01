@@ -203,7 +203,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Rimefeather Owl" src="https://i.ormos.uk/83/89/83896de8dbf25e5f714110d373a24b9f39d33035113513e41806d491b29fe72e.jpg"></a></figure>
 
+<div class="drop-cap">
+
 Rimefeather Owl, one of the giants of the *Coldsnap* prerelease weekend, has the ability to make permanents snow—that is, to give those permanents the supertype “snow,” with ice counters. The idea is to spread around more snow permanents to pump the Owl's power and toughness.
+
+</div>
 
 But, dear Johnnies, there are other uses.
 

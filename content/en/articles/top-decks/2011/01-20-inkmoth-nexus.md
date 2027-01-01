@@ -153,7 +153,11 @@ render_recovery:
   - Trinket Mage
   occurrences: 125
 ---
+<div class="drop-cap">
+
 Top Decks only has one official preview for *Mirrodin Besieged*, but it *is* a doozy. I present to you: Inkmoth Nexus!
+
+</div>
 
   
 

@@ -260,7 +260,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 I went to the *Eventide* Prerelease this weekend, and this set seems pretty cool. To get a sense of how I feel about the format, on Saturday I played in a Prerelease flight at 9 a.m. and then drafted until 1 a.m. Then I spent most of Sunday drafting.
+
+</div>
 
 I am preparing for [Grand Prix–Madrid](/en/events/2007/madrid08/tournament-information-side-events-entertainment-travel-information-contact) and [U.S. Nationals](https://web.archive.org/web/20080419105351/http://www.wizards.com/default.asp?x=events/nationals/us08) right now, so I have a bit of extra motivation to get a ton of practice drafting *Shadowmoor* / *Shadowmoor* / *Eventide*, but upcoming tournaments aside, I've cleared my schedule so that I'll be able to draft after work every night this week.
 

@@ -94,7 +94,11 @@ archive_source:
   sha256: b4a60343a0af8676fbbd589b79995dada74e26b08e3d40686d3a85ea41150939
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We've launched a [new store locator](https://web.archive.org/web/20120606000000/http://locator.wizards.com/). It's a completely free map tool to help players find both events and Wizards Play Network locations! The store locator is now translated into all eleven languages we support, but it's also now available for your mobile device.
+
+</div>
 
 When you pull up the store locator you'll be greeted with a window like this:
 

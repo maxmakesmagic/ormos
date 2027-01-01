@@ -342,7 +342,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/f0/bf/f0bf2ca3dda5585f7893ab527c830d6c185892165c98b2683eababb3eaf92c44.jpg)
 
+<div class="drop-cap">
+
 With wins in [Kuala Lumpur](/en/events/2008/ptkl08/the-magic-is-back) (Jon Finkel), [Hollywood](/en/events/2008/pthol08/gindy-puts-name-in-lights) (Charles Gindy), and most recently [Berlin](/en/events/2008/ptber08/lsv-elves-equals-champion) (Luis Scott-Vargas), the good old U.S. of A. was mere inches from closing out every Pro Tour win in 2008.
+
+</div>
 
 In the team event, the American trio led by U.S. National Champion Michael Jacob did their job, with Pro Tour superstar Paul Cheon and Sam Black knocking down all necessary pins to emerge team champions. The U.S. were once again at the top of the teams.
 

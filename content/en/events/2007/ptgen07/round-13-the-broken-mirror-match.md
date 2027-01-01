@@ -96,7 +96,11 @@ render_recovery:
 ---
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/17/09/17099cc4ac8d40db224ddc2982ac2c42dd7081e90b5ec9cde865fb78ba4eabe9.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Quentin Martin and Osyp Lebedowicz appear to be up to no funny business… at the moment.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
+<div class="drop-cap">
+
 Both Quentin Martin and Osyp Lebedowicz are known on the Tour for their tall tales, and both players have found themselves in the final draft of the day with just 3 losses, meaning that 3 wins, or perhaps 2 wins and a draw, will see them into the top eight. I sat down to cover the match to ensure that you heard it exactly how it went down.
+
+</div>
 
 Each player went with the blue-white archetype in the final draft of the day, but it was Quentin's deck that was particularly interesting, as it was a straight blue-white Sliver deck, with some potentially very powerful control elements, and a milling strategy in the board for slow matchups. Quentin had expressed thoughts before the draft that he quite liked 'niche' deck types, and that Slivers was good enough to almost have broken out from that mould. Having been a little greedy taking Pulmonic Sliver 2nd over Temporal Isolation, and Watcher Sliver 4th in the first pack, he had been paid off fairly well, with such solid inclusions as Telekinetic Sliver and Quilled Sliver, though there was a disappointing lack of Sinew Slivers for the Englishman in pack 3.
 

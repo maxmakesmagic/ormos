@@ -1183,7 +1183,11 @@ render_recovery:
   - Ertai
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome to the ***Magic** 2011* Red Carpet Show where we take a look at what all the colors will be wearing this weekend at the [M11 Prerelease](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) galas taking place all across the globe. The [Visual Spoiler](https://web.archive.org/web/20101123235445/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/magic2011/spoiler) for the entire set has been posted since Wednesday—and if you have not looked at this handy playbill then you should check it out now. 
+
+</div>
 
 ### White
 

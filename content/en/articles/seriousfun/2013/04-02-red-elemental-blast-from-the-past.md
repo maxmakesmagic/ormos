@@ -130,7 +130,11 @@ render_recovery:
   - Revenge of the Hunted
   occurrences: 108
 ---
+<div class="drop-cap">
+
 Rather than spend my first article with a long, boring introduction, I thought the best way to introduce myself is to give you an idea of one kind **Magic** I love to play. Get ready; this game's a doozy! 
+
+</div>
 
 There were six of us there that night. Six players is just about the worst number there is for multiplayer games. I think seven is the worst, but six is pretty bad. With six players, you end up spending so much time waiting for your turn to happen that the game tends to lose its luster quickly. You can't break into two groups, since three-player games don't tend to be a lot of fun, either, so you are a little stuck.
 

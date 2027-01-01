@@ -99,7 +99,11 @@ render_recovery:
   - Rain of Tears
   occurrences: 45
 ---
+<div class="drop-cap">
+
 Recently, osmanozguney finished 3–1 in a Modern Daily event with a black-green aggro deck with Death's Shadow that used Dark Confidant, Overgrown Tomb, fetch lands, Putrid Leech, Thoughtseize, and Dismember to pay life to make it big early in the game. 
+
+</div>
 
  ![Varolz, the Scar-Striped](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Varolz,%20the%20Scar-Striped&options=) 
 

@@ -60,7 +60,11 @@ archive_source:
   sha256: d971f115a0f3de5f98d28945d72af46f206fa5602185df39719f9cf2ac5c119c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is *Judgment's* **[Dwarven Bloodboiler](https://web.archive.org/web/20051125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dwarven+Bloodboiler)** by Arnie Swekel. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/95/cf/95cf9a5633a5e723c8e46e034e91065fdead0f5275c78293d17617a4ddd422cc.jpg)
 

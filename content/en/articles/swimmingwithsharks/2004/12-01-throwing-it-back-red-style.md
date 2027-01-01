@@ -592,7 +592,11 @@ render_recovery:
 
 <table><tbody><tr><td><img alt="Shuhei Nakamura, PT Columbus '04" src="https://i.ormos.uk/78/35/7835bc15ffa5de44e2b42b3affb02434347ec1b6242e1ba0eddcad044deb85ff.jpg"><br><i>Shuhei Nakamura, PT Columbus '04</i></td></tr></tbody></table>
 
+<div class="drop-cap">
+
 Today we take for granted decks like the one Shuhei Nakamura used to make Top 8 at [PT Columbus](/en/events/2004/ptcol05/canali-crushes-columbus); mono-red beatdown decks with a ton of one-drops, a little utility, and a healthy amount of burn. But once upon a time, the principles that his deck were built upon were not only brand new, but actually scoffed at by most of **Magic**'s Internet theorists. "It was just a lucky finish," said some. "I don't know how this deck wins," commented others. "Isn't it a bit outclassed?" asked most of the rest. But no matter what anyone said, a select group of faithful -- or perhaps those just a little ahead of the curve -- embraced a humble, even confusing, deck with entirely the wrong name, and helped change **Magic** forever.
+
+</div>
 
 It all started at a PTQ in Atlanta, during the first high point of Necropotence's long and decorated history. An odd looking deck with some atrocious synergies made us re-think how **Magic** is played, how we should put together decks, and when a game begins.
 

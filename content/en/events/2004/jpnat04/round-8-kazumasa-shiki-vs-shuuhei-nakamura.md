@@ -77,7 +77,13 @@ render_recovery:
   - Goblin Replica
   occurrences: 28
 ---
-![](https://i.ormos.uk/00/a7/00a72815d3c4fe5c1834c2fcc3f0bb6ebc8f2e857eec3491298b4df2405401c5.jpg) Shiki and Nakamura are the only two players without a loss in this tournament, and after this match only one of them will remain undefeated. Shiki hopes it's him; otherwise he'll have to take off his shirt that proclaims "Undefeated". Much has been made of Shiki's incredible accomplishments this season, which makes this match against veteran Shuuhei Nakamura all the more interesting. Nakamura certainly has the edge when it comes to experience, but Shiki has shown that he is able to put up solid finishes under pressure.
+![](https://i.ormos.uk/00/a7/00a72815d3c4fe5c1834c2fcc3f0bb6ebc8f2e857eec3491298b4df2405401c5.jpg)
+
+<div class="drop-cap">
+
+Shiki and Nakamura are the only two players without a loss in this tournament, and after this match only one of them will remain undefeated. Shiki hopes it's him; otherwise he'll have to take off his shirt that proclaims "Undefeated". Much has been made of Shiki's incredible accomplishments this season, which makes this match against veteran Shuuhei Nakamura all the more interesting. Nakamura certainly has the edge when it comes to experience, but Shiki has shown that he is able to put up solid finishes under pressure.
+
+</div>
 
 ### Game 1
 

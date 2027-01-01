@@ -43,7 +43,11 @@ archive_source:
   sha256: 248c786c83ca0d5260b2364bd1330d674527e085c34b50c8e3e903bfd9e90d04
 render_recovery: []
 ---
+<div class="drop-cap">
+
 After long and tiring battles, we come to this final round of Day One. Both teams have done well so far, the only two teams left who haven't suffered a loss. Yet they're both itching for something a little more: the right to be declared the undefeated team on this first day of Pro Tour-Charleston. ![](https://i.ormos.uk/37/75/3775ea251dcb64c4bbf66f1130f82b7c79068021ed8a846952a6e1abb23ce025.jpg)*Ichirou, Shu, and Shuhei wanted to be the sole undefeated team.*
+
+</div>
 
 Double SHU Desu is a Japanese team hailing from the Tokyo region. Their name, I'm told by Japanese reporter Keita Mori, means "We are two Shu's." Opposing their quest for flawless victory is one Slumpbusters, from Ohio, USA.
 

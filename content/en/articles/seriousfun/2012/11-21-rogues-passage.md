@@ -68,7 +68,11 @@ archive_source:
   sha256: ec7bf53df01f9e13148a7b542f01d3a819041a392f88bfde54fdfba9d7aa6f1c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Tanek awoke lying shirtless on his back. The smoke-masked sun was already high in the sky, and the exhaust pipe next to him blasted a long jet of steam.
+
+</div>
 
   
 

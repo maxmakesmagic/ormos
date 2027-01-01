@@ -75,7 +75,11 @@ archive_source:
   sha256: 5b9eb85bc6e13deacdf8302b0e3a3f87cb6e16f0235545461dee0c2b9292a911
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Since I started writing this column, I've enjoyed the opportunities I've had to communicate with the fine people who create the visuals for the **Magic** universe. As an old-school player who first picked up a *Revised* starter almost eight years ago, I really wanted to interview the artists who worked on the iconic pieces that started me on the game. Unfortunately, old-school **Magic** artists who still illustrate cards for the game are a dying breed. So, needless to say, I jumped at the opportunity to interview Mark Tedin at Worlds in Sydney, Australia, a few months back. Mark has been with the game from the start and is the man behind such classics as [Juzam Djinn](https://web.archive.org/web/20021104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juzam+Djinn) and [Lord of the Pit](https://web.archive.org/web/20021104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+the+Pit), as well as new, memorable pieces like [Phyrexian Colossus](https://web.archive.org/web/20021104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Colossus) and [Scalpelexis](https://web.archive.org/web/20021104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scalpelexis). As this was a special interview, I decided to change the format a little and just let the tape run so that I could transcribe word for word what Mark said.
+
+</div>
 
 **Wachter:** What first got you into art?
 

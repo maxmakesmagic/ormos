@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome to my final appearance as the Building on a Budget columnist. Yes, it saddens me to leave like this, but fear not… a column named “Building on a Budget” will return next week with a new author at the helm. 
+
+</div>
 
 I want to take a moment to thank all of my fans and loyal readers. You guys have consistently made this column one of the most popular on the site, and for that I am grateful. I am glad to have been able to help the budget-minded player out. At one point I might have believed in the myth of needing money in order to compete, but looking back at the near 100 deck lists that I have written about in this column over the course of two years, the evidence clearly states otherwise. 
 

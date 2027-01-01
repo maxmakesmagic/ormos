@@ -71,7 +71,11 @@ archive_source:
   sha256: 11d13d882da712de6d0a3737b3ec79f6457512ab2e251991b49c0152161c2840
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's Thursday, which means that tomorrow is Friday. And *that* means that tomorrow night is [Friday Night **Magic**](/en/articles/event-coverage/undated/friday-night-magic-6)! And since it's the first Friday in October, there's a new card being given out at FNM. Check it!
+
+</div>
 
 ![Contagion Clasp](https://i.ormos.uk/94/45/944575d6b5bcec7b9672feecc02e5e09d7f82ab8db54b747f60722cd21bb63fa.jpg "Contagion Clasp")
 

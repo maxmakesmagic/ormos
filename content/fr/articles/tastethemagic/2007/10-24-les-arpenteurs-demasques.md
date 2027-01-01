@@ -92,7 +92,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Nous avonscréé un [mini-site](https://web.archive.org/web/20071222190932/http://www.wizards.com/default.asp?x=magic/planeswalkers/home) complet consacré aux cinq arpenteurs de *Lorwyn*, mais nous ne savons pratiquement rien à leur sujet. Vous les connaissez peut-être de réputation, quand vos amis vous ont régalé en vous contant leurs exploits pendant des combats farouches. Vous en avez peut-être même invoqué un ou deux — et vous les avez regardés balancer de la magie sur votre ennemi commun avant de disparaître pour s'en retourner sur le plan d'où ils venaient. Mais en fait, en y réfléchissant bien, nous ne connaissons ces gens que de vue. Ils ne restent jamais dans le coin pour prendre un café et papoter, et ils ne répondent jamais à vos emails. Ce sont de parfaits étrangers.
+
+</div>
 
 Aujourd'hui, nous allons commencer à changer tout ça..
 

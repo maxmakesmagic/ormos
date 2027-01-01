@@ -80,7 +80,11 @@ render_recovery:
   - Rally the Righteous
   occurrences: 51
 ---
+<div class="drop-cap">
+
 Night and day. North and South. The dispositions of these two players could not be more different. American champion Antonino De Rosa came into the draft knowing the road Takuma Morofuji would walk down. Without exception, every Japanese draft put Morofuji into the omnipresent Boros aggro archetype.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/c3/1d/c31d3326719cff8553a8660649e3399320aff7329dca0f792ff8ecca1e676f29.jpg"></div><div><i>The two national champions sat with the team championship in the balance.</i></div></td></tr></tbody></table>
 

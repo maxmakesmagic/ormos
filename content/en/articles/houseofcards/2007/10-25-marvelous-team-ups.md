@@ -93,7 +93,11 @@ render_recovery:
   - 套牌列表
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Greetings monoplanar mages, and welcome to Planeswalker Week! Among the first *Lorwyn* cards revealed on this site, these plucky and highly coordinated little fighters—er, I mean, these powerful beings—can hop from one plane of the multiverse to the next, either at will or willy-nilly, depending. If it struck their respective fancies, they could have breakfast in Ulgrotha, lunch in Mirrodin, and dinner in Kamigawa—I hear the [Shell of the Last Kappa](https://web.archive.org/web/20071025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shell+of+the+Last+Kappa) is delicious. They could spend their winters enjoying the sun, sand, and sacred mesas of southern Dominaria; their summers luxuriating in the ridiculously overcosted resorts of Mercadia; and their yearly two weeks of vacation in, I don't know, the streets of Ravnica. Basically, they can choose their own Extended. It's a pretty sweet gig if you can get it.
+
+</div>
 
 ![Mirrodin's Ancient Den, Mercadian Masques' High Market, and Ravnica's Island](https://i.ormos.uk/f8/86/f886ef6e933a1320ac3fbc2da9be3d706440b0dd7fef31baadae1962f0ac6dea.jpg)
 

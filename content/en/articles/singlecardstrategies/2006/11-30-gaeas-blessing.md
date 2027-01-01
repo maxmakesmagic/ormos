@@ -852,7 +852,11 @@ render_recovery:
 
 <figure class="card-frame"><img src="https://i.ormos.uk/d7/99/d799843a953db2f3452b3e41d8a49cab08f4c09f3ccf639a2adc6e41f4bf9a03.jpg"></figure>
 
+<div class="drop-cap">
+
 Last week, I looked at all that could be accomplished with Locket of Yesterdays. Wizards has really outdone themselves with *Time Spiral*. I know that I've said it before, but I'll say it again, I didn't think that anything that Wizards could do would be able to match what they accomplished with *Ravnica*. I was wrong. It's been so exciting going over all of the new cards these last few weeks, but I've been most especially looking forward (and backward) to this week's article on one of my favorite cards of all time, Gaea's Blessing.
+
+</div>
 
 I remember when I first saw Gaea's Blessing. I was already in a kind of awe over the card. I know that if I had been designing cards, I don't think I would have even thought to go so far as include every little bit of text that was included. Just the recycling element to Gaea's Blessing was exciting to me, but they had to go and include another full line of text at the end! Wow!
 

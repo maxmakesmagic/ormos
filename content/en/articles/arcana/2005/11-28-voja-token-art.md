@@ -79,7 +79,11 @@ archive_source:
   sha256: 26d4151e37f93046ca1b4a053f4ffaccef3853f120c0540f793125f8c2e02e03
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The *Ravnica* legend **[Tolsimir Wolfblood](https://web.archive.org/web/20051128000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolsimir+Wolfblood)** can tap to put his faithful friend, the intelligent wolf Voja, into play, and grants the token a +2/+2 bonus to boot.
+
+</div>
 
 As with any other card that creates tokens, art was commissioned for the Voja token for ***Magic** Online*.
 

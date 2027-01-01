@@ -78,7 +78,11 @@ render_recovery:
   - send in your question now
   occurrences: 1
 ---
+<div class="drop-cap">
+
 When is a Thursday not just a Thursday? When it's new feature Thursday! Get ready to count to two—that's right, all the way to the big deuce—because we here at **magicthegathering.com** have two new regular features to announce to expand our site and our focus on the world of **Magic**. 
+
+</div>
 
 ### New Feature #1: Ask the Pro
 

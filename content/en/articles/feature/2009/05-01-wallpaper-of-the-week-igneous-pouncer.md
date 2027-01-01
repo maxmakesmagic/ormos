@@ -60,7 +60,11 @@ archive_source:
   sha256: 7044c594cee25cfed843eaf5e8c4eb31b190fe37358127ac22810d08205d7fd7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Chippy's [Igneous Pouncer](https://web.archive.org/web/20090501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Igneous+Pouncer) from *Alara Reborn*. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/87/f8/87f8dfe8c57857e4bb8d2d7f88c3ec5e9c1e2fac6317f8b797cee062be860be6.jpg)
 

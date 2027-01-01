@@ -106,7 +106,11 @@ render_recovery:
   - Witchbane Orb
   occurrences: 45
 ---
+<div class="drop-cap">
+
 Finding new and exciting lists along a stretch where there is no rotation or bannings can often be quite the chore. The first few weeks are easy, but then you begin to get a lot of repeats entering the mix. Of course, avoiding talking about those repeats is usually a good move, as people want to see new and exciting stuff. That said, just because an archetype shows up twice does not mean there is nothing to be learned, nor that the brewer did not come up with some cool technology of his or her own. After all, Standard only contains so many cards, so some things are bound to pop up in more than one place.
+
+</div>
 
  ![Tezzeret, Agent of Bolas](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Tezzeret,%20Agent%20of%20Bolas&options=) 
 

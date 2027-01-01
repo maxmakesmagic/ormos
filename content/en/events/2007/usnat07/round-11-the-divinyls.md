@@ -70,7 +70,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/5e/21/5e21dbac48050a60ea47e990c9bf709cdae29a35a1e88134c692be5a9276a0fc.jpg">&#10;      </div>&#10;      <div>&#10;        <i>The 9-1s go head to head.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 This is it, the battle for sole leadership of the standings. In one corner, we have Thomas Drake. If Thomas was a rookie to the Feature Match area a few hours ago, having three consecutive feature matches should make him a grizzled vet by now. Staring him down from across the table is Steve Sadin. Steve is rocking his second constructed choice for the tournament after a… let's just say "mishap" with his first choice. Standard aside, Steve went on an amazing 7-0 tear in the Limited portion of the event to end up where he is now.
+
+</div>
 
 Both players featured versions of the Blink decks that have been so popular this weekend. Thomas is running the sporty blue-white-red Touch-Blink version, while Steve is running the more conservative and fuel-efficient blue-white-green version.
 

@@ -77,7 +77,11 @@ render_recovery:
   - Plains
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Let's talk for a moment about basic lands. It will surely come as no surprise that *Zendikar* (the next large expansion set, which has prereleases on September 26-27 and previews here on **magicthegathering.com** starting on September 7) has them. If, for example, you were to open a *Zendikar* Intro Pack, you might well find these two Plains cards.
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/84/cf/84cfce3afbed9d946b204bb5b4f48dd93cda98bcc86625b203978865e7f9789f.jpg">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/fb/86/fb86f1fd7c393ffbe006a9ba2f51bbd82cf110f601f7ffeef3f831b7bd481aa3.jpg">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

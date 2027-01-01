@@ -113,7 +113,11 @@ render_recovery:
   - Thoughtseize
   occurrences: 46
 ---
+<div class="drop-cap">
+
 Ever since Bronson Magnan won [Grand Prix Lincoln](/en/events/2012/gplin12/bronson-magnan-grand-prix-lincoln-champion) with Life from the Loam/Seismic Assault, it has remained a fringe deck in Modern. With Deathrite Shaman gone, graveyard strategies are a little safer, so it wouldn't surprise me if a Loam-based strategy got more popular. 
+
+</div>
 
  ![Life from the Loam](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Life%20from%20the%20Loam&options=) 
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: d4414e12932fcfe647847ed1d4e9b34aee85cc8d3feaebd89e4e8bfcedf843fb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 While at first glance it may seem like there are only four possible decks to draft in triple *Ravnica*, the format is actually much more diverse than that. Here's a rundown of some of the major strategies that players pursued during Thursday's draft portion here at Worlds:
+
+</div>
 
  
 

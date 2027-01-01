@@ -92,7 +92,11 @@ render_recovery:
   - Iron-Barb Hellion
   occurrences: 3
 ---
+<div class="drop-cap">
+
 We hope you've already checked out Mark Rosewater's [preview article](/en/articles/makingmagic/2006/01-09-if-you-guild-it-they-will-come) for today, which shows off **Ulasht, the Hate Seed**. 
+
+</div>
 
 Ulasht, a legendary hydra who inhabits ruined areas of Ravnica, is revered by the [Gruul](https://web.archive.org/web/20120819071212/http://www.wizards.com/Magic/TCG/Article.aspx?x=magic/guildpact/gruul) as a symbol of ultimate anarchy. Hydra creatures in **Magic** often grow and shrink as they gain or lose heads, and Ulasht is no exception. Furthermore, as you can see in the art by Nottsuo, each of its heads ends in a chaotic mass of tentacles:
 

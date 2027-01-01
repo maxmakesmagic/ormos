@@ -125,7 +125,11 @@ archive_source:
 ---
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krenko%2C+Mob+Boss)](https://web.archive.org/web/20120718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krenko%2C+Mob+Boss)
 
+<div class="drop-cap">
+
 Krenko had a strong stomach from a childhood of eating out of gutters, but Mr. Taz made him uneasy. This was the third time they'd met to discuss business, and Taz's strange appearance was always the same. He *looked* human, but his face fit too loosely on his skull, and his skin didn't seem attached to his skeleton. When Krenko thought about it too hard, he could imagine Taz's entire epidermis slithering off and sliding down into a fleshy puddle around his feet.
+
+</div>
 
 "How is your lamb, Mr. Krenko?" Taz asked. They were in a smoky pub near the Smelting District—Taz's choice. Not in bloodwitch territory, but just by a smidge. This was good because Krenko despised the Rakdos thugs. Too unpredictable, and not in the way Krenko liked.
 

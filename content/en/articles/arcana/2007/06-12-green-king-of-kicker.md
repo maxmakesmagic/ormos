@@ -155,7 +155,11 @@ render_recovery:
   - Molten Disaster
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Green got the lion's share of the kicker mechanic in *Time Spiral* Block. Kicker naturally harmonizes with a color that celebrates the "the more the better" philosophy.
+
+</div>
 
 Two of the three of *Time Spiral's* "timeshifted" cards with kicker are green: [Thornscape Battlemage](https://web.archive.org/web/20070612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thornscape+Battlemage) and [Verdeloth the Ancient](https://web.archive.org/web/20070612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdeloth+the+Ancient). Both show off green's mana capabilities well, both in terms of multi-color access and straight-up enormous amounts of mana.
 

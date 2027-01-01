@@ -580,7 +580,13 @@ render_recovery:
   - Krosan Tusker
   occurrences: 1
 ---
-![](https://i.ormos.uk/0a/4c/0a4cfa643cfe3e3df318d26f705e7e791ae48fae5a7a2d210ab227761d3f9546.jpg) The Rock came into the recent [Pro Tour Columbus](/en/events/2004/ptcol05/canali-crushes-columbus) as the unconditional leader in terms of popularity. With over 60 representatives, The Rock made up more than 20% of the field... yet not a one made Top 8 in a tournament that boasted *eight different archetypes*.
+![](https://i.ormos.uk/0a/4c/0a4cfa643cfe3e3df318d26f705e7e791ae48fae5a7a2d210ab227761d3f9546.jpg)
+
+<div class="drop-cap">
+
+The Rock came into the recent [Pro Tour Columbus](/en/events/2004/ptcol05/canali-crushes-columbus) as the unconditional leader in terms of popularity. With over 60 representatives, The Rock made up more than 20% of the field... yet not a one made Top 8 in a tournament that boasted *eight different archetypes*.
+
+</div>
 
 Now for players interested in statistical performance, this should tell you that the “[noblest deck](/en/events/2004/ptcol05/live-coverage-of-2005-pro-tour-columbus-49)” fared pretty badly, but I am pretty sure that regardless of the numbers, the Pro Tour aspirants out there will reclaim their love for The Rock once the Extended PTQ season hits. Over the past three years, The Rock has gone from a 100% rogue choice to a deck that every team has to prepare for. 
 

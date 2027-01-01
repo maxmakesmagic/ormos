@@ -80,7 +80,11 @@ archive_source:
   sha256: 7eee812eb2a152be098fe7a898a085dc4bd3f562c68a61af46dcbc08764ec792
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Astute readers of this column have no doubt noticed patterns in the way I've broken down different game situations and the advice I've given. **Magic** is a game with limitless possibilities and strategic depth, but the same basic principles can guide you through those situations. Your goal is victory, and with that goal in mind each decision comes down to evaluating how each possibility changes the course of the game and your probability of winning in each possible future. There are some staple tricks that reliably help assist that cause, like noting cases in which you always win or always lose no matter what you do. Today, I want to take a step back and take a look at the concept of risk, because I think it is a piece of that puzzle that it helps to spell out. I will be talking about ideas in deck construction because that is an easier frame to put on the issue and make it clear what I'm talking about, then I'll bring things back to a major in-game question that I haven't dealt with properly yet.
+
+</div>
 
 In a game of **Magic**, as in any endeavor, there are a lot of things that can go wrong. For each thing that can go wrong, there are likely things that can be done to minimize or eliminate that risk. If you never want to be mana screwed, you can add more lands. If you want to always make your two-drop, play more of them. If you don't want to be caught without removal for a big creature, you can save it rather than use your removal on a small creature. You choose which cards to play around and what to guard against. 
 

@@ -655,7 +655,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Welcome back to House of Cards, faithful Johnnies! You've gone two weeks without your hump-day dose of cornball humour and nutball decks. I applaud those who have managed to survive until today. You've all been real troopers. I promise to deliver extra-corny jokes and exceptionally nutty decks in under thirty minutes or they're free.
+
+</div>
 
 ![Goblin_Flectomancer](https://i.ormos.uk/9b/93/9b93c6079e08fbe1a9ca467d90891da8ea243bf23520f00295bf5c0a0fcb0e7b.jpg)
 

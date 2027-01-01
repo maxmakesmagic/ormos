@@ -94,7 +94,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The art team works hard on a setting's style guide to make sure the look of the world, and its denizens, remains consistent. 
+
+</div>
 
 For example, the art of Vassal's Duty depicts a samurai's act of obeisance to his lord, a scene which expresses the mechanic of the card (preventing harm to legendary creatures): 
 

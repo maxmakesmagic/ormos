@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 9
 ---
+<div class="drop-cap">
+
 Welcome to the long-delayed, completely back-burnered, and ideally anticipated results for the Pick-a-Word Build-Around Contest! The raw details: I held a contest a little over month ago for a deck based flavorfully around a word, any word. The results: below!
+
+</div>
 
 ![](https://i.ormos.uk/6b/8d/6b8d1c3e0ba5ce384bd42e945ec1c4ab1ee1d324cfafac0ef697e4db1b849aa1.jpg)
 

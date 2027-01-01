@@ -122,7 +122,11 @@ render_recovery:
   - Mortarpod
   occurrences: 245
 ---
+<div class="drop-cap">
+
 Infect is a strategy that has been widely avoided in Standard. A lot of readers have been excited about the potential strength of All-In-Fect; I [wrote about](/en/articles/buildingonabudget/2010/11-03-all-in-fect) All-In-Fect a few months ago. The deck quickly garnished a decent following. People really like decks that are capable of winning on the third turn. Now, after the introduction of *New Phyrexia*, the deck is capable of winning on turn two. Glistener Elf makes the deck very dangerous, especially when it wins the die roll.
+
+</div>
 
 I don't think anyone expected a one-mana infect creature in *New Phyrexia*. As a result, no one has really paid much attention to the archetype. Some really absurd things happen when you have a Glistener Elf and an Assault Strobe in your opening hand. A single Groundswell, or a Mutagenic Growth and a Prey's Vengeance or Giant Growth, will be enough to close the game on the second turn.
 

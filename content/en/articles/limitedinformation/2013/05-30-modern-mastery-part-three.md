@@ -76,7 +76,11 @@ archive_source:
   sha256: 733f4a8253f0d28efee924da23c36da5e0390eea0857f6f7d6745773fbec4d27
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We have seen some pretty flashy preview cards over [the last](/en/articles/limitedinformation/2013/05-28-modern-mastery-part-one) [two columns](/en/articles/limitedinformation/2013/05-29-modern-mastery-part-two). Cards like [Vendilion Clique](https://web.archive.org/web/20130530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique) and [Countryside Crusher](https://web.archive.org/web/20130530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Countryside+Crusher) are popular and powerful Limited and Constructed cards. In today's column, we will take a look at some Limited all-stars from formats past.
+
+</div>
 
 Let's start with a Commander staple, and a pretty darn good card in general, [Kodama's Reach](https://web.archive.org/web/20130530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach):
 

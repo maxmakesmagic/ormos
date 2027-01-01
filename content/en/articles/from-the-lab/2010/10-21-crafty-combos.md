@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Hey gang, and welcome back to the Lab! Today we're discussing all things metalcraft, the popular ability word from *Scars of Mirrodin*. Whenever the current week's theme is one of the latest abilities or mechanics, I like to think about that mechanic in a general sense. For example, metalcraft seems to be *Scars*'s answer to affinity, from the original *Mirrodin* set, though of course dialed down a bit. It also has a fixed number of artifacts required to activate it (three), similar to mechanics such as threshold (seven cards in the graveyard) and conspire (two creatures.) (Check out Monday's [Making Magic](/en/articles/makingmagic/2010/10-18-i-want-to-threshold-your-hand-or-possibly-my-artifacts) for more on the nitty-gritty of metalcraft's design.) Whoa, now I want to build an unwieldly threshold + conspire + metalcraft deck!
+
+</div>
 
 As exciting as that would be though, today's decks are mostly all about metalcraft. Mostly. Near the end I'll be discussing a highly buzzed about card (judging by my inbox, or mailbag) that doesn't have metalcraft, but can instantly activate it. Okay, so I'm just looking for an out to deliver [Precursor Golem](https://web.archive.org/web/20101021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Precursor+Golem) combos ... sue me. But first, we've got some metals to craft! Let's start with one of the Johnnier metalcraft cards out there, [Molten Psyche](https://web.archive.org/web/20101021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molten+Psyche).
 

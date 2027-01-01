@@ -90,7 +90,11 @@ render_recovery:
   - Hypersonic Dragon
   occurrences: 22
 ---
+<div class="drop-cap">
+
 Sorry Simic fans. I don't have anything for you today, but I have to imagine that you are more than happy with what you have seen so far from the Combine. I added a double-digit number of cards from *Gatecrash* into my Momir Vig Commander deck and have loved every one of them. The cuts are going to be even harder this time out, as I have at least five cards I have already designated at must-adds to the deck. 
+
+</div>
 
 ![](https://i.ormos.uk/4e/b9/4eb93791df701fe86dbbd7c58599889e99611ccbb6bb689e9cf26bba967eb584.jpg)
 

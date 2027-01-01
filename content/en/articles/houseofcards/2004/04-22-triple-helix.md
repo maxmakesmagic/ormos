@@ -708,7 +708,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 [Last week's column](/en/articles/houseofcards/2004/04-15-attack-of-the-bombos) was immensely popular. I've received over 500 emails about it, many containing interesting afternotes that are well worth sharing. If you don't care about last week's column, feel free to [skip down](#sorcery) to the part where I start talking about sorceries! 
+
+</div>
 
 ### The Return of the Attack of the Bombos!
 

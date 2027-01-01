@@ -86,7 +86,11 @@ render_recovery: []
 ---
 ![Head_to_Head](https://i.ormos.uk/4a/9a/4a9ad95f4c853c2659b8773511bb26b014068fd76719d5d0767333375f258d8f.jpg)
 
-Welcometo Wizards Week! This week we’ll be taking a look at a very old and popular creature type. I wasn’t sure what part of wizards I wanted to write about, but then, while working on this week’s installment of [The Great Designer Search](/en/articles/greatdesignersearch/2006/10-26-episode-1-in-the-beginning), I got an idea.
+<div class="drop-cap">
+
+Welcome to Wizards Week! This week we’ll be taking a look at a very old and popular creature type. I wasn’t sure what part of wizards I wanted to write about, but then, while working on this week’s installment of [The Great Designer Search](/en/articles/greatdesignersearch/2006/10-26-episode-1-in-the-beginning), I got an idea.
+
+</div>
 
 You see, what few people know is that each card has to audition to get into a set. The designers will hold open auditions and let whoever is interested try their hand at getting into the file. Because different creature types require different temperaments, the design team tends to divide up who gets what. I, for example, try to avoid interviewing zombies. (I’ve had some zombie issues in the past; click [here](/en/articles/makingmagic/2003/03-03-i-cc-dead-people) to see what I’m talking about.)
 

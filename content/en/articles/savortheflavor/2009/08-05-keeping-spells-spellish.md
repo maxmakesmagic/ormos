@@ -111,7 +111,11 @@ render_recovery:
   - Fact or Fiction
   occurrences: 36
 ---
+<div class="drop-cap">
+
 An artistic crusade of **Magic** art director Jeremy Jarvis is to make sure that the art of "spells" (meaning, in this context, instants, sorceries, and enchantments, roughly speaking) looks like spells, and that the art of creatures looks like creatures. Sound easy? You'd be surprised. There's a lot of spells that look like—in creative team parlance—"just a dude." Take these two pieces, for example. Which is the creature, and which is the (noncreature) spell?
+
+</div>
 
 ![](https://i.ormos.uk/ec/a4/eca43c3f199f5710e804a4d9509d223fe792726563a3ddac31de4f4f594f41e0.jpg) 
 

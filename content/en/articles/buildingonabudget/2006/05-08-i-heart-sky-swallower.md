@@ -86,7 +86,11 @@ render_recovery:
 ---
 <table><thead><tr><th colspan="3"><b>Great Googley Moogley! There sure are a lot of swell rares that haven't seen a lot of love in <i>Guildpact</i>! Which one should Ben build a deck around? </b></th>&#10;		</tr></thead><tbody><tr><td><a href="https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sky+Swallower">Sky Swallower</a>, and if you choose this one Ben will weep openly</td>&#10;			<td>4640</td>&#10;			<td>32.4%</td>&#10;		</tr><tr><td><a href="https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Djinn+Illuminatus">Djinn Illuminatus</a>, the big guy in the sky who will double your trouble</td>&#10;			<td>3850</td>&#10;			<td>26.9%</td>&#10;		</tr><tr><td><a href="https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earth+Surge">Earth Surge</a>, the lord of making you animate your lands</td>&#10;			<td>3224</td>&#10;			<td>22.5%</td>&#10;		</tr><tr><td><a href="https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Killer+Instinct">Killer Instinct</a>, and please print Street Fighter to go with Mortal Combat</td>&#10;			<td>2607</td>&#10;			<td>18.2%</td>&#10;		</tr><tr><td><b>Total</b></td>&#10;			<td><b>14321</b></td>&#10;			<td><b>100.0%</b></td>&#10;		</tr></tbody></table>
 
+<div class="drop-cap">
+
 I've spent the last week running through all the tissues in tissueville. Seriously folks, if you wanted to fill canal Bleiweiss with my moist, salty tears, you could have just taken a crowbar to my kneecap instead.
+
+</div>
 
 [Sky Swallower](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sky+Swallower)?
 

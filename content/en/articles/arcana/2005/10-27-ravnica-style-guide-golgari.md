@@ -78,7 +78,11 @@ archive_source:
   sha256: 4f15859b01a899628ecf07cc0d62225657b58d3859e5bf70866230c7ad305218
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Zombie *plants?* Oh yes. In honor of Golgari Week, today we look at some items from the *Ravnica* style guide, in the Golgari chapter.
+
+</div>
 
 The Golgari are the guild of reanimated rot, kudzu-encrusted corpses and mossy mausoleums. It's only fitting that one of the most basic types of Golgari foot soldier is the plant zombie, a zombie of bone and tattered flesh held together with creeping vines, moss and fungus. 
 

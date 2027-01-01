@@ -62,7 +62,11 @@ archive_source:
   sha256: 6f993080c75029d32d8872864a10c87c88ac18d7873e524aa9428940aac4ac01
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The first ***Magic: the Gathering** Commander* deck I played was "Mirror Mastery." It has [three](https://web.archive.org/web/20110627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riku+of+Two+Reflections)[Legendary](https://web.archive.org/web/20110627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Animar%2C+Soul+of+Elements)[creatures](https://web.archive.org/web/20110627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intet%2C+the+Dreamer) I could choose as the commander for the deck, but it never was really a choice; I always picked [Riku of Two Reflections](https://web.archive.org/web/20110627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riku+of+Two+Reflections).
+
+</div>
 
 I mean, he copies stuff! On the cheap! And the art is stunning. What exactly is going on in the art? Let's start with the art description:
 

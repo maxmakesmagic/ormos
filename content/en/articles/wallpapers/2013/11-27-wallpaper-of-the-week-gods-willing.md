@@ -63,7 +63,11 @@ archive_source:
   sha256: dc484ee677d462fa6a683ac3b56962021f2fb5700b3f3e36c2ea8f60b7e742bf
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Mark Winter's [Gods Willing](https://web.archive.org/web/20131127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gods+Willing) from *Theros*. Enjoy.
+
+</div>
 
 <table><tbody><tr><td><img alt="Gods Willing" src="https://i.ormos.uk/e0/87/e087df10f9a7923c1078ccc810c6bdbcc10ebe329877141bbd72010dda4b7373.jpg"></td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Gods Willing" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Gods+Willing"></div>&#10;			</div>&#10;			</td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

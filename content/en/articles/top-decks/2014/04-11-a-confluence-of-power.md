@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 A confluence of factors make up a successful Constructed deck. Is the deck doing something good? Are the cards powerful or synergistic (or better yet, both)? Does the mana work? The last one is always tricky, especially because of how good mana bases tend to be these days.
+
+</div>
 
 The two decks in the finals of [Grand Prix Phoenix](/en/events/2014/gpphx14/bernis-devotion-pays-off-in-phoenix) played seventeen and twenty basic lands, respectively, and neither deck opted to play a second color of any kind. That's the scorched-earth approach, where the only possible way to have color problems is to draw a ton of [Mutavault](https://web.archive.org/web/20140411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault)s, and it's one way to have a great mana base.
 

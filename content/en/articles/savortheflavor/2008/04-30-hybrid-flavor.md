@@ -80,7 +80,11 @@ archive_source:
   sha256: 64f0613877058159a5f7fd747461565e0da7208f3383be2309f4bfb3c4a84eb2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Actually, this isn't just a hybrid article. It's a hybrid column. It's one part art appreciation, one part investigation of the meanings and origins of card names and flavor text, one part backstory / storyline of the **Magic** multiverse, and about seventy parts "what's it like to be a planeswalker" (I'm very fond of that part). And since I enjoy varying the format of my writing, it's also one part news article, one part short story, one part slideshow, one part radio call-in show, and about seventy parts multiverse-spanning stream-of-consciousness Vorthosian vision-quest scribblings unearthed from the murky headspace between **Magic** player and the ideal of the planeswalker. So, to me at least, it's no surprise that today we talk about the concept of "hybrid" in a very hybridized way.
+
+</div>
 
 ### The Flavor of Color Alignment (Hint: It's Pie-Flavored)
 

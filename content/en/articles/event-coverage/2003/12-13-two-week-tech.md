@@ -50,7 +50,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 There has already been much chatter this weekend about how many players stayed away this weekend out of fear of the pre-bannings Extended environment. Some players opted to get in their licks with the broken cards while they still could. Other hearty souls decided to buck the prevailing wisdom and build meta-game decks for this short window-almost a porthole, really--of time. If the Trials and the PTQ are to be any indication of what is to come this weekend there should be an interesting mix of established decks and new strategies that defeat those decks. Both sets of decks may be obsolete when January rolls around because the need for some of the meta-game decks will go away when the meta-game shifts dramatically come the New Year.
+
+</div>
 
 One of those meta-game decks is an old favorite that just keeps rolling with the punches--good ol' Rock. Last weekend in both Utah and California heavily anti-artifact Rock decks posted high finishes and the deck was all the rage in the Trials this weekend. In one Trial it pushed four separate players into the Top 8. The deck features a minimum of six anti-artifact gray ogres-some combination of Uktabis and [Viridian Shaman](https://web.archive.org/web/20031213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Shaman)s-not to mention my personal fave, the [Molder Slug](https://web.archive.org/web/20031213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molder+Slug). Additionally, the deck sports eight discard spells and [Pernicious Deed](https://web.archive.org/web/20031213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed) to boot. (There is also another version kicking around the tournament floor today that is an aggressive creature build with [Troll Ascetic](https://web.archive.org/web/20031213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Troll+Ascetic) and [Phyrexian Negator](https://web.archive.org/web/20031213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Negator).)
 

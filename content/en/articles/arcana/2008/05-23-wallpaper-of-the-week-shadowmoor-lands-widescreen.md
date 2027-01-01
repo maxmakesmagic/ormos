@@ -120,7 +120,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 We've got something special for this week's wallpaper. Remember yesterday, when we looked at the *Shadowmoor* two-land diptychs? Well, today we've got all five allied-color double-wide images as widescreen wallpapers. Let's get it on!
+
+</div>
 
 ### Steve Prescott
 

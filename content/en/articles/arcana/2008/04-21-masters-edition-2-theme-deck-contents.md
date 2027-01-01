@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
-The*Masters Edition 2* Theme Deck contents are now available for viewing! Interested in knowing what new wonders await you? Read on to find out!
+<div class="drop-cap">
+
+The *Masters Edition 2* Theme Deck contents are now available for viewing! Interested in knowing what new wonders await you? Read on to find out!
+
+</div>
 
 ### Orc Attack!
 

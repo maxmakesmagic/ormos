@@ -84,7 +84,11 @@ archive_source:
   sha256: 13f76ad3aa01e32608a26bb98ebabaf21136baa02bdd8760c4abe7a1938465a6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Readers like their preview card early in the article.
+
+</div>
 
 ![](https://i.ormos.uk/33/4d/334d67852fca53c1d404895d6fd3bb25d643a5a9afc564d04c0ac0bf0e9b81a1.jpg)
 

@@ -97,7 +97,11 @@ render_recovery:
 
 ![Lifeline](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lifeline)
 
+<div class="drop-cap">
+
 Your deck is already very weak as it is," Eric "Danger" Taylor said to me.
+
+</div>
 
 He was talking about a silly little [Lifeline](https://web.archive.org/web/20071218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifeline) deck that I had created, which had gone 2-1 in recent games. I enjoy dragging out old and forgotten cards to surprise people at my table—my *Mercadian Masques*-style Rebels deck was surprisingly dominant for a while—and I realized that nobody was playing with [Lifeline](https://web.archive.org/web/20071218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifeline) any more.
 

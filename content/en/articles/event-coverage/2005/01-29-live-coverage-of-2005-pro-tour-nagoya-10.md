@@ -43,7 +43,11 @@ archive_source:
   sha256: 18bf2444c75dc74bd52e889563938014eeea42df18da8738975c5a9ae1dd979c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Anton Jonsson was trying to brake a runaway truck. After beginning the weekend as the only player to go 9-0 in the first three drafts he lost control of the road and veered all over the place in need of only two wins to lock up the Top 8 spot that seemed all but his. He managed to get one of them in the fourth draft pod but in the final pod of the day he was 0-2 and even with the elusive second win he was still not guaranteed to see Sunday action.
+
+</div>
 
 Last round he fell to Frank Karsten, and despite his powerful cards felt he had no chance in the match which was over in something like ten minutes.
 

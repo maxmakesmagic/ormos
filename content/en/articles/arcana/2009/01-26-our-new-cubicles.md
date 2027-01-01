@@ -70,7 +70,11 @@ archive_source:
   sha256: 904f4e965d97799816782fb518fa12e309fca5fb177c54d0688b59b539a952f9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Okay, this might be a little self-indulgent. On the other hand, people like it when we show pictures of the Wizards of the Coast offices, so it might be fine.
+
+</div>
 
 The **magicthegathering.com** team (Monty Ashley, Greg Collins, Kelly Digges, Tom Jenkot, and Scott Johns) recently got moved into The Pit, which is where **Magic** R&D works. That's pretty cool, right? Here, check out our new cubes:
 

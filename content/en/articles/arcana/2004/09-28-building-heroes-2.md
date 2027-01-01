@@ -60,7 +60,11 @@ archive_source:
   sha256: 6df3de3e40856d434b73da87aa4adeb13ce6dbed834b54a3905ec7202e2cdd13
 render_recovery: []
 ---
+<div class="drop-cap">
+
 A hero distinguishes him or herself in times of crisis. A hero rises above circumstances through fortitude or suffering, or takes advantage of circumstances to enter the halls of legend. And since *Champions of Kamigawa* is all about legends, of course there are heroes that fit this definition...
+
+</div>
 
 ![Budoka Gardener flipped](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Budoka+Gardener+flipped)
 

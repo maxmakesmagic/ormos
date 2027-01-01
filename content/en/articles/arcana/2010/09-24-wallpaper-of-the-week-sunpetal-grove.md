@@ -71,7 +71,11 @@ archive_source:
   sha256: 34af407ea6242f56909bd41b22ab7bff058ec036beff8db1a6e7b0770d16edc8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Jason Chan's [Sunpetal Grove](https://web.archive.org/web/20100924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunpetal+Grove) artwork from *[**Magic** 2011](https://web.archive.org/web/20100924000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/magic2011)*. Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

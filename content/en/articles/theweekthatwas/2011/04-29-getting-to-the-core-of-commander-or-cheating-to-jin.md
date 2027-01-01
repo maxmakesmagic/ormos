@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The release of a new **Magic** set means it is time to look for potential upgrades in the starting 99 of my [Momir Vig, Simic Visionary](https://web.archive.org/web/20110429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Momir+Vig%2C+Simic+Visionary+) Commander deck. *Mirrodin Besieged* caused a significant amount of turnover with [Consecrated Sphinx](https://web.archive.org/web/20110429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consecrated+Sphinx), [Green Sun's Zenith](https://web.archive.org/web/20110429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Green+Sun%27s+Zenith), [Blue Sun's Zenith](https://web.archive.org/web/20110429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blue+Sun%27s+Zenith), [Lead the Stampede](https://web.archive.org/web/20110429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lead+the+Stampede), [Praetor's Counsel](https://web.archive.org/web/20110429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Praetor%27s+Counsel), and [Thrun, the Last Troll](https://web.archive.org/web/20110429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrun%2C+the+Last+Troll) all getting sleeved up and doing hard work for me ever since. After looking through the *New Phyrexia* [Card Image Gallery](https://web.archive.org/web/20110429000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/newphyrexia/spoiler), I found a handful of cards that are jockeying for position in [Momir](https://web.archive.org/web/20110429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Momir)—and other decks—but one card in particular is really calling out to me.
+
+</div>
 
 ![](https://i.ormos.uk/98/7a/987a40c5e1e4bf45d657b34ae30d875bd8a7cf29de7afecc7cdfbcd8a0110e81.jpg)  
 

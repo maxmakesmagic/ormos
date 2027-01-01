@@ -78,7 +78,11 @@ archive_source:
   sha256: cd557da5d908767ee576b90a1d3485aac144b63319e037238a9de522558c2965
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Time to eliminate another candidate. It's definitely getting harder each time, After today, there will only be four designers remaining. I will list each designer's name. If you click on it you will see whether they are in or out. Candidates that are in will have a green **CONTINUE PLAYING**. The candidate that is eliminated will have a red **GAME OVER**. I will then give a short summary of where I feel they stand or why they were eliminated.
+
+</div>
 
 ### Shawn Main
 

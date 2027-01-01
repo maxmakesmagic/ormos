@@ -76,7 +76,11 @@ archive_source:
   sha256: cb5bb42cbb72c338f857b019dcdbabe69daf89d72a2645c9672c50178b5eef1d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Currently, there are 208 emails in my inbox telling me how to best utilize the raw power of [Nacatl War-Pride](https://web.archive.org/web/20070605000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nacatl+War-Pride) for multiplayer. You guys really went all-out; some of these emails could be articles in themselves, five-page diatribes explaining why *this* approach provides the perfect stratagem for the Pride. 
+
+</div>
 
 Your enthusiasm is a wonderful thing... But it's taking me longer than I thought it would to get through everything you've written! Which is why, sadly, the contest results will not be today, but in two weeks. 
 

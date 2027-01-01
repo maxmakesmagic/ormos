@@ -244,7 +244,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 As Primeval Titans digging up Kessig Wolf Runs continue to establish themselves in the top tier of the Standard format using a variety of different spins and twists and sometimes even Copper Myr, Top Decks takes a step away from Standard to make its seldom stopover to the (Eternal) Undying Lands, with a nod to Grand Prix Amsterdam and the Legacy format.
+
+</div>
 
 One of the cool things to come out of this tournament is that we can see the presence of some new cards (always great) but also some changes to the format as a hole.
 

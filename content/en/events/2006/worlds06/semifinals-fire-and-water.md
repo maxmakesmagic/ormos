@@ -87,8 +87,12 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/d0/84/d08439a7042df198b4d95a56039be4ca247c272d03f787a351505a095482ba8b.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Ryo Ogura and Nicolas Lovett play out the classic Control on Aggro matchup.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Ogura won the roll and got to go first, which he surely appreciated facing a deck as aggressive as Boros. With the help of a turn-two signet, that means potential access to Wrath of God after just one hit from the seemingly inevitable Savannah Lions, offing whatever came out on the Boros player's second turn in the process. That all sounds good, but unfortunately for Ogura he had to mulligan to five before finding a hand he was willing to go with. Facing Lions on turn one and two he was on a quick clock, and had to spend his third turn on Compulsive Research to try and repair some of the damage done by all the mulligans.  
  At this point Lovett switched to phase two of the plan, pointing the burn directly at his opponent while his weenies continued in. Way behind, the best Ogura had was Dimir Signet, dropping to 5 after another attack. Next turn was the same, but with Azorius Signet. He had the Mana Leak for a Lightning Helix pointed at his head, but on Lovett's turn he dropped to 1. Thinking a bit, Lovett decided to go with Soltari Priest, limiting his opponent's outs as much as possible by stopping the two Faith's Fetters from being answers, making it "Wrath or No?" when clearly his opponent didn't have the Wrath yet. Drawing up one last card, Ogura resigned immediately. 
+
+</div>
 
 Lovett 1 - 0 Ogura
 

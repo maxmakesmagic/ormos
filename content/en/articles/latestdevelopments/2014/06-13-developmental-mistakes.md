@@ -76,7 +76,11 @@ archive_source:
   sha256: 77efb77fcb158f31c6ecd30a7b56af965c6f2ba38df105f23000a71cf5889f0a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's *Vintage Masters* Week, and I thought I would take some time to talk about something that you will see a lot of in *Vintage Masters*—developmental mistakes. 
+
+</div>
 
 Now, there are different kinds of mistakes that development makes, at a lot of different levels. There are cards with wildly out-of-range power levels, like the [Power Nine](/en/articles/arcana/2003/10-15-the-power-nine-2), most of which are from the early days of the game when the idea that rarity alone could act as a balancing tool for Constructed. 
 

@@ -482,7 +482,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 It appears that Steve Sadin didn't make it back to New York after [Pro Tour–Hollywood](/en/events/2008/pthol08/gindy-puts-name-in-lights). Steve was in the hospital last week with a staph infection that nearly cost him a foot (or at least a toe, maybe). Unfortunately for his adoring fans, he still isn't feeling good (update: Steve is back in the hospital, so send him some get well cards) and asked me to write this week's Limited Information for him.
+
+</div>
 
 I'll start by answering the question everyone is asking his or her computer right now: "Who are you?"
 

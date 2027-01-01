@@ -60,7 +60,11 @@ archive_source:
   sha256: 5c18ab09992bd4caafc6176c947af1cab31783ac92329e1f0a8cbafd188abf31
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Marit Lage: an epic sorcerer [Wrath of Marit Lage](https://web.archive.org/web/20060713000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wrath%2Bof%2BMarit%2BLage). Her thundering steps haven't been felt on Terisiare since she was locked in the glacier, but you already know that she waits, not dead, in those [Dark Depths](https://web.archive.org/web/20060713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Depths).
+
+</div>
 
 ![Dark Depths](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Depths)
 

@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Everyone has fears. Whether it's about things common and mundane, like spiders and clowns, or philosophically deep, like death or afterlife–fear is a common, shared experience between humans. **Magic**, being a varied and diverse universe of things unto itself, carries with it things that players fear. In no particular order are some things that I fear in **Magic**:
+
+</div>
 
 > *   [Spell Burst](https://web.archive.org/web/20100608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Burst)
 > *   [Uril, the Miststalker](https://web.archive.org/web/20100608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uril%2C+the+Miststalker)

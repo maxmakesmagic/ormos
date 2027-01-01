@@ -76,7 +76,11 @@ archive_source:
   sha256: 932d460973d6ae390362268f4fcc808b9ea581398ca821cbadd7fcf59a076d61
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hey everybody... been awhile. While the rest of the world has been going on around us, my wife and I have been sequestered away here at The Overlook Hotel weathering a couple of storms and making sure all of our cutlery has a good edge to it. Power has been intermittent, so let's get right into looking at the recent spate of Grand Prix and what we can take away from each of them heading into a stretch of seven [Grand Prix events](/en/events/2002/welcome/szy4ffd7#1) over the next five weekends. 
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw220_sandy.jpg)  
 

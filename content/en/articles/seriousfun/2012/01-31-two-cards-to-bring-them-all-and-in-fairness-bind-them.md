@@ -206,7 +206,11 @@ render_recovery:
   - Kresh the Bloodbraided
   occurrences: 188
 ---
+<div class="drop-cap">
+
 Prerelease! Hurrah!
+
+</div>
 
   
 

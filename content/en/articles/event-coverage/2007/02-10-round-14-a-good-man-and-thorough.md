@@ -43,7 +43,13 @@ archive_source:
   sha256: 0245207c8416151eb5d778ec9335386c300ffd57c96364f719f9e5b825ac8f8a
 render_recovery: []
 ---
-![](https://i.ormos.uk/58/29/58297030b003f8f518d068828a6ce45cc11718c6ad4d9f376254efc55eb0103e.jpg)*Rogier Maaten has started 2007 off right.*This elimination match of two of the very good men on the Pro Tour features two men looking for their first Pro Tour Top 8. Normally known for designing innovative Constructed decks for himself and Pierre Canali, Wafo-Tapa has impressed this weekend with his command of Limited. Across the table is former Dutch National Champion and secret Euro super soldier Rogier Maaten. Rogier is coming off a rather rough 2006 in which he didn't even crack the Level 3 barrier after being Level 4 a season before, but 2007 seems to be starting off right. The winner of this match will likely be able to draw in the final round and come back Sunday to draft one final time.
+![](https://i.ormos.uk/58/29/58297030b003f8f518d068828a6ce45cc11718c6ad4d9f376254efc55eb0103e.jpg)*Rogier Maaten has started 2007 off right.*
+
+<div class="drop-cap">
+
+This elimination match of two of the very good men on the Pro Tour features two men looking for their first Pro Tour Top 8. Normally known for designing innovative Constructed decks for himself and Pierre Canali, Wafo-Tapa has impressed this weekend with his command of Limited. Across the table is former Dutch National Champion and secret Euro super soldier Rogier Maaten. Rogier is coming off a rather rough 2006 in which he didn't even crack the Level 3 barrier after being Level 4 a season before, but 2007 seems to be starting off right. The winner of this match will likely be able to draw in the final round and come back Sunday to draft one final time.
+
+</div>
 
 ### Game 1
 

@@ -93,7 +93,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I was the guest gunslinger this past weekend at the Los Angeles Prerelease hosted by Glenn Goddard and Sun Mesa Events. Also known as the Champions Challenge, gunslinging is essentially the player equivalent of an artist signing. People sign up to play against you, and if you lose they win a booster pack. I was quite honored to be invited and took the task of protecting the precious packs—and whatever tattered reputation I have as a player with some modicum of Limited skills—very seriously. I was fortunate to receive a deep pool of cards to play with in the first flight of the event and at the Champions Challenge station. 
+
+</div>
 
 I still have no idea if I built my deck correctly despite leaving more packs in the box of than out of it at the end of Saturday (and most of the packs that left the box did so with my second pool of cards—more on that deck later). Here is the deck I played, as well as all the cards that were left in my sideboard, built from a pool of three *Shards of Alara* boosters and three *Conflux* boosters. 
 

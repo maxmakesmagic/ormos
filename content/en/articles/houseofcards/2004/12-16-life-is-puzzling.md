@@ -588,7 +588,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 If you were to ask me to describe myself—to sum up my entire life, being, and purpose—in one word, it would not be gamer or writer or even (gasp!) supervillain.
+
+</div>
 
 It would be puzzler.
 

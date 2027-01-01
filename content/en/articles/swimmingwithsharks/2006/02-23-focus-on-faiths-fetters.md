@@ -730,7 +730,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Faith's Fetters" src="https://i.ormos.uk/0f/1c/0f1c38a4f3b1f73c7a255166947f128396f8035f66b5932a18c4ffbb01bdc588.jpg"></a></figure>
 
+<div class="drop-cap">
+
 It doesn't look like much, does it?
+
+</div>
 
 When I first saw Faith's Fetters, I mistakenly assessed it as nothing more than the latest in a long line of White "Pacifism" enchantments (Arrest, Cage of Hands, and so forth). I thought, *"Well here's one of these cards show up in every block, high picks in draft usually, but are rarely exciting in Constructed in those few instances when they see play."* Besides being largely underwhelming for the purpose of 60 (75) card decks, since Pacifism, the line of defensive Auras has for the most part also gotten more expensive; Arrest offers a little bit more than Pacifism… but costs a little bit more. Cage of Hands offers a little more versatility than most Auras, but, again, is a mana more expensive. That latter card was probably the best Constructed example in this group because of in-Block buddy Tallowisp, but without that Spirit (which, incidentally was outmoded by *Saviors of Kamigawa*)? Cage of Hands, as with the Scions of Pacifism as a class, have never been the kinds of cards - even answer cards - that I have ever really wanted for Constructed options. At twice the cost of Pacifism, I just didn't think Faith's Fetters would be very good, and even said so: "People don't play Pacifism at two mana, I don't know that gaining four life makes it much more attractive at four."
 

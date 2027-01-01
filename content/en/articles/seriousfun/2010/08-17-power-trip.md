@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
+<div class="drop-cap">
+
 It's Opening Hand week! This week is all about the first seven cards you rip off the top of your deck when you start a game of **Magic**. There are certainly some strategic and thoughtful considerations to make, as well as interesting interactions via [Serum Powder](https://web.archive.org/web/20100817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Powder) and the [Leylines](https://web.archive.org/web/20100817000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advancedamp;name=+%5Bleyline%5D), I'm going to talk about a different "opening hand" in **Magic**.
+
+</div>
 
 ![](https://i.ormos.uk/34/87/348745666685e3b1ccfecaf671cdc1ac20c04086f85ad5785ea2de221b848475.jpg)
 

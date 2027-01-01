@@ -70,7 +70,11 @@ archive_source:
   sha256: 222016558cdbfcadec6e3ebd2b32d96695c04ca7dd623d7e05110e0d75f6d34a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Dan Scott's Prerelease Promo [Fathom Mage](https://web.archive.org/web/20130220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fathom+Mage) from *Gatecrash*. Enjoy.
+
+</div>
 
 We’ve added a new graphic for Twitter headers. It downloads as a zip file as it also includes a new icon template which can be used to go along with this wallpaper.
 

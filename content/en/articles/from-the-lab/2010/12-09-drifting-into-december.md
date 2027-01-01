@@ -139,7 +139,11 @@ render_recovery:
   - Gleeful Sabotage
   occurrences: 122
 ---
+<div class="drop-cap">
+
 Welcome back to the Lab, everybody! We've somehow waded into the month of December, the traditional first month of winter. I, for one, can't believe 2010 is already about to come to a close. 2011 will surely bring another year's worth of insanity to the **Magic** world, while it appears 2010 is drying up. It's the last non-theme week of the year, for crying out loud! What's left to do but cover the last couple of combolicious cards from *Scars*? A couple of three-drop enchantments and the most curious Myr in the set await my deck-building approval. Let's get there! Unfortunately, I didn't get as many Mimic Vat combos via email as I expected. Still, I'll chalk that up to the card being casually busted since it came out.
+
+</div>
 
 What do Furnace Celebration, Viridian Revel, and Myr Propagator have in common thematically? Not too much, besides the similar expansion symbol. I always have trouble with non-theme weeks, but hopefully my deck-building antics are up to grade. I wouldn't want to disrespect these interesting cards.
 

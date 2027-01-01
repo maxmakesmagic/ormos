@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 I have written numerous draft walk-throughs in previous columns and so I thought that it's about time I went back to sealed deck play for a change. A lot of players get their limited experience in sealed deck play and sealed does present its own unique set of challenges. This column is “*Limited* Information” after all and sealed definitely falls within that category.
+
+</div>
 
 ![](https://i.ormos.uk/c8/aa/c8aa601cf6e56dc3a376f15112cfe945445409a6f87e264de0f1dc8381ed162f.jpg)
 

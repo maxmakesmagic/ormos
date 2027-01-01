@@ -948,7 +948,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to -1/-1 Counter Week! Once the near-exclusive domain of a cavalcade of silly-sounding creatures (Aboroths, Biskelions, Oysters, Lichenthropes, and unstably mutated Flying Men), -1/-1 counters have reentered the **Magic** scene with something approximating a vengeance. Two of the three new keywords (persist and wither) use the once-eschewed counters. Many of the other cards in *Shadowmoor* allow you to use these counters for all kinds of nefarious purposes, as you will see in t-minus one second.
+
+</div>
 
 ### Cauldron of the Herd
 

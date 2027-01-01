@@ -87,7 +87,13 @@ render_recovery:
   - Myr Retriever
   occurrences: 74
 ---
-![](https://i.ormos.uk/f2/f1/f2f1045b1e21ae84fa3a744a854c2030e7fbfd25d61b04b5beb6389ad54e4c76.jpg) With five Germans in the top 8, the all-German quarterfinal could not be avoided. It actually happened twice but this match is the higher profile one. The reason for that is Reinhard Blech, fresh off a win at GP Genova. According to him his other accomplishment are making day 2 at both other *Mirrodin* limited Grand Prixs in Europe - without making a single cent. Still, a GP win is a GP win and the other all-German match had two amateurs. The amateur flag is also attached to Scholz name, so a lot of money is on the line.
+![](https://i.ormos.uk/f2/f1/f2f1045b1e21ae84fa3a744a854c2030e7fbfd25d61b04b5beb6389ad54e4c76.jpg)
+
+<div class="drop-cap">
+
+With five Germans in the top 8, the all-German quarterfinal could not be avoided. It actually happened twice but this match is the higher profile one. The reason for that is Reinhard Blech, fresh off a win at GP Genova. According to him his other accomplishment are making day 2 at both other *Mirrodin* limited Grand Prixs in Europe - without making a single cent. Still, a GP win is a GP win and the other all-German match had two amateurs. The amateur flag is also attached to Scholz name, so a lot of money is on the line.
+
+</div>
 
 Blech put a card face down on the table and Hannes correctly guessed that the expansion number is even. He chose the right to play first but that allowed Reinhard to pick the side of the table and he wanted so switch. Scholz answered with words I am not going to repeat here and they got going. The matchup favored Blechs bomb heavy deck with Triskelion, Solar Tide, Lodestone Myr, two Shatters and a Detonate. Scholz deck features cards like Crystal Shard, Grab the Reins and Spikeshot Goblin, but I do not think that it is going to be enough.
 

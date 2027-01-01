@@ -76,7 +76,11 @@ archive_source:
   sha256: 987b622e144d367ffa9aae789f4870195b1c5f6be869ae4aff87f8d85fd24d8b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hi, again!
+
+</div>
 
 Today brings us part two in my card-by-card review of *Avacyn Restored*. You can find [part one here](https://web.archive.org/web/20120518000000/https://magic.wizards.com/en/node/645001). Using the highly sound, carefully tested methodology of "shamelessly [ripping off Mark Rosewater](/en/articles/makingmagic/2012/05-07-avacyn-gle-ladies-part-3)," I'm going to run through the AVR file and wax poetic about cards I find cool or that have interesting stories behind them.
 

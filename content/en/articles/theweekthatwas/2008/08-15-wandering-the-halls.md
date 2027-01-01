@@ -76,7 +76,11 @@ archive_source:
   sha256: 7cc4179f74bcbb5b81848c679b760bcff443ddda8adcae8c0b1d27cb00dbf421
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The committees have been notified, the ballots have been sent out, the campaigning has already begun, and by the end of August we will know the make-up of the 2008 class of the [Pro Tour Hall of Fame](https://web.archive.org/web/20080815000000/https://magic.wizards.com/en/node/574031). 
+
+</div>
 
 Once all the committee members have voted we will know how many of these players will take the stage at the [World Championships](https://web.archive.org/web/20080815000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/worlds) in Memphis this winter to be enshrined along with the likes of Jon Finkel, Bob Maher, and Kai Budde. For the past three classes there have been five guaranteed enshrinements on each ballot but some long-discussed rules changes mean that number is not assured for the 2008 class. It could be higher or lower depending on how many players appear on at least 40% of the weighted ballots.
 

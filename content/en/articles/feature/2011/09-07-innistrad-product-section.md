@@ -71,7 +71,11 @@ archive_source:
   sha256: e02363aa068db952ca66008163972aa81d8dc95d070bdc603d4b9e09242a93c8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The *Innistrad* preview season continues apace. That means "The *Innistrad* preview season continues rapidly, and also I know a fancy word." And the best place to see all the latest cards is the [*Innistrad* Product Section](https://web.archive.org/web/20110907000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/innistrad)!
+
+</div>
 
 And while you're there, be sure to look beyond the Card Image Gallery. Learn more about the World of Innistrad! And check out this week's wallpaper, which doubles as its very own preview card!
 

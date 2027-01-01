@@ -77,7 +77,13 @@ render_recovery:
   - Echoing Courage
   occurrences: 34
 ---
-![Want to have a staring contest?](https://i.ormos.uk/f2/97/f2971f61145fb622bd29814462fda1789e0c37c6f749858ee8eaf13a42000bde.jpg "Want to have a staring contest?") Mike Turian is just coming off his top 8 in Amsterdam to his undefeated streak in the swiss portion of this Grand Prix. Needless to say he is happy at the great success he has had recently before his final Pro Tour coming up at PT San Diego.
+![Want to have a staring contest?](https://i.ormos.uk/f2/97/f2971f61145fb622bd29814462fda1789e0c37c6f749858ee8eaf13a42000bde.jpg "Want to have a staring contest?")
+
+<div class="drop-cap">
+
+Mike Turian is just coming off his top 8 in Amsterdam to his undefeated streak in the swiss portion of this Grand Prix. Needless to say he is happy at the great success he has had recently before his final Pro Tour coming up at PT San Diego.
+
+</div>
 
 Mitchell Tamblyn has been out of Magic for awhile, but when he was 15, he was 5-0 at a Pro Tour and featured as the child prodigy. Mitchell said that taking time off of Magic was really good for him but he was glad to be back.
 

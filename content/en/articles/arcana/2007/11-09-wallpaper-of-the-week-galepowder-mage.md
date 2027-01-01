@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Jeremy Jarvis's **Galepowder Mage** from the *Lorwyn* set. Enjoy.
+
+</div>
 
   
 

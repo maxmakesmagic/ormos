@@ -97,7 +97,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 As one of the *Tenth Edition* cards that got new art, Commune with Nature was initially a blank canvas. The creative team wanted a new direction from the *Champions of Kamigawa* version, which depicted a blind kannushi (monk or druid) communing with an eagle familiar, and wanted to emphasize the sense that a player who cast it could end up with one of a variety of creatures.
+
+</div>
 
 They got what they were looking for. The new art shows a powerful scene: a druid performs a nature ritual over a circle of animal skulls, trying to call for aid from some beast of the forest. A large kavu (such as *Tenth Edition's* Kavu Climber) answers the call, its essence flowing through the tree behind her. 
 

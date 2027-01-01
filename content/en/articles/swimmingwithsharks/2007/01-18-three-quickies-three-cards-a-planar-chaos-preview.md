@@ -755,7 +755,11 @@ render_recovery:
 
 ### I.
 
+<div class="drop-cap">
+
 My friend Brian David-Marshall recently found himself on the wrong side of a ten-beer bet with Scott McCord. I don't really understand the details myself, as **Magic: The Gathering** is my game rather than some competition involving bats and pitchers (cricket maybe?). Even if I could describe the basis for their wagering, this is a **Magic** site and you've probably already lost interest. The important things are 1) BDM was down ten brews that he didn't want to pay up on, and 2) he bet on the Metropolitans, and was damned from the outset (should have known better, especially being a lifetime New Yorker).
+
+</div>
 
 So Brian, creative and devious as he is, with an inside track even more *inside* than most, summoned all his forbidden knowledge as the Pro Tour Historian to create a snare whose tendrils would play directly and specifically into the quirks and foibles of the otherwise clever McCord.
 

@@ -84,7 +84,11 @@ archive_source:
   sha256: 3f40bf18fe7803be5c43536169a0ad2f2e05b46e53c0b4cc7d56b8bc6c7f0ac7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The votes are in and the public has spoken. Mostly I think what the public said was: “Who are these guys?” and then voted for the cards they liked best. In any case, the upcoming Wizards Invitational on ***Magic** Online* should be fun; there's a nice cross-section of WotC employees playing which includes most of the familiar names that have been associated with **Magic** through the years, including Richard Garfield. The winner gets to make a new ***Magic** Online* avatar, which will be available exclusively to people who log in to ***Magic** Online* on its first birthday: June 24.
+
+</div>
 
 ![Magic Online](https://i.ormos.uk/74/66/7466c2d30b8641710e671bed8e47bf6ed61244f4ec15dbabba916aa3d96ec399.jpg)
 

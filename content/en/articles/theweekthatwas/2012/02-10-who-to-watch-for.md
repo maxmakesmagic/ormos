@@ -78,7 +78,11 @@ archive_source:
   sha256: 99d5239fcf95b3e86d59a7f2f161259789c43f57b2b1c3d290dd7ad08b537237
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As I sit here writing this week's column—looking out of my hotel window at the Hawaiian panorama before me—we are little more than 24 hours away from the first round of our brand-new expanded video coverage for Pro Tour *Dark Ascension*. I have not been more nervous and excited before a Pro Tour since getting ready to play in my first PT way back at the second Los Angeles in 1997, or my first actual event as a member of the coverage team at Pro Tour Yokohama in 2003.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw181_island.jpg)  
 

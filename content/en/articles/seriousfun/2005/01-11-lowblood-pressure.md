@@ -244,7 +244,11 @@ render_recovery:
   - Fling
   occurrences: 2
 ---
+<div class="drop-cap">
+
 One of the toughest lessons to learn in multiplayer **Magic** is balance. There's balance of creatures with removal, balance of land with non-land, balance of expensive spells with affordable ones, and so on.
+
+</div>
 
 This week, however, we're focusing on a very specific balancing act: the balance of good sense to hold back blockers, with the desire (and eventually the urgent need) to get rid of one or more opponents.
 

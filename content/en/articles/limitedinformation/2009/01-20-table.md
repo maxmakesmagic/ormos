@@ -76,7 +76,11 @@ archive_source:
   sha256: e5d6652745bdf225c1cfd6ee75381662c729b28bceff68cda31c0c3fac8c3b24
 render_recovery: []
 ---
+<div class="drop-cap">
+
 To refresh you on [last week](/en/articles/limitedinformation/2009/01-13-what-do-you-prefer)'s bonus exercise: It's pack 3, you're drafting an aggressive green-white deck, and so far you have the following cards:
+
+</div>
 
 3 [Akrasan Squire](https://web.archive.org/web/20090120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akrasan+Squire)  
  1 [Steward of Valeron](https://web.archive.org/web/20090120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steward+of+Valeron)  

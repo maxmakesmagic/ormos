@@ -79,7 +79,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to **Magic** Rules Manager John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20050312000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20050312000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 Microsoft might be the giant of the software companies, but it's Silicon Valley in California (and industrialists in Japan) that often get credit for innovations in the industry. Likewise, while Seattle is the home to Wizards of the Coast and **Magic**, it's often the East Coast of the US (and more Japanese mad scientists) that pushes the limits of old and new **Magic** tech. This past weekend was no exception as 390 Extended players battled in the shadow of the Space Needle at Grand Prix Seattle. Check out the great coverage of [the event](/en/articles/event-coverage/2005/03-05-live-coverage-of-grand-prix-seattle) for details of Philadelphia's Ernie Marchesano's victory and Tsuyoshi Fujita's wackiness. Eight lucky players now have invitations to head to PT Philadelphia in May (Philadelphia being where Richard Garfield came up with the idea for **Magic**). But this weekend is going to be about team limited at [Pro Tour Atlanta](/en/articles/event-coverage/undated/nova-burns-brightest-in-atlanta-2).
 

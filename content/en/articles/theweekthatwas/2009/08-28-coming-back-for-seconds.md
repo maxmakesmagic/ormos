@@ -98,7 +98,11 @@ render_recovery:
   
  ![](https://i.ormos.uk/90/3a/903a1016937701499ebaf15e19fb522d3123345454131a0fc45ff4135200bf5e.jpg)
 
+<div class="drop-cap">
+
 As the 2007 Pro Tour season got underway, Martin Juza was wondering about his place in the game. He was a two-time National Champion for the Czech Republic, had demonstrated an ability to successfully navigate the Day One waters of a Pro Tour, and was coming off of a 34th place finish at Worlds in New York. Still, he had been playing on the Tour since 2003 and only had 30 lifetime Pro Points across four years of play—and nearly a quarter of of those had come at Worlds the previous season. Martin was considering quitting the game if he could not get his 2007 season of to a strong start. He started that tournament on a 7-0 tear and ended up in 10th place. He has not looked back since amassing 81 Pro Points over the past two seasons, propelling him from relative obscurity to across the Hall of Fame eligibility threshold for the Class of 2013, and is fresh off back-to-back 2nd-place finishes in [Grand Prix–Brighton](/en/events/2009/gpbri09/here-i-ruel) and [Grand Prix–Bangkok](/en/events/2009/gpban09/kurihara-crushes-bangkok). With the finish last weekend in Bangkok he jumped to within 9 points of the Player of the Year lead.
+
+</div>
 
 When the 22-year-old full time gamer from Pilsen, Czech Republic is asked to fill in his occupation on increasingly frequent Top 8 player profiles, he will often joke, "No thanks!"
 

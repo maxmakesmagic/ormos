@@ -145,7 +145,11 @@ display_title: <i>Eventide</i> Pool
 ---
 * * *
 
+<div class="drop-cap">
+
 Hello and welcome to Week 2 of *Eventide* Previews. Today I'm going to talk about how the two new mechanics in the set were designed and I'll even show off a card in the set for each (although be forewarned, one of the cards might not feel all that new). But before I do that I have to do something that my right and left brain didn't feel like doing last week—I have to introduce the *Eventide* design team.
+
+</div>
 
 Before I begin that, let me set the stage for how this team began. Originally, I wasn't going to be the lead designer for *Eventide*. I was leading *Shadowmoor* and plans were that another member of R&D was going to lead the set, which I was happy about because *Shadowmoor* while being a large set ended up being designed in slightly less time than is normally allotted for a big set. Plus, this was our first four-set block (or our first back-to-back two mini-blocks in a single year—however you want to look at it) and I was a little fried, so I was happy to give the reins to someone else. I was planning to be on the team (gotta keep my streak alive), but there's a lot less pressure when you're just contributing than when you're running the show. 
 

@@ -92,7 +92,11 @@ render_recovery:
   - Boros Guildmage
   occurrences: 2
 ---
+<div class="drop-cap">
+
 The *Ravnica* card **Darkblast** is a subtly tricky card. As the only instant with the Dredge mechanic, it is the only card you can cast, dredge and cast again in the same turn (without help from other effects).
+
+</div>
 
  ![Darkblast](https://i.ormos.uk/64/a7/64a756a03c2489ddd77b8076c594f99c0878149cf3fac87183d5945fb4ce9824.jpg) 
 

@@ -77,7 +77,11 @@ render_recovery: []
 ---
  
 
+<div class="drop-cap">
+
 IT HAS BEEN SAID that **Magic** is a battle, largely, between iconic two-drop creatures. The linear centerpieces, [Wild Mongrel](https://web.archive.org/web/20130704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel) and [Arcbound Ravager](https://web.archive.org/web/20130704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager), were champions of their respective Block Constructed formats; the most popular two-drops in their respective Standards; and longtime competitors—including against one another—in big formats as far afield as Extended, Modern, and Legacy.
+
+</div>
 
 The Invitational Wizards, [Meddling Mage](https://web.archive.org/web/20130704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage) and [Dark Confidant](https://web.archive.org/web/20130704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant), have both torn up combo decks and enabled combo decks. They have blocked key cards, drawn extra cards; stood alongside [Isochron Scepter](https://web.archive.org/web/20130704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isochron+Scepter)s and [Dark Depths](https://web.archive.org/web/20130704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Depths); fiddled with [Sensei's Divining Top](https://web.archive.org/web/20130704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top)s and laughed gleefully at blind [Counterbalance](https://web.archive.org/web/20130704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance)s. Oh, and [Snapcaster Mage](https://web.archive.org/web/20130704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage), of course, has more recently joined their [jeesh](https://en.wikipedia.org/wiki/List_of_Battle_School_students#Ender.27s_jeesh).
 

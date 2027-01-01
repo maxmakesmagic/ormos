@@ -84,7 +84,11 @@ archive_source:
   sha256: fff632c356659050365b8984a14d47cfb798d02ba1e5f6319b906efe28c0b391
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I'm on vacation.
+
+</div>
 
 At this very moment, I'm writing an article from the den of my wife's parents' home in Erie, Pennsylvania, the buzz of cicadas in the air and the scent of deciduous forests and lake water wafting in through the windows. Lovely.
 

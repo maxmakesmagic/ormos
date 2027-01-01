@@ -598,7 +598,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 First came *Champions of Kamigawa*, and it was indeed filled with all sorts of champions. Eight-and-a-Half-Tails is a champ. Meloku the Clouded Mirror is a champ. Seshiro the Anointed; Kumano, Master Yamabushi; and Kiku, Night's Flower are champions all.
+
+</div>
 
 Next will come *Saviors of Kamigawa* (translation for our British friends who have no idea what I'm talking about: *Saviours of Kamigawa*), and it will be filled with all sorts of saviors. Saviors such as, uh, Billy Bob the Unfortunately Short and, probably, Gertrude the Nervous Milkmaid. Yeah. You'll be blown away by the day-saving heroics of Jimbo, Who Likes Grilled Cheese Sandwiches. Oh, they'll conduct operas to praise the saviortastic savioring of Yolonda the Quizzically Bemused and Phil, Assistant Bowling Coach. And let's not leave out the legendary Goblin who has claimed lordship over the Sokenzan silver mine, because Eeny-Meeny, Mine Daimyo will undoubtedly be the chase rare of the set.
 

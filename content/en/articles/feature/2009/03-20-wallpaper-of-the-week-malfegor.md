@@ -60,7 +60,11 @@ archive_source:
   sha256: 88a98ff465459c201c41a5a843d53474589a1054625a601eb24dd5fcf735a2ec
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is the Demon Dragon from *Conflux*, Jason Chan's **[Malfegor](https://web.archive.org/web/20090320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Malfegor)**. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/c3/32/c3327b69400fe598469a937c408939f6f3f4e832ba69b3ccfdfa1be2d5dfbc38.jpg)
 

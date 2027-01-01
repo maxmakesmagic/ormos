@@ -67,7 +67,11 @@ render_recovery:
   - Elspeth, Knight-Errant
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Volkan Baga's **Elspeth, Knight-Errant** from the *Shards of Alara* set. Enjoy.
+
+</div>
 
   
 

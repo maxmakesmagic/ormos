@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 If you're of adult age and have some disposable income, taking a road trip with friends is one of the greatest things that you can do. It's with this spirit of exploring and experiencing that led me to take advantage of the kind offer I received: heading out to Minneapolis, MN for this past weekend's U.S. Nationals tournament.
+
+</div>
 
 Of course, minor differences existed for my trip. I flew instead of driving. I didn't actually go with any friends (but met many once I arrived). I had some business things to attend to throughout the time I'd be out in the Twin Cities. However, there is one thing that was adamantly the same for so many others piling into the Minneapolis Convention Center: the love of playing **Magic**.
 

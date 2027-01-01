@@ -68,7 +68,11 @@ archive_source:
   sha256: 99aa2d5798b849e399e1b1a4f132adde81394d3ef3ea5babda9041c692610756
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In late October, [we solicited your feedback](/en/articles/feature/2008/10-29-prereleases-follow-up) regarding the recent *Shards of Alara* Prereleases and Launch Parties. Important goals for us were to make the event broadly accessible while offering a similar experience to players around the world.
+
+</div>
 
 The attendance for the *Shards of Alara* Prerelease reached a never-before attained level for a single weekend; more players than ever before had the opportunity to participate in a Prerelease. At the same time, we recognized that your feedback would be important in order for us to evaluate potential improvements. We received over 11,000 answers, from all over the world, to the survey posted a few weeks ago. This is tremendous feedback for us; thanks for your participation!
 

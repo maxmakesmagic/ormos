@@ -107,7 +107,11 @@ archive_source:
   template: contentful
   sha256: 2788dad2597173ae4ab90fd6b96add5e32851b731738fb10524fd38aafb4d879
 ---
+<div class="drop-cap">
+
 Welcome to Fated Week. This week, we are going to be talking about Fate and [the Fated cycle](https://web.archive.org/web/20140310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?sort=cn+amp;output=spoileramp;method=visualamp;action=advancedamp;set=%20%5B%22Born%20of%20the%20Gods%22%5Damp;name=%20%5BFated%5D) from *Born of the Gods*. I'll be honest, I wasn't quite sure what to write about when I sat down to make this column. The Fated cycle doesn't exactly have the most elaborate design story. In fact, the design team didn't even make it. Tom LaPille had [his team](/en/articles/feature/2014/01-13-devign-inspiration) make it during development, so there wasn't a lot of story to tell. But then, something hit me.
+
+</div>
 
 You see, I like to consider myself a historian of the game; that history is not just about the elements around the game, but also the game itself. When I look at the Fated cycle I see a rich history of card design. So today, I thought what I would do is take this cycle and show all the elements of design that led up to it being made. In many ways, this is a history column, but instead of talking about people, I am going to talk about design. Good thing this is the design column.
 

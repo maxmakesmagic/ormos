@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ## Forget about fat stats – let's look at some fat art.
 
+<div class="drop-cap">
+
 Ah, yes... Fatty Week. You know what's true about many, many fatty foods – they *taste* good. French fries... tasty. Ben & Jerry's... very tasty. Pepperoni... a reason to live. But all of these, in spite of their wondrous flavor, will add to your pants size.
+
+</div>
 
 You see, good flavor and pants size go hand in hand. At this point, I am speaking metaphorically. What I am talking about is mondo–power and toughness Magic creatures. More specifically, I am talking about the art for the big bruisers that the Magic community has so lovingly dubbed "Fatties."
 

@@ -274,7 +274,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to Spirit Week! With the new focus on Spirits in *Champions of Kamigawa*, we've decided to dedicate a week to this age-old creature type. And as I have the design column, it seems only natural to talk about the design of a number of spirits and hopefully give you some more insight into the design process along the way.
+
+</div>
 
 ### Angelic Curator (*Urza's Legacy*)
 

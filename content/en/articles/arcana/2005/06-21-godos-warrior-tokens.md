@@ -92,7 +92,11 @@ render_recovery:
   - Tenza, his trademark spiked-log-on-a-chain
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The *Saviors of Kamigawa* sorcery **Rally the Horde** adds a potentially enormous horde of angry Warrior tokens to your team. 
+
+</div>
 
  ![Rally the Horde](https://i.ormos.uk/9b/1c/9b1c2419d65344b899058dbf13b30830c9b37bd3a1096536ef3d60a9aa96b8c5.jpg) 
 

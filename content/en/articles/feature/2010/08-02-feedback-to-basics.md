@@ -76,7 +76,11 @@ archive_source:
   sha256: a0e94561a29a6a1a31bba3e1a68dfe666e7a7e786aa716e3365eba08659fa577
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Feedback Week. This week we're going to talk about how all of you have an opportunity to shape the game you play. Wizards of the Coast long ago decided that connecting with our audience was important and as such we have gone to great lengths to reach out to all of you. **Magicthegathering.com** is one of the best examples of how we've done this. Do you want to know what we're up to? Interested in what comes next? Are you curious what reasoning went into those decisions? Each and every week, we tell you. I've been writing Making **Magic** for nine years (and in numerous other forms before that) to inform you all what is going on with **Magic** design.
+
+</div>
 
 ![](https://i.ormos.uk/cf/1a/cf1a4d4527ecc82c37f5c1bec5553e90d21ab1b169f99b84c37739dc1723ce3f.jpg)
 

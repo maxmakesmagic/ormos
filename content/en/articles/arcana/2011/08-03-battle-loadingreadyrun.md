@@ -70,7 +70,11 @@ archive_source:
   sha256: 623cdf911d61ec39b4a79b315519364b5fb1071a0f5616f8b1990abd9d1dec4e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 How would you like to play **Duels of the Planeswalkers** 2012 against the members of a prominent Canada-based Internet sketch comedy group?
+
+</div>
 
 Are you thinking about it? Have you decided on an answer? Is it locked in? Pencils down!
 

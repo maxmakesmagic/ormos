@@ -88,7 +88,11 @@ archive_source:
   
   
 
+<div class="drop-cap">
+
 After weeks of speculation, teasers, and slow reveals, *Innistrad* is finally upon us, with Prereleases taking place the world wide all weekend, many of them fittingly kicking off at midnight Friday. With the cracking of those packs, before the crack of dawn, players will start humming to the sweet music of the new cards while fantasizing about the fiendish creations they are going to build to terrorize their local Friday Night **Magic**.
+
+</div>
 
 I am going to be spending next weekend—the very first days that *Innistrad* is legal in Standard—in Philadelphia sitting in the GGsLive booth at the [$10,000 MtgGrudgeMatch](http://www.mtggrudgematch.com/), and I have been doing my homework about what this new Standard format might look like. I have been pouring over the set since it went live this past Monday and looking for the cards, combinations, and linear strategies that might make their dramatic debut on camera next Saturday...
 

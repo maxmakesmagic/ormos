@@ -824,7 +824,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/2b/89/2b897770c7aae9350aed5b5aab859638a1658f7cb79dcb3558358a2df613fe5a.jpg)
 
+<div class="drop-cap">
+
 David Williams has a number of tournament successes, most notably in team events, where he has two team Grand Prix wins. He is currently teaming with Bob Maher and Neil Reeves, and is trying to pick up a couple of pro points today to get invitations to the next individual Pro Tours. Jonathan Becker has been playing tournament Magic basically since its inception, and was a member of Tongo Nation, one of the first teams of Magic pros. He is also known for his internet writings. Dave and Jon chatted a bit about playing in the feature match area - both seemed to prefer normal matches to ones in the spotlight, but neither seemed particularly uncomfortable.
+
+</div>
 
 ### Game 1
 

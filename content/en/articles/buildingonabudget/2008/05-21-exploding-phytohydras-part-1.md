@@ -415,7 +415,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hello everybody, and welcome back to Building on a Budget, the **magicthegathering.com** column dedicated to building decks that cost 30 tickets or less using **Magic Online**! A few weeks ago, I ran [an article](/en/articles/buildingonabudget/2008/04-30-boab-unplugged-twenty-older-gems) highlighting twenty underused gems from older sets. You voted, and here were the top three finishers:
+
+</div>
 
 <table><tbody><tr><td colspan="3"><b>Which of these ideas do you most want to see a deck built around?</b></td>&#10;</tr>&#10;<tr><td>Sprouting Phytohydra</td>&#10;<td>821</td>&#10;<td>12.1%</td>&#10;</tr>&#10;<tr><td>Zur's Weirding</td>&#10;<td>734</td>&#10;<td>10.8%</td>&#10;</tr>&#10;<tr><td>Braids, Cabal Minion</td>&#10;<td>586</td>&#10;<td>8.6%</td>&#10;</tr>&#10;</tbody></table>
 

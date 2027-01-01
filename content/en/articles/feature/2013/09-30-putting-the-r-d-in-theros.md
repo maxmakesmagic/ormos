@@ -83,7 +83,11 @@ render_recovery: []
     **Preliminaries:** October 24 - 28
     **Finals:** October 30 - November 6
 
+<div class="drop-cap">
+
 Hello my friends! My name is Jonathon Loucks, and I'm a digital designer here in Wizards R&D. I love telling stories about my job, and that's exactly what I get to do today! I'm going to give you a behind-the-scenes look into how *Theros* got onto **Magic Online**.
+
+</div>
 
 But first, I wanted to introduce you to the digital R&D team, which has grown quite a bit over the last few years. Led by Ken Troop, we're the team that now owns the design of **Magic Online**. In addition to digital R&D tasks, we're also a part of greater **Magic** R&D, meaning that we still get to keep our fingers on the pulse of **Magic** and participate in set design, development, and testing. Here are the team members:
 

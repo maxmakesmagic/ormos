@@ -71,7 +71,11 @@ archive_source:
   sha256: 2efdc5068649f452afca9e1f8718941356f919629e18a4cb7b0671200577e432
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Mark Poole's [Ancestral Recall](https://web.archive.org/web/20131218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Recall) from the **Magic Online** Holiday Cube. Enjoy. 
+
+</div>
 
 <table><tbody><tr><td>&#10;						<img alt="Ancestral Recall" src="https://i.ormos.uk/04/dd/04dd4521f25805fec400413ef89afac4deb6dc20210f3726bda6327337448be3.jpg"></td>&#10;					<td>&#10;						<img alt="Ancestral Recall" src="https://i.ormos.uk/f4/56/f4568e966d29cd383f635eae385e53fd0eeb748d71823a0f58f1760116abe32e.png"></td>&#10;					<td>&#10;						 &#10;					</td>&#10;				</tr></tbody></table>
 

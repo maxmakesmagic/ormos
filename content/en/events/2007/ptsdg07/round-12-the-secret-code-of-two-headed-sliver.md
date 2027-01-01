@@ -93,7 +93,11 @@ render_recovery:
   - Coral Trickster
   occurrences: 102
 ---
+<div class="drop-cap">
+
 The 2005 Invitational Players' pick and British national Sam Gomersall teamed up with 2004 U.S. National Champion Craig Krempels to make it to the verge of Day 3. On the other side of the table sat 2006 Pro Tour Rookie of the Year Sebastian Thaler, a car salesman near Rosenheim Germany, partnering with fellow German Florian Pils. Both teams are on the Day 3 bubble at 8-3.
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/ce/c4/cec44ab295e6edea3ce4f458774d949a15ba4ab784bf3ea631a92e80d5aaab02.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Sam Gomersall and Craig Krempels face off against Sebastian Thaler Florian Pils at a table not lacking in prior glory.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

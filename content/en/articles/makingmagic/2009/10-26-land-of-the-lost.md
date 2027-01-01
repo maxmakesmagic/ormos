@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/2b/42/2b4275b115ce606ae2ac563afd2ecc834180f056323043da54919a4c4e151b4d.jpg)
 
+<div class="drop-cap">
+
 I have spent numerous columns talking about what we did with the land theme in *Zendikar*. Today, I thought I would spend some time talking about what we *didn't* do. You see, a tiny percentage—under 1%—of all the cards designed for a set ever make it to print. Most cards fall along the way. Today we'll look at some of these fallen cards. To keep it focused, I have chosen to only look at cards that I could classify as having a land theme, be they cards that cared about lands or were themselves lands. Note that I have chosen a single design file to pull these cards from, so they are whatever land-related themes we had in the set at one particular point in time. Some of the cards were in file but not allocated a card slot in the set at the time.
+
+</div>
 
 One other thing before I continue: *Zendikar* had an awesome design team consisting of Doug Beyer, Graeme Hopkins, Ken Nagle, Matt Place and myself. All the cards you are going to see today were created by one or more of these five people. 
 

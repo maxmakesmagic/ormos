@@ -76,7 +76,11 @@ archive_source:
   sha256: 43474d1ea33768290bf16548bed70aeb2b2a9ddcdcf564a81204676dc6033426
 render_recovery: []
 ---
+<div class="drop-cap">
+
 One of the words we use to discuss cards both internally and externally, and a word the player base is fond of using, is "powerful." It is one of those words that has lost a lot of its meaning over time. I mean, powerful in comparison to what? There isn't a whole lot that is powerful compared to [Black Lotus](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus), but if you are comparing a creature to [Gray Ogre](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Ogre), or even [Grizzly Bear](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzly+Bear), then yes, a lot of them do look pretty strong. You could take whatever is considered the average card, but I suspect that it wouldn't be a very useful medium point. There are times where it feels that the word is largely useless in conversations, unless you are willing to take certain givens into the situation, such as the environment the card is being played in, and relative to what. Power is just not the same for Limited and Constructed, so it is important (at least for us) to be on the same ground when discussing what we mean when we talk about cards being powerful.
+
+</div>
 
 ![](https://i.ormos.uk/f4/9a/f49a83776563e5b0483f7a3b57e08355b9a85e5eaed2c7a8417b2e02f021225e.jpg)
 

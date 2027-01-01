@@ -75,7 +75,11 @@ render_recovery:
   - Arc-Slogger
   occurrences: 30
 ---
+<div class="drop-cap">
+
 Both of these competitors are playing Red, but their decks qre very different. Nassif has a very heavy land-destruction deck, and Peset is playing Goblins with both Biddings and Read the Runes (not to forget the key one Echoing Truth). At this point every deck left in the tournament was base-red, with only a few splash cards stopping the color's total domination.
+
+</div>
 
 ### Game 1
 

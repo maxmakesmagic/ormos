@@ -87,7 +87,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;&#10;&#10;&#10;&#10;&#10;<div id="storelocatorsearchbox588777499">&#10;    <img src="https://i.ormos.uk/6b/6f/6b6f17bce2e891566e479280a30a5cbe41354c28d8c9f615bd7ca238d28358d8.png">&#10;    <div>Find a Store Near You!</div>&#10;    <div>Find a Store Near You!</div>&#10;    <img src="https://i.ormos.uk/aa/2d/aa2d856b8b1852be77c7f1ab5a2a8d77bb1a0a6905da307d9b4e020d21db0d65.png">&#10;    <div id="storelocatorinput588777499">&#10;        &#10;        <div id="storelocatorsearchbutton588777499"></div>&#10;    </div>&#10;</div>&#10;&#10;&#10;&#10;<div>&#10;&#10;</div></td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Gavony Township, Intangible Virtue, and Honor of the Pure team up with a great big pile of tokens in Robert Smith's FNM-ready Top 16 deck from a recent StarCityGames.com Standard Open.
+
+</div>
 
   
 

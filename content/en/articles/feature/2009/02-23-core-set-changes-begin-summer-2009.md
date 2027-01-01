@@ -68,7 +68,11 @@ archive_source:
   sha256: c5b83c89f6b1f7928dbf2b79b33d952d2f58b5059a29d84958c3d2074924a98c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Beginning with the **Magic: The Gathering** core set which will be released on July 17, 2009, Wizards of the Coast will be making a number of changes to core sets. In preparation for the core set launch, we wanted to outline for you the changes that you'll see when the next core set is released.
+
+</div>
 
 ### Set Name
 

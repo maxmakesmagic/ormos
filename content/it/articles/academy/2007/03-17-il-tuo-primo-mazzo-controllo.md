@@ -514,7 +514,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 La maggior parte delle partite di **Magic** vengono decise da una delle seguenti lotte: la corsa al danno o la guerra di logoramento. 
+
+</div>
 
 Nella corsa, cerco di sviluppare il mio piano (la mia combo, i miei 20 danni, il mio blocco, le mie creature imbloccabili o qualsiasi altra cosa) prima che ci riesca il mio avversario. In una guerra di logoramento, io e il mio avversario scambiamo le nostre minacce e risposte (Grizzly Bears per te, Shock per me; Stupor per te, Mana Leak per me; Disintegrate per te, Healing Salve per me) fino al momento in cui uno di noi rimane senza risorse (spesso tutte le nostre minacce sono state uccise e non abbiamo modo di trovarne altre) e l’altro è libero di continuare il suo piano. 
 

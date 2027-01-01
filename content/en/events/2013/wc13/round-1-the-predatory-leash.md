@@ -65,7 +65,11 @@ render_recovery: []
 
 * * *
 
+<div class="drop-cap">
+
 As happy as Ben Stark was with his incredibly powerful UW Affinity deck, he was much less happy once he saw Martin Jůza's decklist.
+
+</div>
 
 "I have two [Trygon Predator](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trygon+Predator)s in my maindeck," Jůza said with a smile as he perused Stark's near-perfect Affinity list.
 

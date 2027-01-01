@@ -101,7 +101,11 @@ render_recovery:
   - latestdevelopments@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I think it is time for me to retire as the author of this column. I've written “Latest Developments” over 100 times now and, in combination with all the other duties I have I find it's getting progressively more difficult to give you guys the quality articles you deserve. Sometimes something interesting will happen during my work week that I know you guys would like to know about, and I'm usually pretty happy with the way those articles turn out. However, I don't need to have a regular weekly column in order to keep writing them, especially if there's someone else who can do a better job with “Latest Developments.” 
+
+</div>
 
 So here's what I'm going to do: when one of those interesting issues does come up at work, I'll still write about it. I've always seen myself as a gamer first and a WotC employee second. I care more about the game of **Magic** than I do about the company and I think that perspective has allowed me to recognize what sorts of things **Magic** customers want to hear about. Whether it's the change to the artifact card frame, or the creation of the S-series, or the state of ***Magic** Online*; I will still be pushing the powers that be to let me tell you what's up. Consider me your rogue gamer agent that somehow snuck behind enemy lines and continues to bring back reports.
 

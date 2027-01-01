@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Congratulations to Marlon Gutierrez on winning [Grand Prix Dallas/Fort Worth](https://web.archive.org/web/20131209000000/https://magic.wizards.com/en/events/coverage/gutierrez-seizes-victory-fort-worth)! 
+
+</div>
 
 <section class="archive-deck" data-deck id="marlon_gutierrezs_orzhov_control">
 <h2>Marlon Gutierrez's Orzhov Control</h2>

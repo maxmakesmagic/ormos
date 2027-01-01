@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/e5/b8/e5b8408ef10e5dc52bcc5d52016ed4153b9bd12d429ff485e4625941ba76f96c.jpg)
 
+<div class="drop-cap">
+
 These two are playing for the Top 8. At thirty-one points they have a good chance of sneaking in. The last time I saw Blech in a Feature Match table he was crushing Jan Doise on the way the Grand Prix Genova title. Today he is fighting for another Top 8.
+
+</div>
 
 ### Game 1
 

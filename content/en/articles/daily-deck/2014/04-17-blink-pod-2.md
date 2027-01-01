@@ -74,7 +74,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 By now, I think almost everyone is familiar with the concept of a value-based [Birthing Pod](https://web.archive.org/web/20140417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) deck. For those not in the know, rather than set up some two- or three-card combo that wins you the game, you can use [Birthing Pod](https://web.archive.org/web/20140417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) to trigger enters-the-battlefield effects to generate board and/or card advantage.
+
+</div>
 
 ![Momentary Blink](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Momentary%20Blink&options=)I never thought we'd take it this far.
 

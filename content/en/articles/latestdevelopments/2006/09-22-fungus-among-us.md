@@ -94,7 +94,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Surprise! Aaron is out of the office this week, so I'm jumping in to guest-write this week's column like a literary [Ninja of the Deep Hours](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ninja+of+the+Deep+Hours). Is it because I co-designed and co-developed *Time Spiral*, just like Aaron? Is it because my *Guildpact* and *Coldsnap* articles became runaway bestsellers? Or is it just because I couldn't resist the chance to write about our final *Time Spiral* preview card? You could scroll down to the card right now, but first let me take you on a little journey.
+
+</div>
 
 ### Pummel the Goldfish
 

@@ -1174,7 +1174,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 First, the week's breakdowns:
+
+</div>
 
   
 

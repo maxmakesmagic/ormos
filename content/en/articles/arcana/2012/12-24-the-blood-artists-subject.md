@@ -77,7 +77,11 @@ render_recovery:
 ---
 *This Arcana originally appeared on May 10, 2012.* 
 
+<div class="drop-cap">
+
 This is Blood Artist from *Avacyn Restored*.
+
+</div>
 
   
 

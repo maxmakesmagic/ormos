@@ -1054,7 +1054,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/f0/d1/f0d1a7cd821a239d6d4e3b88b7de6b09b944430c3f4072b01ad8f28f8ef95e1b.jpg)
 
+<div class="drop-cap">
+
 I originally wanted Birds of Paradise, but that Avatar had already been bogarted by former Single Card Strategies columnist Adrian Sullivan before I emailed Auction of the Geniuses Lord and Master Zvi Mowshowitz. Unlike many of the other deck designers, I actually tested the Vanguard format, and several Avatars, a great deal before submitting my deck; I went on to try Elvish Champion (a free Llanowar Elves is the next best thing to Birds of Paradise, right?) and Prodigal Sorcerer (which *seemed* broken), but like a naïve hayseed taking his first steps off the bus and onto the corner of 42nd and Broadway for the first time, I had no idea how the Vanguard format worked or what I was getting into.
+
+</div>
 
 If you've never played Vanguard – especially online Classic – you might assume that an attrition strategy like Prodigal Sorcerer might be encouraging, or a wee bit of mana acceleration via Llanowar Elves might be a solid way to go… However I got a crash course on the wrong ends of Seshiro the Anointed, Higure, the Still Wind, and my eventual Avatar, Hell's Caretaker, which caused me to greatly revise my position on the format.
 

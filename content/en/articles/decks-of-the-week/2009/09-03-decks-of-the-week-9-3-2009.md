@@ -70,7 +70,11 @@ archive_source:
   sha256: 87dbcf91eaef508fd3f2bf0ca864951e9e42a61f62524f8dd9fc5b2787835485
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Shingou Kurihara rallied to win Grand Prix–Bangkok, and just one week later he was sitting in the finals of back-to-back Grand Prix in Niigata! Unfortunately for him, this time it was his opponent's time to shine, and Tsuyoshi Ikeda was crowned champion. We have the Top 8 deck lists from that event, the latest PTQs, the **Magic Online** Championship Series Season 5 finals, and everything happening on **Magic Online**. Check it out!
+
+</div>
 
 *   **Grand Prix–Niigata**
 

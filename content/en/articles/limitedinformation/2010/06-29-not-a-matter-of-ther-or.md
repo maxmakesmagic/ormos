@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: f142c691a65ab102752d23db31a17fa861b9c4cccdab4cf9f1cea6a41e15a50e
 ---
+<div class="drop-cap">
+
 Regardless of the format, you need to find productive ways to live long enough to win a race with your evasion creatures, dominate the game with incredibly powerful spells, or simply swarm your opponent. 
+
+</div>
 
 Unlike black, or red, or sometimes even white, blue rarely has the ability to flat out destroy creatures. Sometimes blue is fortunate enough to get a card like [Narcolepsy](https://web.archive.org/web/20100629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcolepsy) that can permanently deal with a top threat for the bargain basement price of ![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg), but cards like [Narcolepsy](https://web.archive.org/web/20100629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcolepsy) simply don't come along every day for blue. 
 

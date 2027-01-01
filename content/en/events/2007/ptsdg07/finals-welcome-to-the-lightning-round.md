@@ -78,7 +78,11 @@ render_recovery:
   - Bonesplitter Sliver
   occurrences: 28
 ---
+<div class="drop-cap">
+
 In what was quickly shaping up to be the fastest Pro Tour Sunday of all time, the Sliver decks of Chris Lachmann and Jacob Van Lunen would be pairing off against the more traditional color archetypes of Kentaro Yamamoto and Yuuta Takahashi.
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/c7/c0/c7c09682509ae2767cfaae04318bb8180ec8d5c3aa582ea8c14528709b5d0f0c.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Chris Lachmann and Jacob Van Lunen have come this far on the backs of Slivers, but Kentaro Yamamoto and Yuuta Takahashi will not go down quietly.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

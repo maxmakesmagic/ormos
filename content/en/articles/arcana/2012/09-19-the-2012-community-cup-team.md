@@ -68,7 +68,11 @@ archive_source:
   sha256: 7ea9643538f032ef51e7ccbe1e335056ebdd37d6aa34792c26fb09a1e6b75d04
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Every year we bring a handful of individuals from the **Magic Online** community to Wizards' offices to compete in the Community Cup! They battle against employees of Wizards across a variety of formats over a few days. We'll be announcing more information for the event in the upcoming weeks, but today we're happy to announce the team which will come to Seattle to battle on behalf of the **Magic Online** community.
+
+</div>
 
 The Community Cup will run from Oct. 24-26; that's the week after Pro Tour *Return to Ravnica*. They will also make use of the new client currently in wide beta. If you haven't yet, [download it](/en/articles/magiconline/2011/10-17-download-magic-online) and give it a try!
 

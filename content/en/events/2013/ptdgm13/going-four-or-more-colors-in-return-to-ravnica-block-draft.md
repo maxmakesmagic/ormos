@@ -59,7 +59,11 @@ archive_source:
   sha256: b18f56b3b5e6e8dc06e1ded5ec492789f7a89bc9ac16c90aff64902c745cb671
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Your mana is more important than your spells."
+
+</div>
 
 That quote, attributed to Sam Black, is the crux of Bob Maher's plan for drafting *Return to Ravnica* Block. "You have to have good mana," Maher said. In this Limited format, the idea behind aggressive decks is to be as close to two-colors as possible. Martin Juza, Zvi Mowshowitz, and many other players already shared what that means for Draft. Maher's approach is entirely the opposite.
 

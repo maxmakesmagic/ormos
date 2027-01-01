@@ -69,7 +69,11 @@ archive_source:
   sha256: 4bc68fc23db0bd4476d11d0257450f9c21cbb1edeea915629d68e8bb61a90937
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Tons of players all over the world got their first taste of the exciting new *Conflux* set this weekend at the official Prerelease tournaments! So what did you think? Are you ready to start building your brand new decks with one of the most exciting new releases in years? Decks of the Week is here to help.
+
+</div>
 
 First up, the most recent PTQ result is in from San Diego. Did Faeries come out on top, or has something pushed the monster from its perch atop the metagame? You'll have to click on the link to find out. And if you're looking for an upcoming PTQ near you? [We can help with that too](https://web.archive.org/web/20090205000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/honolulu09-qualifiers).
 

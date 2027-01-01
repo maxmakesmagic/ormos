@@ -60,7 +60,11 @@ archive_source:
   sha256: 6a5d3d8835dcf73012ed3cf0e8d3f3512a5d9aa7bf57a79993d50b7d61c6284f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Jason Chan's [Khalni Heart Expedition](https://web.archive.org/web/20091125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Khalni+Heart+Expedition) art from *Zendikar*. Enjoy.
+
+</div>
 
 ![Khalni Heart Expedition](https://i.ormos.uk/92/8f/928f6f0758b20d2ba64e46a884e9c9b933eb353097fd683771968d067209c5f4.jpg)
 

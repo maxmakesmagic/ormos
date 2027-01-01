@@ -73,6 +73,10 @@ render_recovery: []
 ---
 *We're taking a two-week holiday break and will be back with new stuff on Monday, January 3, 2011. Until then, please enjoy our favorite Arcanas of 2010. This article originally ran April 6, 2010.*
 
+<div class="drop-cap">
+
 Well, what can we say about this? Created by [confectionism](http://www.confectionism.net/), it's ... cake! Yum!
+
+</div>
 
 ![Cake](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/arcana/422_cake.jpg)

@@ -84,7 +84,11 @@ archive_source:
   sha256: 411ec34a95d07a2370973e017e10da362ada1f8dc256618a0da44761e118ff2a
 render_recovery: []
 ---
-Welcometo Tenth Anniversary Week! In celebration of the Tenth Anniversary of **Magic**, all of the columnist will be using their columns this week to share personal memories of the game. (My promised mailbag column will appear next week.)
+<div class="drop-cap">
+
+Welcome to Tenth Anniversary Week! In celebration of the Tenth Anniversary of **Magic**, all of the columnist will be using their columns this week to share personal memories of the game. (My promised mailbag column will appear next week.)
+
+</div>
 
 When I first heard this assignment, I was taken aback. I’ve been working for Wizards of the Coast for almost eight years. Freelancing for nine. And playing **Magic** for ten. I have a *lot* of **Magic** memories. As such, I’ve decided to share my top five **Magic** memories. In addition, I decided for this column to limit my stories about interacting with the game itself as a player and not stories about making the game. (Don't worry; you'll have endless columns on those stories.)
 

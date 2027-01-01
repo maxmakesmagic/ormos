@@ -59,7 +59,11 @@ archive_source:
   sha256: b5016d7cd043f590d89f434e46ce8407441fff6ec4a64efe13358a875da165c5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You know it had to be this one on Golgari Week. This week's desktop wallpaper is the *Ravnica: City of Guilds*, **[Savra, Queen of the Golgari](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savra%2C+Queen+of+the+Golgari)** by Scott M. Fischer. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/d4/3d/d43dca95657a2c94e74875c170441701b5f2739691b419201157d5a1e30a68f8.jpg)
 

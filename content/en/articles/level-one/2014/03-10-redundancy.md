@@ -234,7 +234,11 @@ render_recovery:
   - Wild Nacatl
   occurrences: 261
 ---
+<div class="drop-cap">
+
 Over the past couple of weeks, we talked about how some cards are better than others in specific ways.
+
+</div>
 
   
 

@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![Arcbound Ravager](https://i.ormos.uk/6f/17/6f17a8af4fb4a5267995bce88a2f3f45ac085698761ffb664575e3b61545272d.jpg)
 
+<div class="drop-cap">
+
 It is a sentiment I've heard from a number of players: Affinity is the best deck in Game 1, but sideboarding is scary as hell. Last year the big enemy was [Energy Flux](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Energy+Flux), but this year it has been upgraded into [Kataki, War's Wage](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kataki%2C+War%27s+Wage). Even decks that would not naturally have white in them are finding room for this card, forcing Affinity players to often face a two-drop capable of taking them right out of the game. Particularly hateful players can even play it in the maindeck, and some Japanese players are doing exactly that.
+
+</div>
 
 Meanwhile, Affinity players have a hard time responding with sideboard cards of their own. Affinity is based on the synergies inherent in its cards, with each card in the engine being more efficient than the one before it. Sideboarding too many cards often ends up doing more harm than good and defensive sideboarding is particularly difficult. Even if you're confident that you know what you are up against and have the right card to bring in, you might not draw the answer.
 

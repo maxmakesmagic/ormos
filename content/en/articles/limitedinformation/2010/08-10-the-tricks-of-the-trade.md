@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 4dae707e3ea5c4bce528ba6e93006e907bc63d9ca3a7de9c6b49b7dab8e24a5e
 ---
+<div class="drop-cap">
+
 If your opponent is attacking you with a [Grave Titan](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Titan), and you have a [Hoarding Dragon](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hoarding+Dragon) on defense, then you can call on a lot of different tricks to take care of the extremely threatening mythic rare. But you better be ready with a [Condemn](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Condemn), a [Lightning Bolt](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt), a [Giant-Growth](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant-Growth)-like effect (or two) or else you aren't going to have much time to try to get back in the game.
+
+</div>
 
 Heck, even if you have that key trick that you need to deal with the attacking 6/6, you might not be able to overcome the four 2/2 creatures that your opponent made with his or her [Grave Titan](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Titan). 
 

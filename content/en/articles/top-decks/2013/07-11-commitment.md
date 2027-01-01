@@ -74,7 +74,11 @@ archive_source:
   template: drupal
   sha256: b35c53cd43c0fbd4cca05a1d72f4947d32238a1568588ed084a301935602c044
 ---
+<div class="drop-cap">
+
 Today I am going to talk about commitment.
+
+</div>
 
 There are different philosophies in deck building, of course. Some are super straightforward: Playing "the absolute best cards, or the best cards in your chosen color(s), regardless of synergy" is one philosophy, and has been a successful one. Picking nine or ten cards you like and playing four copies of all of those along with twenty to twenty-four lands is another; it has also been successful, especially in beatdown decks or other proactive strategies (although you will often be accused of playing a little-kid deck). These sorts of philosophies can rack up just as many big wins as seemingly more complicated ones... but they are not necessarily the most fun or mentally engaging.
 

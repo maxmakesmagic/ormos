@@ -68,7 +68,11 @@ archive_source:
   sha256: acf0f1eaa4de630968dcc889031810a9203a3e83a19b78ced5e1e636c50aae66
 render_recovery: []
 ---
+<div class="drop-cap">
+
 From time to time, the Pit becomes too cluttered even for the hardy souls of **Magic** R&D. And when it becomes too much, that's when the call goes out: It's Cleaning Day!
+
+</div>
 
 ![](https://i.ormos.uk/bb/6e/bb6e9330e87d55b2ad7dbf8378933465cc3b29aa27039d4ba8e1336bb5bf68c5.jpg) 
 

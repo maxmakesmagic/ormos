@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hello and welcome to Pro Tour *Dark Ascension* Week here on **DailyMTG.com**. The Pro Tour is the highest level of **Magic** competition. Pro Tour competitors are competing for a prize pool of more than $230,000. Money is nice, but qualifying for the Pro Tour is an incredible opportunity for a number of reasons. Thanks to it, I've been to Japan, Malaysia, Spain, Germany, England, and countless other places my friends could only dream of visiting. My time on the Pro Tour was valuable to my personal growth and it gave me a much broader worldview.
+
+</div>
 
 I'm getting ahead of myself, though. You have to qualify before you can go to the Pro Tour and experience these incredible events. There are a few different ways to qualify, but Pro Tour Qualifier events are the most accessible by far. Pro Tour Qualifiers are held regularly all over the world. Winners of these events receive free travel to the upcoming Pro Tour and an invitation to play.
 

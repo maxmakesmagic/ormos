@@ -108,7 +108,11 @@ render_recovery:
   - Wurmcoil Engine
   occurrences: 47
 ---
+<div class="drop-cap">
+
 About seven years ago, I first made the journey into competitive **Magic**. Naturally, you might think I went to some PTQ and busted out my Standard deck, or possibly even a Grand Prix, but you would be wrong. Before I ever even thought about traveling to a Grand Prix, I began by slinging Quirion Dryad and Brainstorm in Vintage. Vintage might seem like a daunting format to get into, and it can be, but it taught me a lot about the game—things that no other format was able to. One of the mainstays of Vintage, though, is a deck called Workshop, or Stax. The deck uses a bunch of fast mana, in the form of both artifacts and lands, to power out expensive colorless spells. Despite spikes in the popularity of the deck over time, it has pretty much always been around. So, naturally, when I first found out about the Legacy version of the deck, I felt pretty nostalgic. 
+
+</div>
 
  ![Metalworker](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Metalworker&options=) 
 

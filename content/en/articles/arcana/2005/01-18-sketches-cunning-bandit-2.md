@@ -118,7 +118,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to another edition of [Sketches](https://web.archive.org/web/20080520181337/http://www.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:)! Again we take a look at a *Betrayers* card [previewed](/en/articles/makingmagic/2005/01-17-flip-service) by Mark Rosewater. **Cunning Bandit**, as a flip card, is already a special challenge for an artist, in that the art must invert as the card is flipped. But Cunning Bandit has an additional dimension -- it starts out human and ends up as a rampaging, legendary kami. But first, some background on the previous work of the artist, Paolo Parente.
+
+</div>
 
 ![Time Stretch art by Paolo Parente](https://i.ormos.uk/2f/1f/2f1f5a5bc92ff71dc6765f8fd37e9486c7f442e457d6d9e85e946d7f2fb605fa.jpg)
 

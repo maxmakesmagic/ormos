@@ -99,7 +99,11 @@ Glissa, Bosh, and Slobad must flee across the harsh world of Mirrodin, running f
 *   [![Swarm & Slam](https://i.ormos.uk/31/bb/31bb287c17a5c68c39d7309383efdef443588bc4529aeca2ecb732170652bc2c.jpg)Swarm & Slam](https://web.archive.org/web/20080808000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_darksteel_themedeck#deck3 "Click to view 'Swarm & Slam'.")
 *   [![Transference](https://i.ormos.uk/f9/e0/f9e0a18358becdc3742b4c3880ca784ee5598136c846ac3d8c6eb8e0a9f0bf37.jpg)Transference](https://web.archive.org/web/20080808000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_darksteel_themedeck#deck4 "Click to view 'Transference'.")
 
+<div class="drop-cap">
+
 S**ecrets Revealed**
+
+</div>
 
 "The world . . . is . . . hollow." This is the secret that Chunth, the Tel-Jilad troll elder, entrusts to Glissa Sunseeker before his death at the hands of a traitor. Armed with that knowledge, Glissa fights her way through the great vedalken capital of Lumengrid, down into the Pool of Knowledge. The Synod's sacred chamber contains a lacuna--a tunnel, saturated with blue mana--that leads to Mirrodin's secret interior. There, huge, bizarre towers of funguslike metal called mycosynth reach up toward an immense inner sun of pure mana.
 

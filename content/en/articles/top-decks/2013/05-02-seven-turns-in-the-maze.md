@@ -75,7 +75,11 @@ archive_source:
   sha256: 90ef7b2fa07612966a3e89a9199e4beaf59aeb9b98262b1431ceec6ce3f862d0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Come tomorrow, we will get our first glances of what lurks at the end of the Implicit Maze. But for now, what about some understandably excited speculation RE: the new set? There is some flash in the *Dragon's Maze* and some basic tools. There are cards that will give powerhouse decks headaches and future sideboard superstars that compare favorably to some pretty impressive historical heroes. Let's have a look at...
+
+</div>
 
  
 

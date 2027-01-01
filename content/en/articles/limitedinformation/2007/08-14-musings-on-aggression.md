@@ -76,7 +76,11 @@ archive_source:
   sha256: d197592afacf4f1cb773c22669b185d8c055f02bf71764ae27f6d69ff8eda74b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 After a disappointing finish at Nationals, I emotionally worked through my result at the venue bar. Here, I was consolidated by Tim Willoughby, who seems to be becoming my muse and all-round guru. He made a few astute Limited comments, some of which dragged up remarks from the past that somehow still clung to my cerebral cortex and that will now make up the contents of this article.
+
+</div>
 
 We were talking about some of the crucial tips that start beginners on the road to victory, and trying to focus on the ones that people, myself included, often forget to mention. The first, and most critical of these, can find its roots in the old chess adage, "The best form of defence is attack." In short, rather than being held in supposed defence, as many men as possible should be tapped sideways.
 

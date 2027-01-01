@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 W*orldwake* is filled with fun and exciting new cards for Standard. Today, I would like to take a look at Standard Esper. I have wanted to play a non-combo deck with [Open the Vaults](https://web.archive.org/web/20100210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Open+the+Vaults) ever since it was first printed in ***Magic** 2010*. The spell seems incredibly strong. One can play a creature based version of Esper and make aggressive trades throughout the early and middle stages of the game. Once an opponent has managed to deal with all the relevant threats, you can cast your version of [Cruel Ultimatum](https://web.archive.org/web/20100210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Ultimatum). A late-game [Open the Vaults](https://web.archive.org/web/20100210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Open+the+Vaults) is very difficult to beat.
+
+</div>
 
 This type of strategy intrigued me when testing decks for Nationals last summer. Unfortunately, the Five-Color Control decks of that era were too powerful, and I found myself losing games even after I haymakered them with an [Open the Vaults](https://web.archive.org/web/20100210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Open+the+Vaults). I was also having a lot of trouble with Faeries and Elf combo. Today, Standard is a format defined by [Bloodbraid Elf](https://web.archive.org/web/20100210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf). Powerful control decks, aggro-control decks, and combo decks are not what they were six months ago.
 

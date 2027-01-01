@@ -178,7 +178,11 @@ render_recovery:
   - Nezumi Graverobber
   occurrences: 178
 ---
+<div class="drop-cap">
+
 Once upon a time, when **Magic** was new, the bar for efficient creatures was set high by a card whose cost was enticingly low. If you read [my preview article](/en/articles/event-coverage/2003/01-09-legions-card-preview-white-knight) for the return of White Knight when *Legions* was the upcoming set, you know how excited I was when first encountering that creature a decade or so back. White Knight was the ideal of weenie perfection given cardboard form: a 2/2 for two, he outstripped everything from the common Grizzly Bears to the rare Elvish Archers... and had two special abilities to boot. What I didn't emphasize in that article was that White Knight wasn't even as good as his eternal enemy.
+
+</div>
 
  ![Black Knight](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Black%20Knight&options=) 
 

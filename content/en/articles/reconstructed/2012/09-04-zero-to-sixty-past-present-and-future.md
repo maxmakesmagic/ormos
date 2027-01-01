@@ -162,7 +162,11 @@ render_recovery:
   - Tarmogoyf
   occurrences: 142
 ---
+<div class="drop-cap">
+
 When I was 10, I started playing **Magic** and coming up with my ideas for **Magic** cards.
+
+</div>
 
 When I was 11, I decided I wanted to work at Wizards of the Coast making **Magic**.
 

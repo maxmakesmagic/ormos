@@ -119,7 +119,11 @@ render_recovery:
   - Purge
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Like a pair of competitive twins, *Darksteel's* **[Emissary of Hope](https://web.archive.org/web/20040422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emissary+of+Hope)** and **[Emissary of Despair](https://web.archive.org/web/20040422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emissary+of+Despair)** are Spirits with similar, yet philosophically opposed, game plans. The white one wants to nurture its master by providing life for each artifact the defending player controls. The black one wants to punish the enemy by inflicting life loss for each artifact he or she controls.
+
+</div>
 
 <table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Emissary of Hope" src="https://i.ormos.uk/fb/ab/fbabb38afe09eb0d73994825b692e85ffd61a07e605088fd456869f36f920ac8.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Emissary of Despair" src="https://i.ormos.uk/9e/68/9e6811eb58bc256689f1e7d1945a4e5b08a865a4f595c6f6b94e4fd3964feeb3.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 

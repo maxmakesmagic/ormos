@@ -67,7 +67,11 @@ archive_source:
   sha256: e7b54bcd02e00c5b0e4cf078e3d449941c43d60a215f895c9785f61f95640e97
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Were you one of thousands of **Magic** players participating in *Worldwake* Game Day last Saturday? Decks of the Week is here to showcase Game Day deck lists from some of the top Wizards Play Network locations around the world. Looking for a new Standard deck idea? You might just find one in the more than 25 Top 8s listed below. Along with that rush of Standard tech, the Extended Pro Tour Qualifier season for San Juan rolls along. With only [a month left in the season](https://web.archive.org/web/20100311000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/sanjuan10-qualifiers), there's still time for you to win the invite and airfare to the second Pro Tour of the season—and a nice vacation to sunny Puerto Rico!
+
+</div>
 
 *   ***Worldwake* Game Day (Standard)**
 

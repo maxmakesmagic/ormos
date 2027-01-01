@@ -68,7 +68,11 @@ archive_source:
   sha256: 4fd71548c06a3597ca38f0b401e113f4b3aecc2f12eac59b2e8df0c98b37dda0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 E*ventide* previews continue today with an update to the [*Eventide* minisite](https://web.archive.org/web/20080816154950/http://www.wizards.com/default.asp?x=magic/eventide/home,,en). We've got a new puzzle and wallpaper, a story about Rhys's Reunion, and of coure the constantly updated Visual Spoiler with all the officially previewed cards so far. That includes cards that have been previewed in magazines, so there might be cards in there *right now* that you haven't seen. And it all still exists in *nine different languages*! Exciting!
+
+</div>
 
 [](https://web.archive.org/web/20080816154950/http://www.wizards.com/default.asp?x=magic/eventide/home,,en)
 

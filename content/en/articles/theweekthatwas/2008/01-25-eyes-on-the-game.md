@@ -84,7 +84,11 @@ archive_source:
   sha256: 63fadd0803b851ede2001f9d99025ca3647c6bf377d7f49ecaa71da1f042fdc9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hopefully everyone had a great time this past weekend sampling the new *Morningtide* cards. I had a family commitment that prevented me from getting near my local event, although I did get a chance to do a couple of drafts this week with friends who won product. I am looking forward to the opportunity to try out the Sealed Deck format when the [Launch Parties](https://web.archive.org/web/20080125000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/releases) occur on February 1st, but in the meantime I going to try and get as many drafts in as possible between now and Pro Tour–Kuala Lumpur.
+
+</div>
 
 I get a lot of email from readers who want to know more about what is like to be a coverage reporter/commentator for **Magic**. One of the best aspects is being able to draft a new set and chalk it up to research. With the new season looming and a lot of new faces on the coverage team over the past couple of years, I thought it would be interesting to get to know coverage regulars Rich Hagon, Bill Stark, and Tim Willoughby. I let them answer some of the questions I get regularly about **Magic**, coverage, and how *Lorwyn* will be impacted by the introduction of *Morningtide*—and tried to work in my own answers whenever possible. 
 

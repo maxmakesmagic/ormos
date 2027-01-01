@@ -79,7 +79,11 @@ render_recovery:
 ---
 ### I. Introduction
 
+<div class="drop-cap">
+
 If you listened to the [PT Philadelphia Top 8 coverage](/en/articles/event-coverage/undated/szleifer-seizes-sunday-2), you may have picked up on a distinction that Randy Buehler made about constructed formats. Great deck designers tend to flourish in one of two *types* of formats, uncharted waters or the established format. Great designers for the Pro Tour itself can figure out decks for formats where there is no set metagame. They crash into the big show with decks designed *for one tournament*, to win that single big money event. They beat up on G/R decks with The Solution or take advantage of the fact that Affinity is under-prepared for, taking first place in Extended tournaments with good Standard decks.
+
+</div>
 
 Great deck designers tend to flourish in one of two types of formats…
 

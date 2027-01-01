@@ -97,7 +97,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome to Rakdos Week. This is the fifth installment of the *Return to Ravnica* block guild theme weeks. (Here are [Selesnya](/en/articles/makingmagic/2012/10-01-designing-for-selesnya), [Azorius](/en/articles/makingmagic/2012/10-29-designing-for-azorius), [Izzet](/en/articles/makingmagic/2012/11-12-designing-for-izzet), and [Golgari](/en/articles/makingmagic/2012/11-26-designing-for-golgari).) This is the second batch of guild theme weeks. The original set of ten was done during *Ravnica* block and focused on the color philosophy of each color pair. (You can see those columns [here](https://web.archive.org/web/20121210000000/http://archive.wizards.com/magic/magazine/features.aspx?tag=color%20pie).) This time around, I'm talking design. How we design for black and red in general and Rakdos in particular.
+
+</div>
 
 For each of these articles, I'm answering the same four questions and talking about how each of the two guild mechanics (the one from *Dissension* and the one from *Return to Ravnica*) were designed. Enough recapping, let's talk Rakdos.
 

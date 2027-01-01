@@ -52,7 +52,11 @@ archive_source:
   sha256: b3f55fc0f864ae6291e38e1aba463f31ae1a42dc5d76f8ede47406b9887cdbb3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Chris Rahn's [Hythonia the Cruel](https://web.archive.org/web/20131030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hythonia+the+Cruel) from *Theros*. Enjoy.
+
+</div>
 
 <table><tbody><tr><td><img alt="Hythonia the Cruel" src="https://i.ormos.uk/c0/51/c05152cf764cb3aff43321485a6d4bc792954927c64fb2203549b945bb649b16.jpg"></td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Hythonia the Cruel" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Hythonia+the+Cruel"></div>&#10;			</div>&#10;			</td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

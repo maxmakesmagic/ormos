@@ -78,7 +78,11 @@ render_recovery:
   - Sliver Queen
   occurrences: 2
 ---
+<div class="drop-cap">
+
 For many people, **Magic** is more than just a game. I mean sure–it is a game–but I mean also that it takes a very deep hold on many of us. It becomes integrated into our daily lives such that people frequently call upon it for big moments in their lives, even if their love for the game is just casual.
+
+</div>
 
 Take, for example, a pair of friends of mine who recently got engaged here in Seattle: Dallas and Kate. In no way can Dallas be described as a serious **Magic** player; he plays it every so often and he'll buy a few booster packs when a new set comes out. But thanks to a small tradition he and his now-fiancee have, he decided to propose using the "ultimate shiny." I'll let Dallas explain.
 

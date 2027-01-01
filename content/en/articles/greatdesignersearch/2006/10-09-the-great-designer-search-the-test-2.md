@@ -88,7 +88,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/22/3b/223b66df3a81d0772bc5bfa6e4972e60c0ed794a1c308e35d0d14d39d2cff784.jpg) 
 
+<div class="drop-cap">
+
 On Friday, August 25th, The Great Designer Search began. All applicants began by writing ten essays on a variety of hard questions. Everyone who passed the first wave was asked to take “The Test.” The Test was a thirty-five question multiple choice test checking the applicant’s knowledge of different things that a designer needs to know.
+
+</div>
 
 ![Test_of_Faith](https://i.ormos.uk/10/58/105811807225f93d28fdf4e476a58034107f220cff9c478d1a5bb5e3b98f5249.jpg)
 

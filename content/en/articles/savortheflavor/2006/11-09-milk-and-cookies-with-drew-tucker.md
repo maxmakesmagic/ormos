@@ -82,7 +82,11 @@ render_recovery: []
 ---
 ![Flagstones_of_Trokair](https://i.ormos.uk/b7/a6/b7a6d899f5e78fd95aa78cde9eb6d49671c6c0b7b7c80abb4e0c09574bfecf0e.jpg)
 
+<div class="drop-cap">
+
 So I was walking through the arid salt plains near old Trokair when I was knocked to the hard, gritty ground by a sudden burst of wind. Then, through the cloud of dust and salt, right before me, I could see a bluish swirling vortex silently whirling and opening wider. As it grew I could start to make out a tumultuous scene within it. In stark contrast to the vast emptiness of the salt plains, the blue rift revealed a burgeoning woodland teeming with beasts of all shapes and sizes. The buzzing scene was dominated by a giant blue flightless bird loping toward the opening, toward me! It was only when it got closer that I noticed the human, fleeing frantically, mouth agape and eyes bulging. I was too frightened to get up and flee, too enthralled at what I was seeing to care. Then, in an instant, the silence was broken by screams as the human seemed to puncture the film between the silent chaos of that forest and the echoing emptiness of Trokair. The human continued to run and howl, though the rift closed quickly behind him. He ran, and he howled, for quite a while. He did not stop until he was a few hundred feet past me - long enough, I guessed, to realize he had absolutely no idea where he was. Then he spotted me, and all the tension and fear in his posture seemed to melt away. He trotted back over to me and said, "Hey Matt." To which I replied, "Hey Drew, let's head over to the 'Thirsty Icatian' for drinks, sweets, and freedom from angry Moas."
+
+</div>
 
 ![Hunting_Moa](https://i.ormos.uk/64/79/6479f7a64d71f47a4b8b7b87057af4886eec00adfea99ad83589a1063f884e38.jpg) And that was how our Milk and Cookies interview began. And it was an appropriate beginning. After all, the *Time Spiral* time rifts did not just bring back elements of **Magic's** gaming past, but elements from the actual past as well. Wonderful elements, such as today's guest of honor, Mr. Drew Tucker.
 

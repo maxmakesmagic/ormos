@@ -662,7 +662,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 It's been a while since we've used this column to suggested full decks to casual and multiplayer enthusiasts. So I thought I might spend a bit of time in construction mode with my readers. Beast Week, the Week of the Beasts, Seven Days of Nothing but Beasts™ is the perfect opportunity.
+
+</div>
 
 <figure class="card-frame"><a><img alt="Pallimud" src="https://i.ormos.uk/c7/65/c7653dc76472cabc65d1178d2b05c943d88655a99c5c31c9ee777d9fde5ac61c.jpg"></a></figure>
 

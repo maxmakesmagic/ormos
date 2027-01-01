@@ -84,7 +84,11 @@ archive_source:
   sha256: 594a838a623d123b0688796e737b06b94fe398cc8db11fc176aa45e656c60492
 render_recovery: []
 ---
+<div class="drop-cap">
+
 [Previously](https://web.archive.org/web/20050912000000/https://magic.wizards.com/en/node/616126)on “Making **Magic**”:
+
+</div>
 
 **Charged with revisiting a multicolor theme, the *Ravnica* design team (Mark Rosewater, Tyler Bielman, Mike Elliott, Aaron Forsythe and Richard Garfield) tried hard to pick a design path that didn't feel like *Invasion II*. This led to the creation of a new type of multicolor card – the hybrid card – which allowed multiple colors to be used to pay the spell's colored mana.**
 

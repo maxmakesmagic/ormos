@@ -93,7 +93,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Today, I'm going to try an experiment: Rather than showing you a deck and telling you how it works, I'm going to show you three decks that I played last Tuesday, at my house, on **Magic** night. 
+
+</div>
 
 The trick? I want *you* to guess how well each deck did.
 

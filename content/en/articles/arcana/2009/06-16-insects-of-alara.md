@@ -90,7 +90,11 @@ render_recovery:
   - Blister Beetle
   occurrences: 2
 ---
+<div class="drop-cap">
+
 The plane of Alara is home to many creatures that don't exist on Earth. Some of these, like the hoofed, lion-like leotau of Bant and the owlish strix of Esper, bear some resemblance to Earth species; others, like the reptilian thrinax and vicious thoctar, are much more alien.
+
+</div>
 
 So when you see an unfamiliar word in a creature's name, you probably assume it's a made-up fantasy creature. But that's not always the case. Case in point: the insects of Alara, specifically Jund.
 

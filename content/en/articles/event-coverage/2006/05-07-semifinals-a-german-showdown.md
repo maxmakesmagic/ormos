@@ -43,7 +43,11 @@ archive_source:
   sha256: 7fc3401a0b0b0e923fadde6cbfe6c9477f94ad28447dc8ad770688b55413d973
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In the all-German side of the semifinal bracket, Aaron Brackmann faced off against Christian Huttenberger in order to determine who will be facing a Japanese drafter in the finals. ![](https://i.ormos.uk/36/44/36443404e96149fe741c035abe6cc8587662be689ed8a33ad1e64152641d6744.jpg)*Christian Huttenberger was in the semifinals of his first Pro Tour.*
+
+</div>
 
 ### Game 1
 

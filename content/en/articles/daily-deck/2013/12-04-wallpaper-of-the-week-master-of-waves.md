@@ -49,7 +49,11 @@ archive_source:
   template: drupal
   sha256: 0d615b37422211bcec9d722364d36263aeda1fff91d855b55057d684333a7430
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Karl Kopinski's [Master of Waves](https://web.archive.org/web/20131204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves) from *Theros*. Enjoy. 
+
+</div>
 
   
 

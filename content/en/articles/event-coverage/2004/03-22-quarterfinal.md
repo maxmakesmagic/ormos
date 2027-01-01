@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/1b/12/1b125725aa2ca969e992817f0435ab0bc63b701c7b4910d1adbb58bfc9aa0532.jpg)
 
+<div class="drop-cap">
+
 Sogabe is one of three amateurs in the Top 8, and this round he's against the only "gaijin" (foreigner), Antoine Ruel. If you're Sogabe, you don't really want to play against a Pro Tour veteran in your first major Top 8. Ruel has been globetrotting this season, hitting practically every Grand Prix, so he knows this format quite well by now. He barely missed Top 8 at Madrid and Hong Kong, and is looking to make the most of it now that he's finally reached it on the third try.
+
+</div>
 
 ### Game 1
 

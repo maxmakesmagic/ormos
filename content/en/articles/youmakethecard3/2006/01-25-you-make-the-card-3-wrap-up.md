@@ -93,7 +93,11 @@ render_recovery:
   - Click here
   occurrences: 1
 ---
+<div class="drop-cap">
+
 We're done!
+
+</div>
 
 Starting almost a year ago (and yes, we're making plans to ensure **You Make the Card #4** has a much tighter schedule), we've had nine steps and six votes. The last one was on the card's flavor text and here's how it went:
 

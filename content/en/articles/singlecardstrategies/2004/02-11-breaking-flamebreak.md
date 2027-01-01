@@ -72,7 +72,11 @@ archive_source:
   sha256: eab646647e3141ee4cbc70c8e144d1264cfe6c54d16d9ddf7ae8435ecda54a89
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I'm very excited to be writing a column for the newly reborn **magicthegathering.com**. The name for this column goes back a long way. Back when **Magic** was born, it didn't take long for people to get excited enough about it to write about it on the Internet. It was during those early days of **Magic** writing that Jeff Franzman first wrote as Canticle, producing a huge [Single-Card Strategies series](http://pulsar.jb.com/mtg/deckmaster/deckmaster/scs/index.html). I'm going to be doing something quite similar to that but, like a lot of things in **Magic**, I'll be doing it my own way. Still, it seems a bit appropriate to take a step back in time with this column, and name it simply and elegantly like Franzman did that first time around. 
+
+</div>
 
 Frank Kusumoto would change everything in the **Magic** world when he created the first **Magic** strategy website the Dojo. For many of you reading this, you don't remember the time before you could go online and find decklists and strategy a few clicks away. Nowadays, you have a whole bunch of websites to choose from. I've been a paid columnist for nearly all of them (and edited a few as well). Back when Scott Johns started editing Brainburst he asked me to hop aboard there as a columnist. When he got scooped up by Wizards of the Coast I jumped at the chance to be writing for Wizards again. I think that everyone that he has writing for him is going to be giving you something special to chew on. Everyone has something to say, and I'm pleased by the company I'm keeping.
 

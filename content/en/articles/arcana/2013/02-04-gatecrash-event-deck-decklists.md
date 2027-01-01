@@ -148,7 +148,11 @@ render_recovery:
   - Skullcrack
   occurrences: 93
 ---
+<div class="drop-cap">
+
 The *Gatecrash* Event Decks will be on sale on February 22, 2013, with an MSRP of $24.99. They'll be available in English, French, Italian, German, Spanish, and Japanese. But what's more interesting is what they actually contain! Each *Gatecrash* Event Deck contains a sixty-card deck and a fifteen-card sideboard, along with a guide to playing the deck.
+
+</div>
 
 Oh, you'd like more detail? Well, here it is!
 

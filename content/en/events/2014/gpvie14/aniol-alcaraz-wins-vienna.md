@@ -307,7 +307,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 All good things came in threes for Spaniard Aniol Alcaraz, who finally claimed his first Grand Prix title after coming close at two Limited Grand Prix before. Having drafted an impressive white-blue heroic deck, sometimes considered the marquee archetype in *Born of the Gods*/*Theros* Limited, he bested Jérémy Dezani in the finals. Until then, Dezani, the current leader in the Top 25 rankings, had been nigh-unstoppable, defeating two-time Pro Tour Top 8 competitor Denniz Rachid in the quarterfinals and 2010 Team World Champion Robert Jurkovic in the semis. But in the end, it was Alcaraz's tournament and not even the mighty Dezani could change that. 
+
+</div>
 
 It was an amazing weekend here in Vienna, and not just for Alcaraz. Lots of exciting and close games were played, a lot of fun was had, and quite a few insights into the intricacies of the Limited format were gained. 1,208 players had entered the tournament, 149 made it through to the draft rounds, yet at the very end just one remained. Congratulations to Aniol Alcaraz, champion of Grand Prix Vienna 2014!
 

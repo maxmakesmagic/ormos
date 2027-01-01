@@ -318,7 +318,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Billy Moreno smiled as he opened with a Careful Study discarding Basking Rootwalla and Deep Analysis. These were uncharted waters for him. As far as he was concerned, after his amazing comeback in the semifinals the pressure was off and he was happy to be here.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/58/22/5822bdede095c30ded208cc95764b05218ec4c56a41755b6e79f8ac846412d40.jpg"><br><i>Pro Tour experience sat in the seat of Antoine Ruel, but Moreno had shown a few tricks over the weekend.</i></td></tr></tbody></table>
 

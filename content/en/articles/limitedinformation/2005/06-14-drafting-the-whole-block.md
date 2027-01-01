@@ -76,7 +76,11 @@ archive_source:
   sha256: 5899338a4baa8fcd80d25bc64207ff0c25bfb5b44dc3d720d4d0b30d253a9206
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome once again to Limited Information. This week will be following up on the draft pick I gave you at the end of last week's column. Hopefully most of you will have had a chance to check out last week's column but I'll list the draft pick again here so you don't have to keep flicking back and forth between the two columns.
+
+</div>
 
 It's a standard booster draft pick situation, from a *Champions-Betrayers-Saviors* booster draft. After the first two boosters your deck is looking like this:
 

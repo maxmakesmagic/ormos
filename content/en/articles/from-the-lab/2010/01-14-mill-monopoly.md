@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Hello to all! Welcome to the first new From the Lab column of this year, 2010. First and foremost I should start by explaining why this isn't the *second* one of the year, let alone the month. It looked like things were squared away for cleanly debuting into 2010, but some legal things went awry, and in the end, I had to miss a week. Sorry about that, folks!
+
+</div>
 
 So now I'm jumping right into the thick of Milling Week. Milling is, if anyone's confused on the term, **Magic** slang for the winning strategy of emptying all the cards from your opponent's deck, forcing him or her to draw from an empty deck and lose. The actual term came from [Millstone](https://web.archive.org/web/20100114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Millstone), one of the first cards to be a potent weapon for this strategy. 
 

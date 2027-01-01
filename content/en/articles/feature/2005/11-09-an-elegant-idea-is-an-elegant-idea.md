@@ -60,7 +60,11 @@ archive_source:
   sha256: eef01f4dccdfd7e1f42fbe3420f27e2c501dd14ea64febf116e29cf2b2fcb7e8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 M**agic** players have contributed to the creation of more than just [Forgotten Ancient](https://web.archive.org/web/20051109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgotten+Ancient) and [Crucible of Worlds](https://web.archive.org/web/20051109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crucible+of+Worlds). And we don't just mean the [Dark Confidant](https://web.archive.org/web/20051109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dark%2BConfidant) of **Magic** Invitational winners, either.
+
+</div>
 
 Other elegant mechanics, submitted via You Make the Card and the **Magic** Invitational, have made their way onto cards without even being chosen as the winner.
 

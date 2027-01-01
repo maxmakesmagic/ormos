@@ -68,7 +68,11 @@ archive_source:
   sha256: ee3d3e629f52a0ea017fb1282586a361119b426a01bb8acb6107c92032259a27
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Before I get into this week’s column, I first want to take a look at the poll from last week. So, here’s what you all had to say.
+
+</div>
 
 <table><thead><tr><th colspan="3">What should we do with old creatures that we reprint?</th>&#10;		</tr></thead><tbody><tr><td>Keep the old creature type</td>&#10;			<td>1959</td>&#10;			<td>22.9%</td>&#10;		</tr><tr><td>Update the creature type</td>&#10;			<td>5947</td>&#10;			<td>69.5%</td>&#10;		</tr><tr><td>I don't care</td>&#10;			<td>656</td>&#10;			<td>7.7%</td>&#10;		</tr><tr><td><b>Total</b></td>&#10;			<td>8<b>562</b></td>&#10;			<td><b>100.0%</b></td>&#10;		</tr></tbody></table>
 

@@ -76,7 +76,11 @@ render_recovery:
   - Tablet of the Guilds
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Is Wizards of the Coast going to have a **Magic: The Gathering** presence at PAX East this year? Of course it is! We'll be using the Twitter hashtag [#MTGPAX](https://twitter.com/search/realtime?q=%23mtgpax) at the event too!
+
+</div>
 
   
 

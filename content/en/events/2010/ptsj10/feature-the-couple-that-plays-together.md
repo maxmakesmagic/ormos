@@ -59,7 +59,11 @@ archive_source:
   sha256: 425cac8aee8daf33f287330b5716a425ef027b92bc5785658b1f78a82712ff08
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Florida residents Kitt and Megan Holland are familiar faces for many American **Magic** players, regular fixtures on both the Grand Prix and Pro Tour circuits. While they are respected high-level players, the young married couple are equally likely to attend an event whether they're qualified or not. Because the Pro Tour has grown to truly emulate a celebration of sorts for **Magic**, a three-day festival of one of the world's favorite TCGs, I sat down to chat with them about why they love traveling for the game so much.
+
+</div>
 
 Kitt was happy to respond to the first question with a smile. "She wants to go to everything," he said, throwing a mock look of disapproval in his wife's direction, "so I have to be the responsible one. We try to combine trips when we can. Like for Worlds in Rome, we grouped it with a trip to see my family in Greece."
 

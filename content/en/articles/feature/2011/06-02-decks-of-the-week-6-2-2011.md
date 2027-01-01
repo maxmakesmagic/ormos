@@ -60,7 +60,11 @@ archive_source:
   sha256: dec318aaeb78bdd805563fe2408aa803a6d413953f946038a348424a8415b892
 render_recovery: []
 ---
+<div class="drop-cap">
+
 N*ew Phyrexia* has spread to **Magic Online**! Release events began this week with event types available based on the following schedule:
+
+</div>
 
 *   *New Phyrexia* Booster Draft Queues (available now)
 *   *New Phyrexia* 16-player Swiss Sealed Flights (available now)

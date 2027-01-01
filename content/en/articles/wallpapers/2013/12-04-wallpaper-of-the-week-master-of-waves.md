@@ -52,7 +52,11 @@ archive_source:
   sha256: f33f01379236eddc0230a499428b7792bbecc1379cc6fa866ea42df30002bf45
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Karl Kopinski's [Master of Waves](https://web.archive.org/web/20131204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves) from *Theros*. Enjoy.
+
+</div>
 
 <table><tbody><tr><td><img alt="Master of Waves" src="https://i.ormos.uk/ec/c2/ecc21e3b041843b94f5150cb42e75dcfe10018a9c852201dbed30fadfd3e57b1.jpg"></td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Master of Waves" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Master+of+Waves"></div>&#10;			</div>&#10;			</td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

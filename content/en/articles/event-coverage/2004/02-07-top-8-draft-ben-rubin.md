@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![Casual? Definately. But amateur?](https://i.ormos.uk/f9/22/f9225c501a23de6f28044e75f7cfb8a14ddc05d08b392dd03779ae03bed2132d.jpg)
 
+<div class="drop-cap">
+
 Going into GP Anaheim in December, Rubin described himself using adjectives like "casual" and "amateur." After winning that Grand Prix, coming twenty-first in Amsterdam, and now making the top eight here, the IRS may disagree.
+
+</div>
 
 Ben started out the draft well, first-picking [Loxodon Warhammer](https://web.archive.org/web/20040207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Warhammer). Gabe Walls, feeding him from the right, also started strong, picking up a [Fangren Hunter](https://web.archive.org/web/20040207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fangren+Hunter). As Rubin had just shipped a Hunter to Mike Turian on his left, he looked to be set up perfectly for drafting blue. A second pick [Sculpting Steel](https://web.archive.org/web/20040207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sculpting+Steel) and third pick [Bottle Gnomes](https://web.archive.org/web/20040207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bottle+Gnomes) from a disappointing pack left him without color-commitments. 
 

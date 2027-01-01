@@ -315,7 +315,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 First off, I want to thank Great Designer Ken Nagle for filling in for me [last week](/en/articles/savortheflavor/2008/05-07-im-in-ur-column-tasting-ur-magic). I was off enjoying sunny Italy with my girlfriend (and actually, due to some web-warped time dilation effects, as you read this, I will still be in Europe). Thanks for covering for me Vorthos style, Ken!
+
+</div>
 
 ### +Theme/+Theme
 

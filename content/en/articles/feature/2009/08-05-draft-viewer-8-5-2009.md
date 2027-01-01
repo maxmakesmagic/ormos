@@ -60,6 +60,10 @@ archive_source:
   sha256: a675231fe8983da5ceaf25ce573ab17a5c82f17988cae729981e99d8f495479a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to the Draft Viewer! Today, we have the Top 8 Draft from [Grand Prix–Boston](/en/articles/event-coverage/undated/egolf-wins-big-in-boston)! The full coverage is available (including [decklists](/en/articles/event-coverage/undated/egolf-wins-big-in-boston)), or you can go straight to the draft. Enjoy.
+
+</div>
 
 [![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/activity/act248_ss.jpg)](https://web.archive.org/web/20090805000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=8_2_2009_1)

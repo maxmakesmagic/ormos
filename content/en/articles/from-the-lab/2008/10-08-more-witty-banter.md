@@ -153,7 +153,11 @@ render_recovery:
 ---
  ![Bant_Charm](https://i.ormos.uk/bc/2c/bc2ceafdeb586e8c90619e9680c1c883dabaf7faf630ac3d63f741f221b207dc.jpg)
 
+<div class="drop-cap">
+
 Welcome back to Johnnies of all shapes and sizes! After talking about some individual cards from *Shards of Alara* [last week](/en/articles/from-the-lab/2008/10-01-housin-shards) (to much reader response, but hang on for the details) we're settling into Bant Week here on **magicthegathering.com**. The first of five shards can only mean the first of five shard-themed weeks. I'm personally very excited about today as it marks my first theme week article on a permanent writing basis! Okay, there were the Preview Weeks, but they're basically super theme weeks. I mean, there are three of them back to back to back. It's more like a theme fortnight. Or something.
+
+</div>
 
 As we all should know by now, one of *Shards of Alara*'s flavorful questions is, "What happens to a plane when colors A and B are taken away, leaving only C, D, and E?" When I first heard of this plan, I rejoiced at having not just one red- and black-aligned shard, but two. I then mulled over the other shards containing red and black in my head. Here was my initial mental shard breakdown, complete with stream of consciousness ramblings:
 

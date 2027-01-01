@@ -79,7 +79,11 @@ archive_source:
   sha256: a6fc114c2881f1de39bd5920c228323d6b31b7a5934ea777802084e58f4d7a9d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 How does playing with and competing for *Invasion*/*Planeshift*/*Apocalypse* on Wizards' dime sound? On April 7 and April 8, hundreds of **Magic** *Online* players in two different championship events will be doing exactly that! Over the next two weeks, **Magic** *Online* will be hosting a series of *sixty-four* IPA Qualifier events, featuring both Limited and Constructed formats. The Top 8 players from every single one of those events will win invitations to one of two different Invasion/Planeshift/Apocalypse Sealed Deck tournament, where they will get to compete *for free* (including the sealed product to build your deck) to win coveted *Invastion*/*Planeshift*/*Apocalypse* booster packs. 
+
+</div>
 
 As if that's not enough, all participants in the qualifier events will receive a [Hazezon Tamar](https://web.archive.org/web/20070316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hazezon+Tamar) online promo card, while the Top 8 from each qualifier will receive a *premium* version of the [Hazezon Tamar](https://web.archive.org/web/20070316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hazezon+Tamar) online promo card. 
 

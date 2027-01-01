@@ -70,7 +70,11 @@ archive_source:
   sha256: 28dba58902f9d746ae5eb71f558f92c97406b34bb7997f6abafd89b68d30e080
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You liked it so much last year, **Magic: The Gathering** is returning to San Diego Comic Con in panel form!
+
+</div>
 
 On Friday, July 22, you can see, live and in person, such **Magic** luminaries as Aaron Forsythe and Mark Rosewater talk about the state of the game.
 

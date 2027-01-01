@@ -94,7 +94,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab. During these waning weeks of the year, I've traditionally been inclined to loosen up a bit. Okay, so this column's loose enough as it is. Still, that won't stop me from offering up my most gratuitous grab-bag column ever. You see, I like things, and I also like lists, and I also also like making lists of things I like (like lists). Ideally that sentence is rattling around your skull.
+
+</div>
 
 Inspired by the ridiculous amount of awesome content added to **Magic** this year, I offer the equivalent of the lavish awards show I'll never host. Through a giant top-ten list of things (five of which are top-ten lists), I'll recap the releases of the year and the cards that hit my sweet spot. Oh, and I'll build decks too (of course.)
 

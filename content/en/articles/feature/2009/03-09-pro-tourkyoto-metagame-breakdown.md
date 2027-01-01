@@ -70,7 +70,11 @@ archive_source:
   sha256: 7da8ef2746d4cd77aaacab7207f05eeaf9b5992afc173d746bbbcc2d23b8b564
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In the final days of February and crossing over into March, 381 players put two formats on display in our first glimpse of a split-format Pro Tour that did not end with a new world champion. *Conflux* was making its Pro Tour debut in Limited and Constructed, even getting some Top 8 love. The finals featured two players who will be making strong Hall of Fame cases before their careers are done and two decks that are simply overflowing with card advantage. Red-White Reveillark, or Boat Brew, went into the tournament as the default deck to beat, and translated that hype into two Sunday showings. But a man in his ninth Sunday appearance deflated the hype after the two Brews clashed in the Semifinals. 
+
+</div>
 
 ![](https://i.ormos.uk/88/bb/88bb6b6e677d67447abdf4dd7ec25d85ed82d29645c35bcdb9260a7caea2533c.jpg) 
 

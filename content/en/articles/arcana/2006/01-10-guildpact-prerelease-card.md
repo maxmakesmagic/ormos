@@ -79,7 +79,11 @@ archive_source:
   sha256: 8f191870dcb0666a934142f703c663d809b0fa7ffe9a5838f99e32f4048c1106
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The *Guildpact* worldwide prerelease tournaments are less than two weeks away! Be sure to check out the [prerelease schedule](https://web.archive.org/web/20090604071555/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/prerelease/guildpact) to find the prerelease tournament nearest you.
+
+</div>
 
 The Guildpact prerelease card is **Djinn Illuminatus**:
 

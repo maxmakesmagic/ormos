@@ -88,7 +88,11 @@ But don't be fooled, there is just as much to be learned here. While decks built
 
 *This article originally appeared in The Duelist #6, August 1995. It is presented here in its entirety*.
 
+<div class="drop-cap">
+
 You played in a tournament last week, and got soundly thrashed by a player with a really cool card combination. So you went home and put the same two cards into your deck, then tested it on a few friends. But somehow, you never seemed to draw both of the cards at the same time – or, if you did, it was too late for them to do any good. Was your opponent at the tournament just lucky, or was it something else?
+
+</div>
 
 Every experienced **Magic** player knows that there are many two-card or three-card combinations which are devastating if you can get them into play. But if you have only one of each card in your deck, the chances of drawing all the parts of the combination before the duel ends are slim. Even if you use four of each card, the chances of drawing the ones you need are too low to depend on – especially if your opponent is playing a speed deck. This is why decks which rely upon a single combination do not generally fare well; they are spectacular when the right cards come up, but flop the rest of the time.
 

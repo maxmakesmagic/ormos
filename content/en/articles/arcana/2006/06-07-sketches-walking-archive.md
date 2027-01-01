@@ -174,7 +174,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to another edition of [Sketches](https://web.archive.org/web/20080510150332/http://www.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches)! Today we look at the process behind illustrating that Azorius-aligned artifact creature, **Walking Archive**. But first, some background on the artist, Heather Hudson.
+
+</div>
 
 ### Artist Portfolio
 

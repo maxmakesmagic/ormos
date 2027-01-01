@@ -64,7 +64,11 @@ render_recovery:
   - Persecute
   occurrences: 7
 ---
+<div class="drop-cap">
+
 Sam Gommersal is English Magics top pro, with 30 pro points Sam is tipped by many to get a pro tour top 8, Michael was a member of last years national team who finished sixth in the Worlds team competition. Sam is playing blue white control whilst Michale has a goblin bidding deck.
+
+</div>
 
 Although only the first round a resonable sized audience had started to gather, the table tak revolved arround accomplishments and that fact that Sam is now sponsored by his local club (The games club in London).
 

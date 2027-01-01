@@ -157,7 +157,11 @@ render_recovery:
   - Tamiyo, the Moon Sage
   occurrences: 97
 ---
+<div class="drop-cap">
+
 M***agic** 2013* has stolen most of the show recently when it comes to new and innovative decklists, which has naturally meant a focus on Standard. Still, at Daily Decks, we like to mix it up from time to time. Commander, Legacy, Modern, and Block all produce some pretty awesome decklists, which is why we turn our focus to the big-deck format today: Commander. Specifically, Hanyou submitted the following hundred-card list over at TCGPlayer.com, and it has quite the case of Curiosity killing the cat, along with everything else.
+
+</div>
 
 You see, about seven years ago, one of the greatest **Magic** sets ever, *Ravnica*, hit shelves. In fact, we will be [returning](/en/articles/arcana/2012/04-09-announcing-return-to-ravnica) to [that very place](/en/articles/feature/2012/08-22-planeswalkers-guide-to-return-to-ravnica-part-1) in a month or two. In this land of multicolor cards, many favorites were born. One Dragon stood head and shoulders above the rest, though, and he is today's Commander: Niv-Mizzet, the Firemind. Niv-Mizzet has obvious player appeal, being a blue dragon and all, but he also happened to have one of the cooler text boxes anyone had ever seen. Immediately, a combo involving Curiosity plus Niv-Mizzet was realized and casual fans (along with some rogue competitive ones) got to work.
 

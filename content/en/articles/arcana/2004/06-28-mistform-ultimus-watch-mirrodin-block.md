@@ -200,7 +200,11 @@ render_recovery:
 
 <table><tbody><tr><td><img alt="Mistform Ultimus Watch" src="http://www.wizards.com/global/images/mtgcom_arcana_595_pic1_en.jpg"><br><i><a>Mistform Ultimus</a> -- if there's a race, occupation or long-hyphenated-descriptor, the Ultimus is it!</i></td>&#10;</tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Welcome to the first **Mistform Ultimus Watch**. In this to-be-recurring sub-feature of Magic Arcana, we keep track of what creature types that auto-updating *Legions* legend has recently become, and in effect, what new creature types have recently been added to **Magic**.
+
+</div>
 
 But since this is the first occasion of Mistform Ultimus Watch, you may want to do a little background reading on Mr. Ultimus.
 

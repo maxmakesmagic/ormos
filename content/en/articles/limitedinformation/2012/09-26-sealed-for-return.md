@@ -68,7 +68,11 @@ archive_source:
   sha256: 7ceb98c535c4252f893af3f7446de529e1f50bff6a885306b22e60c0f8e33b78
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The original *Ravnica* was one of my favorite Limited formats of all time, so whenever *Ravnica/Guildpact/Dissension* drafts are available on **Magic Online** I end up losing a lot of sleep...
+
+</div>
 
 Fortunately for me, and countless other guild-loving drafters (go Izzet!), the *Return to Ravnica* Prerelease is this weekend. And while I might not be able to go crazy with any of my old favorites—like [Gelectrode](https://web.archive.org/web/20120926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gelectrode)—this weekend, I'm excited to find new cards (like [Pyroconvergence](https://web.archive.org/web/20120926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroconvergence)) with which to dominate my opponents.
 

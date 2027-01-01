@@ -60,7 +60,11 @@ archive_source:
   sha256: 4a074d35e3a9980c2d75a4dd88c36202705131f191668bc1fbc7776fa0a9fffe
 render_recovery: []
 ---
+<div class="drop-cap">
+
 On Monday, *Dissension* previews hit **magicthegathering.com** like a ton of info-crammed, preview-riffic, excitedly-written bricks.
+
+</div>
 
 We're **magicthegathering.com**. We have very special bricks here.
 

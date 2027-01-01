@@ -76,7 +76,11 @@ archive_source:
   sha256: 1f1d1c3bd17fdcb9b009b23a9f772c9e6401a881cf0a135f2c857fa06b54b854
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome the last day of [*Gatecrash* previews](https://web.archive.org/web/20140502110146/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/gatecrash/cig) and the Simic card I have been the most excited about since the super top secret package of preview images arrived, cuffed to the wrist of the bonded courier. Just one long weekend into an interminable week before I can finally play in a [*Gatecrash* Prerelease](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) and put these three past weeks of theory and speculation into some actual practice. 
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw230_1_vsl3u20gmm.jpg)
 

@@ -60,7 +60,11 @@ archive_source:
   sha256: 190ce7005ed9a3b9a6bbefaee73afea8bb629a6205d7dd2d0bb4d9d02c6afc55
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Jaime Jones's [Emeria, the Sky Ruin](https://web.archive.org/web/20090911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emeria%2C+the+Sky+Ruin) art from *Zendikar*. Enjoy.
+
+</div>
 
 ![Emeria, the Sky Ruin](https://i.ormos.uk/ff/7a/ff7adaa7976f317921436f0b2bbf7543db88ace49d79deb06fbdd56cf2d35092.jpg)
 

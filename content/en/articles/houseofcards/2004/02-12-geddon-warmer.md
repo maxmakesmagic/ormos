@@ -652,7 +652,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Did you just realize that all your friends suck? Don't feel bad, it happens to everyone. Are you ashamed that everyone in your **Magic** play group is a hideous loser—uh, except you? Hey, me too. (No offense, guys.) But what can you do about it? Until now, nothing! You'd have to continue hanging out with them forever. That's all about to change, though. I'm here to help.
+
+</div>
 
 Current sever-yourself-from-your-play-group technology is weak at best. The oldest method, dating back to the days *Homo sapiens* learned to talk, is the LieTM. It's cheap and effective, but it's not foolproof. Well, I suppose it is *fool*proof, but it's not reasonablyintuitivepersonproof. There are only so many times you can use the LieTM system before the lie-ees develop a tolerance to the product and its effectiveness wears off. "My car's in the shop." "My great-aunt was kidnapped by space monkeys." "I have a date." You can only stretch credibility so far before it snaps people.
 

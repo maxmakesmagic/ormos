@@ -70,7 +70,11 @@ archive_source:
   sha256: 6103d6dcce60987b86e4ad9494f086fdaa37473d70060d0a6bd7027011d7116a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In June we announced a number of changes that would be made to our Prerelease system. Worldwide, the resulting *Shards of Alara* Prerelease was our largest event ever, but we know improvements are needed. We are now evaluating how the *Shards of Alara* Prereleases and Launch Parties were received and what potential adjustments, if feasible, can be made to make this an even better experience for our player community in the future. 
+
+</div>
 
 To complement the feedback we have already received through forums, organizers, and fan sites, we are offering you the opportunity to share your perspectives with us. Please use the link at the bottom of this announcement to take a brief survey (in English) and provide us your insights. Your feedback will help us make Prereleases the best possible experience for **Magic** players.
 

@@ -86,7 +86,11 @@ archive_source:
   sha256: 8b2a18110b490a5271fbc70b176bc262e06604be1ebbcb32493ba7e99694cee0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Today we are announcing our partnership with the New Zealand Mint to produce a series of **Magic: The Gathering** collector coins! Each coin is a one ounce 0.999 silver coin featuring iconic Magic art. Our first coin will feature the artwork of none other than [Jace, the Mind Sculptor](https://web.archive.org/web/20140110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) by Jason Chan.
+
+</div>
 
 ![](https://i.ormos.uk/e3/28/e3283785895a7df66e374d80dca088ec8337fb6b66aa222257aa6cabfc2c71be.jpg)*Front* ![](https://i.ormos.uk/6b/12/6b12b8e359b1adbe64167343b2e915826bf1436243dca1a201b45b788e759b78.jpg)*Back*
 

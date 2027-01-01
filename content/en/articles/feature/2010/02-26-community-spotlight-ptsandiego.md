@@ -60,7 +60,11 @@ archive_source:
   sha256: 07e3106912289ea97921c4303746a99451b741d57508e574534544c392dd9b24
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Pro Tour–San Diego has come and gone. Which, when you think about it, is what happens to most things. But our coverage is still [right here](https://web.archive.org/web/20100226000000/https://magic.wizards.com/en/events/coverage/g%C3%B6rtzen-goes-all-way-san-diego) with the whole story.
+
+</div>
 
 During the event, we also covered it via Twitter on @[magicprotour](http://www.twitter.com/magicprotour), but for the moment we want to talk about other people's tweets. The hashtag #ptsandiego let people post their own thoughts, observations, and one-liners. And here are some of the ones we particularly liked!
 

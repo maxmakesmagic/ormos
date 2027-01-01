@@ -71,7 +71,11 @@ archive_source:
   sha256: 7a00d81bce2522991665e160cb3e94466e7dac9a9ebce9a6610a12fcec15d7a5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Steven Belledin's Stairs to Infinity, the promo plane from the [*Planechase* (2012 Edition)](https://web.archive.org/web/20120601000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/planechase2012/productinfo) set. Enjoy.
+
+</div>
 
 [![Stairs to Infinity](https://i.ormos.uk/e6/df/e6df716c3bd1ee1338160926951d452693cc2f4abbb08d087485143201da94bb.jpg)](https://i.ormos.uk/cd/8b/cd8bc2736e4a029ee2fb9c07028052a88fe045af467ca756d168ae9fa6863a4a.jpg)
 

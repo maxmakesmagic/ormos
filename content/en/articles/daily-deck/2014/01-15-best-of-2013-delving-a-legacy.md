@@ -87,7 +87,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Ever since its release, [Delver of Secrets](https://web.archive.org/web/20140115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) has been the scourge of Legacy. For the most part, it played the role of combo breaker thanks to the wall of counterspells it played. However, with the release of [True-Name Nemesis](https://web.archive.org/web/20140115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=True-Name+Nemesis), the possibility for a slower, more resilient Delver deck appeared. 
+
+</div>
 
 RWU Delver had existed prior to [True-Name Nemesis](https://web.archive.org/web/20140115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=True-Name+Nemesis), but it was RUG Delver that was widely regarded as the "best" Delver deck. Now the title of "best Delver deck" is up in the air, although RWU Delver has finished better than RUG Delver in the last couple of months. 
 

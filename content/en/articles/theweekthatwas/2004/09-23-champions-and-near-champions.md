@@ -887,7 +887,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 After weeks and weeks of words about *Champions of Kamigawa*, it was finally time to see a little action this past weekend at the Prerelease tournaments around the world. Here in the United States the set was greeted with open arms as players flocked to the events and just kept playing all day long. I know that in Boston alone there were in excess of 1,500 tournament entries over the weekend -- and I don't even know if that is the largest event in the country.
+
+</div>
 
 I went to the New York event at Neutral Ground where there were hundreds of players lined up in a torrential downpour prior to the advertised 8a.m. kickoff for registration. Mike Flores and I ended up playing there on separate days despite trying to coordinate things so we could play in one of the team events. Alternating family obligations saw me playing Saturday while Mike could only attend on Sunday. 
 

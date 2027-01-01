@@ -72,7 +72,11 @@ render_recovery: []
 
   
 
+<div class="drop-cap">
+
 You like presents, right? And if you like presents *and* **Magic**, but your well-meaning loved ones are stymied by the collision of those two things, you can point them in the direction of the 2013 Holiday Gift Box! 
+
+</div>
 
 ![](https://i.ormos.uk/19/3a/193af8014e41e4ee7ac18422a3a47bb277ed625524e080c45384711ce0902cd0.jpg) 
 

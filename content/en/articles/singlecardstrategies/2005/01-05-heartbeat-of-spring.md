@@ -406,7 +406,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to a brand new year of [Single Card Strategies](/en/articles/singlecardstrategies). New Year's isn't just the time to stay up incredibly late with a good collection of friends and have a swell time. It can also be a time of self-reflection and growth. Right now we're living in a kind of almost-Golden Age when it comes to the **Magic** cards we see when they get out of Research and Development's high security walls and into our booster packs out in the real world. Each year, with a nudge here and a nudge there, we see the direction that the game takes become more refined and more purposeful.
+
+</div>
 
 With all that in mind, I see a set like *Champions of Kamigawa* as a real triumph for Wizards of the Coast. Now you might be saying to yourself, “Hey, this guy writes for them, so they're just paying him to praise them.” Well, neither my editor nor any of Wizards of the Coast's yakuza enforcers have threatened me or offered me bribes to say such things, and I'd be just as happy saying them in some of the other places I write about **Magic**. *Champions* not only has a look and feel that is just a real aesthetic pleasure, it combines a lot of my favorite things in **Magic** sets: as a set, *Champions* is not overly dominated by any of the new mechanics like Soulshift or Arcane, and as a set it also appeals to the old fogey in me by revisiting old ideas.
 

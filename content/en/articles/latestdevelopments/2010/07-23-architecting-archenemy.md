@@ -108,7 +108,11 @@ render_recovery:
   - Ajani's Pridemate
   occurrences: 26
 ---
+<div class="drop-cap">
+
 Welcome to the end of Multiplayer Week. I do not often play multiplayer, and amusingly, I wrote a multiplayer development [column](/en/articles/latestdevelopments/2009/09-04-developing-for-multiplayer) a year ago for [*Planechase*](https://web.archive.org/web/20130704094451/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/planechase/productinfo) Week. If that's what you're looking for today, you might want to check that out. Rather than do that again, I'll be talking about [*Archenemy*](https://web.archive.org/web/20131220141302/http://www.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/archenemy/productinfo) today, as I never quite got the chance to do that the way I wanted to before ***Magic** 2011* came out.
+
+</div>
 
 As is tradition, let's meet the team ...
 

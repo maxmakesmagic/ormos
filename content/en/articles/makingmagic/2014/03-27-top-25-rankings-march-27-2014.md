@@ -60,7 +60,11 @@ archive_source:
   sha256: e6662cff66cf644d8178fff84f444850c9d02369167a13c4998fae855cc226f3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There were plenty of movers in the **Magic** Top 25 Pro Rankings this week, but the headlines undoubtedly belong to someone whose ranking didn't move at all. Jérémy Dezani, [Pro Tour *Theros*](https://web.archive.org/web/20140327000000/https://magic.wizards.com/en/events/coverage/ptthr13) Champion and Player of the Year pacesetter, took center stage at [Grand Prix Vienna](https://web.archive.org/web/20140327000000/https://magic.wizards.com/en/events/coverage/aniol-alcaraz-wins-vienna). He came into the event as the No.-1 ranked player, and it was easy to see why, as he completed a perfect Day One at 9–0. No. 23 Raphaël Lévy was in his first Draft pod on Sunday, as was Pro Tour Top 8er, and [GP Barcelona](https://web.archive.org/web/20140327000000/https://magic.wizards.com/en/events/coverage/bold-band-brothers-best-barcelona) winner, Christian Seibold. The big three went a combined 2–7 in that draft, but Dezani picked himself up and fought his way to his seventh GP Top 8. 
+
+</div>
 
 Defeating Swedish Pro Denniz Rachid in the quarterfinals, and former Team World Champion Robert Jurkovic of the Slovak Republic in the semis, Dezani fell to Spain's Aniol Alcaraz, who denied the Frenchman another trophy shot. Nonetheless, Dezani stretched his lead at the top to fully 10 points, ahead of a veritable Who's Who of US **Magic**. 
 

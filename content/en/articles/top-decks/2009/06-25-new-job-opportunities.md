@@ -146,7 +146,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/02/96/0296665fb0e62fbb2675ec6d861f0a6370853cbe5c219dfd815b6c662e69411a.jpg)
 
+<div class="drop-cap">
+
 My favorite Christmas movie is probably *Elf. Elf* is an *Iron Man–*directed gem of a Will Ferrell vehicle, chronicling the adventures of a changeling (cue foreshadowing) accidentally reared near the North Pole as one of Santa's. *Elf* is the movie that made all of us nerds fall in love with Zooey Deschanel—voice first and foremost—before she became a science fiction darling or legitimate chick rocker with her duo, She & Him.
+
+</div>
 
 The title probably gives away at least part of the relevance that *Elf* might have on a Standard **Magic** article, but for cheek's sake, I wanted to talk about the jobs that in *Elf* are available to elves: "You can bake cookies in a tree. As you can imagine, it's, uh, dangerous having an oven in an oak tree during the dry season. But the third job, some call it, uh, 'the show' or 'the big dance,' it's the profession that every elf aspires to. And that is to build toys in Santa's workshop."
 

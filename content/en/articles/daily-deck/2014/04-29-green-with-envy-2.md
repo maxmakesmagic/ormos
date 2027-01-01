@@ -95,7 +95,11 @@ render_recovery:
   - Xenagos, the Reveler
   occurrences: 28
 ---
+<div class="drop-cap">
+
 Back at [Pro Tour *Theros*](/en/events/2013/ptths13/dezani-proclaims-allez-les-bleus-at-pro-tour), Makihito Mihara unleashed an explosive deck onto the rest of the Pro Tour, resulting in a semifinal appearance. Afterwards, Green Devotion has taken a backseat to both Blue Devotion and Black Devotion, but **Magic Online** user Gray Eyed Wanderer recently had success with Green Devotion with a 2nd-place finish in a **Magic Online** Premier Event. 
+
+</div>
 
  ![Nylea, God of the Hunt](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Nylea,%20God%20of%20the%20Hunt&options=) 
 

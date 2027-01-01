@@ -119,7 +119,11 @@ render_recovery:
   - Demand
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Another three months gone by, another iteration of the [Banned & Restricted List](/en/articles/event-coverage/2007/03-01-march-2007-dci-banned-and-restricted-list-announcement-magic-the-gathering) released. Once again, balance is prevailing over all the major formats, leaving us to do a minor bit of touch-up work with regards to Online Prismatic, but that's it.
+
+</div>
 
 **Online Prismatic:** Demonic Collusion, Mystical Teachings, and Supply // Demand are banned.
 

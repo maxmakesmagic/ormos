@@ -111,7 +111,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 To prepare for my article for Werewolf Week, I decided to grow a mangy beard and attack people in the woods after dark—I mean, play a lot of *Innistrad* Limited.
+
+</div>
 
 If you are playing a deck full of Werewolves, then you're going to want to dump your (non-instants) as early as possible, as you won't want to cast two spells in one turn once your seemingly harmless village dwellers have transformed into terrifying fanged creatures that more closely resemble beasts than men and women.
 

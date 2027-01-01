@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Greetings, minions! It's Boros Week here on DailyMTG.com and I've got a pair of fun red and white combo decks for your enjoyment. My first plan was to capture a [Foundry Champion](https://web.archive.org/web/20130204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foundry+Champion) for study, but... Well, let's just say things didn't go according to plan, and now I'm down one steel cage trap and half of my hair. Note to self: Avoid upsetting Flame-Kin. 
+
+</div>
 
 ![](https://i.ormos.uk/3d/1c/3d1cc9a7c9e8a4994a1c2b2517d07562c014f49cea3a64a65b80ed18262bbd3d.jpg)
 

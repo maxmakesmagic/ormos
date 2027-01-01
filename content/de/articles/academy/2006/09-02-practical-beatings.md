@@ -270,7 +270,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Willkommen. Dieser Artikel ist eigentlich nur die Fortsetzung des letzten Artikels "[Wir haben die Beats](https://web.archive.org/web/20060902000000/http://www.wizards.com/default.asp?x=mtgcom/academy/7,,de)", Wenn du ihn also noch nicht gelesen hast, solltest du es kurz nachholen. Wenn du zu denen gehörst, die ihn gelesen haben, hast du hoffentlich auch deine Hausaufgaben gemacht. Da wir heute einiges vor uns haben, fangen wir lieber gleich damit an! 
+
+</div>
 
 ### Besprechung der Hausaufgabe
 

@@ -86,7 +86,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The *Betrayers of Kamigawa* card **Twist Allegiance** is a spell that causes creatures to desert their masters and defect to the enemy side. The art by Wayne Reynolds shows a chaotic, pitched battle between mortals and spirits in which a huge, angry spirit looms above the battlefield:
+
+</div>
 
 ![Twist Allegiance art by Wayne Reynolds](https://i.ormos.uk/d7/d8/d7d86ecd62274065cdfbc291518c55e8be0857e64d38f4c9d77649e9a0d57eb0.jpg)  
 *Who's that roaring kami?*

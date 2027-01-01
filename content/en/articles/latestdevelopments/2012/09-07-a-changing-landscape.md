@@ -76,7 +76,11 @@ archive_source:
   sha256: 2c5d5929188ce111387c4bf19a4c3f7a89533f6bd403e8f433f8c5dc8058cd24
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hey everybody. I'd love to dive right into showing you today's preview card, because what better first impression could I possibly make in this column? But I feel obligated to introduce myself now, if only because it would be so much more awkward next time we see each other. I'm not saying I'm doing this for you, just that I'm doing this for us.
+
+</div>
 
 The Twitter ([@billy\_moreno](https://twitter.com/billy_moreno)) version:
 

@@ -84,7 +84,11 @@ archive_source:
   sha256: 3a3d3fb3be57dcb582be9e1ea10387ebefd1d56db331512a94dafb78a20d056a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Readers of **magicthegathering.com**,
+
+</div>
 
 This is my first live video. I've done two previous narrated videos on StarCityGames.com, but putting up a bunch of timed slides is very different from filming people live and then splicing them together.
 

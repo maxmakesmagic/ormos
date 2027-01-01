@@ -102,7 +102,11 @@ render_recovery:
   - Nylea's Presence
   occurrences: 20
 ---
+<div class="drop-cap">
+
 The card I am going to preview today isn't breaking new ground, mechanically. It is a bestow creature, which, chances are, you all have seen a lot of. It doesn't have a weird alternative bestow cost, or a particularly strange bestow ability, but it does have a reward that you haven't seen in the first set. No, what is important about this card is not how it does what it does, but why it does it. Before I show you the card, though, I want to go through a little backstory.
+
+</div>
 
 In the earliest versions of *Theros* block, bestow wasn't even included in *Theros*—it first showed up in *Born of the Gods*. It was meant to be part of the natural progression of the block, with the enchantments that players were using in the first set "coming to life" in the second set. It was the new spin that the second set always gives. The problem, unfortunately for *Born of the Gods*, was that the space for regular Auras just wasn't large enough in *Theros*. While we can make some number of Dragon Mantles and Scourgemarks, we can't just give every Aura enough of a bonus that players will risk getting two-for-oned, or including enough in their decks that they will risk having draws where they get all of their enchantments and none of their creatures. The bestow mechanic was exactly what the first set needed, but that stole some of *Born of the Gods*'s thunder. Luckily, between tribute and inspired, the set has enough new and interesting to go around. 
 

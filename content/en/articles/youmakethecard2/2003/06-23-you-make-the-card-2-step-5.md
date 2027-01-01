@@ -71,7 +71,11 @@ archive_source:
   sha256: 159fa6521a26a30df1c09a082570e4be8c51ef2c9396031481686cea291103a3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let me start by saying we were blown away by the response. When all was said and done, we got over five times the entries from the first “You Make the Card”. And this was after submissions were reduced from three mechanics per person to one. The sheer number of replies combined with a work-overload behind the scenes caused the unfortunate delay. We apologize for the lengthy hiatus and are taking steps to ensure future steps of the “You Make the Card #2” (and yes, future “You Make the Card” promotions) will run smoother.
+
+</div>
 
 That said, let’s get to the mechanics. For those of you not around three months ago, the public had voted to make the card a non-creature artifact. Quantity did not mean a lack of quality. There was an amazing number of cool mechanics submitted. (Keep your eye out for an upcoming article talking about some of the near misses.) Unfortunately, we had to cut the list down to ten.
 

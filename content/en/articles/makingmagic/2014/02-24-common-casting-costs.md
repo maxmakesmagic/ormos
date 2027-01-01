@@ -92,7 +92,11 @@ archive_source:
   sha256: bceac2fa3f0eb37666523e68bbde2e55f6fcbc2f043c57067ac3c72bbacc1ef7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In my sophomore year of college I started looking forward to Thursday nights. I went to the University of Pennsylvania—the school where **Magic: The Gathering** was born—but in that less information-saturated time, long before the Pro Tour or even FNM, we had few ways to connect with other local players. It turned out that dozens of guys from around the city (many of whom didn't even go to Penn, although some of whom were Richard Garfield's original playtest buddies) would gather on Thursday nights at an on-campus cafe.
+
+</div>
 
 The crowd was decidedly unstructured. There was loads of trading, and players of disparate levels of experience (and levels of commitment to **Magic**) would scrum together in nebulous group games. Bless me! In those days I considered a group game "advanced" **Magic** and one-on-one duels as basic/kids' stuff.
 

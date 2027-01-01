@@ -84,7 +84,11 @@ archive_source:
   sha256: c4f79527bb452f77866a512dea03688080ba4b67f78e44c1c2cd49fd4661c72b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hey, you guys playing cards?
+
+</div>
 
 Jon Becker here. I'm guessing most of you know me in some capacity—Pro Tour Coverage, Pro Tour playing (well, only if you were playing during the Nixon Administration), playing 41 cards a lot, or perhaps just general curmudgeonliness—but this week the Powers That Be have deigned to let me have a little slice of bandwidth to talk about Limited. 
 

@@ -137,7 +137,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 From an internal perspective, the *Innistrad* preview season was a fascinating exercise in restraint. **Magic** players are full of opinions, and every time a new card is revealed, players share their opinions enthusiastically. A few of the things people said were interesting. Some seemed accurate. More did not. Most were fascinating. All, however, were uninformed.
+
+</div>
 
 ![](https://i.ormos.uk/89/64/89644d25c21f16679e99f2e7eb71a2eac8267ab33a8aca9397bc2890407dbb71.jpg)
 

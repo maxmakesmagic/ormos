@@ -76,7 +76,11 @@ archive_source:
   sha256: 99de1c4abd6ae9ebc18c02b5dbd5cb79ae7f0872177cbd3173921423e39416a1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Sure, there are times when you will want to include an alternate route to victory if you get a good finisher like a [Phyrexian Juggernaut](https://web.archive.org/web/20110426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Juggernaut) in a metalcraft deck, or a [Steel Hellkite](https://web.archive.org/web/20110426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Hellkite) in an infect deck, but if you are piloting a deck with six creatures with infect and seven creatures without infect, you will have a lot of trouble killing opponents who offer up any sort of real resistance.
+
+</div>
 
 A card like [Blightwidow](https://web.archive.org/web/20110426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightwidow) is good in almost any green deck because of its defensive prowess (and it can still be used offensively if it comes to that), but if you deal your opponent 19 damage and nine poison counters, they still aren't dead. Even if you hit your opponent with a [Plague Stinger](https://web.archive.org/web/20110426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plague+Stinger) five times, it won't make it any easier for you to clobber your opponent to death with your [Ezuri's Brigade](https://web.archive.org/web/20110426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ezuri%27s+Brigade)...
 

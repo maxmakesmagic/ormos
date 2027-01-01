@@ -469,7 +469,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hi readers! First, I'd like to thank you all for your avalanche of email. I asked you to write in, and you certainly did. It's going to take me a while to get through it, but I've already seen some really creative ideas and I've been inspired with ideas of my own. So before I get to this week's column, I want to address the two most common questions that have come up in your mail to me so far.
+
+</div>
 
 **Question 1: Why do I stick to the Standard card pool?**
 

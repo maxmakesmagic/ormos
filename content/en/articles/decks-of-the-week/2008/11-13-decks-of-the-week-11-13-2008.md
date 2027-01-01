@@ -67,7 +67,11 @@ archive_source:
   sha256: b78b5df28be58e155bfb0f42b9cd24b1c38540c3e8866f9e81447ef607eb9b88
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hey, it's decks of the week, and BOY have we got decks for you today! After hours and hours of toil, the coverage staff has managed to provide you with *all* of the decklists from Pro Tour–Berlin! You can find the Top 8 and Day 2 lists on [the official event coverage page](https://web.archive.org/web/20211207083212/https://magic.wizards.com/en/node/502416) (or in [last week's Decks of the Week](/en/articles/decks-of-the-week/2008/11-06-decks-of-the-week-11-6-2008)); the remainder of the Day 1 lists are presented below. Make sure to keep your eyes peeled for all the cool concoctions that just missed the fame and glory of the second day of competition, including a Battle of Wits list!
+
+</div>
 
 Adding to the Berlin Pro Tour decks are a host of lists from the public events area of that tournament. Legacy, Extended, Standard, you won't want to miss the awesome lists that sent many a player home from Germany with awesome prizes outside the Pro Tour's main event.
 

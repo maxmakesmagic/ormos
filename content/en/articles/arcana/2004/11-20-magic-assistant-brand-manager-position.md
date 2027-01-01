@@ -83,7 +83,11 @@ render_recovery:
 
 <table><tbody><tr><td><img alt="Kyle Murray, Magic Brand Director" src="https://i.ormos.uk/e4/d9/e4d917af523269f6f435af4e63b545a66521ecb81c837d73ef3eda783759de5c.jpg"><br><i>Kyle Murray, <b>Magic</b> Brand Director</i></td>&#10;</tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Dear **Magic** Fan,
+
+</div>
 
 My name is Kyle Murray, and I am the Brand Director for **Magic: The Gathering**. One very important aspect of my job is to spread the word about **Magic**. I have a lot of great people helping me. This includes the very passionate Wizards employees that work on the brand, but more importantly it also includes the advocacy and support of players like you. Now, I know that **Magic** players tend to have strong opinions about every aspect of **Magic**, including the marketing. I've even read the occassional post questioning some of our decisions. Y'know, it's pretty easy to sit behind the mask of a message board and take pot shots. What I want to know is, do you have the gumption to say it to my face? 
 

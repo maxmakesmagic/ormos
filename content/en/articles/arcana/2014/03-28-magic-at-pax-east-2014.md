@@ -72,7 +72,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/24/33/24330a6686d9800ed2b5b1a128a3c7d4249c60a227480d34c974b85ef99100f7.jpg)
 
+<div class="drop-cap">
+
 Another year, another [PAX East](http://east.paxsite.com/). This year PAX East happens from April 11-13. So it's time we take a look at what **Magic** is doing in Boston. Let's look at the panel, the side events, and what else is going on at PAX East!
+
+</div>
 
 We are going to be debuting a fantastic new booth at PAX East, you should plan to come by and check it out and go through the booth experience!
 

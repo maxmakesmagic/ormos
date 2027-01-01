@@ -100,7 +100,11 @@ render_recovery:
   - Glen Elendra Liege
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Glamerdye's effect is straightforwardly mechanical: it changes the colors on a permanent.
+
+</div>
 
  ![Glamerdye](https://i.ormos.uk/f3/74/f374f8421f55709b223d9a25608026baeedcd349e04508783fb08da6e2f50fac.jpg) 
 

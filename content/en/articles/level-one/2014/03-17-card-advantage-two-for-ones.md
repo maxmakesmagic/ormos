@@ -158,7 +158,11 @@ render_recovery:
   - Olivia Voldaren
   occurrences: 128
 ---
+<div class="drop-cap">
+
 Two-for-ones are a simple, somewhat special, and relatively common subset of [card advantage opportunities](/en/articles/makingmagic/2014/02-10-card-advantage). This article is going to be about how you can find two-for-ones to play... as well as how to play to find two-for-ones! Ergo, we will be highlighting two brands of two-for-ones: 
+
+</div>
 
 1.  Self-Contained Two-for-Ones
 2.  Two-for-One Opportunities

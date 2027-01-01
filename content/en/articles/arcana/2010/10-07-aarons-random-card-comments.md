@@ -70,7 +70,11 @@ archive_source:
   sha256: a9e2c704733c057ece82715ee4a5450d75710d4144c6dc5b679e4f56bbae6be5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let's say you're Aaron Forsythe. Hi, Aaron! How's it going? You sure have a lot to do, what with being the Director of **Magic** R&D. But do you ever miss your days being Editor of **magicthegathering.com**? Sure, you get to write an article or two every year, but what if you want to talk about something that's not so high-pressure as [the state of **Magic**](/en/articles/feature/2010/01-04-from-the-directors-chair-2010) or [the new Core Set](/en/articles/feature/2010/06-28-magic-2011-has-big-shoes-to-fill)?
+
+</div>
 
 Okay, stop pretending you're Aaron. Unless you actually are, in which case you already know what's about to happen. This is starting to resemble a hall of mirrors, so it's time to cut through the maze of illusions and impersonations: Aaron Forsythe is commenting on random cards in [Gatherer](https://web.archive.org/web/20101007000000/http://gatherer.wizards.com/)!
 

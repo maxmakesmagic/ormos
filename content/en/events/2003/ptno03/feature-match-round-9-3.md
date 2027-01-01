@@ -81,7 +81,13 @@ render_recovery:
   - Reanimate
   occurrences: 42
 ---
-![Feature Match: Harvey vs. Ste](https://i.ormos.uk/d0/7c/d07ccf60acf568dce3a587f8b61bcc9fe2a097e2777d3f309bf3ebc291ba33f8.jpg "Feature Match: Harvey vs. Ste") This match featured Eugene Harvey, a previous US National Champion, squaring off against Bill Stead, another longtime pro. Both have a 6-2 record coming into this match. Eugene has brought CMU-TOGIT's version of Tinker to the table, while Bill is playing Angry Hermit with Akromas and Sliver Queens.
+![Feature Match: Harvey vs. Ste](https://i.ormos.uk/d0/7c/d07ccf60acf568dce3a587f8b61bcc9fe2a097e2777d3f309bf3ebc291ba33f8.jpg "Feature Match: Harvey vs. Ste")
+
+<div class="drop-cap">
+
+This match featured Eugene Harvey, a previous US National Champion, squaring off against Bill Stead, another longtime pro. Both have a 6-2 record coming into this match. Eugene has brought CMU-TOGIT's version of Tinker to the table, while Bill is playing Angry Hermit with Akromas and Sliver Queens.
+
+</div>
 
 Bill Stead began by de-sideboarding from his match yesterday, while assuring Eugene that they don't need to worry about time by saying, "Don't worry a bit, the longest it's been is thirty minutes left in the round." As they began shuffling, he added some comments on how much of a coin flip this match-up can be, which he obviously wasn't happy about.
 

@@ -71,7 +71,11 @@ archive_source:
   sha256: 13ba70c0ca3462b18425babb9c0e375e233da3a6b37ab73ccf994f05a8550055
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Nils Hamm's unsettling Moan of the Unhallowed, from [*Innistrad*](https://web.archive.org/web/20110923000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/innistrad). Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

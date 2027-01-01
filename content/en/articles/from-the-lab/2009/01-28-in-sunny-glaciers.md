@@ -139,7 +139,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/8e/78/8e785770ae8873a0218d8a30d31b9c9f5518d5e7fe8a7664dffc9de4a937a431.jpg)
 
+<div class="drop-cap">
+
 Hello again, and welcome back to the Lab! I'm extra glad you stopped by today, seeing as the **Magic** community is still entrenched in all things *Conflux*. Shiny new cards are continuing their two-week preview tour, and as I mentioned last week, some of these cards are drool worthy at the very least. Check out Monday's [Ethersworn Adjudicator](/en/articles/makingmagic/2009/01-26-when-worlds-collide-part-ii), who is some weird combination of Mortify, Filigree Sages, and Air Elemental that adds up to pure awesomeness. Meanwhile, [Blood Tyrant](/en/articles/seriousfun/2009/01-27-thus-always-with-tyrants) continues *Conflux*'s trend of "What the blimey?" effects, slapped onto a bloodthirsty demonic vampire (sadly, the latter isn't as big of a trend.) With a certain pair of legends being [dually previewed over at Savor the Flavor](/en/articles/savortheflavor/2009/01-28-bolass-secret-minions), and the next installment in yet another great webcomic on my right, what can boring old Noel offer up as reader fodder? Sadly, I don't have a tantalizing tidbit from the newest expansion to show off today.
+
+</div>
 
 Release yourselves of worry, my good people. Let me direct you through the unexplained phenomenon of verbal links to the *Conflux* [Visual Spoiler](https://web.archive.org/web/20130628110112/https://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/conflux/spoiler), where all the revealed cards in the new set are stored for safekeeping (until the [Prerelease](/en/articles/event-coverage/undated/magic-the-gathering-prereleases-3), of course.) As I was frantically scrolling through its contents, I stumbled upon one very interesting card: Cylian Sunsinger. Its quite overshadowed by its neighboring cards (the much more attention-grabbing Conflux, Giltspire Avenger and his defiant stare, etc.), but I decided to take a peek into its build-around-me potential. Boy, was I surprised! Strap yourselves in for a column of singing at the sun, synergy, and decks, of course.
 

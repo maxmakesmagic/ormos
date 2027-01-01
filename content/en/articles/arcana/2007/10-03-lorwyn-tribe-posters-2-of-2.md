@@ -73,7 +73,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 A while back we showed you three of the *Lorwyn* [promotional posters](/en/articles/arcana/2007/09-05-lorwyn-tribe-posters-1) that showed off some of the tribal races. Today, with *Lorwyn*’s [release](/en/articles/event-coverage/undated/magic-the-gathering-launch-parties-4) looming on the horizon, we’re showing you the other five. Download the PDFs if you want large, high-resolution versions of the posters. 
+
+</div>
 
 ![Elementals](https://i.ormos.uk/d5/87/d58729a861a038cd84cd4b5e85c4dfcb3f0f62c4718eb02fc61c5973fdc0b8ba.jpg "Elementals")
 

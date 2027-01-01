@@ -125,7 +125,11 @@ render_recovery:
   - Maze's End
   occurrences: 72
 ---
+<div class="drop-cap">
+
 I have an idea about what's important in Commander. My preferences and desires, iterated over years of decks, led me to believe it. But that's a tricky place to be. What I, or you, or *any* individual thinks about Commander isn't the whole story. In fact, most of us will have something quite different to say about the importance of things for the format. That's the danger of declaring things that seem true: "Real truth" is multiple truths existing simultaneously.
+
+</div>
 
 Simply put, what's important for someone may not even matter to you.
 

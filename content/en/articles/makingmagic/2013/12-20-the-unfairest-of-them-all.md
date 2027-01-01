@@ -84,7 +84,11 @@ archive_source:
   sha256: e149dae171f9aba7681cac5f097938be4f4b7dbeb24ba6659d8b6ce84b47562d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Greetings! I hope you've been enjoying **Magic Online** Week here at DailyMTG.com. I haven't written an article in a while, and until now [my articles](https://web.archive.org/web/20130913040206/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Ryan%20Spain) have mostly been on **Magic Online** design and the beta client. That's why, when we brainstormed topic ideas for **Magic Online** Week, I jumped at the chance to go back to my [**Magic**-writing roots](http://puremtgo.com/articles/recent?uid=godot&title=&field_summary_value=) and bring you an article on Limited strategy: Cube style!
+
+</div>
 
 "Powered" Cubes like the [**Magic Online** 2013 Holiday Cube](/en/articles/feature/2013/12-08-2013-holiday-cube-and-commander-2013)—on [**Magic Online**](https://web.archive.org/web/20131220000000/https://accounts.onlinegaming.wizards.com/) right now until January 8—are a celebration of the most efficient, powerful cards and strategies of all time. Cards in a powered Cube tend to fall into three buckets: the "fair" bucket, the "unfair" bucket, and the "broken" bucket.
 

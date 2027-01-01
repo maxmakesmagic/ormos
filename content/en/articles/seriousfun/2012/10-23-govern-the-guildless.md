@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Part of what makes Ravnica such an awesome and conflicted place are the ten guilds that dominate the plane. The series of ten color pairs, and the mechanics and themes that define them, puts a name to what many of us already enjoy most.
+
+</div>
 
 But what if you didn't know the game forwards and back, and the idea of adding ten more flavors of game play is the same as tripling the number of things to know? That's what it's like to be learning about **Magic**'s essential five colors then suddenly planeswalk to the ten-guild pile up on the hub of the Multiverse.
 

@@ -82,7 +82,11 @@ render_recovery:
   - Millennial Gargoyle
   occurrences: 12
 ---
+<div class="drop-cap">
+
 I am just getting home after two awesome weeks in Canada covering [Pro Tour *Gatecrash*](/en/events/2013/ptgtc13/martell-calls-down-reckoning-at-pro-tour) and [Grand Prix Quebec City](/en/events/2013/gpque13/turn-three-take-fourteen-christiansen-mauls-quebec-city). Both events featured high-level play and excitement, to boot. Still, all I want to do when I get home is draft. 
+
+</div>
 
 One might assume I'd want a break from **Magic** after such a trip. The fact is, talking about **Magic** constantly—but not actually playing—charges the draft batteries for when I get home. 
 

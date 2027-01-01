@@ -90,7 +90,11 @@ render_recovery:
   - Decklist
   occurrences: 8
 ---
+<div class="drop-cap">
+
 Pro Tour *Dark Ascension* was [an amazing weekend](https://web.archive.org/web/20120217000000/https://magic.wizards.com/en/events/coverage/ptdas12), with a Top 8 that goes on the short list of all-time greats, with three actual Hall of Famers and one player coming onto the ballot this year. Those four players—Hall of Famers Jon Finkel, Brian Kibler, and Jelger Wiegersma, as well as the seemingly unstoppable Paulo Vitor Damo da Rosa—had all won Pro Tours previously. At the end, we got to see Brian Kibler win his second Pro Tour in just three seasons. Fittingly, it was at the site of his return to the Pro Tour that took place a couple of years ago in Hawaii, where he "merely" made the Top 8.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw182_kibler.jpg)*Brian Kibler, 2012 Pro Tour Dark Ascension*  
 

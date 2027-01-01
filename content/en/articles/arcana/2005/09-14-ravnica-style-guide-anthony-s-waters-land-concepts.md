@@ -76,7 +76,11 @@ archive_source:
   sha256: 537b26170b789f0204ead8cb209a55993dccb690166b1fa06028be34ffdfd664
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In the spirit of this week's [feature article](/en/articles/feature/2005/09-12-the-essence-of-basic-land) by **Magic** art director Jeremy Cranford, today in Magic Arcana we look at *land*. In particular we take the opportunity to crack open that dusty *Ravnica* style guide to focus on concept sketches for Ravnica's urban environments by one Anthony S. Waters.
+
+</div>
 
 [Anthony](http://www.thinktankstudios.com/) has illustrated over 60 pieces of **Magic** art since *Tempest*, and has created landscapes such as [Yavimaya Coast](https://web.archive.org/web/20050914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yavimaya+Coast) and [Windswept Heath](https://web.archive.org/web/20050914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windswept+Heath) as well as dozens of creatures and other spells from [Mortivore](https://web.archive.org/web/20050914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortivore) to [Mistform Ultimus](https://web.archive.org/web/20050914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Ultimus).
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: 7a942d533770b859a8450506dfcde0c91a13f4ada5d65b3a27d3ea5c5d8a4079
 render_recovery: []
 ---
+<div class="drop-cap">
+
 F*rom the perilous domains of Phyrexia and Shiv to the splendor of Serra's Realm, Argoth, and Tolaria, Urza travels the planes seeking weapons to destroy the dark forces that stalk him.*
+
+</div>
 
 Play in an *Urza's Saga* Prerelease Event and experience this classic set before it goes on sale!
 

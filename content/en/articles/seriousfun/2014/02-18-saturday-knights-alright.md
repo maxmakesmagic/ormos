@@ -94,7 +94,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-loving a theme deck can be a soul-crushing experience. In an effort to stay true to your theme, your deck is likely not as good as it could be. If you just ignored your theme and added in those [Acidic Slime](https://web.archive.org/web/20140218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acidic+Slime)s, the deck would be so much better. But you can't, because it just doesn't work with the theme! You are hardcore. I respect that. 
+<div class="drop-cap">
+
+Loving a theme deck can be a soul-crushing experience. In an effort to stay true to your theme, your deck is likely not as good as it could be. If you just ignored your theme and added in those [Acidic Slime](https://web.archive.org/web/20140218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acidic+Slime)s, the deck would be so much better. But you can't, because it just doesn't work with the theme! You are hardcore. I respect that.
+
+</div>
 
 ![](https://i.ormos.uk/a9/3b/a93bac4e918c24e10a2af1d7f181b0675e459cba21255e3d49a8753965ff100d.jpg)
 

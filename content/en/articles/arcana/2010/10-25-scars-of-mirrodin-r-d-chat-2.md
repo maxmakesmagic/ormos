@@ -68,7 +68,11 @@ archive_source:
   sha256: 38f494a9c13f9de2e3140bd623306794adc94c7a7e5b54b1777290c040189dc7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Want to learn how to design and develop your own card set? Come ask Mark and Mike how brought *Scars of Mirrodin* to life.
+
+</div>
 
   
 

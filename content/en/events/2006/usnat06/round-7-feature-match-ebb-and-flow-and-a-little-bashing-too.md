@@ -70,7 +70,11 @@ render_recovery:
   - Sundering Vitae
   occurrences: 29
 ---
+<div class="drop-cap">
+
 Osyp Lebedowicz has been absent from recent Grand Prix because he's taking some time off of the game and focusing on one of his favorite things in life: dating. The acquisition of a new ladyfriend meant he did not make the trip to Grand Prix-St. Louis last weekend, but a promise to close friend Phil Napoli that he would attend U.S. Nats finds Osyp here in Atlanta, and in his natural habitat - the feature match area.
+
+</div>
 
 Sitting across from Osyp is one William Moreno, Constructed deckbuilding star. Due to his easy-going nature and occasional hobo-ish appearance, it's easy to give Billy beats, but that doesn't change the fact that he's a good man, an excellent deck designer and one of the better Americans on the Tour lately.
 

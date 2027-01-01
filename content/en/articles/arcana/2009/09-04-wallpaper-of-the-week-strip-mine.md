@@ -67,7 +67,11 @@ render_recovery:
   - Strip Mine
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features John Avon's Strip Mine art from *From the Vault: Exiled*. Enjoy.
+
+</div>
 
   
   

@@ -82,7 +82,11 @@ archive_source:
 
  
 
+<div class="drop-cap">
+
 Welcome, Laboratiorians. Today is a very special day here on DailyMTG.com, as I get to help kick off 20th Anniversary week. To honor this game's long history, I'll be taking a look at the Top 20 Johnny cards of all time. These are cards that have a reputation for enabling all sorts of intriguing interactions, from crazy infinite combos to silly synergies. Some have shown up at the highest levels of competitive **Magic**, while others are hits at the casual table.
+
+</div>
 
 ![](https://i.ormos.uk/3d/37/3d372193c7e7951d7d4080f557d4a0f8f86f2834418e3af2c6da82642fa5ae1d.jpg)
 

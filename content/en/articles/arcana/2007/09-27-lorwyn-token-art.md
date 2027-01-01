@@ -73,7 +73,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 Some of the most beautiful **Magic** art isn’t on its spells and lands, but on tokens. *Lorwyn* follows in *Tenth Edition’s* footsteps by including a sixteenth card into every booster pack. Every time you open a [pack](/en/articles/event-coverage/undated/magic-the-gathering-launch-parties-4) of *Lorwyn*, you might get a tips and tricks card (some of which are reminders about how planeswalkers work, this time around) or a creature token.
+
+</div>
 
 Today we take a look at some of the gorgeous art produced for some of Lorwyn’s token cards.
 

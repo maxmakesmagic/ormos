@@ -110,7 +110,11 @@ render_recovery:
   - Sword of Light and Shadow
   occurrences: 43
 ---
+<div class="drop-cap">
+
 Despite Modern being a relatively powerful format, it's often the fair-looking decks that perform well. Ghor-Clan Rampager, Flinthoof Boar, and Thundermaw Hellkite have made appearances in various decks, but so far not in the same deck. 
+
+</div>
 
  ![Domri Rade](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Domri%20Rade&options=) 
 

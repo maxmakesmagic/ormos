@@ -124,7 +124,13 @@ render_recovery:
   - Sacred Foundry
   occurrences: 75
 ---
- ![Paradise_Plume](https://i.ormos.uk/1a/b5/1ab53e398311c12eb816e7c01a2d5b51c4ed9c1e976a954b2cfb5c9795d296fb.jpg) What color do you play?"
+ ![Paradise_Plume](https://i.ormos.uk/1a/b5/1ab53e398311c12eb816e7c01a2d5b51c4ed9c1e976a954b2cfb5c9795d296fb.jpg)
+
+<div class="drop-cap">
+
+What color do you play?"
+
+</div>
 
 Occasionally when I tell someone I play **Magic** they try to show off their chops by asking me this question. I used to give some pedantic answer like, "I pretty much play a different deck at every tournament, so I kind of play whatever is best in a given format." I'd be given a puzzled look the majority of the time I gave this answer. As I've become more passive and less pugnacious I've acquired a new answer to the color question:
 

@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I love nothing more than poring over a [Card Image Gallery](https://web.archive.org/web/20140430003612/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/magic2013/cig) (although I hate calling it that—much like with EDH and Shea Stadium I don't use the new terminology readily) and seeing what cards I want to draft; play Constructed formats with; and, of course, identify updates for my (wait for it) Commander deck. ***Magic** 2013* washes up on our tournament shores this weekend at Prerelease events all around the globe. Let's crack open the crate and see [what we find](https://web.archive.org/web/20140430003612/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/magic2013/cig).
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw202_m13.jpg)
 

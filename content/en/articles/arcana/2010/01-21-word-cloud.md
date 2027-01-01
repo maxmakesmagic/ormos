@@ -67,7 +67,11 @@ render_recovery:
   - click here
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Wanna see something cool?
+
+</div>
 
   
 

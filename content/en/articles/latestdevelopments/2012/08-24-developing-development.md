@@ -68,7 +68,11 @@ archive_source:
   sha256: eb428eebbce1cd545e517ca28259098bdd4bf6dd55ddb910fa08ce0e0fce4ad2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I've been at Wizards of the Coast for almost exactly three years now, and it's kind of mind-blowing to think about how many things have changed since I first showed up. In a comparatively short amount of time, we've made gigantic strides forward when it comes to process, organization, and ideology. Most of the stuff we talk about with you guys has to do with how we develop **Magic** sets, but we also spend a lot of time and energy "developing" the way we work internally. And that makes sense: after all, navigating all the hoops you have to jump through in order to put together a product as demanding and intricate as **Magic** is kind of like a game in and of itself. So I thought it might be cool to walk through a few of the ways we've shaken up our process over the last couple of years.
+
+</div>
 
 ![](https://i.ormos.uk/19/95/199551b26b66e09601bea21c41a826afdea88fdb2b2740e9828790d2b9670ae1.jpg)
 

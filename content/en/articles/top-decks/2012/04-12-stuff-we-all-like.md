@@ -75,7 +75,11 @@ archive_source:
   sha256: f5c36a21004e5566dfd2ad33b9f7f783df28bf0af0e2634b03d2262f0d4d340d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 A few years ago, Pro Tour Venice Champion Osyp Lebedowicz made another run at a Constructed Pro Tour Top 8 riding the backs of some big, legendary threats. This time it wasn't [Akroma, Angel of Wrath](https://web.archive.org/web/20120412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%2C+Angel+of+Wrath) that led his squad, but an eight-pack of big blue fliers: [Keiga, the Tide Star](https://web.archive.org/web/20120412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keiga%2C+the+Tide+Star) and [Meloku the Clouded Mirror](https://web.archive.org/web/20120412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meloku+the+Clouded+Mirror).
+
+</div>
 
 Regardless of what was coming at him from across the table—whether it was a [Hand of Cruelty](https://web.archive.org/web/20120412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hand+of+Cruelty) or a [Kird Ape](https://web.archive.org/web/20120412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape), a fellow [Steam Vents](https://web.archive.org/web/20120412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steam+Vents) or a [Sakura-Tribe Elder](https://web.archive.org/web/20120412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder)—Osyp was perfectly happy to tap out for [Meloku](https://web.archive.org/web/20120412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meloku) "the clouded mirror of victory" because, hey... what was the opponent going to do that could really compare?
 

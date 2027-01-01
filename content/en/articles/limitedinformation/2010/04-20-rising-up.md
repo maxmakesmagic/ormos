@@ -894,7 +894,11 @@ render_recovery:
   - Stifle
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Last weekend I was in Montréal at the Spellkeeper Events *Rise of the Eldrazi* Prerelease. I want to give a special thanks to Mauro Bongiovanni who—in addition to running a great tournament—went out of his way to help make my trip to Canada a very pleasant one.
+
+</div>
 
 I enjoyed my brief trip to Canada (Schwartz's Deli is pretty fantastic even for someone who's lived near the famous Katz's for most of his life), and I had an awesome time at the Prerelease itself. *Rise of the Eldrazi* is shaping up to be a very fun set to play. The fact that games of *Rise of the Eldrazi* Limited are slower than what we've experienced in the last couple of years is definitely a breath of fresh air.
 

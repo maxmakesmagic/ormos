@@ -103,7 +103,11 @@ render_recovery:
   - Tragic Slip
   occurrences: 48
 ---
+<div class="drop-cap">
+
 Matt Sperling suggested a BGW (generally called "Junk" due to ancient history) Reanimator deck based on his success with the deck on **Magic Online**. I built the deck myself and was able to mimic his success. 
+
+</div>
 
  ![Lotleth Troll](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Lotleth%20Troll&options=) 
 

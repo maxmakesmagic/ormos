@@ -43,7 +43,11 @@ archive_source:
   sha256: 0b0f59b4cda770556e5de9f51e8f9fe3d4e05ce9c3a7776ba271d90e311991da
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I love speaking to people about their thought processes when building and selecting decks for a given tournament. There are so many factors to take into account that the process can be very daunting, and I feel that it's one of the areas of the game that creates the most mistakes in a tournament. Incorrectly reading the metagame, incorrectly assessing the power level of a card in a given matchup, failing to take into account the importance of sideboards...the list of potential pitfalls is epically large. And it isn't as though only amateur players make this mistake. We see it at every Pro Tour. Players show up expecting their deck to be ideal for the tournament only to discover that they were wrong for one reason or another. It's a separate game unto itself.
+
+</div>
 
 One of the more interesting considerations that the World Championship brings is the format of the event itself. After playing twelve rounds of best-of-three matches, the Top 4 players will be battling their Modern decks against one another in best-of-five series to determine the World Champion. This shift, though seemingly minor, has major implications for the players who choose to think about them.
 

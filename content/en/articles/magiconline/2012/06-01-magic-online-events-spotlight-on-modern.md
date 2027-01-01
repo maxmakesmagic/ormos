@@ -70,7 +70,11 @@ archive_source:
   sha256: f77a703e4bee6f60096f28b015dea0f056a1caf8281ad079360d1928bbf8e071
 render_recovery: []
 ---
+<div class="drop-cap">
+
 A*vacyn Restored* has arrived, adding new weapons to your arsenal. New spells, creatures, and planeswalkers provide new ways to conquer your foes, while miracles can turn the tables when you are on the ropes. *Avacyn Restored* release events wrap up next week, so there is no better time to start thinking about updating your constructed decks. 
+
+</div>
 
 Just in-case you needed a little motivation, we are running a special 'Modern Spotlight' tournament on June 9! This Modern Constructed Premier Event starts at 9:00 AM PDT and only requires 5 Event Tickets to join – half the normal entry for a Premier Event! 
 

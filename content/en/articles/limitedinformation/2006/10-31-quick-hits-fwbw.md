@@ -784,7 +784,11 @@ render_recovery:
 
 ![Worldly_Counsel](https://i.ormos.uk/45/5e/455e863b6afc57eca082731c3fd4432f65948dfd08c3414b28f31f20f2172e93.jpg)
 
+<div class="drop-cap">
+
 Hello everyone, and welcome to Wizard Week! I had a bit of trouble deciphering something on-theme, until I remember that I talk with sorcerers every day! You lovable planeswalking wizards have sent in some great stuff. This week is going to be dedicated to answering a percentage of some of the more intriguing questions I've received in recent weeks. Some of the things here are a little off Limited Information's main premise, but they're diversions, and I promise, this kind of subject matter will be a rarity. Next week is firmly centered on *Time Spiral* Limited. For now, please enjoy.
+
+</div>
 
 > Q: *I have a question that I have never seen addressed before. What happens if you look at a pack that is a bit of a toss-up with a choice between good cards in 2 or 3 colors, but there's one color that only has one card, is it worth drafting that one card (as long as it's playable) in order to cut that color?* 
 > 

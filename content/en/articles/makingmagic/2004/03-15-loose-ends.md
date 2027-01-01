@@ -84,7 +84,11 @@ archive_source:
   sha256: bd15144157f20a8d1f46b01635f91b01dcb2e8676a44942c41fedb79449a7b47
 render_recovery: []
 ---
-Formy hundredth column (“[One Hundred and Counting](/en/articles/makingmagic/2003/11-24-one-hundred-and-counting)”), I went back and reviewed every column I'd had ever written. While doing this, it dawned on me that I have a habit of mentioning things that I promise to explain later. Sometimes this is due to space, other times because the information isn't public yet. This week, I thought I'd take a look back at some of these loose ends and finally tie them up. All the loose ends I chose were based on suggestions from various readers.
+<div class="drop-cap">
+
+For my hundredth column (“[One Hundred and Counting](/en/articles/makingmagic/2003/11-24-one-hundred-and-counting)”), I went back and reviewed every column I'd had ever written. While doing this, it dawned on me that I have a habit of mentioning things that I promise to explain later. Sometimes this is due to space, other times because the information isn't public yet. This week, I thought I'd take a look back at some of these loose ends and finally tie them up. All the loose ends I chose were based on suggestions from various readers.
+
+</div>
 
 ### **From “[Designing Under the Influence](/en/articles/makingmagic/2002/03-04-designing-under-the-influence)” (March 4, 2002)**
 

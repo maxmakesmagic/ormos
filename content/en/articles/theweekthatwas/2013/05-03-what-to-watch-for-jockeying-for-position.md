@@ -68,7 +68,11 @@ archive_source:
   sha256: 45bec0115fb3ac19516ff3787f28a809b96bef688320928cd370936d9a28dcef
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Three events left. That's it. That is all that stands between this season's Pro Players club and an assortment of titles, berths, and membership cards for the upcoming season. Only [Grand Prix Portland](/en/events/2013/portland13/grand-prix-portland-event-information) and [Grand Prix Beijing](/en/events/2013/beijing13/grand-prix-beijing-event-information), taking place next weekend, and [Pro Tour *Dragon's Maze*](/en/events/2013/dragonsmaze13/pro-tour-dragons-maze-event-information) in San Diego, the following weekend, are available for players scrambling for Pro Points in search of Gold, Platinum, National titles, and at large berths for the [**Magic** World Championship](/en/events/2013/2013/2013-magic-world-championship-event-information). Perhaps even more importantly—and much more quietly than any previous race I can recall—we will be crowning the Player of the Year and Rookie of the Year at the conclusion of the Top 8 on Sunday in San Diego. 
+
+</div>
 
 Last season saw the **Magic** Players Championship become the method for determining the Player of the Year, as the Top 16 players in the game battled for the title in a tournament format, memorably [won by Japan's Yuuya Watanabe](/en/events/2012/tpc12/watanabe-wins-magic-players-championship). What was once the Players Championship is now the World Championship, with the winner being crowned the World Champion—a title that was not given away last season. The Player of the Year once again will be determined—as it had been every other season since its inception—by the player with the most Pro Points over the course of the 2012–13 season. 
 

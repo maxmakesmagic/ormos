@@ -66,7 +66,11 @@ render_recovery:
   - Kami of False Hope
   occurrences: 19
 ---
+<div class="drop-cap">
+
 Chicken Ranch has quietly been tearing up the tables this weekend, going 7-1-1 through the first nine matches. This team, sporting "The Champ" (World Champion Julien Nuijten), former Dutch National Champion Roger Maaten, and Wessel Oomens, a Dutch player who had his first Top 8 at a Grand Prix way back in '96-97 and then disappeared from the lists only to reappear this year at Paris.
+
+</div>
 
 Their opponents for this round are the squad of Adam Chambers, Andrew Pacifico, and Don Smith known as We Add. Their rise from the pack has certainly been unexpected considering they qualified via the Last Chance Qualifier on Thursday night and are now sitting at 7-2. Both teams need at least one more win in order to give themselves a shot at Sunday.
 

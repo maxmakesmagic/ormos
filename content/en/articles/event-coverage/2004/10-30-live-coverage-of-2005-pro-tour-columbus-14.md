@@ -43,7 +43,11 @@ archive_source:
   sha256: 97bd7d3b50ffde2be41419f8115c19ac25599ed26c40072d1df1636ae1ba6b87
 render_recovery: []
 ---
+<div class="drop-cap">
+
 With the 2005 season now 14 rounds old, there are a lot of new names showing up at the top. So many, in fact, that the old familiars aren't seeming so familiar, with two exceptions: Olivier Ruel and Masashi Oiso. As the game at its highest levels appears to be striving for parity, these two monsters are doing their best to represent the old guard. ![](https://i.ormos.uk/38/db/38dbbc997246c945bbfa18c3661cf4aa9743f3fcede383c99082e05c4ef5030b.jpg)*Olivier Ruel*
+
+</div>
 
 While Kai Budde and Gabe Nassif failed to make Day 2 (while Anton Jonsson and Jon Finkel failed to appear for Day 1), Ruel, playing Goblins, is the old-school player in the best position for a Sunday appearance. Making his Pro Tour debut in 2000, Ruel was originally known as a teams specialist. Working with brother Antoine and longtime buddy Florent Jeudon, Ruel's Black Ops appeared in a precursor to the Masters at Pro Tour-New York that year, with the unknown Frenchmen escaping unscathed from a field of better-known American teams with the victory. The teams-only perception was altered at Pro Tour-Osaka in 2001, where he finished second, leading to a string of successes that have continued up to the present.
 

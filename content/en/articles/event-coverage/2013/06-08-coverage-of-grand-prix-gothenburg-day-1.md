@@ -168,7 +168,11 @@ render_recovery:
 
  
 
+<div class="drop-cap">
+
 For a first glimpse at what succesful Sealed Decks look like in the new *Dragon's Maze*/*Gatecrash*/*Return to Ravnica* environment, enjoy this sample of winning deck lists from yesterday's Grand Prix Trials.
+
+</div>
 
 <section class="archive-deck" data-deck id="brian_nielsen">
 <h2>Brian Nielsen</h2>
@@ -607,7 +611,11 @@ Later in the day, we'll reveal both the identity of the player and the 40 cards 
 
  
 
+<div class="drop-cap">
+
 This weekend marks the debut of Sealed Deck with *Dragon's Maze* in a Grand Prix. We already gave you one sealed deck building exercise for you to test your mettle at home, but the format is interesting enough to do another one.
+
+</div>
 
 Below, we provide one of the Sealed pools that an unnamed pro had to work with today. Fire up the Sealed Deck Builder and build a deck out of it yourself!
 
@@ -653,7 +661,11 @@ Pro Tour Valencia finalist Andre Müller addded: "The thing is, when you don't n
 
  
 
+<div class="drop-cap">
+
 R*eturn to Ravnica* Block Limited is full of temptations. You simply have so many multicolored cards, not to mention the mana fixing to go with it. In Sealed deck, it is difficult to resist the temptation of stretching your mana base to cram in as many broken cards as possible. Take a look, for example, at the following deck that Rasmus Anker-nilssen piloted to a Grand Prix Trial win.
+
+</div>
 
 <section class="archive-deck" data-deck id="rasmus_anker-nilssen">
 <h2>Rasmus Anker-nilssen</h2>
@@ -777,7 +789,11 @@ I presented them with three opening hands taken from the decklist shown above, a
 
  
 
+<div class="drop-cap">
+
 Two teammates go in; only one emerges victorious.
+
+</div>
 
 "I don't like this pairing; we're teammates!" Elias Watsfeldt exclaimed upon arriving at the table. He was referring to the Team Grand Prix in Utrecht earlier this year, where Elias Watsfeldt and Mikael Magnusson made it to the finals together with Joel Larsson. While their fate in that team tournament was tied together, only one player could hold the 4-0 record at the end of this match. Mikael Magnusson became that player: he used big blue flyers and a timely [Simic Charm](https://web.archive.org/web/20130608000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Charm) to defeat Elias Watsfeldt 2-0. "It's okay; they were fair games," Elias cheerfully said after the match.
 
@@ -1069,7 +1085,11 @@ Andre Müller took his second loss of the day, whereas Marcus Olsson advanced to
 
  
 
+<div class="drop-cap">
+
 This match came down to five-mana Azorius cards from *Dragon's Maze*: [Lavinia of the Tenth](https://web.archive.org/web/20130608000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lavinia+of+the+Tenth), [Protect & Serve](https://web.archive.org/web/20130608000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Protect+%2F%2F+Serve), and [Jelenn Sphinx](https://web.archive.org/web/20130608000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jelenn+Sphinx). Hannes Kerem won one game with the first two, but it was the 1/5 flyer that delivered the other two games to Kenny Oberg.
+
+</div>
 
 As a result, Kenny Oberg (also known as The Tezzerator after his innovative [Tezzeret the Seeker](https://web.archive.org/web/20130608000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tezzeret+the+Seeker) deck that he piloted to a Top 8 finish at Pro Tour Berlin 2008) moves to 7-1, securing his Day 2 berth. Hannes Kerem (who made the Top 8 of the World Championships in 2008) falls to 6-2 and has to win his last match today to make it into Day 2.
 
@@ -1123,7 +1143,11 @@ In game 3, [Jelenn Sphinx](https://web.archive.org/web/20130608000000/http://gat
 
  
 
+<div class="drop-cap">
+
 Earlier today, we showed you a [second Sealed pool](#3) featuring [Supreme Verdict](https://web.archive.org/web/20130608000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict) and [Stolen Identity](https://web.archive.org/web/20130608000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stolen+Identity), which a mystery pro had to work with today. You've seen his pool and, if you followed our video coverage on [www.twitch.tv/magic](https://web.archive.org/web/20130608000000/https://magic.wizards.com/en/events/coverage/pro-tour%E2%80%93amsterdam-standard-qualifier-season-top-8-decklists), you've seen him play as well. We can now reveal that the deck belonged to the champion of the previous Grand Prix in Gothenburg: hometown hero Kenny Oberg.
+
+</div>
 
 ![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration//mtg/images/daily/events/gpgot13/KennyO.jpg)  
 *Kenny Oberg* 
@@ -1248,7 +1272,11 @@ When asked whether he would change anything, Kenny answered that he should have 
 
  
 
+<div class="drop-cap">
+
 People have been tweeting about their experiences in Gothenburg using various Twitter hashtags: #gpgot, #gpgoth, and #gpglenn. What's going on? Allow me to clarify.
+
+</div>
 
 #gpgot is the official hashtag; hence, it is the one that is being used the most and that we would like to promote. Though I did prompt a funny tweet from Gavin Verhey:
 
@@ -1272,7 +1300,11 @@ Oh, what a little hashtag can turn into...
 
  
 
+<div class="drop-cap">
+
 We've decided to things a little differently at this Grand Prix. We're not going to show you the deck lists of the three players who won all of their nine rounds today, at least not yet. Instead here are their sealed pools. Try to turn those into 9-0-worthy 40-card decks. We'll have the actual deck lists for you in the morning.
+
+</div>
 
 ### Fredrik Persson's Sealed Pool:
 

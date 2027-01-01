@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/3e/56/3e5651530b990c8bec45991dc46e94a07956389dd07f542744c1e794ccfc57a4.jpg)*Nicolas Lovett reacts nonchalantly as Øyvind Andersen gets aggressive.*
 
+<div class="drop-cap">
+
 For this match-up, Andersen is playing a straight-forward red-green beatdown deck while Lovett's sporting a four-color special that looks like a Rock deck splashing white for [Loxodon Hierarch](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Hierarch) and blue for [Gifts Ungiven](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven). 
+
+</div>
 
 **Game 1**
 

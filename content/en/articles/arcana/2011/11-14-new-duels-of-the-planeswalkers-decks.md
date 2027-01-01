@@ -79,7 +79,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/6f/44/6f44c7f0dc517e8d74bfed71bc9cccbe969e0af3ac7c15690eb6887e69f4549e.png)  
 
+<div class="drop-cap">
+
 Here's something new for *Duels of the Planeswalkers 2012*: new decks! Now, the details are a little complicated, because these are coming out at different times on different platforms. It's coming out on PC via Steam on November 16, and then on XBox and PS3 a little later.
+
+</div>
 
 And this is actually three separate releases. The first one, on November 16 (on Steam; other platforms will have other dates) consists of two 60-card decks with unlockable cards. Then there's another pair of decklists on December 14, and one on January 11. There will be ways to upgrade the decks to make them foil, but that, too, will vary by platform.
 

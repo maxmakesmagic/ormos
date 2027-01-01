@@ -78,7 +78,11 @@ archive_source:
   sha256: 8de25dbedf08e99f5ce72b4633c0eeb4be53b959dfea91c8541b32791f20d3b1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hey! Let's talk *Shadowmoor* theme decks!
+
+</div>
 
 ![Shadowmoor Theme Deck Display Box](https://i.ormos.uk/4c/13/4c1341d5231f1d7b170680e6238818dd2107bdbdbf83b26cf9e9a60546a6a5eb.jpg)
 

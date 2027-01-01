@@ -74,7 +74,11 @@ render_recovery:
   - Bathe in Light
   occurrences: 57
 ---
+<div class="drop-cap">
+
 It is only due to the nuances of English spelling that I am unable to make entertaining little 'father/son final' quips for the duration of this final. Instead, I will have to content myself with pointing out the quality of the finals we have here today.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/49/6d/496dd059277966bb06eb32d02f8a5a8dfee8c15133bdae661023a72d50e0b339.jpg"></div><div><i>Craig Stevenson</i></div></td></tr></tbody></table>
 

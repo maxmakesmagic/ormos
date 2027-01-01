@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Congratulations to Kyle Boggemes, champion of [Grand Prix Cincinnati](/en/articles/event-coverage/undated/boggemes-breaks-through-in-bearcat-country)!
+
+</div>
 
   
 

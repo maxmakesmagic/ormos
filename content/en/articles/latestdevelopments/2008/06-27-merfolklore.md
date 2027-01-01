@@ -92,7 +92,11 @@ archive_source:
   sha256: 79ba7669aad5b0e1739b0461b97e5ab6766501bced6f95a5638e3975aee1a3c5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last week, I zoomed in on [the detailed development](/en/articles/feature/2008/06-20-multiverse-macabre) of a single card. This week, I’m going to run through the development stories of five different cards. In honor of Merfolk Week, I’ll swim on down to my undersea friends.
+
+</div>
 
 ### Puresight Merrow
 

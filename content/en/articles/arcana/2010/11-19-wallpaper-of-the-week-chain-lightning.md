@@ -71,7 +71,11 @@ archive_source:
   sha256: 53adc54f539f6838a37544d39bd2599fb22b546da1184b22e17a023abcb96cb6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Christopher Moeller's [Chain Lightning](https://web.archive.org/web/20101119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chain+Lightning) artwork from *[Fire & Lightning](https://web.archive.org/web/20101119000000/http://archive.wizards.com/magic/tcg/ProductArticle.aspx?x=mtg/tcg/pdsfirelightning/productinfo)*. Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

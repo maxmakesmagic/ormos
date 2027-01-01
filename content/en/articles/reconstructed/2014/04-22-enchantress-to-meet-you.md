@@ -252,7 +252,11 @@ render_recovery:
   - Wasteland Viper
   occurrences: 350
 ---
+<div class="drop-cap">
+
 It's finally time. 
+
+</div>
 
   
 

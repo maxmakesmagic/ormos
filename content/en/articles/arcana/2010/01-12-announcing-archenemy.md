@@ -72,7 +72,11 @@ render_recovery: []
 ---
 ![Archenemy](https://i.ormos.uk/12/ff/12ffbb87f2e2ec632d43420505b25194cf93a7131f87386b5b29bede3fcd419c.jpg)
 
+<div class="drop-cap">
+
 You've played **Magic** one-on-one. You've played it in a free-for-all. But have you ever wanted to just throw down the gauntlet against all your friends at once? Have you ever wanted to take on the whole world and show them who's boss?
+
+</div>
 
 Well, now you can! *Archenemy* is the first "One vs. Many" multiplayer product. With a deck of twenty oversized cards to beef up your favorite deck, you'll be ready to face off against as many of your friends as your kitchen table can hold. Two? Three? Twenty? Bring 'em on! Here *you* rule!
 

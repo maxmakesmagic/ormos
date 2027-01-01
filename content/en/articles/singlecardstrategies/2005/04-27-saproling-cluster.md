@@ -797,7 +797,11 @@ render_recovery:
 
 <figure class="card-frame"><img src="https://i.ormos.uk/44/f4/44f4eddcfff7b27c433ea4bf87833fad57ee89817844bb9d67cca16ebc222299.jpg"></figure>
 
+<div class="drop-cap">
+
 *Fallen Empires* first introduced us to the Saproling. Looking back, I remember thinking that the Thallids were pretty cool. I even had a Green/Red beatdown deck that used the humble Thallid. [Edward Beard, Jr.'s](https://web.archive.org/web/20050427000000/http://gatherer.wizards.com/default.asp?first=1&last=100&term=beard&Field_Artist=on&setfilter=Allsets&colorfilter=All&output=spoiler&sort=name&x=24&y=14) art was my favorite Thallid art (it reminded me of the game Awful Green Things from Outer Space), so I made sure to play only his version. It would be a while before we'd see Saproling creating-cards that were actually good - cards like Jamie Wakefield's Best Fattie Ever Printed, Verdant Force, or cards like Rith the Awakener.
+
+</div>
 
 Saproling Cluster was definitely overshadowed by Saproling Burst when it was printed. It does have a few advantages that I was hoping to exploit:
 

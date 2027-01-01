@@ -160,7 +160,11 @@ render_recovery:
   - Ruric Thar, the Unbowed
   occurrences: 268
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research, DailyMTG.com's exclusive competitive [**Magic Online**](https://web.archive.org/web/20131031000000/https://accounts.onlinegaming.wizards.com/) column. This week, we'll be taking a look at the newest craze in Standard, control decks. Control strategies have been some of the most successful decks throughout **Magic**'s history. Recently, decks like Esper Control have been creeping up the ranks and it's beginning to look like control is the real deal in the new Standard. 
+
+</div>
 
 ![](https://i.ormos.uk/7f/0f/7f0f0ae23316478ace3bbeccf4a49199beeaede2bc944b47a50e3b5f6fe32f60.png)
 

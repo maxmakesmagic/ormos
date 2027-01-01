@@ -70,7 +70,11 @@ archive_source:
   sha256: 7174ae442edd5ca86f93ef8a794cc31d3a1c9c49e71ee105d133f9f7cbec28c6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to another edition of Sketches! Today we look at the process behind illustrating that unwilling recruit, [Enlisted Wurm](https://web.archive.org/web/20090608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enlisted+Wurm)!
+
+</div>
 
 ### Artist Portfolio
 

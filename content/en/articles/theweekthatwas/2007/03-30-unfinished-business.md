@@ -76,7 +76,11 @@ archive_source:
   sha256: 6f7e0f5748e08c3467d04d3d4decbbae558668916a2b284ec38a50902e411719
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I am sure that each and every one of you out there has imagined what it would be like to experience playing on Sunday against one of the game's very best players. If you had to face Kenji Tsumura, Gabriel Nassif, Bob Maher, Jon Finkel, or Kai Budde in the first round of action on Sunday, how nervous would you be?
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/magic/images/mtgcom/fcpics/week/bd273_budde.jpg)*Fabiano took on the mighty Budde in 2002 (recognize the hairline in the bottom left?)*
 

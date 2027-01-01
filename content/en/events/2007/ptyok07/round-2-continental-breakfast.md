@@ -77,7 +77,11 @@ render_recovery:
   - Terramorphic Expanse
   occurrences: 27
 ---
+<div class="drop-cap">
+
 Round two of Pro Tour-Yokohama saw a squaring off of two European stars. Antoine Ruel, of Ruel brother fame, was matched up against Rogier Maaten, a Pro Tour stalwart hailing from the Netherlands. As the players sat down and began to shuffle, they discussed the scores needed to advance to Day 2, and then the Top 8. Even at the start of the tournament, these pros have their eyes on the prize. The players finished the routine and offered their decks and a handshake. As Rogier was shuffling Antoine's deck, Ruel confessed that his construction was just a big draft deck.
+
+</div>
 
 "Yeah?" Rogier asked hopefully. (He later confessed to knowing the opposition before sitting down.)
 

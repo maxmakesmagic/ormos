@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 7
 ---
+<div class="drop-cap">
+
 Over the course of the current Standard "season" I have covered as wide a variety of different—but successful and viable—decks and strategies as I could in this column. This really is one of the most vibrant and diverse Standard formats ... well ... um ... *ever*. I think that idea is borne out in the many variations and configurations of good cards that we have seen (and continue to see) in Top 8s from Pro Tour Qualifiers to Open events to real life Premier Events.
+
+</div>
 
 Is There a Best Deck?
 

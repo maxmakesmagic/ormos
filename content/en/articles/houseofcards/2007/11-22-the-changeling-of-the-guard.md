@@ -1031,7 +1031,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Mistform Ultimus" src="https://i.ormos.uk/b1/66/b16653647dbc16744e2ab940bcf0295d659aa32bfcca6922bdc999e56811c8d4.jpg"></a></figure>
 
+<div class="drop-cap">
+
 Sorry, Mistform Ultimus. You've had your day in the sun. Too many days, if you ask me. You've become overly tanned, lazy, and self-satisfied. Sure, you've still got your fans, but then, so does *According to Jim*. For years, you've been the go-to guy for shorthanded tribes, and this service to deckbuilderkind almost compensates for the fact that your very existence has transformed otherwise nice people into smug know-it-alls. I understand the temptation to say, "Gotcha!" when someone claims that \[such-and-such\] is the only \[such-and-such\] in **Magic**. My brain is full of useless trivia, too. For example, did you know that it takes 17 muscles to smile, but it takes 330 muscles to bring up Mistform Ultimus in an internet forum?
+
+</div>
 
 I have even witnessed a senior member of R&D gleefully playing the Ultimus card [in the forums](https://web.archive.org/web/20071122000000/http://www.wizards.com/leaving.asp?url=http://www.starcitygames.com/phpBB2/viewtopic.php?p=656942&highlight=#656942&origin=mtgcom_daily_cm98) of a hapless columnist's article. For shame, senior member of R&D! Poor hapless columnist. As far as I can tell, he was so demoralized from this incident that he was never heard from again.
 

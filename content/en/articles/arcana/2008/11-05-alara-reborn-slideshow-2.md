@@ -68,7 +68,11 @@ archive_source:
   sha256: 01103aa64a4a48ba4fcd839df1f131108a98be02becc9547578c0a57ec14b57d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There are many, many steps along the road to creating a new **Magic** set. One of the final, and most enjoyable, steps is the R&D slideshow. It serves as a last chance to catch any editing errors or necessary fixes on new cards. All parties involved in creating the new set join each other for a slideshow of each individual card in the set, complete with artwork. It’s a great chance to say hello to something new and see the set fully for the first time. Consider it a staff screening, if you will.
+
+</div>
 
 Now, for the first time ever, we’re bringing you a sneak peek into the slideshow with *Alara Reborn*. Enjoy!
 

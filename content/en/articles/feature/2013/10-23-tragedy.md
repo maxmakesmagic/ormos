@@ -89,7 +89,11 @@ archive_source:
 
 *Chorus of the Triad: Hark now to the tale of bitter Penthikos, marked by the gods and bound by fate.*
 
+<div class="drop-cap">
+
 Theros. A land of heroes. Heroes like me. May you never share this glory.
+
+</div>
 
   
   

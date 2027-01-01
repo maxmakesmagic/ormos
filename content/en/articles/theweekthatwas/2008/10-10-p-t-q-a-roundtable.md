@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: e95fe0ccc43c5966905b1bb080dcc0c758d68852764320606c83d0da5dc290fa
 ---
+<div class="drop-cap">
+
 While the professional **Magic** community is grinding away at the new Extended format that has been given birth by the arrival of *Shards*—not to mention the jettisoning of a whole slew of cards from *Invasion* Block through *Odyssey*—the aspiring Pro community is turning their attention to the 2009 season. This past Saturday marked the first chance—and only PTQ that weekend—to qualify for Pro Tour–Kyoto. Over 120 players chose Mike Guptil's aptly named Professional Events for their Launch Party weekend. The Top 8 of the tournament featured Pro Tour–Hollywood "Top 9" competitor Adam Yurchick and one of the game's most exciting new writers, Gerry Thompson.
+
+</div>
 
 When the elimination bracket was done narrowing the last person standing was PTQ veteran Ari Lax. Ari's name last appeared in this column when Gavin Verhey—more on him shortly—gave him credit for the formation of Team Unknown Stars. Congratulations Ari and good luck in Kyoto. You can find all the Top 8 draft decks [here](https://web.archive.org/web/20081010000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/kyoto09ptq/1004columbus). Normally, I would interview the winner but for this coming PTQ season I want to look forward to the Weeks That Will Be and try something a little different. 
 

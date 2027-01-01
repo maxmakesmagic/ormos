@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Okay, everyone who made it out to a *Zendikar* Prerelease this past weekend, raise your hand! Now put them down, because I can't see them. As I write this, I have no way of knowing how many of you made the trek and explored the treasures of *Zendikar*.
+
+</div>
 
 I do, however, know for a fact that at least some of you made the trek, because I chatted with lots of readers at the Regional Prerelease in Seattle. As usual, myself and other Wizards folks were there at the Champion Challenge, taking on any would-be spellslingers with a one-pack bounty on our heads. And as usual, I played a lot of great games with a lot of great gamers and packed my brain with deck ideas and pet cards from **Magic**'s latest set. 
 

@@ -60,7 +60,11 @@ archive_source:
   sha256: 09e9eca1b1f75a8afeb54da154c1fe1251c49dabbf0bff40ea48afc036cd0a51
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The original art description for **[Doubling Season](https://web.archive.org/web/20051213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubling+Season)** called for the art to depict a double batch of *viashino* instead of saprolings. The artist, Wayne Reynolds, duly created this initial sketch:
+
+</div>
 
 ![](https://i.ormos.uk/56/ff/56ff595e852bff8bf553c5972a19ce76f28458f8a269b23f8483f53e1bd9e74e.jpg)*[Doubling Season](https://web.archive.org/web/20051213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubling+Season) sketch by Wayne Reynolds*
 

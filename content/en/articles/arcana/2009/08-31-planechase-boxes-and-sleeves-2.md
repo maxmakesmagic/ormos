@@ -68,7 +68,11 @@ archive_source:
   sha256: d9a32f6b0059918c1531b74b550b322a5a505f56f289da21ddc71282e9afe36c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As you know, the plane cards from *Planechase* are about the size of two regular **Magic: The Gathering** cards placed side to side. How, then, are you to protect them from the ravages of wind, rain, and your kitchen table? Well, may we suggest ...
+
+</div>
 
 ![](https://i.ormos.uk/d1/dc/d1dcc154da688b66d4baf3fe39d586ce22b67fabc0fa3d149f2154031f82f7ab.jpg) 
 

@@ -84,7 +84,11 @@ archive_source:
   sha256: aa602dabdf7747b72abbd30835966b4cbca93d6a9a01cccc746142e63211233b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Nicol Bolas Week! This week we'll be talking about one of the big baddies of **Magic**. I assume many of you are expecting me to explain the design of [Nicol Bolas, Planeswalker](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas%2C+Planeswalker) but as most of the changes (and there were quite a few) went on during development, you'll have to wait until this Friday's "Latest Developments" to hear Tom tell that story. Instead I am going to focus my article today on an aspect of Nicol Bolas that I, as a writer and a reader, have long been fascinated with: the concept of villainy. My goal today is to look into what makes a good villain and then talk about how that translates into making legendary villain cards.
+
+</div>
 
 ### Bwah Ha Ha Ha
 

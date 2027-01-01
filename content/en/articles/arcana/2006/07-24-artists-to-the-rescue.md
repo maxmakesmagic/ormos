@@ -95,7 +95,11 @@ render_recovery:
   - Trial // Error
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Accomplished **Magic** artist Wayne Reynolds had a temporary injury during the time when *Dissension* card art was coming due. He had already done drawings for his work on [Nettling Curse](https://web.archive.org/web/20060724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nettling+Curse), [Nihilistic Glee](https://web.archive.org/web/20060724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nihilistic+Glee) and [Trial // Error](https://web.archive.org/web/20060724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trial+%2F%2F+Error), and the creative team was happy with the direction he had gone on those pieces. Wayne's fine now, but while he was healing up he couldn’t paint! 
+
+</div>
 
 ![](https://i.ormos.uk/f1/65/f165372dffa1be253a679f158eda0b9ba1fe151679d9be118f99801defa98a43.jpg)\
 *Nettling Curse sketch by Wayne Reynolds*

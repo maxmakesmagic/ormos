@@ -100,7 +100,11 @@ render_recovery:
   - Trostani, Selesnya's Voice
   occurrences: 51
 ---
+<div class="drop-cap">
+
 One week ago, two players (ManuGodineau and Nielson333) each finished 3–1 in a Standard daily deck with GW creature-based ramp decks that looked to cast Craterhoof Behemoth. 
+
+</div>
 
  ![Restoration Angel](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Restoration%20Angel&options=) 
 

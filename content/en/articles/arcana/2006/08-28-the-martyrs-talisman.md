@@ -126,7 +126,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 All of the *Coldsnap* Martyrs were concepted as spellcasters blowing dust from their palms into magical energy. The transforming dust represents the card’s activated ability going off, giving a visual cue to the similarities of the mechanical cycle. Each Martyr was illustrated by a different artist: Randy Gallegos, Wayne England, Ralph Horsley, E.M. Gist, and Dan Scott.
+
+</div>
 
 <table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Martyr of Frost" src="https://i.ormos.uk/89/da/89da37272711ec3221ec4418d3dc5fb27e9397d8d721d340d58255e4c9cfca7a.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Martyr of Ashes" src="https://i.ormos.uk/d6/24/d624ca0177c95eb572d6ea3e39cec6b5102b612f4b8844b380af5a636c65e53c.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 

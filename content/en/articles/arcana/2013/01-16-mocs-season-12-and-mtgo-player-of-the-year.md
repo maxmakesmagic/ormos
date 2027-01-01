@@ -71,7 +71,11 @@ archive_source:
   sha256: efd879936f9753ffbfd0d02a53708481ebf1c54b5f5ffd0a2b37c368625b55f6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You're curious about how Season 12 of the **Magic Online** Championship Series went on December 8, 2012. And Rashad Miller has the news!
+
+</div>
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)[.](http://www.youtube.com/embed/armkeBHpzUc)
 

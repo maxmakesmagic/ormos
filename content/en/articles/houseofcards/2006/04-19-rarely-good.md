@@ -816,7 +816,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Whoa, whoa, whoa! Slow down there, Johnnies, Johnny-wannabes, and Johnnabes! I know you're all excited about the *Dissension* Previews, and who can blame you? The cards look so sweet, four out of five Magical dentists are greedily rubbing their hands together and cackling maniacally in anticipation. Personally, I can't wait to get *my* greedy little hands on Experiment Kraj (the card, not the Kraj). Who can resist a purple Ooze Mutant? Certainly not me. I'm getting ahead of myself, though. *Dissension* is almost here, but with the delay between set releases online and in real life, I've barely begun to goof around with *Guildpact*. Since I don't have a preview card this week, I thought I'd take the time to do some catching up. Without further delay, let's make a deck!
+
+</div>
 
 ### Hatching, Matching, Dispatching
 

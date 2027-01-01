@@ -68,7 +68,11 @@ archive_source:
   sha256: bf45e06cbf8aedf71a812496f3f7d18cf395da2838f0f7989bc03b586a156f75
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Many of you had a chance to try out *Gatecrash* this past weekend, playing with our modified version of Sealed Deck using guild packs. I was happy to read all of the tweets and posts about how much fun was being had all around the world.
+
+</div>
 
 If you haven't already, many of you are now starting to think more about Constructed with *Gatecrash*. *Gatecrash* offers a dramatic turn in the metagame. When *Return to Ravnica* entered the world, it was building on just a core set and *Innistrad* block that had otherwise been intended to be relatively balanced with respect to color pairs. The allied *Scars of Mirrodin* "fast lands" had just departed, hopefully striking the closest balance between allied and enemy color pairs in some time. Or, at least, as close as could be expected with the likes of [Geist of Saint Traft](https://web.archive.org/web/20130201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft), [Huntmaster of the Fells](https://web.archive.org/web/20130201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells), and [Falkenrath Aristocrat](https://web.archive.org/web/20130201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Falkenrath+Aristocrat) present. *Return to Ravnica* heralded in a new rotation to Standard and with it new twists to many staple effects we wanted in the format, like [Supreme Verdict](https://web.archive.org/web/20130201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict). It then promptly struck a color-pair imbalance. And yet, even with five color pairs suddenly found wanting, it has proven quite dynamic.
 

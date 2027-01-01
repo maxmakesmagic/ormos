@@ -52,7 +52,11 @@ archive_source:
   sha256: 2ced7d6bbbccc01b7ccc386b61af79ac69ab81fd7a71d22856fb01987c7efe79
 render_recovery: []
 ---
+<div class="drop-cap">
+
 How would you like to go to the *Return to Ravnica* party at PAX Prime? Well, you can't. It already happened. You're a month late.
+
+</div>
 
 But don't feel bad! Part of the experience is still available to you! People at PAX who wanted to go to the party had to solve one of ten guild-themed riddles. And we have them here for you!
 

@@ -60,7 +60,11 @@ archive_source:
   sha256: ee714bcea3951059097edc4f0156f10d2f1a154a26f2d60aa390b6308e1fe7de
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Kev Walker's [Oran-Rief Survivalist](https://web.archive.org/web/20091106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oran-Rief+Survivalist) art from *Zendikar*. Enjoy.
+
+</div>
 
  
 

@@ -84,7 +84,11 @@ render_recovery:
   - Brine Elemental
   occurrences: 75
 ---
+<div class="drop-cap">
+
 Masashi Oiso and his opponent each came into this round fighting for Top 8 here in Yokohama. Oiso has been away from the game for a little while to concentrate on his schooling but has experience of the Sunday spotlight already. His opponent, José Luis Echeverria Paredes of Chile, is the only one from his country here this weekend and is pushing for his first final day. 
+
+</div>
 
 ### Game 1
 

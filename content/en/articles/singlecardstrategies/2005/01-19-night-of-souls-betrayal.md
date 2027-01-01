@@ -69,7 +69,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Toshi, Toshi, Toshi. [Last week](https://web.archive.org/web/20050119000000/http://magic.wizards.com/en/node/613676), I asked everyone whether or not they were up to the challenge of building a deck focused on abusing Toshiro Umezawa. Toshi's an incredibly cool card, so I'm not at all surprised to find that you've decided to say yes to the challenge. Before I go into more details, here was the result of last week's vote:
+
+</div>
 
 <table><thead><tr><th colspan="3"><b>Should Toshiro Umezawa be used as a challenge two weeks from now? </b></th>&#10;		</tr></thead><tbody><tr><td>Yes</td>&#10;			<td>6360</td>&#10;			<td>73.9%</td>&#10;		</tr><tr><td>No</td>&#10;			<td>2244</td>&#10;			<td>26.1%</td>&#10;		</tr><tr><td><b>Total</b></td>&#10;			<td><b>8604</b></td>&#10;			<td><b>100.0%</b></td>&#10;		</tr></tbody></table>
 

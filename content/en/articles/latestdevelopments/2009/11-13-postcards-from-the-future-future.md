@@ -142,7 +142,11 @@ render_recovery:
 ---
 *August 5, 2008* 
 
+<div class="drop-cap">
+
 I've been at Wizards for two weeks now. It's still every bit as cool as I thought it was going to be, and I'm learning more every day about what goes into making **Magic**.
+
+</div>
 
 From what I've seen, the majority of the Constructed testing we do is Standard, current with the most recent set that is in development. For example, right now *Conflux* (which was announced just last week) is the most recent set under active development, so we're playing with all of *Tenth Edition*, *Lorwyn Block*, *Shards of Alara*, and *Conflux*, which is what Standard will look like in the real world when *Conflux* releases. We call this format the Future Future League.
 

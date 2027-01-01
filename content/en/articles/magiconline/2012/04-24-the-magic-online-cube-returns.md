@@ -68,7 +68,11 @@ archive_source:
   sha256: 08e8240b41bade53a478acd1bfb1332642687f8cefa3fcd2000d4e771054aba6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The **Magic Online** Cube is back…and this time it will be around for a full week. Clear your calendar and make time to play with some of the most powerful cards from **Magic**'s history in this awesome draft format. 
+
+</div>
 
 This time around, the **Magic Online** Cube will have *Time Spiral* block prizes! In addition, when you have had your fill of the Cube (or after it ends on May 9), we will have *Time Spiral* block Nix Tix queues waiting for you. Like the Cube, *Time Spiral* block takes you on a tour of **Magic**'s storied past, revisiting classic settings and abilities. 
 

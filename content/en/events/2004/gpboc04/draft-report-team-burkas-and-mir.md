@@ -142,7 +142,13 @@ render_recovery:
   - Krark-Clan Stoker
   occurrences: 131
 ---
-![](https://i.ormos.uk/24/ea/24ea3e38cabb765601ab6309c0adf3b4edd80ee71527b203f326c6fbb20cc6aa.jpg) These two are among the most experienced teams at the tournament. Recent PT Amsterdam winner Nicolai Herzog has teamed with fellow PT Amsterdam Top 8er Anton Jonsson and Pro Tour mainstay Tuomo Nieminen. On the other side of the table is PT New Orleans Top 8 player Hans Joachim Hoeh, world champion Daniel Zink and Daniel Mueller.
+![](https://i.ormos.uk/24/ea/24ea3e38cabb765601ab6309c0adf3b4edd80ee71527b203f326c6fbb20cc6aa.jpg)
+
+<div class="drop-cap">
+
+These two are among the most experienced teams at the tournament. Recent PT Amsterdam winner Nicolai Herzog has teamed with fellow PT Amsterdam Top 8er Anton Jonsson and Pro Tour mainstay Tuomo Nieminen. On the other side of the table is PT New Orleans Top 8 player Hans Joachim Hoeh, world champion Daniel Zink and Daniel Mueller.
+
+</div>
 
 The Nordic team kicked off the draft with a pretty strong booster, Anton picking Viridian Longbow, and Tuomo getting a Spikeshot Goblin. Hoeh chose Chosen, showing a preference for green in the A seat. Zink got a Pewter Golem, and Mueller got a Granite Shard. Nicolai got a great wheel in Thirst For Knowledge and Consume Spirit, moving directly into heavy black. 
 

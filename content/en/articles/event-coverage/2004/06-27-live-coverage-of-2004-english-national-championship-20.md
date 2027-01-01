@@ -43,7 +43,11 @@ archive_source:
   sha256: b12ec74ca9c0bc905bbc0387f27e0bec771c7125dd06fa6fd138a7603b61975d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Sam is England's top pro player with over 30 pro point. Stefano has been to a number of pro tours
+
+</div>
 
 ### Game 1
 

@@ -96,7 +96,11 @@ render_recovery:
   - Blue Sun's Zenith
   occurrences: 21
 ---
+<div class="drop-cap">
+
 We in R&D are a very opinionated bunch. Oftentimes, when reading articles on **DailyMTG.com**, it's easy to get a sense that we kind of function as a hive mind, with uniform opinions about all of **Magic**'s major issues. In reality, though, we're a lot more heterogeneous than that. One of the biggest meetings in our department is the regular Tuesday "CardCrafting" meeting, where we sit in a room and yell at each other about things like the extent to which blue and black fliers should be different from one another, whether "[looting](https://web.archive.org/web/20120330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&name=+[]+[looter])" makes more sense in blue or red, and what makes a pump effect feel more green or more white.
+
+</div>
 
 ![](https://i.ormos.uk/b5/cd/b5cd6d8be63e14638f8ce021baeb15222a26caf0f48159feb644b4589e763c4f.jpg) 
 

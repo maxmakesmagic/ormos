@@ -71,7 +71,11 @@ archive_source:
   sha256: 1976e1acbcba57a827551dfc8f6537c1850011a00badb7ac44be4c8c6b440015
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Jaime Jones's epic **Helvault**, from *[Dark Ascension](https://web.archive.org/web/20120120000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/darkascension)*. Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

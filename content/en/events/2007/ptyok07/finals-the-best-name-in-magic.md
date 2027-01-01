@@ -99,7 +99,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Wilco Pinkster be damned, Guillaume Wafo-Tapa is the best name in **Magic**. He's also proven to be one of the best deck designers in the game over the last two years, developing spicy concoctions for himself and Pierre Canali and becoming a household name in the process. That's in spite of the fact that his performance here in Yokohama was his first Pro Tour Top 8. Wins over tough competition in both the Quarterfinals and the semis mean he is just one win away from **Magic** immortality, but there's still a lot of work to be done.
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/7d/5c/7d5c1b8e48ef2b0eec423d8479fde88a1b99ae7b3b0f9d763c932f3802175d57.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Japan's Kazuya Mitamura took out up-and-comer Sebastian Thaler and PT-Charleston winner Tomoharu Saito to get here.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

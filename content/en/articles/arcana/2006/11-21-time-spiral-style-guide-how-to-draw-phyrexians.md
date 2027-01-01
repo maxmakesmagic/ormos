@@ -76,7 +76,11 @@ archive_source:
   sha256: 7131422ca4d3ac01fae003c06fc21dd3f7781be17ab546ed7a03fc780ce3bc3a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As the setting of *Time Spiral* involved a return to the storied mega-plane of Dominaria, it required some historical research to get the look right. That included the artists—many *Time Spiral* artists hadn’t worked on a **Magic** block set in Dominaria before, and even for those who had, it had been a while.
+
+</div>
 
 So part of the *Time Spiral* style guide served as a refresher course to the look and feel of Dominaria’s history—and of course, a huge part of Dominaria’s history is the Phyrexians.
 

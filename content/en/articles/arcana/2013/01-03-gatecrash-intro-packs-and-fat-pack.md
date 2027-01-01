@@ -68,7 +68,11 @@ archive_source:
   sha256: dbeb5a4d9323db86b02fb01ecdcee0708c3a7b73d43f41f746ee23a52b2a446d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Yesterday, we saw [the *Gatecrash* Prerelease cards](https://web.archive.org/web/20130103000000/https://magic.wizards.com/en/node/647901). And some other cards, but the Prerelease cards are the ones that have something to do with what we're looking at today: the *Gatecrash* Intro Packs! The rare cards are the same ones as the Prerelease cards, although they have different art.
+
+</div>
 
 Each of the five *Gatecrash* Intro Packs comes with a ready-to-play sixty-card deck featuring a foil premium rare card (it's the one you can see in the pictures!), two sealed fifteen-card booster packs, a strategy insert, and a **Magic** "learn to play" guide.
 

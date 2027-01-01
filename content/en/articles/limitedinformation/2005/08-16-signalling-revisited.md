@@ -76,7 +76,11 @@ archive_source:
   sha256: f5a328f1554abe005954be773751058b0c9e71b5de31f7eafd7760ef4ac8f853
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's been more than a year since I last covered the topic of signalling in drafts and that article was by no means a comprehensive study. There are a few other aspects of signalling I want to discuss today but I'd encourage you all to check out [the original article](/en/articles/limitedinformation/2004/05-17-sending-signals) as that covers the basics of signalling: What is it? Why is it important? I'm going to assume you have a general idea about those things when discussing today's topics.
+
+</div>
 
 For the majority of today's article I'm going to talk about the top eight draft at [Pro-Tour London](/en/articles/event-coverage/undated/siron-sweeps-to-victory-2). I frequently get requests for “Why don't you cover a draft from all eight player's point of view?” and while that really is too much work for a single column we do have the next best thing now. 
 

@@ -67,7 +67,11 @@ render_recovery:
   - Click to see!
   occurrences: 8
 ---
+<div class="drop-cap">
+
 It's time once again for a round of "Guess the Playtest Card!" This time, we're concentrating on cards with entertaining playtest names. Can you guess what real card each of these turned into?
+
+</div>
 
 Click on a card to see its real-life version.
 

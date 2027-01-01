@@ -92,7 +92,11 @@ archive_source:
   sha256: 98025124a45de477f061aa6c3cbeb3f89360bcc86f5c9f0b11bf1893e68b88ed
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Well over a year ago as of this writing, before any of you had even seen *Innistrad*, **Magic**creative was full speed on the turnpike back to Ravnica. The challenges were similar to those of revisiting Mirrodin, but with a couple of differences. The first being that *Scars* always had an eye on where that block was going... it was as much revisiting Phyrexia as it was a rebuild of Mirrodin. The second was that, while many people *really* liked Mirrodin, almost everyone freaking *loved*Ravnica. Don't get me wrong, we are used to being under pressure to produce the best possible creative against an intimidating schedule, but this felt different. The stakes were palpable.
+
+</div>
 
 ### Step One: Assemble the Team!
 

@@ -115,7 +115,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Earlier this week, [Mark Rosewater](https://web.archive.org/web/20140305135822/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Mark%20Rosewater)[talked about the creation of Gates](/en/articles/makingmagic/2013/05-20-gates-foundation) and how they fit into the hierarchy of dual lands. Gates in *Return to Ravnica* are much more than just dual lands, though; they are another example in the long line of sideways draft strategies that we add to sets to increase their depth for Limited game play. These draft strategies come in many shapes and sizes. It can be a large theme like Allies in *Zendikar* or a single card like Lightning Rift or Astral Slide in *Onslaught* block. The important part of sideways draft strategies is to add more things for players to do in the Limited environment and to create different kinds of synergies. Creating deep card synergies is important because it means that the power of your draft deck and the cards in the pack is dynamic. The cards you have taken before influence the cards you will take in the pack you are currently looking at, in the next pack, and so on and so forth. If card A is always better than card B, then once you have discovered the relative strengths of each card, there is nothing else to learn in the Limited environment. 
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Simic Guildgate" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Simic%20Guildgate&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Astral Slide" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Astral%20Slide&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

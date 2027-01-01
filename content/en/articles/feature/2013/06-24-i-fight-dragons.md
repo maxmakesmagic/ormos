@@ -68,7 +68,11 @@ archive_source:
   sha256: 6d1cd61a8c264f0f26526a6ec90533b49dbbd594ed52d33bb1a26f8eb33618c3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You may not be familiar with [I Fight Dragons](http://www.ifightdragons.com/), a chiptune rock band that toured on the Vans Warped Tour last year, but you should be. And if you play ***Magic** 2014* —*Duels of the Planeswalkers*, you'll hear one of their songs later this week! 
+
+</div>
 
 ![](https://i.ormos.uk/b8/c2/b8c2fc7fd03ba902bcf0dbf043291015b7f6e780c9a99c858832bf036de22df5.jpg) 
 

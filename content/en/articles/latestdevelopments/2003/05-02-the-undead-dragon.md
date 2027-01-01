@@ -107,7 +107,11 @@ render_recovery:
   - latestdevelopments@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 When the *Scourge* design team handed the set off to development there *was* no Dragon theme and the card I am previewing this week did not yet exist. *Scourge* did have a “size matters” theme and it was very much the "Big Stuff Set," so when the development team suggested making it also a "Dragon Set," lead designer Brian Tinsman very quickly embraced the idea. There were already several cool dragon cards so there was no huge overhaul. Dragons have always been always been among **Magic**’s iconic fatties so making them into the new tribe that matters at the end of the creature block seemed to quite nicely tie *Scourge* (and its Big Stuff theme) into the rest of the *Onslaught* block.
+
+</div>
 
 ![Scourge](https://i.ormos.uk/65/ee/65eeea3cfc60c2fa936bde3c3039528e2172990dc733474f81e73911a4f3b3d6.jpg)
 

@@ -102,7 +102,11 @@ render_recovery: []
 
  
 
+<div class="drop-cap">
+
 The noise that escaped Fblthp's lips could best be described as a whimper. He didn't speak any language the citizens of Ravnica were familiar with, but that agonized sound of desperation was instantly recognizable. Unfortunately, the alley Fblthp found himself in was seemingly deserted, except for who caused the whimper in the first place.
+
+</div>
 
 ![](https://i.ormos.uk/68/4e/684e8f661371c0ac08a06371dd2db568dc310d312a55e525108167c7bc10471a.jpg)
 

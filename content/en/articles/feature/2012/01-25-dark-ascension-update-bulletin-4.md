@@ -60,7 +60,11 @@ archive_source:
   sha256: 9ebe7e5465ade176dada35856333b3d9d16850dcbdc4acfc7874c88dc6e15b41
 render_recovery: []
 ---
+<div class="drop-cap">
+
 D*ark Ascension* is almost upon us, so it's time once again to go through the Oracle and Comprehensive Rules changes for the next update. These updates always feel like a reunion for the rules enthusiasts out there. We all get together, see what changes are on the horizon, and learn a bit more about our game and the structure that holds it all together. I talk to you. You talk to me. It's great fun.
+
+</div>
 
 Similarly, Wizards of the Coast has "all-hands meetings," where every employee gathers in an auditorium and members of the senior management team brief us on what's going on around the company. It's easy to wall yourself off from other departments and focus just on your little part of the world, so it's fun to reconnect and learn. Our president, Greg Leeds, usually hosts these meetings. I work pretty far away from Greg, both physically and on the chain of command, so I don't get to interact with him a lot. But he said something in a recent all-hands meeting that stuck with me, and I thought I'd share it (or a reasonable paraphrasing) with you: "What we do," he said, "matters to people. Games matter. Fun matters."
 

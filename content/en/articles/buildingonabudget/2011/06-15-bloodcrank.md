@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 N*ew Phyrexia* has brought combo back into the Standard spotlight. It seems impossible to pilot your way through an FNM these days without running into at least one copy of that pesky [Splinter Twin](https://web.archive.org/web/20110615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) deck—and [Splinter Twin](https://web.archive.org/web/20110615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) isn't the only new combo deck out there.
+
+</div>
 
 I've mentioned using [Bloodchief Ascension](https://web.archive.org/web/20110615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodchief+Ascension) with [Mindcrank](https://web.archive.org/web/20110615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindcrank) on a few separate occasions here. To me, this seems like it has the potential to be very strong if our opponents don't come well prepared. Looking at recent Standard lists, it doesn't look like many people are packing cards like [Into the Roil](https://web.archive.org/web/20110615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Into+the+Roil) or [Kor Sanctifiers](https://web.archive.org/web/20110615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Sanctifiers). This puts our [Bloodchief Ascension](https://web.archive.org/web/20110615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodchief+Ascension) deck into a pretty good spot.
 

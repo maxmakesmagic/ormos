@@ -78,7 +78,11 @@ render_recovery:
 ---
 *We're taking a two-week holiday break and will be back with new stuff on Monday, January 2, 2012. Until then, please enjoy our favorite Arcanas of 2011. This article originally ran November 17, 2011.* 
 
+<div class="drop-cap">
+
 Have you wondered what the deal is with Moon Heron?
+
+</div>
 
  ![Moon Heron](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Moon%20Heron&options=) 
 

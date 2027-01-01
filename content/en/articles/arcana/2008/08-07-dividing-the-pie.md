@@ -87,7 +87,11 @@ render_recovery:
   - Click to divide!
   occurrences: 10
 ---
+<div class="drop-cap">
+
 When it was decided that *Eventide* would have an Enemy Color theme, the design team had to figure out what each pair of enemy colors had in common. Sometimes, they were able to take a common ability that appeared in both colors:
+
+</div>
 
 <table><tbody><tr><td>&#10;						<div>&#10;							<div><img alt="Drudge Skeletons" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Drudge+Skeletons"></div>&#10;						</div>&#10;					</td>&#10;					<td>&#10;						<div>&#10;							<div><img alt="Pygmy Troll" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Pygmy+Troll"></div>&#10;						</div>&#10;					</td>&#10;				</tr></tbody></table>
 

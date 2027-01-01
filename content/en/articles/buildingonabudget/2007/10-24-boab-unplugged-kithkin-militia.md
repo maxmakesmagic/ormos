@@ -952,7 +952,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to Building on a Budget: Unplugged! This week, we take a step back from **Magic Online**, and take a look at the Kithkin Militia theme deck. From the lows to the lowers (get it? Kithkin are short! Ha ha ha!), I'll deconstruct the lil' guys who can, and see what makes their deck tick. Then, since we'll have plenty of lead time, *you*, the reader, will vote how we'll proceed in evolving this deck once *Lorwyn* goes live online—which will, our inside sources suggest, coincide nicely with the upcoming Kithkin Week!
+
+</div>
 
 Kithkin are a tribe filled with a lot of potential. They have a lot of great weenie creatures, and many of the creatures help build upon their other creatures symbiotically. The Kithkin Militia theme deck showcases a lot of the strengths of the Kithkin tribe. Let's take a look at the contents of the deck card-by-card.
 

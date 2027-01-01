@@ -129,7 +129,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 The why is often far more important than the what. Answering what you would do in a certain situation doesn't necessarily explain much about your underlying thought process. Two people can come to the exact same conclusion about what to do when presented with a certain set of circumstances, but their reasons for making their decisions could be completely different.
+
+</div>
 
 ![](https://i.ormos.uk/a8/5a/a85ae0f548e2bbfae85cac60fa55b918f6537ec5eb69ef42405b96fab3ba7142.jpg) 
 

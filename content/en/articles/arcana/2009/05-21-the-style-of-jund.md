@@ -71,7 +71,11 @@ archive_source:
   sha256: 19a9ce38655a581645b9c50e8148052bf0ab1004146c71d33f3b288bb9e13e07
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Here is a page from the *Shards of Alara* Style Guide, showing the creatures of Jund:
+
+</div>
 
 ![](https://i.ormos.uk/06/81/068184d406e208763c53e18abb3d7f34569827d4ef7e15a28a22edd5d1441474.jpg)\
 

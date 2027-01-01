@@ -146,7 +146,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 **Hello and welcome to Magic Academy!** This week we will again be looking at the metagame. This time, we'll look at the practical conclusions that stem from an assessment of the metagame.
+
+</div>
 
 So far we've approached the decktypes—control, aggro, and combo—cleanly, and with equal amounts of attention. This is of course not how decks appear in tournaments. Hybrids exist (aggro-control, control-combo), and decktypes appear disproportionately. As well, specific decks demand specific attention. You will want to tailor your deck to be good against the exact field, rather than just against the three basic decktypes. 
 

@@ -138,7 +138,11 @@ render_recovery:
 
 ![Mirrodin](https://i.ormos.uk/71/e1/71e176fe87cd26a64f855485730cfd256a510f99093f189104cd22d496a7c422.jpg)
 
+<div class="drop-cap">
+
 L’extension *Mirrodin*TM introduit des cartes de **Magic**® inédites: Les cartes d’Equipement. Ce nouveau type d’Artefact représente les armes, armures et autres objets que vos créatures pourront utiliser. Quand vous jouez une carte d’Equipement, elle arrive en jeu comme n’importe quel type d’Artefact. Une fois en jeu, vous pouvez payer son coût d’équipement pour l’attacher à la créature ciblée que vous contrôlez. Cet équipement pourra avoir divers effets sur la créature, la rendant par exemple plus puissante au combat. Si la créature équipée quitte le jeu, l’Equipement qu’elle transportait “tombe à terre” et reste en jeu, attendant d’être rattaché à une autre créature.
+
+</div>
 
 ### Comment fonctionne un Equipement ?
 

@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: e85209491c77a226a99e0307753e1c4dde998578c965d6f962033fa5e4a42831
 ---
+<div class="drop-cap">
+
 I love filling my decks with cheap spells, even if that means that I have to give up a bit of raw power in the late game. When your curve is low, you're far less likely to run into mana problems than you would be if you were playing a deck that needed to get to four or five mana before it could start making relevant plays.
+
+</div>
 
 If you're playing a fast deck and your opponent stumbles even a little bit, then you'll be able to lock up a victory before your opponent has time to draw all the pieces that he or she needs to get back into the game.
 

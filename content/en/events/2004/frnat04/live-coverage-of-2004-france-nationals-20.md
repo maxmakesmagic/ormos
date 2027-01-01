@@ -74,7 +74,13 @@ render_recovery:
   - Eternal Witness
   occurrences: 27
 ---
-![](https://i.ormos.uk/b7/ae/b7aeacc0d581212fc65c79aec1b8f89cb85cdd98d7f5ae436c80dce95b2bb45f.jpg) Round three sees a clash between two of the high-profile players here this weekend. Farid has not shown as strongly on the Pro Tour this season, while Antoine has a top 8 in San Diego. Antoine is playing Tooth and Nail and Farid has a March of the Machines deck, with Obliterate.
+![](https://i.ormos.uk/b7/ae/b7aeacc0d581212fc65c79aec1b8f89cb85cdd98d7f5ae436c80dce95b2bb45f.jpg)
+
+<div class="drop-cap">
+
+Round three sees a clash between two of the high-profile players here this weekend. Farid has not shown as strongly on the Pro Tour this season, while Antoine has a top 8 in San Diego. Antoine is playing Tooth and Nail and Farid has a March of the Machines deck, with Obliterate.
+
+</div>
 
 ### Game 1
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: c471ba348f6b4b4fa9e89f92f098005685adbe83dc11cb7f795b2db30c3d2076
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Team Grand Prix are not always indicators of future team success, but there's usually a strong correlation between Team Limited ability and how well those teams have done at recent GPs. So we figured we'd check in on this year's Team GP notables and peek at the stories of how they got there and look at their spots in the standings.
+
+</div>
 
  
 

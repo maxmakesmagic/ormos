@@ -84,7 +84,11 @@ archive_source:
   sha256: 9768e25f55629efeaf5d5d18c06e16b09ec8e0dcc40f6c22c02873867cb86e26
 render_recovery: []
 ---
-Welcometo Cycling Week. I say that with a little apprehension as we had a Cycling Sub-theme Week during our *Onslaught* preview weeks back in September of 2002. I wrote an article about cycling called “[Cycling Cycling](/en/articles/makingmagic/2002/09-16-cycling-cycling)”. Could I write a completely different article about cycling? Then I went back and read my old article. And you know what? While it's a pretty good article, it's not really about cycling. It's about reusing old mechanics. Meaning that I haven't really written my definitive cycling column. Until now that is.
+<div class="drop-cap">
+
+Welcome to Cycling Week. I say that with a little apprehension as we had a Cycling Sub-theme Week during our *Onslaught* preview weeks back in September of 2002. I wrote an article about cycling called “[Cycling Cycling](/en/articles/makingmagic/2002/09-16-cycling-cycling)”. Could I write a completely different article about cycling? Then I went back and read my old article. And you know what? While it's a pretty good article, it's not really about cycling. It's about reusing old mechanics. Meaning that I haven't really written my definitive cycling column. Until now that is.
+
+</div>
 
 ### Did You Know?
 

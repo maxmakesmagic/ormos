@@ -76,7 +76,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Ten years later and this intro paragraph is still one of the most memorable pieces of **Magic** writing ever to me. I love Kowal's idea of a little ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg) creature—here [Quirion Dryad](https://web.archive.org/web/20130108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quirion+Dryad)—and its unexpected journey, graduating from the dollar-rares box to headlining some of the most powerful and popular decks in the history of competitive tournaments, Miracle Grow and then SickestEver.dec, to a Green-Blue [Delver](https://web.archive.org/web/20130108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver) revival in the summer of 2012. 
+
+</div>
 
 ![](https://i.ormos.uk/8c/3c/8c3cdb42595b191de34127fc58051d9dab00689b59808da50ed5871c989e1242.jpg)
 

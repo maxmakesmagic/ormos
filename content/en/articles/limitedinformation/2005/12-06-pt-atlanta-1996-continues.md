@@ -82,7 +82,11 @@ render_recovery: []
 
 ### Pro Tour Atlanta Team Event
 
+<div class="drop-cap">
+
 Having [made top 8](/en/articles/limitedinformation/2005/11-29-the-intricacies-of-mana), my quest for Pro Tour victory would be immediately delayed by a day for the first ever professional team event, also the first time there was a secondary money event at a Pro Tour. Wizards continued this trend with a $25,000 Type 1 challenge at the next Pro Tour (Dallas) and even added a 5th Pro Tour that season.
+
+</div>
 
 Your team of five players was given five *Ice Age* starters and five *Alliances* boosters. I was able to team up with the best that eastern Canada had to offer at the time – Paul McCabe (PT Player of the Year 1997, won a Pro Tour Dallas 1996), Terry Borer (runner-up PT Player of the Year 1997, won Pro Tour New York 1997, Junior Pro Tour Columbus 1996), Eric Tam (Canadian National Champion 1995, top 8 Pro Tour New York 1995 and Worlds 1996) and Shawn Davies (won many PTQs, all around great guy!). Strangely, all of them had left the game by 1998 – hopefully it wasn’t something I said.
 

@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: dc3bdd0f8cb74ed88b1d70c9aaf1fc150641779d917516e5b7047594fd337d36
 ---
+<div class="drop-cap">
+
 A little over a year ago, I ran my [first Nuts amp; Bolts column](https://web.archive.org/web/20100215000000/https://magic.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/mm/21) (on card codes for those that might not have read it). The idea behind it was that there is a lot of minutiae that goes into design and that part of understanding the process is learning about all the little things we do. At the end of the column I asked if you all wanted to see more of this kind of thing and the response was an overwhelming "yes, but no too often." So I present my 2010 Nuts amp; Bolts column. For today I've chosen the topic of Design Skeletons.
+
+</div>
 
 Design Skeletons in the Closet
 

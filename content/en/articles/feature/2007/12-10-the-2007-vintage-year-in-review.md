@@ -95,7 +95,11 @@ render_recovery:
 ---
 [![Time_Walk](https://i.ormos.uk/fe/59/fe5920952f0425b56bb7d8a13fb14459de94e403acf393956eee81291796b963.jpg)](https://web.archive.org/web/20071210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Time%2BWalk)
 
+<div class="drop-cap">
+
 You've probably heard the saying "time flies when you're having fun." The opposite is also true. Can you remember sitting in your last period class in high school, practically counting down the ticks of the clock, hoping, praying, begging for those minutes to pass so 3pm rolls around and classes let out? You've also probably heard someone remark, perhaps a parent or an aunt, that each year seems shorter than the last, the older they get. How can this be? Is it simply that old people have more fun? 
+
+</div>
 
 When you're engrossed in some activity, a sport, a game, an occupation, a relationship, or some other pursuit, you aren't focused on time – you aren't even conscious of it. But when you look back on what you've done, when you reflect upon your experience, there is a fullness about it, the impression of an authentic experience. It's like the first time you go to Disneyland. It may have only been a few days (or even a day), but it stands out. It seems much longer. It seems richer, more profound. 
 

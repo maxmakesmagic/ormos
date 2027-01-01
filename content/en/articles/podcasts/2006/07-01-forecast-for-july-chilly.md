@@ -112,7 +112,11 @@ render_recovery:
 
 <table><tbody><tr><td><img src="http://www.wizards.com/magic/images/tournamentcenter/2006/podcast_july.jpg"><br><i>Randy and Matt Place dive in to Selecting Tenth Edition.</i></td></tr></tbody></table>
 
+<div class="drop-cap">
+
 Hey! It's 2006…if you're not subscribed to at least one podcast, get your lazy butt out of the 20th Century and into the future! And if you're still looking for that first podcast, we strongly suggest the **Magic: The Gathering** podcast. 
+
+</div>
 
 Let Randy Buehler be your guide to a new audioscape as he brings you news and interviews from the world of **Magic** with monthly installments from the halls of Wizards of the Coast. During Pro Tours, Randy becomes your eyes and ears on the floor of the event hall with multiple updates during each day of action. 
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: 55e3771663902daa105260f547148c9df6c3e0c45afa5df3c836b850eed28cdc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You have already had a week's worth of sneak previews for *Time Spiral*. Now it's time for something a little different: a *sneaky* preview. I'm not going to show you the preview card. I'm not even going to hide it in a link at the bottom of the page. You're gonna have to work to see this one!
+
+</div>
 
 In this article, you'll find six completely different puzzles, each one of which will reveal different parts of the preview card. Some are easy, and some are not. How many will you be able to solve? Will you need any hints? There's only one way to find out! Good luck, and have fun.
 

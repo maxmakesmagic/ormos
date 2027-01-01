@@ -61,7 +61,11 @@ render_recovery: []
 ---
 ### Patrick Chapin vs. Gabriel Nassif
 
+<div class="drop-cap">
+
 The feature match arena has become practically a second home to Gabriel Nassif during the first day of competition at Pro Tour–San Diego. By the final round of the day, he'd already been there twice. His opponent was American and renowned deck builder Patrick Chapin, who had been sitting to Nassif's right during the draft.
+
+</div>
 
 "Pat, do you have more *Worldwake* cards in your Constructed deck or your Limited deck?" Hall of Famer and *Worldwake* lead developer Mike Turian asked Pat from the peanut gallery while Chapin and Nassif shuffled their decks.
 

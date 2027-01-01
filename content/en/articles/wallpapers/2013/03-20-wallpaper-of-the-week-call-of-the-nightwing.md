@@ -70,7 +70,11 @@ archive_source:
   sha256: 537ffcb67786f8700e26808940eb19f9b7b45ee1196f2a72910f8685e78c5605
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Adam Paquette's [Call of the Nightwing](https://web.archive.org/web/20130320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+of+the+Nightwing) from *Gatecrash*. Enjoy.
+
+</div>
 
 <table><tbody><tr><td><a href="https://i.ormos.uk/f3/8a/f38a99b2aba821cb650f127a4640a6a7770ab0409a83f7a3e0ce5bf225688da4.jpg"><img alt="Call of the Nightwing" src="https://i.ormos.uk/46/0c/460cfce02e189b6409e2d818c1b8f804042f60baff6dc027a7e8cc3f9411de78.jpg"></a></td>&#10;			<td> </td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

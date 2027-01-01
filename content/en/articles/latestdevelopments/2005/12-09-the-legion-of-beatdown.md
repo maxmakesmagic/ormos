@@ -86,7 +86,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/e3/ea/e3ea8fb90e6b182d5c3d76e24f54d9d6c8c8c429ef07b5974f1f6080d5cea615.jpg)
 
+<div class="drop-cap">
+
 This is the final of my four articles on *Ravnica* guild development—you can read the other three here: “[Completing the Conclave](/en/articles/latestdevelopments/2005/10-07-completing-the-conclave)” (Selesnya), “[Golgari Query](/en/articles/latestdevelopments/2005/10-28-golgari-query)” (Golgari), and “[Secrets of the Secret Guild](/en/articles/latestdevelopments/2005/11-11-secrets-of-the-secret-guild)” (Dimir).
+
+</div>
 
 The red-white guild—the Boros Legion—required the most development work of the four pairs in the set. The guild is schizophrenic—at its core, it is very beatdown oriented, with lots of two-mana creatures and combat tricks, but it also sports a slew of slower control-oriented cards like [Firemane Angel](https://web.archive.org/web/20051209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firemane+Angel) and [Razia's Purification](https://web.archive.org/web/20051209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razia%27s+Purification). And there are a number of cards that straddle the fence, like [Lightning Helix](https://web.archive.org/web/20051209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix) and [Sunhome Enforcer](https://web.archive.org/web/20051209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunhome+Enforcer). Development had to make sure to allocate sufficient resources to both sides of this strategic spectrum, while at the same time maintaining a guild identity. Throw in a mechanic that was proving troublesome from the get-go, and you can see that we had our hands full with this bunch.
 

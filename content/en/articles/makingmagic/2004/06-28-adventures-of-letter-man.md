@@ -84,7 +84,11 @@ archive_source:
   sha256: 8bb4010e1df5c11e32cdb8118c1f41304663c5b5ba38eb4ba993075d46bd461b
 render_recovery: []
 ---
-Oneof the many perks of being a **magicthegathering.com** columnist is that I get a lot of mail. I list this as a perk because I believe my mail gives me a great sense of what it is that all of you want. In meetings, I often refer to my mailbox as “the barometer”. If there's some issue that's stuck in your collective craw, I'll be able to tell from my mail.
+<div class="drop-cap">
+
+One of the many perks of being a **magicthegathering.com** columnist is that I get a lot of mail. I list this as a perk because I believe my mail gives me a great sense of what it is that all of you want. In meetings, I often refer to my mailbox as “the barometer”. If there's some issue that's stuck in your collective craw, I'll be able to tell from my mail.
+
+</div>
 
 As such, I like to visit my mailbox three or four times a year to let you glimpse at the type of mail I get and give me a chance to answer some of the more interesting questions I've received. Note that I'm listing not the most popular mail but rather the letters that I think will spawn interesting discussion or allow me to explain things I think a fair amount of you want to know.
 

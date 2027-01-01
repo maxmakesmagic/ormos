@@ -95,7 +95,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week, in honor of Halloween, we have a special gift for you: THREE spooky desktop wallpapers, including one based on Puddnhead's creepy art for the *Ninth Edition* Grave Pact. Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

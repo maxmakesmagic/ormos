@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Welcome, once again, to my combo-tastic laboratory! We've once again reached that part of the **Magic** calendar when a delicious new set is just on the horizon, so close you can catch a whiff of that "new booster pack" aroma. There's certainly a ton of awesome things swirling around this new set, *Worldwake*.
+
+</div>
 
 ![](https://i.ormos.uk/e8/23/e823ffc656824ba43e40de5498e9c644724317894d1c48c7290fe81e9231d0e2.jpg)  
 

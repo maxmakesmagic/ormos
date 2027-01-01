@@ -139,7 +139,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 I knew weeks in advance that I was going to play in the StarCityGames.com Standard Open in Edison, NJ that took place this past weekend. I just had no idea what I was going to play. While covering [Pro Tour Paris](/en/events/2011/ptpar11/stark-flies-high-with-planeswalkers-in-paris) I was keeping two eyes peeled for interesting decks; one for potential deck techs and the other for 75 card lists I might want to adapt for one of my few chances a year to play in a competitive Standard event.
+
+</div>
 
 ![](https://i.ormos.uk/47/79/477987fe54b416db760aa75fbea46cd62632718303a13a5f8f17d540abd6365f.jpg)
 

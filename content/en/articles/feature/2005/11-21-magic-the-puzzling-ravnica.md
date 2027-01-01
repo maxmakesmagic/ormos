@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 After attending the *Ravnica* prerelease, you knew that this new multi-colored set was for you. And after opening [Circu, Dimir Lobotomist](https://web.archive.org/web/20051121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circu%2C+Dimir+Lobotomist), you also knew that the Dimir guild would be your new friend. With *Ravnica* finally legal to play in constructed tournaments, you went to your local card store and brought your fearsome deck filled to the brim with new cards. The tournament format of the day was Singleton (only one of any given card in your deck, except for basic lands), using the Standard card pool, and decks of exactly 60 cards required. You made notes of your matches so that you could later write a tournament report, but you forgot to detail exactly how you won several of your games. The information is all there, you just need to remember exactly what happened. 
+
+</div>
 
 Your deck:
 

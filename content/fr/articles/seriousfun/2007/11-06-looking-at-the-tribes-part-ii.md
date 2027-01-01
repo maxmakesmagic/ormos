@@ -863,7 +863,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 La semaine dernière, nous avons jeté un œil aux trois premières tribus de *Lorwyn*, les notant en fonction de plusieurs critères : 
+
+</div>
 
   
 

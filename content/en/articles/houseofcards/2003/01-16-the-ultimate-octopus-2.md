@@ -61,7 +61,11 @@ render_recovery:
 ---
 ![Giant Octopus](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Giant+Octopus)
 
-G[Giant Octopus](https://web.archive.org/web/20030116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Giant%2BOctopus) is not a terribly exciting card. A vanilla 3/3 Octopus for ![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg) fits poorly into most deck strategies—other colors have beefier creatures for lower costs, and blue rarely wants its own [Hill Giant](https://web.archive.org/web/20030116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hill+Giant).
+<div class="drop-cap">
+
+[Giant Octopus](https://web.archive.org/web/20030116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Giant%2BOctopus) is not a terribly exciting card. A vanilla 3/3 Octopus for ![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg) fits poorly into most deck strategies—other colors have beefier creatures for lower costs, and blue rarely wants its own [Hill Giant](https://web.archive.org/web/20030116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hill+Giant).
+
+</div>
 
 If [Giant Octopus](https://web.archive.org/web/20030116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Octopus) happened to be a Merfolk, that would be something. Merfolk decks could definitely use a [Giant Octopus](https://web.archive.org/web/20030116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Octopus), especially when it could be a 4/4 islandwalker with [Lord of Atlantis](https://web.archive.org/web/20030116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Atlantis) on the table.
 

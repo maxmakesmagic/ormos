@@ -68,7 +68,11 @@ archive_source:
   sha256: 8b9c7570851b53158b8ff63ba0ae95305c13b571121ccc664fe11dc03065abfd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 *Once home to the lords of a great civilization, the chamber was now filled with only echoes and gray stone. Like the plane outside, the building was bereft of significant mana sources, having long ago been stripped of all emotional and elemental resonance. Such barren worlds, scattered throughout the Multiverse, usually held no interest to Planeswalkers as they provided none of the resources required for interesting experiences or interactions. Even the simple act of 'walking away required careful conservation of mana.*
+
+</div>
 
 *Occasionally, however, even the most desolate locale served a useful purpose... that of neutral ground.*
 

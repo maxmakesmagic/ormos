@@ -67,7 +67,11 @@ render_recovery:
   - Nirkana Cutthroat
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's wallpaper feature Erica Yang's Nirkana Cutthroat artwork from *Rise of the Eldrazi*. Enjoy.
+
+</div>
 
   
 

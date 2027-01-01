@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I seem to be on some sort of Blue kick of late, this being the third Blue deck in a row that I am talking about – but I assure you that budget decks can also be built from cards of every color…check [the archives](/en/articles/buildingonabudget) for plenty of other great decks (I went on a bit of a red kick awhile back as well). 
+
+</div>
 
 ![Cowardice](https://i.ormos.uk/bd/09/bd09d4c795b11a6c277019f89ba2538f7ebbf66320b6c5b9ce7c6d100f04ebad.jpg)
 

@@ -880,7 +880,11 @@ render_recovery:
   - Contagion Engine
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Last weekend was the *Scars of Mirrodin* Prerelease and I had a great time. I enjoyed the original *Mirrodin* so much that I just couldn't wait to open up a pool full of artifacts. 
+
+</div>
 
 So why should I make you wait to see what I opened?
 

@@ -48,7 +48,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/bc/b4/bcb4125d9a276e99f694cb16731070be62b1a00a4ed3c24771f3f1682a5be02b.jpg)
 
+<div class="drop-cap">
+
 With a deck built to be part machine, part creature, and all combo, Josh McClain brought a third victory for the [Melira, Sylvok Outcast](https://web.archive.org/web/20170711133651/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Melira%2C+Sylvok+Outcast) and [Birthing Pod](https://web.archive.org/web/20170711133651/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) deck in as many Grand Prix. After falling in defeat to Reid Duke in the finals of Grand Prix Miami, McClain had his revenge and policed the Jund menace that put six decks into the Top 8. While Melira-Pod was a constant threat throughout the weekend, it was only at the end of the event it mattered most.
+
+</div>
 
 Duke's Jund was one of many flavors found over the weekend, and the dominating presence of [Deathrite Shaman](https://web.archive.org/web/20170711133651/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman) and [Lightning Bolt](https://web.archive.org/web/20170711133651/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) was felt throughout. Modern is a format alive with diversity. Day 2 alone featured thirty-seven different types of decks, with those among the top tables drifting from combo to control to midrange and back again. In the end it was Jund that took the most top slots the longest despite Melira-Pod's final performance.
 

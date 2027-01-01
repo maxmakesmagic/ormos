@@ -84,7 +84,11 @@ archive_source:
   sha256: ab4bb91fa120bada9f3813763bab6369433511ce069ef87cf43c6feab406846c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Top players from more than fifty countries will descend upon [Gen Con](http://www.gencon.com/) in Indianapolis this week to compete in the [World *Magic* Cup](https://web.archive.org/web/20120815000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/worldmagiccup). Players will begin the event on Friday morning by drafting **Magic* 2013* and will then conclude the day by playing Standard. The teams that do well enough to advance to the second day of play will get to test their mettle at M13 Team Sealed on Saturday morning (after which, they will play Team Constructed until a champion is crowned).
+
+</div>
 
 I'm definitely curious to see which Standard, Modern, and *Innistrad* Block Constructed decks will thrive this weekend, but the part of the World *Magic* Cup I'm looking forward to the most is, without a doubt, the Team Sealed portion of the event.
 

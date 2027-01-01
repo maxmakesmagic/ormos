@@ -108,7 +108,11 @@ render_recovery:
   - Geist-Honored Monk
   occurrences: 56
 ---
+<div class="drop-cap">
+
 Birthing Pod is an interesting card the likes of which we have never really seen before. Over the past two years we have seen Birthing Pod do just about everything. In Modern, it acted as a consistency tool to help out various combo decks. In Standard, we have seen it as an engine for Zombie decks, triggering undying, and finding Clones every turn. But one thing that Birthing Pod has consistently done is enable main-deck tool boxes with answers and responses to many things, found as one-ofs or two-ofs.
+
+</div>
 
  ![Birthing Pod](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Birthing%20Pod&options=) 
 

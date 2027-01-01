@@ -76,7 +76,11 @@ archive_source:
   sha256: 30bb057269d2e4902b1c00ebe0ef66ec8439507e888c741214b2148a75a6376b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's interesting being a writer on this site when Scott Johns gives us the topics for the various theme weeks and initially assigns out which columns will be “on-theme”. Often there are several e-mails bouncing back and forth discussing who gets what card for their column and who is involved in the various themes. Unfortunately, the focus I have on Limited play means I often miss out on the various themes. Sure, I get to be part of the gang when something like Mulligan Week comes around but more often than not it's:
+
+</div>
 
 > *“Next week: Angel week!”*
 

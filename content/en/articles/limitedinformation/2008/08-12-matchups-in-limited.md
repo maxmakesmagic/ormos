@@ -800,7 +800,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 If you are reading this article and you have any interest in Constructed then you are probably already familiar with how big an advantage a player can get in a match because of "matchup advantage". So an anti-beatdown deck like Reveillark tends to perform quite well against green creature decks, but it will struggle against the Faerie menace.
+
+</div>
 
 Guess what.
 

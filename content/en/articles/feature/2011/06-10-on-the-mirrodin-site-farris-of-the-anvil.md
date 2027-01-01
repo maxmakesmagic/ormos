@@ -68,7 +68,11 @@ archive_source:
   sha256: df909f3c314a361f4e0f383f475e82ffc67c21d9d9bf73bb35d5f1c23d67aa53
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to "On the Mirrodin Site," where we show off highlights from the [Mirrodin Site](https://web.archive.org/web/20140223104428/http://www.wizards.com/magic/mirrodin/). For months, Mirran and Phyrexian characters have been providing [field reports](https://web.archive.org/web/20140223104428/http://www.wizards.com/magic/mirrodin/#blogs) about the progress of the war. This week, we're going to share the entire story from one of the reports: Farris of the Anvil.
+
+</div>
 
 ![](https://i.ormos.uk/ec/3c/ec3cf0d62eb6c3b492880d6d23f7760fc032fd2e269c8c93656cb4402c606f4f.jpg)  
 

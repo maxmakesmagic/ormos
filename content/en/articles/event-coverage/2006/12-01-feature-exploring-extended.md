@@ -50,7 +50,11 @@ render_recovery:
   - Decklist
   occurrences: 8
 ---
+<div class="drop-cap">
+
 Thursday evening, a common question on the floor was: "Do you have a deck?" Of course, it was Friday's six Extended rounds that made the players scramble for cards. And the deck that most players were concerned about was Boros. "It's probably going to be the main aggro deck," Frank Karsten surmised, and Quentin Martin nodded in agreement. Both pros were also pretty sure that the environment was going to be wide open. Quentin had a notion that "the Europeans are going to play mostly Boros tuned to beat Boros, and the Japanese are going to play control tuned to beat control… and the Americans are probably playing Goblins." Frank was not so sure, saying that he expected lots of each aggro, combo and control.
+
+</div>
 
 ![Counterbalance](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Counterbalance)
 

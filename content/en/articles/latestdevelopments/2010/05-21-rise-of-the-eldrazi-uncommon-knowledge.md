@@ -76,7 +76,11 @@ archive_source:
   sha256: b1274eb60c7ea5b242b0c956d11a8721196348b61ba8a869a2d65ca2fe12c022
 render_recovery: []
 ---
+<div class="drop-cap">
+
 One month ago, I gave you a [window](/en/articles/latestdevelopments/2010/04-23-rise-of-the-eldrazi-common-knowledge) into the creation of *Rise of the Eldrazi*'s commons by showing you comments from Multiverse, the database we use to build **Magic** cards. There were still other goodies in Multiverse from this set, though, and it would be sad if I didn't show them to you. Today, I'll show you comments from *Rise of the Eldrazi*'s uncommons.
+
+</div>
 
 Here's a key to the people you'll read comments from.
 

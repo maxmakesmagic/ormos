@@ -248,7 +248,11 @@ render_recovery:
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/2d/ae/2dae0f38dfda514ed3ff7a6b5297125c2e9a9f0b5f8a859168c7a00e7318a2ea.jpg"><br><i>Scott-Vargas set up an imposing board.</i></td></tr></tbody></table>
 
+<div class="drop-cap">
+
 There was a great deal of discussion as the players were sitting down about the permutations of drawing versus playing this one out. Tomi Walamies was under the impression that a draw between the two would probably leave him in 8th place and put Luis Scott-Vargas in 9th - not an ideal situation, but it would at least guarantee a lot of prize money. A loss would drop one of them to 12th or 13th place, but both men seemed much more interested in the glory of a Top 8 appearance than pedestrian concerns like locking up thousands of dollars in prize money.
+
+</div>
 
 ### Game 1
 

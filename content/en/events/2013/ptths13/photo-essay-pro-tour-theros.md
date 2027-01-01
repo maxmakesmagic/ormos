@@ -51,7 +51,11 @@ archive_source:
   sha256: 4e6676d9316fdfc392891dc2d6a2fc2180d9554b76204b83c70c989cc004d515
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Devotion is a good word to summarize Pro Tour *Theros*. Not only has devotion been key for many players in their Standard and Limited decks this weekend, the tournament has also showcased more than a few people who are devoted to **Magic** in ways that go beyond preparing for playing in the big tournament. 
+
+</div>
 
 ![](http://www.wizards.com/mtg/images/daily/events/ptths13/photo1.jpg) 
 

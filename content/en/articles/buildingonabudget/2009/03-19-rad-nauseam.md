@@ -120,7 +120,11 @@ render_recovery:
   - Reveillark
   occurrences: 205
 ---
+<div class="drop-cap">
+
 Hello everyone, welcome to another edition of Building on a Budget. I've been receiving a lot of email regarding Ad Nauseam decks that attempt to kill the opponent with Seismic Assault. I always liked the deck idea, but it seemed to me that the deck would have trouble beating anything with a hefty dose of counter-magic or an aggressive clock.
+
+</div>
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Ad Nauseam" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Ad%20Nauseam&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;      <td>&#10;        <div>&#10;          <div>&#10;            <a>&#10;              <img alt="Seismic Assault" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Seismic%20Assault&amp;options=">&#10;            </a>&#10;          </div>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 

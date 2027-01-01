@@ -52,7 +52,11 @@ archive_source:
   sha256: d7230bf697456234c6c54067819e7767aea65b7ffe4154235881a354c827c8e9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 With the 2005 season now 14 rounds old, there are a lot of new names showing up at the top. So many, in fact, that the old familiars aren't seeming so familiar, with two exceptions: Olivier Ruel and Masashi Oiso. As the game at its highest levels appears to be striving for parity, these two monsters are doing their best to represent the old guard.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/38/db/38dbbc997246c945bbfa18c3661cf4aa9743f3fcede383c99082e05c4ef5030b.jpg"></div><div><i>Olivier Ruel</i></div></td></tr></tbody></table>
 

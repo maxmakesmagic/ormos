@@ -116,7 +116,11 @@ render_recovery:
   - Sphere of Safety
   occurrences: 48
 ---
+<div class="drop-cap">
+
 It's time. 
+
+</div>
 
   
 

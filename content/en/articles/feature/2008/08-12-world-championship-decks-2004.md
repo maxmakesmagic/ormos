@@ -80,7 +80,11 @@ Manuel Bevand played a combo deck based around [Krark-Clan Ironworks](https://we
 *   [![Manuel Bevand](https://i.ormos.uk/29/46/294646a6e6cee04c36bc94df2aed8077b3ef399074345715f17b7224c4a14b07.jpg)Manuel Bevand](https://web.archive.org/web/20080812000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_champdeck2004_themedeck#deck3 "Click to view 'Manuel Bevand'.")
 *   [![Gabriel Nassif](https://i.ormos.uk/06/50/06509d1cfb1d5c99819c183fa28f6cf0e72a1407aa328460e170560aa25f456f.jpg)Gabriel Nassif](https://web.archive.org/web/20080812000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_champdeck2004_themedeck#deck4 "Click to view 'Gabriel Nassif'.")
 
+<div class="drop-cap">
+
 W**ho Are You Going To Beat Today?** 
+
+</div>
 
 We tapped into the decks of world beating **Magic: the Gathering** players and created four world-class decks -- the *2004 World Championship Decks.* Culled from the best at the recent Worlds tournament in San Francisco, these decks are a great way to improve your game and have fun doing so.
 

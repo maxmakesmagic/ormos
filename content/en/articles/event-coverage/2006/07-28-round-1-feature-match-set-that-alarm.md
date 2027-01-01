@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ## Gabe Walls vs. Joe Crosby
 
+<div class="drop-cap">
+
 U.S. Nationals is not the tournament it used to be. Once upon a time this was considered the hardest Magic tournament in the world, but those days are long past. Current times reveal only three U.S. players in the Top 25 of the Player of the Year race, two of whom did not make the trip to Atlanta this weekend. Thus it can be hard to find star matchups among the field's 161 players, especially in the early rounds.
+
+</div>
 
 ![](https://i.ormos.uk/c2/59/c2592c7fe3aad4790fb4fe23ea043fd343c7fdc2a15bf0706b3c796a66335d61.jpg)*Gabe has a special message for Joe.*
 

@@ -90,7 +90,11 @@ render_recovery: []
 ---
 ![sengir vampire](https://i.ormos.uk/51/c6/51c633703668d3fefa43cf732dc131f4c1aec231bac552a3db989e0f20bc3196.jpg)
 
+<div class="drop-cap">
+
 It is Vampire week, and it just does not seem like we can talk about vampires without first turning our attention to the original **Magic** bloodsucker- [Sengir Vampire](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sengir+Vampire). That last sentence was a test, and only the most Vorthosian among you passed, and by “passed” I mean “got all bent out of shape because [Sengir Vampire](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sengir+Vampire) is, in fact, *not* **Magic's** original vampire, Vorthosically speaking, of course.
+
+</div>
 
 The operative word here is “original.” Sure, [Sengir Vampire](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sengir+Vampire) is **Magic's** *first* vamp, but the very nature of these vampires will reveal a vast and bloody ancestry leading all the way back to the actual “original” vampire.
 

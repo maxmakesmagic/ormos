@@ -43,7 +43,11 @@ archive_source:
   sha256: eb6b1553db59a31febce2f65e66b890a631e4e359e72da4fc76d58a65902dcf9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Day One's King of the Hill journey was a story of stability. Despite taking all comers round after round, it was only in the final for the day that Andrea Mengucci fell to Patrick Chapin, one of the two players carrying the undefeated flag into Day Two.
+
+</div>
 
 Starting the second day of a Pro Tour as King of the Hill meant only the best players – those vying and drawing live for a Top 8 shot – would receive the right to challenge. It was the truly greatest that could muster the courage, and record, to claim the throne.
 

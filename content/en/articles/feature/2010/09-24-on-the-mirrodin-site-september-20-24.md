@@ -60,7 +60,11 @@ archive_source:
   sha256: 834e9f155c20cf0c3590cc90e5dd61f2891586f8adc80649d2ef76a3d25e9ab2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to "On the Mirrodin Site," where we show off the week's highlights from the [Mirrodin Site](https://web.archive.org/web/20140223104428/http://www.wizards.com/magic/mirrodin/). This site is going to have a lot of content, so if you fall behind, just stop by here for the scoop.
+
+</div>
 
 There's a wallpaper of [Kuldotha Phoenix](https://web.archive.org/web/20100924000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kuldotha+Phoenix), which popped up in [the Mountains](/sets/scars-of-mirrodin/minisite#mountains,hotspots;R10;0;). And in [the Swamps](/sets/scars-of-mirrodin/minisite#swamps,hotspots;B4;0;), concept art of Kuldotha gave some context.
 

@@ -70,7 +70,11 @@ archive_source:
   sha256: a656ec5de18fabaaed98529279050db2130ed458287194f58ea00e9bdd248a3f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You probably know about [mtgmerch.com](http://www.mtgmerch.com/), where you can pick up t-shirts, pins, and other cool **Magic**-related merchandise. In case you didn't, now you do! 
+
+</div>
 
 With ***Magic** 2014* in full swing and *Theros* on the horizon, it means we will soon be bidding *adieu* to the Ravnica guild shirts and pins. That means this is your last chance to get your hands on them—when they're gone, they're gone! 
 

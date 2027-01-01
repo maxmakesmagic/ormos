@@ -60,7 +60,11 @@ archive_source:
   sha256: f4eccba17f29ee2f35119c1085714f6b89242b99ec49e92b26ad890a1461b306
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Starting with IPA XIV, legacy product events no longer require players to qualify to be able to enter, these events are now open to any player that wishes to join. Here is your chance to play with your favorite classic sets while you compete for fun prizes.
+
+</div>
 
 ![](https://i.ormos.uk/8f/ed/8fed1f9745aca08e55832da1009b951b54c9326fe8d475fac1821971db0ed100.jpg)
 

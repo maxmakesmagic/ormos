@@ -193,7 +193,11 @@ render_recovery:
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="/en/events/2005/la05ptq/pro-tourlos-angeles-qualifying-season-top-8-decklists-30">&#10;        <img src="https://i.ormos.uk/a8/7c/a87c31e44b1f2a55ca25ec03b85491e4b94c67b405e95b5d1e32ae34d3c4df10.jpg">&#10;        <br>&#10;        <i>Click for the latest batch of decks</i>&#10;      </a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 For the past several weeks, Swimming With Sharks has been, more or less, on a one deck love cruise when it comes to *Kamigawa* Block. Gifts Ungiven, Gifts Ungiven, it beats you, this beats it, Gifts Ungiven. From the start of the season we talked about how the deck won the Pro Tour but hadn't made a splash yet, and since its ascension to the top of the format, we've never missed the opportunity to remind you of that fact. But this week, and after a smattering of second place finishes around the PTQs this season — mostly behind Gifts, natch – I'd like to point out a certain deck that has *finally* gotten the job done: Mono-Red.
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h2>Bill Stark - Aggro Red</h2>

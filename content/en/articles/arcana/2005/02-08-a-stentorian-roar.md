@@ -72,7 +72,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Final Judgment" src="https://i.ormos.uk/2d/5c/2d5c1dbe7f8ad0f2af2d9e22584bf8f0d0d2744269eae6ff310dce2c123c13fa.jpg"></a></figure>
 
+<div class="drop-cap">
+
 The *Betrayers of Kamigawa* card **Final Judgment** represents both a powerful effect in the game of **Magic** and a powerful moment in the story of Kamigawa. As a mass-removal spell that doesn't trigger [soulshift](https://web.archive.org/web/20050208000000/http://gatherer.wizards.com/default.asp?term=soulshift&fields=%7Crules&format=Allsets&color=All&output=summary&sort=name&first=1) abilities, it's a limited powerhouse. As a glimpse into the war between Kamigawa's mortals and spirits, it's a direct reference to the novels.
+
+</div>
 
 In this scene quoted from an early draft of Scott McGough's *[Outlaw: Champions of Kamigawa](https://web.archive.org/web/20050215105934/http://www.wizards.com/default.asp?x=products/magicnovel/177500000)*, the enormous, eight-headed uber-kami O-Kagachi decimates a battlefield full of hapless mortal soldiers. Kev Walker's art on Final Judgment, below, represents the fateful split-second just before this scene.
 

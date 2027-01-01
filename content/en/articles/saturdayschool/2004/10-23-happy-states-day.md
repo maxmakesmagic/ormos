@@ -79,7 +79,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to **Magic** Rules Manager John Carter. Can't find the answer to your question somewhere else? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20041023000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 Welcome to Saturday School on States Day (or Province, Island, Territory Day for our buddies in the UK, Ireland, Australia, and New Zealand). I'll be in Seattle on States Day, and next week you can expect plenty of post-*Kamigawa* Standard questions as the environment shapes up. I'll be on a field trip to Pro Tour Columbus that weekend where I'll gather the latest in Extended format rules wackiness. But let's not get ahead of ourselves. First, it's more from *Champions of Kamigawa*.
 

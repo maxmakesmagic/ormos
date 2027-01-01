@@ -86,7 +86,11 @@ Double, double toil and trouble;
 
 * * *
 
+<div class="drop-cap">
+
 Festering Goblin has always been a card I love. When I got my copies of ["Uncle Fester"](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=%22Uncle+Fester%22) during *Onslaught*, he regularly went in decks. He was a Goblin I loved to sacrifice. I liked the art and just the idea of referring to him as [Uncle Fester](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uncle+Fester). I seriously considered building an Addams Family theme deck just because of [Uncle Fester](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uncle+Fester). 
+
+</div>
 
 Well, it looks like [Uncle Fester](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uncle+Fester) has a bigger brother. 
 

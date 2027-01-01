@@ -43,7 +43,11 @@ archive_source:
   sha256: 9c9111f303ef2822749fb442b0a61e66a2b183dd933ae986141a05b45e43e12f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We posed a series of questions to some of the top Pros here in Atlanta about how they run a Rochester Draft, particularly because of the unique *Champions-Champions-Betrayers* set-up being used this weekend. If you learn nothing by reading this, you're just not paying attention.
+
+</div>
 
 **Team: Von Dutch**  
 **Name: Jeroen Remie**

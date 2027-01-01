@@ -70,7 +70,11 @@ archive_source:
   sha256: 60b1afa1ca3d7a18270a56f91c38fdf0fc7d1063e90d8bc6c66da536b0597989
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Scott M. Fischer's [Dark Confidant](https://web.archive.org/web/20130605000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant) from *Modern Masters*. Enjoy.
+
+</div>
 
 <table><tbody><tr><td><a href="https://i.ormos.uk/66/75/6675aff936266e4984f373b07847aac36e153367ab9291de1d742b0228beea5a.jpg"><img alt="City of Brass" src="https://i.ormos.uk/79/b2/79b2e6ea26e69225800bebd9c1ce1a554b43e5020646031fca8f7cf9b3a338be.jpg"></a></td>&#10;			<td> </td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

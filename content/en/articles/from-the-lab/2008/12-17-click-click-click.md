@@ -236,7 +236,11 @@ render_recovery:
   - Elsewhere Flask
   occurrences: 218
 ---
+<div class="drop-cap">
+
 Don't you hate that feeling? That odious little sensation you get when you've just planted yourself on the couch in an innocent quest for some decent TV, and all that's on at the time is reruns? It's just the same old shtick instead of exciting new things. And on particularly horrible occasions, even the new stuff is rerun worthy. Being a week-to-week "fan" of Heroes for three years has educated me on these particular occasions, believe me.
+
+</div>
 
  ![Konda, Lord of Eiganjo](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Konda,%20Lord%20of%20Eiganjo&options=) 
 

@@ -95,7 +95,11 @@ render_recovery:
   - Overrun
   occurrences: 19
 ---
+<div class="drop-cap">
+
 No *Zendikar* previews here (although you can find my preview of Baloth Woodcrasher over at Top8Magic.com), as we have some unfinished ***Magic** 2010* business to take care of. Smack-dab in the middle of a stunningly successful season of Standard PTQs there was a run of Grand Prix events featuring M10 Limited. Fueled by a dearth of Limited events and a short supply of Baneslayer Angels, these tournaments featured record-breaking attendances, remarkable performances by players looking to make up ground in the Player of the Year race, and plenty of fodder for me to chat about with fellow coverage reporters about the events of the past several weekends.
+
+</div>
 
 ![](https://i.ormos.uk/83/dd/83dde95901c4963acb113b599f18dd46e92db6fc9fd041755f9cf3416883e869.jpg) 
 

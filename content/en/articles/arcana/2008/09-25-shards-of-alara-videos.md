@@ -75,7 +75,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Did you see the Bant, Esper, and Cycling videos that went up in the [*Shards of Alara* product section](https://web.archive.org/web/20090601195051/https://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/shardsofalara)? Well, we've got more!
+
+</div>
 
   
  **Grixis** 

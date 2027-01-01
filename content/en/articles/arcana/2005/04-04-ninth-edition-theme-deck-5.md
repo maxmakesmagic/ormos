@@ -68,7 +68,11 @@ archive_source:
   sha256: 94dd5f2e1cd78a525deedb45e9a96433c3335712a12f621343c6e6f83a91e96a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Here's another *Ninth Edition* sneak peek -- the name and packaging of the fifth *Ninth Edition* theme deck.
+
+</div>
 
 The *Ninth Edition* of **Magic's** Core Set features five pre-constructed theme decks, one for each color. Green's *Ninth Edition* theme deck is called **Custom Creatures**, and it looks a little something like this:
 

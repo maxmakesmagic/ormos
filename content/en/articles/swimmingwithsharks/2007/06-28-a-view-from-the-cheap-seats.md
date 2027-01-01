@@ -90,7 +90,11 @@ render_recovery:
 | 15 | Murphy, Joshua\* |
 | 16 | DeTora, Melissa |
 
+<div class="drop-cap">
+
 Looking at those eight names—a U.S. National Champion, a Pro Tour Champion, a man poised to overtake Jon Finkel’s spot on the money list (someday!), three standing members of the 2006 **Magic** Invitational, two standing members of the 2006 U.S. National team, and only one intrepid amateur, poised to make his first appearance on the big stage... It would be a fine Top 8 for almost any tournament, almost certainly better than the measly tiebreaker-riding lucksack Top 8... Only...
+
+</div>
 
 Rounding out the team... the reigning U.S. National Champion.
 

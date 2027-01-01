@@ -631,7 +631,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Every week, I get a lot of e-mail from readers. Some of my favorites have been responses to some of the older Reader Challenges that someone felt deserved another look. Other times, a reader will send in a great insight on a card I just covered. Theodere Perperidis had a fantastic suggestion for a Tooth and Nail deck using Twincast: include an Uyo! Now, if your opponent casts Tooth and Nail, you can Twincast it, retrieving Uyo (and whatever else you might like). Use Uyo to copy the Tooth and Nail as many times as you can! Great thinking, Theodore!
+
+</div>
 
 I also receive a lot of suggestions on cards to cover in upcoming weeks. Several weeks ago, one reader sent me an e-mail with a clever approach to a card that I already had my eye on. Here is his e-mail:
 

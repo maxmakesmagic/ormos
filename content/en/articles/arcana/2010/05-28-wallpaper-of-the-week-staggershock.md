@@ -71,7 +71,11 @@ archive_source:
   sha256: e40fa56e19e98557ba12c1cb5740ad5efdd67790bc8a4b9d3ee7e20d23e8e0d0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Raymond Swanland's [Staggershock](https://web.archive.org/web/20100528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Staggershock) artwork from *Rise of the Eldrazi*. Enjoy.
+
+</div>
 
 ![Staggershock](https://i.ormos.uk/a7/c8/a7c878f0055651febc5f24268cce55a8901831c5ce9505c485b8b7b9f0521e87.jpg)
 

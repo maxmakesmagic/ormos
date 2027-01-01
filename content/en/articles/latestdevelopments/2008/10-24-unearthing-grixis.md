@@ -83,7 +83,11 @@ render_recovery: []
 
 [![Grixis_Charm](https://i.ormos.uk/25/64/256426db477c9e231fc3c4090a1d9ac71a5ce6745fb781b6d416725407f0e958.jpg)](https://web.archive.org/web/20081024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Grixis%2BCharm)
 
+<div class="drop-cap">
+
 Hi! I'm Matt Place. You may not know me, but I work in **Magic** R&D. And yes, having a job in **Magic** R&D is as awesome as you might think it would be. One way you know the job is great is that no one believes you when you tell them you have it. Trust me, I tell everyone I meet and none of them believe me! As further proof that this job rules, here are a few conversations I have overheard in **Magic** R&D in the last couple weeks.
+
+</div>
 
 Ken Nagle asks Aaron Forsythe, "Where is the employee *Shards of Alara* Prerelease that happens during work hours?
 

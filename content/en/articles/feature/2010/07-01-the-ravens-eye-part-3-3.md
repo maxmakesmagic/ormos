@@ -60,7 +60,11 @@ archive_source:
   sha256: 264ca3f6c5cdcdbc9b0656edb73471fa74dcb63a513f5c47ab438d289dcb63a2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Right now, you're one click away from reading the thrilling conclusion to [The Raven's Eye](https://web.archive.org/web/20100919105428/http://www.wizards.com/magic/multiverse/article.aspx?x=mtgcom/feature2/96a). And who are we to stand in your way? [Go](https://web.archive.org/web/20100914135203/http://www.wizards.com/magic/multiverse/article.aspx?x=mtgcom/feature2/97a)!
+
+</div>
 
 [](https://web.archive.org/web/20100914135203/http://www.wizards.com/magic/multiverse/article.aspx?x=mtgcom/feature2/97a)
 

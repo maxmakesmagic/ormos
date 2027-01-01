@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/92/89/92897034d288fe648992026c5989b959fe4e119b485abc38019a7111439327b9.jpg)
 
+<div class="drop-cap">
+
 It was a classic matchup. One half of the Fabulous Ruel Brothers, versus gangster extraordinaire Tomi Walamies. Or at least, it would have been, with maximum witty banter, were it not for the early hour. When asked for their record, they had the following to say.
+
+</div>
 
 "5-2. We both just lost." - Tomi Walamies
 

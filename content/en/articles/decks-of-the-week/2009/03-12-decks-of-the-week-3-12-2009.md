@@ -86,7 +86,11 @@ render_recovery:
   - Sensei's Divining Top
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Just one week removed from winning Pro Tour–Kyoto, Gabriel Nassif has [won Grand Prix–Chicago](/en/events/2009/gpchi09/two-victories-in-a-row-for-gabriel-nassif)! The format was Legacy, and what a doozy it was! Nassif won using an innovative [Counterbalance](https://web.archive.org/web/20090312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance)/[Sensei's Divining Top](https://web.archive.org/web/20090312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top+) control deck that had a 15 one-of sideboard strategy. His victory came in the largest Grand Prix in North American history, with more than 1,200 players showing up to compete. Make sure to check out the many deck lists from the event below.
+
+</div>
 
 PTQ results for Honolulu keep pouring right in, and we have another healthy serving of them this week. Check out what players from Nebraska, Indiana, Nevada, Texas, and more are using to earn their plane tickets to Honolulu. And, if you're interested in finding out where a PTQ for Honolulu near you can be found, check out [the official PTQ schedule](/en/events/2009/honolulu09-qualifiers/pro-tourhonolulu-2009-qualifiers) .
 

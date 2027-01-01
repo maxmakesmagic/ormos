@@ -87,7 +87,11 @@ render_recovery:
   - Volrath's Laboratory
   occurrences: 12
 ---
+<div class="drop-cap">
+
 Did you go to the ***Magic** 2012* prerelease? Was it fun? Great! You know, the [Launch Parties](/en/events/2008/release-facts/worldwide-launch-parties) are this weekend. Unless you're reading this more than a week after it was posted. In which case, did you go to the ***Magic** 2012* Launch Parties on July 15-18? Was it fun?
+
+</div>
 
 Okay, never mind all that. It was supposed to smoothly segue into showing off the ***Magic** 2012* token cards, but it kind of got away from me. Let's just look at tokens!
 

@@ -76,7 +76,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Kathleen and Cam mope while Alex and Graham talk about the new cards from *Journey into Nyx*. The Oracle of Theros talks to Kathleen. And then it's time for the Prerelease, where nobody plays their usual colors.
+
+</div>
 
   
 

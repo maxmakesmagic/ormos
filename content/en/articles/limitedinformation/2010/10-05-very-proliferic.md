@@ -76,7 +76,11 @@ archive_source:
   sha256: e78edcc124397c85e423d22c9affbc2f96824c12e7dc7f300f3816f35ee23e2d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Proliferate is a very powerful, and very easily misunderstood mechanic. While it may be difficult to build a "proliferate deck" there are plenty of decks, and cards, that can benefit greatly from being able to add additional counters at little to no cost.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/li/li111_fume.jpg)  
 

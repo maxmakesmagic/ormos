@@ -63,7 +63,11 @@ archive_source:
   sha256: 3177f4387426cc299c0cd66686a4317e2854010446e29fdbf80ac6488a7cdc83
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Greg Staples's [Jace's Mindseeker](https://web.archive.org/web/20130710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%27s+Mindseeker). Enjoy.
+
+</div>
 
 <table><tbody><tr><td><a href="https://i.ormos.uk/c0/31/c0319b8b84a00ef34aa4cf97c15f57ec7be32819418736b3381ba7fa47a766ef.jpg"><img alt="Jaces Mindseeker" src="https://i.ormos.uk/36/f8/36f817e0471d1705042dd01beba00374c5909298be5c91ebd3d9f58b9c588a65.jpg"></a></td>&#10;			<td> </td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

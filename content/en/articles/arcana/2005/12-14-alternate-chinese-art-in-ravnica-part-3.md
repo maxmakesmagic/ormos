@@ -71,7 +71,11 @@ archive_source:
   sha256: 27e584681174709a1e1c5b6e7ab3313ebe11c08b3b68931bf8f7708501e8e2ec
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Today we look at the third and final batch of alternate card art for Chinese editions of *Ravnica* (see [Part 1](/en/articles/arcana/2005/11-14-alternate-chinese-art-in-ravnica-part-1) and [Part 2](/en/articles/arcana/2005/11-30-alternate-chinese-art-in-ravnica-part-2) if you missed them). 
+
+</div>
 
 Artists Zoltan Boros and Gabor Szikszai depicted **[Golgari Guildmage](https://web.archive.org/web/20051214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Guildmage)** with the traditional skull-like facepaint of Golgari elf shamans, but that's not the problem for the Chinese printing. The real issue is the actual bare skull in the shaman's left hand, which was painted out and replaced by a stone orb instead:
 

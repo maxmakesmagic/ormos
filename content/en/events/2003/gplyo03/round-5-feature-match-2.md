@@ -83,7 +83,11 @@ Round 5 and we are treated to a repeat of the [Pro Tour Chicago 2003 final](/en/
 
 ### Game 1
 
+<div class="drop-cap">
+
 Budde didn't quite get the start his deck threatened, having to be satisfied with a Nim Replica on turn 3. Herzog busted out "Sparky's" new cousin - "Spikey". This isn't *Onslaught* though and an artifact land plus Irradiate got rid of that nuisance.
+
+</div>
 
  ![Spikeshot Goblin](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Spikeshot%20Goblin&options=) 
 

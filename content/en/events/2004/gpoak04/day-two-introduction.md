@@ -63,7 +63,13 @@ render_recovery:
   - Darksteel Colossus
   occurrences: 5
 ---
-![](https://i.ormos.uk/db/23/db2326792e6712088662f84d091d48327492471182329ce65c13537d6525d5c4.jpg) The second day of Grand Prix Oakland is underway. For many players with only a small handful of Darksteel drafts to their credit this was the first time they saw many of the cards. Many players griped about their picks because they were still reading cards for the first time when they were forced to make a selection.
+![](https://i.ormos.uk/db/23/db2326792e6712088662f84d091d48327492471182329ce65c13537d6525d5c4.jpg)
+
+<div class="drop-cap">
+
+The second day of Grand Prix Oakland is underway. For many players with only a small handful of Darksteel drafts to their credit this was the first time they saw many of the cards. Many players griped about their picks because they were still reading cards for the first time when they were forced to make a selection.
+
+</div>
 
 In Paul Rietzl's case he took at least two cards on reputation alone. He highly picked a Darksteel Brute based on the card's hype. He also took a Test of Faith solely on Chad Ellis's recommendation from yesterday. He was quite pleased with the latter but dubious about the former.
 

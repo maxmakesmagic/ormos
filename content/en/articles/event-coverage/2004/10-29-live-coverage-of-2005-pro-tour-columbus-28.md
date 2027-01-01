@@ -43,7 +43,11 @@ archive_source:
   sha256: 5c5d1b068b39796b15931f4afc3de0fc339daf866be68d2e768d38d1d367750a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 New York. Los Angeles. Tokyo. London. Columbus. Paris. Sydney. Berlin.
+
+</div>
 
 One of these things is not like the other.
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: 6c5af175ab26887356bfc01ca054066cff0d68753e602493905792fb054ddbcd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 One part of why games are fun is that we don't know what will happen when we play them, and therefore we feel a sense of tension and exploration. When the outcome of a game is obvious and inevitable and the game keeps on going despite that, those feelings of tension and exploration disappear and are replaced with a sensation that is much more like that of walking down an endless dark tunnel. I have three preview cards today, and I'll use their stories to illustrate how we developed a mini-cycle of cards that had the potential to create dark tunnel games.
+
+</div>
 
 ![](https://i.ormos.uk/1f/ef/1fef45ff2e44b408c7b08531f2abef5503614f37785a3ed7feef2992f18709ef.jpg)
 

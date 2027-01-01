@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 I think Mark Rosewater perfectly captured the **Magic** community’s reaction to indestructibility in his [preview of Myr Matrix on Monday](/en/articles/makingmagic/2004/01-05-enter-the-matrix). I was doing a *Darksteel* preview article for Undefeated Magazine and when I was talking to Henry Stern about the new set I must have asked him each of the questions Mark hypothesized were going through everyone’s minds when first confronted with the concept of indestructible cards.
+
+</div>
 
 ![Mindslaver](https://i.ormos.uk/ff/e3/ffe3438d706314a39d3fcffb24667a69ab8495d43ff24c045e425f7a2232f894.jpg)
 

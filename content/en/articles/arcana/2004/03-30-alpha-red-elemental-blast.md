@@ -60,7 +60,11 @@ archive_source:
   sha256: 5044a9473747d02b16c94810b31f99302cd0d0e1d980265171f3a31e91f48214
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Here's an "Alpha Oops" that ended up not being so.
+
+</div>
 
 In *Alpha*, **[Red Elemental Blast](https://web.archive.org/web/20040330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Red+Elemental+Blast)** was mistakenly labeled an instant instead of an interrupt. 
 

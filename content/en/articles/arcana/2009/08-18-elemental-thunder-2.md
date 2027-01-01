@@ -103,7 +103,11 @@ render_recovery:
   - Tribal Unity
   occurrences: 37
 ---
+<div class="drop-cap">
+
 P*lanechase* is coming! You can get all the rules about how to play [here](/en/articles/feature/2009/08-10-planechase-rules-revealed), but here's the key thing to take away: you can buy the four *Planechase* decks on September 4, 2009, and each deck will have an MSRP of $19.99. Today, we're going to tell you what's in the Elemental Thunder deck. We'll show you the plane deck first, then move on to the sixty-card **Magic** deck.
+
+</div>
 
 Oh, one more thing. Each of the **Magic** decks will have a preview card from *Zendikar*.
 

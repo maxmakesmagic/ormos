@@ -78,7 +78,11 @@ archive_source:
   sha256: cca11da93e400f9f2cd316c6415055c0ca276395fb48ab50018d84db19b3b2b5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I explained in [my first Great Designer Search 2 article](https://web.archive.org/web/20101015000000/https://magic.wizards.com/en/articles/archive/great-designer-search-2-time-its-personal-2010-09-29-0) that this GDS is going to have a few changes. One of the biggest changes has to do with how the challenges (and in this case the design test) will be presented.
+
+</div>
 
 ![](https://i.ormos.uk/5e/de/5ede02836f681b499142a989409534b5e633bdfce12af1d7a533cf9ddafea3ea.jpg)  
 

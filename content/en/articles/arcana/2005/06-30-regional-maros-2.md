@@ -60,7 +60,11 @@ archive_source:
   sha256: 8ff2012b378a492e90071d336d2abb7c942ee3cae403a28c23fb2a0deceaaa60
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Top 8 decklists for the 2005 Regionals tournaments [are up](https://web.archive.org/web/20050630000000/https://magic.wizards.com/en/events/coverage/2005-regionals); go check them out.
+
+</div>
 
 You'll note that the contributions from *Saviors of Kamigawa* to the Standard scene so far isn't just the flexible [Pithing Needle](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle) and the occasional [Arashi, the Sky Asunder](https://web.archive.org/web/20050630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Arashi%252C%2Bthe%2BSky%2BAsunder). [Alex Etzel](/en/articles/event-coverage/2005/06-29-2005-regionals-4) ran [Shifting Borders](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shifting+Borders) in his Monoblue 'Tron deck to meddle with [Boseiju, Who Shelters All](https://web.archive.org/web/20050630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Boseiju%252C%2BWho%2BShelters%2BAll)s and opposing Urzatrons. [Clay Pierce](/en/articles/event-coverage/2005/06-28-2005-regionals-7) ran [Sunder from Within](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunder+from+Within) to complement his land destruction strategy, and [Arthur Morris](/en/articles/event-coverage/2005/06-28-2005-regionals-21) qualified for Nationals on [Infernal Kirin](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infernal+Kirin)'s contribution to his Monoblack control deck, to name a few. 
 

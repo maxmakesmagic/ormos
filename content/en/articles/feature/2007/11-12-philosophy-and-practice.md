@@ -87,7 +87,11 @@ archive_source:
   sha256: 380af47d2060746e96007df7098b2212baefcba7ff20a2f068ed695b5609b824
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Almost as long as there has been a tournament **Magic** scene, there has been a judge program. There are many, many moving parts to the program. Why those parts move the way they do, not to mention how, is driven by a few relatively straightforward philosophies. We've put our heads together to discuss for you both why we do things the way we do, and how these philosophies are implemented. 
+
+</div>
 
 ### ![Sheldon Menery](https://i.ormos.uk/5e/b1/5eb1b92c839cc7bcbb1a5319bd6146afa178dc2b132cab526289a0dfe9bd6d66.jpg)Sheldon, With the Whys
 

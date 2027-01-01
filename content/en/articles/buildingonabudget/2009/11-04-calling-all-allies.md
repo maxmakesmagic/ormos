@@ -123,7 +123,11 @@ render_recovery:
   - Evacuation
   occurrences: 89
 ---
+<div class="drop-cap">
+
 Hello and welcome to Ally Week here at **magicthegathering.com**. The Ally archetype is something that caught my eye. Tribal mechanics have, historically, been extremely powerful in many different decks. The Ally market may be scarce right now, but I'm going to do my best to create a decent Ally deck for you guys.
+
+</div>
 
 ![](https://i.ormos.uk/8f/f6/8ff6f0c3a6836d212cde5e983cfc16e0a654643b8129f86c1c36c9157672ae60.jpg) 
 

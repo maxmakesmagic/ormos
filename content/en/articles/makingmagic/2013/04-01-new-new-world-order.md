@@ -97,7 +97,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 R&D has a tool called the [Future Future League](/en/articles/latestdevelopments/2010/03-05-welcome-to-the-future-future) ([FFL](/en/articles/feature/2011/10-17-greetings-from-the-future-future) for short) where we play **Magic** as it will be a year into the future. Whenever I talk about the Future Future League, I always get the same question: "Why is it the Future Future League and not just the Future League?" The answer is that at first we had a Future League set six months into the future. R&D soon realized that we weren't playing far enough into the future, that six months only gave us enough time to identify the problems but not enough time to fix them. R&D solved this problem by making a league an additional six months into the future and dubbed it the Future Future League. I bring this up because today's topic is the New New World Order. 
+
+</div>
 
 ![](https://i.ormos.uk/66/80/66804afa4e89e507fe2a148aa4d6e53291b74658114d3c3c8acd0c2d6ea516cc.jpg) 
 

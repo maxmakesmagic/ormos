@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Let's recap the *Archenemy* decks we've seen so far."[Assemble the Doomsday Machine](/en/articles/feature/2010/06-01-archenemy-assemble-the-doomsday-machine)." "[Bring About the Undead Apocalypse](https://web.archive.org/web/20100610000000/https://magic.wizards.com/en/articles/archive/archenemy-bring-about-undead-apocalypse-2010-06-03)." "[Trample Civilization Underfoot](/en/articles/feature/2010/06-08-archenemy-trample-civilization-underfoot)." And now ... Scorch the World with Dragonfire!
+
+</div>
 
 ### Scorch the World with Dragonfire
 

@@ -88,7 +88,13 @@ render_recovery:
   - Wizard Replica
   occurrences: 39
 ---
-![](https://i.ormos.uk/f4/3b/f43b6ff1a60378668afb609ceb25cb0273fb0910e0061be321e687215bc595b5.jpg) Sitting by yourself at the top of the standings can be a wonderful feeling. Just ask Manuel Bevand, the last undefeated player at Worlds heading into Thursday's second draft.
+![](https://i.ormos.uk/f4/3b/f43b6ff1a60378668afb609ceb25cb0273fb0910e0061be321e687215bc595b5.jpg)
+
+<div class="drop-cap">
+
+Sitting by yourself at the top of the standings can be a wonderful feeling. Just ask Manuel Bevand, the last undefeated player at Worlds heading into Thursday's second draft.
+
+</div>
 
 The competition isn't far behind but they certainly are talented. French countrymen Antoine Ruel and Gabriel Nassif are both 8-1 and also at Table 1. Joining them is Aeo Paquette, a Top-8 finisher from Pro Tour-Amsterdam. Canada would have loved to have Paquette's 24 points as part of their total as their current team, Mike Thicke, Jeff Cunningham, and Jingpeng Zhang are sitting in 20th place in the team standings. 
 

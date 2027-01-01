@@ -63,7 +63,11 @@ archive_source:
   sha256: 7e2a87aa62b2c3ae070821280880fd158950961d51b499a98d7a7fcc1b157de7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Daniel Ljuggren's [Gilded Lotus](https://web.archive.org/web/20130814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilded+Lotus). Enjoy.
+
+</div>
 
 <table><tbody><tr><td><img alt="Gilded Lotus" src="https://i.ormos.uk/8a/89/8a89ab0234f2b5827230742a38602a2feb07901a4477bde42405b33591378827.jpg"></td>&#10;			<td> </td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

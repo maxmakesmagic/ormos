@@ -728,7 +728,11 @@ render_recovery:
  Where have you been?  
  It's all right—we know where you've been…*
 
+<div class="drop-cap">
+
 I can't even contemplate Machine Week without getting a Pink Floyd tune stuck in my head. That's the worst song on one of the best albums of all time, which is a weird thing to be. But classic rock concept albums have very little to do with artifact-heavy combo decks, so I'll switch topics now.
+
+</div>
 
 When a theme week comes up on the site, everyone is usually very careful to not overlap the aspect of the theme another writer has claimed. But not this week. This week, the themed articles act as their own little machine. Put them all together, and they connect up in a synergistic, comboriffic way. Rosewater wrote [the first half of the story](/en/articles/makingmagic/2004/05-24-cog-wild) on the origins of the Stations, and Forsythe will continue it tomorrow—but in the meantime, I'm going to put them to use. I'll stuff some cogs, also mentioned in Rosewater's column, into a deck. I'll take a combo [mentioned by Alongi](/en/articles/seriousfun/2004/05-25-rage-against-the-machine) and make it go infinite. I'm going to pick up Clock of Omens where Sullivan left off in [his article](/en/articles/singlecardstrategies/2004/05-26-clock-of-omens) and put that thing to *work*. I'm even going to use David-Marshall's [new pet card](/en/articles/swimmingwithsharks/2004/05-26-pentabulous) in a combo deck. I am the monkey wrench that brings the gears of the **Magic** website to a halt.
 

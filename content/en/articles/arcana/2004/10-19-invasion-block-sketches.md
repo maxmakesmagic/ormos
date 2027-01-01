@@ -60,7 +60,11 @@ archive_source:
   sha256: 3ac09eeb9a0f3e0b28ce07f43b82841504a9c27354365b4a624b8552289c7908
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Most of the time on Magic Arcana we don't show art [sketches](https://web.archive.org/web/20041019000000/http://archive.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:) of older cards, simply because a lot of the sketch art was not maintained in Multiverse (Wizards' internal card database) before *Odyssey*. Happily, however, some hard copies of older sketches survive around the WotC offices. Let's take a look at a couple. Can you recognize these cards from the sketch?
+
+</div>
 
 <table><tbody><tr><td>&#10;							<br><i>Sketch by Anthony S. Waters</i>&#10;						</td></tr></tbody></table>
 

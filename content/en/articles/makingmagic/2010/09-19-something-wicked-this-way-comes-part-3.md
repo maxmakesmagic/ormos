@@ -84,7 +84,11 @@ archive_source:
   sha256: f170da29217d042eda3d3887780b1f01d021a492a99f400999f4806f29f73ff4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to the third week of *Scars of Mirrodin* previews. In case the Part 3 didn't give it away, this is the third column about the *Scars of Mirrodin* design. Week one I talked about the fourteen-year quest to get poison as a significant element into a **Magic** set. Week two I talked about what went into designing the Mirrodin portion of the design. This week I'm going to talk about what we had to do to create the Phyrexian portion. If you haven't read the first two parts, you might want to, as this column assumes you have. (Here is [Part 1](/en/articles/makingmagic/2010/09-05-something-wicked-this-way-comes-part-1) and [Part 2](/en/articles/makingmagic/2010/09-12-something-wicked-this-way-comes-part-2).)
+
+</div>
 
 ![](https://i.ormos.uk/93/3b/933bb6e360761fe2b6d633d62fb36f6f0c80673ad18655c9eba1cc4b8c7b46f2.jpg)
 

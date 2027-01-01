@@ -60,7 +60,11 @@ archive_source:
   sha256: 0d17447f9b25a3ffc505e902c1035d0bdb72a6e8fa931dc6006b4dfdc0588933
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The art team works hard on a setting's style guide to make sure the look of the world, and its denizens, remains consistent. 
+
+</div>
 
 For example, the art of [Vassal's Duty](https://web.archive.org/web/20041208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vassal%27s+Duty) depicts a samurai's act of obeisance to his lord, a scene which expresses the mechanic of the card (preventing harm to legendary creatures): 
 

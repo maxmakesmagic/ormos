@@ -70,7 +70,11 @@ render_recovery: []
 ---
 *We're taking a two-week holiday break and will be back with new stuff on Monday, January 3, 2011. Until then, please enjoy our favorite Arcanas of 2010. This article originally ran September 8, 2010.*
 
+<div class="drop-cap">
+
 Did you miss PAX this weekend? Then it seems likely that you also missed the PAX Party. Luckily for you, we took pictures!
+
+</div>
 
 (To be specific, [Mike Chard](http://www.mikechard.com/) took pictures, but he was working for us when he did it.)
 

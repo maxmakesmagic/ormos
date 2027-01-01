@@ -79,7 +79,11 @@ render_recovery:
   - Ebony Treefolk
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Aside from [Mistform Ultimus](https://web.archive.org/web/20071219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Ultimus), before *Lorwyn* there was only one Treefolk of a color other than green:
+
+</div>
 
 
 

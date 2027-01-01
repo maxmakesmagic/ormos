@@ -85,7 +85,11 @@ render_recovery: []
 
 *This article first appeared on September 13, 2002.*
 
+<div class="drop-cap">
+
 M**agic** is fundamentally about moving your opponent from twenty to zero. Forgetting for a moment about poison counters and [Celestial Convergence](https://web.archive.org/web/20021223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Convergence), the game puts to you a simple task, and offers you any number of ways of accomplishing it. There's The Rush, The Lock, The Big Surprise, The Death of a Thousand Cuts, The Yeoman Rand, and a little something I like to call "The Carpathian," among others. The style in which you win the game is as important as the fact that you win.
+
+</div>
 
 That said, what's really important is the numbers, the numbers, children! Any mage worth his salt will tell you that few things are as satisfying as taking away your opponent's life total a third at a time. If the power and toughness don't sum to more than ten, you're wasting your time. Spare me your efficient weenie beatdown. Spare me your sterile control decks. Send me monsters that shatter the earth as they charge into battle, rending the air with their cries of "RAAAAHHHHH!" When the enemy looks to his hand and starts shuffling cards around with that "How am I supposed to stop THAT?" look on his face, that's what it's all about. I still remember my opponent's reaction the first time I dropped a turn-four [Shivan Wurm](https://web.archive.org/web/20021223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Wurm). New heights of creative cursing were reached that day.
 

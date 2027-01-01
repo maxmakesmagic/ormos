@@ -115,7 +115,11 @@ Readers who just ask "Why didn't you put \[X\] on the list?" will get back a gen
 
 ![](https://i.ormos.uk/ee/9e/ee9e73ce381fb3b295f09177a5462a74288173be259797f286340e6be60d47cc.jpg)
 
+<div class="drop-cap">
+
 This week, we'll close with green, gold, and artifact cards. Then, for the sake of satisfying readers' natural curiosity, I'll select an overall champion. (Though I'd like to point out the list really selects it on its own, based on ratings and weights. It's just happy chance that I agree with my own list!)
+
+</div>
 
 * * *
 

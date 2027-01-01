@@ -148,7 +148,11 @@ associated_pages:
   aliases:
   - /en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-24
 ---
+<div class="drop-cap">
+
 **Host(Voice Over)**: Two hundred and eighty-five cards joined together to partake in the greatest reality show the multiverse of Dominia has ever seen. The goal of the game is simple. Each card starts in the first edition of the game. The card that stays continuously in the base set the longest wins. With twelve years, nine editions and thousands of potential replacement cards, the game is just getting interesting.
+
+</div>
 
 ### “ALPHA”
 

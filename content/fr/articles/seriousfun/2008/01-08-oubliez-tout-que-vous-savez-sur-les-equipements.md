@@ -269,7 +269,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Aujourd’hui, nous vous avons réservé quelque chose qu’on ne voit pas si souvent : une carte qui transforme complètement la manière dont vous pouvez jouer *tout un type de cartes*. Croyez-moi, une fois que vous aurez découvert ce que j’ai à vous offrir, vous ne verrez jamais plus les équipements du même œil. 
+
+</div>
 
 Et pourtant, ils n’étaient déjà *pas mauvais* en multijoueurs avant l’impression du Géant tailleur de pierre. J’ai longtemps été un adepte du gain de points de vie et du piétinement (deux des meilleures capacités de créatures pour le multijoueurs) conférés par le Loxodon Warhammer (Marteau de guerre loxodon), et Mark Rosewater [semble être d’accord avec moi](/en/articles/makingmagic/2007/12-17-seeing-the-forest-for-the-treefolk). Mais qu’est-ce qui rend les cartes d’équipement intéressantes ? Permettez-moi d’analyser brièvement pourquoi elles fonctionnent bien en multijoueurs, car justement, le Géant tailleur de pierre se débarrasse complètement de la plus grande faiblesse des cartes de ce type pour les améliorer encore. 
 

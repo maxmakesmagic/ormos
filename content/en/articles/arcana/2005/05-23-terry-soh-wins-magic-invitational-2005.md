@@ -77,7 +77,11 @@ render_recovery: []
 
 <table><tbody><tr><td><img alt="Terry Soh" src="https://i.ormos.uk/d3/d0/d3d00b4facdccdbf4d8a5068b61e5e411a0d63a51d9794c9534b278e92f494ac.jpg" title="Terry Soh"><br><i>Congratulations Terry Soh!</i></td></tr></tbody></table>
 
+<div class="drop-cap">
+
 Congratulations Terry Soh! You are the [2005 **Magic** Invitational](/en/events/2005/mi05/soh-rides-online-skills-to-victory) winner. Terry vanquished Resident Genius Tsuyoshi Fujita two formats to one in the Finals, defeating the Japanese star in Vanguard Sealed and Standard. 
+
+</div>
 
 Not yet 18 years old, Soh was the R&D pick to attend this event after garnering attention this past year with a couple of Top 8s that were credited to his massive ***Magic** Online* experience. 
 

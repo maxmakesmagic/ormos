@@ -103,7 +103,11 @@ render_recovery:
   - Ore Gorger
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The Kamigawa block features some amazing spirit art. Today we take a look just at the sketch stages, which can be beautiful in their own right. Click the name of each card to see the transition to full color.
+
+</div>
 
 ![](https://i.ormos.uk/80/28/80283b2837e728e50e6c64338a1b6326fd88abeeaf0f17b363730cfa811525c5.jpg)  
  [Orbweaver Kumo](https://web.archive.org/web/20041012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orbweaver+Kumo) art by Dan Scott

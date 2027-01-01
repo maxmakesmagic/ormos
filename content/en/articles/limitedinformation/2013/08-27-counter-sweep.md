@@ -59,7 +59,11 @@ archive_source:
   template: drupal
   sha256: 2046788c8a8ca3b4f2573da06b16a4644700fd3867ca8a863658ffc038a01b93
 ---
+<div class="drop-cap">
+
 Core set Limited has a tendency to shine light on subjects that remain hidden in more complex formats. It's easy for fundamental Limited concepts to get lost in the fray of color fixing, power, and complex interactions. Core set liberates us a bit and lets us concentrate on some basics for a while.
+
+</div>
 
 I like that.
 

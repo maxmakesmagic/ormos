@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ![clockspinning](https://i.ormos.uk/a5/cd/a5cd2684a63bd62315f40306fd398e1cbda6df2bec71bd0f64f78377d954e0aa.jpg)
 
+<div class="drop-cap">
+
 Time is not a kind or merciful force. It marches relentlessly on, uninterested in those whom it tortures and toys with. And it tends to be really, *really* cranky when someone tries to mess with it. You don't have to be Marty McFly to know that the space-time continuum is a tricky thing, and needs to be treated with special care. Otherwise you might end up with the mess of fractures and chaos that is the current state of Dominaria.
+
+</div>
 
 The future is all about possibilities, about hope, and hope is the one commodity Dominaria needs most of all. How much *Future Sight* offers, and whether it's enough, is a matter of speculation. All the characters you know and love have been through the wringer again and again, and *Future Sight* is no exception. However, don't just expect threats from the usual corners, because just when you drop your guard, surprises will come around to shake you up. 
 

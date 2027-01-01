@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Right after I say that the Message Boards don't predict poll results, you all went and proved me wrong:
+
+</div>
 
 <table><tbody></tbody><thead><tr><td colspan="3"><b>Which deck do you want JMS to evolve over the next two weeks? </b></td>&#10;		</tr></thead><tbody><tr><td>Black Clock</td>&#10;			<td>2201</td>&#10;			<td>34.2%</td>&#10;		</tr><tr><td>Blue Clock</td>&#10;			<td>1787</td>&#10;			<td>27.7%</td>&#10;		</tr><tr><td>Green Clock</td>&#10;			<td>1069</td>&#10;			<td>16.6%</td>&#10;		</tr><tr><td>Red Clock</td>&#10;			<td>828</td>&#10;			<td>12.9%</td>&#10;		</tr><tr><td>White Clock</td>&#10;			<td>558</td>&#10;			<td>8.7%</td>&#10;		</tr><tr><td><b>Total</b></td>&#10;			<td><b>6443</b></td>&#10;			<td><b>100.0%</b></td>&#10;		</tr></tbody></table>
 

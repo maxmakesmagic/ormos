@@ -43,7 +43,11 @@ archive_source:
   sha256: f70f0995264e253c100d167167171fce1aaede8bc117c89f2e5825dc0156b780
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Coming into the second day at a disappointing 4-3 Mike Hron and Billy "the hawk" Moreno certainly aren't happy about this pairing. One loss for either of them will put them out of Top 8 contention, but they really won't be that disappointed since rattling off seven straight wins will not be easy in a field such as this.
+
+</div>
 
 Billy has drafted a solid blue-black deck with very little removal, while Mike has a white-red deck splashing blue off of three [Calciform Pools](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Calciform+Pools) (which will also help him get to eight mana so that he can play his *Scourge* of Kher Ridges).
 

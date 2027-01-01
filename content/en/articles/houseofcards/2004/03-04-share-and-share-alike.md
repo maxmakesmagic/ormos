@@ -684,7 +684,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hello, children! Today, we're going to learn about a very special gift that makes everything more fun! Do you know what it is? It's the gift of sharing!
+
+</div>
 
 If you have a teddy bear or a dolly, you can play with it by yourself. But then you would be lonely. Being lonely makes me wear my frowny face. What if you shared the dolly? Then you and your friend can both play with the dolly, and no one is lonely! Hooray! If you share, it will be a lot easier to load the five boxes that contain all your remaining possessions onto the dolly and wheel them into the storage unit. Sharing makes eviction more fun!
 

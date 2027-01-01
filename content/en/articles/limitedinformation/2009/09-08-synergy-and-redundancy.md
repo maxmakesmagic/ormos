@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: e195de924eabec6934a93a247e9998ef4a7e075d493894c7acfb99cc046d83b8
 ---
+<div class="drop-cap">
+
 Some cards combo very well with other cards. An [Arrogant Wurm](https://web.archive.org/web/20090908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrogant+Wurm) goes well with a [Wild Mongrel](https://web.archive.org/web/20090908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel), an [Illusions of Grandeur](https://web.archive.org/web/20090908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusions+of+Grandeur) goes well with a [Donate](https://web.archive.org/web/20090908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Donate), a [Royal Assassin](https://web.archive.org/web/20090908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Royal+Assassin) goes well with a [Blinding Mage](https://web.archive.org/web/20090908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Mage), etc.
+
+</div>
 
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Royal+Assassin"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Royal+Assassin"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Mage"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Blinding+Mage"></a></div></div></td></tr></tbody></table>
 

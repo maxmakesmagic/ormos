@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 For the *Tenth Edition* art for Holy Strength and Unholy Strength, art director Jeremy Jarvis had the idea of commissioning the two pieces as bookends to each other—similar in structure and composition—but with one depicting strength drawn from good, and the other drawn from evil.
+
+</div>
 
 Terese Nielsen was tasked with creating the linked illustrations. Mouse over each sketch below to see the finished piece.
 

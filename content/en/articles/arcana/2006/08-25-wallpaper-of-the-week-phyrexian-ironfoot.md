@@ -87,7 +87,11 @@ render_recovery:
   - Phyrexian Ironfoot
   occurrences: 2
 ---
-T this week's desktop wallpaper is Stephan Martiniere's **[Phyrexian Ironfoot](https://web.archive.org/web/20060825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Ironfoot)** from the *Coldsnap* set. Enjoy.
+<div class="drop-cap">
+
+This week's desktop wallpaper is Stephan Martiniere's **[Phyrexian Ironfoot](https://web.archive.org/web/20060825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Ironfoot)** from the *Coldsnap* set. Enjoy.
+
+</div>
 
 
 

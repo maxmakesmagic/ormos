@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Players of blue the world over have bemoaned the lack of cheap card drawing in their trademark color over the past couple of sets. [Divination](https://web.archive.org/web/20100122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divination) has made the leap to Standard, but nobody seems very happy about two cards for three mana at sorcery speed. [Courier's Capsule](https://web.archive.org/web/20100122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courier%27s+Capsule) lets you make a sorcery speed down payment and then pay your balance at whatever speed you like, but in the end it is still two cards for four mana. [Ior Ruin Expedition](https://web.archive.org/web/20100122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ior+Ruin+Expedition) has been anxiously waiting in the wings for the call-up to 60-card decks but with the arrival of a hot new rookie from *Worldwake* it may never get its chance. Let's take a look at Treasure Hunt.
+
+</div>
 
 ![Treasure Hunt](https://i.ormos.uk/4c/83/4c838b36c72af1c45403d5bcd47b602f38e2cb0053283c36269734ed354d9e0d.jpg)  
 

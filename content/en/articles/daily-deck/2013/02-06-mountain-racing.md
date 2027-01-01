@@ -91,7 +91,11 @@ render_recovery:
   - Searing Spear
   occurrences: 28
 ---
+<div class="drop-cap">
+
 Another deck came out of the first week of *Gatecrash* Standard, this time from Japan's own Tomoharu Saito. Mono-Red decks have been popular over the last few weeks for their blazing fast speed and ability to race the decks with Thragtusk. Tomoharu has added Flinthoof Boar (who gets a huge bonus from the newly released Stomping Ground), and Burning-Tree Emissary for amazingly explosive starts, especially if you can chain multiple Emissarys into each other. 
+
+</div>
 
  ![Boros Reckoner](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Boros%20Reckoner&options=) 
 

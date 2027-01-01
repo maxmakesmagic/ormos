@@ -84,7 +84,11 @@ archive_source:
   sha256: c9931586529b777d4f6036515b35b3070cf0e0916eeb86d5d5e4e64c8d48df92
 render_recovery: []
 ---
+<div class="drop-cap">
+
 What about [Thousand-Year Elixir](https://web.archive.org/web/20080122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thousand-Year+Elixir)?" my emails read. 
+
+</div>
 
 When I [previewed](https://web.archive.org/web/20080122000000/http://magic.wizards.com/en/node/624056) [Stonehewer Giant](https://web.archive.org/web/20080122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stonehewer+Giant)—certainly a potent card—a lot of folks contacted me to let me know I'd obviously missed [Thousand-Year Elixir](https://web.archive.org/web/20080122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thousand-Year+Elixir). But I *hadn't* missed it! I'd thought about using it with [Stonehewer Giant](https://web.archive.org/web/20080122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stonehewer+Giant), and dismissed it... So I'd like to talk about the reasons why [Stonehewer Giant](https://web.archive.org/web/20080122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stonehewer+Giant) and [Thousand-Year Elixir](https://web.archive.org/web/20080122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thousand-Year+Elixir) aren't as easy a fit as you might think, because doing so allows me to talk about two problems that casual deck designers frequently overlook. 
 

@@ -94,7 +94,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The *Eventide* card Soul Reap shows a Kithkin being sucked away to a gruesome death. But what exactly is he being sucked into? The art description has the answer:
+
+</div>
 
 > Color: Black spell  
 > Location: Unimportant  

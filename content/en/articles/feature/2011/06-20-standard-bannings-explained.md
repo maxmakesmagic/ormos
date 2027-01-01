@@ -84,7 +84,11 @@ archive_source:
   sha256: 2de01e170c1ea61ec1f9f1d9c8610ee8e7a7240e7948dbe971d3f9a0fd0d9b22
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Iwould have preferred to go through my entire career as Director of **Magic** R&D without ever having to ban a card in Standard. Sadly, that was not to be. Banning cards in the current Standard environment was a topic my co-workers and I wrestled with for months (you can read Tom LaPille's article [About Jace](/en/articles/latestdevelopments/2011/04-15-about-jace) to see where we were on the matter a few months ago), but recent results have essentially forced our hand.
+
+</div>
 
 ### What Is Banned?
 

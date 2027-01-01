@@ -86,7 +86,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/37/9c/379cd909fada3041687eb90e0b18f626be6a79e21857e116fdceb8fd6cd4766d.jpg)
 
+<div class="drop-cap">
+
 This past weekend was a busy one, chock full of **Magic** events all around the world. As the Pro Tour Qualifier season for Amsterdam winds down the Nationals season is just kicking into full gear. In North America alone there were more than 1800 unique players vying for a precious blue envelope at ten different PTQs across the continent. The lowest reported attendance number was a hearty 100 in the remote reaches of Rochester on Sunday with a staggering high of 297 in Edison, New Jersey the day before. 
+
+</div>
 
 Mike Flores [recounted](/en/articles/top-decks/2010/07-29-early-winners) the various archetypes that did well last weekend—and you can find all the deck lists from the whole PTQ season [here](https://web.archive.org/web/20100730000000/http://archive.wizards.com/magic/magazine/events.aspx?x=mtg/daily/eventcoverage/amsterdam10ptq/welcome)—but I wanted to take a moment to congratulate those who will be flying to Amsterdam to compete, on Hasbro's dime, at the end of this summer. Well done, gentlemen. 
 

@@ -115,7 +115,11 @@ render_recovery:
 > 
 > —*Bull Durham*, 1988
 
+<div class="drop-cap">
+
 How do you measure your Grand Prix success? Talk to a hundred different players and you might very well get a hundred different answers. Players want to just play well. They want to learn something. They want to play against their idols they see play on the Pro Tour. Some want to just make Day Two. Others just want to get into the Top 4 and qualify for the Pro Tour. Few players, if any, can envision emerging from a scrum of more than a thousand other **Magic** players without taking a single loss over eighteen rounds of play.
+
+</div>
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/45/b3/45b367ebdcfdc5a4ce694b990f8a4325352c0f50ea66f4d9de865c327de80e44.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Richard Parker and Reid Duke</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: 3c70e31889dab864cb5f4d9427e7dd933cb5eaf2560cf0410f0525020ca665e4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 *Magic 2010* is out on the street and it sure feels good! It has been almost two years since former co-worker Jake Theis and I first discussed the idea of revamping the core set so that we could make it a yearly occurrence, and after many meetings, playtests, and pitches, I'm so happy for it to be a reality. Adding to my good feelings, all initial indicators are that you, the community, have embraced it. There is still much to learn as we head into the first-ever core set Limited Grand Prix season, but so far I couldn't be happier with how things are going.
+
+</div>
 
 ![](https://i.ormos.uk/16/b0/16b05fbe2c10c00c6af2e32ee3b438669eca43af6abc4720cf559c801603f088.jpg)
 

@@ -167,7 +167,11 @@ render_recovery:
 
 <h3 id="deck1"><img src="https://i.ormos.uk/e0/c0/e0c0cab7eb3c58135ea4dd2db7528d3e97f356b40d0732569fd0d09352f03fa0.jpg" alt="">Aurochs Stampede</h3>
 
+<div class="drop-cap">
+
 The *Ice Age* card [Aurochs](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aurochs) is a creature with trample that, when it attacks, gets a bonus for each other attacking Aurochs. At the time, there was only one question: What other Aurochs? The “Aurochs Stampede” deck finally answers that question, as three new Aurochs show up to really get the herd rumbling.
+
+</div>
 
 Over the first few turns of the game, play cheap creatures like [Tinder Wall](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinder+Wall) and [Orcish Lumberjack](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orcish+Lumberjack). Besides helping you out in combat, they can accelerate your mana. They do so for a price, however, so be sure it’s worth sacrificing a permanent to get a temporary mana boost. Then, starting with the two-mana [Bull Aurochs](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bull+Aurochs), you’ll start calling your cantankerous cattle.
 
@@ -195,7 +199,11 @@ After you have a few games under your belt, you might want to make some adjustme
 
 <h3 id="deck2"><img src="https://i.ormos.uk/d7/17/d717c87ec23d7a27ac5de73e3781e646a793b44f39e32ab2f4a070dd293c797a.jpg" alt="">Beyond The Grave</h3>
 
+<div class="drop-cap">
+
 To a necromancer, death is the most delicious part of life—and when playing the “Beyond the Grave” deck, you’re the necromancer. Don’t hesitate to send your minions to their doom, because each death increases your dark powers. The more corpses you produce, the more zombie fodder you’ll have, and the more spells you’ll return from your graveyard to your hand.
+
+</div>
 
 Early in the game, play defensively. Block and trade your creatures for your opponent’s creatures. Don’t worry, cadavers come in handy later! This deck needs a lot of mana, so just keep your opponent’s strategy in check while playing lands turn after turn. Later in the game, the tide will turn in your favor.
 
@@ -221,7 +229,11 @@ Once you’ve played a bit with this deck, you might want to modify it to your t
 
 <h3 id="deck3"><img src="https://i.ormos.uk/17/a3/17a3687a0397653efd8524d97e42574337e93a5917fb0b7ce709657dce60b3e3.jpg" alt="">Kjeldoran Cunning</h3>
 
+<div class="drop-cap">
+
 The noble Kjeldoran Soldiers have teamed up with the crafty Zuran Wizards to build an army that can outfight and outthink any foes. With the “Kjeldoran Cunning” deck, you’re the general of that army. You’ll need all your wits about you to win the fight.
+
+</div>
 
 In the first few turns of the game, get some Soldiers onto the table. If you see an opportunity to attack, don’t hesitate to do so, but be prepared to stay on defense if necessary. Meanwhile, use any extra mana to play deck manipulation spells to improve both the cards in your hand and the cards you’ll be drawing soon.
 
@@ -249,7 +261,11 @@ After getting a feel for the deck, you might want to customize it. Extra [Field 
 
 <h3 id="deck4"><img src="https://i.ormos.uk/9e/f6/9ef6df8958519be8039cb6f3a61494ba357c456fb9aa4c980408ce296ea8e876.jpg" alt="">Snowscape</h3>
 
+<div class="drop-cap">
+
 Grab your mittens and a shovel, because it's hip-deep in snow in here! With the "Snowscape" deck, you'll harness the powerful magic of the ice to freeze your opponents out. The deck is filled with snow permanents and cards that get more powerful with snow permanents around. Get a few of them working together, and the cold won't be the only reason your opponent will be shivering.
+
+</div>
 
 Early in the game, defense is key, and [Rimebound Dead](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rimebound+Dead) is a fantastic defensive creature. You can spend any color of mana produced by any one of your lands to regenerate it. It won't be too long before your other creatures join the fray, but most of them will be there to hold off any enemy incursions. They'll man the snow fort while your unblockable creatures begin the assault.
 

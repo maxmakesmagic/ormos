@@ -306,7 +306,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 I hope the segment of you that actually got to play in a *Betrayers* prerelease this past weekend enjoyed it. I was planning to have a discussion with my brother (a relatively casual on-again, off-again player) about his experiences with the new set in this article, but because Pittsburgh, Pennsylvania was in the “blizzard zone,” he didn't get to play. Maybe next time.
+
+</div>
 
 The good news is that there will be [supplemental Prerelease events](https://web.archive.org/web/20050314044412/http://www.wizards.com/default.asp?x=events/prereleases/northamerica) at several locations across the Northeast and Midwest this weekend! So if you didn't get to play the first time (heck, even if you did), check the schedule [here](https://web.archive.org/web/20050314044412/http://www.wizards.com/default.asp?x=events/prereleases/northamerica) then head out for a second chance! The ninjas await!
 

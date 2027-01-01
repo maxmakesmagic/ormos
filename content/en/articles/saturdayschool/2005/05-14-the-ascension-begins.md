@@ -87,7 +87,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to **Magic** Rules Manager John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20050514000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20050514000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 The [*Kamigawa* block constructed Pro Tour](/en/articles/event-coverage/undated/szleifer-seizes-sunday-2) is one week behind us, and next weekend is [the *Saviors of Kamigawa* prerelease](https://web.archive.org/web/20050514000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/prereleases). If PT Philadelphia was any indication, the rest of Kamigawa will be populated with a wild array of colorful characters and giant monsters. What new twists does the conclusion of the Kami / Human war bring? Look no further than today's preview for just one such twist. May I present, Sasaya, Orochi Ascendant:
 

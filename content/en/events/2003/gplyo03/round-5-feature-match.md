@@ -90,7 +90,11 @@ Only thing Jeroen wants to say is addressed to Platy:
 
 ### Game 1
 
+<div class="drop-cap">
+
 Mario rolled a lucky number 13 on his D20 and made the choice to start.
+
+</div>
 
 Both players were good to go.
 

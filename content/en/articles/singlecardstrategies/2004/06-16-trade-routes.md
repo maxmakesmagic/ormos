@@ -447,7 +447,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Like so many other **Magic** players, I find that there are certain cards that I just can't get enough of. Your favorite **Magic** cards have a lot in common with your favorite kinds of food. One dish I can't seem to stop ordering is Pad Thai. No matter what, it seems like if I'm in a Thai restaurant, I order Pad Thai, even if someone tries to get me to order something else. On the other end of the spectrum, I can't help it, but I love hot dogs. A good hot dog is just a fantastic guilty pleasure for me. When my favorite hot dog shop in town closed down, “disappointed” was an understatement.
+
+</div>
 
 The **Magic** cards that we like keep bringing us back to them. So of these cards are simply good. There's nothing to feel guilty about. You can show them off to your friends and know that everyone can understand why you like it. Other cards are like chocolate-covered, fried and then frozen Twinkies. You can't be too surprised when people look at you like you just crawled out of an asylum if you tell people you like them.
 

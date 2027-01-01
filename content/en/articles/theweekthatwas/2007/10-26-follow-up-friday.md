@@ -88,7 +88,11 @@ render_recovery: []
 
 <table><thead><tr><th colspan="3"><img src="https://i.ormos.uk/7b/aa/7baa4927e8a94fb8e385a33226655a44a0427602f0f291e9c7cf3426358ccd59.jpg"></th>&#10;		</tr></thead><tbody><tr><td><b>Name</b></td>&#10;			<td><b>Pro Points</b></td>&#10;		</tr><tr><td>1. Tomoharu Saito</td>&#10;			<td>54</td>&#10;		</tr><tr><td>2. Kenji Tsumura</td>&#10;			<td>51</td>&#10;		</tr><tr><td>3. Guillaume Wafo-Tapa</td>&#10;			<td>48</td>&#10;		</tr><tr><td>4. Shingou Kurihara</td>&#10;			<td>46</td>&#10;		</tr><tr><td>5. Paul Cheon</td>&#10;			<td>41</td>&#10;		</tr><tr><td>5. Raphael Levy</td>&#10;			<td>41</td>&#10;		</tr><tr><td>7. Mark Herberholz</td>&#10;			<td>38</td>&#10;		</tr><tr><td>7. Olivier Ruel</td>&#10;			<td>38</td>&#10;		</tr><tr><td>9. Mike Hron</td>&#10;			<td>37</td>&#10;		</tr><tr><td>10. Shuhei Nakamura</td>&#10;			<td>37</td>&#10;		</tr></tbody></table>
 
+<div class="drop-cap">
+
 There is just so much stuff to talk about this week. First off there were two pretty major tournaments last week. The first was the [2007 Magic Invitational](https://web.archive.org/web/20071026000000/https://magic.wizards.com/en/events/coverage/tiago-triumphant) and the other was [Grand Prix–Brisbane](/en/articles/event-coverage/undated/lightfoot-breaks-the-curse-in-brisbane-2). The two tournaments have been intertwined not just because they fell on the same weekend but because of the choices players had to make in order to be at one or the other.
+
+</div>
 
 Tomoharu Saito donned the metaphorical black hat when he chose to attend Brisbane instead of accepting an Invitational berth voted upon by the fans. With only two points between him and second-place Kenji Tsumura in the Player of the Year race, Saito saw the GP as an opportunity to pad the lead over the winner of the Limited Master ballot (since we all know that a person who stops his opponent from passing during his upkeep without paying for a Pact would never skip out on an Invitational berth).
 

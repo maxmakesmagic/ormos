@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Hello and welcome to Jund Week! I'm going to try something new this week and focus on deck evolution. I decided early last week that I wanted to start working on a devour deck for this week's article. I needed a deck that produced absurd creature counts. I've already touched on Jund and that concept [here](/en/articles/buildingonabudget/2008/10-16-sprouting-souls). I've been playing a lot of **Magic** lately, and I've started to see a lot more Elfball decks popping up on **Magic Online**. Elfball has the ability to just barf upwards of twelve creatures onto the board as early as turn three. I really like decks like this and appreciate their extremely high raw power levels. Most Elfball decks look something like this:
+
+</div>
 
 <section class="archive-deck" data-deck id="elfball">
 <h2>Elfball</h2>

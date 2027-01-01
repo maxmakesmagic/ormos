@@ -60,7 +60,11 @@ archive_source:
   sha256: 8ff237d245c8935b56d9e877b3c5b99da67aaefd11347fda5a1f02d5957df0e5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to "On the Mirrodin Site," where we show off some of the recent highlights from the [Mirrodin Site](https://web.archive.org/web/20140223104428/http://www.wizards.com/magic/mirrodin/). Here are the new wallpapers from this week.
+
+</div>
 
 ### Mirran Faction
 

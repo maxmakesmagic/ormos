@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Welcome, laboratorians! It's *Vintage Masters* Week, and that means that today I'll be talking about some of my favorite cards from the set. *Vintage Masters* has a lot of goodies for combo players, many of which are brand new to **Magic Online**. I dug into the set this week and picked out a few cards to build weird decks around.
+
+</div>
 
 ![](https://i.ormos.uk/ec/1d/ec1d4d6589b57c288686c679d74602c5ec74198a87bc78f942b76032cd3fca2b.jpg)
 

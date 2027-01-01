@@ -105,7 +105,11 @@ render_recovery:
 ---
 ### The Two Themes
 
+<div class="drop-cap">
+
 When you play in the [*Fifth Dawn* prerelease](https://web.archive.org/web/20111024231836/http://www.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/prereleases) this weekend, there are a couple themes you should be looking for in your card pool that will help give your deck some coherency—the "many-color" theme and the "cog" theme.
+
+</div>
 
 The many-color theme manifests itself in cards with the Sunburst ability (like the Infused Arrows that Mark previewed [last week](/en/articles/makingmagic/2004/05-10-here-comes-the-sunburst)) and in several other cards, such as the cycle of rare Bringers (as previewed by BDM [two weeks ago](/en/articles/swimmingwithsharks/2004/05-05-color-me-impressed)). In order to make this theme work for you, you'll want have ways to produce more than the usual different kinds of mana in your deck, as these cards get better and better the more different kinds of mana you put into them.
 

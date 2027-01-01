@@ -132,7 +132,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/1a/4f/1a4fc779522a69fd81342ce335653809b8dacdac87317dd1e7b38ce96104af16.jpg)
 
+<div class="drop-cap">
+
 One of the most powerful tools that developers in **Magic** R&D use is playing **Magic**. Every day, developers ask each other to play Future Future League, which is our internal name for the Standard format which has the set currently in development as the most recent legal set. However, **Magic** games include tons of randomness, so we never know exactly what we'll learn when we play. Some cards get played a lot and tuned to a fine edge, while other cards escape notice completely for a while and must be deliberately checked when we realize that we don't know how they play. We do test every card, but some cards have better stories than others. Today I'll be talking about some *Conflux* cards that have interesting stories from their time in the Future Future League.
+
+</div>
 
 ### Volcanic Fallout
 

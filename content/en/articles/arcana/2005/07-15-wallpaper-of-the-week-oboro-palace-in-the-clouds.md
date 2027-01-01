@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Rob Alexander's **Oboro, Palace in the Clouds** from the *Saviors of Kamigawa* set. Enjoy.
+
+</div>
 
   
 

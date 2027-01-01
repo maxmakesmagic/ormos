@@ -79,7 +79,11 @@ render_recovery:
 ---
 **Submit your story to win a trip for two to Pro Tour San Juan!**
 
+<div class="drop-cap">
+
 Do you think you have a great **Magic: The Gathering** story? Wizards of the Coast wants to hear how **Magic** is part of your life today. Tell us a true story about **Magic,** and the most creative, unique, and relevant one will win a trip to Pro Tour–San Juan, May 27-30, 2010.
+
+</div>
 
 The first-place prize includes travel and accommodations for yourself and a friend. A second-place winner will receive travel and accommodations for him- or herself.
 

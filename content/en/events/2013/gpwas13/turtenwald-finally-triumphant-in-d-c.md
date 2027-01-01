@@ -286,7 +286,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 No. 22 Owen Turtenwald has been to a dozen Grand Prix Top 8s and left without a trophy every time—until now. Winning in the same city as his previous best GP finish, Turtenwald took down Jared Boettcher in a tense finals matchup that saw the pro pilot UWR Delver past Sneak and Show and a bevy of highly ranked players in the Top 8. 
+
+</div>
 
 The former player of the year has been so close so many times that it seemed inevitable he would hold the trophy aloft one day. One day turned out to be this day as Turtenwald used a bevy of counterspells, removal, and a certain True-Name Nemesis to fight through a field of nearly 1,700. 
 

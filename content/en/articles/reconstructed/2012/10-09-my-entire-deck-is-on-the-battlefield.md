@@ -269,7 +269,11 @@ render_recovery:
   - Thoughtflare
   occurrences: 383
 ---
+<div class="drop-cap">
+
 If you've ever wanted to flip your deck over, haphazardly spread it across the table, and inform your opponent he or she is dead, then this is the article for you.
+
+</div>
 
 But I'm getting ahead of myself. We can't just skip forward like that. First, let me zap you back in time to the beginning.
 

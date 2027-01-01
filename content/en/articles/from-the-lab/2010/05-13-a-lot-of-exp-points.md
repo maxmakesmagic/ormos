@@ -148,7 +148,11 @@ render_recovery:
   - Vapor Snare
   occurrences: 121
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab! Today I've got a lot of interesting ideas in the various windows of this metaphorical shop for Johnnies and other casual **Magic** players. Of course, after two straight weeks of barren wasteland (non-theme weeks) I'm happy to return to the land of thematic glory, and this week offers one of the most intriguing themes from *Rise of the Eldrazi*: The "levelers."
+
+</div>
 
 No, I don't mean Leveler, the infamous Construct from *Mirrodin*, or even its *Darksteel* counterpart Eater of Days. Although their colorless nature and inflated power and toughness might give them reason to fit in amongst the Eldrazi themselves, I'm speaking of those creatures that bear the new mechanic level up. Apparently inspired by Figure of Destiny (as some designers have pointed out), the only drawback these levelers bring to the table is the amount of mana and time to make them realize their true potential. 
 

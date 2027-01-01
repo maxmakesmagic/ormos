@@ -72,7 +72,11 @@ archive_source:
   sha256: 6fd13ef938f17348fab2b57d2e9c65086e6cef705d41a38b46c2444739116e38
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We have something exciting for you this week in the [*Rise of the Eldrazi* Product Section](https://web.archive.org/web/20100414000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/riseoftheeldrazi). But before we get to the big news, allow us to draw your attention to the new article about Gideon Jura and the *Rise of the Eldrazi* version of Sarkhan Vol. And the puzzle and wallpaper! Those are also cool.
+
+</div>
 
 But there's no denying that the big draw this time out is the **complete Visual Spoiler**. The entire set is ready for viewing. Enjoy!
 

@@ -83,7 +83,11 @@ render_recovery:
   - Teetering Peaks
   occurrences: 2
 ---
+<div class="drop-cap">
+
 As you know, Zendikar is a dangerous place, what with all the deadly perils and traps and whatnot. There are a few cards which demonstrate how the land itself provides dangers to the unwary adventurer.
+
+</div>
 
 Consider Rumbling Aftershocks. Apparently it's set in a part of Zendikar where the slightest tremor can cause giant boulders to plummet down onto helpless passersby.
 

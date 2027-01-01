@@ -60,7 +60,11 @@ archive_source:
   sha256: 26a154b8baa23e253dd4fd2735005970fc27c7cd438ff25f472e060739b69eac
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Dwarves in **Magic** are known for [Dwarven Blastminer](https://web.archive.org/web/20051123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dwarven%2BBlastminer), [Dwarven Vigilantes](https://web.archive.org/web/20051123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dwarven%2BVigilantes) and [Bloodfire Dwarf](https://web.archive.org/web/20051123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bloodfire%2BDwarf), and [Dwarven Recruiter](https://web.archive.org/web/20051123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dwarven%2BRecruiter). But they may be known best for their skills in war, including crafting armor and weapons to pump other creatures.
+
+</div>
 
 Dwarves, with the exception of [Dwarven Strike Force](https://web.archive.org/web/20051123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dwarven+Strike+Force) (and that famous Witch/Inquisitor, Soldier/Deserter, and Pirate/Ninja [Mistform Ultimus](https://web.archive.org/web/20051123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Ultimus)) are generally small creatures, but their skill in weapon- and armorsmithing combined with their fierceness in battle makes them formidable opponents.
 

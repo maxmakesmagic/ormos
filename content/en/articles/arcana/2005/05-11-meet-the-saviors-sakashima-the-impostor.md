@@ -64,6 +64,10 @@ render_recovery: []
 
 [![The Face Behind the Mask by Rei Nakazawa](https://i.ormos.uk/90/aa/90aa37654806a256480b8545b0ec79f5f72b769522b34c0772e332e2e5148f03.jpg)](https://web.archive.org/web/20080511052525/http://www.wizards.com/default.asp?x=magic/sok/sakashima)
 
+<div class="drop-cap">
+
 Ready for the next legend vignette from the upcoming *Saviors of Kamigawa* set? 
+
+</div>
 
 This week's story is "[The Face Behind the Mask](https://web.archive.org/web/20080511052525/http://www.wizards.com/default.asp?x=magic/sok/sakashima)" by Rei Nakazawa, the tale of a rogue so adept in disguise that he forgot his own face. Enjoy!

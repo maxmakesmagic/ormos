@@ -59,7 +59,11 @@ archive_source:
   sha256: 03ead95a2d4c5fa43f15ae0569181e75acebea7793223c4aef1a69826a3e8442
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Eric Fortune's **[Floodchaser](https://web.archive.org/web/20080215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Floodchaser)** from the *Morningtide* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/aa/35/aa3513b2b76fe42c9a80b915574ec3d9c073cd47d99e50f9d7cfb779bd3bf9c9.jpg)
 

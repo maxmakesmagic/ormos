@@ -71,7 +71,11 @@ archive_source:
   sha256: d2660260c6377c447b2e822bb859b1f3a73ace39c57faf2d6ef4901a343fb477
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Chris Rahn's [Demonic Taskmaster](https://web.archive.org/web/20120518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Taskmaster) from the [*Avacyn Restored*](https://web.archive.org/web/20120518000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/avacynrestored) set. Enjoy.
+
+</div>
 
 <table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/80/87/8087f0030c44d4d1d6617d1d9573bdfaf584249de0af27b09f35ba09129d6c95.jpg">&#10;							<img alt="Demonic Taskmaster" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/975_thumb.jpg"></a>&#10;					</td>&#10;					<td> </td>&#10;					<td><div><div><img alt="Demonic Taskmaster" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Demonic+Taskmaster"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 

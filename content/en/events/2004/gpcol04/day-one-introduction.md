@@ -52,7 +52,11 @@ archive_source:
   sha256: 225d3c73f43ab33420b69ecb50e1b701727370b7c8e1822621ff52c4dbfc9589
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Grand Prix Columbus is underway and there are players as far as the eye can see. *Mirrodin*/Darksteel limited has been a record breaking format. First there was the ridiculous attendance in Madrid and now Columbus has shattered the North American record for Grand Prix attendance with a whopping 854 players. (The previous record was 652 in Milwaukee.) Nobody was terribly surprised--after all the Trial last night had over 180 players!
+
+</div>
 
 The event is being organized by Professional Event Services. They have a reputation for running large events and despite the huge turnout they were more than up to the challenge. Things got rolling without a hitch thanks the remarkable staff. PES head honcho Mike Guptil could not be reached for comment. Apparently he was doing the breast stroke through his money in the underground vault.
 

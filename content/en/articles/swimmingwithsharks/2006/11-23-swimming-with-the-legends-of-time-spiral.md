@@ -1035,7 +1035,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 This is an introductory paragraph. This is the opening salvo where I remind you it is "Legends of *Time Spiral* Week" and conform that theme to the Constructed - specifically Standard-centric tournament Spike - themes of the Swimming With Sharks column. The paragraph concludes with our moving to the list of *Time Spiral* and "timeshifted" legends, with the promise of analyzing each for viability in Standard and other Constructed formats.
+
+</div>
 
 **Academy Ruins**  
 

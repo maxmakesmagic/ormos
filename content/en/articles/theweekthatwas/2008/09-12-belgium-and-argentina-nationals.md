@@ -68,7 +68,11 @@ archive_source:
   template: drupal
   sha256: c72814b4fe52a6e5634e3afd01ac32676064b1cad2982001efc98511264ee72f
 ---
+<div class="drop-cap">
+
 Nationals season – that much-ballyhooed first step on the Road to Worlds – is winding down. There are only a smattering of events remaining to be played, including the star-packed Japanese Nationals, in the coming weeks. Now seems as good a time as any to take a look at a handful of recently in-the-books National Championships, the players that will be representing their countries, and the decks they played along the way. 
+
+</div>
 
 Last Thursday Mike Flores brought you the Top 8 decks from Israeli Nationals along with the news that reigning World Champion Uri Peleg had just missed making the National team. It seems like National Championships are a tournament where the hungry new players emerge on top. 
 

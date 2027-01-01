@@ -70,7 +70,11 @@ render_recovery: []
 ---
 ### The Newbie Era – Norritt
 
+<div class="drop-cap">
+
 I started playing **Magic: The Gathering** in 1997. I don't know if it was before 3DRealms started working on Duke Nukem Forever, or after. I was just glad to get out of the year without SkyNet nuking me from orbit.
+
+</div>
 
 Everybody has a story about how they started playing **Magic**, and everybody starts in almost the same place. Just lately there have been an influx of players who picked things up quickly because they played other card games, but back in the day it wasn't like that. Back in the day it was **Magic** or some dry-as-a-bone CCG with a space opera license. 
 

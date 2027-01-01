@@ -82,7 +82,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/43/b6/43b65f28742088645fe93dc8d7a821375e128edcadb2988b02f6b862e21ccd0d.jpg)
 
+<div class="drop-cap">
+
 Momir Vig, the Simic guildmaster, wished to fulfill his guild's ancient purpose - to preserve the health of all Ravnican life-forms. Of course, he was not exactly satisfied with such a mundane goal, so he expanded it out to *improving the biological construction* of all Ravnican beings. Do not be fooled. This is more scary than benevolent. 
+
+</div>
 
 Yes, Vig and his Simic followers do want to make your life better, but they do not feel they need your permission to do so, and they're not asking how you'd like to have it improved. If you are like me (and most self-respecting Ravnicans), you are not exactly comfortable with this sort of doctor/patient relationship. Most of Ravnica's sentient beings are caught up in the hustle and bustle of city life. There's no time for hanging out in a pod-chamber at Novijen, waiting for a sporomantic cell to split and grow you a second pancreas. This is not to say that the Simic do not perform the regular duties of physician or researcher. The injured and infirm often visit the offices of reputable Simic doctors. But for those who are not currently experiencing the trauma of [Clinging Darkness](https://web.archive.org/web/20060419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clinging+Darkness) or burns from a run-in with a [Pyromatics](https://web.archive.org/web/20060419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromatics) display, the Simic are viewed as quacks and mutant-makers. So, except for the mindless Ursapines of the world and the brown-nosed Simic initiates, nobody has time for the Simic and their crazy operations.
 

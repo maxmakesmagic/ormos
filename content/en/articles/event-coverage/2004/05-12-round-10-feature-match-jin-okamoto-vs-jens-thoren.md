@@ -43,7 +43,11 @@ archive_source:
   sha256: e4f11b16ab7698a89ab3bb00b3428299fa9501c7ec8366332e3295c1dfac2f67
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As we enter the first round of *Mirrodin* Block Constructed our first feature article pits two of the format's biggest heavyweights against each other. Last year's Invitational Champion Jens Thoren is piloting everyone's favorite bad boy, Ravager Affinity. On the other side of the table Jin Okamoto is running what may well be that deck's nemesis, the Big Red archetype that took the honors at PT Kobe, sporting heavy hitters like Arc Slogger and [Furnace Dragon](https://web.archive.org/web/20040512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Furnace+Dragon). (As a quick note, we won't be posting decklists for constructed formats until the competitors have finished those formats.)
+
+</div>
 
 ### Game 1
 

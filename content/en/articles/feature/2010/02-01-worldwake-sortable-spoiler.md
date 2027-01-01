@@ -73,7 +73,11 @@ render_recovery: []
 ---
 ![Worldwake](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/wwk_300.jpg)
 
+<div class="drop-cap">
+
 As is our tradition for the Monday after a new set's prerelease events, today we post the full card list for the latest set right here on the front page of **magicthegathering.com**. Here is the sortable spoiler list for *Worldwake* and the complete visual spoiler for the entire set, in each of the nine languages it was printed in! Enjoy! 
+
+</div>
 
 **[Launch the *Worldwake* card list](/en/articles/feature/2010/01-25-worldwake-sortable-spoiler)** 
 

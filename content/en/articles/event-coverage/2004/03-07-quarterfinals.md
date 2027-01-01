@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/5e/69/5e6955383b6307f0546d1f9c3d133f860b16683bba753a1d538e9f424be1b028.jpg)
 
+<div class="drop-cap">
+
 Gabe's deck was not what you would normally qualify as good. He went into mono-black a little too late in *Mirrodin* and other players around him got the same idea. His deck had no [Echoing Decay](https://web.archive.org/web/20040307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Decay), [Chittering Rats](https://web.archive.org/web/20040307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chittering+Rats), or [Grimclaw Bats](https://web.archive.org/web/20040307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grimclaw+Bats) as a result. Gabe always has a smile though and laughed off his misfortune and clowned for the spectators.
+
+</div>
 
 When Chi-Chung mugged for his Top 8 photos Gabe scolded him on how to play to the crowd, "No Peace signs, c'mon!" Chi-Chung gave Gabe's deck a bizarre cut that bordered on a forty-pile shuffle. Gabe chuckled, "Interesting." He mimicked the cut and divided up his opponent's deck as well.
 

@@ -824,7 +824,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 I began working on last week's column two weeks ago with my editor when we were discussing the various players who had won PTQs as potential interview subjects before deciding to audible and getting on board for the Rogue Theme week. There were a couple of names that leapt out at me, including Jason Imperiale.
+
+</div>
 
 Jason is a solid local player who had apparently won the Connecticut PTQ over the Grand Prix–Vancouver weekend with a Dredge list featuring four copies of Bitterblossom in the sideboard. I reached out to the two-time Grand Prix Top 8 competitor to set up an interview. I got a pretty dejected response from Jay, who explained that he actually finished second to an Ideal deck after going undefeated in the Swiss (an error reporting the decklists had led to the confusion over results).
 

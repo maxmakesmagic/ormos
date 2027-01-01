@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Hello all, and welcome back to the Lab. We're smack dab in the middle of the second week of January, and secretly, we're all sick of 2011 already, right? The snow, once delightful (for about twenty minutes tops) is now dreary and depressing, the roads are icy, and winter sicknesses (the most annoyingly harmless of all illnesses) are already spreading like Phyrexian oil.
+
+</div>
 
 Okay, so maybe I'm just a little adverse to winter. Technically, I believe the term is "Seasonal Affective Disorder" which makes sense, since winter always seems to make me SAD, or sometimes even a little MAD (I'm not even going to try to invent a fitting acronym here.) Despite my slight melodrama, I'll be fine. Especially when a new **Magic** set is on the brink of releasing and cheering me up. I guess that's a roundabout way of saying that the first week of glimpses at *Mirrodin Besieged* is on the horizon. Judging by my preview card, the set is Bonkersville, and my card's the mayor.
 

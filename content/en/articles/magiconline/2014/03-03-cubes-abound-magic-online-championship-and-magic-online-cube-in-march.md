@@ -825,7 +825,11 @@ render_recovery:
 
 [Download **Magic Online**](https://web.archive.org/web/20140303000000/https://accounts.onlinegaming.wizards.com/) 
 
+<div class="drop-cap">
+
 The **Magic Online** Championship features sixteen players battling for a share of more than $100,000 USD in cash prizes in the Standard, Modern, Cube Draft, and *Born of the Gods/Theros* Draft formats. Not only will the winner take home a cool $25,000 USD, but he or she will also earn a coveted invitation to the 2014 **Magic** World Championship in December. 
+
+</div>
 
 This **Magic Online** Championship will feature a Cube Draft, and, beginning March 19, we will bring the same Cube that the competitors will be drafting to **Magic Online** so you can enjoy the same experience! 
 

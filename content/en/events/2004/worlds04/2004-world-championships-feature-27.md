@@ -107,7 +107,13 @@ render_recovery:
   - Mistform Ultimus
   occurrences: 59
 ---
-![](https://i.ormos.uk/ea/07/ea07c95a1f3a578dbcd8e4331d39f4b0a0e421fcf54890913e12d6e7c21612d8.jpg) Yesthere are five days of intense Magic competition at Worlds, but that’s not the only event happening this weekend. Friday night, I ran an event that I run at every Pro Tour I attend -- the Question Mark Magic Trivia Game show.
+![](https://i.ormos.uk/ea/07/ea07c95a1f3a578dbcd8e4331d39f4b0a0e421fcf54890913e12d6e7c21612d8.jpg)
+
+<div class="drop-cap">
+
+Yesthere are five days of intense Magic competition at Worlds, but that’s not the only event happening this weekend. Friday night, I ran an event that I run at every Pro Tour I attend -- the Question Mark Magic Trivia Game show.
+
+</div>
 
 Here’s how it works: any team of three or fewer players can enter. There is no entry fee. The game show is then run like a Swiss tournament. Each round, each team is paired against another team. Whoever scores better at the trivia wins the round. Last night we had seven teams, so we played five rounds of Swiss and then cut to a Top 4.
 

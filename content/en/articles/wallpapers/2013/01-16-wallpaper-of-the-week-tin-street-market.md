@@ -63,7 +63,11 @@ archive_source:
   sha256: 1f160f2cc99e0b88199463905265c7d0efbb0eb60c8c5ba7147c87980bcaf83e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Noah Bradley's Tin Street Market from *Gatecrash*. Enjoy.
+
+</div>
 
 We’ve added a new graphic for Twitter headers. It downloads as a zip file as it also includes a new icon template which can be used to go along with this wallpaper.
 

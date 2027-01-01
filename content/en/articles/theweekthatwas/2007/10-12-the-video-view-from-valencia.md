@@ -107,7 +107,11 @@ render_recovery:
 ---
 *Editor's note: Extreme rain and flooding at the event site have forced the cancellation of Day One of Pro Tour-Valencia and all of Friday's side events. The event will be compressed to two days, starting Saturday at 8:45 a.m.* 
 
+<div class="drop-cap">
+
 We are trying something a little different this week at TWTW. I am typing this from Valencia, Spain on the cusp of the final Pro Tour before the 2007 **Magic** World Championships. Normally I would wander around, trying to get a sense of what people are playing, and interview players about the Extended format. Then I noticed my editor was sitting about five feet from me and the video crew that we use for the Tournament Center was separated from us by a precarious divider of pipe and drape. Sounds like the perfect formula for a pregame show...
+
+</div>
 
 The format is Extended and nobody seems quite sure what to expect. The talk for the past few weeks has been about the absurd speed and power of a Dredge-based deck capable of killing on turn two, but on the floor of the Pro Tour during player registration the talk has been about everything else—and I mean everything. While 280 players were fighting in the Last Chance Qualifier for the final remaining slots Thursday night, it seemed like just as many people already invited were grappling with what deck to play. 
 

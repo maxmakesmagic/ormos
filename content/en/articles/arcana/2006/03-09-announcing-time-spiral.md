@@ -68,7 +68,11 @@ archive_source:
   sha256: 943231d94930b41ea0d8ff9ba66676b2d9f816ef803a4b250cdb80676d37e421
 render_recovery: []
 ---
+<div class="drop-cap">
+
 M**agic**'s October 2006 large set, code-named "Snap", is called *Time Spiral*.
+
+</div>
 
   
 

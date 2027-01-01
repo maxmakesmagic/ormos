@@ -71,7 +71,11 @@ archive_source:
   sha256: 355b890db85d20a1b3eb172a397616dff40bb712b2e666422325857e505e6389
 render_recovery: []
 ---
-The*Planar Chaos* Fat Pack (available everywhere that **Magic** cards are sold!) is chock full of goodies from the *Planar Chaos* novel, the Player's Guide, to a twenty-sided life counter, to extra basic lands, to extremely cool card storage boxes with custom art and color dividers.
+<div class="drop-cap">
+
+The *Planar Chaos* Fat Pack (available everywhere that **Magic** cards are sold!) is chock full of goodies from the *Planar Chaos* novel, the Player's Guide, to a twenty-sided life counter, to extra basic lands, to extremely cool card storage boxes with custom art and color dividers.
+
+</div>
 
 ![](https://i.ormos.uk/03/43/0343cb419e519d2fca231429e4c3ad8a3c4309135f0891138783ae18fa1c3553.jpg)\
 *This photo contains an outdated shot of the Player's Guide with Akroma instead of [Serra Sphinx](https://web.archive.org/web/20070327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Sphinx)*

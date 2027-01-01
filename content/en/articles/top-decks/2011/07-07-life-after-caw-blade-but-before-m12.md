@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 8
 ---
+<div class="drop-cap">
+
 Last week Top Decks was devoted to bringing you new ***Magic** 2012* planeswalker Chandra, the Firebrand (and I am very excited about the possibilities she brings with her!)... but this week we are back in the business of discussing the top decks around the planes.
+
+</div>
 
 When last we were on this topic, Caw-Blade (and up-and-coming Caw-Blade inheritor Twin-Blade) was / were at the top of a metagame largely defined by [Jace, the Mind Sculptor](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) and [Stoneforge Mystic](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic). The June 20 bannings brought a close to that chapter in Standard, however, freeing up the format for presumably a Titan invasion, with many pundits predicting a return to the [Primeval Titan](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan)-dominated pre-Paris metagame, with [Valakut, the Molten Pinnacle](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut%2C+the+Molten+Pinnacle) as the Deck to Beat.
 

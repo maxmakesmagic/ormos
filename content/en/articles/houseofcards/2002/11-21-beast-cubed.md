@@ -85,7 +85,11 @@ render_recovery:
   - houseofcards@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Until recently, I actually wasn't conscious of Beast as a creature type. After all, there's no Lord for Beasts like Goblin King is to Goblins, and no card gave particular benefits for using Beasts over other creature types. To me, Beast was just a generic name given to a critter that looked burly and ran on four or more legs.
+
+</div>
 
 Then came *Onslaught.*Ravenous Baloth, Aether Charge, Wirewood Savage, Snarling Undorak, Shaleskin Bruiser, Contested Cliffs, Vitality Charm, Krosan Groundshaker, Spurred Wolverine, and Thunder of Hooves charged onto my dining room table and planted their beastly fists on their beastly hips. Now, like a lot of people, I find it pretty hard to ignore Beasts as a genus (or phylum, or class, or whatever it is that **Magic** creature types are). 
 

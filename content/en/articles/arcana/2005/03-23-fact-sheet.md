@@ -60,7 +60,11 @@ archive_source:
   sha256: adb31efd31b78a129ce44a4e86256f88c7be163a3c4320fdd4916c4c83b29986
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The second set in the [Ravnica Block](/en/articles/arcana/2004/12-16-ravnica-revealed) will be called *Guildpact*.
+
+</div>
 
 <table><tbody><tr><td><b>Set Name</b></td>&#10;			<td><i>Guildpact</i></td>&#10;		</tr><tr><td><b>Block</b></td>&#10;			<td>Set 2 of 3 in the Ravnica Block</td>&#10;		</tr><tr><td><b>Number of Cards</b></td>&#10;			<td>165</td>&#10;		</tr><tr><td><b>Release Date</b></td>&#10;			<td>February 3, 2006</td>&#10;		</tr><tr><td><b>Prerelease Tournaments</b></td>&#10;			<td>January 21, 2006</td>&#10;		</tr><tr><td><b>Previews start<br>&#10;			on magicthegathering.com</b></td>&#10;			<td>January 3, 2006</td>&#10;		</tr><tr><td><b>Design Team</b></td>&#10;			<td>Mike Elliott (lead)<br>&#10;			Aaron Forsythe<br>&#10;			Devin Low<br>&#10;			Brian Schneider</td>&#10;		</tr></tbody></table>
 

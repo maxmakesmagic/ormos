@@ -166,7 +166,11 @@ render_recovery:
   - Grip of Chaos
   occurrences: 133
 ---
+<div class="drop-cap">
+
 Hello everyone, and welcome back to the first From the Lab since a small internet-based explosion hit my mailbox [last week](/en/articles/from-the-lab/2011/01-20-the-ultimate-think-tank). This explosion resulted due to a massive tidal wave of emails, which flooded my inbox. Apparently the synapse-shattering sickness that is Knowledge Pool cannot be contained to just one column.
+
+</div>
 
 ![](https://i.ormos.uk/f7/16/f716a3de61cfe22e3037a0580de89c75b8fc46f6cf3868a37b1a8dc0a2b9004d.jpg)
 

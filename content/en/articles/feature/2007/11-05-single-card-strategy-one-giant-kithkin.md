@@ -910,7 +910,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/9a/78/9a7875c9d743a13dbd53eff3ad1e905227d4629d15c32bf43f0126299f76483e.jpg)
 
+<div class="drop-cap">
+
 The other evening I was watching the awesome *Avatar: The Last Airbender* with my kids when there was a pounding at the front door. When I answered it, who was standing there? 
+
+</div>
 
 "Scott Johns! What are you doing out here in Virginia? Come inside, take a load off."
 

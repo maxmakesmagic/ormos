@@ -78,7 +78,11 @@ render_recovery:
   - Goblin Bushwhacker
   occurrences: 3
 ---
-M ark Tedin is a **Magic** veteran who's still at it, with a [body of work](https://web.archive.org/web/20091112000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22mark+tedin%22%5d) spanning from Alpha clear to *Zendikar* (and beyond?).
+<div class="drop-cap">
+
+Mark Tedin is a **Magic** veteran who's still at it, with a [body of work](https://web.archive.org/web/20091112000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22mark+tedin%22%5d) spanning from Alpha clear to *Zendikar* (and beyond?).
+
+</div>
 
 **Art Description** 
 

@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![Virulent Sliver](https://i.ormos.uk/90/35/9035eddc32c9ec5e1bb379c24c029f91b65668eb9bb72c1c83ae36a38dc08d23.jpg)
 
+<div class="drop-cap">
+
 The semifinals displayed a clash of **Time Spiral** Block Tribes. Lachmann/Van Lunen held fast to the turbo-Sliver strategy they've followed for seven out of eight drafts this weekend, while Kaneko/Taru took the road less traveled by: turbo-*[Thallid](https://web.archive.org/web/20070701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thallid)s*. The Top 4 matches would still be one game each, so each team had to come out swinging. Genki Taru controls the actual [Thallid](https://web.archive.org/web/20070701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thallid)s in his green-white-black deck, while Masami Kaneko supports him with blue-black.
+
+</div>
 
 [Thallid](https://web.archive.org/web/20070701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thallid) players Kaneko and Taru were hoping to stall for the long game, where their [Thallid](https://web.archive.org/web/20070701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thallid)s' natural token generation would create a sea of Saprolings to be sacrificed for all kinds of effects. The [Thallid](https://web.archive.org/web/20070701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thallid)s' Saproling tokens could also provide a ready-made creature base to crank [Sprout Swarm](https://web.archive.org/web/20070701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprout+Swarm) into high gear.
 

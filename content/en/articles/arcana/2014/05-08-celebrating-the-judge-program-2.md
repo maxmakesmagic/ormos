@@ -67,7 +67,11 @@ render_recovery:
   - Force of Will
   occurrences: 2
 ---
+<div class="drop-cap">
+
 In April of this year, we crossed an important milestone for **Magic**. This milestone is something that many players wouldn't realize, at least not directly, and yet it is vitally important. As of April 2014, we have more than 5,000 active judges helping make and keep the **Magic** community awesome! 
+
+</div>
 
 With 5,000 judges around the world, there has never been a better time to join the judge program! Here are a few resources that can help you along the way:
 

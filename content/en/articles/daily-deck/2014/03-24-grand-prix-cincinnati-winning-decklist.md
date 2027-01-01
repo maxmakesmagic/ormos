@@ -94,7 +94,11 @@ render_recovery:
   - Ultimate Price
   occurrences: 30
 ---
+<div class="drop-cap">
+
 Congratulations to Kyle Boggemes, champion of [Grand Prix Cincinnati](/en/events/2014/gpcin14/boggemes-breaks-through-in-bearcat-country)!
+
+</div>
 
   
 

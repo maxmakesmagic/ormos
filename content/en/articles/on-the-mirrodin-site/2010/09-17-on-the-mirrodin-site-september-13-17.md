@@ -50,7 +50,11 @@ archive_source:
   sha256: 3f50851a1afd52772c01a983787a2210ecacdd3bc043a762bb0fe61e11591616
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to "On the Mirrodin Site," where we'll show off some of the week's highlights from the [Mirrodin Site](https://web.archive.org/web/20110110040841/http://www.wizards.com/magic/mirrodin/). This site is going to have a lot of content, so if you fall behind, just stop by here for the scoop.
+
+</div>
 
 ### Card Previews
 

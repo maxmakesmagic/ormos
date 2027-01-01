@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 All this week we're featuring recent successful decks from **Magic Online**. Today's Daily Deck was piloted by tomy\_vercety, who won a PTQ. See more at the ["Draft" article](/en/articles/feature/2012/12-18-booster-draft). 
+
+</div>
 
 If you'd like to compete in a **Magic Online** PTQ as well, [download **Magic Online** today](/en/articles/magiconline/2011/10-17-download-magic-online)!
 

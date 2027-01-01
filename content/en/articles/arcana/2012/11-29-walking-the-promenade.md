@@ -71,7 +71,11 @@ archive_source:
   sha256: 60b4ca2eb5c979a3d7a80afa1554b8904b9f939dbf24b6da4463abf50fe77b73
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This is [Transguild Promenade](https://web.archive.org/web/20121129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transguild+Promenade).
+
+</div>
 
 ![Transguild Promenade](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Transguild+Promenade)
 

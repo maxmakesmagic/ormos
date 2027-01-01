@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 9
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research! We're just a few days away from the *Journey into Nyx* Prerelease. Prereleases are excellent opportunities to meet other players in our local area. We might learn about new and exciting interactions or be given a chance to share our own discoveries with others. Most importantly, the Prerelease is a chance to be among the very first players to play with *Journey into Nyx*. Today, we'll be taking a break from dissecting **Magic Online** metagames to discuss the potential impact *Journey into Nyx* will have on the Standard metagame.
+
+</div>
 
 ![](https://i.ormos.uk/b1/f4/b1f45424771118ce02c052dc9f69eb08385f85a0045d34318dc9d12e4197d9bc.jpg)
 

@@ -71,7 +71,11 @@ render_recovery: []
 
 *4 is a lot of damage for one card.*
 
+<div class="drop-cap">
+
 Almost every time a reasonably costed burn card has been available that could deal 4 damage—especially when able to damage either creatures or players, and most especially as an instant—it has grown up to become a tournament staple. [Flames of the Blood Hand](https://web.archive.org/web/20130418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flames+of+the+Blood+Hand) helped win [a Pro Tour Championship](/en/articles/event-coverage/undated/living-on-heezy-street-2) for Mark Herberholz; so did [Char](https://web.archive.org/web/20130418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Char). And [Flame Javelin](https://web.archive.org/web/20130418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Javelin)? [Flame Javelin](https://web.archive.org/web/20130418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Javelin) was like [Flames of the Blood Hand](https://web.archive.org/web/20130418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flames+of+the+Blood+Hand) and [Char](https://web.archive.org/web/20130418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Char) in that it usually cost three, but as a big 4 haymaker with essentially no drawback but its intense cost... was kinda sorta a six.
+
+</div>
 
 In times past, [Fireblast](https://web.archive.org/web/20130418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireblast) was perhaps the most fearsome instant ever. No card helped players at every level slay more Pro Tour champions. Ever. [Fireblast](https://web.archive.org/web/20130418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireblast) was the special something that helped [Deadguy Red](/en/articles/feature/2009/06-10-deadguy-red) make so very many mages dead.
 

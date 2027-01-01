@@ -69,7 +69,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 I don't read the **Magic** novels, so I don't know the real story of Mikokoro beyond the flavor text of the card. “Seek it for answers. Seek it for healing.” Just a small a part of the flavor text, but somehow I think it evokes a sense of the rest of the card: go here and everyone gets a little bit the wiser. **Magic** has this way of translating knowledge into cards. Take the card [Thirst for Knowledge](https://web.archive.org/web/20050615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thirst+for+Knowledge) – I've always kind of viewed it as wizards monkeying about with technology to see how it works and being all the smarter for it if they take that pocket watch apart. Mikokoro, it seems, is about the journey. Go there and you (as well as everyone around you) know just a wee bit more.
+
+</div>
 
 ![Mikokoro, Center of the Sea](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mikokoro%2C+Center+of+the+Sea)
 

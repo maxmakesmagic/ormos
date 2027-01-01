@@ -95,7 +95,11 @@ render_recovery:
   - Bleiweiss1@cox.net
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Wow, has it been two weeks already since my [last article](https://web.archive.org/web/20030404000000/https://magic.wizards.com/en/articles/archive/top-50-card-drawing-cards-2003-03-21)? Now we've gone from Card Drawing to Nonbasic Land Week here at MagicTheGathering.com, and let me tell you I couldn't be happier about it! After all, one of my favorite card types in **Magic** is land, along with sorcery, instant, creature, artifact, interrupt, and enchantment.
+
+</div>
 
 But seriously, you couldn't have the game of **Magic** without the lands, could you? They give you mana every turn… or they don't. They tap for cool effects… except some tap only for mana. You can only play one a turn… ok, that one sticks give or take [Fastbond](https://web.archive.org/web/20030404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fastbond) and its ilk.
 

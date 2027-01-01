@@ -61,7 +61,11 @@ archive_source:
   sha256: ac7be040524673c0d4d4174716dfb5790ee064cbfe0e7733b7da82a1c853f450
 render_recovery: []
 ---
+<div class="drop-cap">
+
 With every new set members of R&D get to talk about the cards that almost were, or things that were tried on the way to the final product. A few weeks ago, Shawn Main dropped a few playtest cards from *Theros* on my desk.
+
+</div>
 
 Here are a handful of cards that show the early ideas for bestow. The mechanic, at the time, was called dream. While the mechanic is largely unchanged, you'll note on the printed playtest cards that the cards were "Enchantment Creature - Aura X" rather than just "Enchantment Creature - X" as they became.
 

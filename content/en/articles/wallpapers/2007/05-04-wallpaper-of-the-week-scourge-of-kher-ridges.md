@@ -59,7 +59,11 @@ archive_source:
   sha256: 4516c8cb69429cbf89263fa4e8b891ebc53ef525b91d06079852b0199c4fb010
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Daren Bader's **[Scourge of Kher Ridges](https://web.archive.org/web/20070504000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scourge+of+Kher+Ridges)** from the *Future Sight* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/44/03/440349fc97b009a8584528d931cab7cb2277ac1e5250c467493ae356f70da6b4.jpg)
 

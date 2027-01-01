@@ -60,7 +60,11 @@ archive_source:
   sha256: 85f772785b2b65f9202b2c3ba44d00b3017960d8cb33c0f50a552bd3cfbdc987
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Jaime Jones's art from the *Zendikar* Fat Pack. Enjoy.
+
+</div>
 
   
   

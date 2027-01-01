@@ -67,7 +67,11 @@ render_recovery:
   - DailyMTGCast@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Today's episode features Trick and Gavin talking to R&D's latest intern: Gerry Thompson! They talk to him about his background and Pro history, his trip to Wizards, his initial thoughts on arriving, and his thoughts on *Theros*.
+
+</div>
 
 **[Episode 22 - Talking to Gerry T.](https://media.ormos.uk/25/a0/25a0616074665c438f2bae06845ae3cc4bc551008c430cfdeb1d358606d34377.mp3)** - *(19:29)* (8.92 MB)
 

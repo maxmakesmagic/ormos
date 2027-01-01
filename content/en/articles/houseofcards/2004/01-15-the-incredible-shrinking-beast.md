@@ -580,7 +580,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 First the card, then the witty banter:
+
+</div>
 
 ![](https://i.ormos.uk/03/d0/03d0ad4010ecaa7d62925a00a61e65c49b2c12ffbf6cfa3f55c7dda47d5ccb23.jpg)
 

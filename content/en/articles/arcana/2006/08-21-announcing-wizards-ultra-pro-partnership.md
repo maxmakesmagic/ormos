@@ -81,7 +81,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Right now, millions of microbial breakdancers are moonwalking their way between your fingertips and that trackball of yours. The trackball doesn’t mind, but what about your [Breeding Pool](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breeding+Pool)s and draft rares? Frankly, they’re a little grossed out.
+
+</div>
 
 Your Magic cards called. They asked us to help get you some good card sleeves to protect their valuable little faces.
 

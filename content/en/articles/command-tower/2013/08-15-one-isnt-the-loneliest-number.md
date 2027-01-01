@@ -75,7 +75,11 @@ archive_source:
   sha256: 0251f90e7f2bb7932785cff0ba12b010f451cd4e74bfda3ba030a189da4898e4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Commander is a format filled with everything multicolored. Commanders like [Rafiq of the Many](https://web.archive.org/web/20130815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rafiq+of+the+Many), spells like [Breaking & Entering](https://web.archive.org/web/20130815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breaking+%26+Entering), and the scores of lands that produce two (or more) colors of mana are the common fixtures of battlefields everywhere. 
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/ct/ct260_goldcommanders.jpg)  
 

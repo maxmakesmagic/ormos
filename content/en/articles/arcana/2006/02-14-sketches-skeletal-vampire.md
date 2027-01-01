@@ -118,7 +118,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to another edition of [Sketches](https://web.archive.org/web/20080520181337/http://www.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:)! Today we take a look behind the scenes of the creation of the art of the powerful bat-generating flyer from *Guildpact*, **Skeletal Vampire**. But first, some background on the artist, Wayne Reynolds.
+
+</div>
 
 ![Tide of War art by Wayne Reynolds](https://i.ormos.uk/22/d1/22d152b21be36de122d74a5b5c083296ed54d841d75c92ea391758f43ea61375.jpg "Tide of War art by Wayne Reynolds")
 

@@ -92,7 +92,11 @@ archive_source:
   sha256: 8bbfd8f3ae503bf00054f32c05fe6140ecaf196075ad5e1816f59c9a3d84bcda
 render_recovery: []
 ---
-Today'scolumn has all kinds of goodies. First, I've been inspired by an issue that came up as an offshoot of my column two weeks ago ([The Space Between The Notes](https://web.archive.org/web/20080218000000/https://magic.wizards.com/en/node/617641)). Then it's time to talk *Shadowmoor* block as I make my first few comments about what you all can expect for the upcoming two sets. And if that isn't enough, I even have another Talkback where I ask a question to my readers so that I can hear what you have to say. This might not seem like a lot, but trust me, there are thousands of words about to come your way.
+<div class="drop-cap">
+
+Today's column has all kinds of goodies. First, I've been inspired by an issue that came up as an offshoot of my column two weeks ago ([The Space Between The Notes](https://web.archive.org/web/20080218000000/https://magic.wizards.com/en/node/617641)). Then it's time to talk *Shadowmoor* block as I make my first few comments about what you all can expect for the upcoming two sets. And if that isn't enough, I even have another Talkback where I ask a question to my readers so that I can hear what you have to say. This might not seem like a lot, but trust me, there are thousands of words about to come your way.
+
+</div>
 
 ### I Can't Believe I Innovate the Whole Thing
 

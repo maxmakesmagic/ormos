@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 In January, [we announced](https://web.archive.org/web/20140513000000/https://magic.wizards.com/en/node/651256) the Modern Event Deck, which releases at the end of the month (May 30, to be exact)! We have more information about it, including the decklist.
+
+</div>
 
 ![](https://i.ormos.uk/67/99/6799fa3710e18c20dcbb375e10a9f33c7753aed38da030cbfe6a4de9b75974ad.jpg)
 

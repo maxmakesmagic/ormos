@@ -104,7 +104,11 @@ render_recovery:
   - Jackal Pup
   occurrences: 59
 ---
+<div class="drop-cap">
+
 Considered the first real archetype in competitive **Magic**, the "Weissman Deck" was a take-on-all-comers control deck that used all the early power cards. Weissman understood that the strength of broken cards like Mind Twist lay in their ability to dominate an opponent's resources. One Twist destroyed numerous cards. One Moat neutralized an entire ground offensive. This principle, now called card advantage, has influenced tournament-caliber strategies ever since. 
+
+</div>
 
 ### Standard Enters a Vise Age
 

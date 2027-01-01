@@ -71,7 +71,13 @@ render_recovery:
   - Chromatic Sphere
   occurrences: 22
 ---
-![](https://i.ormos.uk/6a/f7/6af72b84a5ecb7dc26f5daa39ad0980ffcdf43534b9417adbf1f319a09836131.jpg) Mr. Ken'ichi Fujita is not just old school- he's ancient. The "Boss" has been playing Magic since before the game had been translated to Japanese, and is still kicking around today, putting up solid finishes in tournaments all the while. He's collected a few Grand Prix trophies and was looking to add a Nationals one to his mantle last year, but he came in ninth on tiebreakers. This time around he's started off at 7-1, and is on his way to taking that extra step towards Sunday. His opponent, Shuuhei Nakamura, is the only player remaining with no losses. Nakamura is another veteran, who has Grand Prix success under his belt, in addition to winning the traditional end of the year tournament in Japan.
+![](https://i.ormos.uk/6a/f7/6af72b84a5ecb7dc26f5daa39ad0980ffcdf43534b9417adbf1f319a09836131.jpg)
+
+<div class="drop-cap">
+
+Mr. Ken'ichi Fujita is not just old school- he's ancient. The "Boss" has been playing Magic since before the game had been translated to Japanese, and is still kicking around today, putting up solid finishes in tournaments all the while. He's collected a few Grand Prix trophies and was looking to add a Nationals one to his mantle last year, but he came in ninth on tiebreakers. This time around he's started off at 7-1, and is on his way to taking that extra step towards Sunday. His opponent, Shuuhei Nakamura, is the only player remaining with no losses. Nakamura is another veteran, who has Grand Prix success under his belt, in addition to winning the traditional end of the year tournament in Japan.
+
+</div>
 
 ### Game 1
 

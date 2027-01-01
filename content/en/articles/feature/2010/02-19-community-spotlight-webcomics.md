@@ -68,7 +68,11 @@ archive_source:
   sha256: 5418937d404a63a09e03e09d4b2e88fee3e224b39562f7e2e2eafd70144ae103
 render_recovery: []
 ---
+<div class="drop-cap">
+
 First, we borrow from the message boards for a clarification from last week: It should also be noted that JudgeCast is offered on MTGCast as well as Mananation. In fact, MTGCast has links to all the podcasts we mentioned. So there you go.
+
+</div>
 
 The letter C! omics! On the web!
 

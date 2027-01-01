@@ -67,7 +67,11 @@ render_recovery: []
 
 * * *
 
+<div class="drop-cap">
+
 With the rest of the potential Player of the Year field needing Yuuya Watanabe to stumble, Eric Froehlich and a key [Putrefy](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrefy) on a 0/5 might have just struck the first blow to bring the Japanese pro back to earth.
+
+</div>
 
 Leading his nearest competitor by four Professional Points, and ahead of Froehlich himself by 12, Watanabe still needs a strong finish to earn his third Player of the Year title. But dropping two quick games to Froehlich was clearly not part of the plan.
 

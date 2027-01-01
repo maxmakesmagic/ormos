@@ -68,7 +68,11 @@ archive_source:
   sha256: cba7257650caab77fb94621694dc70a804c4e4837d28df92ce7fac42f659b197
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Gen Con 2011 is going to be held August 4-7, 2011 in Indianapolis, IN. And a lot of **Magic** is going to go on inside Gen Con. Let's take a look!
+
+</div>
 
 ### Public Events
 

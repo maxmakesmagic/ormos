@@ -89,7 +89,11 @@ render_recovery:
   - Dowsing Shaman
   occurrences: 108
 ---
+<div class="drop-cap">
+
 Sitting under the lights, Rasmus Sibast played against Aaron Brackmann in this quarterfinal of Pro Tour-Prague, the city that has been one of the inspirations for Ravnica. The set draws lots of inspiration from the Eastern European mythology, and much like Eastern Europe after the demise of the Soviet Union, Ravnica block drafting was shaken up by *Dissension*. Both Rasmus Sibast, the Danish national champion, and Aaron Brackmann, German Nationals finalist, have found good footing in this shook-up world of multicolor madness.
+
+</div>
 
 Brackmann was very content with his deck, having drafted green-blue with a red splash. He liked his chances in the match, having Drowsing Shaman with both Seal of Fire and Seal of Doom in his 40 cards, as well as Electrolyze and Steamcore Weird for additional removal. His curve tops out with Gleancrawler, and his mana base is supported by three Silhana Starfletchers.
 

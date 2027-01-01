@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
+<div class="drop-cap">
+
 Hello everyone, and welcome back to Building on a Budget! [Last week](/en/articles/buildingonabudget/2008/02-27-overrunnin-elves), I evolved a deck based around putting large amounts of Elves and Elf tokens into play, and then playing [Overrun](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun). That deck did pretty well for testing, but I wanted the deck to have a little more ‘wow' factor while keeping it able to win games. 
+
+</div>
 
 In the meanwhile, I was attending a Pro Tour Qualifier for Hollywood this past weekend (working, not playing!), and I had some time to chat it up with none other than [Bennie Smith](/en/authors/benniesmith), who many of you know and love from his column on this here website. Bennie and I were brainstorming ideas for Building on a Budget (sorry Bennie, no more [Momentary Blink](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Momentary+Blink) decks for a while, even if they do involve [Merieke Ri Berit](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merieke+Ri+Berit)), when Bennie mentioned that he had once read about a weird Japanese Elf deck that ran [Thousand-Year Elixir](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thousand-Year+Elixir) and [Immaculate Magistrate](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Immaculate+Magistrate)... but that he didn't know anything else about the deck. 
 

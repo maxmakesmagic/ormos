@@ -902,7 +902,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/c2/93/c29383094a1f73370bf327e0dee662b4e24e10af73ddf1a8234de1ac159928a0.jpg)
 
+<div class="drop-cap">
+
 [Champs](https://web.archive.org/web/20050404115849/http://wizards.com/default.asp?x=events/magic/champs) is the first major tournament -- series of tournaments around the world, really -- showcasing a Standard that includes *Champions of Kamigawa*. That means that Champs is your first shot at dueling with the new Legendary Creatures, bashing from the first turn with the Hound of Konda, and summoning the most dangerous [Dragons](https://web.archive.org/web/20041020000000/http://gatherer.wizards.com/default.asp?term=dragon&fields=%7Ctype&format=Allsets&color=All&output=summary&sort=name&first=1) since Rith ruled the sky. You can try out new ideas and add powerful new tools or perfectly fitting new puzzle pieces to your favorite decks. But to be successful, you will have to know what you are up against.
+
+</div>
 
 Standard for Champs this year is essentially *Mirrodin* Block Constructed with two additional inclusions: *Eighth Edition* and *Champions of Kamigawa*. Especially given the caliber of decks that came out of *Mirrodin* Block Constructed, that means that you should prepare for the best decks to come out of the last block first. 
 

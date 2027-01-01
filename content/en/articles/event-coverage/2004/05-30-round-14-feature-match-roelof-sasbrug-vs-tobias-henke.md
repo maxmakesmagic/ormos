@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/2f/2b/2f2b388d7e288dcb9cbef8e95633b7e623dfe3fb7b71e310105739fe213530cc.jpg)
 
+<div class="drop-cap">
+
 After 13 rounds and not much sleep both players need one more win in order to make their first lifetime top 8. Tobias is playing the German affinity deck and Roelof plays Goblins.
+
+</div>
 
 ### Game 1
 

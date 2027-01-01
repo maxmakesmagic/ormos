@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 17
 ---
+<div class="drop-cap">
+
 This week, we aren't only going to do something weird. We're going to do something Weird. Strap yourself in. It's time for some Izzet experimentation! 
+
+</div>
 
   
 ![](https://i.ormos.uk/8a/bf/8abf7b2c533e38ff93845f0159504291f7658e9f30f4f16a04506ba9d46670b5.jpg)

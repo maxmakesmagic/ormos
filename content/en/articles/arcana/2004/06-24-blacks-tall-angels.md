@@ -130,7 +130,11 @@ render_recovery:
   - Desolation Angel
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Sure, sure, the color white is full of angels because white represents justice, virtue and hope, and so do angels -- most of the time. But angels in **Magic** aren't strictly white -- [Platinum Angel](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Angel) is an artifact, [Lightning Angel](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Angel) is tri-color -- and then there's the black angels.
+
+</div>
 
 But [black](/en/articles/makingmagic/2004/02-02-in-the-black) is the perversion of justice and virtue -- it's the color that's out for itself, at the cost of anything that stands in its way. How do angels end up allied with black? Generally it's because they're corrupted by black mana, such as by a powerful black-aligned wizard. 
 

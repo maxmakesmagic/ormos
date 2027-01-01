@@ -60,7 +60,11 @@ archive_source:
   sha256: b19440d940eee5ec69c683c90cc85639d863798aa01b21f77817b60e670e4b7e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The war between the Phyrexians and the Mirrans is [coming to your store](https://web.archive.org/web/20110202000000/http://archive.wizards.com/magic/TCG/Events.aspx?x=mtgcom/events/warleague-mbs) in the form of the War League. Everyone's going to pick a side, and then every match everyone plays will help establish your store as either Phyrexian or Mirran turf. Soon (or possibly already) there's going to be a chart like this up on the wall:
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/638_closeup.jpg)  
 

@@ -50,7 +50,11 @@ archive_source:
   sha256: a807e3d69a0626245cc5e62db41984168afa4b1cefe1df99398cf8232755cab9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to "On the Mirrodin Site," where we show off some of the recent highlights from the [Mirrodin Site](https://web.archive.org/web/20110802053147/http://www.wizards.com/magic/mirrodin/).
+
+</div>
 
 This week, there were two new wallpapers added to the Mirrodin Site. On the Mirran side, Melira makes an appearance in the Forest.
 

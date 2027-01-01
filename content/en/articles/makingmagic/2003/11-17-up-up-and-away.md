@@ -86,7 +86,11 @@ render_recovery: []
 ---
 ![flight](https://i.ormos.uk/69/a3/69a3c505b4bd59940f8d185c6a17e8235b00d4634bde805961c284a16d9433e7.jpg)
 
-Welcometo Flying Week. This week we'll be examining the most basic keyword creature ability. You'll see decks built around fliers, hear about strategy involving fliers and, of course, read an examination of flying design. So, let's not waste any time and get right to it.
+<div class="drop-cap">
+
+Welcome to Flying Week. This week we'll be examining the most basic keyword creature ability. You'll see decks built around fliers, hear about strategy involving fliers and, of course, read an examination of flying design. So, let's not waste any time and get right to it.
+
+</div>
 
 So how was flying designed? Well, as legend has it, Richard Garfield was in his study late one night trying to figure out how to improve **Magic** when a bat flew in through the window. Inspired by the bat... Wait a minute, that wasn't Richard Garfield, that was Bruce Wayne. But seriously, I asked Richard how flying came to being and his story was less serious than the Batman one (something about early **Magic** having creatures that "continuously jumped").
 

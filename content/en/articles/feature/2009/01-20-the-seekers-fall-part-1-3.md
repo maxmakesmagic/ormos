@@ -60,7 +60,11 @@ archive_source:
   sha256: cc01b00c4a3258a8069b45dda4bcfec5b825d3584d7553e56dcb881c4c0e4d83
 render_recovery: []
 ---
+<div class="drop-cap">
+
 [A*gents of Artifice*](/en/articles/arcana/2009/01-05-agents-of-artifice-sneak-preview), the first planeswalker novel, releases on January 27 and that's just one week away. In honor of the event we are pleased to present the first of three web comics featuring Tezzeret, one of the three planeswalkers you'll be able to read about in *Agents of Artifice.*
+
+</div>
 
 So sit back, enjoy Web Comic Tuesday, and we'll see you back here over the following Tuesdays as the story unfolds and the book hits some shelves somewhere near you soon. 
 

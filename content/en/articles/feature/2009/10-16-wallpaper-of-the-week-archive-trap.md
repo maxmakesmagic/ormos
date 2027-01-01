@@ -60,7 +60,11 @@ archive_source:
   sha256: 0f86c8c70b2393d5c1cd238849a02d10d7e9c9f002c9d229027750b2fe4c17a4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Jason Felix's [Archive Trap](https://web.archive.org/web/20091016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archive+Trap) art from *Zendikar*. Enjoy.
+
+</div>
 
 ![Archive Trap](https://i.ormos.uk/48/0c/480cfc10cdb7eaf8aba62868b4c593cbd6b5e6327312d0db9729ba817fd2c54a.jpg)
 

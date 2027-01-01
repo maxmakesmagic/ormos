@@ -71,7 +71,11 @@ archive_source:
   sha256: a02bc1f1829e2610bb034705fe79185f971cd8beb1d21d5240dea5a7469f7f88
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Jason Felix's head-explodingly good [Mind Unbound](https://web.archive.org/web/20110708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Unbound) from the [***Magic** 2012* Core Set](https://web.archive.org/web/20110708000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/magic2012). Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

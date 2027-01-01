@@ -624,7 +624,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 I begin today with two confessions. 
+
+</div>
 
 First, I miscalculated my dates. Because of the Wizards move (and subsequent week-long shutdown of this site), I submitted last week's article two weeks in advance. That article had the kickoff poll for my *Ravnica: City of Guilds* preconstructed deck evolution, an evolution that begins today. The problem? *Ravnica* also makes its online debut today, so I didn't exactly have time to log games for my deck evolution. Oops. Today is still the kickoff of my series, but I've had to modify my usual process as a result of the timing.
 

@@ -88,7 +88,11 @@ archive_source:
   sha256: 1c388dd9e34df35201c42a5502a5d59918ae0dfed20741cf3bc21504a9579bce
 render_recovery: []
 ---
-Welcometo Theme Week Week here at Online Tech! This week, I was supposed to come up with a special novel theme for my column that could conceivably be used as a theme week in the future. I came up with a serious theme about a topic that I find quite captivating: Game Theory Week. As a gamer, I appreciate the solution concepts and problem formulations that game theory offers, especially when applied to the game of Magic.
+<div class="drop-cap">
+
+Welcome to Theme Week Week here at Online Tech! This week, I was supposed to come up with a special novel theme for my column that could conceivably be used as a theme week in the future. I came up with a serious theme about a topic that I find quite captivating: Game Theory Week. As a gamer, I appreciate the solution concepts and problem formulations that game theory offers, especially when applied to the game of Magic.
+
+</div>
 
 ### Game Theory Introduction
 

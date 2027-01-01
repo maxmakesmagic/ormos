@@ -72,7 +72,11 @@ archive_source:
   sha256: 688b55318a345ad19e1cf172f538fa38b581adec397f7a714db00dd988776df4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When you play most of your **Magic** online, the release of new expansions feels like when a great new movie comes out and for whatever reason your friends have all seen it before you. *Fifth Dawn* is live in Standard but on MTGO we're still waiting for our prerelease. Fortunately, as with that great movie, we're now the ones with something new to play with and it's time for our friends to envy us the fun of diving into a new set.
+
+</div>
 
 Yesterday we were finally able to buy our first *Fifth Dawn* packs, and this Thursday the tournaments begin. You can read the detailed announcements [here](https://web.archive.org/web/20040713000000/http://boards1.wizards.com/showthread.php?s=&threadid=264541). The quick version is that release League and Draft starts on Thursday, with Premier Sealed/Draft on Friday. Those who win their Premier events win entry into a Championship tournament on Saturday, July 24th with 6x prizes and no entry fee.
 

@@ -74,7 +74,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/07/8c/078c9e02665f15761017b91abe37c8e0bf78730502d6e04b3fe09ca4ebdca1f1.jpg)
 
+<div class="drop-cap">
+
 This week we present the nominees for [the first MTGO Community Award](/en/articles/onlineandenjoyingit/2004/07-06-power-grab-the-grinning-reiver-demon-by-the-horn). In true award-show tradition, however, I'm going to make you wait a bit. First, a look back at [last week's bug list](/en/articles/onlineandenjoyingit/2004/07-13-fifth-dawn-comes-to-mtgo) and discussion of *Fifth Dawn's* (then) upcoming launch. I checked back in with Alan to see how the *Fifth Dawn* launch went from his end. He was pretty confident about seeing a lower level of bugs than with previous releases, and shared with me the three bugs that were found by Thursday. Two confirmed bugs are:
+
+</div>
 
 *   [Mycosynth Golem](https://web.archive.org/web/20040720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycosynth+Golem) was not giving affinity to cards cast from your library or graveyard (See [Future Sight](https://web.archive.org/web/20040720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Future+Sight) and [Yawgmoth's Agenda](https://web.archive.org/web/20040720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yawgmoth%27s+Agenda), respectively).
 *   [Possessed Portal](https://web.archive.org/web/20040720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Possessed+Portal) was hanging the game if a player had no permanents.

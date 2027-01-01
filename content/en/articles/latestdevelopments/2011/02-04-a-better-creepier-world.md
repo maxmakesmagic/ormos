@@ -105,7 +105,11 @@ render_recovery:
   - Skithiryx
   occurrences: 38
 ---
+<div class="drop-cap">
+
 Erik Lauer recently gave me some wonderful advice about working on sets that get added to existing environments as opposed to being drafted on their own. As always, he said, I should try to make the set as good as possible for itself, but he suggested that I spend some time thinking about my least favorite parts of the previous environment. Every **Magic** developer was once a person who played tons of **Magic**. The things that I'm tired of after developing a large set are probably the same things that will annoy the most dedicated players by the time they've played with that set for three months. Doing things that solve my least favorite aspects about the big set preceding a small set will make those players happy.
+
+</div>
 
 He then blew my mind by telling me that this was the process he used while figuring out what to do with *Mirrodin Besieged*. I was on his development team, and yet I had no idea that this was going on inside his brain. In hindsight, though, it makes perfect sense, and I've put it into my bag of tricks for future development. It also explained the motivation behind several things that Erik did during *Mirrodin Besieged* development that I didn't understand at the time.
 

@@ -78,7 +78,11 @@ render_recovery:
   - Time Walk
   occurrences: 2
 ---
+<div class="drop-cap">
+
 We were looking through these images of the *Alpha* Playtest Cards, and we ran across a few things that were kind of interesting. And then we thought, well, what if we shared them with the world in an Arcana? And here we are now!
+
+</div>
 
 ### Circles of Protection
 

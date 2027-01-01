@@ -72,7 +72,11 @@ render_recovery: []
 
 <h3 id="deck1"><img src="https://i.ormos.uk/ca/e9/cae9925fcf51d80a2c95d827fe7220fdab0011ea476302d0a463b83ce134f0f7.jpg" alt="">Barrage</h3>
 
+<div class="drop-cap">
+
 To win with the Barrage deck, pretend you're the Incredible Hulk after too much coffee: "Hulk mad! Hulk SMASH!" The idea is to deal 20 damage before your opponent knows what's going on. Barrage does this with cheap, fast creatures, and it uses Familiars to make your spells even cheaper.
+
+</div>
 
 You must play everything in your hand as quickly as you can, and attack at every oppotunity - even if it means losing creatures. Use your direct damage spells to get blockers out of the way. Don't be afraid to trade two cards for one if that's what it takes to press the attack. If you let yourself get into a stalemate, you'll probably lose!
 
@@ -100,7 +104,11 @@ What happens if your opponent manages to stop your all-out attack and stall the 
 
 <h3 id="deck2"><img src="https://i.ormos.uk/46/2d/462d3d044e64572dc70970c439ada9ca4055a1909fc09a6b10e1d2bd9618989b.jpg" alt="">Comeback</h3>
 
+<div class="drop-cap">
+
 The Comeback deck uses Gating creatures to bewilder your opponents until its hordes of fliers can swarm them. With subtle card combination and color-changing surprises, this is definitely a thinking mage's deck.
+
+</div>
 
 To take full advantage of the gating mechanic, Comeback includes a lot of creatures with comes-into-play abilities. Here's an example of how they work together: Play Ravenous Rats. Its ability makes your opponent discard a card. Then play Cavern Harpy. When it comes into play, return the Rats to your hand. Play the Rats again... well you get the idea.
 
@@ -128,7 +136,11 @@ Be on the lookout for hidden combos in Comeback. It's fun to see the shock on op
 
 <h3 id="deck3"><img src="https://i.ormos.uk/93/b4/93b4acf10e0dc6638a1683d37c311f714ad12ed70e34427592e548e6648a64ef.jpg" alt="">Domain</h3>
 
+<div class="drop-cap">
+
 A five-color deck without any one land that can produce multiple colors? A deck that's over half lands and land-fetching effects? Can a deck like that work? It can, and the Domain deck is a blast to play!
+
+</div>
 
 Because all the "domain" cards depend on how many basic land types you have in play, this deck focuses on getting at least one of each basic land into play. The best color for solving mana problems is green, so the deck contains more forests than any other basic land. Quirion Trailblazer, Primal Growth, and Harrow are all important for getting basic lands into play. You'll find that playing Harrow can often mean the difference between winning and losing.
 
@@ -156,7 +168,11 @@ To improve the deck, you could take out some creatures and add more Tribal Flame
 
 <h3 id="deck4"><img src="https://i.ormos.uk/0b/a6/0ba6c2aede69cf7beb210002db2dbf2b90bafb6705788669a1196b58f964232c.jpg" alt="">Scout</h3>
 
+<div class="drop-cap">
+
 Scout is a creature deck packed with surprises. It's not the fastest deck you'll ever play, but once you set up, you'll be hard to beat. Scout includes six Battlemages - when you pay their kicker costs, they become utility spells and creatures wrapped into one. Since the deck has so many versatile spells, you'll usually have the answers to problems your opponents try to make for you.
+
+</div>
 
 The Scout deck is primarily green to take advantage of the best mana-fixing cards. Red provides a touch of creature removal, and white tricks can really surprise your opponent. Running three colors allows Scout to include some really powerful multicolored spells, including Fleetfoot Panther and Rith's Charm.
 

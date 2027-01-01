@@ -71,7 +71,11 @@ archive_source:
   sha256: b706c972834c814d99e5cac4ebf0655b904516f4429fa7554be78e2d2db17032
 render_recovery: []
 ---
+<div class="drop-cap">
+
 [Thermopod](https://web.archive.org/web/20060803000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thermopod) is a snow creature, but it super-heats its underside to glide over the ice. [Surging Flame](https://web.archive.org/web/20060803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surging+Flame) depicts an orc shaman surrounded by snow and freezing rain, yet he summons a gout of spiraling flame on his enemies. There is definitely a tension between hot and cold in *Coldsnap*-era Terisiare, with Heidar and his Rimewind wizards at the center of it.
+
+</div>
 
 > *“There are deep, deep places in this world that have long burned hot with little regard for the whitening of the earth's thin skin." —[Sek'Kuar, Deathkeeper](https://web.archive.org/web/20060803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sek%27Kuar%2C+Deathkeeper)*\
 >  ([Deepfire Elemental](https://web.archive.org/web/20060803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deepfire+Elemental))

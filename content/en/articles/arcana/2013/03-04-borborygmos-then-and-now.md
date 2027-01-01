@@ -69,7 +69,11 @@ render_recovery:
   - Alpha Authority
   occurrences: 7
 ---
+<div class="drop-cap">
+
 The Gruul Clans have had the same leader since the original *Ravnica* block. Here's what Borborygmos looked like in his *Guildpact* incarnation:
+
+</div>
 
   
 

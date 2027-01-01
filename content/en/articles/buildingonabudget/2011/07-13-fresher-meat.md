@@ -111,7 +111,11 @@ render_recovery:
   - Chandra's Phoenix
   occurrences: 183
 ---
+<div class="drop-cap">
+
 Prerelease weekend for ***Magic** 2012* has come and gone. The latest core set has a number of new cards worth getting excited about. Today, I'd like to revisit my Fresh Meat deck. My [original Fresh Meat list](/en/articles/buildingonabudget/2011/05-18-fresh-meat) was tuned to deal with the overwhelming amount of Equipment in Standard as a result of Stoneforge Mystic. The deck has an opportunity to make itself much more dedicated now that everyone's (least) favorite two-drop has exited the format.
+
+</div>
 
 ![](https://i.ormos.uk/19/c0/19c07c64dba223fbc14a1341706e2f44b42ca6aa750bbac691baba59f554f47d.jpg)
 

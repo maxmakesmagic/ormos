@@ -1416,7 +1416,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Happy New Year everyone! Since the last time we met, the Limited PTQ format cycled down. This past weekend saw the last Limited PTQs for Geneva and there will not be any more individual Limited PTQs feeding Pro Tours in 2007. After what has seemed like an endless string of 40-card events, Constructed events are finally upon us – and its not just PTQs. Just this coming weekend alone you could play in relevant **Magic** events from Friday night right through to the beginning of the week. 
+
+</div>
 
 ### Friday Night Fights
 

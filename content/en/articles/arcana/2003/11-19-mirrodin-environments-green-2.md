@@ -80,7 +80,11 @@ render_recovery:
   - Tel-Jilad trolls
   occurrences: 7
 ---
+<div class="drop-cap">
+
 Today we take our fifth look behind the scenes of the development of *Mirrodin's* look and feel: the green-aligned environments. See also our looks at [white](/en/articles/arcana/2003/10-01-mirrodin-environments-white), [blue](/en/articles/arcana/2003/10-06-mirrodin-environments-blue), [black](/en/articles/arcana/2003/10-20-mirrodin-environments-black) and [red](/en/articles/arcana/2003/10-30-mirrodin-environments-red).
+
+</div>
 
 Central to the green locations is the Tangle, an enormous, sprawling "forest" made of copper structures. The greenish tint the Tangle bears comes from verdigris (no, not the card Verdigris; it's the crust of copper sulfate or copper chloride that forms on copper after being exposed to air for long periods). The Tangle's inhabitants call this "the Molder" (hence cards like Molder Slug).
 

@@ -201,7 +201,11 @@ render_recovery:
   - Reaper from the Abyss
   occurrences: 315
 ---
+<div class="drop-cap">
+
 Avacyn is back. With her, a holy legion of angels has returned to rekindle the fading flame of humanity. With no time to spare, the light of salvation finally shines upon Innistrad once more.
+
+</div>
 
 Now the roles are reversed—it's the demons who are on the run. [Griselbrand is dead](/en/articles/feature/2012/04-09-angels-rise-and-demons-release), and pure white magic is seeping into every corner of Innistrad. Suddenly, cultists are looking into a profession switch.
 

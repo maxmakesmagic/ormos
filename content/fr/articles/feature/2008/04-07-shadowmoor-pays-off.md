@@ -125,7 +125,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Ca y est, la boucle est bouclée ! On vous l’avait bien dit ! En fait non, nous ne pouvions pas, et pourtant nous en mourions d’envie.
+
+</div>
 
 Tout ce que nous avons si minutieusement mis en place avec *Lorwyn* porte à présent ses fruits dans *Sombrelande*, et on dirait que ça vous plaît, non ? Des terrains endormis s’éveillent, les habitants changent, la brume s’étend sur la contrée, et de terrifiantes bestioles peuvent de nouveau errer librement dans les profondeurs ténébreuses d’une nuit surnaturelle. 
 

@@ -156,7 +156,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 When Kelly, our fabulously fun-focused editor hiding in the shadows behind the site, declared that there was going to be an Adventure Week, I was thrilled. Adventures are part of the shared human experience: wild, outlandish tales that convey a message or lesson (such as the Aesop's fables); engrossing, convoluted journeys of heroes and villains (such as the great Hellenic epics); whimsical, entertaining thirty-minute bits of predicable-yet-comforting scripting that dominate the television interests of children .... Adventures of all shapes and sizes are ever-present in the culture around us.
+
+</div>
 
 ![](https://i.ormos.uk/22/3c/223c080c881a4eed77003f971a46614752a7bf328385cf3a795a5f195e3c2f7d.jpg) 
 

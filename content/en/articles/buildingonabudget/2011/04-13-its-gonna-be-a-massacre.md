@@ -121,7 +121,11 @@ render_recovery:
   - Gideon Jura
   occurrences: 256
 ---
+<div class="drop-cap">
+
 This week, I have a very special treat for budget enthusiasts. I sifted through forum after forum until I found a Standard deck concept that caught my eye. Neon Lights, a forum member on another site, has been talking about a deck called "Lolaphant." Here's the list:
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h2>Neon Lights's Lolaphant</h2>

@@ -76,7 +76,11 @@ archive_source:
   sha256: 96c643b758dc7627a2368cd69febe1cf2e84795064f87212ca51bbe34634c219
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hear that? 
+
+</div>
 
 Can you hear that shattering, screeching sound? That sound, that sounds like a planet-sized ball of scrap iron being shoved with a galactic bulldozer?
 

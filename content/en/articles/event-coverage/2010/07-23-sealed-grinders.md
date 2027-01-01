@@ -42,7 +42,11 @@ archive_source:
   template: drupal
   sha256: fa27ab015cee7809be96a7f18f106bec5ce539af705767d4f8656456e4172fc3
 ---
+<div class="drop-cap">
+
 The Last Chance Qualifiers, or "Grinders" as their affectionately known, are always popular before the National Championships, but that has never been as true as it was yesterday. 42 grinders were run, making the 28 we had last year look like a walk in the park. But were our judges worried? Not in the slightest. With almost military precision, the commandeered a nearby white board and managed the seating of the tournaments flawlessly. Tom LaPille would have been proud.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/aunat10/01_Grinders.jpg)*Level 2 Gareth Pye manages the Grinder events.*  
 

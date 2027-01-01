@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 7
 ---
+<div class="drop-cap">
+
 Regionals is the greatest opportunity to play Standard most of us get all year. Sure, there are Nationals and Worlds where the format is played at a much higher level – but Regionals is the most important and largest Standard event that is open to the public. Most of the people who are reading this article plan on attending, so I will do my best to update you on what are the best decks you might face – or play – out there.
+
+</div>
 
 While theorizing about the best deck is fun, nothing beats actual playtesting. Therefore all deck lists I am going to present to you here are going to be decks that actually qualified for Nationals. There were several Regional championships in Japan on the weekend of April 17-18, and the deck lists I present to you come from that tournament.
 

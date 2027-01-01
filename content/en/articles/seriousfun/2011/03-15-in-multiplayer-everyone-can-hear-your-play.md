@@ -129,7 +129,11 @@ render_recovery:
   - Naturalize
   occurrences: 67
 ---
+<div class="drop-cap">
+
 You may not have noticed (and, really, it's not meant to be noticed in this way), but I've been paying close attention to the things you've been saying. Whether it's on the forums, through email, or even on Twitter (I'm @[the\_stybs](http://twitter.com/the_stybs) on there), it's the words, kind and critical, you share that I've been keying into.
+
+</div>
 
 For example, take last week's living weapon / Equipment challenge, where Petr showed off this gem:
 

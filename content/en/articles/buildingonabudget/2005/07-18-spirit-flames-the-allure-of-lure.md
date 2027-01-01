@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Ironically, I started thinking of some pretty spiffy ways to take [my Spirit Flames deck](/en/articles/buildingonabudget/2005/07-11-spirit-flames-of-kannushi-and-garami) as a Standard deck. I had visions of either making a “board-sweeping” deck with [Pyroclasm](https://web.archive.org/web/20050718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm), [Fecundity](https://web.archive.org/web/20050718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fecundity), Arashi, Jiwari, and my soulshift dudes or an [Ashes of the Fallen](https://web.archive.org/web/20050718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashes+of+the+Fallen) deck with Eternal Witness, [Sakura-Tribe Elder](https://web.archive.org/web/20050718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder), [Viridian Shaman](https://web.archive.org/web/20050718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Shaman) and who knows what else. You all, however, had different ideas:
+
+</div>
 
 <table><tbody></tbody><thead><tr><td colspan="3"><b>What format will JMS's Spirit Flames deck be?</b></td>&#10;		</tr></thead><tbody><tr><td>Kamigawa Block</td>&#10;			<td>4766</td>&#10;			<td>67.9%</td>&#10;		</tr><tr><td>Standard</td>&#10;			<td>2252</td>&#10;			<td>32.1%</td>&#10;		</tr><tr><td><b>Total</b></td>&#10;			<td><b>7018</b></td>&#10;			<td><b>100.0%</b></td>&#10;		</tr></tbody></table>
 

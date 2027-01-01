@@ -67,7 +67,11 @@ render_recovery:
   - Karametra's Acolyte
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Tomorrow, the new [*Theros* Holiday Gift Box](https://web.archive.org/web/20131116165742/http://www.wizards.com/Magic/tcg/productarticle.aspx?x=mtg/tcg/holiday2013giftbox/productinfo) finally arrives on shelves! Pick it up and you can get four *Theros* booster packs and a special premium Karametra's Acolyte.
+
+</div>
 
 ![](https://i.ormos.uk/bb/f1/bbf1a980f0237cb86490167e90665b891cbf14e0819419faf6dc8c327e586e99.jpg) 
 

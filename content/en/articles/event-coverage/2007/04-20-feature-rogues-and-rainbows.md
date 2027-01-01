@@ -50,7 +50,11 @@ render_recovery:
   - Decklist
   occurrences: 7
 ---
+<div class="drop-cap">
+
 Block Constructed by its nature is known for having a smaller card pool. People accept there's a smaller body of cards to choose from than Standard or Legacy. Yet two-set format or not, there are still plenty of surprises. The abundance of multicolored decks is one of those. While people were on the lookout for white weenie or mono-red or blue-black control, the rest of the chromatic permutations were unexpected.
+
+</div>
 
 The reason for all the multihued action comes down to the color-fixing options available to the deckbuilder. The standbys for control decks are [Prismatic Lens](https://web.archive.org/web/20070420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prismatic+Lens) and [Terramorphic Expanse](https://web.archive.org/web/20070420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terramorphic+Expanse). They fix mana fairly well and provide multiple colors just as easy as one. Deckbuilders found with those two cards, as well as the storage lands, control deckbuilding has the ability to go in any color arc they choose. When someone says they got beat by blue-black control, the inevitable question now is "What kind?" Straight blue-black as well as blue-black-red and blue-black-white are all out in force this weekend.
 

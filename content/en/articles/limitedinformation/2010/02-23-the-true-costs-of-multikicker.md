@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 76402f409c0c42434063b308154017c2cb095b6b5d7525db143f82d46ead1ab9
 ---
+<div class="drop-cap">
+
 When do you cast a card with multikicker now, and when do you wait to power it up further?
+
+</div>
 
 If you can wait at no cost, then your choice is clear. You cast your [Horizon Drake](https://web.archive.org/web/20100223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horizon+Drake) on turn three, your [Hedron Rover](https://web.archive.org/web/20100223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hedron+Rover) on turn four, and then finally on turn five you play your 3/3 [Apex Hawks](https://web.archive.org/web/20100223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Apex+Hawks). But what happens if you do have to pay a substantial cost to kick up your spell? And what happens when you only have to pay a marginal cost to get that extra +1/+1 counter?
 

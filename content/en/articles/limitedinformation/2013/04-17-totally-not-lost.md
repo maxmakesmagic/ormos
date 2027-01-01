@@ -68,7 +68,11 @@ archive_source:
   sha256: b4d7d0b66b2edf8b982adb547e5df3403d0700772fbfaee5f0e8c6c14893aa6b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last week, we had an entire cycle of common creatures called Gatekeepers for [our *Dragon's Maze* preview](/en/articles/limitedinformation/2013/04-10-guildgate-go) here on Limited Information. Many of you noted how powerful these creatures are. Theories abound about when to take Gates, when to take Gatekeepers, and how it all may fit together.
+
+</div>
 
 The clues are certainly there. Gates matter. And if Gates matter, then having multiple colors probably matters too. And that's a big part of what we have all been waiting for: a wide-open format where we can brew up our own new color combinations on the fly.
 

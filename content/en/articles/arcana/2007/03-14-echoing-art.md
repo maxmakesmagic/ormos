@@ -71,7 +71,11 @@ archive_source:
   sha256: ff1ad250e3af6bfed364be76b185ef210c167e13e45ba2f5379fe35637fb937b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The *Darksteel* cycle of “echoing” spells each affect all permanents that share a name with their target. The “echoing” title, in this case, doesn’t relate to the *mechanic* echo (of Timbermare fame), but instead to a figurative repetition of the spell’s effect.
+
+</div>
 
 Greg Staples illustrated each of these spells, and each depicts beams of colored light falling down on its multiple targets. Perhaps you’ve felt similar beams of light emptying your board of Saprolings or blowing up all your Ancient Dens…
 

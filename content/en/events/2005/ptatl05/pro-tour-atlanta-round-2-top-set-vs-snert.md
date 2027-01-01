@@ -73,7 +73,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/99/f5/99f59d3e5df92db87e6ba942f06f404255b6923a4c1fafea5ecdec6d5ca4372b.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Dave Williams is so fresh and so clean.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Both of these players have made final tables recently -- Dave Williams at the Bellagio in December, Frank Karsten at the draft table in Nagoya. Williams admitted that this Pro Tour is a bit of a Prerelease for him, as he'd seen no Betrayers of Kamigawa cards prior to this weekend's festivities. Dave's teammates (Bob Maher and Neil Reeves) have also mostly retired from the game, but they are still qualified for the Pro Tour on rating and keep making Day Twos, in spite of the fact that they don't play very much anymore. Karsten's team is the other end of the spectrum, with Ruud Warmenhoven and Bram Snepvangers strong players in the Dutch movement to take over the Magic world.
+
+</div>
 
 ### Game 1
 

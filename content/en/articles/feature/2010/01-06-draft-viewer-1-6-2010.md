@@ -59,7 +59,11 @@ render_recovery:
   - Decklist
   occurrences: 8
 ---
+<div class="drop-cap">
+
 Welcome back to the Draft Viewer! Today we've got another triple-*Zendikar* draft from a Premier Event Top 8. Enjoy!
+
+</div>
 
 [![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/activity/act358_ss.jpg)](https://web.archive.org/web/20100106000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=mtgo828099)
 

@@ -159,7 +159,11 @@ render_recovery:
   - Whispersilk Cloak
   occurrences: 91
 ---
+<div class="drop-cap">
+
 Back when Commander was newly introduced to the world as a whole and its name still referenced Nicol Bolas in some capacity, I caught the bug just like many others. I remember setting up extremely unfair but fun combos with Jhoira and Obliterate or milling out my opponent with Kami of the Crescent Moon. My buddies and I would play pretty frequently in between midterms and summer vacation while in college. One buddy of mine, Mark, had quite the thing for combo decks. He tried to play that archetype in every Constructed format possible and Commander was certainly no exception.
+
+</div>
 
  ![Garza Zol, Plague Queen](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Garza%20Zol,%20Plague%20Queen&options=) 
 

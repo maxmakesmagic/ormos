@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/3a/2a/3a2af7e2f825b9491334877b8de0f70f74980b25225cc6dd24cf4b14049cce51.jpg)
 
+<div class="drop-cap">
+
 Both player made it into day two with a 7-2 record, and both lost their first round this morning which mean they have to win out to top 8. Mueller is with an original archetype, White/Green, while Joebstl is playing the more classic Blue/Green control deck.
+
+</div>
 
 Mueller opened with [Forest](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) and [Wayfarer's Bauble](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wayfarer%27s+Bauble) and Joebstl had his own Bauble but with an [Island](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island). The Bauble allowed the German player to ramp up to a turn three [Creeping Mold](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Creeping+Mold), and then followed with a not very impressive turn four [Viridian Shaman](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Shaman), especially compared to Joebstl's turn four [Solemn Simulacrum](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum). Mueller had another Shaman to get rid of the arifact and was able to get in for two damage but the Austrian played another Solemn who got in the way of one of the elves while Mueller's own Solemn got annulled. After so many trades, the Austrian had more cards and more lands into play thanks to the card advantage provided by his double Solemns draw but Mueller was able to resolve a [Pristine Angel](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pristine+Angel) as Joebstl seemed to be out of gas despite his many extra cards. The game ended a few turns later as all Joebstl could do is try to get rid of the Angel with a [Duplicant](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duplicant).
 

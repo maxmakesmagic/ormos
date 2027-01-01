@@ -184,7 +184,11 @@ render_recovery:
 
 <table><tbody><tr><td>&#10;<div><b>Related Articles</b></div>&#10;<li>&#10;<p>Read Randy Buehler's <a href="/en/articles/latestdevelopments/2004/06-11-here-we-go-again">introduction and ground rules of Selecting <i>Ninth Edition</i></a>.</p>&#10;</li>&#10;<li>&#10;<p>See the power you wielded last time in Aaron Forsythe's <a href="/en/articles/selecting8e/2002/11-25-selecting-eighth-edition-wrapup">wrapup of Selecting <i>Eighth Edition</i></a>.</p>&#10;</li>&#10;<li>&#10;<p>See the final results of this promotion in the <a href="/en/articles/selecting9e/2004/09-20-selecting-ninth-edition-wrap-up">Selecting <i>Ninth Edition</i> Wrapup</a>.</p>&#10;</li>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Welcome to [Selecting *Ninth Edition*](/en/articles/selecting9e), where you get to play the role of R&D developer, art director, and flavor text writer for **Magic**'s next Core Set! You can return to this page each Monday to see what new decisions you get to make, and to check the ongoing results throughout the summer.
+
+</div>
 
 ![Selecting Ninth Edition](https://i.ormos.uk/84/d3/84d35ba2b225c5c85a594772d1ef12fde4ab9be43112e66e6fe9d429bdc809cb.jpg "Selecting Ninth Edition")
 

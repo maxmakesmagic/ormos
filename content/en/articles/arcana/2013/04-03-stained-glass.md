@@ -71,7 +71,11 @@ render_recovery:
   - Fires of Undeath
   occurrences: 5
 ---
+<div class="drop-cap">
+
 The Orzhov love their stained glass; it can be seen on a number of cards from *Gatecrash*, such as the most obvious example: 
+
+</div>
 
 ![](https://i.ormos.uk/87/a9/87a93bd1161b1b2de57b511f34cbba38eafc3e429448c50ca03a08e80424a0bb.jpg)  
 

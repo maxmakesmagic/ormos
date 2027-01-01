@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Today's card is going to make you tingle all over. And I *mean* that. This card is going to do something to you that *no other card has done before*. This card's special, baby. Like the very first time. 
+
+</div>
 
 Aw, heck. Why waste your time with an extended intro? We all know what you came for.
 

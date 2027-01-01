@@ -87,7 +87,11 @@ render_recovery:
   - Sulfur Elemental
   occurrences: 111
 ---
+<div class="drop-cap">
+
 From a reporter's perspective, this is a great quarterfinal matchup. On one side of the table is Michael Bennett, who qualified for Nationals via the final grinder, the "last last chance." Opposite him is Thomas Huteson, who earned his way here by virtue of winning a City Champs event in the first year that program was offered in America. Making Top 8 had to be great for both players; advancing would make the weekend even greater.
+
+</div>
 
 ### Game 1
 

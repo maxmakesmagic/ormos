@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 [Last week](/en/articles/buildingonabudget/2010/06-16-everflowing-etherium) I explored the options available for a Standard deck that abused the power of [Master Transmuter](https://web.archive.org/web/20100623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+Transmuter). This week I'd like to talk about something a bit more mainstream. I spoke on the phone with Gerard Fabiano earlier this week and he told me that he had been winning a bunch of online eight-player tournaments with a deck he put together for fewer than 20 tickets. I wanted to see what all the fuss was about so I put the deck together online and was very impressed by the results.
+
+</div>
 
 Historically, [Howling Mine](https://web.archive.org/web/20100623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howling+Mine) has been a tool utilized by combo decks or decks that tried to force their opponent to play an entirely different game, like Turbo-[Fog](https://web.archive.org/web/20100623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fog). These days, it seems like almost every Standard deck has roughly 20 cards that cost three or more to cast. Many competitive decks have an average converted mana cost over 3.5. This opens up a whole new slew of decks that can actively abuse [Howling Mine](https://web.archive.org/web/20100623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howling+Mine).
 

@@ -97,7 +97,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Figure of Destiny" src="https://i.ormos.uk/7a/0d/7a0d7f06aa833daf183e13fda685460b7cb7beb73ee3ced5adf926270df782d5.jpg"></a></figure>
 
+<div class="drop-cap">
+
 Cool illustrations like the one on Figure of Destiny don't just happen, you know. Here's what Scott M. Fischer was given:
+
+</div>
 
 > **Location:** None  
 > **Action:** This is an abstract piece that depicts a kithkin whose spirit will go on to do great things once he dies. Show an ordinary male kithkin. Looming just above and behind him is his ghostly self, arms spread slightly. Just beyond that is his warrior-spirit self, stronger and more noble, and less "human" -- less distinct facial features -- wielding a sword. Beyond the warrior-spirit self is the Avatar self, a majestic spirit that is grander and more ethereal/abstract than all the rest, wielding a grand ghost-sword. maybe the forms roil in and out of each other...not just stacked figures.  

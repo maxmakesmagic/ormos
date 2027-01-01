@@ -95,7 +95,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 **Hello, and welcome to Magic Academy!** Today we're going to implement last week's [step-by-step method](https://web.archive.org/web/20070310000000/https://magic.wizards.com/en/node/705216) with an actual deck.
+
+</div>
 
 Here's the list, as provided by TrophyHunter in the forums:
 

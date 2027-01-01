@@ -129,7 +129,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Most of the legends in *Time Spiral* are front-and-center, nestled cozily inside the borders of their own card.  
+
+</div>
 
 ![](https://i.ormos.uk/b8/fd/b8fdadced2f94456a61265c0b3a92c1e19b36e15cb3ea54f88f83157de98a505.jpg)
 

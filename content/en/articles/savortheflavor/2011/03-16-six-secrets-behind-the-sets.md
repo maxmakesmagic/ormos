@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 1a78c35117385526a568d750311a97ea41eec64a32f8565e88ae6c576afdee2b
 ---
+<div class="drop-cap">
+
 Card art can provide snapshots of the visual aspects of a setting, *but*. Card names and flavor text can let you in on the language of a world, *but*. Articles can explore the design stories behind the creation of the set, *but.* There's always a "but," because there are always limits to the world detail that rectangular pieces of cardstock are able to communicate, even with the aid of web columnists filling you in every week.
+
+</div>
 
 That means there's always a knowledge gap between what exists behind the game and what we're able to let you in on. There's always more detail in the style guide than we're able to show off, and more stories from behind the scenes than we're able to tell. So let's take some time today to narrow that gap. Today we take a look at some of the tasty tidbits that you may not know about *Scars of Mirrodin* and *Mirrodin Besieged*.
 

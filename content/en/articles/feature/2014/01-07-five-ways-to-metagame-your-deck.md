@@ -98,7 +98,11 @@ render_recovery:
   - Reveillark
   occurrences: 21
 ---
+<div class="drop-cap">
+
 Punches and counterpunches. Juke to the left or juke to the right. End up standing in the correct place and you'll deliver a fatal blow—and end up standing in the wrong place and you'll get thwacked.
+
+</div>
 
 That is the core essence of metagaming.
 

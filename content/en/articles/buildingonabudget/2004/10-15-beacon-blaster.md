@@ -84,7 +84,13 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://i.ormos.uk/4a/69/4a6905cbb72931c93f61226b00fb3040e6541dbfd16236e57a526b965ba3e826.jpg)*Ben 'TBS' Seck, Worlds ‘02*Ah Spirit Week...the week where everyone gets to talk about Spirits.
+![](https://i.ormos.uk/4a/69/4a6905cbb72931c93f61226b00fb3040e6541dbfd16236e57a526b965ba3e826.jpg)*Ben 'TBS' Seck, Worlds ‘02*
+
+<div class="drop-cap">
+
+Ah Spirit Week...the week where everyone gets to talk about Spirits.
+
+</div>
 
 Except me. You see, since this column caters to ***Magic** Online* audiences there are just not enough Spirits for me to work with to make any sort of cool deck. Fear not! Just because we can't play with Spirits doesn't mean that we can't have fun! (And once *Champions* hits ***Magic** Online*, look out!)
 

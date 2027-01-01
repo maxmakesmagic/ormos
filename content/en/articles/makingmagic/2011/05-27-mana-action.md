@@ -71,7 +71,11 @@ archive_source:
 
   
 
+<div class="drop-cap">
+
 Welcome to Mana Week! This week we're going to be talking about the grease that makes the whole game run. For my column today, I thought I would expand upon a comment I made in an article many moons ago (June 5, 2006, to be exact). The article was called [As Good As It Gets](/en/articles/makingmagic/2006/06-05-as-good-as-it-gets), and in it I answered the question "Why is **Magic** such a good game?"
+
+</div>
 
 ![](https://i.ormos.uk/e8/8a/e88a0ca8aacf19314097d5b12270179d5ca1ccd52513050449790b5802655610.jpg)  
 

@@ -126,7 +126,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Bienvenue. Aujourd’hui je vais vous parler de notre [récente modification](https://web.archive.org/web/20080514111411/http://www.wizards.com/default.asp?x=dci/announce/dci20080229a) de la rotation de l’Étendu. Si les tournois ne sont pas votre tasse de thé, n’hésitez pas à sauter cet article et à revenir plus tard.
+
+</div>
 
 <table>&#10;<tbody><tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;                 <b>Quiz rapide</b></td>&#10;<td> </td>&#10;<td><img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td colspan="3">&#10;<table>&#10;<tbody><tr>&#10;<td> Avec l’ancien système de rotation de l’Étendu, combien d’années d’extensions <b>Magic</b> auraient été légales en octobre 2009, quand l’extension au nom de code ‘Live’ deviendra autorisée en jeu ? </td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>
 

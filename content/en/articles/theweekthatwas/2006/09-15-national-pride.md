@@ -1958,7 +1958,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 If the composition of the various National teams is to be any indication, we should be in for a heck of a show at Worlds this year. There has been a consistent thread of quality weaving its way through all of the Nationals rosters that includes three World *Champions* and multiple Pro Tour Top 8 competitors. 
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/35/81/35817ed15edd39eef30dfead3722ceb668f9b76fa4b8c05ef36671809ed748bd.jpg"><br><i>A much-younger Carlos Romão after he became the 2002 World Champion.</i></td></tr></tbody></table>
 

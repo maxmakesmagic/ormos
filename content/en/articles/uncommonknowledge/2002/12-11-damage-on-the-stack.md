@@ -80,7 +80,11 @@ archive_source:
   sha256: 81b1905bd49fdf447209d587905caa524a909161a785a39b2842d84a272a2cfc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 To say that I underestimated the response I'd get to my column "[Thanksgiving in Dominia](/en/articles/uncommonknowledge/2002/11-27-thanksgiving-in-dominia)" is an understatement. Over 150 emails came pouring in from all corners of the world. Some people had just started playing **Magic** this year. Some had only played ***Magic** Online.* Others had been with the game since the Alpha set, while still others began with *Revised Edition,* quit, and then came back. But they all had one thing in common:
+
+</div>
 
 They love the new rules. 
 

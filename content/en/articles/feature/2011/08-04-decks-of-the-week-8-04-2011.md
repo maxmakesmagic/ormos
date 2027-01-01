@@ -60,7 +60,11 @@ archive_source:
   sha256: e23cead8a3e5f6b7b6f06bb16e7f2bf65323ff5ca2f96b20d5ab0baacfd5f43b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Diversity reigns in the Standard format. Eight Top 8s from Pro Tour Qualifiers, a Top 8 from Italy Nationals, and the introduction of ***Magic** 2012* to **Magic Online** feature a variety of archetypes. Sit back, cruise through the lists, and find a deck that suits you for a trip to Friday Night **Magic** this week! 
+
+</div>
 
 *   **Italy National Championship (Standard)**
 

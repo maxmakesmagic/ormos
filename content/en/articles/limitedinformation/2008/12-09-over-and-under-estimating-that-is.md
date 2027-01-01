@@ -687,7 +687,11 @@ render_recovery:
   - Quietus Spike
   occurrences: 1
 ---
+<div class="drop-cap">
+
 In [last week's bonus exercise](/en/articles/limitedinformation/2008/12-02-signal-blessing#bonus) we had just sat down for a Tuesday Night Draft at the local shop. There were some good players in the draft, but there were also some very inexperienced players who we know will need at least a few more drafts before they start drafting powerhouse decks. 
+
+</div>
 
 You open up your first pack and it contains:
 

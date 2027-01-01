@@ -84,7 +84,11 @@ render_recovery: []
 
  
 
+<div class="drop-cap">
+
 By now, we’ve had some time to get to know each other. I know you want to learn and improve at Limited. And you know I love value and [Cloudfin Raptor](https://web.archive.org/web/20140101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudfin+Raptor)s.
+
+</div>
 
 Great.
 

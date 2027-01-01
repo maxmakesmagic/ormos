@@ -77,7 +77,11 @@ archive_source:
 ---
 [![](https://i.ormos.uk/72/29/722993c7a3969a750ba4ad4291fce73c3dc4e0d2799facfdfe661417a9de8f67.jpg)](http://www.comic-con.org/)
 
+<div class="drop-cap">
+
 San Diego Comic-Con is a magical weekend that has grown from its humble beginnings as a comic book convention at the San Diego Concourse to a sprawling pop-culture spectacular that cannot be contained by the shiny San Diego Convention Center. Parking lots become South Park Town Square, the Gaslamp District is besieged by the Lord of the Rings, and 50-foot Spider-man banners drape the sides of hotels. The otherwise fairly conservative town is terraformed into a one-week-only nerdscape that has to be experienced to be believed.
+
+</div>
 
 With so many brands, creators, and personalities vying for attention it is hard to be heard above the din, but when the gang from Wizards was brainstorming for this year's **Magic** panel at the convention, that was exactly what they set out to do. Not that they had to do anything special for a standing-room-only hall when **Magic** Head Designer Mark Rosewater, Director of **Magic** Ramp;D Aaron Forsythe, DCI Program Manager Scott Larabee, Art Director Matt Cavotta, and Senior Brand Manager Mark Purvis sat down to face their fans for a look at the upcoming set and a rare question-and-answer session. For most fans of the game the opportunity to get answers about the game they love directly from these luminaries would be special enough, but something extra special was hidden from view behind each panel participant's seat for a few lucky inquisitors.
 

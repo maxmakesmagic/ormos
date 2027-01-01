@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 So what do you want first? I have news of changes to the **Magic: The Gathering** Premier Event Invitation Policy and a decklist from Norwegian Nationals that is powered by the *Ninth Edition* rotation.
+
+</div>
 
 I am pretty excited about the changes to the Invitation Policy but I sense that a decklist is going to make for the stronger lead-in. This past weekend was the first weekend that National Championships incorporated *Ninth Edition* into the Standard mix. There has been a lot of anticipation about what the loss of [Plow Under](https://web.archive.org/web/20050826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plow+Under) and the addition of [Hypnotic Specter](https://web.archive.org/web/20050826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hypnotic+Specter) would mean for the format. Players have been looking forward to some of the more high-profile National events, such as this weekend's Canadian National Championship and next weekend's headliner, the Japanese National Championship, to gauge the impact of the new base set.
 

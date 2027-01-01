@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Usually, when I sit down to write this column, I have a topic ready to roll. Either Aaron has assigned a theme week, or I've got a clear goal in mind. I hammer it out and stay as close to task as possible, ignoring the chance at long digressions and keying in on the topic of the week. It's a bit like going to a tournament to play **Magic**: you know what you want going in, you perform, and you try to win at all costs. (Whether my columns are Top 8 performances or 0-2 drops is kinda up to you.)
+
+</div>
 
 But this week, I'd like to write this column more in the style that I play **Magic**: casually. It won't be exactly stream of consciousness – that's annoying to read – but it will jostle back and forth a little. About seven different topics are going to play chaos multiplayer in my head, and who knows what will come out on top? We'll find out at about the same time, I expect.
 

@@ -89,7 +89,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 For a time during the creation of *Legions*, blue had this vanilla creature in its list of commons:
+
+</div>
 
 > \[Crag Crab\]  
 >  5U  

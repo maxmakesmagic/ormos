@@ -880,7 +880,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 By the time this week's Swimming with Sharks goes live, you will have [beautifully formatted deck lists](/en/events/2005/phi05ptq/pro-tourphiladelphia-qualifying-season-extended-top-8-decklists-3) organized by PTQ location, but the lists that I work with before the column goes public are a bit rougher. By my count, this week's PTQ Top 8 results go kind of like this:
+
+</div>
 
 <table><tbody><tr><td>RDW</td>&#10;<td>11111111111</td>&#10;</tr>&#10;<tr><td>Goblins</td>&#10;<td>1111111</td>&#10;</tr>&#10;<tr><td>Mind's Desire</td>&#10;<td>111111</td>&#10;</tr>&#10;<tr><td>Aluren</td>&#10;<td>11111</td>&#10;</tr>&#10;<tr><td>The Rock</td>&#10;<td>11111 (1 Red Rock)</td>&#10;</tr>&#10;<tr><td>UW Control</td>&#10;<td>11111 (2 Dempsey, 2 West, 1 Classic)</td>&#10;</tr>&#10;<tr><td>Reanimator </td>&#10;<td>1111</td>&#10;</tr>&#10;<tr><td>Affinity</td>&#10;<td>111</td>&#10;</tr>&#10;<tr><td>Life</td>&#10;<td>11</td>&#10;</tr>&#10;<tr><td>Psychatog</td>&#10;<td>11</td>&#10;</tr>&#10;<tr><td>Academy Rector</td>&#10;<td>1</td>&#10;</tr>&#10;<tr><td>Braids</td>&#10;<td>1</td>&#10;</tr>&#10;<tr><td>Cephalid Brunch</td>&#10;<td>1</td>&#10;</tr>&#10;<tr><td>GAT</td>&#10;<td>1</td>&#10;</tr>&#10;<tr><td>Intruder Alarm</td>&#10;<td>1</td>&#10;</tr>&#10;<tr><td>Seedborn Opp</td>&#10;<td>1</td>&#10;</tr>&#10;<tr><td>White Weenie</td>&#10;<td>1</td>&#10;</tr>&#10;<tr><td>BW Control</td>&#10;<td>1</td>&#10;</tr>&#10;<tr><td>UG Madness</td>&#10;<td>1</td>&#10;</tr>&#10;</tbody></table>
 

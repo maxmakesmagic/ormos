@@ -76,7 +76,11 @@ archive_source:
   sha256: c16536aac9a7c81a3b28614b0619672c79979391a1fc1a1f32e10bcd053fdfa2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 [Silent Departure](https://web.archive.org/web/20120117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silent+Departure) and [Prey Upon](https://web.archive.org/web/20120117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prey+Upon) are two of the best commons in *Innistrad*. Why are these spells so good? Well, there are a lot of little reasons that contribute to the value of these cards. But at the end of the day, they're so impressive because they allow you to generate a real advantage on the board without hindering your development.
+
+</div>
 
 If [Prey Upon](https://web.archive.org/web/20120117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prey+Upon) cost two or three mana to cast its value would diminish significantly, and the same goes for [Silent Departure](https://web.archive.org/web/20120117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silent+Departure). Would [Prey Upon](https://web.archive.org/web/20120117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prey+Upon) still be a playable card if it cost an additional mana, or two, to cast?
 

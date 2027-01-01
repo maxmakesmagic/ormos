@@ -83,7 +83,11 @@ render_recovery:
   - Decklist
   occurrences: 12
 ---
+<div class="drop-cap">
+
 I have been thinking about Goblins quite a bit lately. For years, Goblins were a popular deck archetype despite the fact that they had little impact on the tournament scene. Goblins were often of the Balloon Brigade variety and the occasional Goblin King deck would show up but for the most part the deck was not a feared part of the competitive landscape. In fact while playing in a tournament you probably rooted for your opponent to open against you with a Mountain and a Goblin. 
+
+</div>
 
 Slowly, more competitive goblin cards were added to the tournament mix with each block and it has grown into one of the most dominant archetypes over the past year or so. What with it being red week and all, I figured this would be an excellent opportunity to take a week off from the current metagame and look back at the Year in Goblins.
 

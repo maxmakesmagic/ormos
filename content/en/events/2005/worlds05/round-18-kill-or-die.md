@@ -82,7 +82,11 @@ render_recovery:
   - Decree of Justice
   occurrences: 54
 ---
+<div class="drop-cap">
+
 After three grueling days, it's the final round of individual competition before the cut to the Top 8. Katsuhiro Mori of Japan comes into this round living a nightmare and a dream all at once. After winning his first round this morning he had a lead over the field, likely needing just four points in five rounds to lock in a Top 8 spot. Since then he's lost four times and drawn once in a collapse that, should he miss Top 8 here, would be one of the worst Day Three disasters from any leader in the history of **Magic**'s World Championships.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/53/85/538565d74051ffb635531148ff41a7735a7d15d2bcf332fa253c2edc83583fcf.jpg"></div><div><i>Mori and Postema enter. Only one leaves.</i></div></td></tr></tbody></table>
 

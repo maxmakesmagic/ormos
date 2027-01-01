@@ -798,7 +798,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to the second week of Akroma Month! In case the 352 Akroma-based decks featured last week weren't enough, I'm here to bring you more of the same!
+
+</div>
 
 At least, that was the plan. 
 

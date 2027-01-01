@@ -941,7 +941,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 As I type this, Pro Tour–San Diego is being assembled behind me. The Feature Match area is being constructed, the Pro Player Lounge is being stocked with food and drink, and tables are being pushed together in an unfamiliar square arrangement to accommodate the first-ever Two-Headed Giant Draft Pro Tour. Amid all the chaos, Randy and I managed to record our preview of the big event.
+
+</div>
 
 The players, many coming straight from Montreal, have to put aside thoughts of Block Constructed and focus their energy—and their teammate's energy—on the task of mastering this new and uncharted format. But if you are reading this at home, it is highly likely that you have not tabled your interest in Block Constructed. This is not to say that you will not closely follow all of the goings-on this weekend here in San Diego, but the fact is that you need to qualify for Valencia. 
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: ca56602a366b2873375b2f1562f2f8595cdc5ecf0e54d9369aebc67549e1c3c2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Clock of Omens is one of those cards that I look at with a smile. Some cards tell you exactly what they are meant to do. [Broodstar](https://web.archive.org/web/20040526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Broodstar), for example, tells you to play lots of artifacts so that you can attack. And then there are other cards like [Merfolk Looter](https://web.archive.org/web/20040526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter) that do something simple, but give you a lot of different reasons to play the card. Looter was used by people to put cards in their graveyard for [Living Death](https://web.archive.org/web/20040526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Death), as a discard outlet for the Madness mechanic, and just as a powerful Merfolk. Like [Merfolk Looter](https://web.archive.org/web/20040526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter), [Clock of Omens](https://web.archive.org/web/20040526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clock+of+Omens) is open-ended.
+
+</div>
 
  
 

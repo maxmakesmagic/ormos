@@ -92,7 +92,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Welcome back to the second part of my latest Deck Doctor session! For those who missed part one of the article, or who want a quick refresher, [click here](/en/articles/buildingonabudget/2006/08-07-deck-doctor-sasaya-my-dreams-part-1-of-2). A brief recap: ***Magic** Online* player and forum reader Major Domo submitted the following Sasaya deck for my consideration:
+
+</div>
 
 <section class="archive-deck" data-deck id="sasaya_">
 <h2>Sasaya 1.0</h2>

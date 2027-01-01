@@ -60,7 +60,11 @@ archive_source:
   sha256: 62179e23af6aa266a62e9e25a4ee77e0c5e92b3bde34e6aef04be11a69e7d657
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This is the biweekly audio podcast for DailyMTG.com. Intro music by Bern Menth.
+
+</div>
 
 The Daily MTG Podcast is now on iTunes! You can visit its page [right here](https://itunes.apple.com/us/podcast/daily-m-tg-podcast/id580713916). Or, if you use a different podcast aggregator, you can point it directly at the RSS feed: [http://www.wizards.com/dailymtgpodcast.xml](https://web.archive.org/web/20121211000000/http://www.wizards.com/dailymtgpodcast.xml).
 

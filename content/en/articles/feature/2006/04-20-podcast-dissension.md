@@ -79,7 +79,13 @@ archive_source:
   sha256: ac25cedfc0200ea8e7f8bfe4fa8e7a8ea749c97a4ff0d7c017da27d740527f7c
 render_recovery: []
 ---
-[![Magic Dissension Podcast!](https://i.ormos.uk/6b/05/6b05b5c0379790468e84bdf69e15dfa5acd68fb9ddf8d9edea69ce285092afb0.jpg)](/en/articles/uncategorised/undated/magic-podcast) Hungry for more *Dissension* news and previews? Download the latest Magic: The Gathering podcast to feed your pre-Prerelease pangs. This month, Randy Buehler interviews *Dissension* lead designer Aaron Forsythe and coverage reporter Ted Knutson, and previews a *Dissension* card that has been in the works for more than three years.
+[![Magic Dissension Podcast!](https://i.ormos.uk/6b/05/6b05b5c0379790468e84bdf69e15dfa5acd68fb9ddf8d9edea69ce285092afb0.jpg)](/en/articles/uncategorised/undated/magic-podcast)
+
+<div class="drop-cap">
+
+Hungry for more *Dissension* news and previews? Download the latest Magic: The Gathering podcast to feed your pre-Prerelease pangs. This month, Randy Buehler interviews *Dissension* lead designer Aaron Forsythe and coverage reporter Ted Knutson, and previews a *Dissension* card that has been in the works for more than three years.
+
+</div>
 
 Want to know what Aaron’s favorite *Dissension* card is? Curious about the card that was bumped from common to uncommon thanks to [Wrecking Ball](/en/articles/feature/2006/04-17-advice-and-dissension-a-prerelease-primer)? Will Jonny Magic be returning to the spotlight at Pro Tour-Prague? Download the podcast now to find the answers to all your questions!
 

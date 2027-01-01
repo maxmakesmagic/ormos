@@ -76,7 +76,11 @@ archive_source:
   sha256: 9721c2207d0b7b562cec3e4c700cb9d1cb4aaa8637add58934829bb7133d69ec
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome, ladies and gentlemen. On today's *Jeopardy!* round, your categories are as follows:
+
+</div>
 
 ![](https://i.ormos.uk/51/24/51243239914039bbd41f1f7a37bb403f848756c81c39ea73972459c2bf42b4c3.jpg)  
 

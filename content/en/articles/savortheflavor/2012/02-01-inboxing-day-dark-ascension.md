@@ -76,7 +76,11 @@ archive_source:
   sha256: 6dfe179f7309c196d1ed85d6d4ae4d5fedc2bedac4814c4d81dc97af675675aa
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Now that the *Dark* has begun *Ascension*-ing, it's a prime time to see what the mail zeppelin has brought for us. These questions and letters were sent in via the email link at the bottom of the page, and I'd encourage you to send along your own missives if you haven't. Don't worry if you don't have a well-thought-out question or even, you know, diagrammable subjects and predicates. Just click that link (mine or any of the other columnists') and say hi anyway. The men and women here at **DailyMTG.com** are kind of permanently obsessed with this **Magic** thing, and we want to talk about it with you.
+
+</div>
 
 ![](https://i.ormos.uk/cd/87/cd87f18dd352d09cfeb986f09d3d20bf45ac6fbf86e742610b953e6f3983c6c8.jpg)  
 

@@ -214,7 +214,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 As is customary for the first round of day two I feature the battle between the players with perfect records at the top of the rankings. Today it is Thomas Preyer and Tiago Chan. Thomas Preyer's glory days were back around 2000-2002 when the Austrian player managed three Grand Prix top 8's and finished runner-up at Pro Tour London. Tiago Chan is from Portugal and is a regular fixture on the Grand Prix circuit although as of yet he is still to make a big splash.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/0f/c9/0fc9947c29ad8ae3f474dca7c0245fd2c424aef25add6f46f70185cb7aec906a.jpg"><br><i>Tiago Chan's hands are TOO FAST for the camera</i></td></tr></tbody></table>
 

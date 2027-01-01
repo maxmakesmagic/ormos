@@ -60,7 +60,11 @@ archive_source:
   sha256: e2e76f50bea3e4720b38ba1a2bd2fe47a867071e9c2c43e3c73f68834b8fdd42
 render_recovery: []
 ---
+<div class="drop-cap">
+
 T minus one work- or school-week and counting until this weekend's [*Dissension* release tournaments](/en/articles/feature/2006/04-25-dissension-release-tournament-fact-sheet). Ready to play? [Find a local shop](/en/articles/feature/2006/04-25-dissension-release-tournament-fact-sheet) where you can bust open some *Dissension* packs and finally fight with all ten guilds. It's the release tournament -- all the fun of the prerelease, but with a different promo card. 
+
+</div>
 
 Oh, and this is the card: 
 

@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 As the 2011 season winds its way to the holiday break, we have been catching up with the various title and tournament winners from the last 12 months. The Player of the Year and Rookie of the Year winners led off and were followed last week by the three Pro Tour winners. To close out the original programming for the year, we caught up with **Magic Online** Championship Series winner Reid Duke and World Champion Jun'ya Iyanaga to find out a little more about them, their huge wins in San Francisco, and what their goals look like for the 2012 season.
+
+</div>
 
 Since he first popped up on our radar when he qualified for the MOCS last season, Reid Duke has been elevating his game with some independent tournament series success, two Grand Prix Top 8 appearances, the **Magic Online** Player of the Year title, and—of course—his MOCS title. According to Duke, the experience of playing against the best players in **Magic** has improved nearly every aspect of his game.
 

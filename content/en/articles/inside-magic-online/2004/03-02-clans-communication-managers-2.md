@@ -84,7 +84,11 @@ render_recovery:
 
 ### Last Week's Crash
 
+<div class="drop-cap">
+
 As I mentioned in my announcement about last week's crash, we're going to have to make some adjustments to clan policies.
+
+</div>
 
 The topic of the number of inactive clans in ***Magic** Online* has come up with the team several times in the past. The dev team expressed the need to prune the number of “dead” clans in the system occasionally. Unfortunately, our attention has been focused on other issues and we never got around to deciding exactly what we were going to do about it. That lack of decision caught up with us last Thursday.
 

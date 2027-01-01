@@ -43,7 +43,13 @@ archive_source:
   sha256: 35405f20b3bca402660e6a0475de0fb70ef935dee8dad5a950d69015d62054f6
 render_recovery: []
 ---
-![](https://i.ormos.uk/6b/2f/6b2fb6c11e12ae87079f91d2c063e0cd4b7949a814e058f9be3d27ded520541d.jpg)*Mike Hron and Marijn Lybaert are both competing in their first Pro Tour Top 8.*For many players, the first round of Sunday can be particularly tough. Already exhausted from two long days of play and then trying to sleep through Top 8 nerves, players now have to deal with jitters over big money and a potentially life-changing opportunity, all under bright lights and the weight of scrutiny brought by thousands of spectators. Given all that, the first game of the day is often crucial, because it offers a chance to calm those nerves with the comfort and confidence that comes from starting things off right. That goes double given that each of these players is competing in their first ever Pro Tour Top 8. 
+![](https://i.ormos.uk/6b/2f/6b2fb6c11e12ae87079f91d2c063e0cd4b7949a814e058f9be3d27ded520541d.jpg)*Mike Hron and Marijn Lybaert are both competing in their first Pro Tour Top 8.*
+
+<div class="drop-cap">
+
+For many players, the first round of Sunday can be particularly tough. Already exhausted from two long days of play and then trying to sleep through Top 8 nerves, players now have to deal with jitters over big money and a potentially life-changing opportunity, all under bright lights and the weight of scrutiny brought by thousands of spectators. Given all that, the first game of the day is often crucial, because it offers a chance to calm those nerves with the comfort and confidence that comes from starting things off right. That goes double given that each of these players is competing in their first ever Pro Tour Top 8.
+
+</div>
 
 ### Game 1
 

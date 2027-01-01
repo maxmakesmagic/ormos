@@ -87,7 +87,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to Level Four Judge John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20060325000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20060325000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 Last weekend marked a new era for **Magic**. Two-Headed Giant was played at the Champs level for the first time. Not only was this a huge event for 2HG, it also kicked off the three-part Champs series. Rather than one Standard Champs each year in a given State (Territory, etc.) there will be three - 2HG, Limited, and Standard. Talking the players, the best part of last weekend wasn't the chance at triple-crown glory; it was the fun of playing side-by-side with your buddy. 
 

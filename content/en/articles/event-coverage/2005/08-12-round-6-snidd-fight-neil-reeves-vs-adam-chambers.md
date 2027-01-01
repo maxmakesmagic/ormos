@@ -43,7 +43,11 @@ archive_source:
   sha256: 395e3e2471804fce8b26de483a684ccb1c6749bffe28f5486302953c301e21cb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The last time Neil Reeves was seen at a high-level event he was playing for the Top 8 of last year's U.S. Nationals (he also lost in the Top 8 of the previous year's Nationals). He lost the first game to a deck registration error and then the next game to a [Fireball](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball). Since then, he has nosed around a couple of more Pro Tours and even made the Top 8 of Grand Prix-Austin early after the release of *Champions*. He picked up the 10 points necessary to achieve Level 2 in the Players Club and came to Nationals to try the game on for size again.
+
+</div>
 
 ![](https://i.ormos.uk/5c/b3/5cb3d2872b34ccfb015e9d9af22129de4c8042e2cf153e76afec0ee89ccd62ac.jpg)*The bald head of Neil Reeves looms over Adam Chambers.*
 

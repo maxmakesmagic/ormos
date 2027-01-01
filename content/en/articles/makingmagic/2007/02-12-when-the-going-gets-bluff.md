@@ -94,7 +94,11 @@ render_recovery: []
 ---
 ![Thalakos_Deceiver](https://gatherer.wizards.com/Handlers/Image.ashx?multiverseid=5253&type=card)
 
-Welcometo Bluff Week! No, really. Would I lie to you? Sure, I might playfully mislead you, but outright lying isn't my cup of tea. (Of course I don't drink tea, so even tea isn't my cup of tea.) Today that will change. Not permanently, mind you – just for this column.
+<div class="drop-cap">
+
+Welcome to Bluff Week! No, really. Would I lie to you? Sure, I might playfully mislead you, but outright lying isn't my cup of tea. (Of course I don't drink tea, so even tea isn't my cup of tea.) Today that will change. Not permanently, mind you – just for this column.
+
+</div>
 
 You see, many weeks ago I was approached by Kelly Digges, the editor of **magicthegathering.com,** and asked if I would be okay writing on topic for Bluff Week. With one notable exception (the week I revealed that our April Fool's joke [wasn't so outlandish](/en/articles/makingmagic/2004/04-05-unhinged-or-no)), I've written on topic for every theme week **magicthegathering.com** has ever had, so, as always, I said sure. What was I going to write about? I had no clue.
 

@@ -99,7 +99,11 @@ render_recovery:
   - Pithing Needle
   occurrences: 41
 ---
+<div class="drop-cap">
+
 An attentive reader named Jay pointed me to Kevin Florio's Golgari deck that won a Standard Grand Prix Trial at [Grand Prix Pittsburgh](/en/events/2013/gppit13/parker-makes-proud-return-in-pittsburgh). I'm always on the lookout for something new and exciting, and this is definitely the kind of deck I can get into. 
+
+</div>
 
  ![Sign in Blood](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Sign%20in%20Blood&options=) 
 

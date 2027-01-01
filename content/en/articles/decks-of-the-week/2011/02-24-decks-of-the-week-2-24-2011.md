@@ -50,7 +50,11 @@ archive_source:
   sha256: 755fdf22f42ac9ee77eaf76d19ab8d043e3c24a1083b1292f3e9d134646351aa
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let the deck building begin! *Mirrodin Besieged* went on sale on **Magic Online** last week and now you can see how the new card set is shaping the metagame across multiple formats. You can also check out Extended Pro Tour Qualifiers and premier Limited decks from Grand Prix Denver. 
+
+</div>
 
 *   **Grand Prix Denver**
 

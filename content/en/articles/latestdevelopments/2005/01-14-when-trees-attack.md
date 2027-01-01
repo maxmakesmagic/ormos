@@ -84,7 +84,11 @@ archive_source:
   sha256: 03a1021f1c55e4f17e42332a2a765c8ae9dbf1c8ff6a4340293e12adb96bc8fb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You all thought you were rid of me, but here I am. Aaron is out on vacation, so the weighty responsibility of writing this column has fallen to me. With any luck I'll next be seen writing [Building on a Budget](/en/articles/buildingonabudget), where I'll be talking about the deck Dragon's Gate, which combines [Cryptic Gateway](https://web.archive.org/web/20050114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Gateway) from *Onslaught* with the five dragons from *Champions*.
+
+</div>
 
 But today is not the day for a lengthy introduction.
 

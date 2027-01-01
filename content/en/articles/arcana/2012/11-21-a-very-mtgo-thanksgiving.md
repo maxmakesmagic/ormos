@@ -68,7 +68,11 @@ archive_source:
   sha256: 800e2139b1920e58073efc9dc3488e528d1682c3de914211b92160d220475eff
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Here in the United States, we've got this thing called "Thanksgiving," where we give thanks. Also we take a four-day weekend and eat a lot. You can probably get more information from the Internet. The point is that **Magic Online** is having a special event from Thursday, November 22, through Sunday, November 25! And if you use the beta, we need your feedback! [Let us know what you think](http://www.surveygizmo.com/s3/1079500/MTGO-Wide-Beta-Survey-November-6-2012).
+
+</div>
 
 ### *Masters Edition* Block Sealed
 

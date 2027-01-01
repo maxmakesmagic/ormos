@@ -171,7 +171,11 @@ render_recovery:
   - ask@wizards.com
   occurrences: 2
 ---
+<div class="drop-cap">
+
 In a lair buried deep beneath R&D lies Gleema—whoops, that's the other Mark. In a lair 50 yards from my desk, on the first floor, lined with windows looking out into the parking lot, lies a different lair: the R&D library. Its shelves are lined with dusty copies of RPGs and board games. There are stacks of trade magazines. And there are cabinets containing boxes upon boxes of **Magic** singles, **Duel Masters** singles, **Star Wars** singles… you get the idea. Whenever possible, we in R&D will eschew [the “Hat” proxy cards](/en/articles/latestdevelopments/2004/03-19-a-proxy-mation) in favor of the real deal. Of course, some cards are too valuable to let people like me get their grubby mitts on them. There's a squat little safe tucked away in the corner called the “Black Box.” Inside are Wizards' stores of Black Lotuses (111 at last count), blue Hurricanes, Richard Garfield's personal cards like Fraternal Exaltation, the single duplicate 1996 World Champion card, and other rarities. Luckily for you, my friend Jack Daniels and I were able to “persuade” Bill Rose to tell me the combination. 
+
+</div>
 
 ### This Hand Is Your Hand, This Hand Is My Hand
 

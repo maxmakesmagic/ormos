@@ -107,7 +107,13 @@ render_recovery:
   - Fireball
   occurrences: 68
 ---
-![](https://i.ormos.uk/c1/40/c1405d886a546c410adba69f6205e632e86df9694dd0d741084e758bc5869774.jpg) Gabe Walls was one of the three high profile pros to clinch top 8 at GP Hong Kong. He hails from Indiana. He and a few friends decided to vacation for a week in the far east between PT Kobe and GP Hong Kong. Gabe's most recent good finish was GP Oakland where he lost to the quarterfinals to Dave Humphreys. GP Oakland was the same format as Hong Kong and Gabe seems to have grasped the format better than most. He tries to force white and black. He loves the cheap creatures both colors have to offer. He is a firm believer that Blinding Beam and Chittering Rats are the best two commons in their respective sets.
+![](https://i.ormos.uk/c1/40/c1405d886a546c410adba69f6205e632e86df9694dd0d741084e758bc5869774.jpg)
+
+<div class="drop-cap">
+
+Gabe Walls was one of the three high profile pros to clinch top 8 at GP Hong Kong. He hails from Indiana. He and a few friends decided to vacation for a week in the far east between PT Kobe and GP Hong Kong. Gabe's most recent good finish was GP Oakland where he lost to the quarterfinals to Dave Humphreys. GP Oakland was the same format as Hong Kong and Gabe seems to have grasped the format better than most. He tries to force white and black. He loves the cheap creatures both colors have to offer. He is a firm believer that Blinding Beam and Chittering Rats are the best two commons in their respective sets.
+
+</div>
 
 Gabe's neighbors in this draft were two teammates from Malaysia. Tan Chuen Hwa was on his right and Terry Soh on his left. Gabe opened his first pack and had a tough decision ahead of him. The pack contained Barter and Blood, Myr Incubator, Leonin Scimitar, and Deconstruct. He thought long and hard for what he calls the black gambit but decided to take the better card in Deconstruct. His 2nd pack was rather weak and the only playable cards where Consume Spirit, Tel-Jilad Chosen, and Goblin Charbelcher. He was kicking himself for not taking that Barter and chose to stick to his first pick and took the Chosen. His third pick was between Vulshok Berserker, Pewter Golem, and Tel-Jilad Exile. I could see him shaking his head in disgust as he took Tel-Jilad Exile. The fourth pack gave him a choice between Leonin Den Guard and Pewter Golem…. He slammed down the Pewter Golem realizing no one near him was black. The next couple of picks net him a Leaden Myr over an Irradiate, Consume Spirit over Hematite Golem, a late Slith Bloodletter, Disciple of the Vault, Nim Shrieker, Tooth of Chiss Goria, and a Viridian Joiner. Gabe was not the only one to realize that black was underdrafted and his neighbor on the right decided to take 9th and 10th pick Irradiates away from Gabe and splash them in his UW deck.
 

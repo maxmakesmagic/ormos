@@ -72,7 +72,11 @@ archive_source:
   sha256: 3cb841abdc6efce76b55aa12f4e89aab3c6ff748d124c595039b9a0f786cced3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The curtain has closed on [Pro Tour–Berlin](/en/events/2008/ptber08/lsv-elves-equals-champion), but that doesn't mean the analysis is over. ELVES! dominated the Top 8, but how did it do matchup by matchup? Is there a deck the little green men should fear? Paul Jordan crunched the numbers for all the major archetypes. If you're looking for the hard numbers on what beat what, you won't want to miss it.
+
+</div>
 
 *   [Pro Tour–Berlin Metagame Analysis](/en/articles/feature/2008/11-10-pro-tourberlin-metagame-analysis)
 

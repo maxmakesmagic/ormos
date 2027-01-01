@@ -57,7 +57,11 @@ render_recovery: []
 
 [Chris Fennell vs. Jacob Wilson](/en/events/2014/ptbng14/quarterfinals)
 
+<div class="drop-cap">
+
 Though they share the same colors, the two decks featured in this Quarterfinals match could not be any different. Finland's Anssi Alkio made his way to his first Top 8 on the back of a 9-0-1 record in the Modern rounds of the tournament, choosing to run an updated version of U/R Twin, a very potent combo deck capable of an immense amount of disruption, as well as the potential for an explosive final turn. Opposite him is Lee Shi Tian from Hong Kong playing an innovative UR [Blood Moon](https://web.archive.org/web/20140222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)-based control deck called Blue Moon. The deck is designed to take advantage of most Modern decks' reliance on nonbasic lands for their mana base.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/ptbng14/qf_alkio_lee.jpg)
 

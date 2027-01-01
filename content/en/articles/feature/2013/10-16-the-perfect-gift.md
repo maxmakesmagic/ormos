@@ -84,7 +84,11 @@ archive_source:
   sha256: 52c655cc85df1a90d6c210fce0c141c93881eaffc68a980dd53403a28371c438
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The gilded dome of Earl Bartolotti's grand ballroom was famed for its perfect acoustic properties. Beneath it danced and swirled dozens of the High City's lesser nobility. For those on the edges of the aristocracy, the Earl's Spring Gala was the event of the year—a place where alliances were made and broken, business deals sealed, marriages and affairs arranged, and gossip flowed even more freely than the wine.
+
+</div>
 
 But amid all the joyous revelers, Lord Zangari fumed, and he drank, and he seethed.
 

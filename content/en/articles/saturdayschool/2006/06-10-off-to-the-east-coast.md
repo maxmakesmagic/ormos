@@ -95,7 +95,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to Level Four Judge John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20060610000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20060610000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 Last weekend saw three Grand Prix being run as simultaneously as time zones would allow. Torino, Toronto, and Kuala Lumpur all hosted hundreds of players battling to get golden tickets to Kobe, Japan. Next weekend is Pro Tour--Charleston looming large with *Ravnica* Block Constructed on the horizon, but first we have questions to answer.
 

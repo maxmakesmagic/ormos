@@ -70,7 +70,11 @@ archive_source:
   sha256: b1f97158b4bdd90b57b0f97cd5dfd786f12e72cdcd28c8e178619d2281d12935
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In celebration of today's launch of the new planeswalker novel, *Agents of Artifice,* Wizards has created an alternate art Jace Beleren card. This promotional version of the card features the cover art from *Agents of Artifice* by renowned **Magic** artist Aleksi Briclot.
+
+</div>
 
 Here's how it works: Wizards has provided retailers who are running the *Conflux* pre-release tournament one card for every copy of the book they order\* to use as a gift with purchase in their stores. 
 

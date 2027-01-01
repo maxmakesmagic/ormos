@@ -87,7 +87,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/cf/41/cf41eaa491fe48e738e713c1f0a00042d80f661a0c9711b27db1713c68d6c119.jpg)  
 
+<div class="drop-cap">
+
 Ah, the greater Seattle metropolitan area. The go-to backdrop for a Tom Hanks romantic comedy, the home of the modern day cappuccino (not to mention Starbucks!), and the stubborn urban space literally carved out of the wilderness by a hardy group of loggers who wanted a land to call home in between cutting timber and brawling at the local saloon. And, of course, the single most important city on earth in the story of **Magic: The Gathering**.
+
+</div>
 
 How so, you ask? It's all about the many different cities that make up the area of Seattle. Like Tacoma, site of the upcoming [Grand Prix–Seattle/Tacoma](/en/articles/feature/2009/04-16-grand-prixseattle-tacoma-event-information). Or Renton, Washington, located just south of downtown. You see, it was in Renton over a 15 years ago that a young game company owner by the name of Peter Adkison joined up with a game designer by the name of Richard Garfield. Said designer proposed an idea he had been working on that would combine elements of fantasy adventure with card gaming, and voila! Into the gaming world came **Magic**, forever changing how you could enjoy your tabletop.
 

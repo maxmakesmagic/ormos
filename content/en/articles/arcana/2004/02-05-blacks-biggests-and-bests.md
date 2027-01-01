@@ -60,7 +60,11 @@ archive_source:
   sha256: df9973e317e1026b3fa2503b450fadc36550f52ad92f7e250554ac8ec84217b2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 How's your **Magic** trivia kung fu? How many firsts, greatests, and mosts of the color black do you know?
+
+</div>
 
 All these questions are about straight black cards as of the release of *Darksteel* -- no multicolor cards. *Portal* and *Starter* sets are considered, but *Unglued* is not (otherwise [bfm left](https://web.archive.org/web/20040205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=bfm%2Bleft) would be the answer to a lot of the questions!). Some questions may have more than one answer.
 

@@ -56,7 +56,11 @@ render_recovery: []
 
 <table><tbody><tr><td><a href="https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mindslaver">Mindslaver</a><br><i>Gone -- thanks to you!</i></td>&#10;		</tr></tbody></table>
 
+<div class="drop-cap">
+
 After three weeks of voting, the readership of **magicthegathering.com** has made its decision, and [Mindslaver](https://web.archive.org/web/20040401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver) will be banned from all Constructed formats in DCI-sanctioned play.
+
+</div>
 
 Since the creation of the Banned/Restricted list in January 1994, players have asked for more direct input into which cards get banned. So now, on the tenth anniversary of the list's creation, Wizards of the Coast is pleased to announce that the decisions have been handed over to the Internet community, which has decided on [Mindslaver](https://web.archive.org/web/20040401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver).
 

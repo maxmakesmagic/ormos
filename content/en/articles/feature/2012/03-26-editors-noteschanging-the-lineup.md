@@ -70,7 +70,11 @@ archive_source:
   sha256: 520c8c550658afb2f1aafbd69704ff6245970708daa5a87ebb0dca9b8f3aeebe
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Change is inevitable. This week, you're going to begin seeing and hearing about some upcoming changes to **DailyMTG.com**. Normally, I'd let the writers spread the word themselves, but since we have a bit of a shuffle taking place, it seemed only fitting that I give you a rundown of what is happening.
+
+</div>
 
 ### Savor the Flavor's Transition
 

@@ -75,7 +75,11 @@ render_recovery: []
 
 * * *
 
+<div class="drop-cap">
+
 Australia and the United States were among the favorites to make a good run at this year's World **Magic** Cup, and they haven't disappointed. Starting out with a perfect 4-0 record, only one of them would emerge undefeated and in strong position for Saturday's pool play.
+
+</div>
 
 Though Team USA's Captain, Josh Utter-Leyton had to devote his time to preparing for the World Championship (preparation that paid off with at least a Top 4 finish), his teammates Jason Gulevich, Joe Spanier, and Daniel Cecchetti went to work testing Sealed builds for M14 and *Modern Masters*. They explained that they didn't have to do much work for Standard, since they knew from Utter-Leyton's playtesting that they wanted a Jund deck and a Blue-White Control deck, and it was just a matter of finding a third. They settled on Mono-Red.
 

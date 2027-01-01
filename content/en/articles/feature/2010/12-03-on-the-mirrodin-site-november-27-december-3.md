@@ -60,7 +60,11 @@ archive_source:
   sha256: ece0c522732ada3d56ba0f71d636c8608deff4697d0fb559d45f4159a8bc6fb8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to "On the Mirrodin Site," where we show off some of the recent highlights from the [Mirrodin Site](https://web.archive.org/web/20140223104428/http://www.wizards.com/magic/mirrodin/).
+
+</div>
 
 We'll start with the Mirrans this time, as that's where most of the action has been. There's wallpaper for [Hero of Bladehold](/sets/scars-of-mirrodin/minisite#plains,hotspots;W7;0;), [Titan Forge](/sets/scars-of-mirrodin/minisite#mountains,hotspots;R12;0;), and [Contested War Zone](/sets/scars-of-mirrodin/minisite#plains,hotspots;W10;0;), all of which are cards that haven't been seen yet. And the Phyrexian side has preview art for [Consecrated Sphinx](/sets/scars-of-mirrodin/minisite#islands,hotspots;U10;0;).
 

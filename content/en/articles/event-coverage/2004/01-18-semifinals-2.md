@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/6a/2a/6a2ac242ee7ca081168a68c3dba3620021413071af72c2ebf6cad27f1cc477b7.jpg)
 
+<div class="drop-cap">
+
 Nicolai thinks that the matchup will not be a pretty one. Unless Olivier gets equipment tricks going on with Leonin Denguard, the game will become a stalemate that heavily favors Nicolai. Olivier has no answer for [Molder Slug](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molder+Slug), and Nicolai is also going to board in [Incite War](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incite+War). Nicolai would like to point out that he is very happy to play with [Solemn Simulacrum](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum), since the picture is so pretty.
+
+</div>
 
 Olivier is also of the opinion that he does not really have a chance. As both have slow decks and the match is best out of five, not even the occasional luck factor will be enough to swing the tide. Olivier's main plan is his only flier [Skyhunter Patrol](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyhunter+Patrol), or that Nicolai has trouble with mana. The French is happy anyway as he just almost lost versus Michael Turian, "Who had a terribly awful deck".
 

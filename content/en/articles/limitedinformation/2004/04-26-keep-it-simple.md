@@ -76,7 +76,11 @@ archive_source:
   sha256: 614e63908ee8704a45eff66126ff8cf13d8d677b29f569954b2bc044f3b6b9f4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello dear readers and welcome once more to Limited Information. Alas, my common sense prevailed and I didn't make it over to Washington for a last minute Grand Prix last weekend. My countryman Sam Gomersall did well but his team finished a couple of swiss points short of day two unfortunately. If you're at all interested in the Team Limited format then I heartily recommend checking out the coverage for both [GP Bochum](/en/articles/event-coverage/undated/live-coverage-of-2004-grand-prix-bochum-2) and [GP Washington](/en/articles/event-coverage/undated/live-coverage-of-2004-grand-prix-washington-d-c-2). The feature matches are fun to read and there are a couple of nice articles on the drafting strategies employed by some of the Pro teams. Definitely worth reading if you plan on entering one of the Team Pro-Tour Qualifiers this season.
+
+</div>
 
 This week's column will be dealing with the draft pick I presented to you last week. It was a little less complicated than previous weeks in that it was a first-pick, first-pack situation and there were no prior picks to take into consideration. Having said that, the pack itself was chock full of nice picks with no immediately obvious best pick. Here's the situation again as a reminder:
 

@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 14
 ---
+<div class="drop-cap">
+
 Lands have basically always attacked.
+
+</div>
 
 (Some of them have, anyway.)
 

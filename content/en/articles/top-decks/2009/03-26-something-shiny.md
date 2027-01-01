@@ -86,7 +86,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/74/f0/74f07c29f783096aaff10798e9b8a4b5e3788dc3ff55d139e9edb2fec8051821.jpg)  
 
+<div class="drop-cap">
+
 This week I was just going to write about Tomoharu Saito and his [Grand Prix-winning](https://web.archive.org/web/20090326000000/https://magic.wizards.com/en/events/coverage/saito-slaughters-singapore) version of Naya aggro, but I got a lot of late-in-the-game input and had to branch out into more and more innovative decks and ideas .... I hope you don't mind. This week we have a triumphant champion, a deck I openly wish I made myself, a deck I secretly wish I made, and as a shiny visit from the Great Glass-Spinner. Let's go!
+
+</div>
 
 <section class="archive-deck" data-deck id="tomoharu_saitos_naya_zoo">
 <h2>Tomoharu Saito's Naya Zoo</h2>

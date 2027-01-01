@@ -94,7 +94,11 @@ render_recovery: []
 ---
 ## One little Kithkin who does its job and then some.
 
+<div class="drop-cap">
+
 Some cards are the ones that get all the buzz. The ones people can't stop talking about. The ones always popping up in decklists. The ones always getting traded back and forth. But while **Magic** development spends a lot of time on these high-profile cards, we also spend a huge amount of time developing even the most humble, low-profile cards in the set.
+
+</div>
 
 So today I'll take you through how much development can go into even one of the humblest, lowest-profile cards in all of *Eventide*. Today's honoree? The common, white, five-mana 2/3 flier: [Kithkin Spellduster](https://web.archive.org/web/20080718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kithkin+Spellduster). While he may not be the talk of the town, he's got several important jobs to do in *Eventide*, and he does them well. And I've got five different development stories to show you how.
 

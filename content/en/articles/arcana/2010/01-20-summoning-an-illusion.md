@@ -71,7 +71,11 @@ archive_source:
   sha256: 07d88f3fb5a4a13e4a8931a621da8d19026d4ddcda08ad340ae14fdf2c9e5af6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As you know, we like to print tokens that match up to the card that creates them. It just makes us feel all warm and cozy inside. For example, [Summoner's Bane](https://web.archive.org/web/20100120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summoner%27s+Bane) and the Illusion Token from *Zendikar*:
+
+</div>
 
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/92/ea/92ea717361a011c16209614e6d96be5ca76fc22fe4849294166ecd268ab2a541.jpg"><br></td><td><img alt="" src="https://i.ormos.uk/9f/17/9f175d72be15922cfd7697b331bde8d7642f519431fd33b786761934a6b1707b.jpg"><br></td></tr></tbody></table>
 

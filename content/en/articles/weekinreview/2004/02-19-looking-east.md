@@ -72,7 +72,11 @@ archive_source:
   sha256: a4b8a0c35e0ddd5d8598fca36886c0d46fe29332ad1e287e96854e3eecba1ba5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It has been a slow week in **Magic** – no major announcements and no major events. We are however gearing up for Pro Tour: Kobe coming up in just two weeks, so I thought it would be a good time to look back on the history of competitive **Magic** tournaments in Japan. 
+
+</div>
 
 Despite its size, Japan is Wizards of the Coasts’ second largest market after the United States. There are tons of people playing **Magic** out there. Japanese gamers have embraced **Magic** and even ended up exporting some of the other most popular collectible card games back to the United States. WOTC’s own next big hit – [Duel Masters](https://web.archive.org/web/20040219000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=duelmasters) – was released in Japan first and will be released here in the United States next month after enjoying more than a year’s success in the Japanese market.
 

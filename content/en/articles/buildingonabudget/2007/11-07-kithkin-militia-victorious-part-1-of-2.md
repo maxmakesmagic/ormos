@@ -600,7 +600,11 @@ render_recovery:
 
 <table><tbody><tr><td><ul>&#10;<li>Building on a Budget is dedicated to making decks that cost 30 tickets or less on <b>Magic Online</b>. Weekly deck testing is done using <b>Magic Online</b>.</li>&#10;<li>This week's format? Standard. This means only <i>Coldsnap</i>, <i>Time Spiral</i>, <i>Planar Chaos</i>, <i>Future Sight</i>, <i>Tenth Edition</i>, and <i>Lorwyn</i> are allowed!</li>&#10;</ul>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Hello everyone, and welcome to Building on a Budget! This week, we'll be evolving the Kithkin Militia Theme Deck, based on the voting by you, the readers! I broke down the contents of the deck [a couple of weeks ago](/en/articles/buildingonabudget/2007/10-24-boab-unplugged-kithkin-militia) and then held a vote to see how I should evolve the deck. Here were the results!
+
+</div>
 
 <table><tbody><tr><td colspan="3"><b>How should Ben evolve the Kithkin Militia Deck?</b></td>&#10;</tr>&#10;<tr><td>Straight Kithkin, with no sub-theme.</td>&#10;<td>2947</td>&#10;<td>33.8%</td>&#10;</tr>&#10;<tr><td>Kithkin and Giants. Giants like helping their little friends!</td>&#10;<td>2697</td>&#10;<td>30.9%</td>&#10;</tr>&#10;<tr><td>Kithkin / Soldiers. Let's see how big those guys can get!</td>&#10;<td>2400</td>&#10;<td>27.5%</td>&#10;</tr>&#10;<tr><td>Kithkin and Rebels. This would reallllly gut the Kithkin Theme deck though!</td>&#10;<td>679</td>&#10;<td>7.8%</td>&#10;</tr>&#10;<tr><td><b>Total</b></td>&#10;<td><b>8723</b></td>&#10;<td><b>100.0%</b></td>&#10;</tr>&#10;</tbody></table>
 

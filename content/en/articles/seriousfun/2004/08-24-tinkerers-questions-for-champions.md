@@ -203,7 +203,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 With *Champions of Kamigawa* previews starting next week, I'd like to do something a bit unusual this week. Every time a new set comes out, there's a lot of chatter regarding what will be good in a new Standard environment, and what will be a first pick common in limited, and so forth. It's all good stuff. 
+
+</div>
 
 But casual players have less information to go on. That's not all bad, since casual play depends a great deal on individual opinions (rather than a general consensus based on trial and error, which underlies the logic of so much tournament analysis). If you as a casual player like Multani, Maro-Sorcerer, then that's terrific. If you prefer Molimo, well then that's terrific too! Should we stop there?
 

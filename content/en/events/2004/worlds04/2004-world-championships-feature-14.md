@@ -102,7 +102,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Affinity is everywhere! Before Friday, the predictions poured in -- Affinity will be 60 percent, or 65 percent, no, make that 70 percent of the field. But as the day dawned and decklists were checked, a mere (myr?) 42 percent of the field played Affinity. Apparently that means 58 percent are running anti-Affinity or anti-anti-Affinity decks.
+
+</div>
 
 <figure class="card-frame"><a><img alt="Rude Awakening" src="https://i.ormos.uk/51/c7/51c7e1c3eb6d7210f0863256756243a213a33740e68fafb316f05c56f57b5422.jpg"></a></figure>
 

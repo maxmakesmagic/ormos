@@ -69,7 +69,11 @@ archive_source:
   sha256: 1563ca9a8de73a347561e6ab73ba885772d70f7b11f0ac20fc5c0320dd5a75a4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to "On the Mirrodin Site," where we show off highlights from the [Mirrodin Site](https://web.archive.org/web/20140223104428/http://www.wizards.com/magic/mirrodin/). This week, we're going to take a trip into the past to show off all the *Scars of Mirrodin* wallpapers you might have missed. If you like wallpapers, this is a good time to stock up!
+
+</div>
 
 ### Dispense Justice
 

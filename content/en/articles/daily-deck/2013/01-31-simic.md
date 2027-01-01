@@ -100,7 +100,11 @@ render_recovery:
   - Simic Manipulator
   occurrences: 40
 ---
+<div class="drop-cap">
+
 Simic is all about growth and getting tricky with creatures, and winning a game of **Magic** should always come as something of an afterthought. As a player with deep roots in casual multiplayer games, I can really identify with this sensibility, and I've worn a Simic pin on my jacket to **Magic** tournaments since it was given out at [Grand Prix San Jose](/en/events/2012/gpsj12/sperling-williams-and-rietzl-win-san-jose). 
+
+</div>
 
  ![Master Biomancer](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Master%20Biomancer&options=) 
 

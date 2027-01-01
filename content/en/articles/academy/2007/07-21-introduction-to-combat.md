@@ -228,7 +228,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hello and welcome to Magic Academy! This week, we'll be reviewing the basics of combat and looking at some common scenarios.
+
+</div>
 
 Combat is the tactical centerpiece of the turn. Though the correct play will be highly specific, similar general situations occur with regularity. Being familiar with good approaches to them is important.
 

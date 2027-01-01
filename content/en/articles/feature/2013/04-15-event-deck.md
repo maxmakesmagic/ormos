@@ -60,7 +60,11 @@ archive_source:
   sha256: 1d15693e3525c199b8c38945b4efeb1eb306c3bc315a5ff00429688d4c16e1df
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Here is the Event Deck that we are releasing for *Dragon's Maze*; we'll share the decklist later on but this should whet your appetite.
+
+</div>
 
 As you may already know, *Dragon's Maze*, and going forward, will only have one event deck per release. Because of this change, rather than having eight rares per deck, each new Event Deck will now have ten rares at the same $24.99 MSRP!
 

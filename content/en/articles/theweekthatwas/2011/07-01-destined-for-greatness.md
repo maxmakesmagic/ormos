@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 9fa02b127689fa7319d675e314f34e45a8432a09b9bacdb87e5c11ba7de6e8d1
 ---
+<div class="drop-cap">
+
 When you look at a new card for the first time, what do you think about?
+
+</div>
 
   
 

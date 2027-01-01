@@ -93,7 +93,11 @@ render_recovery:
   - Donate
   occurrences: 3
 ---
+<div class="drop-cap">
+
 One of the best parts of my involvement with Wizards of the Coast has been overseeing the induction of Pro Tour Hall of Fame since the inception of the program in 2005. It is hard to believe that this year's incoming class will be the seventh group to be so enshrined at this year's opening ceremonies at the World Championships in San Francisco. The group of players being fitted for their rings makes up a three-person class that follows the growth of professional **Magic** around the globe and through three different eras of the game.
+
+</div>
 
 Without further ado, let's meet the inductees: Steven O'Mahoney-Schwartz, Anton Jonsson, and Shuhei Nakamura. Here are the ballot results for the top twenty finishers (as a reminder, the ballots are weighted two-thirds Selection Committee, one-third Players Committee and candidates with a combined 40% are inducted):
 

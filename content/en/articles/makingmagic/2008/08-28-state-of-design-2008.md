@@ -59,7 +59,11 @@ archive_source:
   template: drupal
   sha256: 21cc9e6e26c32be014ed544d7b85e977e1d4f01a9933bac62723d45c062c47b2
 ---
+<div class="drop-cap">
+
 It's that time again. Each summer, I like to take a column to reflect on the **Magic** year gone by. This column, modeled after the U.S. president's State of the Union speech, is my chance to let all of you know how I, as Head Designer, feel **Magic** design is currently doing. This is my fourth State of Design column (following those in [2005](https://web.archive.org/web/20080828000000/http://magic.wizards.com/en/articles/archive/making-magic/mtgcom/daily/mr191), [2006](https://web.archive.org/web/20080828000000/http://magic.wizards.com/en/articles/archive/making-magic/mtgcom/daily/mr242) amp; [2007](https://web.archive.org/web/20080828000000/http://magic.wizards.com/en/articles/archive/making-magic/mtgcom/daily/mr292)).
+
+</div>
 
 Let's start with the big question and we'll work our way from there. How was the last year for **Magic** design? In my far from humble opinion, I think last year was some of the best design seen under my reign as Head Designer. Was there room for improvement? Of course, there's always a way to make things better. As such, before I get to last year's goals, I want to touch upon the three things I thought we did best and the three things that show, let's call it, "room for growth."
 

@@ -90,7 +90,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/da/ec/daece690347b86fe89fd98bfb372d66bcece476fa072b304fc1dcb23e3bc7b73.jpg)
 
+<div class="drop-cap">
+
 As the weeks go by and the articles pile up, so, it seems, do the interesting interpretations of my words. With an audience comprised of many different types of peeps, it is not surprising to me that what I write is not absorbed the same way by everybody. This is totally cool with me. But, in some cases, one particular interpretation gains momentum and a life of its own. I have decided to play Mythbasher today and give you the “real” on few untruths that have been bouncing around for a while. Just so Mythbashing itself does not end up spawning a myth of its own, I'll have you know that I do not think ALL of you are buying into the myths. Still, I'll address some of this stuff before it gets more momentum than it already has. Truth be told, I rather enjoy the heated banter that often spins out of control, and the emails messages fraught with passion. These are proof positive that, on the mark or completely off-track, people care a great deal about **Magic**. But, in some cases, it is better to fuel the right fires with the truth rather than let wildfires burn free. Anyway, let's start out light:
+
+</div>
 
 ### Myth #1.  
  Matt Thumbed His Nose At MTG.Com

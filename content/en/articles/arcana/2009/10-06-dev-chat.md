@@ -68,7 +68,11 @@ archive_source:
   sha256: ebf4e8cb31d12ad1778051e7394a7493efb06255f191ccc53cfe6269db026b7e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Do you ever wish you could sit down and talk with the people who create **Magic: The Gathering**? Well, we've got the next best thing: a *Zendikar* Dev Chat!
+
+</div>
 
   
 

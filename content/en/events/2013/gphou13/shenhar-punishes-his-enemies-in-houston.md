@@ -277,7 +277,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Wrapping the finals match in under ten minutes put an exclamation point on a speedy Grand Prix Houston. Platinum Pro Shahar Shenhar defeated a resurgent Tom Ross in two very quick games.
+
+</div>
 
 Shenhar used a powerful combination of creatures and removal throughout the weekend, an expected combination, but it was his skill at setting up devastating uses of Traitorous Instinct set him apart from the pack. By clearing away everything that could get in the way, and stealing a potent attacker to punch through even more, Shenhar delivered damage in ways opponents never saw coming. Earning a Grand Prix victory early into Pro season puts him well on his way to maintaining a hard-earned Platinum status. 
 
@@ -1069,7 +1073,11 @@ The potential for an event to shape a player's careers is always worthwhile. Gra
     *by Adam Styborski*
   
 
+<div class="drop-cap">
+
 Phu Dao sacrificed his way through Mani Davoudi's creatures to win their quarterfinal match two games to one.
+
+</div>
 
 "I traded my bloodrush guys, while adding more and extorting, to outrace Davoudi's damage." Dao said about their decisive third game. "The last cards in his hand were Gruul War Chant and Boros Charm, but he was too far behind." 
 
@@ -1108,7 +1116,11 @@ Dao took his turn to run roughshod, applying early pressure against Davoudi with
     *by Adam Styborski*
   
 
+<div class="drop-cap">
+
 Marc Lalague pulled a tricky come-from-behind victory from underneath Darin Mindard's Deadbridge Chant in three games. 
+
+</div>
 
 "I'm so excited." Lalague said after winning the match. "I was already qualified as SIlver, but now I'm qualified for another Pro Tour and get a flight." The benefits of winning a quarterfinal match at a Grand Prix are sweet for those who long to travel the world playing the game.
 
@@ -1146,7 +1158,11 @@ Even with Minard casting Deadbridge Chant afterwards, Lalague had a head start t
     *by Nate Price*
   
 
+<div class="drop-cap">
+
 Tom Ross has spent all day today touting the virtues of his undervalued, downtrodden Izzet brethren. In the end, he and his little blue and red men have proven their worth, gaining him his first invitation to the Pro Tour since Paris, a few years ago. One win away from his first Pro Tour, David Bruno couldn't quite put together the draw needed to unseat Ross.
+
+</div>
 
 Soul Tithe was the card of the quarterfinals, as it prevented Bruno from developing his board for a few crucial turns in both games of this Quarterfinals match. 
 
@@ -1183,7 +1199,11 @@ The second game saw a much better start for Bruno. He was able to drop a Crossto
     *by Nate Price*
   
 
+<div class="drop-cap">
+
 Shahar Shenhar held the perfect card at the perfect time to blunt Shuhei Nakamura's assaults over their quick two-game match.
+
+</div>
 
 Nakamura was out of his comfort zone after opening a Tajic, Blade of the Legion, in his *Dragon's Maze* pack. While the Boros maze runner is an obviously powerful card, Nakamura is known for almost exclusively drafting some combination of Dimir and Orzhov cards in this format. Add to that an encroaching illness, and he looked very out of sorts as he sat down to the table for his Quarterfinal match. 
 
@@ -1218,7 +1238,11 @@ The second game started in a similar fashion. Nakamura blazed out with a Syndic 
     *by Nate Price*
   
 
+<div class="drop-cap">
+
 Game 1 saw Tom Ross's fairly aggressive deck out aggressed, as Marc Lalague pulled ahead to open the match. An early Shadow Alley Denizen was the lynchpin behind the assault, a card that piqued Ross's interest. 
+
+</div>
 
 "Oh, alright," he said as the Denizen hit play, "So that's the way it's going to be..."
 
@@ -1271,7 +1295,11 @@ One pip later, and Shahar Shenhar was headed to the finals of Grand Prix Houston
     *by Nate Price*
   
 
+<div class="drop-cap">
+
 Size does matter, and Shahar Shenhar proved how much with his win over Phu Dao in this Semifinal match.
+
+</div>
 
 Just as in the Quarterfinals, Shenhar's massive Beasts didn't even seem to notice the speed bumps Dao's creatures provided on his way to a 2-0 victory. 
 
@@ -1312,7 +1340,11 @@ Dao did, but he didn't have one in hand. Either way, Shenhar's massive monsters 
     *by Adam Styborski*
   
 
+<div class="drop-cap">
+
 Shahar Shenhar punished his enemy, Tom Ross, in two quick games to become champion of Grand Prix Houston.
+
+</div>
 
 ![](https://i.ormos.uk/7b/7f/7b7f7e0d34ad9485d3626d137975a6807e094d5f9f61d41426d88c13cad631bd.jpg)  
  *Shahar Shenhar* 

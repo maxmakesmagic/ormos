@@ -67,7 +67,11 @@ render_recovery:
   - Traumatic Visions
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Cyril Van Der Haegen's **Traumatic Visions** from the *Conflux* set. Enjoy.
+
+</div>
 
   
 

@@ -1299,7 +1299,11 @@ render_recovery:
 
 ![A tree](https://i.ormos.uk/3f/60/3f60228b3abbecc164ad8b886ec153e8265bc6fc4c080feb1886fb8f914ea208.jpg "A tree")
 
+<div class="drop-cap">
+
 Welcome to Treefolk Week! With [Snow Week](/en/articles/houseofcards/2006/07-19-some-like-it-cold) and [Hoser Week](/en/articles/makingmagic/2002/02-18-enemy-mine) already in the books, I guess dedicating a whole week to trees is the only way we've got left to pander to the Canadians. And pander I shall!
+
+</div>
 
 I'm going to start with a little combo I came up with two seconds ago: Tamanoa + The Rack. It's like The Rack has lifelink! The resulting deck will of course be named Tamarack, after the small, slender tree found primarily in northern half of North America. That's double north. A member of the larch family, the tamarack is easily recognizable (even from great distances) by its delicate deciduous foliage.
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: 707d1b70c8386e93128bd443565a8388cd15e1330467d0f3db246b06359da2b9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Sometimes, finding an Arcana can be difficult, especially for the week leading up to previews. By this time, we've exhausted most of the obvious tidbits in cards and art. So, today, I went diving into Multiverse again looking for something to share with you all, and I think I've found something.
+
+</div>
 
 One of the strategies my predecessor on Arcana taught me was that it's really hard to do good **Magic** art because of the size constraints. Most people see the art in the tiny box on **Magic** cards, and the website is our opportunity to blow those up the art and show you some of the details that get lost at card size. This is something the creative team is well aware of and they review art both at full size and card size, to see how it looks. Art gets tweaked for this purpose.
 

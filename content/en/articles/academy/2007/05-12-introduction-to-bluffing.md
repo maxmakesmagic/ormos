@@ -230,7 +230,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 **Hello and welcome to Magic Academy!** This week we'll be looking at the aspect of bluffing in **Magic**. 
+
+</div>
 
 **Magic** is often described as a cross between chess and poker. One element that poker adds to this description is hidden information. In both poker and **Magic**, but not chess (in the absolute sense and for the most part), there is information private to each player. Private information is what opens the door for bluffing. 
 

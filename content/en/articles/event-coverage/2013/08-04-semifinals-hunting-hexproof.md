@@ -74,7 +74,11 @@ Team Hungary
  Team Iceland  
  (Unified Standard)](http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/SFFranceIceland) 
 
+<div class="drop-cap">
+
 Last year marked a watershed moment in Hungarian *Magic*. Their national team, headed by Tamas Nagy and Gabor Kocsis, had broken through to the Top 8 for the first time at an international team tournament. After a compelling quarterfinals match against a kilted Scottish squad, the Hungarians were unceremoniously bounced from the tournament by Tzu-Ching Kuo and the eventual champions from Chinese Taipei. Kocsis and Nagy took the loss personally, making it their sole mission this weekend to advance their team into the finals.
+
+</div>
 
 Standing in their way in this endeavor was Pro Tour *Return to Ravnica* champion and World Championship competitor Stanislav Cifka and the Czech Republic. Consistently dispatching opponents throughout the weekend, the real highlight from the Czech team has been their unorthodox choices for the Unified Constructed potion of the tournament. They were one of the few teams in the tournament to skip the two largest decks in the tournament, UWR Flash and Jund.
 

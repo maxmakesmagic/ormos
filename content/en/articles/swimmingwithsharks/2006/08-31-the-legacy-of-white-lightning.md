@@ -616,7 +616,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Look at this card:
+
+</div>
 
 <figure class="card-frame"><a><img alt="Waylay" src="https://i.ormos.uk/4b/cc/4bccad490b92d12d0497c59a8a06396b41369660d4f6ff6e08ec0e13adadaf5b.jpg"></a></figure>
 

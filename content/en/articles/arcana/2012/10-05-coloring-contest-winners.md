@@ -63,7 +63,11 @@ archive_source:
   sha256: 0d5c9f60f93620ec1a4aae57e8374378a8bab6a7566532cc5e8a04981cc260a6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There was a coloring contest at PAX Prime, featuring two of the pages in a **Magic** coloring book created by Mike Krahulik of [Penny Arcade](http://www.penny-arcade.com/). And here are the winners!
+
+</div>
 
 There were two choices: Jace and Nicol Bolas. For each picture, click on it to see the full-size version.
 

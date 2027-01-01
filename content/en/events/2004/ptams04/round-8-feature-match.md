@@ -268,7 +268,11 @@ Round 8- Kai Budde vs. Ben Rubin
 
 ![](https://i.ormos.uk/9c/68/9c68537ff47f208d827b4591c84e1469b388960aaee0b8f8c4b9382bdc87e744.jpg)
 
+<div class="drop-cap">
+
 Randy Buehler strolled over as both players were shuffling, and pointed out that Ben was the only American in the feature match area this round.
+
+</div>
 
 Buehler- "Three Scandinavians, Three Mainland Europe, one American."  
  Rubin- "How many Americans are still alive?"  

@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Hey, wanna know what's in the *Alara Reborn* Intro Packs? No problem! One warning though: the *Alara Reborn* cards aren't in Gatherer yet. Still, this will let you look longingly at unknown card names if you want. That's something.
+
+</div>
 
 ### Eternal Siege
 

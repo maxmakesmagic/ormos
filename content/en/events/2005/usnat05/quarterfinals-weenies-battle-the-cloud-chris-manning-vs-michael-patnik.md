@@ -77,7 +77,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/92/75/92758c3bb53a101b03969c74564598aa5c5b4f3bdc0fa25f31b6a9db5071abe2.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Patnik, left, from CMU faced off against YMG's Chris Manning.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 In the past couple of years, Chris Manning has re-invented himself as a New Yorker. The one-time Harvard student is now a floor trader at the same New York firm as Magic standouts Chris "Deadguy" Pikula, Igor "DKLA" Frayman, and Jamie "Sped" Parke. In fact, since moving to the Big Apple, Chris has taken an apartment spitting distance from Neutral Ground, long a Mecca of American **Magic**.
+
+</div>
 
 And yet Manning appeared for his quarterfinal matchup in a black tee shirt sporting "a poorly drawn pigeon" in red. "They helped me test the matchup last night," explained Chris. He had returned to his Your Move Games roots.
 

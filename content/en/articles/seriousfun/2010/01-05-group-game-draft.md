@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: e01b84b1555f093acd3616222bd7af06a4edf59bde8c3a31586db2fccf547008
 ---
+<div class="drop-cap">
+
 I had stopped playing **Magic** for a little more than a year when I decided, on a whim and hungering for social action, to pick it back up shortly before *Shards of Alara* was released last year. I didn't have many cards at the time: eight booster packs of *Eventide* from the Fat Pack I bought and *Eventide*'s green and black "Death March" theme deck. I furrowed my brow and quickly cracked all the packs. As I was opening the last pack, my soon-to-be-new friend Dan asked me, "Hey, did you want to draft?"
+
+</div>
 
 I said "Sure!" and went on my way with him to pay. Another soon-to-be-new friend, Amir, checked me out for the price of a draft but handed me *four* booster packs: two *Shadowmoor* and two *Eventide*. "I think you gave me one too many?" I asked. Dan saw my puzzled look and said, "You'll find out!" as he grinned from ear to ear, something I would soon learn to fear.
 

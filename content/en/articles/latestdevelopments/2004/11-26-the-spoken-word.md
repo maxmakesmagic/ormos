@@ -117,7 +117,11 @@ Have a great weekend!
 
 * * *
 
+<div class="drop-cap">
+
 There was a period of time recently when you had to watch what you said around here.
+
+</div>
 
 No, I'm not talking about when Hasbro sent their hit squad of grim-visaged auditors to shadow us in an attempt to make sure we weren't wasting company dollars. (Convincing them that playing Prismatic online was “research” was easy--Frisbee, not so much.) I'm talking about the period when *Unhinged* was in what passed for development.
 

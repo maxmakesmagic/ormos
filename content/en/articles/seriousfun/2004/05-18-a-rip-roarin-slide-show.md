@@ -239,7 +239,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Folks, we have a long journey ahead of us, so let's go right to the card:
+
+</div>
 
   
 

@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ## Antonino De Rosa vs. Thomas Drake
 
+<div class="drop-cap">
+
 Antonino De Rosa is a five-time Nationals Top 8 competitor, three times in the U.S. (back-to-back-to-back) and twice in Italy. In addition to being a former National Champion, De Rosa has a Pro Tour Top 8 from Prague. Thomas Drake, on the other hand, is a relative newcomer to professional play, with this tournament being his first major finish. The question stood whether he could overcome relative anonymity to overcome the star power of his Quarterfinals opponent.
+
+</div>
 
 ### Game 1
 

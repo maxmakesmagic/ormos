@@ -84,7 +84,11 @@ archive_source:
   sha256: 7b27766f9eedfde4f4e9aa7a0957a981532350305256a72c043d175513366433
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Quentin Martin went to [Grand Prix-Dallas](https://web.archive.org/web/20070302000000/https://magic.wizards.com/en/events/coverage/hall-famer-lone-star-dallas) with high hopes for padding his position in the Player of the Year race. He squeaked into Day Two and had a disappointing finish for the tournament despite playing an identical Affinity deck to Rogier Maaten, who made the Top 8 this past weekend. Of course if you have already read the Dallas coverage you know that Quentin was - in the words of Academy Award nominee Mark Wahlberg - just happy to be there. 
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/magic/images/tournamentcenter/2007/quentinmartin_2.jpg)*Quentin Martin was all smiles once he got to Dallas.*
 

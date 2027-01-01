@@ -63,7 +63,11 @@ render_recovery: []
 
 ![](https://i.ormos.uk/d5/5e/d55e6213923ae93c95cf6c2172a8f32696ff0aa9e14fb726f61b969d93996c46.jpg)*Pro Tour mainstays Tsuyoshi Ikeda and Paulo Vitor Damo da Rosa*
 
+<div class="drop-cap">
+
 Tsuyoshi Ikeda and Paulo Vitor Damo da Rosa are no strangers to the Pro Tour. This is Paulo's fifth Pro Tour Top 8, putting him in a prime position to make a bid for the Hall of Fame when he becomes eligible in 2012. Tsuyoshi has played in over 50 Pro Tours(!) and has 269 lifetime Pro Points before this tournament. The only players with more lifetime Pro Points than Tsuyoshi who have not yet been elected to the Hall of Fame are fellow Japanese players Tomoharu Saito and Shuhei Nakamura (who are virtual locks for first ballot inductions when they become eligible in 2010 and 2011 respectively) and longtime Dutch pro Bram Snepvangers.
+
+</div>
 
 Before the match, both of these seasoned veterans thought that they were sizable underdogs. Paulo was worried about Tsuyoshi's quick threats, combined with his [Qasali Pridemage](https://web.archive.org/web/20091018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Qasali+Pridemage)s (to deal with [Engineered Explosives](https://web.archive.org/web/20091018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engineered+Explosives) and [Chalice of the Void](https://web.archive.org/web/20091018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void)), [Path to Exile](https://web.archive.org/web/20091018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile)s and [Spectral Procession](https://web.archive.org/web/20091018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectral+Procession)s Game 1—followed by his [Otherworldly Journey](https://web.archive.org/web/20091018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Otherworldly+Journey)s and [Ghost Quarter](https://web.archive.org/web/20091018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Quarter)s for subsequent games—would stop him from being able to strike in for 20 damage with a menacing Marit Lage token.
 

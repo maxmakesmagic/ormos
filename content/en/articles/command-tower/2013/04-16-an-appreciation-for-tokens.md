@@ -82,7 +82,11 @@ archive_source:
   template: drupal
   sha256: cdab9ffc8679daa992480f3063fccefddb646941f170fc30ea0f8d43b0db80b7
 ---
+<div class="drop-cap">
+
 It's no secret the Selesnya are the top of the token-making food chain. While [Call of the Conclave](https://web.archive.org/web/20130416000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+of+the+Conclave) and [Coursers' Accord](https://web.archive.org/web/20130416000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coursers%27+Accord) are potent and demonstrative in their own right, the new toys for the Selesnya Conclave in *Dragon's Maze* crank this to eleven. 
+
+</div>
 
 If you aren't checking out the (updated daily) [Card Image Gallery for Dragons' Maze](https://web.archive.org/web/20130416000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/dragonsmaze/cig) you may have missed Advent of the Wurm and Trostani's Summoner. Making creature tokens, powerful ones at that, will be easier than ever in just a few weeks. 
 

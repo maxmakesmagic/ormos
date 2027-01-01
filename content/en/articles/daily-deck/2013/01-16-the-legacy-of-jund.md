@@ -106,7 +106,11 @@ render_recovery:
   - Umezawa's Jitte
   occurrences: 42
 ---
+<div class="drop-cap">
+
 I've always considered the weeks immediately before a new set comes out to be an excellent time to catch up on older formats that don't get as much attention when a new set has recently shaken up Standard. It never feels great to try to build a new Standard deck when new cards will be changing everything in mere weeks anyway. But larger formats like Legacy and Modern will stay largely the same, even if you can always count on some new cards to find their way into a variety of decks in these formats.
+
+</div>
 
  ![Bloodbraid Elf](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Bloodbraid%20Elf&options=) 
 

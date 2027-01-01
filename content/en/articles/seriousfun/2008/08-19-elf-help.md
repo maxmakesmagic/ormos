@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I was flipping through a big pile of Elf cards earlier this week, looking for deck ideas for Elf Week, when a strange thought struck me:
+
+</div>
 
 I know these people.
 

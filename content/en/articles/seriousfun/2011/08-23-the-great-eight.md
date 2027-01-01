@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Welcome to 2011: *we mean business*. This year has felt like one in warp drive, speeding up as the months pass. Perhaps my old-man mannerisms are finally catching up to my sense of relativity, but I could swear we just did a bunch of previews for ***Magic** 2012*.
+
+</div>
 
 I guess that's good news for you: next week starts three full weeks of *Innistrad* previews. Be there.
 

@@ -1224,7 +1224,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 I am going to assume that if you are reading my column that you are already aware of the events that transpired this past week in France at the 2006 **Magic** World Championships. If you are not please take a moment to review the coverage [here](/en/events/2006/worlds06/mihara-dutch-crowned-world-champions) – there is a buffet of audio, video, and text coverage to satisfy any appetite.
+
+</div>
 
 ![](https://i.ormos.uk/8b/64/8b64a446739b2d75f4be9e25c0aac29d67c7c5745bd7e1f79683d9b3f3b6e403.jpg)
 

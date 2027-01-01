@@ -60,7 +60,11 @@ archive_source:
   sha256: 0b4f5cceac43bd49003c9e28ff58ab442f062fd70c439034da6a128764619458
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to another edition of [Sketches](https://web.archive.org/web/20040223000000/http://archive.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:). This week we take an look at the creation of *Darksteel's* **[Memnarch](https://web.archive.org/web/20040223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnarch)** by Carl Critchlow. 
+
+</div>
 
 ### 1\. Art Description
 

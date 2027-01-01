@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: b19d5e5dab6a9a4f67cfe65a786ff807a7cb7226e0ae8b3bc50b5969b126b12b
 ---
+<div class="drop-cap">
+
 In last week's column we took a look at the 2011 season from the perspective of the Player and Rookie of the Year winners—two players whose success was deeply rooted in their Grand Prix performances. This week we are going to catch up with the three Pro Tour winners before wrapping up our end of year review with the end of year Champions from the World Championships.
+
+</div>
 
 The [first Pro Tour of the season](https://web.archive.org/web/20111209000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptpar11/welcome) took place in Paris and it was pure spectacle with the Pro Tour, what promised to be one of the largest Grand Prix of all time, and a Player of the Year playoff on the docket. There were a number of different storylines all jostling for the lead on the weekend and any one of them—Brad Nelson finally securing his Player of the Year trophy in an unprecedented playoff that was webcast live; Paul Rietzl making the Top 8 of the Pro Tour while still vying for a Top 8 berth in the GP (also webcast live); and Kai Budde playing in the Top 8 of the Grand Prix—could have been the headline that people took away if not for Ben Stark winning a long-deserved trophy with his win over the aforementioned Rietzl.
 

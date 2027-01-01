@@ -90,7 +90,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The States and Champs tournaments were last week, and if my experience is any indication across the country, they were pretty awesome (no big surprise there). States is my favorite tournament, because it breaks the ground for the rest of the year and shows us what the new large set is capable of ... and even though my personal performance this year was a little disappointing (out on breakers in a nine-way tie for the coveted last spot in the Top 8), I can't really complain; one too many lands come into play tapped and you lose to the red deck! It is known. Sure would have been nice to pick up another plaque, though.
+
+</div>
 
 But like I said, I can't complain. I didn't even play [Cryptic Command](https://web.archive.org/web/20081113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command)!
 

@@ -120,7 +120,11 @@ render_recovery:
   - JENNIFER SCALES AND THE ANCIENT FURNACE
   occurrences: 1
 ---
+<div class="drop-cap">
+
 By the time this goes up on the site, I will be back from a summer Cape Cod vacation. My kids will be lightly sunburned, my beautiful but devious wife will be tired from travel, and I will be thrilled to be back on the day job. (Hey, when you're on the web, you never know what will get back to the boss.)
+
+</div>
 
 Normally, our annual Cape vacation was during December, so the kids could be with as much family as possible for the holidays. After all, I grew up there and so there are plenty of cousins, grandparents, and aunts and uncles bopping around. But as lovely as it was, it got very old to visit the beach and tell the kids, "bundle up – and whatever you do, don't go in the water!" year after year. 
 

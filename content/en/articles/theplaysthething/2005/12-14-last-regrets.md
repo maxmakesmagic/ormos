@@ -59,7 +59,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 There's nothing like dying to make you wonder if you made a mistake. Looking over the examples that have been submitted lately, most of them have one thing in common: The player submitting them ended up losing a game that he suspects he need not have lost. It is great that they're looking at what happened and wondering what they could have done differently, but there are two things worth noting before I begin tackling the examples. First, it's not just the last decision that is worth looking at but those before it. These players have managed to get themselves into a pickle, and I'm curious if they had a way to avoid being put to the decisions they now have to make where they generally are not going to have any good (or at least, not going to have any safe) answers. Your fate is not always sealed by your last decision but by the decisions that led to that decision. 
+
+</div>
 
 The other thing worth noting is that you shouldn't let the outcome of the game determine whether you look back and examine it. Those games where you end up taking these risks but winning anyway are worth looking at as well, but I don't often hear people say 'My play would have lost to a [Shock](https://web.archive.org/web/20051214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock), did I do something wrong?' unless their opponent did in fact have the [Shock](https://web.archive.org/web/20051214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock).
 

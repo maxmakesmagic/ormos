@@ -50,7 +50,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Adam Chambers was one of the two defending champions playing in the NAC this year (Tom Guevin is the other, and as of this round, he was undefeated and playing at table 1). Adam's opponent was Jonathan Morawski from Gamer's Heaven; he was barely hanging in contention at 3-2, while Chambers was paired down with a 4-1 record.
+
+</div>
 
 ### Game 1
 

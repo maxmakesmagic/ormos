@@ -82,7 +82,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Who doesn't love a good WU Control deck?
+
+</div>
 
 ![Sun Titan](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Sun%20Titan&options=)It's not for everyone, especially when it's dominating a format. However, when WU Control is relatively tame compared to the other decks in a format, suddenly WU Control is the good guy. In Modern, that seems to be the case. In a format with [Dark Confidant](https://web.archive.org/web/20140227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant), [Tarmogoyf](https://web.archive.org/web/20140227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf), [Primeval Titan](https://web.archive.org/web/20140227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan), and Kiki-Jiki, you're a hero if you're playing [Wall of Omens](https://web.archive.org/web/20140227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Omens).
 

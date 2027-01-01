@@ -136,7 +136,11 @@ render_recovery:
   - Lightning Strike
   occurrences: 65
 ---
+<div class="drop-cap">
+
 Welcome to my first article as the author of Top Decks! Every week, I'll be delving into the world of Constructed, making my picks for the best decks of the week, and highlighting anything awesome that stands out. If I've played with or against anything off the radar, you'll also be able to find that here, and given how much **Magic** I find myself playing these days, that seems pretty likely as well. 
+
+</div>
 
 Of course, today isn't a normal article, either, as I get to kick things off with a preview card from *Born of the Gods*! I find it fitting that the card I'm previewing is just brimming with value (or is that Brimaz with value?), providing a king's ransom worth of power for a meager three mana: 
 

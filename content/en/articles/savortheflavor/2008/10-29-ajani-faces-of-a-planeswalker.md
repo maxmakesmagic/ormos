@@ -80,7 +80,11 @@ render_recovery:
   - Jace Beleren
   occurrences: 17
 ---
+<div class="drop-cap">
+
 Experience is a sculptor.
+
+</div>
 
 The world impinges on us, creates dings and dents in us that mold us into who we are. Life gives our identity shape, and separates our actual path from all the potentials.
 

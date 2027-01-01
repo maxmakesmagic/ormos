@@ -68,7 +68,11 @@ archive_source:
   sha256: cef6ed82a69f22da562f9fbd08b3730e218d731275516882b8d34a14b41d323b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 On most nights, my family sits down to a home-cooked dinner. We each quickly recap our day and then, if there is time left over, we will often play a game. My kids all enjoy games but my youngest, Sarah, is the most passionate about what she calls dinner games. She bought books and has searched the Internet for more games to play during dinner. Last week, she explained that she had a new game called "Two Truths and a Lie." It was very cute because she believed she had come across a brand-new game, not realizing that the game is probably older than both her parents.
+
+</div>
 
 For those who have never played "Two Truths and a Lie," the game is pretty much explained in its title. One person comes up with three "facts" about him- or herself. Two are truths and one is a lie. The group tries to figure out which one the lie is. It dawned on me when Sarah brought up the game that it would actually make for a fun article, so here's what we're going to do today. We're going to play "Two Truths and a Lie," and you all can see how much you know about **Magic**.
 

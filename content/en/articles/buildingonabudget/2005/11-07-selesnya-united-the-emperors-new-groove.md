@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 [Last week](/en/articles/buildingonabudget/2005/10-31-selesnya-united-tokens-on-my-table) I introduced the Selesnya United preconstructed deck and set forth to slowly evolve it into a fun, respectable budget deck. After five games against other precons, I made some changes to arrive at this decklist:
+
+</div>
 
 <section class="archive-deck" data-deck id="selesnya_united_v">
 <h2>Selesnya United v.1.1</h2>

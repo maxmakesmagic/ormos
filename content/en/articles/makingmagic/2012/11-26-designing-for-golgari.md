@@ -106,7 +106,11 @@ render_recovery:
   - Terrus Wurm
   occurrences: 29
 ---
+<div class="drop-cap">
+
 Welcome to Golgari Week. This is the fourth installment of the *Return to Ravnica* block guild theme weeks. (We've already done [Selesnya](/en/articles/makingmagic/2012/10-01-designing-for-selesnya), [Azorius](/en/articles/makingmagic/2012/10-29-designing-for-azorius), and [Izzet](/en/articles/makingmagic/2012/11-12-designing-for-izzet).) Ravnica block also had a cycle of ten guild theme weeks, but I used those to talk about the philosophy of all the two-color combinations. (You can [see those columns here](https://web.archive.org/web/20131105013418/http://www.wizards.com/magic/magazine/features.aspx?tag=color%20pie).) This time around, instead of talking color philosophy, I'm talking design. How exactly do we design cards that are black and green in general and Golgari specifically? 
+
+</div>
 
 For each of these articles, I'm answering the same four questions and then exploring how the two guild mechanics (the one from Ravnica block and the one from *Return to Ravnica* block) were created. Hopefully, as this is the fourth time out, we've got this whole thing down. 
 

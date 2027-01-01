@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/80/ef/80efdf9f7edd61a527a4bb14c6917695d33aee212e815af420100645c8074405.jpg)  
 
+<div class="drop-cap">
+
 Basically any attempt at build-up or exposition would have taken away from the impact of this card, so I might as well just showcase it and let it speak for itself.
+
+</div>
 
 I devoted a borderline obsessive amount of attention to ***Magic** 2013* as the set's lead developer. It's a little unfair, though, because unlike the rest of my team I get to sit at the helm of this column and exaggerate my own involvement to my heart's content. Yet so many of the cards that make this set awesome—like Omniscience—were the result of a lot of intense, collective brainstorming that couldn't have happened without everyone pouring in an insane amount of time and effort. I'll go into detail about everyone's role on the team in a later article, but right now I just want to give a shout out to [Tom LaPille](https://web.archive.org/web/20130704052608/https://www.wizards.com/Magic/Magazine/Archive.aspx?author=Tom%20Lapille), [Ethan Fleischer](https://web.archive.org/web/20131214045930/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Ethan%20Fleischer), [Max McCall](https://web.archive.org/web/20131126163305/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Max%20McCall), [Ryan Miller](https://web.archive.org/web/20120725070559/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Ryan%20Miller), and [Mark Gottlieb](https://web.archive.org/web/20131214002535/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Mark%20Gottlieb). Their efforts made the set what it is.
 

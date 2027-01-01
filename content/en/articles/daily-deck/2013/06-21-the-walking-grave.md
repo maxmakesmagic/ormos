@@ -156,7 +156,11 @@ render_recovery:
   - Worldly Tutor
   occurrences: 92
 ---
+<div class="drop-cap">
+
 I haven't written about Commander in a while, so I decided to build a deck. I started by looking for a relatively recently printed Commander and came to the obvious choice of Varolz, the Scar-Striped. While looking for cards to include in a Varolz, the Scar-Striped deck, I came across Skullbriar, the Walking Grave and realized that card is awesome with Varolz, the Scar-Striped, but works much better as a commander, where it can really take advantage of its ability to keep counters. So I switched commanders. 
+
+</div>
 
  ![Skullbriar, the Walking Grave](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Skullbriar,%20the%20Walking%20Grave&options=) 
 

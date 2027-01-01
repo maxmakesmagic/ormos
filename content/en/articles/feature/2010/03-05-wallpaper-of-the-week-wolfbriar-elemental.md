@@ -60,7 +60,11 @@ archive_source:
   sha256: 3c0f6ad0466e594036e519d03b7fae2fce71cf51f1d53d7afe928e5c43945be8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Chippy's [Wolfbriar Elemental](https://web.archive.org/web/20100305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wolfbriar+Elemental) art from *Worldwake*. Enjoy.
+
+</div>
 
 ![Wolfbriar Elemental](https://i.ormos.uk/f1/38/f138dbc71301b44e13ba925801527a804300be9f2ca4ce6e4755beac9bf89a60.jpg)
 

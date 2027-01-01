@@ -86,7 +86,11 @@ render_recovery:
 ---
 ![Ajani Vengeant](https://i.ormos.uk/e2/38/e2382c06f99c7a6dea2eccbae9554ae821d97e4369412796f203b19cda1cd1df.jpg)
 
+<div class="drop-cap">
+
 I am ready. Ready for the new-set smell of freshly cracked packs that can only be experienced at a Prerelease. I will be at Neutral Ground in New York this Saturday trying to hold my own alongside Jon Finkel and Steve O'Mahoney-Schwartz as the first inductees into the Neutral Ground Hall of Fame. The three of us will be competing in a Sealed Deck tournament against thirteen invitation-only players at 12 noon, hoping not to embarrass ourselves with the new cards. As such, I have spent quite a lot of time poring over the *Shards of Alara*[Visual Spoiler](https://web.archive.org/web/20080926000000/https://magic.wizards.com/magic/TCG/Article.aspx?x=mtg/tcg/shardsofalara/spoiler) of known cards trying to understand the shards and to get a sense for what to expect from my wily opponents.
+
+</div>
 
 In addition to all the cards that have been previewed over the past three weeks here at **magicthegathering.com** there are images of all the cards that have been spoiled in magazines, other websites, podcasts, and videos. It is a tantalizing array of cards from what looks to be a powerful, colorful, and exciting set.
 

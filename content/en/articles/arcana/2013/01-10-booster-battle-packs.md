@@ -60,7 +60,11 @@ archive_source:
   sha256: 7c40edea6c7faf58402c0ff4a41409cf13a13c6a51c0df98de6a6b9adebe42aa
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The Booster Battle Packs for *Gatecrash* look like this:
+
+</div>
 
   
 ![](https://i.ormos.uk/67/34/6734d3853ae555ad28a46d38466042b50812c50712a86c02769669bd59d952e8.jpg)  

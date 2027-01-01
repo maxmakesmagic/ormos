@@ -72,7 +72,11 @@ render_recovery: []
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <hr>&#10;      <img src="https://i.ormos.uk/d6/1d/d61d4ff012d895595d8da147e658b261d365554df0d1c8d800037ee277ff71a8.jpg">&#10;      <h3>Tomorrow <br> September 7, 2012</h3>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;            &#10;            &#10;            &#10;            <div>&#10;              <div>&#10;                <p>Find a Magic Celebration Near You!</p>&#10;              </div>&#10;              &#10;              <img src="https://i.ormos.uk/99/2a/992a23607a652585b77e78194c845817398a9d553e5a0697b602f070dc562f84.png">&#10;            </div>&#10;            &#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;      <br>&#10;      <hr>&#10;      <p> Discuss on Twitter: <a href="https://twitter.com/#!/search/%23mtgcelebration">#MTGCelebration</a></p>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Celebrate **Magic** this weekend with your favorite local game store! Enjoy a global **Magic** event on September 7, 2013. 
+
+</div>
 
 This is an awesome event to bring friends who are new to **Magic** along with you. It's a casual environment perfect for introducing new players and showing them how to play.
 

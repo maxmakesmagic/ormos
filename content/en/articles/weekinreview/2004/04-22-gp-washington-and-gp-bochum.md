@@ -330,7 +330,11 @@ render_recovery:
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/14/2a/142aa292dd1b9e40453e61678ce79b136c99773e4ee6cc7c2c85f16c2ddc0a67.jpg"><br><i>“Thaaaat's Me” (Bill Stead, Chris Fennell, and Charles Gindy)</i></td></tr></tbody></table>
 
+<div class="drop-cap">
+
 Close to 600 gamers returned to the region where the Team Pro Tour began all these years ago. Three-person teams had to build two sealed deck sets over the course of eight rounds, then the top 20 teams would draft three times on day two, finally cutting to the top 4.
+
+</div>
 
 Many of the usual suspects were in attendance, but it was also a tournament that brought out many of the faces that have not been seen on the tournament circuit in years. Chris Pikula was there, teaming up with Igor Frayman and Chris Manning. Steve and Dan O’Mahoney-Schwartz played with Joe “Mouth” Kambourakis, and Donnie Gallitz came out of retirement to play in this one. This was also the first GP I played in this year.
 

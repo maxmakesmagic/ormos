@@ -932,7 +932,11 @@ render_recovery:
 
 <table><tbody><tr><td>&#10;<p>- Building on a Budget is dedicated to making decks that cost 30 tickets or less on <i><b>Magic</b> Online</i>. Weekly deck testing is done using <i><b>Magic</b> Online</i>.<br> - This week's article is Extended legal. All cards in this week's deck come from <i>7th</i>, <i>8th</i>, <i>9th Edition</i>, plus <i>Invasion</i> block, <i>Odyssey</i> Block, <i>Onslaught</i> Block, <i>Mirrodin</i> Block, <i>Kamigawa</i> Block, <i>Ravnica</i> Block, <i>Coldsnap</i>, with a special guest appearance by <i>Time Spiral</i>.<br> - <i>Time Spiral</i> became available online on October 30th. <i>Time Spiral</i> was not available at the time most of this deck was tested.<br> - No animals were hurt in the testing of this deck. No keyboards were thrown across the room in frustration, either.</p>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Did you play in your Standard State Championships last weekend? Chances are, if you're from Paraguay, you did not. However, if you are from a state, let's say one between Alabama and Wyoming, you might have competed in one of the first major post-*Time Spiral* Standard tournaments in the world! 
+
+</div>
 
 As many of you may know, I work for Star City Games, and we ran the Virginia State Championships. The turnout for States was great, everybody got their jiggy thing going on, and nobody was trampled underfoot – all in all, a successful 172-person tournament. Hoo daddy, do I have a scoop for you today! I present to you the 2nd place finisher from the Virginia State Championships!
 

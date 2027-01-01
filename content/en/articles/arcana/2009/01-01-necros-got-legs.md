@@ -70,7 +70,11 @@ render_recovery: []
 ---
 [![Necropotence](https://i.ormos.uk/60/91/6091411f73207f0e792cf67cd22ea53ea131c2d8399c693c6a45ff0f640d2127.jpg)](https://web.archive.org/web/20090101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Necropotence)
 
+<div class="drop-cap">
+
 When *Masters Edition 2* hit **Magic Online**, everyone's first choice for an avatar was, of course, [Necropotence](https://web.archive.org/web/20090101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence). But that presented certain difficulties.
+
+</div>
 
 For one thing, **Magic Online** avatars show damage, so they normally wear away to a skeleton as the owner loses life points. But how do you do that with a skull? The decision was finally to show the skull itself wearing away:
 

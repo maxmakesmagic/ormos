@@ -43,7 +43,11 @@ archive_source:
   sha256: 5d2bb65936330a2f30fbc89531fa225a0adc696b314786eefba5203687e278f9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Extended has always been a showcase for a wide variety of strategies, but until recently players have had to contend with the restrictions that came with their mana bases. Playing two colors was easy, but more than that required a careful balancing act. Those days are over. There are still balancing acts, but now they are as likely to be actual copies of [Balancing Act](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balancing+Act) as they are to involve problems getting your colored mana. If you're only running two colors, a case can be made that you are being downright minimalist. ![](https://i.ormos.uk/bd/e6/bde67161ca9758d011609ee83a2960147aa459425069410d244be10bd5ffdef8.jpg)
+
+</div>
 
 One reason for this is that mana has become a lot less endangered since [Rishadan Port](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rishadan+Port) and [Wasteland](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland) both rotated out of Extended, but the biggest development is the addition of the *Ravnica* dual lands, which has opened up a wealth of new options. On their own they represent great color-fixing for four of the ten color combinations, but they do so much more than that. [Pain](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pain)lands don't count as basic lands, so they fix your colored mana but they don't interact well with other mana fixing. Sometimes they actively get in the way. *Ravnica* dual lands count as both basic land types, and sometimes that can be as valuable as the mana they produce.
 

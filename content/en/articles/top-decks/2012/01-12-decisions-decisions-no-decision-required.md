@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 One of the most engaging things you can do as a **Magic**-al metagame analyst is to look over the various takes at mid-range decks and how they finished right after a big event. Any metagaming—the process of choosing a deck or tuning up specific cards based on your expectation of how the rest of the room might look—implies some kind of an attempt to figure out what other people are playing, and how good you are at that can have a profound impact on your results. The card selection in mid-range decks after-the-fact gives you an unparalleled window into the minds of the tournament participants.
+
+</div>
 
 You can look at different builds of The Rock and contrast the heavy discard disruption and [Eternal Witness](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness) style of one with the splash of a third color for—I spit you not—[Flametongue Kavu](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flametongue+Kavu)(!) in another, with a wholly different focus (or should we say, target). Between two reasonably high-finishing (and core-similar) decks, it seems like one player can be trying to stretch time in order to avoid getting killed by a busted combo, whereas the red splasher—playing, and even finishing highly, in the same tournament—wants to win a war of creature attrition. It's almost like they're playing in different environments. A Red Deck can hedge its selection with the flexibility of its burn (good against every face in the room, not "just" commonly played creatures), but the player who fills a deck with [Smother](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smother) and creatures with comes-into-play effects has to make a real decision and commitment. As does the anti-combo.
 

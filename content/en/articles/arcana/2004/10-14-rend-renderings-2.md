@@ -60,7 +60,11 @@ archive_source:
   sha256: 83debd590112fedcae88885f948aa2de6968c5004b5bdf54eb4836081c90d9fb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's Spirit Week -- how rude it is for the straw hat-wearing jushi (wizard) in the art of [Rend Spirit](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rend+Spirit) to blast that big oni (demonic spirit).
+
+</div>
 
 [Rend Spirit](https://web.archive.org/web/20041014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rend%2BSpirit)  
 *[Rend Spirit](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rend+Spirit) art by Stephen Tappin* 

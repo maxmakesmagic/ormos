@@ -75,7 +75,11 @@ render_recovery:
   - Ivory Giant
   occurrences: 2
 ---
+<div class="drop-cap">
+
 One of my favorite pieces of art in *Modern Masters* is the art for the new Ivory Giant. Let's take a look at the art and the art description which got us here.
+
+</div>
 
 Color: White creature  
  Location: A snow-covered valley at night under a cloudless, starry sky.  

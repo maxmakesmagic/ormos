@@ -76,7 +76,11 @@ archive_source:
   sha256: cecb0a3e87d09bd5ec5ff23d015c536463d1f5814de8954685be75f099fc7cb7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Many years ago, I had a conversation with my friend Chris in which each of us described exactly what it looked like when we summoned something in a game of **Magic**. After all, when you're exerting your will to pull something to yourself across an unfathomable distance, there must be some pretty powerful magic at work—and if movies have taught me anything about magic, it's that serious spells are always accompanied by equally serious pyrotechnics.
+
+</div>
 
 ![](https://i.ormos.uk/22/98/22980fc20c13ec9c2403eb715bc3f251d811be8bb8ba21e8bba0fa553eba9fa1.jpg)  
 

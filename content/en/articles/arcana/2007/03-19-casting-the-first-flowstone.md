@@ -73,7 +73,11 @@ render_recovery: []
 ---
 <table><tbody><tr><td><img src="https://i.ormos.uk/cc/91/cc912e6c0b28251c5588768d7e116a9a43752b61a9033d964457fc17c2bb95c6.jpg"></td></tr><tr><td><i><a href="https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flowstone+Slide">Flowstone Slide</a> art by Chippy</i></td></tr></tbody></table>
 
+<div class="drop-cap">
+
 Flowstone is a memetic, animated, rock-like substance able to obey commands and warp into whatever shape is needed. Its power is clear--not only does it represent the mutable +1/-1 ability on creature cards (see [Flowstone Hellion](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flowstone+Hellion) or [Flowstone Slide](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flowstone+Slide)), but it has also formed crucial aspects of Dominaria’s history. Yawgmoth, with the help of his subordinate evincars, cultivated an expanse of flowstone on the plane of Rath. This flowstone expansion caused Rath to overlay Dominaria—all part of Yawgmoth’s plan of invasion. The planar overlay brought with it hordes of Rathi creatures, which then became permanent fixtures of Dominaria.  
+
+</div>
   
   
 

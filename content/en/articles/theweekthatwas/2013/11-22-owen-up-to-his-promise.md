@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 When Owen Turtenwald reached the finals of [Grand Prix Washington DC](https://web.archive.org/web/20131122000000/https://magic.wizards.com/en/events/coverage/turtenwald-finally-triumphant-dc) this past weekend it was six and a half years after his first taste of high-level tournament success. Way back in the spring of 2007, Turtenwald reached the finals of [Grand Prix Columbus](https://web.archive.org/web/20131122000000/https://magic.wizards.com/en/events/coverage/hulk-flash-smashes-columbus)—like this past weekend, it was also a Legacy tournament—and propelled him to the Pro Tour level in Spain at [Pro Tour Valencia](/en/articles/event-coverage/undated/fortier-reigns-in-spain-2). Grand Prix Washington DC also fed a Pro Tour in Valencia but Turtenwald has not needed a GP or PTQ invite in quite some time, with multiple Platinum seasons and a Player of the Year trophy coming in between those two events. 
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw274_turtenwaldtriumphant.jpg)
 

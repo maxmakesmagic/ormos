@@ -75,7 +75,11 @@ archive_source:
   sha256: 4103486faa064ffbfd8b196ca1f1c1e104f355890fe2d61d0e8616c4469e3ebf
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Of all the ways to play **Magic**, it's Commander that best lends itself to using champions. While *Dragon's Maze* comes packed with ten unique heroes from the guilds of Ravnica, **Magic**'s broader history of legendary creatures gives us [more than five hundred](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&type=+%5B%22Creature%22%5D+%5B%22Legendary%22%5D) to pick from. Adding a few more is statistically unlikely to be exciting.
+
+</div>
 
 It's a good thing that isn't the case. Those of you who followed along with [the PAX East panel](/en/articles/feature/2013/03-28-pax-east-panel) will already be familiar with Ruric Thar, the Unbowed. The hero of the Gruul is impressive, to say the least. (Pro Tip: Keeping your eye on the [*Dragon's Maze* Card Image Gallery](https://web.archive.org/web/20140404015522/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/dragonsmaze/cig) will highlight any other champions that have come through.) Today, we have the pleasure of meeting another new option for heading up a Commander deck.
 

@@ -59,7 +59,11 @@ archive_source:
   sha256: d774a022a28d7ee492780f7a2671665d96711cdcdbd34ffc93fc183d8795e15d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Jesper Ejsing's **[Borderland Behemoth](https://web.archive.org/web/20080314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Borderland+Behemoth)** from the *Morningtide* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/6b/64/6b64a5a69c74e21576e3b8e9e5b761aeee69fc8fbeab38b9770eb19cc1b1bc21.jpg)
 

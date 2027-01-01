@@ -145,7 +145,11 @@ render_recovery:
   - here
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome back to the laboratory, **Magic** players one and all! This week is an exciting one: The first week of *Zendikar* previews! On a personal level, I know my interest in the latest large fall expansion was piqued early on, way back when I saw [the Arcana that announced it](/en/articles/arcana/2009/03-25-announcing-zendikar). "Deadly Perils, Priceless Treasures" was (and is) the set's tagline. I was quickly intrigued at the adventurous spirit behind the line, and the cool diamond-shaped expansion symbol helped.
+
+</div>
 
 ![](https://i.ormos.uk/1a/4f/1a4fd46c7b77691927aa8d6cd701130191618ab014df3c281b72a5bf7ec31242.jpg) 
 

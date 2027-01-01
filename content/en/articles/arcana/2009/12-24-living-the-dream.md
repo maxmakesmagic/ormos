@@ -78,7 +78,11 @@ render_recovery: []
 
 ![](https://i.ormos.uk/3d/7e/3d7e982fc119ff4a5efedc6cb0aed4b85f3d2878038c2daab13db48ed070c2aa.jpg)
 
+<div class="drop-cap">
+
 Back in March,there was an enormous Zendikar playtest that took up the entire Pit. I Twittered about it [here](http://twitter.com/dailymtg/status/1397732603), because it turns out that when a bunch of people are playing magic two feet from you, it can be hard to get work done. The other thing that made it hard was that I was playing in the playtest myself.
+
+</div>
 
 In Game 2, I lived the dream. Turn one: [Plains](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains), [Kor Duelist](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Duelist). Turn two: [Forest](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest), [Adventuring Gear](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adventuring+Gear), Equip, Attack. My opponent chump-blocked and then didn't do anything on his turn. This turned out to be a crucial error, because my third turn went like this:
 

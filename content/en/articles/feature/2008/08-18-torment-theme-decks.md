@@ -72,7 +72,11 @@ render_recovery: []
 
 <h3 id="deck1"><img src="https://i.ormos.uk/8a/45/8a453ca7ee95901711a10489f6c797d278d9e2f1c559e234c2b86ffc1c6e6068.jpg" alt="">Grave Danger</h3>
 
+<div class="drop-cap">
+
 The Grave Danger deck dumps lots of cards into your graveyard. And though you'd expect an *Odyssey*-block graveyard deck to focus on threshold cards, this one doesn't. Instead it features powerful grave-eating monsters like [Psychatog](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) and [Organ Grinder](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Organ+Grinder). Even if you reach threshold, you won't be there for long.
+
+</div>
 
 This deck really shines in a long game, but if your opponent starts applying pressure quickly, you'll need to do whatever it takes to survive. Play your creatures right away and don't be afraid to use their discard abilities - you'll make your creatures temporarily stronger and you'll fill your graveyard. With this deck, a full graveyard is a happy graveyard. Those [Psychatog](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog)s and [Organ Grinder](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Organ+Grinder)s will thank you for the meal. [Chainer's Edict](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainer%27s+Edict) and [Churning Eddy](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Churning+Eddy) will help clear the way for your grave-eaters once you're ready to put them into action.
 
@@ -100,7 +104,11 @@ To tune this deck, consider speeding it up and focusing even more on the graveya
 
 <h3 id="deck2"><img src="https://i.ormos.uk/a9/e1/a9e16b899c00e86d8c71eefa1d30492bb699e8f7314314e73222d238d60997ae.jpg" alt="">Insanity</h3>
 
+<div class="drop-cap">
+
 There's nothing quite like good old fashioned beatdown. The Insanity deck swarms your opponents with all kinds of beasties, and it has a few tricks to boot. Sure, thirteen of the deck's creatures cost one or two mana, but that doesn't mean that the deck has no heavy hitters. You also get some big tramplers and lots of ways to pump up your weenies when blockers appear.
+
+</div>
 
 Insanity differs from other beatdown decks because it makes discarding cards seem like a good idea. [Centaur Veteran](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Veteran), [Grotesque Hybrid](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grotesque+Hybrid), [Krosan Archer](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Archer), [Putrid Imp](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrid+Imp), and [Wild Mongrel](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel) are all "symbiotes" - you can discard cards to make them better for a turn. [Nantuko Cultivator](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Cultivator) can get really big if you discard lands when it comes into play, and it replaces the cards you lost, too. [Narcissism](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcissism) turns every one of your cards into a mini-[Giant Growth](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth).
 
@@ -130,7 +138,11 @@ If you like the Insanity deck's speed, you could take out some of the more expen
 
 <h3 id="deck3"><img src="https://i.ormos.uk/21/80/2180113f905af71bf515a7522d24c1d49a6ca7d12861286a3b730fc5ded90cec.jpg" alt="">Sacrilege</h3>
 
+<div class="drop-cap">
+
 Sacrilege is a graveyard-based utility deck with many cards that compliment each other. For example, [Buried Alive](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Buried+Alive), [Gravedigger](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravedigger) and [Ichorid](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ichorid) have great synergy. Play [Buried Alive](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Buried+Alive) to search for the creature card you need, then play [Gravedigger](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravedigger) to get that card into your hand so you can play it. If you don't draw [Gravedigger](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravedigger), choose [Ichorid](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ichorid) and two other black creatures when you play [Buried Alive](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Buried+Alive). You'll get to return the [Ichorid](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ichorid) to play at least twice.
+
+</div>
 
 [Malevolent Awakening](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Malevolent+Awakening) and [Gravedigger](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravedigger) also work like a charm to refresh your resources. Say your opponent finally manages to destroy one of your troublesome creatures. Play [Gravedigger](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravedigger) to get it back. Destroyed again? Sacrifice [Gravedigger](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravedigger) to [Malevolent Awakening](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Malevolent+Awakening) to get it back again. Here's another hint: If you use this trick to play [Teroh's Faithful](https://web.archive.org/web/20080818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teroh%27s+Faithful) a few times, the extra life will help you stay in the game a lot longer.
 
@@ -158,7 +170,11 @@ The Sacrilege deck has a tough time against fast decks. It has only a few remova
 
 <h3 id="deck4"><img src="https://i.ormos.uk/b4/3f/b43f75044a762e203cbb71d3b4bb4276e30804be5743e76ff5216e84373c8338.jpg" alt="">Waking Nightmares</h3>
 
+<div class="drop-cap">
+
 Black-red control never really feels like control. That's because while the deck deprives your opponents of their cards and lands, it also tries to deal as much damage as possible so your opponents will be out of the game before they can refresh their resources.
+
+</div>
 
 The Waking Nightmares deck blurs the line between control and beatdown even further. With any of its fifteen Nightmares - creatures that remove something from the game for as long as they're in play - you can eat away at your opponent's resources and beat them down with the same card.
 

@@ -91,7 +91,11 @@ render_recovery:
   - Death Spark
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Before we get to the preview, some quick facts on *Coldsnap* with regard to Organized Play:
+
+</div>
 
   
 

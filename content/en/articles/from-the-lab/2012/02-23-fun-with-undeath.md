@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 *I'm back. I mean, welcome back, and all that. I'm just... okay, just, read. I died, okay? Last Saturday. But I came back, somehow. And I feel...stronger. More sturdy. A bit angrier, even. Okay, you caught me. Full blown evil. I don't even understand it. Mikaeus can't be behind this (unless I'm not human... there could be something there).*
+
+</div>
 
 ![](https://i.ormos.uk/51/0a/510a66464b59e1fe80accc1b3e5adb361f9d2a7c11286c0100c4669bc89f81a9.jpg)  
 

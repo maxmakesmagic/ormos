@@ -67,7 +67,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The [*Morningtide* Launch Parties](/en/articles/event-coverage/undated/magic-the-gathering-launch-parties-4) are only a day away! To get you prepared for *Morningtide*'s glory, take a step back in time to the set's Prerelease weekend for more than 90 minutes of audio coverage, from first glance to lasting impressions.
+
+</div>
 
 Join Rich Hagon at [The Games Club](https://web.archive.org/web/20080131000000/http://www.wizards.com/leaving.asp?url=http://www.thegamesclub.org&origin=mtgcom_podcast_24) in central London (UK) as he brings you the sights, sounds, and smells of the *Morningtide* Prerelease weekend. With almost 300 players, fabulous artist Wayne England, an army of judges and 150 shiny new cards, there’s something here for everyone. 
 

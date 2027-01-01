@@ -1634,7 +1634,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/7c/84/7c84f452748892d014127408bfb3cab995291991f7d779556d187f42f50aeb78.jpg)
 
+<div class="drop-cap">
+
 Greetings! I hope you all had fun this weekend at the [*Betrayers of Kamigawa* Release Weekend](/en/articles/intotheaether/2005/02-22-betrayers-ink-eyes-and-wotc-elf). I know that I... 
+
+</div>
 
 Well. Actually...
 

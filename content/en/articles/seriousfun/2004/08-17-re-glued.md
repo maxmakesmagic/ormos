@@ -224,7 +224,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 What does a column devoted to unusual formats do when the theme week involves an unusual set, like *Unglued*?
+
+</div>
 
 First, the author actually studies *Unglued*.
 

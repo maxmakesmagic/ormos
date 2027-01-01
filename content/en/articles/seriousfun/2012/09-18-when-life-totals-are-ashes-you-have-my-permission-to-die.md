@@ -180,7 +180,11 @@ render_recovery:
   - epic enchantment time
   occurrences: 1
 ---
+<div class="drop-cap">
+
 This is the final week for *Return to Ravnica* previews.
+
+</div>
 
   
 

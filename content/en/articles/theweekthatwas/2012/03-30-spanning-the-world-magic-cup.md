@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 07c447d6ab1b88bf9b71406fbcc6ab57ccd3b59fa55b18621f6ceea1a52d1417
 ---
+<div class="drop-cap">
+
 I hope you went ahead and earned yourself some Planeswalker Points over the past season—[somewhere between 50 and 300 depending on where you live](https://web.archive.org/web/20120330000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/event/worldmagiccup/qualifiers#countries)—because you have basically the rest of this weekend to get whatever points you might be missing to qualify to play in your 2012 World **Magic** Cup Qualifiers. Events start on April 14, and there will be three in each country eligible to run qualifiers. You can read all about the events in [this article by Helene Bergeot](/en/articles/feature/2012/03-27-getting-ready-for-world-magic-cup-qualifiers). All of this is, as the event title would imply, feeding the rosters of the World **Magic** Cup teams, and I can't recall being this excited for a new event since the announcement of the Masters Series more than a decade ago.
+
+</div>
 
 ![](https://i.ormos.uk/04/9a/049a2f6a9812b32372e38bb61753549d2f68d085bbc9411a633f5d7e3abe7e04.jpg)
 

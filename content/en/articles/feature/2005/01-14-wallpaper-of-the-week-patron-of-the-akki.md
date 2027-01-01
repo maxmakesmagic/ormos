@@ -60,7 +60,11 @@ archive_source:
   sha256: cf5326e128fb7a0e1dcd9025871b280916cb1f7464a5658e6488b1ad1515d851
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Jim Nelson's **[Patron of the Akki](https://web.archive.org/web/20050114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patron+of+the+Akki)** from the upcoming *Betrayers of Kamigawa* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/1c/e3/1ce33febdc6d91524dbea07081b4c2db849afc7ef74527bfd7e0d47586679376.jpg)
 

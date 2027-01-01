@@ -71,7 +71,11 @@ archive_source:
   sha256: 247244653269b0dedce3cb4df5930489cb1aa52bfa55d38119dd6af2139c8021
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Jason Chan's [Koth of the Hammer](https://web.archive.org/web/20101210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Koth+of+the+Hammer) artwork from *[Scars of Mirrodin](https://web.archive.org/web/20101210000000/http://archive.wizards.com/magic/tcg/ProductArticle.aspx?x=mtg/tcg/scarsofmirrodin/productinfo)*. Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

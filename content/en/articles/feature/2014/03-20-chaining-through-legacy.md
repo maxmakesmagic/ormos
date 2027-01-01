@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Legacy is a great format with a breadth of options, depending on what you're trying to do. If you're looking to play a combo deck, there are seemingly endless options, ranging from the suicidal "Oops! All Spells" to something a little more resilient, like today's deck.
+
+</div>
 
 ![Food Chain](https://i.ormos.uk/86/9e/869ed5a4839e79e9c08ed1e1dd8135bbe1d3670fdca5d60e39e02dd15215c921.jpg)
 

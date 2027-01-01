@@ -73,7 +73,11 @@ render_recovery:
   - Apocalypse
   occurrences: 36
 ---
+<div class="drop-cap">
+
 This match pits two of the all-time greats against one another, playing decks that, well, let's just say that "all-time greats" is not a good choice of descriptions for them. Gary was packing the five-color John Avon special that usually wins via attrition (either Millstone or Legacy Weapon). Kai was stuck with the Glen Angus deck, which was basically four Spiritmongers and a bunch of tenuous combos that revolve around changing creatures' colors.
+
+</div>
 
 Kai started with a mulligan, evening out the players' starting hand size. His six-card hand was also bad, but he had to keep it. "I parised a hand with Collapsing Borders into another one," he moaned, "How lucky."
 

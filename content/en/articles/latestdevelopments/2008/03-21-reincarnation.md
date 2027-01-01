@@ -109,7 +109,11 @@ render_recovery:
   - Click to toggle.
   occurrences: 36
 ---
-Every**Magic** card has a natural life cycle. First it's just a sparkle in a designer's eye. With a little luck, the card is soon born into a Multiverse card file. Then developers clean, educate, and nurture the card to help it grow up big and strong. The card goes to school through internal playtesting, learning where it wants to be in life, interacting with its classmates, and inching ever closer to its adult form.
+<div class="drop-cap">
+
+Every **Magic** card has a natural life cycle. First it's just a sparkle in a designer's eye. With a little luck, the card is soon born into a Multiverse card file. Then developers clean, educate, and nurture the card to help it grow up big and strong. The card goes to school through internal playtesting, learning where it wants to be in life, interacting with its classmates, and inching ever closer to its adult form.
+
+</div>
 
 With school all done, the card graduates to the "real world" on the Prerelease weekend. Designers and developers can no longer change it. Now the card has to stand on its own. At first the card is the new guy on the block everyone is sizing up. The card plunges into experimental relationships with a variety of other cards, some nice and simple, some crazy and wild, in a quest to find the best combination.
 

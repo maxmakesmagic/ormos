@@ -440,7 +440,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/41/21/4121dc4696019317f711d3abd6378053ba4980a928098026d37a416edbbffd81.jpg)
 
+<div class="drop-cap">
+
 For the last few years Itaru Ishida was the favorite to break the Japanese drought at the Pro Tour. Whenever talk turned to who would be able to break through and finally win Japan a Pro Tour, Ishida's name would always end up on a very short list. Now that Kuroda had taken the pressure off with his historic win in Kobe perhaps Ishida can start to experience the same type of success that he has had on The GP circuit--he has made the Top 8 of almost every Grand Prix he has taken part in.
+
+</div>
 
 Ishida was 6-0 to this point with a ridiculous deck that sported Skullclamp, Fireball, Mask of Memory and other good removal spells like Terror, Echoing Ruin, and Murderous Spoils. He was lock at this point to make Day Two. He was paired down against a player also on the second leg of a journey that included a stop in Kobe.
 

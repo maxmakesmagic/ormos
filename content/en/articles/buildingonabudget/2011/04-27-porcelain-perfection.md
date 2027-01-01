@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 The entirety of *New Phyrexia* appeared in the [Card Image Gallery](https://web.archive.org/web/20140523205939/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/newphyrexia/spoiler) on Monday, and the new set is certainly going to shake things up in all Constructed formats. Mental Misstep will change the way Legacy is played forever. When combined with [Splinter Twin](https://web.archive.org/web/20110427000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin), Deceiver Exarch introduces a very real combo threat to the Standard metagame.
+
+</div>
 
 ![](https://i.ormos.uk/25/7a/257ac4a6823f641927bc40df0ff3aff2f04f8066bd9c5ddd92dcbec2ed506641.jpg)  
 

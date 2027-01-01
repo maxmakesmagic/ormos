@@ -89,7 +89,11 @@ Whispering Madness | Art by [Clint Cearley](https://web.archive.org/web/20130101
 
   
 
+<div class="drop-cap">
+
 It's *Gatecrash* preview season, and I get to start with one of the most-anticipated cards—at least in the **Magic** circles I play. This card comes from one of the most popular guilds, and it's a face you'll never truly see. 
+
+</div>
 
 It doesn't look like this.
 

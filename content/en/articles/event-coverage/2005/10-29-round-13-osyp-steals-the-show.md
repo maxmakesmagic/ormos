@@ -43,7 +43,11 @@ archive_source:
   sha256: df1e7555aea74832d8a3ad8822daaec6e4cf960361c408164d3c21ef8bda104c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Osyp Lebedowicz was playing a mono-red Goblin deck this tournament while Geoffrey Siron - last seen playing a near-mono-red draft deck while winning Pro Tour-London - was playing Golgari Madness, the Tog/Madness hybrid deck that has kept him and Craig Jones near the top of the standings for most of the tournament. ![](https://i.ormos.uk/57/e9/57e9118e575fe82bb374636ff93cb1230ce126fb0551121ca9c1812736822a82.jpg)*The crowd gathered to see what Osyp and Geoffrey were up to.*
+
+</div>
 
 Mike Flores and I were discussing the matchup before the round and it was his contention that the Tog hybrid could not withstand a blistering early game from Goblins or Affinity. He seemed startled that the deck had been doing as well as it had with so many of those two archetypes running around. Hopefully this match between the American and Belgian standouts would shed some light on the subject.
 

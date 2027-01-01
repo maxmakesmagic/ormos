@@ -548,7 +548,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 First, I want to ask you all for a favor. If you have any pro players in your area who played at [Pro Tour - Houston](/en/articles/event-coverage/2002/11-08-live-coverage-of-2002-pro-tour-houston) and got wrecked by Cabal Therapy, please point out to them that they should be reading Single Card Strategy. We all knew the power of [Therapy](/en/articles/singlecardstrategies/2002/08-12-scs-cabal-therapy) *months* ago!
+
+</div>
 
 Now, on to the article . . .
 

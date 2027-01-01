@@ -190,7 +190,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 My airspace was unprotected. Oh, I had a couple of critters guarding the ground, nice fat deterrents from earthbound threats, but I had absolutely nothing skywards. 
+
+</div>
 
 Dmitri, on the other hand, had a Morphling. He looked around, saw that I was the only person open, and shrugged. “I attack you,” he said. 
 

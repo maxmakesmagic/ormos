@@ -693,7 +693,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Happy Thursday to my loving and adoring fans! (And to the sadistic creeps plotting against me. I know who you are, and I want you to have a happy Thursday anyway. So there.) At the bottom of this column I'll provide some odd decks made with an odd theme. Before that, though, I'm going to flatter you and ask for your help. But even before that, I'm going to go over the mission statement of this column. 
+
+</div>
 
 I may be the new Darrin, but it's the same old *Bewitched.* House of Cards isn't going to radically change. My job as the butler of the House is to educate and entertain by creating interesting **Magic** deck ideas. Some decks will be based on a cool theme, others on a specific card, and some will come out of left field. But no one, least of all me, expects you to build any of these decks card-for-card and go enter a tournament. My decks are not intended to be tournament caliber. They may or may not even be living room caliber, though that's your call. No, what House of Cards has always sought to provide is not decks, but inspiration. I want to jog your brain into thinking about deckbuilding from an angle you've never considered before. I want you to say, "That's a cool combo, but I can build a *good* deck around it." I want you to pick up on an interesting theme and suggest it for your next casual play session. I want you to say, "I never thought of that for a deck," then build *your* version of it with the cards you own. And then I want you to tell me about it. 
 

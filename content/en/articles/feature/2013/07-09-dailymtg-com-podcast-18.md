@@ -67,7 +67,11 @@ render_recovery:
   - DailyMTGCast@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 On this episode, Trick and Gavin talk with R&D's Dave Guskin, lead developer for ***Magic** 2014*. The audio is a little wonky as something happened to Dave's microphone, but the content more than makes up for it as Dave shares his journey to Wizards and what it is he does for the company!
+
+</div>
 
 **[Episode 18 - ***Magic** 2014* with Dave Guskin](https://media.ormos.uk/28/72/2872fc4dd41c64910b7c58cfdafbf47da2d250c94b93d82506ae6962f5b7a99d.mp3)** - *(31:14)*  
  (14.3 MB)

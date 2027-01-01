@@ -171,7 +171,11 @@ render_recovery:
   - Jace, the Mind Sculptor
   occurrences: 111
 ---
+<div class="drop-cap">
+
 Today, I'm going to look at one of my oldest Commander decks, Sygg, River Guide. 
+
+</div>
 
  ![Sygg, River Guide](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Sygg,%20River%20Guide&options=) 
 

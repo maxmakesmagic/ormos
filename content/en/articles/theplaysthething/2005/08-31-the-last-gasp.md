@@ -92,7 +92,11 @@ render_recovery:
   - Which option is best?
   occurrences: 10
 ---
+<div class="drop-cap">
+
 Before we get to this week's article I need to issue a quick correction and an apology. A lot of readers were confused by [last week's article](/en/articles/theplaysthething/2005/08-24-going-off-to-war) because they did not understand why your opponent would not tap a [Kami of Ancient Law](https://web.archive.org/web/20050831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+Ancient+Law) to destroy your [Manriki-Gusari](https://web.archive.org/web/20050831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manriki-Gusari) with one of his before you could even equip a creature. The reason is that the diagram that was posted was incorrect; both copies of [Kami of Ancient Law](https://web.archive.org/web/20050831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+Ancient+Law) were supposed to be tapped. I accidentally omitted that information and (as those of you who read the message boards for that article already know) Scott was out and therefore unable to catch and correct my error in time. Hopefully the article now makes a lot more sense. I have improved the procedure for catching such errors and I will do everything I can to make sure similar errors do not occur in the future.
+
+</div>
 
 <table><tbody><tr><td><a href="https://web.archive.org/web/20050831000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/fcpics/play/zm8_legacy-lg.jpg"><img src="https://i.ormos.uk/82/15/8215610b0e4e00adc79667a8733a918ec79503f226146448dda5a9532c3b1518.jpg"><br><i>Click to enlarge</i></a></td>&#10;			</tr></tbody></table>
 

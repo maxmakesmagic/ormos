@@ -89,7 +89,13 @@ archive_source:
   sha256: d39f9c75ccb03b6b939da6859b1838e1a2fcc8967119e2f32bfeb114fa4e4bda
 render_recovery: []
 ---
-![](https://i.ormos.uk/43/31/433151d3c5e89b232cd8a78690d1cd944e66574f0c5f0ff72d2fd80e482e178f.jpg) Ten years ago Wizards of the Coast took an incredible gamble and launched the **Magic** Pro Tour, starting a phenomenon that would completely change the face of the hobby gaming industry. Since then **Magic** players have traveled the world, made a living playing the game, and taken home well over *twenty-four million dollars* in prize money in the process! 
+![](https://i.ormos.uk/43/31/433151d3c5e89b232cd8a78690d1cd944e66574f0c5f0ff72d2fd80e482e178f.jpg)
+
+<div class="drop-cap">
+
+Ten years ago Wizards of the Coast took an incredible gamble and launched the **Magic** Pro Tour, starting a phenomenon that would completely change the face of the hobby gaming industry. Since then **Magic** players have traveled the world, made a living playing the game, and taken home well over *twenty-four million dollars* in prize money in the process!
+
+</div>
 
 It all started in New York, 1996. The first Pro Tour had its own video, "Showdown in New York" which was produced by Mark Rosewater and featured commentary by Henry Stern. Some time back, in his article "[On Tour, Part 1](/en/articles/makingmagic/2004/07-26-on-tour-part-1)" Mark wrote the following:
 

@@ -81,7 +81,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Walking the Planes is a semi-regular video series we produce with Shawn Kornhauser and Nate Holt. Their most recent episode brought them here to Wizards Headquarters before PAX and the **Magic Online** Community Cup.
+
+</div>
 
   
 

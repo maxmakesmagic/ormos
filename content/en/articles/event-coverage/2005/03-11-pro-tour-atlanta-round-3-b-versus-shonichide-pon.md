@@ -43,7 +43,11 @@ archive_source:
   sha256: 4fc1c7b9608a86a775cd672e2daccd99d2d903d7906403032c7d0a0f4d4a3272
 render_recovery: []
 ---
+<div class="drop-cap">
+
 B:B and Shonichide Pon were undefeated after two rounds but the teams expected nothing less than perfection. Who can blame them? Shonichide Pon features Mashashi Oiso, Katsuhiro Mori and Masahiko Morita. A few of the best Japanese players at this event. Oiso has placed in two Top 8s in the past year and just recently won Grand Prix-Boston. They didn't know it yet but they would be facing off for the first time against :B. The team of Tim Aten, Gadiel Szliefer and John Pelcak won the Team Grand Prix in Chicago and finished in 7th at Pro Tour Seattle. ![](https://i.ormos.uk/2b/78/2b78e8b924e9f5845d6faca02b2931d0a30e07213c231ff42415fb18f9a9a803.jpg)*:B grabbed for colors during their deckbuild.*
+
+</div>
 
 During deckbuilding, the Americans started off by each grabbing a color. Aten took the blue cards, Szliefer the white cards, and Pelcak the black cards. Pelcak was none too happy when his teammates started talking about [Dampen Thought](https://web.archive.org/web/20050311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dampen+Thought) making a threat into the air.
 

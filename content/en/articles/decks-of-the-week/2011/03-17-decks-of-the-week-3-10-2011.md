@@ -69,7 +69,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;&#10;&#10;&#10;&#10;&#10;<div id="storelocatorsearchbox586403047">&#10;    <img src="https://i.ormos.uk/08/18/08185f1c0bcea1779a3d0307df423ad529c2d56a33bf60e17f7fd2daaa0c479d.png">&#10;    <div>Find a Qualifier Near You!</div>&#10;    <div>Find a Qualifier Near You!</div>&#10;    <img src="https://i.ormos.uk/aa/2d/aa2d856b8b1852be77c7f1ab5a2a8d77bb1a0a6905da307d9b4e020d21db0d65.png">&#10;    <div id="storelocatorinput586403047">&#10;        &#10;        <div id="storelocatorsearchbutton586403047"></div>&#10;    </div>&#10;</div>&#10;&#10;&#10;&#10;<div>&#10;&#10;</div></td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Do you like putting a Sword of Feast and Famine on your Mirran Crusader? How about pumping your elf army with Ezuri, Renegade Leader? Ramping to massive mana for the single-turn Scapeshift/Valakut combo kill? Dropping a turn-one Goblin Guide and never looking back? Or maybe even some serious enters-the-battlefield shenanigans with Flickerwisp, Sun Titan, Wall of Omens, Glimmerpoint Stag, and Lone Missionary? Then Extended may be the format for you. All of those strategies earned invitations to Pro Tour Nagoya last weekend, showing off a diverse metagame stretching across the last four blocks of **Magic**. With only four weekends left to grab your invitation, find a qualifier near you now! 
+
+</div>
 
 *   **Pro Tour Nagoya Qualifier Season (Extended)**
 

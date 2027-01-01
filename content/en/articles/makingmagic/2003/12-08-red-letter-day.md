@@ -84,7 +84,11 @@ archive_source:
   sha256: 60eb5fcd8c047e661da0e7973d5aca80a1aebfb38197a2743b61627218bb50df
 render_recovery: []
 ---
-It’stime for another mailbag column, where I answer some of the voluminous mail sent to me by all of you, my faithful readers. To justify my pun-laden title, all of the letters will appear in red. But enough of my babbling, let’s hear some of you babble.
+<div class="drop-cap">
+
+It’s time for another mailbag column, where I answer some of the voluminous mail sent to me by all of you, my faithful readers. To justify my pun-laden title, all of the letters will appear in red. But enough of my babbling, let’s hear some of you babble.
+
+</div>
 
 To start with, I thought I’d begin with a post that didn’t show up in my mailbox but rather was posted on the thread to my last column.
 

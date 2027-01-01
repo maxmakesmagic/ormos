@@ -76,7 +76,11 @@ archive_source:
   sha256: 714ca4dead60c84e2060a59ae8ccb8c1faafc648b293be4fbb0b573fe03adbeb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Who remembers this fine little ditty from *Stronghold*?
+
+</div>
 
 ![Wall of Blossoms](https://i.ormos.uk/41/76/4176734f6dc82de9ab770c3f08ea63828a5e477012cfdfa6e328ee62e6dfa834.jpg)
 

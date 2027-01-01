@@ -67,7 +67,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/07/ce/07ce1f80cb7a4b3d2f80eb73ba320b4e79fafd4349a3b469873e6d7822718d36.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Paul Cheon and Ben Lundquist, U.S. National teammates.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Sitting at the 1-2 draft table is never a particularly fun time. Both of these players lost an entire day flying to this country, and they obviously don't want to see their weekend end after only four measly rounds. Of course, facing a fellow teammate on the National Team just makes it that much worse, which is why U.S. Nationals winner Paul Cheon and runner-up Ben Lundquist groaned when they saw the Round 4 pairings. Nothing could be done, obviously. They simply shrugged and faced that fact that one of their Pro Tours would be over in less than sixty minutes.
+
+</div>
 
 ### Game 1
 

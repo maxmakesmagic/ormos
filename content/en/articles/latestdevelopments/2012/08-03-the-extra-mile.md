@@ -76,7 +76,11 @@ archive_source:
   sha256: f394da6997a4afbe9cc93643faeed7d11f44ddf401ee21348508c8304fe85cb4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I was talking to independent-website **Magic** personality and Seattle-area PTQ fixture Zaiem Beg the other day—by "talking" I mean "getting crushed by him in a ***Magic** 2013* draft"—and he made a remark that really stuck with me.
+
+</div>
 
 ![](https://i.ormos.uk/7f/47/7f470d70019684f3b06a22933b8a422bf538a2c4490addf7c4d2c2359472528e.jpg)
 

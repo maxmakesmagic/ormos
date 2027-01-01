@@ -84,7 +84,11 @@ archive_source:
   sha256: dbc3061acbae574c4fbd644004d881ac31f84e4682494b9e7ea56c43b3972eaa
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Every hundred weeks, I write a column where I review the last hundred weeks of columns, grading each one and providing insights and trivia about them. If you've cracked my naming convention, you've figured out that this is the fourth such column. Here are the first three:
+
+</div>
 
  
 

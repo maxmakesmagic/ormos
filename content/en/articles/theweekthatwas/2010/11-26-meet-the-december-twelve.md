@@ -96,7 +96,11 @@ render_recovery:
 ---
 *Wizards of the Coast offices are closed for the Thanksgiving holiday. Last week's article is below in case you missed it, and we'll be back with new articles on Monday, November 29!*  
 
+<div class="drop-cap">
+
 For almost all of the hundreds upon hundreds of players heading to compete in the World Championships taking place in Chiba, Japan there is the standard prize purse of a couple hundred thousand dollars waiting to be paid out in the main event. For a smaller subset of those players there is the Team Championship with its guaranteed minimum payout of a thousand dollars per team member. For an even smaller subset—a dozen grizzled **Magic Online** grinders—there is shot at a first prize that exceeds all in the main event save the $45,000 for first place. I am talking, of course, about the **Magic Online** World Championship that will take place during Worlds on December 9-12. From the fact sheet:
+
+</div>
 
 ADMISSION: FREE – No Tix, No Product for Limited, Invitation only  
  PRIZE SUPPORT: Prizes paid as follows:

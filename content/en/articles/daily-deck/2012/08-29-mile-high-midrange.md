@@ -96,7 +96,11 @@ render_recovery:
   - Thalia, Guardian of Thraben
   occurrences: 34
 ---
+<div class="drop-cap">
+
 Standard seemed to be solved. There were Delver decks, decks that used to play Delver, Birthing Pod decks, Ramp decks, and the occasional undead deck would crawl out of the grave for a Top 8. Sure, some fringe decks filled things out, but the metagame seemed pretty stable. But Michael Lee showed a different side of Standard this past weekend at the StarCityGames Open in Denver.
+
+</div>
 
  ![Strangleroot Geist](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Strangleroot%20Geist&options=) 
 

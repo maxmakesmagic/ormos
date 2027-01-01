@@ -694,7 +694,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome back to the Azorius Ascendant theme deck evolution! As you may have noticed, this series has been expanded to a third week. Originally I had slated the evolution to take only two weeks, but this U/W deck has taken a lot of love to get going, and there's still a lot of room for improvement. 
+
+</div>
 
 There were many good questions and comments made on [the forums of my last article](https://web.archive.org/web/20060717000000/http://boards1.wizards.com/showthread.php?t=665218&page=1&pp=30), and I'd like to address them. Answering these questions will help explain my thought process regarding many of the changes I did (or didn't, or will eventually) make to the deck.
 

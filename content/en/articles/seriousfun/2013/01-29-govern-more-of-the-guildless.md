@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Ideas are strange. Sometimes, they're just bad and we feel silly later for having tried them. (But we learn.) More often, the good ideas hide in plain sight waiting for their moment to be revealed.
+
+</div>
 
 ![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/images/magic/daily/sf/sf232_last_thoughts.jpg)
 

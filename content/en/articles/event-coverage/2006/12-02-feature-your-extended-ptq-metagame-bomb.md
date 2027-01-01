@@ -43,7 +43,11 @@ archive_source:
   sha256: 3d0211c2a76aa7a0c5a5ca0c83f43431ea9d4d192d5ff2a82a392e274a9abca1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As I promised Friday, here are the average points posted by the various Extended deck archetypes during Friday's action. These numbers will play a large part in setting the Extended metagame for the PTQ season, so sit up straight and pay attention while I whack you with the stats stick.
+
+</div>
 
 <table><tbody><tr><td><b>Num</b></td><td><b>Per</b></td><td><b>Archetype</b></td><td><b>Avg Points</b></td>&#10;				</tr><tr><td>5</td><td>1.58</td><td>Aggro Loam </td><td>11</td>&#10;				</tr><tr><td>9</td><td>2.85</td><td>Trinket Angels</td><td>10.89</td>&#10;				</tr><tr><td>94</td><td>29.75</td><td>Boros Deck Wins </td><td>9.3</td>&#10;				</tr><tr><td>14</td><td>4.43</td><td>Gifts Rock </td><td>9.14</td>&#10;				</tr><tr><td>15</td><td>4.75</td><td>ScepterChant </td><td>9.13</td>&#10;				</tr><tr><td> </td><td> </td><td>Ritual Desire</td><td>8.57</td>&#10;				</tr><tr><td>11</td><td>3.48</td><td>Zoo </td><td>8.55</td>&#10;				</tr><tr><td>13</td><td>4.11</td><td>Rock and Flow </td><td>8.54</td>&#10;				</tr><tr><td>30</td><td>9.49</td><td>U/W Tron </td><td>8.27</td>&#10;				</tr><tr><td>8</td><td>2.53</td><td>Friggorid </td><td>8.25</td>&#10;				</tr><tr><td>13</td><td>4.11</td><td>Psychatog </td><td>8</td>&#10;				</tr><tr><td> </td><td> </td><td>Seething Goblins</td><td>7.56</td>&#10;				</tr><tr><td>19</td><td>6.01</td><td>Heartbeat Desire </td><td>7.1</td>&#10;				</tr><tr><td>15</td><td>4.75</td><td>Dirty Kitty Goblins </td><td>7</td>&#10;				</tr><tr><td>6</td><td>1.9</td><td>Sunny Side up </td><td>6.83</td>&#10;				</tr><tr><td>14</td><td>4.43</td><td>Affinity </td><td>6.21</td>&#10;				</tr><tr><td>11</td><td>3.48</td><td>Balancing Tings </td><td>4.1</td>&#10;				</tr></tbody></table>
 

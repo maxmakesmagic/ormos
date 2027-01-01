@@ -52,7 +52,11 @@ archive_source:
   sha256: be32eadc2022d6ad849982fb74f32e9bba8a7eedfd6574fecac8107a44ae2448
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Relative newcomer Justin Robb overcame a field of more than 450 Modern players to win [Grand Prix Brisbane](/en/articles/event-coverage/undated/justin-robb-triumphant-in-brisbane). Across the Pacific, Pierre-Christophe Mondon won the first Grand Prix using *Theros* Limited in [Oklahoma City](https://web.archive.org/web/20131011000000/https://magic.wizards.com/en/events/coverage/mondon-devoted-victory-okc). Congratulations, Justin and Pierre-Christophe! And speaking of *Theros* Limited, that is not only the format for this season's PTQs, but it's also on display this weekend at [Pro Tour *Theros*](https://web.archive.org/web/20131011000000/https://magic.wizards.com/en/events/coverage/dezani-proclaims-allez-les-bleus-pro-tour)Pro Tour *Theros*. It's too late to get into that Pro Tour, but you can still qualify for the next one. Find a PTQ near you with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#bog)! Good luck; have fun!
+
+</div>
 
 *   **Grand Prix Brisbane (Modern)**
     *   [Top 8 Decklists](/en/articles/event-coverage/undated/justin-robb-triumphant-in-brisbane)

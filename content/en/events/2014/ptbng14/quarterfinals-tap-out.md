@@ -112,7 +112,11 @@ Anssi Alkio
 
   
 
+<div class="drop-cap">
+
 Though they share the same colors, the two decks featured in this Quarterfinals match could not be any different. Finland's Anssi Alkio made his way to his first Top 8 on the back of a 9-0-1 record in the Modern rounds of the tournament, choosing to run an updated version of U/R Twin, a very potent combo deck capable of an immense amount of disruption, as well as the potential for an explosive final turn. Opposite him is Lee Shi Tian from Hong Kong playing an innovative UR Blood Moon-based control deck called Blue Moon. The deck is designed to take advantage of most Modern decks' reliance on nonbasic lands for their mana base. 
+
+</div>
 
 ![](http://www.wizards.com/mtg/images/daily/events/ptbng14/qf_alkio_lee.jpg) 
 

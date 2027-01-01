@@ -76,7 +76,11 @@ archive_source:
   sha256: b72122dd34ce3f3705a82a2205773da13f6a4cd682ef5c914219b410d2749404
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In light of recent columns on sanctioning team formats and various limited variants multiplayer enthusiasts can try, I'd like to spend a column hammering home a format our play group has found extremely rewarding: Emperor Draft. We'll go through the who, what, where, and how.
+
+</div>
 
 ### How Many Can Play?
 

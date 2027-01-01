@@ -84,7 +84,11 @@ archive_source:
   sha256: d4506002a405872067edcba266bcae2a43591d01adcfeabc15ad0527b0a34a4c
 render_recovery: []
 ---
-Letme begin this week's column by quickly addressing last week's column. (I got a *little* bit of mail.) While I might be mad (as in crazy, not angry), there is a method to my madness. My follow-up to “[Elegance](/en/articles/makingmagic/2004/10-14-elegance)” will be next week. I think it will answer a number of questions that have popped up. I promise it will have less links and I might even mention the word “**Magic**” a few times. Until then, I ask you all to debate the following question: Is “Elegance” elegant?
+<div class="drop-cap">
+
+Let me begin this week's column by quickly addressing last week's column. (I got a *little* bit of mail.) While I might be mad (as in crazy, not angry), there is a method to my madness. My follow-up to “[Elegance](/en/articles/makingmagic/2004/10-14-elegance)” will be next week. I think it will answer a number of questions that have popped up. I promise it will have less links and I might even mention the word “**Magic**” a few times. Until then, I ask you all to debate the following question: Is “Elegance” elegant?
+
+</div>
 
 And now, this week's column:
 

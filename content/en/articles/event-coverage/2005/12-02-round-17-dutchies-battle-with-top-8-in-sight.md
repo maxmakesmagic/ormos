@@ -43,7 +43,11 @@ archive_source:
   sha256: 78a50d7a9d085af9ca43e7652393f574e61e5d4c863ee2e893c7bf988a7b5a11
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The two players chattered on in Dutch for a good while before the match started. Being an ignorant American, I couldn't understand a word they said. However, I do have something in Dutch to say to all of you.
+
+</div>
 
 Ik bedoel.
 

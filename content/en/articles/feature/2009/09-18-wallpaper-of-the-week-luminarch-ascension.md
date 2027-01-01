@@ -60,7 +60,11 @@ archive_source:
   sha256: 263d989f9975d36cb409b434ad285dabb08dbaf5e58835cd39947bce88fa2343
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Michael Komarck's [Luminarch Ascension](https://web.archive.org/web/20090918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Luminarch+Ascension) art from *Zendikar*. Enjoy.
+
+</div>
 
 ![Luminarch Ascension](https://i.ormos.uk/10/66/1066e2a2608184feb834d196be17cd5b8b7c82c3b626a17877208696bc502c24.jpg)
 

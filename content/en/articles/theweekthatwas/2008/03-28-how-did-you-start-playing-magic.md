@@ -84,7 +84,11 @@ archive_source:
   sha256: e30c9e3d9a9a2fa1705175fb8934603ab513c8f020f43314a383d0a83830a72b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 That is a question I ask all my interview subjects, and the answer is invariably some number of moments after the first time that person stepped inside of a dedicated gaming establishment. While gaming stores are commonplace now, that was not always the case in the early days of **Magic—**and stumbling into one of those special enclaves was an epiphanousexperience akin to finding an extended family of gamers you never knew you had. 
+
+</div>
 
 In the book *Jonny Magic and the Card Shark Kids*, author David Kushner described a pivotal moment in Jon Finkel's life when the future greatest player in the history of the game was a lonely teenager living in England. Bicycling home from school, Jon discovered a store called Fun and Games and met a store owner playing a brand new card game called **Magic: The Gathering**. To say that Jon's life was forever changed the moment he crossed the threshold into Fun and Games would be the height of understatement.
 

@@ -89,7 +89,11 @@ render_recovery:
 ---
 ![](http://www.wizards.com/global/images/mtgcom_arcana_605_pic1_en.jpg)
 
+<div class="drop-cap">
+
 Above is a detail shot of the art of a *Fifth Dawn* card. These guys are Nim. Nim are pernicious ex-people that have become zombified by the necrogen puffed out of the smokestacks of the Mephidross Swamp. These particular Nim are having somewhat of a bad day -- they seem to have pained grimaces on under their [cranial plating](https://web.archive.org/web/20040713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=cranial+plating) and are bent over in agony. In fact, now that we look closely, their limbs and -- guts? -- appear to be burning up from the inside! What's happening to these unfortunates?
+
+</div>
 
 This sketch might give us a clue. 
 

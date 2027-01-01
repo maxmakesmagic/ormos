@@ -72,7 +72,11 @@ archive_source:
   sha256: b82fc96edc2f4caa8f0e7a37cf58c98acac11d43043a36da2002db96b27d6d33
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Rune answers more of your rules questions, including the often-asked "What creature type are lands?"
+
+</div>
 
 ### GENERAL/OLDER CARD QUESTIONS
 

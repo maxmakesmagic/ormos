@@ -248,7 +248,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hi there.
+
+</div>
 
 <figure class="card-frame"><a><img alt="Fistful of Force" src="https://i.ormos.uk/e1/f1/e1f11d7349f3e888ba0df6dee8943d202b4d0d5d36ab35b6f06aabe10421c451.jpg"></a></figure>
 

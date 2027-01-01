@@ -68,7 +68,11 @@ archive_source:
   sha256: 6621c296ca679c22521773b574ee3daf04f7e8fc95c240aa9a889cb0181d21b9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Happy holidays folks! I'm a big fan of [Aaron Forsythe](https://web.archive.org/web/20140127032524/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Aaron%20Forsythe)'s yearly "From the Director's Chair" end-of-year wrap up on the **Magic** R&D side, so I wanted to start a similar tradition on the **Magic Online** side.
+
+</div>
 
 Thanks to you, we had an amazing 2012—**Magic Online**'s best year ever, in fact. **Magic Online** tends to mirror the fortunes and success of **Magic** in general, and as you can read in Aaron's column early in the new year, things are going quite well on that front too. In the words ahead I will look back at some of the best things from 2012 and give you all a hint as to what is in store for 2013 and beyond.
 

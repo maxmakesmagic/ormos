@@ -2864,7 +2864,11 @@ render_recovery:
 
 ![](http://wizards.com/magic/images/tournamentcenter/2007/podcast_jake.jpg)
 
+<div class="drop-cap">
+
 *Let Jake Theis be your guide to a new audioscape as he brings you news and interviews from the world of **Magic** with monthly installments of the **Magic: The Gathering** podcast from the halls of Wizards of the Coast.* 
+
+</div>
 
 *Not only does your free iTunes subscription get you these monthly reports plus multiple daily updates during Pro Tours, but you'll also get our video segments from Pro Tours as video podcast downloads. Subscribe now and you can download the entire podcast catalog!* 
 

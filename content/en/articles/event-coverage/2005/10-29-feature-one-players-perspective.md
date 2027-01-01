@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/95/6a/956aad87057160f2be58f89cf1daf83225cf0be3a02d0542ecbcb10d604112c1.jpg)*Michael J took a spin as a player in LA.*
 
+<div class="drop-cap">
+
 One of the main differences between a Constructed Pro Tour and a PTQ (or Regional Championships, or other local event) is the degree to which the field is established. For example, after the conclusion of *this* tournament, you will have a much better idea of what decks are good, what new ideas should never be heard from again, what you should prepare for, and maybe what you should play yourself if you want to win a Qualifier… but the players who are establishing that metagame did not have the same luxury.
+
+</div>
 
 In the typical PTQ season - say, *Kamigawa* Block constructed - there are usually a limited number of decks you have to prepare to fight, some Gifts, some Black Hand, certainly a White Weenie, maybe some off options, but 80 percent of your matchups usually come down to 20 percent of the potential viable options. Not so in a field with brand new *Ravnica* cards after a tumultuous number of card rotations. If there's one thing I can say I learned at this event, it is that preparing for a Constructed Pro Tour is largely about putting together a strong proactive plan of your own… because a general reactive plan isn't going to cut it if you can't predict all of your opponents.
 

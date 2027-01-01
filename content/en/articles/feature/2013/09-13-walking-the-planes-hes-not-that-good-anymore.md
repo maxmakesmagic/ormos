@@ -73,7 +73,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 After a crushing loss at the hands of Wizards of the Coast in last year's Community Cup, the community is out for revenge. No matter how strange the format, whether it's Wacky Draft or Ironroot Chef, the Community is unafraid of these titans who make **Magic**. Why? Apparently, they're not that good anymore. 
+
+</div>
 
   
   

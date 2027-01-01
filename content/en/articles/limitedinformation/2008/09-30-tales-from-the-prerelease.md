@@ -200,7 +200,11 @@ render_recovery:
   - Ajani Vengeant
   occurrences: 181
 ---
+<div class="drop-cap">
+
 The *Shards of Alara* prerelease was last weekend and I had a blast.
+
+</div>
 
 I woke up bright and early on Saturday to go to the 9 a.m. Sealed prerelease flight at Neutral Ground. On my way to the shop I picked up a couple of sausage, egg, and cheese McGriddles from McDonalds, which are almost as disgusting as they are tasty and let me tell you, they are very tasty.
 

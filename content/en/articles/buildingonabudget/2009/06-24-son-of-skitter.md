@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Hello, and welcome to another edition of Building on a Budget. Last week I introduced you to a number of decks built around [Necroskitter](https://web.archive.org/web/20090624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necroskitter). I received a lot of emails asking about further development on this deck so i decided to run it back. This week I'd like to further explore our options and do some work on one of the decks we've already created.
+
+</div>
 
 ![](https://i.ormos.uk/6f/d4/6fd4d35926041a5afecd39c26e21afeba9cce42d0e486d22438271ae3e9b030e.jpg)  
 

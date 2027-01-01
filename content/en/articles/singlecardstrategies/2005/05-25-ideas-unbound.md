@@ -560,7 +560,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/36/3a/363a3b2188cda497081da6484fd088c2566712ca0f2c88257e83447f6bb17b25.jpg)
 
+<div class="drop-cap">
+
 I am not on Wizards R&D and have never been on their R&D (though I have seen their pad, ages ago, and it was nice). But even if I'm not on R&D, I still know that one of the things that Maro and friends like to do is recreate the classics. Now, I never was one for Ted Turner's move colorizing tons of old classic movies, but somehow attempting to recreate the old classic Power cards is more appealing.
+
+</div>
 
 We've seen recreations of the original Moxes (Pearl, Emerald, Ruby, Sapphire, and Jet) in Jeweled Amulet and in the much more playable form of Mox Diamond and Chrome Mox. Black Lotus had a big comeback in the form of Lion's Eye Diamond (which was supposed to be unplayable, but ended up on the Vintage restricted list anyway), and though you could make arguments of Lotus Petal or Gilded Lotus, I won't. We've seen new Time Walks, Timetwisters, and Mind Twists. Ideas Unbound is another shot at remaking one of the more valuable cards in **Magic's** history, Ancestral Recall.
 

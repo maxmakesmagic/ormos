@@ -90,7 +90,11 @@ Martin Juza (Draft) 
 
  
 
+<div class="drop-cap">
+
 No. 22 Ranked Player Alexander Hayne's deck is fast. Real fast. Like, playing-Bronze-Sable fast. (12) Martin Juza had a fairly standard green-white concoction, but it had reach in both senses of the word. It had both the large creatures that provide inevitability, and also things like [Nessian Asp](https://web.archive.org/web/20131012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Asp) that block flying creatures. Juza said after the match that he feels green is "insane" in the format. Hayne's reach was in the form of [Labyrinth Champion](https://web.archive.org/web/20131012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Labyrinth+Champion), with three [Titan's Strength](https://web.archive.org/web/20131012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titan%27s+Strength) and two [Coordinated Assault](https://web.archive.org/web/20131012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coordinated+Assault)s to target it...oh, and an [Ember Swallower](https://web.archive.org/web/20131012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ember+Swallower).
+
+</div>
 
 If Juza could stop the initial couple waves of damage and be at a high-enough life total to be out of [Shock](https://web.archive.org/web/20131012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) range, he could likely win. But that wasn't going to be easy.
 

@@ -76,7 +76,11 @@ render_recovery:
   - Cloudfin Raptor
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Greetings! Welcome back to You Make the Card, the process by which you, the members of the **Magic**-playing public, get to work together to design an actual **Magic** card, to be printed in an upcoming set. We've been making plenty of progress so far. We already know what card type our card is (enchantment), and we know what color it is (black). 
+
+</div>
 
 Last time, you all voted decisively against making our card an Aura. This card will have a global effect while it's on the battlefield.
 

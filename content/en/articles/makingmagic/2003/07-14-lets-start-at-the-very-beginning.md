@@ -84,7 +84,11 @@ archive_source:
   sha256: 6629f4fff9b5932482eac60aaddf8def3fb06d31fdba36812cd2abb08bc8f44c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As we continue our coverage of the Core Set (aka *Eighth Edition*), I thought I'd take this week to talk about a topic that, based on the many e-mails and posts I've read, seems commonly misunderstood. Most players realize that *Eighth Edition* is designed as an entry point for beginning players. But many do not seem to understand what exactly being an "entry point" entails. This week I thought I would talk about what qualities an entry level product, such as *Eighth Edition*, needs. To do this, I thought I'd point out some cards in *Eighth Edition* that serve this role and explain why we chose to put them into the set.
+
+</div>
 
 One last thing before I begin. I'm not using this column to explain why beginners are crucial to **Magic**'s health. The reason being is that it seems pretty self-explanatory. Without them the game would wither and die. So if you care about **Magic**'s long term health, you should care about it being accessible to new players.
 

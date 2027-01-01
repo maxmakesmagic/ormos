@@ -91,7 +91,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/7c/9b/7c9b5e0453d641d432428a478d248c9accf97c042466528a65113bca8558c209.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Gabriel Nassif laughs as he attempts to levitate his cards.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Gabriel Nassif was struggling for his first Sunday appearance in years, while Jonathan Rispal was struggling to pilot his combo deck to a high finish to do the deck justice. Jonathan has the French "Omelette aux Lotus" creation that abuses the *Odyssey* Eggs, while Nassif is playing a control deck sporting the powerful combination of Counterbalance and Sensei's Divining Top.
+
+</div>
 
 ### Game 1
 

@@ -224,7 +224,11 @@ render_recovery:
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/0f/06/0f067cefca6753ddf41c2a1d2c33b1183860b295de10edfc3580f86e0b618d40.jpg"><br><i>A mirror match for a 6-0 Day One.</i></td></tr></tbody></table>
 
+<div class="drop-cap">
+
 The White-green Glare of Subdual deck that the Japanese have brought is the talk of the tournament. Eighteen of the 33 Japanese players here are running it and three of them are sitting pretty at 5-0. Katsuhiro Mori and Tomohiro Kaji make up two out of the three, and while they haven't been getting as much press recently as Kenji Tsumura and Masashi Oiso, they are both fantastic players.
+
+</div>
 
 ### Game 1
 

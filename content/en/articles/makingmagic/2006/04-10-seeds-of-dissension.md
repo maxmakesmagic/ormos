@@ -85,7 +85,11 @@ archive_source:
 render_recovery: []
 display_title: Seeds of <i>Dissension</i>
 ---
+<div class="drop-cap">
+
 Welcome to the first week of *Dissension* Previews! During the next two weeks, you'll get a number of peeks into the chapter after the penultimate chapter of the *Ravnica* block (a.k.a. the last one). There was some talk when we were doing *Coldsnap* whether we could search Richard's file cabinet for a fourth set for the *Ravnica* block, but most of us felt that the whole “guild model” thing kind of limited us to just doing ten guilds. What this means is that *Dissension* is it, the end of the line for the *Ravnica* block. But as any good writer will tell you, you've got to save your best stuff for the third act. And we did.
+
+</div>
 
 So what does *Dissension* have in store for all of you? Lots of goodies my friends, lots of goodies. Before I get to some of those goodies - including an awesome card preview (wait for it, wait for it) - I need to start off with something I do for every first design preview article. I need to introduce you to the *Dissension* design team – also known affectionately as **magicthegathering.com does design**. (It'll make sense in a moment.) Here's the team:
 

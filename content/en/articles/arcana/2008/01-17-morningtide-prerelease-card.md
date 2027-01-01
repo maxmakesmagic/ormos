@@ -76,7 +76,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 2
 ---
+<div class="drop-cap">
+
 If you stopped by the [*Morningtide* Minisite](https://web.archive.org/web/20080615165143/http://www.wizards.com/default.asp?x=magic/morningtide/home,,en) yesterday, you might have enjoyed Mark Gottlieb's *Morningtide*-themed crossword. If you did, you got to see a preview of Door of Destinies:
+
+</div>
 
 ![Door of Destinies](https://i.ormos.uk/e2/00/e200f7b8b6a11e5df15dc743bc68933878dadd65bbe2e8185cfc158331649a07.jpg)  
 ![Regular](https://i.ormos.uk/40/4b/404bcde2b3aa9367664fc2529e8c5642aa4a444bb48ff6fcbda6568bcec0c6c4.jpg)

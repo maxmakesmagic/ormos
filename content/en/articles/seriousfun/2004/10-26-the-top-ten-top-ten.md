@@ -76,7 +76,11 @@ archive_source:
   sha256: 88b1be92836ee7c1d5a224b0265ab8a713e529170305c5101f4f9993e90be3dd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 *Author's note: Normally here at magicthegathering.com, we authors manage to stay on weekly themes without bumping into each other. However, I found out after submitting this column that...well, there's no easy way to say this. I found out that Mark Rosewater got an advance copy of my column and stole my idea.* 
+
+</div>
 
 *Okay, he didn't steal my idea, but let's be frank: he could have done a better job, just like he should have on [Opalescence](https://web.archive.org/web/20041026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opalescence). \*Sigh\* Listen. Everyone around Mark has been been waiting for this sort of disaster to happen for some time. In fact, when Aaron Forsythe first took the editor's job, he put his arm around my shoulders and said, "Don't tell him I told you this, but we need someone to clean up after Rosewater. The guy insists on a weekly column, but he's already spouting out weird ideas like "reader mail" and one-paragraph columns that burst out into 50 different links. Here's our plan - we put Mark on Monday, insert you as an immediate Tuesday antidote, and with luck, the aftertaste is out of everyone's mouth by Thursday, Friday tops."*
 

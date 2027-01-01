@@ -88,7 +88,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/27/a5/27a5e59191e782eff843c7a7a8e10f7462c88a4c367127877dc67b63f5bc4cbb.jpg)
 
+<div class="drop-cap">
+
 It's Solid Gold Week! What does that mean? No, we're not going to talk about carats and troy ounces (although I did once calculate whether some **Magic** cards might be [worth their weight in gold](https://web.archive.org/web/20090519000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/askwizards/0407#gold)). This week is all about *Alara Reborn*, pretty gold borders, and cards that take two colors to cast.
+
+</div>
 
 I've [written in the past](https://web.archive.org/web/20090519000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/2) about the ten two-color, "mono-multicolored" decks my friend Laura put together from my collection. They started out, before *Shards of Alara* was released, as *Ravnica* / *Shadowmoor* decks. Since then, I've been updating, most recently with all the golden goodies in *Alara Reborn*.
 

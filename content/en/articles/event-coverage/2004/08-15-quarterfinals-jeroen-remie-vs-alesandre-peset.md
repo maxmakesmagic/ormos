@@ -43,7 +43,11 @@ archive_source:
   sha256: 0fc1f34abc99b9e0f9e012b8ee23df70945158a7f6501b08858b75adeecb30a3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This quarterfinal matchup was a repeat of the table two pairing from round fourteen. The Dutchman Jeroen Remie played a very standard Vial Affinity deck against the Frenchman Alexandre Peset who played [Tooth and Nail](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail) with [Electrostatic Bolt](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrostatic+Bolt)s main. Peset won the match but due mostly to what Remie called "insane" draws. Peset had lost Game 1 due to keeping a hand with no artifact removal but won games two and three after drawing a lot of his sideboard cards.
+
+</div>
 
 ### Game 1
 

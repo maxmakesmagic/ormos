@@ -126,7 +126,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 We've secretly transmogrified the Day 2 standings at an undetermined point Saturday, exchanging player names with their deck archetypes. Here's a look at how the decks stack up.
+
+</div>
 
 <table><tbody><tr><td><a href="/en/events/2004/ptcol05/live-coverage-of-2005-pro-tour-columbus-21"><b>Deck</b></a></td>&#10;<td><a href="/en/events/2004/ptcol05/live-coverage-of-2005-pro-tour-columbus-21"><b>Played on Day 1</b></a></td>&#10;<td><a href="/en/events/2004/ptcol05/live-coverage-of-2005-pro-tour-columbus-21"><b>Played on Day 2</b></a></td>&#10;<td><a href="/en/events/2004/ptcol05/live-coverage-of-2005-pro-tour-columbus-21"><b>% from Day 1 to advance</b></a></td>&#10;</tr>&#10;<tr><td>Reanimator</td>&#10;<td>31</td>&#10;<td>16</td>&#10;<td>51.60%</td>&#10;</tr>&#10;<tr><td>Goblins</td>&#10;<td>55</td>&#10;<td>16</td>&#10;<td>29.00%</td>&#10;</tr>&#10;<tr><td>Rock</td>&#10;<td>61</td>&#10;<td>12</td>&#10;<td>19.60%</td>&#10;</tr>&#10;<tr><td>Tog</td>&#10;<td>24</td>&#10;<td>10</td>&#10;<td>41.60%</td>&#10;</tr>&#10;<tr><td>Madness</td>&#10;<td>15</td>&#10;<td>8</td>&#10;<td>53.30%</td>&#10;</tr>&#10;<tr><td>Red Deck Wins</td>&#10;<td>27</td>&#10;<td>7</td>&#10;<td>25.90%</td>&#10;</tr>&#10;<tr><td>Affinity</td>&#10;<td>8</td>&#10;<td>5</td>&#10;<td>62.50%</td>&#10;</tr>&#10;<tr><td>Aluren</td>&#10;<td>9</td>&#10;<td>5</td>&#10;<td>55.50%</td>&#10;</tr>&#10;<tr><td>Mind’s Desire</td>&#10;<td>10</td>&#10;<td>5</td>&#10;<td>50.00%</td>&#10;</tr>&#10;<tr><td>Cephalid Breakfast</td>&#10;<td>6</td>&#10;<td>4</td>&#10;<td>66.60%</td>&#10;</tr>&#10;<tr><td>White Weenie</td>&#10;<td>8</td>&#10;<td>3</td>&#10;<td>37.50%</td>&#10;</tr>&#10;<tr><td>Scepter Control</td>&#10;<td>4</td>&#10;<td>2</td>&#10;<td>50.00%</td>&#10;</tr>&#10;<tr><td>Rector?</td>&#10;<td>1</td>&#10;<td>1</td>&#10;<td>100.00%</td>&#10;</tr>&#10;<tr><td>Pattern</td>&#10;<td>1</td>&#10;<td>1</td>&#10;<td>100.00%</td>&#10;</tr>&#10;<tr><td>Squirrel Opposition</td>&#10;<td>1</td>&#10;<td>1</td>&#10;<td>100.00%</td>&#10;</tr>&#10;<tr><td>Elf and Nail</td>&#10;<td>1</td>&#10;<td>1</td>&#10;<td>100.00%</td>&#10;</tr>&#10;<tr><td>Life</td>&#10;<td>1</td>&#10;<td>1</td>&#10;<td>100.00%</td>&#10;</tr>&#10;</tbody></table>
 

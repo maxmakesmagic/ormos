@@ -83,7 +83,11 @@ archive_source:
   template: contentful
   sha256: 4aa60649537ee8c526635e95f1aaa4d71a380cd9aaadefd611d66e82e9adc124
 ---
+<div class="drop-cap">
+
 It's [Helvault](https://web.archive.org/web/20120402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helvault) Week, so we're going to be talking all about a big hunk of silver and what it's going to mean to the world of Innistrad. Some are going to be talking about this:
+
+</div>
 
   
 ![](https://i.ormos.uk/ab/08/ab08b530edd12ef38421648fb8f66f965edf6727b231fb2862237c4cae97f10b.jpg)

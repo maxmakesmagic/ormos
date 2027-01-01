@@ -72,7 +72,11 @@ render_recovery: []
 ---
 [![](https://i.ormos.uk/db/ec/dbec8630581a3d52b4729f1b855672c483329479ce2ab7c5929249039d76e688.jpg)](https://web.archive.org/web/20090107000000/http://ww2.wizards.com/magic/orb/ouah2rspk7.aspx)
 
+<div class="drop-cap">
+
 The waiting is over. The *Conflux* Orb of Insight is here! If you already know what that means, [click here](https://web.archive.org/web/20090107000000/http://ww2.wizards.com/magic/orb/ouah2rspk7.aspx) to launch the Orb and see what you can find!
+
+</div>
 
 Don't know what the Orb of Insight is? No problem. It doesn't slice, it doesn't dice, and it's definitely not dishwasher-friendly. What it *does* do is let you know how many times something appears in *Conflux*, a set that hasn't even been released yet! Simply type in what you want to learn about and the Orb will tell you how many times it appears on Conflux cards. Flavor text isn't counted, and you can enter any type of mana costs and activation costs. For example, to search for something crazy like ![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif), just type "WWUUBBRRGG" in the Orb.
 

@@ -109,7 +109,11 @@ render_recovery:
   - Roar of the Wurm
   occurrences: 39
 ---
+<div class="drop-cap">
+
 Some people think of planes like planets—and in some cases, they're right. Mirrodin is a spherical plane orbited by five "suns" of mana energy; it's a pretty good model of a planetary system, except for its oddball geocentrism (or, perhaps, ferrocentrism—a system of mana objects with a lump of metal in the center).
+
+</div>
 
 Lorwyn, on the other hand, I tend to think of as (roughly) flat. To my knowledge there's no canon on this—the novels don't mention it, nor does the style guide, and I haven't chatted up my creative team chums on the topic. It'll probably turn out to be a sphere too. But I imagine Lorwyn like an old, rumpled map, unfurled against the inky blackness of the Blind Eternities, with mountains, trees, and the occasional lumbering giant sticking up in various places. It's a pop-up book of faerie tales, set down on a table of nothingness. As the sun arcs its way from one horizon—one edge of the map—to the other, the denizens of the plane count the hours of their day. Then when the faithful star dips down close to the edge of the leathery map-surface, somewhere beyond the mountains that seem to ring the plane, it slows and stops, then turns around again. No nighttime—it's just morning after morning. And the sun never heads off way around to the other side of the map; all the action is up top. (Who knows—maybe the plane is a *one-sided* two-dimensional shape, a flat surface with a third-dimensional twist in it like a Möbius strip. You could blaze a trail in one direction on Lorwyn and end up where you started again, while only having walked on one side of the surface and without the plane being spherical. Does a moving sun *work* on such a plane? Orbitoplanar topologists, get back to me if you would, please.) Anyway, the point: flat. Lorwyn like a pop-up book laid open on a table.
 

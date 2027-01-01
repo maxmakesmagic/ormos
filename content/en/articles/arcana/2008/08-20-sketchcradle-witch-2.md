@@ -76,7 +76,11 @@ render_recovery:
   - Seedcradle Witch
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Welcome to another edition of [Sketches](https://web.archive.org/web/20090604081845/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/fullarchive)! For Elf Week, we're going to take a look at how Seedcradle Witch came to be.
+
+</div>
 
 ### 1\. Art Description
 

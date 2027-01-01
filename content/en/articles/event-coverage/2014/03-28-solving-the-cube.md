@@ -43,7 +43,11 @@ archive_source:
   sha256: 18c8516219c5c1b4ca012760e48343871cf0b4531fea8041a0cb398b3f16e54d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 With hundreds of **Magic**'s most powerful creatures, spells, and lands all encompassing the Cube Draft format, it's no wonder that the Cube leaves players bedazzled and oftentimes going into unknown territories. Cube Draft is like an intricate puzzle. A puzzle with many moving parts, lots of flashy pieces, and a couple of different ways to approach solving it. 
+
+</div>
 
 And with sixteen of **Magic Online**'s best players all gathered under one room, it seems like the perfect opportunity to ask these players what their approach is for the Cube Draft format, along with what ended up happening in their Cube Drafts today. Is it correct to stay as close to a single color as possible, for possible double and triple-mana reward picks and for its consistency? Or is it better to dedicate yourself to expensive spells, or multiple colors that let you take advantage of all the mana fixing available? 
 

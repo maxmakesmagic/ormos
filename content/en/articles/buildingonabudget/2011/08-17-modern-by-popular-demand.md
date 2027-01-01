@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Feedback Week is an interesting task for Building on a Budget. Most of my articles are already based on feedback or ideas that have been sent in by readers. Fortunately, this week is exceptionally exciting for those of us who love to brew. Just last week, Wizards [announced](/en/articles/latestdevelopments/2011/08-12-welcome-to-the-modern-world) Modern as the new Constructed format of [Pro Tour Philadelphia](/en/events/2011/philadelphia11/magic-weekend-philadelphia-event-information). Since then, I've been flooded with emails and Facebook messages from readers who are excited to get into the trenches and battle some Modern.
+
+</div>
 
 Today, I'd like to talk about a Modern deck that a lot of readers have asked for. Since the announcement, a lot of you have been eager to see what my latest [Second Sunrise](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Second+Sunrise) deck looks like. "Sunny Side Up" was originally piloted by Pierre Canali and friends at [Worlds in 2006](https://web.archive.org/web/20110817000000/https://magic.wizards.com/en/events/coverage/mihara-dutch-crowned-world-champions). In 2008, Steve Sadin, Gabe Carleton-Barnes, Jamie Parke, and I decided that the format was in a good spot for Eggs to make a comeback.
 

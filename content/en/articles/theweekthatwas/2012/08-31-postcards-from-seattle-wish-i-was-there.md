@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw210_mtg_pc.jpg)
 
+<div class="drop-cap">
+
 For just the second time in the ten years I have been doing coverage of high-level **Magic** events, I am forced to the sidelines to watch from home. It is killing me to miss the **Magic** Players Championship, as it is the highest concentration of the best players in the game with this much money and prestige on the line. As I have been watching the event I have been reflecting on my interactions and memories of the participants. Normally, I would be working on a behind-the-scenes look at the event or bringing you an in-depth profile of [World **Magic** Cup](/en/events/2012/wmc12/welcome-to-the-world-magic-cup) winner Tzu Ching Kuo (my original plan for this week), but instead you get my cough syrup-inspired meandering down memory lane.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw210_2012_pc.jpg)
 

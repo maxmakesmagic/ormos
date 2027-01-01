@@ -199,7 +199,11 @@ render_recovery:
   - Reya Dawnbringer
   occurrences: 287
 ---
+<div class="drop-cap">
+
 Boros Week is something I've been waiting for since *Return to Ravnica* was announced. My favorite guild was coming back, and my favorite color pair was getting new toys to play with. 
+
+</div>
 
 The devil, of course, is in the details.
 

@@ -69,7 +69,11 @@ archive_source:
   sha256: dd178abeac83d5fbd96c2ed4d5673b91a6b0df6602cfb44bc69f0f13bbeac000
 render_recovery: []
 ---
+<div class="drop-cap">
+
 M**agic** is truly a global phenomenon, and with the ***Magic** 2011* Core Set our favorite game will be printed in ten different languages!
+
+</div>
 
 Over its 17-year existence, **Magic** has been printed in English, Italian, German, French, Spanish, Portuguese, Japanese, Traditional Chinese, Simplified Chinese, Russian, and Korean (from 1996-1998). Traditional Chinese took a hiatus in 2003, but we are pleased to announce: Beginning in July, **Magic** will once again be printed in Traditional Chinese for release in Hong Kong and Taiwan! After the addition of Russian in 2005, the return of Traditional Chinese will bring the language count up to ten for the ***Magic** 2011* Core Set, a tie for the most languages a **Magic** set has been printed in.
 

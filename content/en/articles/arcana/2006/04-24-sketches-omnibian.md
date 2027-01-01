@@ -142,7 +142,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to another edition of [Sketches](https://web.archive.org/web/20080520181337/http://www.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:)! Today we take a look at a new goodie from *Dissension* in Omnibian. But first, some background on the artist, Jim Nelson.
+
+</div>
 
 ![Belltower Sphinx art by Jim Nelson](https://i.ormos.uk/f8/6a/f86afde2dd4f3d6601d7fac73048ed3ccfdd261c903c96f12f6d3cbc9722a3b5.jpg)
 

@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week we set the way-back machine to *Exodus* for a look at the classic power-card **Oath of Druids** by Daren Bader: the card that defines what it means to "oath up" a creature. Enjoy.
+
+</div>
 
   
 

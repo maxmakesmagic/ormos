@@ -67,7 +67,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;        </td></tr>&#10;      </tbody></table>&#10;      <h3>September 21–22, 2013</h3>&#10;      &#10;      &#10;      &#10;      <div>&#10;        <div>&#10;          <img src="https://i.ormos.uk/bc/2d/bc2ded367cc1926e4485ad14f7e45bd656d801dcbf6ba82a39aacc78459f9b7c.png">&#10;          <p>Find a Prerelease Near You!</p>&#10;        </div>&#10;        &#10;        <img src="https://i.ormos.uk/99/2a/992a23607a652585b77e78194c845817398a9d553e5a0697b602f070dc562f84.png">&#10;      </div>&#10;      &#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 The [LoadingReadyRun](http://loadingreadyrun.com/) crew brings us their first episode in what will be a nine-part arc for Friday Nights, Friday Nights: Hero's Path! In today's episode watch as Kathleen wrestles with the decision of which path to take at the *Theros* Prerelease, and who comes to her rescue with some advice.
+
+</div>
 
 Talk about this series on Twitter with the [#FridayNightsMTG](https://twitter.com/search?q=%23fridaynightsmtg) hashtag and be sure to follow [@loadingreadyrun!](https://twitter.com/loadingreadyrun)
 

@@ -86,7 +86,11 @@ All times are Pacific (for UTC, add 7 hours)
 
 Hunt Bigger Game
 
+<div class="drop-cap">
+
 Push yourself to the limit with *Magic: The Gathering*, the world’s premier trading card game. Customize your own *Magic* deck with potent spells and creatures, then challenge your friends to see who's the fiercest predator!
+
+</div>
 
 The *Magic 2015 Core Set* is coming to *Magic Online*! Much like a new year, a new Core Set is cause for celebration. But what’s the best way to ring in the new *Magic 2015 Core Set*? Host a whole bunch of Prerelease and Release events? Sure, right, but what else? How about hosting new events, increasing Prerelease prizes, and holding the biggest giveaway *Magic Online* has ever seen?
 

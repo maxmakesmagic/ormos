@@ -60,7 +60,11 @@ archive_source:
   sha256: 6fa96db8d10fc38640061d0448d45747498b6dd24027c8d95173184a7b433706
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Here is a look at the FNM Promos you can pick up at your local [Friday Night **Magic**](/en/articles/event-coverage/undated/friday-night-magic-6) over the next few months. And no, despite my known predilections, I did not pick these promos. But I do hope you enjoy them! :)
+
+</div>
 
 ### May
 

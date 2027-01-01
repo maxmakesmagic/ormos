@@ -191,7 +191,11 @@ render_recovery:
   - Font of Mythos
   occurrences: 187
 ---
+<div class="drop-cap">
+
 How do you build your decks?
+
+</div>
 
 It's a broad question that has many answers. How you approach Draft or Sealed Deck is different from something like Commander. While I will gladly leave Limited deck construction to [the esteemed Steve Sadin](https://web.archive.org/web/20130520112843/http://www.wizards.com/magic/magazine/archive.aspx?author=steve%20sadin), approaching laidback **Magic** is what I speak to best. When [we dipped into the idea of building decks of different power levels](/en/articles/seriousfun/2012/10-30-commander-laws-for-public-gatherings) I was light on specifics, aside from what went wrong with the deck I had. 
 

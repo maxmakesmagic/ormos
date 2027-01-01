@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ## Drafting online, drafting triple BoK, and the return of Preconstructing Constructed!
 
+<div class="drop-cap">
+
 I have been avoiding the topic of Drafting online for months.
+
+</div>
 
 Why? Primarily because I am not, by any stretch of the imagination, a draft expert. I usually draft around the release of new sets, averaging once or twice a month. Admittedly, I'm not a Prismatic, Singleton, Tribal, etc. "expert" either, but casual formats like Prismatic are different animals than Drafts. In Prismatic, what most people need is an introduction to the format and to be reminded of the fun you can have flopping **Magic**-al cards around. For Draft, the population of people who know the deep intricacies of drafting are legion, and they demand subtle and profound insights to help them win big prizes and get on the Pro Tour. A topic like Draft is pretty intimidating for a happy-go-lucky guy like me.
 

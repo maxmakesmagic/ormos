@@ -96,7 +96,11 @@ render_recovery: []
 
 —Mike McArtor, copy editor for DailyMTG
 
+<div class="drop-cap">
+
 Welcome to *Conspiracy* Week. This week, we'll be talking about the new supplemental product you all are soon going to get a chance to get your hands on. It's a very different set, so I wanted to take today to show off a preview card; introduce you to the design team; and talk a little bit about how supplemental products come into being, using *Conspiracy* as an example. For those of you who want the nitty-gritty of *Conspiracy*'s design, the product's creator and lead designer, Shawn Main, will have a feature article all about it tomorrow.
+
+</div>
 
 Okay, I'm going to start today by showing you my preview. I want to get you into the right mood for this product, so nothing's going to do that better than just showing you a card.
 

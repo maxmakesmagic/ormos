@@ -153,4 +153,8 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Rumors of blue's death have been greatly exaggerated. While other players bemoaned the state of the color, Patrick Chapin, Gabriel Nassif, and their testing partners took advantage of some new *Worldwake* goodies to breathe new life into a classic control archetype. [Treasure Hunt](https://web.archive.org/web/20100226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Hunt), [Celestial Colonnade](https://web.archive.org/web/20100226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Colonnade), and [Everflowing Chalice](https://web.archive.org/web/20100226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Everflowing+Chalice) team up with existing control options like [Cancel](https://web.archive.org/web/20100226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel), [Day of Judgment](https://web.archive.org/web/20100226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day+of+Judgment), [Negate](https://web.archive.org/web/20100226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate), and [Oblivion Ring](https://web.archive.org/web/20100226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring), in a weird—no doubt carefully calculated—mix of numbers. You can read more in the [official event coverage](https://web.archive.org/web/20100226000000/https://magic.wizards.com/en/events/coverage/g%C3%B6rtzen-goes-all-way-san-diego).
+
+</div>

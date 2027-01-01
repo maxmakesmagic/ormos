@@ -67,7 +67,11 @@ archive_source:
   sha256: 5e463926a53ae8c64c386f2a34be2921270a95c368da9e1d874aa2b6b216e27e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 If you'll allow me to over-generalize, there are two types of commanders for Commander decks: Those that do something outside of combat, and those that are meant to smash opponents.
+
+</div>
 
   
   

@@ -58,7 +58,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 If the deafening roar of the monstrous entities didn't clue you in already, it's Eldrazi Week this week, which means many of us (including myself) are going to be talking all about the Eldrazi. There's been a lot of things said about the Eldrazi already and, unlike some of my fellow wordsmiths, I don't have a cool inside scoop about everyone's favorite world-eating obscenities against mana. But I do have a secret weapon to wield, a subtle dagger of insight that stabbed into my head once I started to get down and dirty at the *Rise of the Eldrazi* Prerelease and Launch Party: Godzilla. 
+
+</div>
 
 Size Does Matter
 

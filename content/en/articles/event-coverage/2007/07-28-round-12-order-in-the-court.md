@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ## Steve Sadin vs. Craig Krempels
 
+<div class="drop-cap">
+
 Excitement levels were high as these competitors sat down for one of the final rounds of U.S. Nationals. Krempels, a former Champion himself, was hoping to return to his former Team USA glory. Sadin, on the other hand, was last seen winning Grand Prix Columbus, and doing his best to weather the antics of his opponent as well as those of neighbor feature match participants Kyle Sanchez and Pat Chapin.
+
+</div>
 
 Sanchez, leaning in to Krempels who was sitting on the same side of the table, asked, "Judge, can you ask the Head Judge if we can play this match as Two-Headed Giant?"
 

@@ -104,7 +104,11 @@ render_recovery:
 ---
 ![Tall angel art](https://i.ormos.uk/64/89/648918ac1449aa9f4df2737b23fc486c114fa299548bd301162b7e7fe8e216d7.jpg)
 
+<div class="drop-cap">
+
 Angel may be the most popular and most iconic white creature type. We've received more than one request at ask@wizards.com for large art of some of some of the splashy Angels from recent sets, and as we dug around in the database for some Angel art, we discovered something interesting.
+
+</div>
 
 Angel art is *tall*.
 

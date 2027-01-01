@@ -93,7 +93,11 @@ render_recovery:
   - latestdevelopments@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 This week I’m going to use my column to announce a couple of noteworthy items – two of the “Latest Developments” in the world of **Magic**, if you will.
+
+</div>
 
 ### Magic Invitational Update
 

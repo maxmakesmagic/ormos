@@ -60,7 +60,11 @@ archive_source:
   sha256: 0402370a7169626e62c6aef187b47f63cfb5c5adff9ff93f47d464f11c9c1845
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The Friday Nights crew make their resolutions for the new year, ready to tackle them in all their **Magic** glory. But who will stay strong in the face of doubt?
+
+</div>
 
 Talk about this series on Twitter with the [#FridayNightsMTG](https://twitter.com/search?q=%23fridaynightsmtg) hashtag and be sure to follow [@loadingreadyrun!](https://twitter.com/loadingreadyrun) 
 

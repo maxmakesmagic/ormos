@@ -622,7 +622,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Aside from a few unrelated tangents that always seem to crop up on forums, the **Magic** Game Day thread on the front page of this site seems to indicate that the event was a rousing success. Players all over the world—and at more than 1200 stores in North America alone—got their first taste of life with Tenth Edition. You can take a [look at the thread for yourself](https://web.archive.org/web/20070720000000/http://boards1.wizards.com/showthread.php?t=886635), but I wanted to highlight some of the different ways people were able to enjoy their Game Day experience in the week's column to remind us all just how many ways there are to have fun with this game. (Editor's note: Posts have been edited for capitalization and typographical errors.)
+
+</div>
 
 Obviously one of the goals of the event was to provide a jumping on point for players new to the game as well as players new to the tournament experience. 
 

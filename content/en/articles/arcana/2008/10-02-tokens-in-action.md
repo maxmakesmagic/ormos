@@ -79,7 +79,11 @@ render_recovery:
   - Puppet Conjurer
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Let's continue the impromptu tokens-in-Arcana theme by looking at some cards whose art shows the tokens they create. Did that make sense? It was kind of a complicated sentence. Here's what we mean:
+
+</div>
 
  ![Puppet Conjurer](https://i.ormos.uk/f0/ab/f0abbac33d97a60f366e46cfacb53510326fb01dc6c9a1c1ac6575385cd8d329.jpg)
 

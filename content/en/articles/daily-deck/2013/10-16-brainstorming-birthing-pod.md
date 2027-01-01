@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It's always funny seeing a deck hop formats, especially when the new version is as faithful to the original as today's deck is. [Birthing Pod](https://web.archive.org/web/20131016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) is one of the biggest decks in Modern, using its namesake to tutor up a variety of answers and assemble the [Melira, Sylvok Outcast](https://web.archive.org/web/20131016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Melira%2C+Sylvok+Outcast) + persist creature + sacrifice outlet combo, and it looks like it may have some legs in Legacy as well.
+
+</div>
 
 The core of the deck is the same, but there are some pretty exciting new additions. Two of the biggest aren't creatures at all, which is a little surprising, until you realize how insane one-mana spells get to be in Legacy. Those spells just happen to be [Brainstorm](https://web.archive.org/web/20131016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) and [Cabal Therapy](https://web.archive.org/web/20131016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy), and both make the deck much more powerful (which is necessary for it to survive in the vastly higher power level of its new home). [Brainstorm](https://web.archive.org/web/20131016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) plus shuffle effects is one of the cornerstones of Legacy, and makes any deck more consistent and less prone to mana screw or flood.
 

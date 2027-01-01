@@ -59,7 +59,11 @@ archive_source:
   sha256: 65702471a0a17eab281a6af85621546fcf3734234f5cad5ba2d72bd244aea06e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 R&D Director Aaron Forsythe and Organized Play Director Helene Bergeot went on the Pro Tour *Theros* stream with Richard Hagon to announce and discuss a number of changes for the competitive play coming in 2014, as well as announcing the full Pro Tour schedule's dates for the rest of this season. 
+
+</div>
 
 Helene Bergeot felt strongly that players should have the schedule so that they could plan, saying, "since we have the full Grand Prix schedule public, it is important players can see the next year in its totality."
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: 70136ba92c0c30bc4bd598604b90f1af89d82298346ab5b48d6c76583a8eac92
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Week One of *Alara Reborn* Previews! This week we'll begin dishing out the goods on the newest set. If you haven't heard yet, *Alara Reborn* has what we in the gaming biz call "a hook." All 145 cards are multicolor, and traditional multicolor at that (traditional multicolor means a card with a least two different colored mana symbols in its mana cost; these cards have a gold frame and I will refer to them as "gold cards"). Why did we do such a thing? How did we do such a thing? Who, what, where, and when did we do such a thing? Stick around and perhaps I'll talk about it. I might even throw in a preview card. You know, if the mood hits me.
+
+</div>
 
 ### Gold Diggers of 2009
 

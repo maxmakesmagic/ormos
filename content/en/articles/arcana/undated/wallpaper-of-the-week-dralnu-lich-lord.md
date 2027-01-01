@@ -61,7 +61,11 @@ render_recovery:
   - Dralnu, Lich Lord
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Greg Staples' **Dralnu, Lich Lord** from the *Time Spiral* set. Enjoy.
+
+</div>
 
   
 

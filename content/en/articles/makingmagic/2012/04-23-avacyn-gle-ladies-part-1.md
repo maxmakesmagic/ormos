@@ -84,7 +84,11 @@ archive_source:
   sha256: c1d492ce23f96231dbfc4caf627782a8725acae25c357ef6b19f12ce7763dd67
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Ispent the last two weeks talking about the design of *Avacyn Restored*. I thought today I'd jump into some card-by-card design stories. There's lots to talk about, so let's get to it.
+
+</div>
 
 ![](https://i.ormos.uk/dc/4a/dc4ae71fdf6c6c4f09bb6bb2ac925ad5a3e9e4536086445af2f47c2ddf302a29.jpg)
 

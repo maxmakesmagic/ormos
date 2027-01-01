@@ -68,7 +68,11 @@ archive_source:
   sha256: 7bd709a993f1ed587ec510066bf5524c0db393ffc472db81744beeb45b1408cd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 So how about that [Death Cloud](https://web.archive.org/web/20040204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Cloud)? 
+
+</div>
 
 Black Week is coming a little too close on the heels of [my Death Cloud preview](/en/articles/learningcurve/2004/01-21-a-dark-cloud) for my tastes. I’m pretty excited about that deck right now for *Mirrodin* Block Constructed and possibly even the new Standard format. The deck showcases many of black’s finest features. It pays life for cards with [Promise of Power](https://web.archive.org/web/20040204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Promise+of+Power). It also features hand destruction, land destruction, the forced sacrifice of creatures, and loss of life in one dark little [Death Cloud](https://web.archive.org/web/20040204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Cloud). 
 

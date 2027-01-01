@@ -69,7 +69,11 @@ render_recovery:
   - Flametongue Kavu
   occurrences: 18
 ---
+<div class="drop-cap">
+
 Antonino DeRosa is one of the loudest Magic players ever, normally a pleasure to have at the Feature Match table. Shuuhei Nakamura is a typical Japanese player, therefore both brilliant and quiet. The noise level is quite a contrast and it makes for an extra layer of fun, watching DeRosa mimic his jokes for Nakamura.
+
+</div>
 
 The Italian-American is playing Goblins with Black while Nakamura is packing Red Deck Wins. Let's see if his deck name turns out to be right for this round.
 

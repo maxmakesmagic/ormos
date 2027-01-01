@@ -76,7 +76,11 @@ archive_source:
   sha256: b3d88d7ddd3d55a4bd97921f74d226035cd0ea34c55cc0e97e5ba7c708f575e9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello! My name is Dave Guskin, and I led the final design and development of the ***Magic** 2014 Core Set*. Since I walked in the door of Wizards of the Coast, I'd hoped I'd have the chance to lead a **Magic** set, and I finally got my shot with ***Magic** 2014*. Sure, the stars had to align a little bit for me, a digital designer at the time, to land a gig as a big-shot set lead, but I'm not complaining! The experience was more challenging — and more rewarding — than I ever expected, and I wanted to share the highlights of that experience with you.
+
+</div>
 
 ### Brothers of Fire
 

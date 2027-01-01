@@ -68,7 +68,11 @@ archive_source:
   sha256: 49c22d40a2992e931f1569ff2cf0ab78f2a76429c730e91b6e09a249494aa713
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Who is that mysterious creature, and why is it flying away from us? How rude.
+
+</div>
 
 ![](https://i.ormos.uk/b5/88/b58872467c946c84527fb7849cec351e5690193a92824ba9172e0af12287e3fc.jpg)
 

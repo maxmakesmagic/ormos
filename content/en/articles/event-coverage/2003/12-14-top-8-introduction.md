@@ -43,7 +43,11 @@ archive_source:
   sha256: b4a72fba3e799d86d3a4482c5fa050831242404703bbb0de5fe78a31eb8519c5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The Top 8 is under way. Ben Stark and his Tinker deck have been riding the crest of the wave at the top of the standings all day long. He was undefeated coming into the day and he was so far ahead of the pack he could even hook up a friend or two along the way with a well-placed concession. Paul Rietzl climbed the standings all day long to move into the second position with his Tog deck.
+
+</div>
 
 Ben Rubin's Dump Truck was sturdy enough that he managed to hover near the top of the standings all day long. Nick Meves will be the big winner regardless of the outcome of his match - he is the top ranked amateur in the tournament and will collect a substantial prize on top of what ever else he wins. He was playing Red Deck Wins.
 

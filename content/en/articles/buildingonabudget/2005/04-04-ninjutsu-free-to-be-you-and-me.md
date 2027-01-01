@@ -708,7 +708,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to the final installment of building a budget Ninja deck! Check out my [first article](/en/articles/buildingonabudget/2005/03-21-ninjutsu-from-samurai-to-ninja) to see what the heck I'm doing and why, and check out [last week](/en/articles/buildingonabudget/2005/03-28-ninjutsu-talons-truth-and-throwing-stars) to catch up completely. Once you've done that, you'll notice we left off with this particular decklist:
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h2>Ninjutsu v.1.4</h2>

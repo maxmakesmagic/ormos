@@ -67,7 +67,11 @@ archive_source:
   sha256: 860596b8eee14f8b4ae199dac7995da654dba01776e26eb3868d9bb47ef8799c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Pro Tour Seattle is this weekend and this article is going to tell you everything you need to know to follow all the action live on your computer. The format this weekend is Team Limited, the favorite way to play **Magic** for many of the Pro Tour's regulars. They've divided themselves up into teams of three and set their sites on $200,000 in prize money.
+
+</div>
 
 <table><tbody><tr><td><a href="https://media.ormos.uk/97/c5/97c539bd4ab5f5602b3002189b1b6a96c9ebc9da1c5640c9ad39c6e95ab06645.mp4"><br><i>Click to view PT Seattle 2004 Preview Video</i></a></td>&#10;		</tr></tbody></table>
 

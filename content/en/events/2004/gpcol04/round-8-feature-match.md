@@ -193,7 +193,13 @@ render_recovery:
   - Wurmskin Forger
   occurrences: 191
 ---
-![](https://i.ormos.uk/7d/ec/7decad25b0fe46e909639aa4201b7d96e1091514934a996cb7b9175995215d20.jpg) Jon Sonne has been having a quiet and consistent year. He laughed and described his season of middle of the pack money finishes, "As non-descript as a good professional Magic season can get." The CMU-TOGIT player was sitting at 6-1 and was looking to finish strong to ensure his place near the top of tomorrow's standings.
+![](https://i.ormos.uk/7d/ec/7decad25b0fe46e909639aa4201b7d96e1091514934a996cb7b9175995215d20.jpg)
+
+<div class="drop-cap">
+
+Jon Sonne has been having a quiet and consistent year. He laughed and described his season of middle of the pack money finishes, "As non-descript as a good professional Magic season can get." The CMU-TOGIT player was sitting at 6-1 and was looking to finish strong to ensure his place near the top of tomorrow's standings.
+
+</div>
 
 His opponent was Mike Pustilnik--also 6-1. Mike has also had a consistent season although it not the type of consistency you want to brag about. He recently fell off the Pro Tour and while most Pros with his impressive resume would be playing this weekend for the money Mike was more concerned with the invitation. Mike only had two byes coming into this tournament which worsens his tiebreakers. A second loss was potentially fatal for his chances at a seat around a draft table.
 

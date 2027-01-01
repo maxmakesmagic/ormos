@@ -285,7 +285,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Wow – you guys really seem to like Slivers. We obviously thought they were popular – that’s why we brought them back, after all – but it’s still nice to see the warm reception that the new ones have gotten in articles around the ‘Net and in the results from last week’s poll question:
+
+</div>
 
 <table><tbody><tr><td colspan="3"><b>How do you feel about the return of Slivers?</b></td>&#10;</tr>&#10;<tr><td>Yay!</td>&#10;<td>6881</td>&#10;<td>59.0%</td>&#10;</tr>&#10;<tr><td>I guess I'm glad.</td>&#10;<td>1941</td>&#10;<td>16.6%</td>&#10;</tr>&#10;<tr><td>Neutral.</td>&#10;<td>1408</td>&#10;<td>12.1%</td>&#10;</tr>&#10;<tr><td>Ehhh…</td>&#10;<td>667</td>&#10;<td>5.7%</td>&#10;</tr>&#10;<tr><td>Boo!</td>&#10;<td>774</td>&#10;<td>6.6%</td>&#10;</tr>&#10;<tr><td>Total</td>&#10;<td>11670</td>&#10;<td>100.0%</td>&#10;</tr>&#10;</tbody></table>
 

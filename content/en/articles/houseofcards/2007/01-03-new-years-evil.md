@@ -710,7 +710,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome back to House of Cards! It's been a while, Johnnies. I haven't seen you since 2006 – a whole year! I hope everyone enjoyed the break, the holidays, and the weird things that have been happening on the site since Monday.
+
+</div>
 
 ![Charcoal_Diamond](https://i.ormos.uk/85/d0/85d012c055170dfa985e65c5c8b4967c7c9a33001ecd869f9dc2bcd1147bb49a.jpg)
 

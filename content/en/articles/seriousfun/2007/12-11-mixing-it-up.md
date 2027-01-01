@@ -86,7 +86,11 @@ render_recovery: []
 ---
 [![Old_Fogey](https://i.ormos.uk/7f/47/7f4779244528f165ebb7160a77c5f9fad8d2fa7d0c7a49d69ecfd9ab7002e155.jpg)](https://web.archive.org/web/20071211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Old%2BFogey)
 
+<div class="drop-cap">
+
 Alas, I am a fuddy-duddy. When people come around with their cool **Magic** variants, I just shake my head.
+
+</div>
 
 "No thanks," say I. "I like Free-For-All."
 

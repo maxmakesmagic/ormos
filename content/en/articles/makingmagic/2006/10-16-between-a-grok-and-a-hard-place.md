@@ -84,7 +84,11 @@ archive_source:
   sha256: fb0c2da79094e907e61a31434ae42de9b07bd134f6c9e493f86751829312faec
 render_recovery: []
 ---
-Webegin by removing a time counter from Suspend Week and…
+<div class="drop-cap">
+
+We begin by removing a time counter from Suspend Week and…
+
+</div>
 
 Welcome to Suspend Week! This week we’ll be exploring the largest new mechanic of *Time Spiral*. As is becoming a fine tradition for this column, the theme week about the mechanic comes several weeks after I explained how said mechanic was designed. (The column, “[Needing a Little Time](/en/articles/makingmagic/2006/09-11-needing-a-little-time),” was my column during the second week of previews.) This means that I have to find something different to say about the design of suspend. Luckily, there’s a juicy design nugget that I haven’t touched upon yet. In fact, the topic at hand is a much larger issue that I’ve wanted to talk about for some time. So for once, everything seems to be working out perfectly. (Foiled again, Mr. Editor-in-Chief – Note that Scott doesn’t actually try to trip me up by giving me theme weeks that I’ve already talked about; at least that’s *his* story.)
 

@@ -88,7 +88,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 The theme week for December 16-20, 2002 was "*Tempest* Week".
+
+</div>
 
   
 

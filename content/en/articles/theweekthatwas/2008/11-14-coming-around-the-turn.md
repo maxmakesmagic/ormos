@@ -76,7 +76,11 @@ archive_source:
   sha256: 0c8801039fcdb5e6e52ca3b806a5a235367ee44bf1e16bffde2221ef0de4d673
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When the Sealed Deck product for [Grand Prix–Atlanta](https://web.archive.org/web/20081114000000/https://magic.wizards.com/en/articles/archive/grand-prix%E2%80%93atlanta-2008-10-16) is handed out on Saturday morning, we will have made the turn into the final stretch run of the 2008 Pro Tour season. While the vast majority of the players at that tournament will be dreaming of an elusive Pro Tour invitation—courtesy of some good mana and a [Broodmate Dragon](https://web.archive.org/web/20081114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Broodmate+Dragon), perhaps—there will be a handful of elite players peeking out of the corner of their eyes to see if their closest pursuers have closed any ground in the [Player of the Year race](https://web.archive.org/web/20081114000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=protour/standings/poy08). 
+
+</div>
 
 ![](https://i.ormos.uk/05/e9/05e9375d4706cb2453b212cc936d930f49cb5139b4a7f76a7d950442357ba642.jpg)*Shuhei Nakamura has been hot all season.*
 

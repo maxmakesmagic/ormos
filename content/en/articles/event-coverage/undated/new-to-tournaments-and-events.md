@@ -36,7 +36,11 @@ archive_source:
   sha256: 7bc8cd17f87d16d528853857b9b4dd2c87b8fa9cb4fe9969ab9520af33572e2f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Looking for someone to play? Eager for new challenges? **Magic: The Gathering**'s network of leagues and tournaments is just what you're searching for. From the casual venue of Friday Night Magic to the best of the best on the Pro Tour, you're sure to find the right place to enjoy the best trading card game in the world.
+
+</div>
 
 ### [Friday Night Magic (FNM)](/en/articles/event-coverage/undated/friday-night-magic-6)
 

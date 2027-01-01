@@ -60,7 +60,11 @@ archive_source:
   sha256: d82b27f841f6928ff5ee705edcc6b8a63ef71796ce068d514d31b8a8b3192ce2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Today's Magic Arcana is proud to introduce Jake Theis with a special announcement. 
+
+</div>
 
 ### Two Tickets to Paradise!
 

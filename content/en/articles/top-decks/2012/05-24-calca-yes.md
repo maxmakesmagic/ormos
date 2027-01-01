@@ -89,7 +89,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 After a couple of largely [Insectile Aberration](https://web.archive.org/web/20120524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Insectile+Aberration)-free weeks in the Standard portion of the StarCityGames Open Series, [Delver of Secrets](https://web.archive.org/web/20120524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) crashed back to the top of the Standard standings at Grand Prix Minneapolis last weekend... and did so in a brand-new, super-duper shell. Let's look at how this most recent Constructed GP shook out:
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/td/td196_chart2.jpg)
 

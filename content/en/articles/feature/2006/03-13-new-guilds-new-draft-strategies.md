@@ -934,7 +934,11 @@ render_recovery:
 
 ![Ravnica, Ravnica, Guildpact boosters](https://i.ormos.uk/71/bd/71bd6f599a0b55a8117043af29ee0a1881b62300b360be650bbef79554898c0b.jpg)
 
+<div class="drop-cap">
+
 Hello everyone. Almost a couple months ago now, Scott Johns asked me to write a couple of articles on *Ravnica/Ravnica/Guildpact* drafting for those rabid Limited Information fans, with the idea of using the larger feature article space so we could go more in-depth and work on some reader-interactivity ideas. With *Guildpact* just released on ***Magic** Online*, and this being one of the toughest formats of all time, we knew this would be a great time to talk about drafting the new format with *Guildpact* in the mix. So, this is the first of a two part series on the format and something of an experiment in the process. This week is a discussion of mana in *Ravnica/Ravnica/Guildpact* draft decks ("RRG"), as well as overall guild impressions and some reader exercises. Next week will be the result of those scenarios, as well as some discussion on specific *Guildpact* cards and archetypes.
+
+</div>
 
 <table><tbody><tr><td><img alt="Noah playing Sol Malka at Grand Prix Tampa, '02" src="https://i.ormos.uk/f4/f1/f4f13df9c9b66273daa45809cbd623dd01a991f4b802c125cc7431ce85306105.jpg"><br><i>Noah playing Sol Malka at Grand Prix Tampa, '02</i></td></tr></tbody></table>
 

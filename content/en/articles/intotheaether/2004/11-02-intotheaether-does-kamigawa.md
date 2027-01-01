@@ -1608,7 +1608,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/76/d2/76d2b8a31fcab15f03e45b99592ba664801ad52e944519bc7062de0fc65c3f74.jpg)
 
+<div class="drop-cap">
+
 Last Thursday, with a heavy heart, I drove my wife and son to the airport. They were off to Connecticut for my mother-in-law's 60th birthday, and I was stuck in California... working. Not only did this mean a loss of family time and no vacation, but I was going to miss my 3-year old dressing up as Spider Man for Halloween. Coming back from the airport, I couldn't help but ponder how I was going to make it through this bitter, lonely weekend...
+
+</div>
 
 Thank you, *Champions of Kamigawa* Release Weekend! Woooooooo hooooo!
 

@@ -76,7 +76,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 5
 ---
+<div class="drop-cap">
+
 As of this weekend, *Innistrad* is available in stores. Possibly even *your* local store! And that means that you've presumably seen some of the cards. But can you recognize cards from the background characters? Let's find out!
+
+</div>
 
 <table><tbody><tr><td>&#10;						<a><img alt="Click to see!" src="https://i.ormos.uk/2a/64/2a6463ac5e460297e9dc4dc74fcb1f8faecd0a401e5b7275485a68937849bd6f.jpg"></a>&#10;					</td>&#10;					<td>&#10;						<a><img alt="Click to see!" src="https://i.ormos.uk/f9/7e/f97e32f2cd5136ffa1daa4a396b710c68de2aa559643eeeda6661b0867b628c6.jpg"></a>&#10;					</td>&#10;					<td>&#10;						<a><img alt="Click to see!" src="https://i.ormos.uk/f3/23/f3238a73e0524f57ada51d758b57d720ed537921cdd71421c196a8358351484c.jpg"></a>&#10;					</td>&#10;					<td>&#10;						<a><img alt="Click to see!" src="https://i.ormos.uk/08/d3/08d3b5610e3533d2411a4aac0fd207b060763402f2ebbf0af182366cc3df934a.jpg"></a>&#10;					</td>&#10;					<td>&#10;						<a><img alt="Click to see!" src="https://i.ormos.uk/28/ba/28baf6453676c2f21d0352daa9fe786906feaf2a8f16a839cf6d4b841fa4319e.jpg"></a>&#10;					</td>&#10;				</tr><tr><td colspan="5"><i>After you guess, click the images above to see the full art</i></td></tr></tbody></table>
 

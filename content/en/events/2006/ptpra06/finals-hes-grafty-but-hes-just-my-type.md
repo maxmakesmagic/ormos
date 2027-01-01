@@ -76,7 +76,11 @@ render_recovery:
   - Pyromatics
   occurrences: 37
 ---
+<div class="drop-cap">
+
 Takuya Osawa is a 21-year-old Japanese pro with four Grand Prix Top 8's to his name, but no Pro Tour Sunday appearances. Picked by Tim Aten as one of the drafters to watch this weekend (at least partially because Osawa often manages to beat Aten at the side draft tables), Takuya is looking to add a third Pro Tour victory to Japan's exploding Pro Tour resume.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/2c/81/2c812c663b0e9ef50af9cb64f58ebbc695e2e4b28eb7f751bb2d44d175dba121.jpg"></div><div><i>Cameras zoomed in on the final between Brackmann, left, and Osawa.</i></div></td></tr></tbody></table>
 

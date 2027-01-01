@@ -65,7 +65,13 @@ render_recovery:
   - Island
   occurrences: 10
 ---
-![](https://i.ormos.uk/56/b2/56b26551e525e86efb091025d1b5b2965ef69aee0bbb3e4b66f392715ef27220.jpg) Both players have 13 points going into this round and don't need any introduction. Recently both players were in the top 8 of Pro Tour Amsterdam.
+![](https://i.ormos.uk/56/b2/56b26551e525e86efb091025d1b5b2965ef69aee0bbb3e4b66f392715ef27220.jpg)
+
+<div class="drop-cap">
+
+Both players have 13 points going into this round and don't need any introduction. Recently both players were in the top 8 of Pro Tour Amsterdam.
+
+</div>
 
 ### Game 1
 

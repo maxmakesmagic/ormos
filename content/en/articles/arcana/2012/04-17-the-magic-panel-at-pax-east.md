@@ -71,7 +71,11 @@ archive_source:
   sha256: 4a9d698b965123a2f2fefce584260c87c3073f908b79c7f0cf074e321b0b71ce
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You should have been at the **Magic** panel at PAX East. It was great! Or so I'm told, since I wasn't there either. Luckily for both of us, though, there's a video we can watch!
+
+</div>
 
 This is essentially the entire hour-long panel, featuring David Humpherys, Brady Dommermuth, Dave Guskin, and Paul Levy. It picks up right after the crowd watched [the *Avacyn Restored* trailer](/en/articles/arcana/2012/03-21-open-the-helvault), which we didn't include because putting one video inside another could break the Internet. Let's get to the panel! And be sure to watch all the way to the end.
 

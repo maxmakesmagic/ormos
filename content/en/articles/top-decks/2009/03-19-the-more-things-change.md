@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 We're at the middle, a little bit closer to the finish line, right now. But let's step back to the beginning for a minute, shall we? About four months ago we found ourselves looking back at [Pro Tour–Berlin](https://web.archive.org/web/20220312220630/https://magic.wizards.com/en/node/502416). Elves was the juggernaut, winner winner, and surrounded by *itself*. Pundits all around were calling for the banning of, um, *something* ...
+
+</div>
 
 ... but the most interesting deck in that Extended Top 8 was at least arguably played by Kenny Öberg (tied for first place at the end of Day One): the Tezzerator.
 

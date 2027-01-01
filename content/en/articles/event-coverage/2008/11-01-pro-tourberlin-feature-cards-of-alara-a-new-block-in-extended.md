@@ -43,7 +43,11 @@ archive_source:
   sha256: f28f5093741b0af211e438455015b18a759f0ff08df1f71806c437030605db41
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It has been a while since we last had a high-level Extended event. Since then there have been two big changes: firstly the rotation out of *Invasion* block, *Seventh Edition*, and *Odyssey* block, and secondly the introduction of *Shards of Alara.* Given the power of the two blocks that rotated out and the amount of time that people have had to think about what that means, there has been comparatively little commentary thus far on just what *Shards of Alara* has added.
+
+</div>
 
 If you are planning on playing PTQs, though, it would make sense not to wait for Worlds to be working on your decks. All of a sudden there is a raft of extra information, and there are plenty of new cards that have proven their worth.
 

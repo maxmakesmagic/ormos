@@ -98,7 +98,11 @@ render_recovery:
 *Daily MTG Editor*  
 ***magicthegathering.com***
 
+<div class="drop-cap">
+
 In the fall of 1997, *Tempest* contained two cycles of dual lands. One was a cycle of allied-color lands:
+
+</div>
 
 ![](https://i.ormos.uk/b4/78/b4781441976212f07a53f96b960c57d89905683e2ccef90ed45a5d2b05ae3163.jpg)  
 

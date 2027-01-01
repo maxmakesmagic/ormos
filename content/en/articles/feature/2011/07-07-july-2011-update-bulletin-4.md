@@ -60,7 +60,11 @@ archive_source:
   sha256: 0e27b4ac328deeb9e6c93961fa7ba7b7e4fb76a201f6488d2cfa1f3e9bdb8162
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Soon, the ***Magic** 2012* Core Set will be upon us, bringing with it some beloved favorites from the past, some exciting new cards, and some new rules and template changes. In this installment of the Update Bulletin, we'll talk about "dies," unveil a "new" name for a popular play variant, and solve the puzzle that is the order of [Island Fish Jasconius](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island+Fish+Jasconius)'s abilities. Read on to join in on the fun.
+
+</div>
 
 Between the publication of this article and the posting of the Comprehensive Rules, all of the changes I mention here will go through a complete editing and review process. Even though I don't anticipate any changes, anything could happen. New Oracle wordings should be up in [Gatherer](https://web.archive.org/web/20110707000000/http://gatherer.wizards.com/Pages/Default.aspx) already (or very soon), with the Comprehensive Rulebook update following shortly.
 

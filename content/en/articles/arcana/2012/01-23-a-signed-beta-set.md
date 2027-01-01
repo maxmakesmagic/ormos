@@ -78,7 +78,11 @@ archive_source:
   sha256: 76dfb18bf7679506e255e9080381517133b1ada4dd22649761f992b6a0c6f3e6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We'd like to tell you about Markus Staeheli. He's a **Magic** collector. And, no offense, he's way better at it than you. That's a pretty bold claim, but he's done something that doesn't even sound possible.
+
+</div>
 
 He's put together a complete set of Beta. And every single card is signed by the artist.
 

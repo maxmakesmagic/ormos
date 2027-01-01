@@ -121,7 +121,11 @@ render_recovery:
   - Stoic Rebuttal
   occurrences: 214
 ---
+<div class="drop-cap">
+
 I spent a few hours looking through [Gatherer](https://web.archive.org/web/20110216000000/http://gatherer.wizards.com/Pages/Default.aspx) this past weekend. A lot of readers asked to see a budget Standard deck this week. I wanted to build a deck that had game against one of the most important cards in Standard, Stoneforge Mystic. 
+
+</div>
 
 It may seem strange that I'm targeting Stoneforge Mystic, but it is quickly becoming the most impressive threat in the format. Last weekend, at [Pro Tour Paris](/en/events/2011/ptpar11/stark-flies-high-with-planeswalkers-in-paris), Stoneforge Mystic was played as a four-of in both aggressive and controlling decks. Having access to either Sword of Body and Mind or, more importantly, Sword of Feast and Famine makes the situation very difficult for any non-red opponent. As a bonus, you're playing white. So if your opponent happens to be playing red, they're in a lot of trouble after you sideboard.
 

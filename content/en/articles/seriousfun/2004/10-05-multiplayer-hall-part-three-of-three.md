@@ -76,7 +76,11 @@ archive_source:
   sha256: 87cb2f72c624fb94d9dac3f570f244d3823efcb4886a3a84eb3076c52ed32bff
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to the third and last week of this year's annual Multiplayer Card Hall of Fame! We're finishing the hall with red and white. You can read the last two weeks [here](/en/articles/seriousfun/2004/09-21-alongis-fabulous-500) and [here](/en/articles/seriousfun/2004/09-28-multiplayer-hall-part-two-of-three).
+
+</div>
 
 ### The Red Hall
 

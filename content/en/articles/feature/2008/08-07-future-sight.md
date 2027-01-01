@@ -93,7 +93,11 @@ To learn more, go to the [*Future Sight* book product page.](https://web.archive
 *   [![Rebels Unite](https://i.ormos.uk/f4/44/f444f7910c2e49db61b75528abbefa29d45273e8cd8836e1d3c686f6d224acf0.jpg)Rebels Unite](https://web.archive.org/web/20080807000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_futuresight_themedeck#deck3 "Click to view 'Rebels Unite'.")
 *   [![Suspended Sentence](https://i.ormos.uk/19/65/1965931c707aba1d1757b70cf379e9d21ac4bbcbc413512449156075935ee821.jpg)Suspended Sentence](https://web.archive.org/web/20080807000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_futuresight_themedeck#deck4 "Click to view 'Suspended Sentence'.")
 
+<div class="drop-cap">
+
 *The quest to mend Dominaria’s temporal and planar damage continues. A temporal rift connected to an alternate Dominaria has enabled Phyrexian horrors to cross over into the present day. Freyalise is gone, having given her planeswalker spark and her life to close that rift, thereby protecting her sanctum of Skyshroud one last time.* 
+
+</div>
 
 *But time fractures still plague Dominaria. The damage to the planar fabric at Tolaria was so severe that it couldn’t be healed—not in the present day. The heroes seek out the planeswalker Karn, the only being ever to travel through time. To heal Tolaria’s rift, Karn uses the full extent of his planeswalking power to enter the rift and return to the past, to the moment before the archwizard Barrin cast a spell that obliterated countless Phyrexians and himself. Karn succeeds and seals the planar rift before Barrin’s actions can rip it open. In the next moment, Karn is lost.* 
 

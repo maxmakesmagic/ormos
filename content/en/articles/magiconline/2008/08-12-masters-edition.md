@@ -71,7 +71,11 @@ Available only on **Magic Online**, *Masters Edition* features 195 cards with ra
 
 *Masters Edition* cards are legal in all Classic-based Constructed formats: Classic, Tribal Wars (Classic), Classic with Vanguard, Prismatic, Singleton, and Freeform. 
 
+<div class="drop-cap">
+
 An exciting first for Wizards of the Coast, *Masters Edition* is a **Magic Online**-exclusive set composed entirely of cards originally printed before the *Mirage* set was released, all the way back to Alpha/Beta. Featuring many of the most popular cards from **Magic**'s past, each will appear with their original artwork and original-style card frames. 
+
+</div>
 
 *Masters Edition* booster packs were available only for a limited time. They are no longer for sale in the **Magic Online** store. 
 

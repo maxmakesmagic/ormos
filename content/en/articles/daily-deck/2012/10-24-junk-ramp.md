@@ -102,7 +102,11 @@ render_recovery:
   - Vraska the Unseen
   occurrences: 37
 ---
+<div class="drop-cap">
+
 Pretty much every Green-White-Black deck built these days has the name 'Junk'tagged on to it in one form or another. Junk Ramp or Junk Aggro are both things that exist, but for the most part, the name refers to Green-White-Black Midrange strategies, such as the Doran decks that have been played over the past few years.
+
+</div>
 
  ![Abrupt Decay](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Abrupt%20Decay&options=) 
 

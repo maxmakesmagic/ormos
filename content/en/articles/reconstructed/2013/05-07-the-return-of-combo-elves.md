@@ -324,7 +324,11 @@ render_recovery:
   - Violent Outburst
   occurrences: 494
 ---
+<div class="drop-cap">
+
 One card out of *Dragon's Maze* is poised to shake up the metagame more than any other card in the set. It's close—and in some ways better—than a card that's *already banned in Modern*. The combo engine the original banned card was a part of was one of the most fearsome combo strategies to show up at the top levels of play in a while, enabling kills as early as turn two. 
+
+</div>
 
 With the discussion about Modern and *Dragon's Maze*, and with [Grand Prix Portland](/en/events/2013/portland13/grand-prix-portland-event-information) this weekend, it only makes sense to focus in on the card that's been on every Modern player's mind since it was revealed. 
 

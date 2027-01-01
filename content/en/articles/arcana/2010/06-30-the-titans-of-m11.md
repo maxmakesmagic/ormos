@@ -68,7 +68,11 @@ archive_source:
   sha256: 908f2d3159430aaa8073608cebda4c67e12e50fca91330c4ad457829b0d5418e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The [***Magic** 2011* Visual Spoiler](https://web.archive.org/web/20100630000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/magic2011/spoiler) is full to bursting with cards! So what we're going to do today is pull out five of them so that you can look at them without the rest of the set around. Because what better way to appreciate a cycle?
+
+</div>
 
 The art descriptions for the five titans put it best: Note that some giants in fantasy are like stupid, drooling, oversized brutes. This Titan is the OTHER kind of giant: the seldom-seen, almost godlike giants of legend. They're shrewd, majestic, and incredibly powerful.
 

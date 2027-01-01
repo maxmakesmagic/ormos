@@ -60,7 +60,11 @@ archive_source:
   sha256: 5a1c4b386367d34ff0277f36dfa2cec1489d9942b6cc7a9b3bc3d94d7af2eb9e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let Richard Hagon be your guide through the [2008 **Magic** World Championships](https://web.archive.org/web/20160324220114/http://magic.wizards.com/en/events/coverage/malin-team-usa-crowned-kings-magic), the final event of the 2008 season. If you're not a regular reader of event coverage, this is a great starting place to learn the top players and storylines that have shaped this season. With exclusive player interviews, analysis of deckbuilding strategies, explanations of formats and the Pro Tour season, and much more, it's a cornucopia of information. 
+
+</div>
 
 **2008 WORLD CHAMPIONSHIPS** 
 

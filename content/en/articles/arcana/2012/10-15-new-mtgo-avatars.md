@@ -70,7 +70,11 @@ archive_source:
   sha256: 1686838b69d5a2b507b36cf70cf9e93915839be0a6c21b786aea571b3780ce2a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The *Return to Ravnica* events are going on right now on **Magic** Online! And that means that you can sign on and begin busting digital booster packs right now! To learn more about the events for *Return to Ravnica* on **Magic** Online, [read more here](https://web.archive.org/web/20121015000000/http://staging.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/09252012c)!
+
+</div>
 
 One thing on that page is the announcement of five new *Return to Ravnica* avatars that players can earn by participating and winning in some of these events!
 

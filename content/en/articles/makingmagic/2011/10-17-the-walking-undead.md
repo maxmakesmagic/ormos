@@ -92,7 +92,11 @@ archive_source:
   sha256: 035f9b7dec4f5e1ab2abdf6ac2cdab1bc60f1dcbd0d96c5a70c96022b1f01f68
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The day started innocently enough. It was Undead Week on DailyMTG.com, and I was trying to find a new take on the undead. There had already been a [Zombie Week](/en/articles/makingmagic/2003/03-03-i-cc-dead-people) and two different Vampire Weeks ([here](/en/articles/makingmagic/2006/02-13-interview-with-some-vampires) and [here](/en/articles/makingmagic/2009/10-19-care-for-a-bite)), so I wasn't sure quite what to write. I sat at my desk staring at my screen for what must have been an hour. Then, just when I got an idea about what to write, I heard a scream.
+
+</div>
 
 I looked over to see Mark Gottlieb impaled with an odd-looking harpoon. I had been so caught up in thought that I hadn't noticed that the Pit had visitors—blue-skinned, gilled visitors. If I didn't know any better I would have guessed they were merfolk, but what would merfolk be doing at Wizards?
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: 803c7240ef4d1524a9b0ba7a448e49760b7b7174ff74d471f07b537cd47d28af
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Back in June I talked about [Allies in Conflict](https://web.archive.org/web/20080806000000/https://magic.wizards.com/en/node/622941). Today's article could have been called Enemies *Really* in Conflict—because if there are conflicts of value judgments between allied colors, the conflicts between enemy colors are even more dire. But that's old news. Green hates black. Blue hates red. The color wheel, and the flavor of the game as a whole, thrives on this tension. It's an automatic conflict-generator. We know this.
+
+</div>
 
 Instead I'm going to talk today about how enemies get along. 
 

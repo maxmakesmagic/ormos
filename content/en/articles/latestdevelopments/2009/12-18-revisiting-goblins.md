@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: daf05e10888b3a35c337a38d67d75766e4d9dcaada93a5507dfada820cd28d17
 ---
+<div class="drop-cap">
+
 Of the **Magic** developers, I am the one who was most recently a competitive player in the real world. I began working for Wizards a few weeks before *Eventide* was released, and the first set I worked on was *Conflux*. Although relatively speaking I am new to **Magic** development, I've learned a lot in the year and a half since I started, and my perspective on cards has changed since I've gotten inside the building. 
+
+</div>
 
 To do research for Goblin Week, I loaded up [Gatherer](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Default.aspx) and do a search for [every card with subtype Goblin](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advancedamp;subtype=+%5Bgoblin%5D). Lots of Goblins were made before I got to **Magic** Ramp;D, and I hadn't looked at many of them since I got there. I had reactions that I found interesting to Goblin after Goblin that I encountered, so rather than try to write one article about a larger theme, I'm just going to share some of those reactions. 
 

@@ -73,7 +73,11 @@ render_recovery:
   - Indomitable Will
   occurrences: 50
 ---
+<div class="drop-cap">
+
 We posed a series of questions to some of the top Pros here in Atlanta about how they run a Rochester Draft, particularly because of the unique *Champions-Champions-Betrayers* set-up being used this weekend. If you learn nothing by reading this, you're just not paying attention.
+
+</div>
 
 **Team: Von Dutch**  
 **Name: Jeroen Remie**

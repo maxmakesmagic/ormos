@@ -68,7 +68,11 @@ archive_source:
   sha256: bab492060a9fb172428c6087bd4a89e9bc67479cf1a2d135986870e970173078
 render_recovery: []
 ---
+<div class="drop-cap">
+
 On Monday, September 7 at 9:00 am PDT / 1600 UTC, *Masters Edition III* goes on sale in the **Magic Online** store.
+
+</div>
 
 NOTE: *Masters Edition III* becomes legal in ALL Classic-based Constructed formats following the August 26th downtime. The Classic-based formats are Classic, Tribal Wars (Classic), Classic with Vanguard, Prismatic, 100-Card Singleton, Pauper, and Freeform.
 

@@ -71,7 +71,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 This week is going to be an eclectic review ... a little bit of this, and a little bit of that. And that is because the results are all over the place!
+
+</div>
 
 Last week's Pro Tour–Amsterdam qualifier tournaments featured a wide variety of different qualifying decks; same format, more excitement, the Last Chance Qualifier down in San Juan featured four different—and in some cases "hot new"—strategies.
 

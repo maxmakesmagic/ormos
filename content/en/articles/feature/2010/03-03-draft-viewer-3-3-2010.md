@@ -60,7 +60,11 @@ archive_source:
   sha256: 77897b1276195be5eef80a160be2f4dc054dd27b5078164403627cbfa5438437
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week, we aim the Draft Viewer spotlight at the **Magic Online** Live Series. Specifically, the **Magic Online** Live Series as seen at Pro Tour–San Diego. Want to know how it turned out? Check out the [official event coverage](https://web.archive.org/web/20100303000000/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/973378)!
+
+</div>
 
 [![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/activity/act398_ss.jpg)](https://web.archive.org/web/20100303000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=mtgo973378)
 

@@ -215,7 +215,11 @@ render_recovery:
   - Snakeform
   occurrences: 183
 ---
+<div class="drop-cap">
+
 So many Lab blueprints! They've flooded my mind, body, and traditional welcome sentence. Hmm... if those three were sinking, I probably wouldn't save the last one. It's so dull to fit into the formula each time. I might shake things up a bit here and there, you know. Like for instance today's column.
+
+</div>
 
 Due to the unprecedented ***Magic: The Gathering** Commander* squished in between the radical *New Phyrexia* and the latest core set, there's an abundance of cool new effects out there. Usually I'd pick one release and stick to that for one article, but this week I think I'll open it up to all three. A mixed bag of goodies, perhaps. We've got some decks left over from *New Phyrexia*, a deck based on an interesting ***Magic** 2012* card, and my first stab at a Commander deck of my own.
 

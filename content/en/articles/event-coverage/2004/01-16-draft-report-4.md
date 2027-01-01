@@ -50,7 +50,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-TableSix's draft order went a little something like this;
+<div class="drop-cap">
+
+Table Six's draft order went a little something like this;
+
+</div>
 
 1 Nicolai Herzog \[NOR\]  
  2 Christophe Haim \[FRA\]  

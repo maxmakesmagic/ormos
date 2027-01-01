@@ -382,7 +382,11 @@ render_recovery:
   - Titanic Ultimatum
   occurrences: 1
 ---
+<div class="drop-cap">
+
 S*hards of Alara* has 41-card Intro Packs, which come with a foil card, a learn-to-play insert, a strategy insert, and an additional booster pack. [Yesterday](/en/articles/arcana/2008/09-22-intro-packs-of-alara) we showed you Bant, Esper, and Grixis. Today, Jund and Naya get their turn!
+
+</div>
 
 ### Primordial Jund
 

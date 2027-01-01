@@ -76,7 +76,11 @@ archive_source:
   sha256: 73ace3ac87d64188cb2144d33256822fb9804e3db3d7d977f7f39920843fdecb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Have you ever gone ten-pin bowling?
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/ld/ld212_lane_nixucpxpiw.jpg)  
 

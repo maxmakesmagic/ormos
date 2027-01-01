@@ -96,7 +96,11 @@ render_recovery:
   - Surgical Extraction
   occurrences: 34
 ---
+<div class="drop-cap">
+
 When I began playing **Magic**, *Eighth Edition* had just hit shelves and *Onslaught* block was dominating Constructed. As a new player, this was a pretty exciting time, as the tribal mechanic was an easy one to both understand and connect with. With my new-found love for the game, I quickly adopted a group of Goblins to steer me to victory. The deck was both fun and fast and helped cement my self-image as a **Magic** player. As I would eventually find out, *Onslaught* would catapult Goblins from a good tribe into one of the best the game has ever seen. Goblins have made some waves in Standard since then, but nothing on the same level as *Onslaught*.
+
+</div>
 
  ![Krenko, Mob Boss](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Krenko,%20Mob%20Boss&options=) 
 

@@ -71,7 +71,11 @@ archive_source:
   sha256: dcd7d4601ae32cc209dca7225307a00383ed18a14dc1eab417d2a157c3819357
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You're excited about *New Phyrexia*. Obviously. It shows in your eyes. Your excited, excited eyes. So you're probably already planning on going to the Prerelease already. Maybe you'll even take in a Launch Party. But you're on the fence. What could convince you? Well, what if your eyes got a look at the promo foils you could get for playing (while supplies last)? Let's find out!
+
+</div>
 
 First, for the *New Phyrexia* Prerelease (May 7-8), here's Sheoldred, Whispering One.
 

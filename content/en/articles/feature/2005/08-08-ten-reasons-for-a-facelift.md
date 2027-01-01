@@ -76,7 +76,11 @@ archive_source:
   sha256: 5d02a929f8704e19fedf2b113c27964bbf077f56fd558c1989c432600cb0b4f9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 If you're reading this, you've already seen that **magicthegathering.com** has had a facelift. Unlike facelifts that happen to actual faces, however, it's considered appropriate to comment on this one. I mean it's not like your Aunt Bee got her nose done, and you have to avoid staring and keep the conversation polite. It's **magicthegathering.com**. It's where you go to find out what's going on with **Magic**. So go ahead and stare. Look around. Click stuff. Meanwhile I'll lay out our reasons for the redesign and let you know what's where, and why.
+
+</div>
 
 ### What's the Point?
 

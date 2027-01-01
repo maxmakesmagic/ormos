@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hellow and welcome to Timmy Week here on **magicthegathering.com**. I've been excited about this particular column for awhile now.
+
+</div>
 
 ![](https://i.ormos.uk/ed/62/ed62636b0fceb405d0b5b24664a8595861d121b1ac28463429a2d736ab71fdf5.jpg)
 

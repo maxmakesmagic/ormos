@@ -86,7 +86,11 @@ render_recovery: []
 ---
 ### Something Old, Something New
 
+<div class="drop-cap">
+
 As the esteemed Mssr. Rosewater has previously explained, one of the hurdles design and development encountered while making *Guildpact* was giving it its own unique identity in ways other than just leaning on the three new guilds.
+
+</div>
 
 ![](https://i.ormos.uk/be/11/be11c4cd11e58d3f1dc944023398fd8010def790ebd7a15934a566c96e53e2f2.jpg)
 

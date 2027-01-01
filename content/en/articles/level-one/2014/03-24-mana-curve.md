@@ -203,7 +203,11 @@ render_recovery:
   - Negate
   occurrences: 208
 ---
+<div class="drop-cap">
+
 Edgar has what he thinks is a pretty good opening hand. He gazes down and sees rare after shiny mythic rare card. Land, land, land... a Sphinx's Revelation (big game), his Ætherling (his unstoppable finisher), and a pair of Supreme Verdicts (destroy all monsters). *I can't lose*, thinks Ed, to himself. *Certainly not to a creature deck.*
+
+</div>
 
 Gabby opens up with a Swamp and a tapped Tormented Hero. 
 

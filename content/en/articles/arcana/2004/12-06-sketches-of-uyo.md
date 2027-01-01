@@ -79,7 +79,11 @@ render_recovery:
   - Uyo, Silent Prophet
   occurrences: 3
 ---
+<div class="drop-cap">
+
 The art for [Uyo, Silent Prophet](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uyo%2C+Silent+Prophet) originated as packaging art for *Champions of Kamigawa*. 
+
+</div>
 
 ![Champions of Kamigawa packaging art sketch](https://i.ormos.uk/e1/b3/e1b3a15e2b25be5e9a3a1a0cb6a91bff07aa0bef49287c076b01a95c9829e931.jpg)\
 *Champions of Kamigawa packaging art sketch 1 by John Bolton*

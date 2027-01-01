@@ -59,7 +59,11 @@ archive_source:
   sha256: def66c97bcc19af2ff0041717ce141f476f1e607d550a8058d53b6c5c38b29e8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's the early days of the new base set, and players are changing gears from the balancing act of Ravnica mana bases to a Limited environment that emphasizes the game's fundamentals. Here are a few cards that have more influence on the game than might be apparent at first glance.
+
+</div>
 
 ![Celestial Flare](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Celestial+Flare)
 

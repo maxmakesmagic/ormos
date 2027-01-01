@@ -68,7 +68,11 @@ archive_source:
   sha256: 506d2d6db69553e87d58397ed801c7f466365585369cec4f1e3303ca84794145
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We hope you enjoyed your first taste of *Innistrad* last weekend as you sunk your fangs into the flavorful world of werewolves, vampires, zombies, and spirits. Now it's time for the all-you-can-eat buffet at [*Innistrad* Launch Party this weekend](https://web.archive.org/web/20110929000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/release-facts) as the new set goes on sale Friday!
+
+</div>
 
 *   **Standard on Magic Online**
 

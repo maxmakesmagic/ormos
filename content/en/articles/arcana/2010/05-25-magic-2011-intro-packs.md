@@ -70,7 +70,11 @@ archive_source:
   sha256: e1281d970f27dccdff78976e818d665147f158a91df8c3e48f9959201513f446
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Listen. This is important.
+
+</div>
 
 Starting with ***Magic** 2011*, intro packs are going to be sixty cards. And they still come with a 15-card booster! The MSRP, if you are curious (and why wouldn't you be?) is $12.99.
 

@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 69156a2bb2eea316eeda3b09a64e8df5d081065fc16094d487cd9baec65e317e
 ---
+<div class="drop-cap">
+
 It's Feedback Week, the week where we **DailyMTG.com** columnists respond to your feedback! It's... sort of like every week in this column. Except cranked up and mass-distributed to the rest of the columnists!
+
+</div>
 
 Really I like to think of Feedback Week as a thematic recognition of the fact that **Magic** is more your game than ours. We do the work to make the pliable materials, but you do the *sculpting*. It's time set aside to recognize that technology is allowing **Magic** to become greater than the sum of its parts. We've become a network of allies united by shared passion and linked by clever communications tech. In this game we are all both fans and creators, audience and participants, readers and authors. I suppose that's a *metaphor for life* or something too. Hold on! Is it too early in the article to learn something about ourselves as humans? Maybe. I think yes. So let's double-click on our *shared human experience* and start *feedbackening* already.
 

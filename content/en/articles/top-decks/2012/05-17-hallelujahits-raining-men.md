@@ -90,7 +90,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Pro Tour *Avacyn Restored* and its *Innistrad* Block Constructed format did what they were supposed to do. No one can say that we as readers and viewers, fans of the game, weren't given a rare treat, even for the Pro Tour. Some of the greatest in the game returned to the top tables on Day Three, we got to check out a variety of new and different decks...
+
+</div>
 
 ... and the draw step was made more exciting than ever!
 

@@ -89,7 +89,11 @@ Join the crew of the Weatherlight as we explore the last journey of the *Rath Cy
 *   [Widowmaker](https://web.archive.org/web/20080811000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_exodus_themedeck#deck3 "Click to view 'Widowmaker'.")
 *   [Dominator](https://web.archive.org/web/20080811000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_exodus_themedeck#deck4 "Click to view 'Dominator'.")
 
+<div class="drop-cap">
+
 A young man alone in a cruel landscape, focused on a singular task. He must open an arcane portal before his comrades return from the dark fortress... if they return. He is just one man, but there is no force he cannot overcome.
+
+</div>
 
 **Except his fate.** 
 

@@ -124,7 +124,11 @@ render_recovery:
   - Necroskitter
   occurrences: 180
 ---
+<div class="drop-cap">
+
 Hello, and welcome to another edition of Building on a Budget. I received an avalanche of positive email regarding [last week's column](/en/articles/buildingonabudget/2009/08-26-box-battle), and I hope to do another column on the same subject matter each time a new set is released. This week I'm going to explore a couple different decks that abuse an overlooked rare from ***Magic** 2010*.
+
+</div>
 
 Sanguine Bond is one of those cards that just demands to be played with. There are a bunch of different directions we could take with this deck and I'm looking forward to exploring each of those lists.
 

@@ -129,7 +129,11 @@ render_recovery:
   - Helvault
   occurrences: 114
 ---
+<div class="drop-cap">
+
 I got *problems*, man.
+
+</div>
 
   
 

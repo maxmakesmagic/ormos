@@ -100,7 +100,11 @@ vs.
 
   
 
+<div class="drop-cap">
+
 Vampire Warlord is a card that deserves a closer look. Thanks to its massive four power, there are very few creatures in this format that the Warlord doesn't kill. Thanks to its regeneration, there are very few ways to reliably remove it from the battlefield. If you don't block it, you die. If you do block it, your creature dies. While you will be usually sacrificing something to it to make it regenerate, the Warlord effectively turns every creature in your deck into a removal spell. It serves as a sacrifice outlet, perfect for combining with Act of Treason, Dragon's Egg, or simply denying lifelink. It's an incredibly powerful card, all in one deceptively reasonable package. 
+
+</div>
 
 And it's in Ben Stark's deck, who was going up against Willy Edel and his bomb-filled blue-white deck.
 

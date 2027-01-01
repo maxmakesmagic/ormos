@@ -189,7 +189,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 E*ventide* [Prereleases](/en/articles/event-coverage/undated/magic-the-gathering-prereleases-3) are this weekend and I'm excited.
+
+</div>
 
 I'm getting pretty close to my 400th sanctioned tournament (I'll probably get there by the end of August), and I still look forward to Prereleases as much as I did when I signed up for my first ever event, the *Prophecy* Prerelease.
 

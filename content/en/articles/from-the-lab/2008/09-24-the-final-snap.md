@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Welcome back to this week's installment of From the Lab! I'm your ever-loyal host Noel deCordova, and today I'm going to be discussing three or four kooky deck ideas for the Johnnies all around the Internet. You know, kind of like I do every week. 
+
+</div>
 
 You may be aware of this, but *Shard of Alara* previews are heading into their final lap. I'm excited about the little bit of the set we've seen so far. I'm super psyched that cycling has returned, and playing [Titanic Ultimatum](https://web.archive.org/web/20080924000000/https://magic.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/sf/5) for the win may be my new goal in life. While [last week](https://web.archive.org/web/20080924000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ftl/4) I previewed Mindlock Orb, the library hoser extraordinaire, this week I again have no preview. I don't mind, though, with [today's preview](https://web.archive.org/web/20080924000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/5) over at Savor the Flavor being all kinds of awesome. Sharing window space with that sweet behemoth would be like sharing space in a clown car and frankly, I'm no clown. 
 

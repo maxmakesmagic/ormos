@@ -93,7 +93,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The gears were turning as soon as the Pro Tour started video coverage in 2004. Then Evan Erwin made waves with his Magic Show format on YouTube, with YouTube Pro Tour coverage not too far behind. What a fascinating medium! While I appreciate the written word on an almost visceral level, who can deny the possibilities when one incorporates "moving pictures" with "mp3 compression"? I had wanted to visit the video format for some time, well over a year ago in fact. But technology and other (better?) topics had prevented the medium from taking hold. And there was still that technological issues. Kelly Digges and Scott Johns were as eager to penetrate the video frontier as the next person, but we really wanted some kind of model to emulate. Was anyone out there producing quality limited video walkthroughs? It turns out there was. ModoSharks.com had fully embraced the video format, and graciously helped set up a very "homegrown" screen capture / recording station.
+
+</div>
 
 My goals for the walkthrough were simple: Discuss thoughts and plans as they occured while drafting / playing. Ideally there would be a sort of steam of consciousness, where the listener would simply follow along as ideas were being formed and implemented. A lofty goal perhaps, but the potential was thrilling. Although it turned out those aspirations were a bit high, the process was exceptionally instructive. But we'll get to that a little later.
 

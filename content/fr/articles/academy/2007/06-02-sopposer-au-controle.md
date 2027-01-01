@@ -350,7 +350,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 **Bonjour et bienvenue à Magic Academy !** Cette semaine, nous allons étudier les stratégies les plus courantes et les plus efficaces utilisées contre le deck de type Contrôle.
+
+</div>
 
 Le deck Contrôle évite la *course* et tente de ralentir la partie en mettant en place un plan de jeu à l'usure. Quand le plan est exécuté, il rentabilise ses cartes plus lentes, mais aussi plus puissantes.
 

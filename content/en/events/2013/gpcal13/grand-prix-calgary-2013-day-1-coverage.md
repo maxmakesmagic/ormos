@@ -234,7 +234,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 So, apparently Jund is a thing. 
+
+</div>
 
 With nearly one out of every six players slinging some powerful Red, Green and Black spells, it's not terribly surprising to see the midrange deck clogging the top of the standings. But when four out of the five undefeated players come to battle with Olivia Voldaren and Scavenging Ooze at their side, you know they've hit on something strong. 
 

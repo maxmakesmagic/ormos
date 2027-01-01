@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ## Tim Aten vs. Ben Zoz
 
+<div class="drop-cap">
+
 Both players shuffled in complete silence, and though they brought their A-game, neither brought a die. Gravy trainer Tim Aten was looking to continue the ride, while Ben Zoz was a member of the 2004 National team and anxious to don the red, white and blue for Team USA once again. 
+
+</div>
 
 ![](https://i.ormos.uk/3d/6a/3d6a5572744ce957686b03d1ae5f45a1489af9036caa6e7dd7ea6eb77e76b3a2.jpg)*Ben Zoz, true patriot.*
 

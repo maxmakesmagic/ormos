@@ -69,7 +69,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 **Hello and welcome to Magic Academy!** Today we'll be looking at the main categories used to classify Constructed decks.
+
+</div>
 
 ![Catalog](https://i.ormos.uk/92/4e/924eaa626f89aaac114e17464167f432e11022cc05baa2b951f36bb6f267e67f.jpg)
 

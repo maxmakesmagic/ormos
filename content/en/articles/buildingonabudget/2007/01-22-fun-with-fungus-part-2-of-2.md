@@ -1258,7 +1258,11 @@ render_recovery:
 
 <table><tbody><tr><td>&#10;<p>&#10;</p><ul>&#10;<li>Building on a Budget is dedicated to making decks that cost 30 tickets or less on Magic Online. Weekly deck testing is done using Magic Online.</li>&#10;<li>This week’s deck is Part 2 of the Fun with Fungus Deck Evolution.</li>&#10;<li>The format? Standard. This includes 9th Edition, Ravnica, Guildpact, Dissension, Coldsnap, and Time Spiral.</li>&#10;<li>Yeah, Yeah, I forgot the sidebar last week. Not that any of you noticed, you tossers!</li>&#10;</ul>&#10;<p></p>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Welcome back to part two of two of the Fun With Fungus theme deck evolution! When we left off [last week](/en/articles/buildingonabudget/2007/01-15-fun-with-fungus-part-1), I had just left off with a 2-3 record and was about to start making changes to the deck. To recap, the problems with the deck were as follows: 
+
+</div>
 
 1.  I didn’t have enough ways to kill my opponent.
 2.  The creatures I did have were too weak to kill my opponent with.

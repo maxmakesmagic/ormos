@@ -76,7 +76,11 @@ archive_source:
   sha256: 82b0cd88af4ffd9aeefdc28b647309f53ca5366adb2d09182a63099b27525d29
 render_recovery: []
 ---
+<div class="drop-cap">
+
 With *Dragon's Maze* comes a series of additions to [PlaneswalkerPoints.com](https://web.archive.org/web/20141228181751/http://www.wizards.com/magic/Planeswalkerpoints). The biggest change is the ability to redeem physical codes for achievements, something that is being put to work immediately at the upcoming [*Dragon's Maze* Prerelease](/en/articles/arcana/2013/03-26-dragons-maze-prerelease). 
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 What is Planeswalker Points?</td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/7d/ea/7deab367d2187ba6dc0e8758afb21d975578affe86883947e65fa45de83cb2e0.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p> Planeswalker Points is the competitive structure for <b>Magic</b> organized play. When you play in a sanctioned <b>Magic</b> event, you're asked to provide your DCI number. If you don't have one, no problem—any WPN store should have a card you can fill out to immediately get your own DCI number. </p>&#10;                  <p> With this number, you start accruing Planeswalker Points. The more you play, the more points you get. To learn more about how exactly points are calculated you can go to <a href="https://web.archive.org/web/20141228181751/http://www.wizards.com/magic/Planeswalkerpoints">PlaneswalkerPoints.com</a>. </p>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

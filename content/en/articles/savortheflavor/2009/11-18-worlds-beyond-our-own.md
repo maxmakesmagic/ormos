@@ -76,7 +76,11 @@ archive_source:
   sha256: 04913f49adc98060d0b070cd269456b69f756c1759d1ed553050df7af2d58a52
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Want to planeswalk? Want to travel to other worlds? Be a pioneer. It doesn't matter if you're a pioneer in building decks, a pioneer in composing sonatas, a pioneer in the construction of bridges, or a pioneer in the literal sense of discovering worlds beyond our own. Be a pioneer. It doesn't matter if you're seen as odd or even aberrant by your peers, or if your journey appears to have been misguided by the time you get there. You have to leave home to find these things out. You have to step outside your plane to truly see it. Be a pioneer.
+
+</div>
 
 ### 2010 and Other Futuristic-Sounding Numbers
 

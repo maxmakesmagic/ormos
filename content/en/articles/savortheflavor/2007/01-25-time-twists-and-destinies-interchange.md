@@ -160,7 +160,11 @@ render_recovery:
   - new hero
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Dominaria's time rifts continue to make life more and more bizarre for its struggling inhabitants. The hand of Time brings the menaces of yesterday forward to cause havoc again today. The foes of ages past are deadly, but their methods and weaknesses are known. Dominarians can use this knowledge to survive the rifts and those who step through them. But the rifts are fracturing further, changing shape, changing direction. 
+
+</div>
 
 The rifts reach into infinite time streams, bringing the divergent products of alternate pasts into the present. 
 

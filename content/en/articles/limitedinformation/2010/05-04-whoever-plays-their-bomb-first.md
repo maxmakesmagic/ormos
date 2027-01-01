@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: add8853aeae560e24e141fa8dd4181dec999f7fd2c555d7e7b3f9cb3f9b711f6
 ---
+<div class="drop-cap">
+
 Since I started playing **Magic** over a decade ago, pretty much every time a new set has come out, people have complained that all the games in the new Limited format are determined by mana screw or who plays their bomb first. I can tell you right now, thinking that way is a great way to not improve at **Magic**. If you try to blame your losses on luck or on the format being "bomb-dependent," then you're really missing the big picture.
+
+</div>
 
 Sure, some games are decided by who casts their bomb first. Sometimes there's simply nothing you can do if your opponent casts an Eldrazi, or a Dragon, or a [Loxodon Warhammer](https://web.archive.org/web/20100504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Warhammer), or an [Aboshan, Cephalid Emperor](https://web.archive.org/web/20100504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aboshan%2C+Cephalid+Emperor), and you don't have a removal spell handy to take care of it.
 

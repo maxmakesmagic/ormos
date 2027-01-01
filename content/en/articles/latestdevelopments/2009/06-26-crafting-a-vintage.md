@@ -76,7 +76,11 @@ archive_source:
   sha256: 81f44424862faf4c63177e2ac5aea4ee85f1cb5adf49b9c08804ff63191b7267
 render_recovery: []
 ---
+<div class="drop-cap">
+
 M**agic**'s Eternal tournament formats, Legacy and Vintage, include all **Magic** cards by default. Legacy only has a banned list. Vintage also has a banned list, but it adds a restricted list; a player can play at most one copy of each card on the restricted list in a deck. Philosophically, the difference is that in Vintage, no cards are banned for power-level reasons. In fact, cards are banned only for causing logistical problems. For example, [Chaos Orb](https://web.archive.org/web/20090626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chaos+Orb) requires manual dexterity, [Contract from Below](https://web.archive.org/web/20090626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contract+from+Below) discusses ante, and [Shahrazad](https://web.archive.org/web/20090626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shahrazad) creates subgames. All of these things would cause problems in tournaments, so they are banned. Only twelve out of over ten thousand cards that have been printed with black borders are banned in Vintage.
+
+</div>
 
 ![](https://i.ormos.uk/b8/fd/b8fd97184195f9f123e39f9d91778fdc1945ca05ef18dccd01f01bebba9ba757.jpg)
 

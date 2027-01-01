@@ -93,7 +93,11 @@ render_recovery:
   - Flameblast Dragon
   occurrences: 11
 ---
+<div class="drop-cap">
+
 A*lara Reborn* is the first **Magic** set to contain only multicolored cards. Historically speaking, gold cards in gold frames have mana costs like ![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif) that include two different colors of mana. However, *Alara Reborn* contains many cards with hybrid mana in their mana costs. Today I'll talk about why we chose to include those cards.
+
+</div>
 
 The story of hybrid gold starts in early *Alara Reborn* design. The team knew from the beginning that every card in the set would be multicolored and that that would create various challenges. Mark Rosewater talked about some of them on the first day of *Alara Reborn* previews, but the team encountered many others. When the team sketched out the first skeleton of the set, they got worried that even though all the cards in the set would be awesome, many players wouldn't find enough cards that were compelling to them in an average pack. Let's imagine Bob, a **Magic** player who has a favorite red-green deck. When Bob opens a pack of *Tenth Edition*, he expects a little less than one fifth of the cards in each pack to be from each color, and thus he expects a little less than two fifths of the cards in that pack into his green-red deck.
 

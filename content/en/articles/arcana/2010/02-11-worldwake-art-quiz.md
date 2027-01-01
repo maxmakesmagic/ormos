@@ -122,7 +122,11 @@ render_recovery:
   - Kalastria Highborn
   occurrences: 2
 ---
+<div class="drop-cap">
+
 W*orldwake*! The new set! Full of *new art*! How many of these *Worldwake* cards can you identify from these snapshots?
+
+</div>
 
   
 

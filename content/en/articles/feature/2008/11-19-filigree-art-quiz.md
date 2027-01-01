@@ -65,7 +65,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Almost all living things on Esper have etherium grafted to their bodies in some way. Can you identify Esper cards just by seeing the filigree? After you guess, click on the thumbnails to see if you're right!
+
+</div>
 
 <table><tbody><tr><td><a><img alt="Click to see!" src="https://i.ormos.uk/e8/89/e88916ed816c3ac9da948b621b8a0f433906ce8bd125d1680c43bb9f7720ad2f.jpg"></a></td>&#10;			<td><a><img alt="Click to see!" src="https://i.ormos.uk/58/46/584653153f500c2bddb797c16ac8b018be85d95305f0e4a4289600adb813be47.jpg"></a></td>&#10;			<td><a><img alt="Click to see!" src="https://i.ormos.uk/17/9e/179ef041eadab16333e3fbfed5ee2f44fd8b111bbabaebaf13f29b41f26db05d.jpg"></a></td>&#10;			<td><a><img alt="Click to see!" src="https://i.ormos.uk/dc/f2/dcf278563956be6c553be9fa94a2c042197a2e94cfd55553549d600bf187aaee.jpg"></a></td>&#10;			<td><a><img alt="Click to see!" src="https://i.ormos.uk/11/9a/119a6a3dab0acd39c51355832ff4535164b680d09a6b068ce082dedf6e1df1d4.jpg"></a></td>&#10;		</tr><tr><td colspan="5"><i>After you guess, click the images above to see the full art</i></td>&#10;		</tr></tbody></table>
 

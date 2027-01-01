@@ -170,7 +170,11 @@ render_recovery:
   - Valakut, the Molten Pinnacle
   occurrences: 156
 ---
+<div class="drop-cap">
+
 Welcome back to the Lab. This week, in accordance with the biweekly thematic layers of **Magic**al focus, is Lord Week. Lords are generally creatures that provide benefits to others of their races. Naturally, these creatures show up frequently in tribal-oriented sets. Therefore, it makes sense to have this week in the midst of *Innistrad* block, which is shaping up to be a spiritual sequel to the previously attempted blocks with tribal themes (*Onslaught* and *Lorwyn*). While the former set is perhaps my favorite of all time, the latter set is as of now my least favorite set, which is an interesting duality to possess.
+
+</div>
 
 ![](https://i.ormos.uk/a2/e0/a2e029d5aff37b86b71f5be5787cc9198dc8ecee4b42414777b23d006b253336.jpg) 
 

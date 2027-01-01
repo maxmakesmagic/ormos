@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Matt Cavotta's **Firemane Angel** from *Ravnica: City of Guilds*. Enjoy.
+
+</div>
 
   
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: 0ab71836a087bb3076be39d46a71eeff167e2b3eacfbedb7a597afe41ab6f9ee
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It can be scary (and potentially deadly) to spend a lot of mana for a card that doesn't have an immediate impact on the board.
+
+</div>
 
 You're under a lot of pressure and you need a way to get yourself back into the game immediately? Too bad you're going to have to wait at least another turn for that big spell that you just cast to do anything.
 

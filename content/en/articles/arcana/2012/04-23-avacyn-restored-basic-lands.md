@@ -73,7 +73,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Because it's a big set, *Avacyn Restored* has basic lands. And because it's the third set in *Innistrad* block, those lands carry over the look from the previous two sets. In fact, the basic lands of *Avacyn Restored* show the same scenes as the ones in *Innistrad*, except that now it's day instead of night. Check this out:
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="245239" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;MultiverseId=245239&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/6b/12/6b124ad581bba0dee0385a7c456cbd0ac4556729906ef25536657baa2a91c487.jpg">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: 12f9320bb107411d6580f3262763f5c54a635d9502ec3210f2522ef5e39030b9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Grab a deck and be a part of the 35th anniversary of Origins Game Fair on June 23-27 in Columbus, Ohio. With five full days of **Magic: The Gathering** tournaments and events, there's sure to be something for you.
+
+</div>
 
 The highlights of the **Magic** schedule include a Pro Tour–Amsterdam qualifier, three generic Grand Prix Trials, Super Friday Night **Magic**, and single-elimination four-person *Archenemy* tournaments. Prizes across all events include an Xbox gaming system, a Nintendo Wii gaming system, a Nintendo DSi, iPod shuffles, complete foil sets of *Zendikar*, *Worldwake*, *Rise of the Eldrazi*, ***Magic** 2010*, and more.
 

@@ -70,7 +70,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Phage et Akroma sont enfin prêtes à en découdre et ceci ne peut signifier que du bonheur pour les joueurs de Magic qui aiment les créatures. L’extension *Légions* n’est qu’une immense armée, composée de Soldats, mais aussi de Sorciers, de Gobelins. Il ne manque que le raton laveur. Mais derrière ces faits se trament des événements qui vont affecter tout le continent d’Otaria. Et c’est pour cela que je vous écris ce texte : vous expliquer en quoi l’histoire et les cartes sont parfois liées. 
+
+</div>
 
 <table><tbody><tr><td><img alt="Akroma's Devoted by Dave Dorman" src="https://i.ormos.uk/87/c2/87c245266289be7702a85a6a652b3f7f4dd2e0602d717d1abd1832face82c09c.jpg"><br><i>Dans Légions, toutes les espèces subissent d’importants changements, comme on peut le voir sur la carte Dévoués d’Akroma. </i></td>&#10;</tr>&#10;</tbody></table>
 

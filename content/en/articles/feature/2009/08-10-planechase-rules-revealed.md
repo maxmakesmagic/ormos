@@ -61,7 +61,11 @@ archive_source:
   sha256: a23933891bb172f8d63e33c9ef0592a9f9ab98ddd26ab4baac9005a7bb9cc6a0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Back in May, we [announced](/en/articles/arcana/2009/05-12-announcing-planechase) *Planechase*, a "whole new way to experience planeswalking." We told you about the four game packs, each of which contains a 60-card deck and 10 all-new oversized "plane cards." In July, we [showed you](/en/articles/arcana/2009/07-16-images-of-planechase) the four game packs—Elemental Thunder, Metallic Dreams, Strike Force, and Zombie Empire—and even gave you a glimpse of some of the plane cards' art and names.
+
+</div>
 
 ![](https://i.ormos.uk/7f/c5/7fc52651724db4694bc4725c5a8e8bb1ae23a6e8864e9ff28e4a52c371198227.jpg) 
 

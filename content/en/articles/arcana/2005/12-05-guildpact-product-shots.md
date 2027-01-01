@@ -71,7 +71,13 @@ archive_source:
   sha256: 45411192a509351bb037a9d7fe6cf5ef7957a4a4e9919872fbc5bcbbc36e445d
 render_recovery: []
 ---
-[![Guildpact](https://i.ormos.uk/bf/68/bf68d5b8a8d6f340db306ec5ddd3084eb21e714fc8ec34e12c97b25daf2e53f3.jpg)](https://web.archive.org/web/20051205000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/expansion/guildpact) Once the holidays are over, get ready to dig **three guilds deeper** into the *Ravnica* Block.
+[![Guildpact](https://i.ormos.uk/bf/68/bf68d5b8a8d6f340db306ec5ddd3084eb21e714fc8ec34e12c97b25daf2e53f3.jpg)](https://web.archive.org/web/20051205000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/expansion/guildpact)
+
+<div class="drop-cap">
+
+Once the holidays are over, get ready to dig **three guilds deeper** into the *Ravnica* Block.
+
+</div>
 
 [*Guildpact*](https://web.archive.org/web/20051205000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/expansion/guildpact) releases February 3, 2006, with worldwide Prerelease tournaments starting on January 21.
 

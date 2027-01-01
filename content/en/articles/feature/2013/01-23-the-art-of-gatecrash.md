@@ -84,7 +84,11 @@ archive_source:
   sha256: 6ccd17fd07020d0bbdc2ee674723be7528af94260b02668eb080c3456860bea8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The last five guilds. We had a lot of ready-to-go assets from the concept push as well as from the original *Ravnica* block. [Aleksi](https://web.archive.org/web/20130123000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Aleksi%20Briclot%22%5D), [Wayne](https://web.archive.org/web/20130123000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Wayne%20Reynolds%22%5D), [Pete](https://web.archive.org/web/20130123000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Mohrbacher%22%5D), [Sam](https://web.archive.org/web/20130123000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Sam%20Burley%22%5D), and [Richard](https://web.archive.org/web/20130123000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Richard+Whitters%22%5D) had nailed down many great ideas and several final drawings for the *Gatecrash* guilds during the concept push, but, admittedly, those guilds were lower priority. While we wanted to accomplish as much as possible for all ten guilds, the reality is that three weeks is not much time and the *Return to Ravnica* guilds simply had to be prioritized. You'll notice that there is more black and white work here representing the *Gatecrash* guilds, and that is because more of that work was being hammered together at the eleventh hour. The clock was bearing down on us as Richard and I clawed and struggled to have all ten guilds in a presentable form in the *Return to Ravnica* style guide, rather than just the first five.
+
+</div>
 
 With that said, I want to jump right back in with same the format from my *Return to Ravnica* article. If you missed it, you should take a couple minutes and read that first. [You can find it here.](https://web.archive.org/web/20130123000000/https://magic.wizards.com/en/node/681921)
 

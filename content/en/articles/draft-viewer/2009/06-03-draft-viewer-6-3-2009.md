@@ -64,7 +64,11 @@ render_recovery:
   - Click here!
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome back to the Draft Viewer! The *Shards of Alara-Conflux-Alara Reborn* drafts are going, and we've got one for you. Enjoy!
+
+</div>
 
 [![](http://www.wizards.com/mtg/images/daily/activity/203_ss.jpg)](https://web.archive.org/web/20090603000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=acr365309) 
 

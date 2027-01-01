@@ -196,7 +196,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to Kicker Week! This week we'll be examining the popular *Invasion* mechanic that dropped by for a spell or two (or ten) during *Time Spiral* block. I'm going to talk about how kicker was created, explain the rules design and development use when creating kicker cards, share some stories about kicker design, and explain my major gripe with kicker. Yes, today is everything you wanted to know about kicker... but were afraid to ask. 
+
+</div>
 
 ### Kick Start
 

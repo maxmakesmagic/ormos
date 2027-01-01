@@ -84,7 +84,11 @@ archive_source:
   sha256: 3eb168cd04369540f19c564d278f9bc8b299aa5d5594ece8fbaffac1d7ac0f4d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello, Mark Rosewater here. If you were expecting Aaron, then I'm guessing you didn't read [“Making Magic” this week](/en/articles/makingmagic/2006/05-08-dissension-design-documented). (And really, is there any excuse for that?) This week, Aaron and I are swapping columns. No, it's not another Swap Week. Aaron and I are switching places because *Dissension* provides us with an interesting opportunity. You see, *Dissension* was Aaron's first time as a lead designer of a set and, as fate would have it, it's the first development team I've worked on in a number of years. (Although for the record, I was also on the design team.)
+
+</div>
 
 Realizing that we finally have a set where Aaron has insight into the design and I have insight into the development, we felt it might be fun to shake things up for a week. So, yes, this week you get to hear me talk about development. It's not as crazy as it might first seem. I'll let you in on a little secret: I've actually done a lot of development. I've been on more development teams than Aaron. I think more than both Randy and Brain Schneider (the former head developer and the current head developer). In fact, I was hired as a developer. I was on every development team from *Alliances* through *Urza's Legacy* and on and off development teams for years after that. 
 

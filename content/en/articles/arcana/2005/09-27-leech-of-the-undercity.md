@@ -86,7 +86,11 @@ render_recovery:
   - Dimir Aqueduct
   occurrences: 6
 ---
+<div class="drop-cap">
+
 Most of the citizens of Ravnica live their lives oblivious to the network of sewer-tunnels and cavernous vaults under the city. And it's a good thing, too; there's stuff like *this* down there:
+
+</div>
 
  ![Mindleech Mass](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Mindleech%20Mass&options=) 
 

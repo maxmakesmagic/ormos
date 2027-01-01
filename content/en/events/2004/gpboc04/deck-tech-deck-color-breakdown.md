@@ -57,7 +57,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 With a new set it's always interesting to see which strategies players use, especially in the team format. Here is the breakdown of what color combinations proved popular.
+
+</div>
 
 Many thanks to the judging staff for gathering this information during the deck check.
 

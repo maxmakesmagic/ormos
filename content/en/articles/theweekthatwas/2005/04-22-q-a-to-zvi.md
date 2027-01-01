@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 As we head into the few remaining weeks before Pro Tour-Philadelphia, the Pro community is faced with an unusual and unprecedented situation. While they huddle in small -- and in one notable case, very large -- clandestine groups around the world to unlock the secrets of *Kamigawa* Block Constructed, one of the best Block Constructed minds of all time is doing the same thing in a semi-public forum.
+
+</div>
 
 ![](https://i.ormos.uk/27/53/27536b1485ff538a78de344d254a8d5bfb8dffe10986b3e285a45dc3fd1aae30.jpg)*A latter-day Zvi, from 2004 U.S. Nationals.*Zvi Mowshowitz retired from competitive **Magic** in order to pursue an opportunity developing a card game based on Cyberpunk. The job took him out of his native New York surroundings and plopped him in the middle of Colorado. While the game was not a huge success, the experience seems to have done wonders for Zvi, who looks completely transformed. Gone are the clunky glasses and the extra pounds. The glasses have been replaced by more streamlined (even stylish) frames -- and are those highlights in his hair? The trademark laugh is still there, although it seems softened by an increased sense of self-awareness, and so is the sharp mind that allowed him and Scott Johns to arrive at The Solution for Pro Tour-Tokyo.
 

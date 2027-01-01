@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I've been liking hybrid decks recently, and particularly ones that combine the [Life from the Loam](https://web.archive.org/web/20131030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam) engine with other themes and/or colors. Maybe it's that I like the combination of two good things, or that I really like casting [Life from the Loam](https://web.archive.org/web/20131030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam), or possibly both. Either way, today I'm taking a look at a deck that lands somewhere on the [Life from the Loam](https://web.archive.org/web/20131030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam) to Maverick spectrum, with interesting elements of each. 
+
+</div>
 
 ![Punishing Fire](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Punishing+Fire)
 

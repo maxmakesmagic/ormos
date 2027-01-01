@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![Psychatog](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Psychatog)
 
+<div class="drop-cap">
+
 We join the game in progress as two Planeswalkers battle for dominion over Ravnica, the City of Guilds. It's turn two as the [Psychatog](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) player pores over his hand, apparently moving through what will be a difficult sequence of plays...
+
+</div>
 
 "[Chrome Mox](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox)?"
 

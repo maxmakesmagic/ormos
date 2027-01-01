@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Grixis.
+
+</div>
 
 [![](https://i.ormos.uk/98/0c/980c69df7b201f340246dfbdfe293d6c9c9d2ea64c545520f5e64f3f3d854103.jpg)](https://web.archive.org/web/20081021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crosis%2C+the+Purger)
 

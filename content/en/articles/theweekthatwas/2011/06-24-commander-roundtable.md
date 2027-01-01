@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 4a296a6e2933c3fc8ac96ac94b9d76a502bcbef946ba4af4e3f016d4e3993815
 ---
+<div class="drop-cap">
+
 It has been five long weeks of high-level competition that saw the pro contingent zig-zag across the globe from Booster Draft in Prague to Legacy in Providence on to Standard in Singapore and Block Constructed in Nagoya, before coming back to see Luis Scott-Vargas win Grand Prix Kansas City in the format the whole quintathlon started in.
+
+</div>
 
 I am exhausted from just covering three of the five events. I can only imagine how bone weary the players who hit more that that were feeling by the time their planes touched down in their own time zone on Monday. It was an invigorating boost to find my five ***Magic: The Gathering** Commander* edcks waiting on my desk and an opportunity for my column to be on-theme in my inbox.
 

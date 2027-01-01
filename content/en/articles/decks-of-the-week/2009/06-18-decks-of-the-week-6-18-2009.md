@@ -70,7 +70,11 @@ archive_source:
   sha256: 5b7a5967d7f4ff8f5d87752a98c07db0f75d116fc69d1f05a23a48864235963c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The Grand Prix circuit headed back to South America to crown a champion in Sao Paulo, Brazil! The winning decklist? None other than Kithkin, a staple that has seen previous success at the Pro Tour and Grand Prix levels. [Daniel Almeida did the deed](/en/events/2009/gpsao09/daniel-dominates-defending-brazil) to guarantee the title of Grand Prix champion would stay in the host country, his native Brazil. Of course, we have a lot of other great deck lists for your perusal. Check out the latest and greatest from the PTQ circuit, what’s been happening on the **Magic Online** Premier Events scene, and more! Enjoy…
+
+</div>
 
 Enjoy!
 

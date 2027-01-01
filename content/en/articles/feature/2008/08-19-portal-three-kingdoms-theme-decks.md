@@ -71,7 +71,11 @@ render_recovery: []
 
 <h3 id="deck1"><img src="https://i.ormos.uk/6d/06/6d06aa6b2ee2b780280d2dce1b7f99248543d6f1815ab2f5b11bc18dcbdb3cc5.jpg" alt="">Shu Kingdom</h3>
 
+<div class="drop-cap">
+
 Shu Kingdom is a well-balanced deck that features many of the famous heroes from the Three Kingdoms story. it has a good mix of creatues and sorceries, and the creatures are of varying costs.
+
+</div>
 
 Shu Kingdom has many creatures with horsemanship as well as sorceries to get rid of your opponent's creatures or pump up yours.
 
@@ -95,7 +99,11 @@ This deck also features three of the famous heroes from the Three Kingdom's Stor
 
 <h3 id="deck2"><img src="https://i.ormos.uk/a6/a2/a6a22155018bb41652bf41e6bd2892e4e1d99d3dbe5626ce343643184792d0d8.jpg" alt="">Wu Kingdom</h3>
 
+<div class="drop-cap">
+
 Like the kingdom for which it's named, Wu Kingdom is a subtle yet sometimes fierce deck. With it, your goal is to control the playing field.
+
+</div>
 
 The deck features seven creatures with horsemanship, more than any of the other Portal Three Kingdoms preconstructed decks. Because they can't be blocked by creatures without horsemanship, these creatures will be the way you finish off your opponent.
 
@@ -121,7 +129,11 @@ This deck also contains the Legend Creatures Lu Xun, Scholar General and Sun Qua
 
 <h3 id="deck3"><img src="https://i.ormos.uk/9a/8d/9a8d625e1e662cc4088084a08a9881968cc29c74e6e0a3c677e6171dfe48ebab.jpg" alt="">Wei Kingdom</h3>
 
+<div class="drop-cap">
+
 The path to victory with Wei Kingdom is the path of disruption.
+
+</div>
 
 The deck features six cards dedicated to destroying your opponent's creatures.
 

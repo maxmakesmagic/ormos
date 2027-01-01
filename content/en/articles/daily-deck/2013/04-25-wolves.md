@@ -102,7 +102,11 @@ render_recovery:
   - Pillar of Flame
   occurrences: 33
 ---
+<div class="drop-cap">
+
 I mentioned [yesterday](/en/articles/daily-deck/2013/04-24-legacy-loam) that Jeff Hoogland had an exceptional weekend in Milwaukee, and today I'm going to discuss the deck that brought him to the Top 4 of the Standard Open tournament the day before his Legacy finish. 
+
+</div>
 
 Jeff played a blue, red, and green deck designed to push Huntmaster of the Fells as much as possible. Every card in Jeff's deck except Mizzium Mortars and Huntmaster of the Fells can be played at instant speed, and, thanks to Yeva, Nature's Herald, even Huntmaster of the Fells can be played at instant speed some of the time. 
 

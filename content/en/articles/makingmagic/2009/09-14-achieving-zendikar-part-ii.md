@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: a250abaff9328f95b15f8c09b90c3f198b5f9905acfd343bdf7056883d930d33
 ---
+<div class="drop-cap">
+
 Welcome to *Zendikar* Previews, Week 2! This week we're continuing our peek into the new fall set. My column is the second part of a three-part column about *Zendikar*'s design. I'm assuming you've read [last week's article](https://web.archive.org/web/20090914000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/55), so if you haven't, you might want to read it first. Note that I am going to be liberally referencing cards from the [*Zendikar* visual spoiler](https://web.archive.org/web/20090914000000/https://magic.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/zendikar/spoiler). If you don't want to know what's in the set—more power to you—please come back in two weeks after the [Prerelease](https://web.archive.org/web/20090914000000/https://magic.wizards.com/magic/magazine/article.aspx?x=mtgcom/events/prereleases) and read this column.
+
+</div>
 
 When we left off last week, the *Zendikar* design team (myself, Doug Beyer, Graeme Hopkins, Ken Nagle, and Matt Place) had spent several months exploring the design space surrounding lands. After much trial and error, we came up with a number of cool things we could do with land.
 

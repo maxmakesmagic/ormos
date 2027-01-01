@@ -76,7 +76,11 @@ archive_source:
   sha256: b4f7d9b68e24b850e0d18d43bf2b2f0b106ebd70c2cd2edded0bd685dd8a97c8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I love undercosted creatures, even when they have obvious drawbacks. When your spells are cheap to cast, you are far less likely to succumb to mana problems. If I have a bunch of cheap creatures and removal spells in my deck, then I might be glad when I'm stuck on three lands, because that will mean that I've drawn a bunch of spells.
+
+</div>
 
 Whenever possible, I want to draft aggressive decks that will allow me to kill my opponents before they can cast their most expensive (and most powerful) spells. By doing this I put a magnifying glass on the otherwise barely visible drawbacks that my opponent's cards have. The fact is, being expensive, or otherwise difficult to cast, is one of the biggest drawbacks that a card can possibly have.
 

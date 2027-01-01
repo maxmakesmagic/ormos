@@ -84,7 +84,11 @@ archive_source:
   sha256: 7317c93c4e7ab75d3c7f630a1a7c9f715bcf379e4e0f8ecb92fd8726bab0b671
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Battle Cry Week. This week we'll be exploring the Mirran's new mechanic created to help in its war against Phyrexia. As I already talked a bit about this mechanic's creation during the [first preview week](/en/articles/makingmagic/2011/01-17-under-besiege-part-1), I thought that I'd use my column today to explore combat mechanics in general.
+
+</div>
 
 My original plan was to break down combat mechanics to their core to examine all the different options available to design when creating a combat mechanic. As I did, though, something interesting happened. There are certain truisms for design that I talk about from time to time, for example "Restrictions breed creativity" or "Fighting human nature is a losing battle". This exercise reminded me of another important truism: "In the micro lies the macro."
 

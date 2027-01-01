@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Paper versus plastic.
+
+</div>
 
 Pepsi versus Coke.
 

@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/a8/db/a8dbf3d37852644afa82fc8b6ee58dd510d9fbb8cf40c43f4b6d3e752afcca16.jpg)
 
+<div class="drop-cap">
+
 When I started covering the match, Farid was already down a game and had [Auriok Transfixer](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auriok+Transfixer), [Skyhunter Cub](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyhunter+Cub), and [Hematite Golem](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hematite+Golem) in play. His opponent, Luis, had [Tel-Jilad Chosen](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Chosen), [Viridian Joiner](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Joiner), and a fourth turn [Tel-Jilad Archers](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Archers).
+
+</div>
 
 Farid played out an [Auriok Steelshaper](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auriok+Steelshaper) and a second Transfixer. [Tel-Jilad Chosen](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Chosen) attacked and traded with Transfixer, and then Luis played [Mirror Golem](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Golem) and removed the Chosen. Farid cycled a Spellbomb and said go.
 

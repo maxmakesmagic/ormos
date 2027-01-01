@@ -85,7 +85,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Just about every piece of **Magic** art is signed by the artist somewhere. Some artists' signatures are in your face:  
+
+</div>
 
 ![Solkanar_the_Swamp_King_640](https://i.ormos.uk/af/b6/afb693d160340730bd454e90a26028bf81e7b4374eadcbd55e866b58a02e2c9d.jpg)  
 *Sol'Kanar the Swamp King art by Richard Kane-Ferguson*

@@ -137,7 +137,11 @@ render_recovery:
   - Lost Soul
   occurrences: 98
 ---
+<div class="drop-cap">
+
 Hello laboratorians! Today, I get to help preview *Born of the Gods*, and I've got an exciting treat to share with you all. 
+
+</div>
 
 ### A Deal with the Devil
 

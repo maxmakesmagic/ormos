@@ -894,7 +894,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Wow, Orzhov Week already? It seems like only eight weeks ago that it was Gruul Week. How time flies. The Black and White Guild (which may or may not be Red all over), the Orzhov Syndicate is in a battle to the death with the Selesnya Conclave for least pun-friendly of all of the *Guildpact* signatories. Okay, throw in the Azorius Senate and make it a triangle. What I'm trying to say is that this week you get a reprieve from the groan-tastic plays on words. Enjoy it while it lasts, pun-haters.
+
+</div>
 
 What do we know about the Orzhov? They're old, they love gold, get used to it. Don't get me wrong. I'm not saying that they're gold-diggers, but the Orzhov certainly seem to isolate themselves from the impoverished masses. 
 

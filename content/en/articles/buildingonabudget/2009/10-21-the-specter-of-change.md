@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 The new Standard is here, and a metagame is shaping up. I've tested a lot this past week, and I think I have the next big deck. I have always been a big fan of [Sedraxis Specter](https://web.archive.org/web/20091021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sedraxis+Specter). The *Shards of Alara* rare hasn't really gotten to see its full potential in Standard because cards like [Bitterblossom](https://web.archive.org/web/20091021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom) and [Spectral Procession](https://web.archive.org/web/20091021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectral+Procession) were clogging up the air. [Bitterblossom](https://web.archive.org/web/20091021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom) and [Spectral Procession](https://web.archive.org/web/20091021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectral+Procession) have gone away, though, and [Sedraxis Specter](https://web.archive.org/web/20091021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sedraxis+Specter) hasn't looked this good since *Shards of Alara* Block Constructed.
+
+</div>
 
 ![](https://i.ormos.uk/af/f5/aff5e4d44f9cb81772800e54fc10db4e213d65c6234b21a8ef4a22945c28f6b2.jpg)  
 

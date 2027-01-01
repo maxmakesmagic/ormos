@@ -2151,7 +2151,11 @@ render_recovery:
 ---
 ### The results of "Break This Card!"
 
+<div class="drop-cap">
+
 With 250 valid entries, Animal Magnetism certainly attracted—geez, I'm sorry, I didn't even see that one until I wrote it! (I'll try to be more careful)—its share of attention from readers. (Read the intro and rules to "Break This Card!" [**here**](/en/articles/seriousfun/2002/11-12-breaking-cards-again).) There were also a dozen or so entries that I disqualified because they didn't follow the rules—in most cases, the decks didn't contain Animal Magnetism or even green! (Can't shake a stick without smacking a ninny, am I right?) But because a level 3 certified judge I know and respect was among the disqualified entries, I think I have to take some of the blame. In retrospect, I can see where some of my rules were confusing, so I apologize to anyone who misunderstood the guidelines. We'll all get it together for next time, agreed?
+
+</div>
 
 ![Break This Card!: Animal Magnetism](https://i.ormos.uk/5b/14/5b14317ce04be9d77bd733ee871b34a626ed3a1136e1a4a71ba4adb879ddd2f2.jpg)
 

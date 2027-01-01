@@ -73,7 +73,11 @@ render_recovery:
   - Galerider Sliver
   occurrences: 21
 ---
+<div class="drop-cap">
+
 Early this morning and even yesterday, there was a lot of talk about devotion. Devotion to red, devotion to black, devotion to green, blue, and even white. The biggest story appeared to be the mostly mono-red deck ChannelFireball had developed, arguably the most prominent and successful team currently on the Tour. But as they so often are, initial impressions may have been misleading. Several teams, most notably StarCityGames and Team Danube Monarchy, have brought Mono-Blue Devotion and are ready to fight for the crown.
+
+</div>
 
 Earlier I spoke with Kai Budde, member of Team StarCityGames which features fellow Hall of Famers Jon Finkel, Zvi Mowshowitz, Gabriel Nassif, Patrick Chapin, as well as new inductee William Jensen, and a number of other well-respected, formidable players and deck-building masterminds. Budde, like some (but not all) of his teammates, is running a version of Mono-Blue Devotion and seemed to be pretty convinced of that deck choice. "I think Thassa, God of the Sea and Bident of Thassa are the two biggest cards to have come out of *Theros*," said the German Juggernaut. He didn't want to go into any more detail then, but now the cat is out of the bag, so let's look at some of the ways to show one's devotion to the color blue. 
 

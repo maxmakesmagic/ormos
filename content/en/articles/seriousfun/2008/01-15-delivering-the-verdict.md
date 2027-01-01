@@ -84,7 +84,11 @@ archive_source:
   sha256: 42a892d44cb92dbed80afdd4ba5ec24a3a134e2e4f686c1ea25097151f0de0ce
 render_recovery: []
 ---
+<div class="drop-cap">
+
 What if you started each game with a hundred life, and everyone else started at twenty? 
+
+</div>
 
 No, that's not what today's preview card does—don't get greedy, folks! (Even though *Morningtide* is packed with some riotously powerful effects, that would be a little *too* broken.) But today's card deals with life gain, so before you continue I'd like you to think about how life affects your strategy. So take a moment to think about how your games would flow if you and you alone started with a hundred life.
 

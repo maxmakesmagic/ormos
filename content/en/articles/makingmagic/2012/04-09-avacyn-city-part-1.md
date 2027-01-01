@@ -79,7 +79,11 @@ Click here.
 
 ![](https://i.ormos.uk/b8/bc/b8bcb78ee224b635cb44021337fc042976b129bb934df0ada0ee91db324dd538.jpg)  
 
+<div class="drop-cap">
+
 I took a writing class many years ago that asked the question, "How do you start your story?" The answer seemed to be that you start with the boldest, most exciting aspect of your story. Grab your readers by the lapels and never let them go. Today is the first week of *Avacyn Restored* previews, so that means during the next three weeks I'm going to be telling the design story of the new set.
+
+</div>
 
 There are lots of great stories to tell, but after taking my writing teacher's advice to heart, I thought I'd start with something to grab you by the lapels. Also, taking something else I learned from that same writing teacher, I'm going to play around a little bit with how I tell today's story. (If you like *Annie Hall* or *Pulp Fiction* you'll be in for a treat.)
 

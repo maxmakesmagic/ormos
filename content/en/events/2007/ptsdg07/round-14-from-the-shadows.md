@@ -230,7 +230,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 And we're right on the bubble. Sunday is a little different from past Pro Tours as we're still finishing off the Swiss. It's Round 14, the last round, and both of these teams are on 30 points and battling for a place on the final table.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/15/8a/158a8aa8da3b0d751ccba33bf4f5dfe58bac04c9ddc383a1dead59049b7d9bef.jpg"><br><i>Shingo Kurihara and Chikara Nakajima are formidable opponents.</i></td></tr></tbody></table>
 

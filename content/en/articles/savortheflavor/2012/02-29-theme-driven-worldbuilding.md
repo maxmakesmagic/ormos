@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: a0a0fffc0cc11b4b7f1859de8566efdb7cbaf98df974be322dd41fc9f67896ab
 ---
+<div class="drop-cap">
+
 I got this email from reader Josie that really got my gears turning. Those gears that began turning happened to be attached to huge, heavy floodgates I generally use to keep myself from blabbing forever about worldbuilding and everything we do to create settings for **Magic**. So if today's article contains too much hyperspecific sausage-factory detail for you, blame Josie and her gear-turning letter!
+
+</div>
 
 > Dear Doug Beyer,
 > 

@@ -94,7 +94,11 @@ render_recovery:
   - Awakening
   occurrences: 10
 ---
+<div class="drop-cap">
+
 We are now entering a period of extreme awkwardness for me. You see, I write the development articles here on **magicthegathering.com**. I'm a decent fit for this role because I usually do some amount of development and/or playtesting of every set we make, and if I wasn't part of a particular development conversation, I usually get the full download from Randy Buehler or Brian Schneider or Devin Low so that I can regurgitate the important bits here.
+
+</div>
 
 But for *Dissension*, I was the lead designer—the role you all usually associate with Mark Rosewater. (In fact, Mark did more development on this set than I did. Go figure.) I made and/or supervised the making of most of the cards in the set, and then handed them off to the development team to do what they pleased. To my great relief, Matt Place and the other developers did their best to adhere to what we laid down in design, deviating only where necessary.
 

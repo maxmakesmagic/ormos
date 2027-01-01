@@ -122,7 +122,11 @@ render_recovery:
   - Swans of Bryn Argoll
   occurrences: 125
 ---
+<div class="drop-cap">
+
 Hello and welcome to the first week of [***Magic** 2011* previews](https://web.archive.org/web/20130706191817/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/magic2011/spoiler) here on **magicthegathering.com**. One of my favorite aspects of Constructed **Magic** is the existence of combo decks. Good combo decks require a few different things to happen. First, and most obviously, you need the combo itself. Second, you have to get to and protect your combo, so you need the cards that enable your combo. Lastly, there must be a metagame that's conducive to the combo itself. As an example, if the premier deck in the format is an aggressive creature-based strategy that happens to use its graveyard for advantage (Both tempo and card based) then you can expect a lot of players to bring some graveyard hate out of the board. If your combo deck relies on an unscathed graveyard, then it probably isn't the right time to reveal it to the world.
+
+</div>
 
 Combo decks have existed as healthy components to almost every metagame in history. The danger that comes along with powerful combos can be overlooked at times, tying the hands of deck builders in a given format. From Channel / Fireball to Dark Depths / Vampire Hexmage, combos have been an important piece of **Magic** history. 
 

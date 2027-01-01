@@ -68,7 +68,11 @@ archive_source:
   sha256: dd0c7a4485ca45409bfb06061748fe3e0a9f7efb9104a53a919771c52a3038c5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Everyone who plays **Magic** has said it about their opponent at one time or another, “He got so lucky!” Today’s column is about how some players seem to get lucky more often then others. Why, if we look into the subject a little we might even determine that…
+
+</div>
 
 *\*gasp\**
 

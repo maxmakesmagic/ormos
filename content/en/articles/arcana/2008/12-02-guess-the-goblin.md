@@ -120,7 +120,11 @@ render_recovery:
     card text.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Jund Week wouldn't be Jund Week if we didn't take a look at the cornerstone of the Jund food chain: the lowly goblin!
+
+</div>
 
 Goblins are all over the multiverse, and their appearance changes from plane to plane. How many of these goblins from **Magic's** past and present can you identify?
 

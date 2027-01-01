@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 The world is but one giant graveyard, housing the ever-rotting flesh of its denizens, alive or dead, until the end of time," reads the engraved stone slab that hovers over the cemetery entrance. That's unsettling. I only came here to get a little inspired for Graveyard Week. Funny... It was a bright morning just ten minutes earlier, driving up the winding, overgrown path. Now the sky is a rich purple, with a gooey blackness seeping through. I half expect a howling lightning storm at this point.
+
+</div>
 
 ![](https://i.ormos.uk/c0/4e/c04e57b45c6dbd5ef845d9737049cddf6445eff7df84e37f6ce86d6a010999a6.jpg)
 

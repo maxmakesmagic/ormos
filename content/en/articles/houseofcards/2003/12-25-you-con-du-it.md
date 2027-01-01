@@ -699,7 +699,11 @@ I've been receiving a lot of decks in the mail recently (thanks!) and a lot of t
 
 ![Giant Fan](https://i.ormos.uk/03/db/03db39000a984cc613897750cb774caea05b488d1ef2314321f94aca0a0fd813.jpg)
 
+<div class="drop-cap">
+
 Whenever an *Unglued* card makes the transition to the big time, the result is always interesting. The card started out its career only meaning to be goofy; a joker in a poker deck. But parallelling the career of Tom Hanks, when a light comedy fixture reveals a serious side, top honors ensue. Well, the acclaim received by Atogatog isn't quite the same as an Academy Award, but the mother of all Atogs sure did turn heads. The *Invasion* Djinns rode the spotlight when they hit the scene, but never advanced too far beyond Limited. Much grander was the impact of the split cards, which immediately shot up to superstar status. (Interestingly, in the time since the split cards were printed, two split card *halves* have seen print as individual cards. *Onslaught* gave us Demystify, a modern-day Wane, and *Mirrodin* trots out Regress, a straight-up copy of Deliver without that peskily helpful Stand part.) All of those cards, which successfully crossed over from *Unglued* status, were slated to be printed in Unglued II. They never existed, of course, until coming out in tournament-legal sets. Now an actual, honest-to-Rosewater *Unglued* card has been granted new life as a card to be taken seriously. And it's a doozy.
+
+</div>
 
 My original plan for this week was just to build some varied *Mirrodin* decks. Explore the set a little; let it breathe. And I started to do just that—until I ran across Power Conduit. This little baby does everything! It slices, it dices, it juliennes! It's not quite as versatile (and thus not as crazy) as its predecessor Giant Fan because it only creates two types of counters—Giant Fan created every type possible—and the Conduit lets you remove counters only from your own permanents. But trust me, that's plenty. Plus, it's cheaper to play, cheaper to use, and it's only uncommon, not rare.
 

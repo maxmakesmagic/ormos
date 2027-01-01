@@ -78,7 +78,11 @@ archive_source:
   sha256: 78d8135cf89348864ef51ed84d3dcf9cab815c31fb8fd4ef1b15f945cb6d2037
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let's get the obligatory introduction bit out of the way. I'm Nik Davidson, longtime designer and producer of MMOs, and for the past year, Senior Producer at Wizards in the digital games group, working on \[REDACTED-CLASSIFIED\] which is due to be released to the public in \[REDACTED-CLASSIFIED\]. It's worth noting as well that I am part of the amorphous Wizards brain network that supports *Magic* R&D in some subtle ways. (Note: Amorphous Wizards Brain Network would be a fine band name.) While Mark, Devin and the rest of the folks you know do all of the heavy lifting, there's a bunch of us in a wide variety of non-*Magic* roles who are there essentially as a farm of SETI at Home–style brainpower, tapped to do playtesting, feedback rounds, hole-filling designs (I've got a few doozies in upcoming sets) and so forth.
+
+</div>
 
 So why am I writing about flavor? Well, it so happens that I've also been tapped to write for a handful of *Magic* sets, specifically flavor text and names. It might seem an odd fit that a numbers-and-spreadsheets guy writes flavor text, but I'll let you in on a little secret. After you've been mashing data until your fingers bleed, left your thousandth meeting, and put the last ornery spreadsheet to sleep, writing flavor text is *fun*.
 

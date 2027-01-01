@@ -78,7 +78,11 @@ render_recovery: []
 ---
 [](/en/events/2007/07gameday/magic-the-gathering-worldwide-game-day)
 
+<div class="drop-cap">
+
 *Tenth Edition* busts onto the scene in a gigantic event called **Magic** Game Day (see [www.wizards.com/magicgameday](https://web.archive.org/web/20070529000000/http://www.wizards.com/magicgameday)), coming July 14th. Game Day will be your first opportunity to play with *Tenth Edition* cards and to participate in a huge **Magic** gala happening simultaneously all over the world. Got a friend who'd love to try out **Magic** for the first time? Bring them to Game Day—there'll be friendly, easy learn-to-play demos going on all Game Day long. Keep your eyes on [www.wizards.com/magicgameday](https://web.archive.org/web/20070529000000/http://www.wizards.com/magicgameday) for more details.
+
+</div>
 
 Now, what exactly are you going to see when you arrive at Game Day? What tantalizing *Tenth Edition* secrets have the mages at Wizards been keeping tucked in their grimoires?
 

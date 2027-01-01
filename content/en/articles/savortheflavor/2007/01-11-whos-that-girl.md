@@ -84,7 +84,11 @@ archive_source:
   sha256: 6c08c246a533ea25ed7f1de43c34809f51d1905c488833d8b674da4cf2ebcfad
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Ah yes, exciting times – *Planar Chaos* is upon us! Today I have the honor of previewing a card that almost wasn’t. It was pretty late in the game during *Planar Chaos* development when a few of us on the Creative Team took notice of the fact that *Planar Chaos* plenty of nostalgia and not enough “now.” *Time Spiral* pulled a sneaky trick and gave us [Teferi, Mage of Zhalfir](https://web.archive.org/web/20070111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%2C+Mage+of+Zhalfir) – a card of the “now” *and* of the past. Even though the name and story of Teferi are very nostalgic, the character on the card is actually a post-apocalyptic contemporary. Only a chronomancer of Teferi’s skill could pull that one off. ; ) It was our feeling that *Planar Chaos* needed a little bit more of the now, and could benefit from having a legendary character from the *Time Spiral* block novels. The Dev team could have easily shut us down, waving the banner of the old days, citing nostalgia as the theme of the block. But to their credit, they did not. In fact, *Planar Chaos* Lead Developer Devin Low not only made room for the card, but also agreed to sit down with me and hammer out a card that fit the character perfectly! Devin is one of my favorite Wizards – and the only one who shares with me a proper appreciation of the metal con queso that is Manowar.
+
+</div>
 
 ![](https://i.ormos.uk/5d/8c/5d8cec58505995e288b6f0122cf71b589df846f94678b9edc32b4ca7964500c2.jpg)
 

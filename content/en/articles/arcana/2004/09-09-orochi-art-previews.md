@@ -71,7 +71,11 @@ archive_source:
   sha256: f13fe7eee8e5026b87088f7f79aa3895ddbb6da7787e3e231edeaaff6790b615
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The ***orochi*** (oh-ROH-chee) were a race of four-armed, snakelike humanoids that dwell in Kamigawa's forests. They were not spirits: like the kitsune (foxfolk), tsukibito (moonfolk), nezumi (ratfolk) and akki (goblins), they were humanoids who, in the Kami War, fought more or less alongside the humans against the mysteriously rampaging kami.
+
+</div>
 
 <table><tbody><tr><td> The orochi were accomplished shamans... </td>&#10;<td><img src="https://i.ormos.uk/2c/5b/2c5b524f4535d8de031c3cc8ca60b7d522bea36f8191cd1a0436e2c58a4e8ba5.jpg"><br><i>Art by Joel Thomas</i></td>&#10;</tr>&#10;</tbody></table>
 

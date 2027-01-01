@@ -105,7 +105,11 @@ render_recovery:
 ---
 <figure class="card-frame"><a><img alt="Kuro's Taken" src="https://i.ormos.uk/b3/60/b3607d3da44adcdc6d55d56b54fc258570208428a248d0cc3640f8e182e8f199.jpg"></a></figure>
 
+<div class="drop-cap">
+
 The 1/1 regenerator **[Kuro's Taken](https://web.archive.org/web/20050616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kuro%27s+Taken)** may look like a simple [Drudge Skeletons](https://web.archive.org/web/20050616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drudge+Skeletons)-type blocker when you're drafting *Saviors*, but it has a lot of depth.
+
+</div>
 
 First of all, it's a samurai, and samurai have Bushido. So this katana-wielding [Drudge Skeleton](https://web.archive.org/web/20050616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drudge+Skeleton) is a bit more skilled in a fight, and less likely to be blocked.
 

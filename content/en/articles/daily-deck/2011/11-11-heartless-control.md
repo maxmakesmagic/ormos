@@ -98,7 +98,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;&#10;&#10;&#10;&#10;&#10;<div id="storelocatorsearchbox90817832">&#10;    <img src="https://i.ormos.uk/af/57/af57d7a176f275259faad92b786738ae17daf76cf04b0801c0f393156b5df703.png">&#10;    <div>Find a Store Near You!</div>&#10;    <div>Find a Store Near You!</div>&#10;    <img src="https://i.ormos.uk/aa/2d/aa2d856b8b1852be77c7f1ab5a2a8d77bb1a0a6905da307d9b4e020d21db0d65.png">&#10;    <div id="storelocatorinput90817832">&#10;        &#10;        <div id="storelocatorsearchbutton90817832"></div>&#10;    </div>&#10;</div>&#10;&#10;&#10;&#10;<div>&#10;&#10;</div></td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Heartless Summoning is a card that was talked about in whispers as people tried to break it when *Innistrad* was released. Alex Mukhar is one such person, and he managed to put his own refined twist on it by using it in a Blue-Black Control deck! His top 16 deck from the StarCityGames.com Open Series threatens to overwhelm you with tons of powerful blue and black control fatties if you don't get Heartless Summoning off the table. Try this fun and powerful Standard deck tonight at a Friday Night **Magic** near you!
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h2>Alex Mukhar's Heartless Control</h2>

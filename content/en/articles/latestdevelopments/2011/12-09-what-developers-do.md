@@ -76,7 +76,11 @@ archive_source:
   sha256: 40cc41ad87c36ed25a631d8d4b1eaea0969cc63d5c7afb3a9817f49c2c17c295
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Today I want to cover something that has been given surprisingly little attention over the ten-or-so-year lifespan of Latest Developments: What is it that **Magic** developers actually *do?*
+
+</div>
 
 Before I got to R&D, I didn't really understand how developers spent their time on, you know, a given Tuesday. I didn't understand which responsibilities fell to design and which fell to development, and to what extent the composition a given set was shaped by the different personalities involved. Now that I've been around a while, and have actually led development of a set, I have a better idea of how that process works. And it's a little different from how I had imagined it to be.
 

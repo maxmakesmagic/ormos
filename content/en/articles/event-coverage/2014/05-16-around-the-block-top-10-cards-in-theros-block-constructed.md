@@ -43,7 +43,11 @@ archive_source:
   sha256: ed21fd35caa117574729047a380e6340de2fd9cd8df2972acaa2123793b4f856
 render_recovery: []
 ---
+<div class="drop-cap">
+
 For many of you out there, *Theros* Block Constructed is a bit of a mystery. Sure, there have been some **Magic Online** tournaments, but they've received little fanfare and have only included a few results with *Journey into Nyx* anyway. There have been no high-profile events and, because pros are apt to be tight-lipped about Pro Tour formats, little written about the format. 
+
+</div>
 
 So to begin your journey into Theros (and I suppose Nyx), we polled the pros to get their take on the top, most powerful, most defining cards of the format. Those that were mentioned the most -or the most emphatically – were placed higher on the list. 
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: a3ed097441964e4a9f22fe37bfcbdb36e892e620d71ab802fec18edf579428d5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 One of the important cards in *Avacyn Restored* from a story standpoint is [Defy Death](https://web.archive.org/web/20120501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Defy+Death).
+
+</div>
 
 ![Defy Death](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Defy+Death)
 

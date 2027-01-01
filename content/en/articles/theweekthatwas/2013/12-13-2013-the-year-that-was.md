@@ -113,7 +113,11 @@ render_recovery:
   - Mutavault
   occurrences: 74
 ---
+<div class="drop-cap">
+
 This is going to be the last new edition of The Week That Was before we get started up again in the new year. As we head into 2014, I wanted to look back at the year that is coming to a close. There have been some truly incredible moments, powerful new cards, dominant strategies, and some pretty amazing players who find themselves in the middle of a dominant run that puts them on the Top 25 Pro Player Rankings. Who better than members of that elite and ever-shifting club to help me look back at The Year That Was?
+
+</div>
 
 Positions will almost certainly have shifted by the time this finds its way into your browser window, but all players' rankings featured here were of [December 5th, 2013](https://web.archive.org/web/20131213000000/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/top25/20131205). 
 

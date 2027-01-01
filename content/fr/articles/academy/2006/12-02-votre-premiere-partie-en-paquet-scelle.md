@@ -151,7 +151,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 **Bonjour et re-bienvenue à Magic Academy !** Je m'appelle Jeff Cunningham, et je suis un vieux de la vieille sur les Pro Tours. Mais avant tout, je suis un joueur avide de Magic. J'y joue depuis plus de 10 ans. Quand j'ai commencé, personne n'avait de connaissance stratégique accrue du jeu, et il faut admettre que mon propre savoir en la matière a été acquis à la dure. Je suis passé par les decks gratte-ciel multicolores contenant toutes mes cartes, qui me prenaient des après-midi entiers à mélanger, les decks entièrement composés de Farfadets de la Scrutaie et de Guivres voraces et les decks à thème (Thallidés !), pour en arriver enfin clopin-clopant à des constructions plus complexes. J'ai fait mes premières armes contre mes amis, puis lors d'énormes parties multijoueurs dans un magasin spécialisé local. J’en suis arrivé ensuite aux petits tournois en format Construit, aux avant-premières, aux TQ, aux championnats locaux, nationaux et enfin, au Pro Tour.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/8b/75/8b75a7c8bcc2b1b211bdbc2ea094c0166ef92b04a5162a4312c6a9af19ff3d1b.jpg"><br><i>Pro Tour-Venice, 2003</i></td></tr></tbody></table>
 

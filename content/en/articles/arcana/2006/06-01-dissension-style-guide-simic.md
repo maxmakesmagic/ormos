@@ -52,7 +52,11 @@ archive_source:
   sha256: bc983aa86cddece2adf5fcfbf9afb4ecdffe40bcab28da7c371d1d92fd18ee68
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The Simic combine Blue's insatiable curiosity with Green's hunger for growth, forming an academic guild that is passionate about literally *embodying* its ideas. This is not the alchemical industriousness of the Izzet or the growth-for-community's-sake of the Selesnya, however; it's *life utilized* as the ultimate tool for scientific expansion. Today we take a look at *Dissension's* style guide to see how the style of the Simic expresses these principles visually.
+
+</div>
 
 *A style guide is a document of text and reference illustrations used to guide artists who work on a **Magic** set. Anthony Waters, Dan Scott, Greg Staples, Jim Nelson, Kev Walker, Martina Pilcerova, Matt Cavotta, Matt Wilson, and Tomas Giorello all worked as concept illustrators for Dissension.*
 

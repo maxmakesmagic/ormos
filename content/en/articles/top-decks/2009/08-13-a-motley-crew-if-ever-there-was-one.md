@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Not sure what to play in this weekend's PTQ?
+
+</div>
 
 Why not try a beatdown strategy based around a super fun card that Jon Finkel once asked me to cut from my Limited deck? Of what do I speak?
 

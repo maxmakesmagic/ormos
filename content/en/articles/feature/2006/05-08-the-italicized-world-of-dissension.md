@@ -373,7 +373,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 I feel like telling you “Welcome back.” If you caught my last [flavor article on *Guildpact*](/en/articles/feature/2006/02-13-the-italicized-world-of-guildpact), you're already my pal. If you didn't, no worries - there's no test at the end, and we can be pals anyway. I was one of the few, the brave, the flavor text writers for *Dissension,* the rest being:
+
+</div>
 
 *   Garrett Baumgartner - Formerly a temporary employee here at Wizards, Garrett cut his teeth in his first flavor text gig on *Dissension*.
 *   John Carter - High-level judge, your Saturday School instructor and part-time wordsmith, John is no stranger to flavor.

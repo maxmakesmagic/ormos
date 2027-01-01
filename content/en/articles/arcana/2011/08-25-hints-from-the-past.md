@@ -68,7 +68,11 @@ archive_source:
   sha256: b313e392cc82d6fe24013d5de15e6514412bf06d0d6c75d619a1c845156996f7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 On Monday, at the end of his annual ["State of Design"](https://web.archive.org/web/20110825000000/https://magic.wizards.com/en/node/654071) article, Mark Rosewater dropped some hints about what's coming in *Innistrad*:
+
+</div>
 
  
 

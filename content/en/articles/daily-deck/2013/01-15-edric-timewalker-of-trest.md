@@ -162,7 +162,11 @@ render_recovery:
   - Winter Orb
   occurrences: 92
 ---
+<div class="drop-cap">
+
 A few month ago, I played a game of Commander against David Williams, and I was amazed as he crushed me with a deck featuring such Commander staples as Shanodin Dryads and Grayscaled Gharial. 
+
+</div>
 
  ![Edric, Spymaster of Trest](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Edric,%20Spymaster%20of%20Trest&options=) 
 

@@ -82,7 +82,11 @@ render_recovery: []
 
 *His dreams of vengeance became Akroma.*
 
+<div class="drop-cap">
+
 When it came time to create the concept illustration for [Akroma, Angel of Wrath](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%2C+Angel+of+Wrath), the task went to Matthew Wilson. Here is the pencil sketch that led to all other depictions of Akroma.
+
+</div>
 
 *Akroma's purpose was to slay Phage. When Akroma surprised Phage during a pit-fight in the Grand Coliseum, Kamahl stepped in to come to Phage's aid. Kamahl had never given up hope that his sister Jeska was still alive somewhere inside of Phage, and would not let this avenging angel extinguish that hope.* 
 

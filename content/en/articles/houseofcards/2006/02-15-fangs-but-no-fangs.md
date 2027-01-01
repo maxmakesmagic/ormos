@@ -755,7 +755,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Welcome Johns, Jonathans, Joes, Jacks, and Johnnies! In case you missed the bloodsoaked memo, it's Vampire Week! The one week of the year you can sleep in your coffin without everybody getting weird on you. And what better week to schedule the celebration of **Magic's** soulless bloodsucking night-stalkers than the same week as Valentine's Day? Er … Is there something you're not telling us, editors? 
+
+</div>
 
 It'll be tricky, but I guess I can build some Vampire, flower, and chocolate combo decks.
 

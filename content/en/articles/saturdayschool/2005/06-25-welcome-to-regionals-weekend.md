@@ -79,7 +79,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to Level Four Judge John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20050625000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20050625000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 Regionals events the world over are being held today. Regional tournaments are the proving ground for the latest in Standard constructed deck technology. This is also the first weekend of constructed with the full *Kamigawa* block legal. There are many new sites for Regionals this year, so check out the [Regionals page](https://web.archive.org/web/20050625000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/regionals) to confirm the site that's best for you.
 

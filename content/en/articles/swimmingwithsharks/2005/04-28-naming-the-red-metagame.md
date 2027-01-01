@@ -1185,7 +1185,11 @@ render_recovery:
 > *“All Paul Sligh did was to qualify for the Pro Tour with the deck and post it on the ‘Net. It bothers me, it boggles my mind why this guy is so famous… I think people having their names on the deck is a bit silly. It isn't a big deal that I don't get any credit for the deck, as long as Sligh doesn't either.”*  
 >  -Dave Price
 
+<div class="drop-cap">
+
 One of the most influential decks of all time also carries with it one of the most controversial names: Sligh. It has become synonymous with any sort of Red Deck. Red beatdown? Sligh. Red mid-range? Sligh. As we will see below, even big fatty Bogardan Phoenix decks that blow up every permanent in play are also Sligh (well, sort of).
+
+</div>
 
 The Deck that Started it All:
 

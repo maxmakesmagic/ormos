@@ -88,7 +88,11 @@ render_recovery: []
 
 [Godless Shrine](https://web.archive.org/web/20130130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Godless+Shrine) | Art by [Cliff Childs](https://web.archive.org/web/20130130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Cliff%20Childs%22%5D)
 
+<div class="drop-cap">
+
 They stood and gazed at the intact window, the Orzhov guild symbol catching the morning sun, filling the ruined cathedral with a golden glow. To see such a marvel in the Rubblebelt was a rare thing.
+
+</div>
 
 Domri Rade sized up the unblemished glass of the solar disk while he rolled the smooth, heavy stone in his hand. His best friends, Whip and Lakkie, stood alongside him, tense with anticipation.
 

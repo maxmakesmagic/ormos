@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Welcome back, minions! Today I'll be taking a look at some more goodies from the new set, and I've put together an interesting pair of decks for your enjoyment. 
+
+</div>
 
 [Deadbridge Chant](https://web.archive.org/web/20130506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deadbridge+Chant) just might be my favorite card in *Dragon's Maze*, and as such I've been looking at different ways of abusing it. The card is somewhat similar in function to [Debtors' Knell](https://web.archive.org/web/20130506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Debtors%27+Knell) on the surface. Both are expensive enchantments that can return a creature from the graveyard to the battlefield every upkeep. This brought to mind the classic combo with [Yosei, the Morning Star](https://web.archive.org/web/20130506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yosei%2C+the+Morning+Star). By returning the Dragon to the battlefield and sacrificing it every turn, you can stop your opponent from ever getting an untap step, leaving you free to slowly kill him or her in whatever way suits you. Unlike [Debtors' Knell](https://web.archive.org/web/20130506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Debtors%27+Knell), however, [Deadbridge Chant](https://web.archive.org/web/20130506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deadbridge+Chant) can return any card. That means you can use a much more straightforward way to take all the turns: [Time Warp](https://web.archive.org/web/20130506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Warp). 
 

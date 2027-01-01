@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/6b/af/6baf87bd952dd71b6b2cffab467f4dc019611e72acb71f8940b29ed96c5fecb3.jpg)
 
+<div class="drop-cap">
+
 Old-timer Chris Pikula was staring at a chance to make Top 4 one more time. Chris hasn't made a top 8 in a long time -- Worlds 1998 in Seattle, to be precise. At one time, Igor Frayman had been called the best player to never make a Top 8 but times have changed. Josh Ravitz was the team member who played the most out of the three. He had done well in past team events, finishing ninth and 13th as well as a Top 8 finish at Grand Prix Detroit. For all three of The Max Fischer Players, this would be a big victory.
+
+</div>
 
 The Dutch team toernooicentrum.nl/faal (Snepvangers, Warmenhoven, Duerloo) were already out of contention for Top 4, but wanted to have a strong finish for the extra PT points and money. Bram Snepvangers is the only one of the three with any Top-8 finishes on his Magic resume. Didier Deurloo may be at the Pro Tour, but he hadn't even qualified for Dutch Nationals happening next week.
 

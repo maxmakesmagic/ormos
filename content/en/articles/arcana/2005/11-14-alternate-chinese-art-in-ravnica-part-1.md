@@ -94,7 +94,11 @@ render_recovery:
   - Woodwraith Strangler
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Sometimes Ask Wizards gets questions that are best answered in Magic Arcana. Jonathan from Toronto, Ontario writes:
+
+</div>
 
 > "Dear Ask Wizards,
 > 

@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: e1ae519faa4f2bc23366bf226aacc696b04b234fdb3c09cce3ab79f188e028c9
 ---
+<div class="drop-cap">
+
 Phyrexian-mana cards let you do some funky things with your mana. When you only have a handful of cards that require mana of a specific color, you can safely splash in ways you ordinarily wouldn't.
+
+</div>
 
 ![](https://i.ormos.uk/d6/01/d6012f04c0b423082fee8d2018be28560639b98108b5a780c01cc24ce610e406.jpg)
 

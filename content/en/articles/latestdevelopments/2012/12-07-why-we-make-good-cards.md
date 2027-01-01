@@ -68,7 +68,11 @@ archive_source:
   sha256: 1703f99011f3883775273cc6b7f983fe336a462bc02482dc9aab5f0a06f5e90a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Mark Rosewater [recently revisited](/en/articles/makingmagic/2012/10-22-when-cards-go-bad-revisited) a decade's old column entitled "[When Cards Go Bad](/en/articles/makingmagic/2002/01-28-when-cards-go-bad)." The development team that I manage and work alongside bears the lion's share of responsibility for the power level of cards and so we greatly influence one criterion by which many players measure whether a card is good or bad.
+
+</div>
 
 ![](https://i.ormos.uk/62/b2/62b22616f6ba387db72669762055a3fe40aa778082ff4383fd59d0590a83a74c.jpg)
 

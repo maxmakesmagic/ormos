@@ -84,7 +84,11 @@ archive_source:
   sha256: 829107ad5bfaca2a65d296915b720275c22cf144433744d784c7ab748477214e
 render_recovery: []
 ---
-BeforeI begin I want to make a quick note about last week's column. Often in my column I'll take a fanciful approach to the topic. Last week (“[The Troubled One](/en/articles/makingmagic/2005/03-21-the-troubled-one-2)”) I learned I have to be careful what kinds of topics I do that with. If you're interested in a serious recap of last week's column, please take a look [here in last week's thread](https://web.archive.org/web/20050328000000/http://boards1.wizards.com/showthread.php?t=397285&page=3&pp=30#post5732099) where I rewrote the article with a more serious tone. That said, on with today's topic.
+<div class="drop-cap">
+
+Before I begin I want to make a quick note about last week's column. Often in my column I'll take a fanciful approach to the topic. Last week (“[The Troubled One](/en/articles/makingmagic/2005/03-21-the-troubled-one-2)”) I learned I have to be careful what kinds of topics I do that with. If you're interested in a serious recap of last week's column, please take a look [here in last week's thread](https://web.archive.org/web/20050328000000/http://boards1.wizards.com/showthread.php?t=397285&page=3&pp=30#post5732099) where I rewrote the article with a more serious tone. That said, on with today's topic.
+
+</div>
 
 Welcome to *Control* Week! This week we'll be discussing the 2005 fall expansion. (The codename for *Ravnica: City of Guilds* was *Control* – followed by *Alt* (real name: *Guildpact*) and *Delete*.) Now personally I think it's a bit early to discuss the fall expansion – I mean, *Saviors of Kamigawa* isn't even out yet – but I don't pick the theme; I just write what I'm told to. Truth be told, I've been dying to talk about the set for over a year. *Control*, I mean *Ravnica*, is awesome, but, wow, I'm not quite sure where to start. Okay, the whole thing revolves around… what? Not *Control* Week. Control Week! Oops. I just about spilled the beans on the next block's big secret. Whew. That was close.
 

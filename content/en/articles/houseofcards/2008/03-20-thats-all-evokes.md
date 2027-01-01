@@ -1011,7 +1011,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Howdy, all. Welcome to the Penultimate Pre-Preview Week Week! It promises to be a great time for those who prefer their preview cards to be a fortnight away, as well as for those who like the word "penultimate." There's something for everybody. It also happens to be the last non-theme week before *Shadowmoor* officially hits the columnsphere, so in order to keep things focused I thought I'd spend this week looking at a "cycle" of *Morningtide* cards that have thus far been given short shrift, the short end of the stick, and, presumably, other things that aren't as long as they could be. The "cycle" I'm talking about, and the reason I've got the word "cycle" in quotation marks, is that it's made up of seven cards, one of each of the five colours, plus an extra blue card and white card thrown in for good measure. That's right, it's the new evoke Elementals!
+
+</div>
 
 Unlike their *Lorwyn* brethren, which have nifty abilities that trigger when they come into play, the *Morningtide* evoke squad provide exciting benefits when they leave play. This makes them act similarly when evoked, but differently when you just need to play the dude. As a result, they are a little trickier to use, which partially accounts for the fact that they haven't been nearly as ubiquitous as Shriekmaw, Mulldrifter, and company. The other thing to note is that, on the whole, the new evoke abilities are a little more specialized. Everyone likes to draw two cards, but not everyone needs access to a white Jugan. Of course, that is not to say that the *Morningtide* crew haven't made an impact. For starters, Reveillark has hit it big on the tournament scene as part of a mind-boggling combo that I barely understand, although I heartily approve of any combo that can kill an opponent with a Merrow Witsniper. Meanwhile, Offalsnout—which, I swear, is going to be the name of my puppy, if I ever get a puppy—has shown up in numerous sideboards as a foil for Bridge from Below–powered dredge decks. While I'm sure those cards offer all kinds of deck building possibilities (well, Reveillark, at least), I'm going to let them ride the pine this time out. The other five will provide grist for the Millar. I've always thought this column could use more grist and more references to myself in the third-person.
 

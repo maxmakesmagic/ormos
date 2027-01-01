@@ -68,7 +68,11 @@ archive_source:
   sha256: e195fcf2baa3ca2541b6d66269fb610abf60860e8ccd8c2cdeda63f3460e4451
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let's get straight to it. Here's the card that will be given out at *Shards of Alara* Prereleases and Launch Parties!
+
+</div>
 
   
 

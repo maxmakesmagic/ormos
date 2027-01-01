@@ -67,7 +67,11 @@ render_recovery:
   - Oblivion Stone
   occurrences: 9
 ---
+<div class="drop-cap">
+
 After Detonating one Platinum Angel and Shrapnel Blasting another, Masahiro Kuroda emerged from the first day of competition as the only undefeated player. This marked the fourth time that the Japanese player has run the tables on Day One at a high level event. Perhaps the imminent birth of his first child will give him the boost he needs to follow this up with a stronger performance than the first three times--none of which resulted in a high overall finish.
+
+</div>
 
 Is deck was part of a liberal grouping of mono-red decks dubbed Big Red. Kuroda's version was clearly unlike many of the others. Like most of the Big Reds his deck featured Arc-Slogger but it also had some unusual burn spells including Barbed Lighting and Pulse of the Forge. 
 

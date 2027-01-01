@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![Jeroen Remie](https://i.ormos.uk/27/7a/277a75dfef54012fb82d8119bcf726ba3c137ad0f565fde37926a57bfe322f94.jpg)
 
+<div class="drop-cap">
+
 There's no doubt Jeroen Remie is having a "tremendous month," as he puts it, winning Pro Tour-Seattle with his team, following that up by becoming the Dutch National Champion, and topping it off with a Top 8 appearance at Grand Prix-New Jersey. Facing off against Remie in a second-round feature match was Ben Rubin, winner of two Masters Series events and Grand Prix-Anaheim earlier this season. Both players were running a bunch of artifacts lands in their decks, but while Remie's are used to help power out [Arcbound Ravager](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager)s and Affinity, Rubin's are used to help power out [Krark-Clan Ironworks](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark-Clan+Ironworks) and sundry combo parts.
+
+</div>
 
 Jeroen started off with two mulligans, searching for a more aggressive hand. Rubin kept his hand and they were off. Rubin showed right from the start that his affinity deck was something different by playing an [Ancient Den](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Den), [Tree of Tales](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tree+of+Tales), and [Talisman of Progress](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talisman+of+Progress). The answer as to what deck he was playing soon became apparent when he casually dropped a turn-three [Krark-Clan Ironworks](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark-Clan+Ironworks) to contend with Remie's [Cranial Plating](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating)-equipped Disciple of Vault that was lowering Ben's life in six- and seven-point chunks.
 

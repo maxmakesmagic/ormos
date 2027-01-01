@@ -1134,7 +1134,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Everyone has it happen now and then, but for some reason, games with mana problems just *stick* with you. Since starting this column, mana queries have been the number one off-topic issue on peoples' E-Mails and board postings. Personally, I think mana issues affect games less than people realize. I believe the little things like not sneaking in points of damage, or not hunting for card advantage, or any of the tiny edges one can acquire; those affect win/loss records far more frequently. These kinds of issues are harder to identify though, especially when foregoing an attack on turn 3 ends up costing you the game 20 turns later. Besides, at least you get to play a game of **Magic**, poorly executed or not. Poor mana situations remove you from the equation entirely, and nobody wants to feel ripped off. I certainly understand this impulse; while play mistakes really bug me, mana screw is certainly no walk in the park. 
+
+</div>
 
 The mana equation is interesting, because the choices one makes are a little more subtle than just drafting a bomb. In a first pick, first pack scenario, your choice will be a 1:15. In the mana game, you have literally infinite permutations of land possibilities. That's a lot of opportunity for error, which is why so many people utilize a system, something I'll address in a bit. The nice thing about mana (or the worst, depending on your perspective), is that a player can still make severe mana mistakes with their deck and end up alright. Conversely, a player can create the perfect mana base and still have mana issues all day. It's the nature of the beast. Don't let the possibility of your actions not mattering turn you off to the idea of perfecting mana crafting skills. Like many things in this game, your edge will be small but significant against those that don't put in the time. How many games of not getting mana screwed do you need to win a tournament? How many games of mana screw can you afford before your chances become nil? Even a few percentage points in one direction or another can mean all the difference. Statistics tend to even out, and luck is a fickle fiend indeed.
 

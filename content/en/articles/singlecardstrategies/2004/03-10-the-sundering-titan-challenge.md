@@ -1018,7 +1018,11 @@ render_recovery:
 ---
 ### The best decks from the readers
 
+<div class="drop-cap">
+
 [Last week](/en/articles/singlecardstrategies/2004/03-03-sundering-titan) I learned an important lesson. I challenged my readers to send me their deck ideas using Sundering Titan. In a way, I almost wonder if I underestimated the amount that people would send in when I sent out my challenge. The few responses I've gotten from my fellow writers about it were amusing. For the most part, everyone else seemed to know what I was in for.
+
+</div>
 
 Wow. You guys really rise to a challenge. Even before I wrote about the card, people kept mentioning the Titan as something that they were excited about. Maybe I shouldn't have been so surprised when I found myself poring over some *300* of your decklists. I had said that I was going to put a spotlight on the most exciting decklist, but I'll be honest, there was a lot of really cool stuff going on. It simply wouldn't be fair to nod at just one decklist.
 

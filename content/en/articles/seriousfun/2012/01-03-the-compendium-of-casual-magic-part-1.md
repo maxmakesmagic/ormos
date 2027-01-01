@@ -87,7 +87,11 @@ render_recovery:
   - Borderland Ranger
   occurrences: 9
 ---
+<div class="drop-cap">
+
 Over time, everything changes.
+
+</div>
 
   
 

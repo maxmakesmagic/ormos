@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 What an amazing performance by Stanislav Cifka. He tore off a fifteen-match win streak to start [Pro Tour *Return to Ravnica*](https://web.archive.org/web/20121026000000/https://magic.wizards.com/en/events/coverage/ptrtr12) before losing Round 16 against Kelvin Chew. He then won his next three single-elimination matches to win the event in his first appearance on the Sunday stage. He was playing great **Magic** with the perfect deck for the weekend. Who could have seen this coming? 
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw218_stanislav_cifka.jpg)*Stanislav Cifka celebrating his victory in Seattle* 
 

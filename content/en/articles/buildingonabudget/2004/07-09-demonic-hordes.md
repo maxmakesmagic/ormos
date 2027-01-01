@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Mwuahahaha, Bwahahahah! Muahabwuahaha!
+
+</div>
 
 I think my Demonic laughter needs work. Nonetheless, foolish mortals, Demon Week cannot end without a budget demon deck.
 

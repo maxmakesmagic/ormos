@@ -123,7 +123,11 @@ render_recovery:
   - Stomping Ground
   occurrences: 90
 ---
+<div class="drop-cap">
+
 Welcome to the second week of *Gatecrash* previews here on DailyMTG.com. Today, we're going to take a look at the current state of Standard and discuss an exciting new tool for Gruul mages. 
+
+</div>
 
 ![](https://i.ormos.uk/1c/f8/1cf870105597ce11c3488e1081a1b88b499582b82caf6900540ba4bb041ed1c6.jpg)
 

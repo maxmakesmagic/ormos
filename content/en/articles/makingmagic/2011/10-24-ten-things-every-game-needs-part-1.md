@@ -84,7 +84,11 @@ archive_source:
   sha256: 06d23596fe115ddc5eeef6d0bc148455d5f112de64e13049902fed2eab8411c8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This is my daughter Rachel.
+
+</div>
 
 ![](https://i.ormos.uk/0e/90/0e90f583d61d27bde21669d05efa5558a922004f7ecb9d09b59eab540cad780b.jpg)  
 

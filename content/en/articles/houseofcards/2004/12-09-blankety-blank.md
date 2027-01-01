@@ -748,8 +748,12 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Scott Johns: “But this column doesn't *do* anything!”  
  Mark: “No—It *does* nothing.”
+
+</div>
 
 That's right, kids. In the immortal tradition of *Seinfeld*, today's column is about nothing. Well, sometimes it's about Kjeldoran Phalanx. And sometimes it's about Form of the Dragon. And sometimes it's about Accumulated Knowledge. And sometimes it's about the mating dance of the common wombat (no, wait, that was last month). Occasionally Aaron Forsythe will burst through my front door in a goofy manner and mooch something from my fridge. Fun times.
 

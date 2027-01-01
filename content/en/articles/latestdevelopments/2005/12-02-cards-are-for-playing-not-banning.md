@@ -844,7 +844,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Umezawa's Jitte" src="https://i.ormos.uk/44/13/44138b8142ff996d849e4dc9350413d06c933bd3ee6774b5db3a672afb3843c9.jpg"></a></figure>
 
+<div class="drop-cap">
+
 I was perusing the Internet last week during my trip to see family in North Carolina for the holiday when I saw that someone here at Wizards decided to hold an online chat coinciding with the unveiling of the December Banned and Restricted List update. While I am generally a fan of making little things like these into events, I wished the idea was implemented at a time when something more momentous was being announced. As it stands, I'm sure the chat was a Shakespearian much ado about nothing.
+
+</div>
 
 For the most part, the “nothing” shouldn't have surprised too many people. Standard has good cards and good decks, but no real offenders. Some people groan every time they see Umezawa's Jitte, but the card is beatable and the so-called “best deck”—some version of mono-blue or blue-black control—doesn't even consider the card, even though it is a cheap artifact playable by anyone capable of tapping two lands.
 

@@ -90,7 +90,11 @@ Discover the secrets of Urza's return with the [*Urza's Saga* Storybook](https:/
 *   [Special Delivery](https://web.archive.org/web/20080811000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_urzassaga_themedeck#deck3 "Click to view 'Special Delivery'.")
 *   [Tombstone](https://web.archive.org/web/20080811000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_urzassaga_themedeck#deck4 "Click to view 'Tombstone'.")
 
+<div class="drop-cap">
+
 From the perilous domains of Phyrexia and Shiv to the splendor of Serra's Realm, Argoth, and Tolaria, he travels the planes seeking weapons to destroy the dark forces that stalk him.
+
+</div>
 
 New magic discovered. New power revealed.
 

@@ -132,7 +132,13 @@ render_recovery:
   - editor@wizards.com
   occurrences: 1
 ---
-![10th Anniversary](https://i.ormos.uk/4e/b2/4eb28e38c5cba61f7a4c2c7f0619fe39d70244cf431fc0c5fce61f81ec925bcd.jpg) For the 10th Anniversary of **Magic**, we asked several of our coworkers for their favorite "**Magic** Moment." A Magic Moment is simply a little anecdote about **Magic: The Gathering** and how it affected your life, career, or perception. Read on; there's a very interesting cross-section of people and stories below.
+![10th Anniversary](https://i.ormos.uk/4e/b2/4eb28e38c5cba61f7a4c2c7f0619fe39d70244cf431fc0c5fce61f81ec925bcd.jpg)
+
+<div class="drop-cap">
+
+For the 10th Anniversary of **Magic**, we asked several of our coworkers for their favorite "**Magic** Moment." A Magic Moment is simply a little anecdote about **Magic: The Gathering** and how it affected your life, career, or perception. Read on; there's a very interesting cross-section of people and stories below.
+
+</div>
 
   
 

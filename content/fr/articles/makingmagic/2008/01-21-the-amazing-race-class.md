@@ -119,7 +119,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Bonjour tout le monde. J’espère que tous ceux d’entre vous qui sont allés aux Avant-premières se sont bien amusés. Avez-vous joué le Renfort ? Avez-vous aimé ? J’en étais sûr. Quoi qu’il en soit, nous sommes actuellement dans ce que j’appelle la ‘semaine des limbes’. C’est-à-dire la semaine entre les Avant-premières et la sortie de l’extension. La semaine des limbes est toujours une semaine sans thème. Je vais évidemment vous parler de *Lèveciel*, mais je n’ai pas de carte à vous présenter en exclusivité ou de thème à traiter en particulier, ce qui signifie que je suis à la merci de n’importe sujet dont mon subconscient aura envie de vous parler (si cela ne vous effraie pas, c’est que vous n’avez pas encore lu suffisamment de mes articles pour avoir une idée de mon état mental).
+
+</div>
 
 Coup de chance, mon subconscient s’est arrêté sur un paragraphe de mon premier article d’avant-première sur *Lèveciel* [Entrez en classe !](/en/articles/makingmagic/2008/01-07-class-is-in-session):
 

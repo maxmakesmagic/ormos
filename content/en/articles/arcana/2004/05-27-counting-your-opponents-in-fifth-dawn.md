@@ -151,7 +151,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Not all games of **Magic** are one-on-one duels, and R&D creates cards with that in mind. Several *Fifth Dawn* cards get better in multiplayer, increasing in power the more opponents you have.
+
+</div>
 
 ![Fifth Dawn cards to consider for multiplayer](https://i.ormos.uk/5b/e0/5be04fb1ccf9044d09edebecd125795b941b7f41c28a4517d7504c999ba6258d.jpg)
 

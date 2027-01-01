@@ -68,7 +68,11 @@ archive_source:
   sha256: 8fba90c173729dc1a133d3b32369bb11730c849810cc99697da13657ab8ec5cc
 render_recovery: []
 ---
+<div class="drop-cap">
+
  **Magic**'s April 2009 small set, code-named "Scissors", is called *Alara Reborn*. 
+
+</div>
 
   
 

@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 7
 ---
+<div class="drop-cap">
+
 A long and wonderful year of **Magic** deck building has led us to the final week of ReConstructed in 2013. 
+
+</div>
 
 It feels like not that long ago I kicked off the year by previewing [Obzedat, Ghost Council](https://web.archive.org/web/20131210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obzedat%2C+Ghost+Council). We've talked about many great decks this year, from everything as odd as from [Blistercoil Weird combo decks](/en/articles/reconstructed/2013/02-26-somethings-weird-about-modern) to [straightforward Boros decks](/en/articles/reconstructed/2013/02-05-building-on-a-boros). And yet here we are, at the end of the year. 
 

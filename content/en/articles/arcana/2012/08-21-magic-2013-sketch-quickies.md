@@ -71,7 +71,11 @@ archive_source:
   sha256: 3576823d545a50f67f872e77d19dad2ea6e185ce73c43dc880a41721eb550694
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You know what's fun? Sketches! Specifically, sketches of **Magic** cards. But sometimes, there's not much to *say* about them. So here are some neat sketches that pretty much stand on their own. Move your mouse over each one to see the final art.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/1041_sketch1.jpg)
 

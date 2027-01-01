@@ -112,7 +112,11 @@ render_recovery:
   - Congregation
   occurrences: 20
 ---
+<div class="drop-cap">
+
 The Gruul will kick you in the face. That's no news. Red/Green has been the face-booter for years before the Gruul came along. But, and this is a big but, the *reason* the Gruul smash face is not the same as all the rest of the random mindless beaters in **Magic**'s history. 
+
+</div>
 
 ![Angry!](https://i.ormos.uk/19/04/1904d58c902f483b8eec1c30acd124cbe710a7d437791daeaac2ae9ac50b80ed.jpg)
 

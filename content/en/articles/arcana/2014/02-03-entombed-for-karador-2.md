@@ -180,7 +180,11 @@ render_recovery:
   - Zoologist
   occurrences: 98
 ---
+<div class="drop-cap">
+
 Here's a look at the first two Judge promos of 2014, one of which was left out of rotation for 2013, and one which is a first-time foil that many Commander players will be excited to get:
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/2f/f4/2ff47c1e98934ca25f4f48f44b267c95c9c73839cb31af5bd997fa24428a4345.jpg">&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/4c/54/4c54e012026c3054bb83e12230c318cb85c5de23417bca7c1e94833ce6134459.jpg">&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

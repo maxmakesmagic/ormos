@@ -1218,7 +1218,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/4b/41/4b4102fbf00853a6387007255308a787d8fde65c906db663a011620c8a54d1d7.jpg)
 
+<div class="drop-cap">
+
 I've played a lot of Prismatic recently. I loved the format after I [first explored it](/en/articles/intotheaether/2004/12-21-intotheaether-and-the-really-big-door), playing game after game with my fledgling Door to Nothingness deck. The problem was that by December I still only had one Prismatic deck built, which made my enthusiasm to play games begin to slow. Then [new Bannings](https://web.archive.org/web/20071029153657/http://www.wizards.com/default.asp?x=dci/announce/dci20041201a) hit, causing me either to retool the Door deck or come up with a new deck altogether. No prize for guessing which option appealed to me.
+
+</div>
 
 For those unfamiliar with my earlier articles on Prismatic, the basic rules are:
 

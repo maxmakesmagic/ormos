@@ -70,7 +70,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 No, the blue thing is *not* his eyeball.
+
+</div>
 
 **Putrefy** uses Golgari guild magic to accelerate the decomposition process to the extreme, causing a creature or artifact to become a dry corpse or broken shell in the blink of an eye. And Jim Nelson's art definitely gets that across: 
 

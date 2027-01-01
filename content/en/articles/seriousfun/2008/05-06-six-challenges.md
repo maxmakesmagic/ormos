@@ -76,7 +76,11 @@ archive_source:
   sha256: d26a78eaa0690f02fb0103fddcc35325e276d5346e035ece6aa6f6745cb5566f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Generally speaking, the words "Josh has the flu" shouldn't influence the flow of content at **magicthegathering.com**. But alas! As it turns out, Josh *is* down with a stomach-churning bit of virus that's taken him out of action, and so we've had to put the "Top Eleven Most Interesting Multiplayer Cards in *Shadowmoor*" video on hold until his skin stops radiating that delightful shade of puce.
+
+</div>
 
 This is a shame, because *Shadowmoor* is one of *the* most powerful sets in multiplayer that we've seen in a long time. Josh and I both had a list of fifteen cards, any of which would have easily been one of the top five in most other sets... and our lists did *not* have a lot of overlap. 
 

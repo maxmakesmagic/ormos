@@ -1028,7 +1028,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/d1/f5/d1f552e2d7b84b93cd1e71dfb03316a1af8a2684f2a82639b62da2e47375f2f4.jpg)
 
+<div class="drop-cap">
+
 Randy Buehler, grand poobah of things Magical, once told me that, all things considered, the better player -- the better prepared, with the better deck, making fewer mistakes -- has about a 9-to-1 advantage over all games of tournament **Magic**. **Magic** is a game of both skill *and* luck; the better player might win the majority of the time, but the fact that the less impressive player, with the underwhelming deck, throwing away cards or turns, can win is one of the things that actually makes the game interesting: It's one of the reasons we slavishly follow **Magic** websites, devote hours to tuning decks, and travel long distances for small chances at the Pro Tour instead of just playing chess. After all, would any new player, fresh faced and inexperienced, even *want* to show up to a big tournament if he didn't have any chance at all to take that game or match off the local pro?
+
+</div>
 
 From the standpoint of that better player, the luck elements of **Magic** can sometimes seem annoying. No one likes to lose because the opponent -- who has been throwing cards into his graveyard the whole game -- had the good fortune of opening Visara the Dreadful, Arc-Slogger, or Final Judgment. Players often decry that random factor, cursing topdecks, calling each other lucksacks, and complaining about bad beats. Luck is part of **Magic**. The secret to advancing in **Magic**, despite a luck factor that you can't control, especially against "luckier" players, is to build on the advantages that you can. Here are four and a half tips to help you do just that in constructed deck.
 

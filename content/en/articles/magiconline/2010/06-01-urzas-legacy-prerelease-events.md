@@ -68,7 +68,11 @@ archive_source:
   sha256: d6a3969df7fffdc1f585c2123c2e63c556185bb289b89c0d12cac19cf4bd415c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I*n this follow-up to the* Urza's Saga *set, the obsessed planeswalker continues his quest across Dominaria for artifacts capable of holding off the Phyrexian invasion. The Yavimaya forest reluctantly provides the seed to grow a flying ship which, along with the artifacts, are to become* Urza's Legacy. 
+
+</div>
 
 Play in an *Urza's Legacy* Prerelease Event and experience this classic set before it goes on sale. Players will also earn a [Beast of Burden](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Beast%2Bof%2BBurden) prerelease card! 
 

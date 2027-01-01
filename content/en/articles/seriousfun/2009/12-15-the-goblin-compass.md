@@ -93,7 +93,11 @@ archive_source:
 
 *This day was not lost; the land was still his home.*
 
+<div class="drop-cap">
+
 If you missed good Mr. Rosewater's [introduction](https://web.archive.org/web/20091215000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/69) yesterday, welcome to the second Goblin Week! While Vampires, Kor, and Allies have all jumped out as "cool new tribes" in *Zendikar*, Goblins have been there from day one, steadily growing into today's swarm of possibilities.
+
+</div>
 
 There have been a lot of different takes on Goblins, from the deceptive cunning of the Kyren on Mercadia, to the rough-and-ready dwellers of Otaria on Dominaria and the shamanistic swamp dwellers on Lorwyn, Goblins have quite the variety of flavors. When I was informed of the upcoming Goblin theme my first instinct was to create an [Elder Dragon Highlander](https://web.archive.org/web/20091215000000/https://magic.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/13) deck around a famous Goblin and play it out. Of course, the road to trouble is paved with good intentions, and I wasn't able to acquire all the cards I needed for my deck.
 

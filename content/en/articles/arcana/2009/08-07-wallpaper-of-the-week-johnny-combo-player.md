@@ -67,7 +67,11 @@ render_recovery:
   - Johnny, Combo Player
   occurrences: 2
 ---
+<div class="drop-cap">
+
 It's Johnny Week, so this week's desktop wallpaper features Kensuke Okabayashi's Johnny, Combo Player art from *Unhinged*. Enjoy.
+
+</div>
 
   
   

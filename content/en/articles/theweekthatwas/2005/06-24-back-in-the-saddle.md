@@ -76,7 +76,11 @@ archive_source:
   sha256: e91b12c22c3a58a00f5a44e162c53c8c1ce72a9c0278df68982fb02e6fcdbda5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 All right, people … everyone needs to calm down (at least until Mark Rosewater posts a follow-up to his controversial article from Monday) and focus on the business of actually playing **Magic**. There are still almost three weeks to go before all the Hall of Fame ballots are due and plenty of time to debate the merits and demerits of the candidates. Personally, I would like to see more people focus on the former instead of the latter. Rather than put the spotlight on the bad guys, I think more could be gained by shining it in the direction of the players who approached the game with honor, integrity, and a sense of obligation to the next generation of players who would follow in their footsteps.
+
+</div>
 
 <table><tbody><tr><td>&#10;						<a href="https://web.archive.org/web/20050624000000/https://magic.wizards.com/en/node/574031"><img src="https://i.ormos.uk/00/1f/001f40b2b7f920761f79e5da81f2daf4a7b30c397764152467a90768f6716cbe.jpg"></a>&#10;					</td></tr><tr><td>&#10;						<a href="https://web.archive.org/web/20050624000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/regionals/us"><img src="https://i.ormos.uk/d2/7f/d27f5368c08878c0274dd30aef983092bec46c30e5c324c47337fb83c4ca4941.gif"></a>&#10;					</td></tr></tbody></table>
 

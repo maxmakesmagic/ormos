@@ -355,7 +355,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 When I was playing **Magic** casually back in 1994 and '95, my friends and I never used proxy cards—if I wanted to build a deck based around Tawnos's Coffin and Wrath of God, I had to go out and trade for or buy several copies of each.
+
+</div>
 
 When I first started working here at Wizards, however, I found that R&D uses proxies all the time to test cards. Obviously, the cards that are in development need to be proxied, but I was surprised to find out that R&D didn't get upcoming sets much sooner than the rest of the world did. (For example, we still don't have *Fifth Dawn* cards here yet, and must still play with proxies of them.)
 

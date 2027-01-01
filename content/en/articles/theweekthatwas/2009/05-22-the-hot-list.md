@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Regionals results have been pouring into the Tournament Center, and new sets of Top 8 decks continue to be added to what is easily [one of the most trafficked pages](https://web.archive.org/web/20090522000000/https://magic.wizards.com/en/events/coverage/2009-regionals) of the year on this site. Looking through the successful lists there were [Windbrisk Heights](https://web.archive.org/web/20090522000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windbrisk+Heights) aplenty—it was among the most played cards of all Top 8 lists—but there were also plenty of surprises. 
+
+</div>
 
 In [yesterday's Top Decks](/en/articles/top-decks/2009/05-21-the-deck-the-anti-deck), Mike spoke with Phil Napoli about his rolled back version of Green-White Tokens and Gabe Carlton-Barnes regarding his update on Turbo-Fog—two very popular archetypes on the weekend. Seismic Swans was not one of the most played decks, though it did earn multiple Top 8 berths around the country including a handful of Nationals invites, but there was one version in particular that seems to be dominating the post-Regional dialogue. 
 

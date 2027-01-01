@@ -76,7 +76,11 @@ archive_source:
   sha256: c3e971b1349f9c866ea89aedad91071fd397b579b5955e0160a36712ce8b80f6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Exiled Week! This week is all about putting things out to pasture.
+
+</div>
 
 In the game, to exile something is to remove it from the game, at least temporarily. I can't begin to tell you how glad I am that writing about **Magic** will never again require me to type the words "removed from the game." (Which, yes, I just did, but that was strictly voluntary.) "Exile" is a breath of fresh air. It's a specialized term that people have to learn, sure, but it's shorter, and it's a heck of a lot more honest. As a plus, it's also what [Exile](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exile) does (and [Path to Exile](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile)—I wonder if they did that on purpose ...).
 

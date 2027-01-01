@@ -105,7 +105,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Two*Time Spiral* uncommons share a curious link, even deeper than their mechanical similarities would suggest.
+
+</div>
 
 <figure class="card-frame"><a><img alt="Krosan Grip" src="https://i.ormos.uk/5d/be/5dbea6daeecc2d2efea07337f8fd21e2001f32d7b05ac0274869bb2f43020dbc.jpg"></a></figure>
 

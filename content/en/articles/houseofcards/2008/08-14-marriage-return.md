@@ -1078,7 +1078,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 It's mid-August, the last third of summer here in Canada, and that can mean only two things: I have suddenly become a year older than usual, and the **Magic** players I know are banding with others (i.e. getting married). Last weekend, my friend tied the knot (Congrats, Todd and Trista!). A planned pre-wedding triple-*Invasion* draft was thwarted by a power outage, so the only magic that happened that night (besides the obvious) took place on the dance floor after dinner. There I was joined by the bridesmaids, my buddy Will, and Mr. "Jolly" Rogers, whose goals in life include getting namedropped in an article on this site and eventually settling down with a nice girl who loves playing Vintage (Well, at least one of those things is going to happen).
+
+</div>
 
 Normally, no amount of arm-twisting can get me out on to a dance floor, but after a brief, yet hilarious, pep talk from Will (which I won't repeat here), I took off my jacket, loosened my tie, rolled up my sleeves, and proceeded to shake what is, nominally, my groove thang. If you've ever seen *So You Think You Can Dance*, you will have a good idea of what I didn't look like. Rugs were cut, moves were busted, and, as far as I can tell, my reputation survived an embarrassing display that can be fairly accurately described as C-3PO crossed with a boxing kangaroo. Thankfully, my friend Alexander K. ensured that there would be no reliable witnesses.
 

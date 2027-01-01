@@ -68,7 +68,11 @@ archive_source:
   sha256: 428882effcf8a6b4d984d1c3f98b5526a27ce07c607b4b7fdc1c4d52ce402f33
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Before I run through a brief introduction of the cast that brought you *Gatecrash* from the development side of things, let me note that there was a ton of work in the planning of this set within a greater context. [Zac Hill](https://web.archive.org/web/20140530202858/http://www.wizards.com/magic/magazine/archive.aspx?author=Zac%20Hill) and [Mark Globus](https://web.archive.org/web/20130706022422/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Mark%20Globus) worked on setting up an Architecture team that went into full force for the sets in this block. They helped answer many questions that wouldn't otherwise have been explored by the time a set typically entered development. They also answered questions that would tie this set into sets and blocks, past and future, in ways we hadn't prioritized to the same extent with sets before this block. 
+
+</div>
 
 Similarly, by the nature of the block structure, I owe a lot to the work done on *Return to Ravnica*. [Erik Lauer](https://web.archive.org/web/20140430170951/http://www.wizards.com/magic/magazine/archive.aspx?author=Erik%20Lauer) and [Ken Nagle](https://web.archive.org/web/20130107000000/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Kenneth%20nagle), along with the Architecture team and the design and development teams, worked out many of the starting points for what would also create the framework for *Gatecrash*. How good and prevalent should the color-fixing be? How should card power be distributed between monocolored and multicolored cards for the best Limited play? Questions like these took a lot of time to solve and I had the benefit of their earlier conclusions in leading my team through a similar process. It left us in a great position from which to explore what *Gatecrash* should be. 
 

@@ -86,7 +86,11 @@ render_recovery:
   - Oblivion Ring
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Today is [Pi Day](http://en.wikipedia.org/wiki/Pi_Day). In American notation we write the holiday as 3/14, which leads to this nerdy name for the day. In honor of the day, I want to talk to you about circles, rings, and other corner-less shapes.
+
+</div>
 
 To talk about the Circle of Protections we have to go back to *Ninth Edition*. Up to this set, when the five original Circle of Protections were printed it was always all five; with *Ninth Edition* that was changed to only feature white's two enemy colors: Black and Red.
 

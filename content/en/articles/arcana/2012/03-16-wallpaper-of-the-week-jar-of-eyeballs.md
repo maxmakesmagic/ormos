@@ -71,7 +71,11 @@ archive_source:
   sha256: 647533724a7709fb50caf80191c668382af9ff87148545f085fea4ee914bb58d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Jaime Jones's ocular [Jar of Eyeballs](https://web.archive.org/web/20120316000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jar+of+Eyeballs), from *[Dark Ascension](https://web.archive.org/web/20120316000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/darkascension)*. Enjoy.
+
+</div>
 
 <table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/7d/06/7d062ada6e38c1cf8b6a4a92cbead500293cc819b259bf77788936ed9fcefcea.jpg">&#10;							<img alt="Jar of Eyeballs" src="http://magic.wizards.com/sites/mtg/files/image_legacy_migration/images/magic/daily/arcana/930_thumb.jpg"></a>&#10;					</td>&#10;					<td> </td>&#10;					<td><div><div><img alt="Jar of Eyeballs" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Jar+of+Eyeballs"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 

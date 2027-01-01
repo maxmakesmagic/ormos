@@ -1374,7 +1374,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The online *Future Sight* release events are over, and Constructed Premier Events have resumed, so you can expect me to cover the first Standard results next week. I personally did not play in any release event, because I'm practicing for the [Two-Headed Giant Pro Tour](/en/events/2007/sandiego07/pro-toursan-diego-2007) these days, and participating in an individual Limited tournament would cause my card valuations to go nuts. If you put me in an individual draft right now, I would easily first-pick Urborg Syphon-Mage and Empty the Warrens over better cards and look very confused when my neighbor tells me that I can only pick one card out of the booster. Two-Headed Giant Draft and individual Draft are indeed two different animals, and if I switch between these two, I need some time to adjust and that feels somewhat strange. 
+
+</div>
 
 Today, I will feature two formats that aren't heavily influenced by *Future Sight* (so that any pre-*Future Sight* format information will still be useful). I will take a look at Singleton and Extended.
 

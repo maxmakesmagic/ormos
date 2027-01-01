@@ -252,7 +252,11 @@ render_recovery:
 ---
 ### Round 13: Jeff Garza vs. Shuhei Nakamura
 
+<div class="drop-cap">
+
 Jeff Garza has been making the climb from JSS Player to Pro this year. He won the JSS Championship at US Nationals this year, and followed it up with a victory at his first major event. Jeff defeated Brian Kibler in the finals of Grand Prix New Jersey to earn his invite to this tournament--his first appearance on the Pro Tour. He and Mike McGee spent all of Thursday lurking about the tournament site trying to glean information about what deck they should play, and after much research, they settled on a Reanimator build finalized in the wee hours of the evening before the tournament. Coming into this round Jeff had piloted the deck to a 9-3 record.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/86/97/86976a95b510dd383697d147308322aef876dba2d20ed966d1f741cea92d8f3b.jpg"><br><i>Jeff Garza, left and Shuhei Nakamura</i></td></tr></tbody></table>
 

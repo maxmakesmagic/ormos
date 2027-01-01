@@ -70,7 +70,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 How does a lowly elf take down a flying creature? With a bit of preparedness -- and a lot of determination.
+
+</div>
 
 The *Fifth Dawn* creature **Viridian Scout** is a non-flying elf that can be sacrificed to deal 2 damage to a flying creature. The art and flavor text reveal how, in flavor terms, this ability is accomplished.
 

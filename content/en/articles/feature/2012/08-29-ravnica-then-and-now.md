@@ -84,7 +84,11 @@ archive_source:
   sha256: 5c50934d05a0e3af6b75e6b7c1f5c475a565be6b7656d30ea216876e607ecdec
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Ravnica is a plane covered by a vast metropolis. Within the great city, ten guilds vie for power, each carving out its territory within the maze of buildings and alleyways hoping to gain the upper hand in an intricate planar chess match.
+
+</div>
 
 ![](https://i.ormos.uk/b5/30/b530d5fd6cf1804e5c35bc3804a28715d8deeaf34a34762b4a9fe6cbf8ad31c8.jpg)
 

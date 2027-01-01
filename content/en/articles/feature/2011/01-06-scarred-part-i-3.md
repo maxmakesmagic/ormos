@@ -60,6 +60,10 @@ archive_source:
   sha256: 0ed296893c8b744756277d957953cd335d6630005a794840dd802762d556feee
 render_recovery: []
 ---
+<div class="drop-cap">
+
 During *Scars of Mirrodin,* the Planeswalkers [Koth of the Hammer](https://web.archive.org/web/20110106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Koth+of+the+Hammer); [Venser, the Sojourner](https://web.archive.org/web/20110106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Venser%2C+the+Sojourner); and [Elspeth Tirel](https://web.archive.org/web/20110106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth+Tirel) are ... well, what exactly *are* they doing? Perhaps the first part of [Scarred](https://web.archive.org/web/20110106000000/https://magic.wizards.com/en/node/626146) knows something about that. [Lets find out](https://web.archive.org/web/20110106000000/https://magic.wizards.com/en/node/626146)!
+
+</div>
 
 [![](https://i.ormos.uk/b2/95/b2952036c96c049a3d943682364cbf027d2ef66ff3b5599d78bc87300e243475.jpg)](https://web.archive.org/web/20110106000000/https://magic.wizards.com/en/node/626146)

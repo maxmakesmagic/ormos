@@ -1070,7 +1070,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This is a very exciting week for constructed **Magic** fans. The evil Skullclamp is gone, *Fifth Dawn* is legal for tournament play, and there were not one but two major events offering up the latest winning decks in both Standard and Block formats. This week we've got a ton of deck lists and one of the worst Bad Plays I've seen in a while. Enjoy!
+
+</div>
 
 ### U.K Nationals
 

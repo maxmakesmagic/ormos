@@ -86,7 +86,11 @@ render_recovery:
   - Incinerate
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Incinerate has been getting a lot of attention thanks to [Selecting Tenth Edition](https://web.archive.org/web/20090603133326/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/selecting10e/wrapup) announcing its return to Standard next year. In the final sketch vote from that promotion, Zoltan Boros & Gabor Szikszai dominated the poll, taking over 80% of the vote. The final version of their Incinerate is now here in the office, so today we're able to give you a look at the piece's journey from sketch to completed illustration. 
+
+</div>
 
 ![](https://i.ormos.uk/22/1e/221ed25ca51ea02c3094bbf4dbce458cd761af3bacbf0b6c0131c4e7ed21fbda.jpg)  
   

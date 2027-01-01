@@ -90,7 +90,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 As we've occasionally mentioned, artists sometimes give us more than one sketch to choose from. For Wheel of Sun and Moon, Zoltan Boros and Gabor Szikszai outdid themselves. But let's start at the beginning.
+
+</div>
 
 The art description was purposely vague:
 

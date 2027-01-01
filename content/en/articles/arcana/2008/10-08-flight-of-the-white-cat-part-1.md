@@ -71,7 +71,11 @@ archive_source:
   sha256: 7c1c657d9a053e1467ec1f9e168e37ee3af5e9736f1276c4aef0d75556f9ee09
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's Web Comic Wednesday! That's different from an ordinary Wednesday because we've got a web comic featuring everyone's favorite feline planeswalker, Ajani!
+
+</div>
 
 There will be more Web Comic Wednesdays (specifically, Wednesday, October 15 and Wednesday, October 22), so be sure to come back next week and the week after to see what happens next.
 

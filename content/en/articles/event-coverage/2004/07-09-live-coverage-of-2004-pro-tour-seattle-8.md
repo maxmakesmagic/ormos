@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![Outta Left Field](https://i.ormos.uk/d1/12/d1125e27764912df4263501f4c2b097249578018d28d32b41a953ba2a1e45668.jpg)
 
+<div class="drop-cap">
+
 The legendary Kai Budde is from Germany, although when it comes to Team Limited, many people think he and the Phoenix Foundation play on a different planet. The Phoenix Foundation's second-round matchup was against Outta Left Field, a squad comprised of solid Florida pros which has been together for two other Team Pro Tours (finishing 13th at Boston two years ago, while not making day 2 last year). Budde's team, on the other hand, needs little introduction, as they have made the Top 4 of every Team Pro Tour since 2001. Things have not gone perfectly so far for the Germans on this day, however, as they started off the tournament with a round 1 loss. A second loss would still leave them with the possibility of making day 2, but might doom their hopes of returning for yet another Sunday appearance.
+
+</div>
 
 ### Game 1 (Seat A)
 

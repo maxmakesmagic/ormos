@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 A few weeks ago I showed [a few guild-based decks for sharing **Magic**](/en/articles/seriousfun/2012/10-23-govern-the-guildless) . At the end of the article the results for a poll were shown: You chose the Izzet, in a narrow victory over the Golgari, as the guild for an unspecified purpose. 
+
+</div>
 
 Welcome to Izzet Week, where no thing's purpose is unspecified.
 

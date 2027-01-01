@@ -390,7 +390,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Featuring two colorful personalities, this match promised to be entertaining. The festivities started right off the bat with a friendly argument over which table to sit at in the feature match area, with both players just sitting down at their preferred tables and staring across the area at each other. A coin flip later and we were ready for action.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/ec/a2/eca250cd214f0f5264a03288c6ae36aea0da4bac5a3755267742d55f130a863a.jpg"><br><i>After arguing about seats, Gadiel and Paul got down to business.</i></td></tr></tbody></table>
 

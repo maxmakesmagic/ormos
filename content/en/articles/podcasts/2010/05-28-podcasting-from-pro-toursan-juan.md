@@ -60,7 +60,11 @@ archive_source:
   sha256: 496c70e0d499ec256fd185537395108507282794cd468504cded6f5767bc106c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let Pro Tour Statisician Richard Hagon be your guide through [Pro Tour–San Juan](/en/events/2010/ptsj10/paulo-celebrates-six-on-the-beach-in-san-juan), the second Pro Tour of the 2010 season. If you're not a regular reader of event coverage, this is a great starting place to learn the top players and storylines that have shaped this season. With exclusive player interviews, analysis of deckbuilding strategies, explanations of formats and the PT season, and much more, it's a cornucopia of information. 
+
+</div>
 
 **PRO TOUR–SAN JUAN** 
 

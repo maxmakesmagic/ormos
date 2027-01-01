@@ -98,7 +98,11 @@ render_recovery:
   - Platinum Angel
   occurrences: 6
 ---
+<div class="drop-cap">
+
 One day, many years ago, I was working on *Innistrad* design and I figured out that it was my thirteenth lead design and I thought that was cool (being that thirteen was a mini-theme of *Innistrad*). A few days later, I realized I'm bad at counting and that *Innistrad* was, in fact, my fourteenth lead design. I then realized that I was just two lead designs away from having my sixteenth. Why was that important? Because I've always loved head-to-head competitions where players vote each day on a theme-based bracket. Doing this requires a power of two and I hadn't thought of it when I got to eight. 
+
+</div>
 
 Then and there I decided that as soon as my sixteenth set came out, I was going to have a head-to-head rumble. Well, *Gatecrash* is my sixteenth lead (technically co-lead, along with [Mark Gottlieb](https://web.archive.org/web/20130922002426/http://www.wizards.com/magic/magazine/archive.aspx?author=mark%20gottlieb)), and after years of waiting, I was ready to rumble. I called my head-to-head competition the Rosewater Rumble. I ran it across my social media outlets ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Google+](https://plus.google.com/107824009487778543249/posts)) with all the votes taking place on Twitter. Hundreds of players joined in and we had quite the rumble. 
 

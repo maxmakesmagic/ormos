@@ -60,7 +60,11 @@ archive_source:
   sha256: dfc4b4907f41f0e8eaf5fcc79c5d057e9701af3f08b63dbc8a53095df66a426b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hey! Check this out!
+
+</div>
 
 ![Zendikar Fat Pack](https://i.ormos.uk/77/6d/776d9cbc3c13dc98541508efec7802f3728e65da8f9b48f3c5900835000bc2cd.jpg)  
 

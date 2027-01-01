@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 665193873882d464791f48b7c1979bd2dbe096ba5737187bbc1749bb50cd554c
 ---
+<div class="drop-cap">
+
 From time to time, I like to do mailbag columns where I answer all of your questions. For the last few years, I've been shaking up the mailbag columns by adding themes to them. As ***Magic** 2013* just came out, I thought I'd restrict this mailbag column to questions about the design of ***Magic** 2013*.
+
+</div>
 
 ![](https://i.ormos.uk/a3/6d/a36dd10d2c3fc276be174ee8eddec1746517762f6258fef0edb23b0930f59dda.jpg)
 

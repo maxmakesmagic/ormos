@@ -67,7 +67,11 @@ archive_source:
   sha256: 9affe4868715aef327e5154683a228a961810917065638e017d921cb5abd4cb3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The Game in the Gulf **Magic** Cruise has come and gone, and boy are my legs tired! Er...wait, what was that? Deck lists, right.
+
+</div>
 
 Decks of the Week has so many Top 8s in this installment we almost didn't have enough room for everything! Of course, since you've come to expect the very best on Thursday, we aim to please and worked extra hard to make sure everything got squeezed in. So what do you want to start with? Let's look at **Magic Online**. 
 

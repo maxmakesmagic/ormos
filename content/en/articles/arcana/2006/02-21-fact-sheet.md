@@ -60,7 +60,11 @@ archive_source:
   sha256: 98bc953ebe73b3ac71447b3f36a031553d641c051459d0037469cb1f96568421
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The third set in the *Ice Age* block is *Coldsnap*.
+
+</div>
 
 ![Coldsnap Logo](https://i.ormos.uk/be/04/be0476ddf921cfcb63b0e780dbf87b561d2243f88f61ed0eaf2a366ff6237282.jpg)
 

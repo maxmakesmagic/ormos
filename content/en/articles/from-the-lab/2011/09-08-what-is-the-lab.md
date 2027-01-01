@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 A rush of piercing light, then a grating noise, a sonic scythe cutting the air. Eyes flash open and just as quickly snap shut again. The light is too bright.
+
+</div>
 
   
 ![](https://i.ormos.uk/83/ae/83ae40e70b9fdc72447f6f95a73d9f33ee7e5228287ab3862a173d678ddc4063.jpg)  

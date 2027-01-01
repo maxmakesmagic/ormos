@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Carl Critchlow's 10/10 artifact creature, **Leveler** from *Mirrodin*. Enjoy. Tune in next week for the first *Saviors of Kamigawa* wallpaper!
+
+</div>
 
   
 

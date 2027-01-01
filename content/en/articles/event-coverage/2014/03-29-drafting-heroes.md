@@ -43,7 +43,11 @@ archive_source:
   sha256: 5131e8f8af8622fe5b6b8c02a5e6c61b2282ba032467aa30e7bd30c85a589d79
 render_recovery: []
 ---
+<div class="drop-cap">
+
 While *Born of the Gods* / *Theros* / *Theros* Limited has been a format that has had weeks of games and content dedicated to looking into it, the format nonetheless has some very interesting plays, as players still explore card combinations available to the different draft archetypes.
+
+</div>
 
 And despite the content out there, players are still going to have their preferences going into a draft. There were certainly a lot of drafters looking at red in both pods today, one of which is Anssi Alkio, who has been blasting through opponents in these rounds with his black-red deck.
 

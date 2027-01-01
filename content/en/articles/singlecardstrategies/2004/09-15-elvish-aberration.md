@@ -638,7 +638,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Years and years and years ago, Mark Rosewater and friends asked me, “What is one of your favorite mechanics?” I didn't have to even think about my answer. One of my favorite mechanics of all time is cycling.
+
+</div>
 
 As far as mechanics go, I like them simple and elegant. This idea came to light recently when our regular draft group was talking about the upcoming *[Champions of Kamigawa](https://web.archive.org/web/20050204093954/http://www.wizards.com/magic/displayexpansion.asp?set=chk&page=1)* set. Somehow we started talking about what the rules were like back in the dark ages of **Magic**, and we all had a good laugh talking about phasing and banding. Courtney, one of the newer players, asked, “What's banding?” The rules for banding are so complicated in comparison to almost every other mechanic, none of us wanted to actually describe it. Eventually, we all laughed because no one had answered the question yet.
 

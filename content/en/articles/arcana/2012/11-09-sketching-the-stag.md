@@ -77,7 +77,11 @@ render_recovery:
   - Axebane Stag
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Let's talk about Axebane Stag.
+
+</div>
 
   
 

@@ -58,7 +58,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 It can be difficult to describe the tension of a match like this. The pressure, the attention, the waiting eyes of not only the players on site but the thousands watching from home. The thousands of dollars on the line, the Pro Points, the tournament invites, the fans who take sides.
+
+</div>
 
 There's almost nothing like a win-and-in Round 16 of a Pro Tour, and this one in particular has a crushing amount of pressure on it. For one, No. 13 Josh Utter-Leyton is the lone 36 pointer to get paired down, turning what must have surely been relief and happiness at what looked like a sure trip to his fifth Pro Tour Top 8 into yet another round, another grind, another world-class player to take down.
 

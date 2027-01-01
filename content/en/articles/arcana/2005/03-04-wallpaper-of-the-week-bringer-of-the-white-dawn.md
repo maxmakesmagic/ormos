@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is *Fifth Dawn's* white Bringer, Kev Walker's **Bringer of the White Dawn**. Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

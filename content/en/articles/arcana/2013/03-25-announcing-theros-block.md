@@ -68,7 +68,11 @@ archive_source:
   sha256: 3130054458588998ea0b4e694538d082975db68ba91b1f6d9c9fba42cf63b04d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 PAX East was this past weekend and during our **Magic** panel we announced this September's new set: *Theros*. But not only did we announce Theros, we also announced the two other sets in the *Theros* block: the February, 2014, set which was code-named "Romans," is called *Born of the Gods* and the May, 2014, set, code-named "Countrymen," is called *Journey into Nyx*.
+
+</div>
 
 Now let's talk about just the details for this fall's set:
 

@@ -80,7 +80,11 @@ archive_source:
   sha256: afe6dbc884959184e4de6adc349311d1a8a8e0e9d03d555ccfa37a212c34046f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There are many reasons I like this card:
+
+</div>
 
 ![](https://i.ormos.uk/e4/e3/e4e313bcb6d1f0f3e39e6853d5a8fa9043362bd672398a35bb2d28a338288d5e.jpg)
 

@@ -84,7 +84,11 @@ archive_source:
   sha256: e4781e7b9acc7ce113f9390bea909de03b493657f0c80d8ca0cf92ca1dee14a7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 During the *Saviors of Kamigawa* previews here on the site, Mark Rosewater showed off [Enduring Ideal](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enduring+Ideal) and [discussed the design challenges](https://web.archive.org/web/20050722000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/epic/mr175) associated with the cycle of “Epic” spells from that set. Below—cut and pasted from Mark's “Epic Struggle” article—is the list of constraints that each card in this cycle had to follow—quite a daunting list indeed.
+
+</div>
 
 *   the spell had to have an interesting effect; something this grandiose couldn't just do some bland effect that gets done every set
 *   the spell had to have play value; that is, it needed to do something that created interesting game situations turn after turn

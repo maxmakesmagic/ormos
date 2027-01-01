@@ -66,7 +66,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hello, and welcome to Draft Week here in the Lab! Initially, I was stumped on how to approach this week, as usually I leave the discussions of drafting to [Steve Sadin](https://web.archive.org/web/20100324000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?tag=Limited%20Informationamp;description=Limited%20Information), the resident Limited pro on **magicthegathering.com**.
+
+</div>
 
 I had a quick brainwave to some of the most famous columns in this article's history, which would be the hilarious tales of that quirky draft format, Reject Rare Draft. Former Johnny psychopath (and current Rules Psychopath) Mark Gottlieb wrote up [three](/en/articles/houseofcards/2003/05-22-reject-rare-draft)[entertaining](/en/articles/houseofcards/2004/03-18-reject-rare-draft-2)[tales](/en/articles/houseofcards/2005/03-17-reject-rare-draft-3) of this classic way to monkey around with forgotten rares. His excellent successor Chris Millar (who by the way, wrote [a fantastic feature article](/en/articles/feature/2010/03-15-designers-diary-phyrexia-vs-the-coalition) recently ... go check it out! Now.) continued the tradition in an [article](/en/articles/houseofcards/2007/03-07-yukora-the-paroled) that definitely gave [Yukora, the Prisoner](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yukora%2C+the+Prisoner) a new reputation. 
 

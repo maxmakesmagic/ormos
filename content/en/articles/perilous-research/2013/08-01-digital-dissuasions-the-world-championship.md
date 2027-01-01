@@ -269,7 +269,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Sixteen of **Magic: The Gathering**'s best and brightest have assembled in Amsterdam this week to face off against each other in the [World Championship](/en/events/2013/2013/2013-magic-world-championship-event-information). Testing for a tournament like the World Championship is an extraordinarily difficult task. Learning one format well is difficult enough, but players at the World Championship have been charged with learning four different formats to be played over three days of competition. 
+
+</div>
 
 ![](https://i.ormos.uk/be/55/be554a82a329c69aaa608c366f64ce25a5b9b65b6aa888af154015f741728567.jpg)
 

@@ -113,7 +113,11 @@ render_recovery:
   - Time Walk
   occurrences: 150
 ---
+<div class="drop-cap">
+
 Welcome to Level Up Week here on **magicthegathering.com**. A lot of people were skeptical about the new Level up creatures when they were first previewed. The naysayers have been proven wrong. Level Up creatures are all very high picks in *Rise of the Eldrazi* drafts, and any on-color levelers are sure to make the cut in any Sealed deck. I'm here to talk about Constructed, though.
+
+</div>
 
 ![](https://i.ormos.uk/c7/6f/c76fafdcd07d0220a72841dd7d35af40a8f695ab14704395a80eaa8056bddf42.jpg) 
 

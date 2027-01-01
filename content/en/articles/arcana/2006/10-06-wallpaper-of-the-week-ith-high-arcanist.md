@@ -87,7 +87,11 @@ render_recovery:
   - Ith, High Arcanist
   occurrences: 2
 ---
-T this week's desktop wallpaper is Boros & Szikszai's **[Ith, High Arcanist](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ith%2C+High+Arcanist)** from the *Time Spiral* set. Enjoy.
+<div class="drop-cap">
+
+This week's desktop wallpaper is Boros & Szikszai's **[Ith, High Arcanist](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ith%2C+High+Arcanist)** from the *Time Spiral* set. Enjoy.
+
+</div>
 
 
 

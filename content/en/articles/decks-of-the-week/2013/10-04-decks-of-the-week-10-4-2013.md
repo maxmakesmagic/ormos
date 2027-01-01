@@ -50,7 +50,11 @@ archive_source:
   sha256: 166fff2e4670307ec978e5cb3aeb859ee1c9ab883be4a4a302c142ea62a3c5c7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Players across the world are now playing with cards from *Theros*. Are you? Well, if you play exclusively on **Magic Online** you can be as well; *Theros* Prereleases on **Magic Online** begin on October 4 at 10 a.m. Pacific! And now that *Theros* is out, PTQs will be using *Theros* packs in their Sealed and Draft portions, so be sure to familiarize yourself with the set if you plan on competing in a qualifier. Speaking of competing in a PTQ, find one near you with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#bog). Good luck; have fun! 
+
+</div>
 
 *   **Pro Tour *Born of the Gods* Qualifier Season (Standard)**
 

@@ -192,7 +192,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Bonjour et bienvenue à Magic Academy ! 
+
+</div>
 
 Cette semaine, nous allons explorer les erreurs les plus communes de tous les débutants, et les moyens de les éviter.
 

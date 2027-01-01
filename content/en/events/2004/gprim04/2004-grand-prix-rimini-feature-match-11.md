@@ -76,7 +76,13 @@ render_recovery:
   - Thirst for Knowledge
   occurrences: 33
 ---
-![](https://i.ormos.uk/76/0e/760e52a0fac5edadfaaf383775920ad44289e34493d67d989d5949f8ef7fe5de.jpg) Georgios kept an artifact removal less hand against Jose's Ironworks deck and kicked off with Forest while Jose played a Darksteel Citadel and a Chromatic Sphere. The Red/Green player just played a Mountain on his second turn and Magma Jet'ed Jose on his end of turn after he played a Thoughtcast followed by a Chrome Mox imprinted with a Fabricate, which he used to play Serum Visions. Georgios just had a Witness on his third turn and Jose was able to play Krark-Clan Ironworks and Myr Incubator with enough artifacts left to sacrifice the Incubator. After taking a look at what Jose removed from the game, Giorgios conceded in the face of a horde of Myrs.
+![](https://i.ormos.uk/76/0e/760e52a0fac5edadfaaf383775920ad44289e34493d67d989d5949f8ef7fe5de.jpg)
+
+<div class="drop-cap">
+
+Georgios kept an artifact removal less hand against Jose's Ironworks deck and kicked off with Forest while Jose played a Darksteel Citadel and a Chromatic Sphere. The Red/Green player just played a Mountain on his second turn and Magma Jet'ed Jose on his end of turn after he played a Thoughtcast followed by a Chrome Mox imprinted with a Fabricate, which he used to play Serum Visions. Georgios just had a Witness on his third turn and Jose was able to play Krark-Clan Ironworks and Myr Incubator with enough artifacts left to sacrifice the Incubator. After taking a look at what Jose removed from the game, Giorgios conceded in the face of a horde of Myrs.
+
+</div>
 
 Jose Barbero 1 - 0 Georgios Kapalas
 

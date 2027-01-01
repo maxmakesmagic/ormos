@@ -64,7 +64,11 @@ render_recovery:
   - Mistblade Shinobi
   occurrences: 15
 ---
+<div class="drop-cap">
+
 Adam "Baby Chamby" Chambers is renowned for playing fat, expensive green men in draft events, often to the seeming detriment of his decks. He talked to me after the fourth draft of the weekend and mentioned that he actually had a Patron of the Orochi in the sideboard of his blue-green deck, a move he described as "a big step for me."
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/b2/90/b290ce7f7498d7baf3af6dfd354c39b1194f5384c4424568afbe28f056a44bb1.jpg"></div><div><i>Both of these men have seen the Top 8 spotlight this season.</i></div></td></tr></tbody></table>
 

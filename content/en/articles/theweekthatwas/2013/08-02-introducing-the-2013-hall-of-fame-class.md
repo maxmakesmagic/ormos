@@ -68,7 +68,11 @@ archive_source:
   sha256: 2498bba96e4c9b0a2421ab9264c876dd5b3d841fba08a63c2fff6f1b541f9238
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Players must have spent ten years since their first Pro Tour appearance and amassed 100 Pro Points in their career to be eligible for the Pro Tour Hall of Fame. The requirements are simple. Meeting them is not.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw258_hof.jpg)
 

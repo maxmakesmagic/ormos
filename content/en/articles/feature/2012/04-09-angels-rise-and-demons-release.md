@@ -76,7 +76,11 @@ archive_source:
   sha256: 3e560e5f75a65511a88af662f8c2ccf6e513e004c0eb6e8a7c9aa3b2cd08a467
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The fate of humanity on Innistrad will soon be decided. The battlefield has been chosen, the stakes are set, and the combatants are on a collision course. And when all is said and done, more than an angel will be released back into the world.
+
+</div>
 
 In the courtyard of Thraben Cathedral stands the massive obelisk of silver, the [Helvault](https://web.archive.org/web/20120409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helvault), where the archangel Avacyn and a host of demonic beings have been imprisoned. [Last time](/en/articles/savortheflavor/2012/03-21-the-guardian-the-witch-and-the-angel), we learned that two determined women with opposite goals are poised to clash. One is the young cathar Thalia, the Guardian of Thraben, who has sworn to keep the holy [Helvault](https://web.archive.org/web/20120409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helvault) from harm. The other is Liliana, the planeswalking necromancer who's dead-set on a mission to find a demon lord and destroy him. Today, these two collide.
 

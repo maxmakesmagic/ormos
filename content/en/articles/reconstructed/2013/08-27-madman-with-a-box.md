@@ -288,7 +288,11 @@ render_recovery:
   - Jace, Memory Adept
   occurrences: 417
 ---
+<div class="drop-cap">
+
 The haunted farewell train to *Innistrad* is right on the horizon. After two great years, it's finally time for the block that brought us cards like Snapcaster Mage, Huntmaster of the Fells, and Terminus to rotate out of Standard. *Theros* will be bringing in a whole new plethora of goodies to fill in *Innistrad*'s shoes—just you wait—but there's still a twinge of sadness that goes with saying goodbye to anything this beloved. 
+
+</div>
 
 *Innistrad* block is one of the greatest blocks in **Magic**'s history. It's all about horror, monsters, and losing your mind. And what better way to honor the last week I'll be talking about it in Standard than doing something that's absolutely, well... *mad*? 
 

@@ -84,7 +84,11 @@ archive_source:
   sha256: 9f2efe74eb5cbbda9755544c6b16deb00aa3753661bc33c4713859b5ab3078a0
 render_recovery: []
 ---
-Howdyeveryone. Welcome to the second week of *Time Spiral* previews. Before this column is out, I will explain a different aspect of *Time Spiral*'s design, I'll show off yet another cool legend, (hint: his name has appeared in the title of a restricted card) and I'll even spend some time explaining the big new mechanic of the set. All for the cost of nothing but your time. Although as you will see, time is an actual cost. (That said, don't worry – I'll make it worth your while.)
+<div class="drop-cap">
+
+Howdy everyone. Welcome to the second week of *Time Spiral* previews. Before this column is out, I will explain a different aspect of *Time Spiral*'s design, I'll show off yet another cool legend, (hint: his name has appeared in the title of a restricted card) and I'll even spend some time explaining the big new mechanic of the set. All for the cost of nothing but your time. Although as you will see, time is an actual cost. (That said, don't worry – I'll make it worth your while.)
+
+</div>
 
 Last week, I talked about the nostalgia theme of *Time Spiral*. Nostalgia, by its very nature, is centered on bringing back the past. But **Magic** designs want to innovate and do new and different things. How does one innovate in a world of nostalgia? For starters, you can innovate with the nostalgia, and as the previews have demonstrated, we have. But the set cannot live on nostalgia alone. No matter how much you play with things from the past, they are still things from the past. **Magic**, at its core, is about exploration. Every set has to have something new. *Time Spiral* is no exception. So, how does *Time Spiral*, the set about the past dipped in nostalgia, do this? That, with the help of a new preview card, is the topic of today's column.
 

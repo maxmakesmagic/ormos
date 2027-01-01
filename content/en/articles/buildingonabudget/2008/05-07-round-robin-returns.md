@@ -92,7 +92,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Hello everyone, and welcome back to the Building on a Budget Round Robin! Also, welcome to **Magic Online** III! For those just joining us: Building on a Budget is a column dedicated to building decks (using **Magic Online**) that cost 30 tickets or less. The Round Robin is a group of decks that I come across while playing online. If I see a deck I like, I get permission to use it, and then start playing with the new deck instead!
+
+</div>
 
 When we left off from the [last edition](/en/articles/buildingonabudget/2008/04-09-round-robin-part-3) of the Round Robin, here's the Extended deck we were starting on:
 

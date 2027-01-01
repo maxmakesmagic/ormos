@@ -76,7 +76,11 @@ archive_source:
   sha256: ec92269d860a466c2c3afe6be34ea411667fadda6e8211d9bcf3f037292769f0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Thanks to everyone who responded to my column on [returning veterans](/en/articles/seriousfun/2002/10-15-welcome-back) two weeks ago. It was easily the largest mail call I’ve gotten so far, and it was overwhelmingly favorable. (So many stories and experiences to share!) I won’t go through individual emails here, but there were some recurring themes that I wanted to pass on.
+
+</div>
 
 ### MORE ON WHY THEY LEAVE AND RETURN
 

@@ -87,7 +87,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/40/53/40532a499e8cebea12481331df71ed998a82ef09f3dce755c7efa5d537c7fc75.jpg)
 
+<div class="drop-cap">
+
 The [2009 **Magic** World Championships](https://web.archive.org/web/20091204000000/https://magic.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/worlds09/welcome)—and the 2009 Pro Tour season—are in the books, and all the hardware has been passed out. Yuuya Watanabe held onto his impressive lead and won the Player of the Year title without actually winning a Pro Tour. Building on his Top 8 finish from [Grand Prix–Paris](https://web.archive.org/web/20091204000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppar09/welcome), Lino Burgold passed the two players ahead of him in the standings to take down the Rookie of the Year title. Despite never playing a sanctioned Legacy match in his life before the first round of the team competition, Bo Li rattled off six straight wins with his Legacy Fish deck. His winning streak was the key to unlocking the Team Championship for China and his teammates Zhiyang Zhang and Wu Tong.
+
+</div>
 
 The most coveted piece of hardware—the $45,000 check for winning the individual World Championship title—went to Portugal's Andre Coimbra. He emerged victorious from a Top 8 that included quarterfinalists Marijn Lybaert of Belgium, Florian Pils of Germany, William Cavaglieri of Italy, and Manuel Bucher of Switzerland; semifinalists Terry Soh of Malaysia and Bram Snepvangers of the Netherlands; and finalist David Reitbauer of Austria. Eight different countries were represented in the individual Top 8, and all total there were ten countries playing on Sunday when you account for the Czech Republic and China in team competition.
 

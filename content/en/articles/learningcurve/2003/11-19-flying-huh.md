@@ -661,7 +661,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Flying, huh?
+
+</div>
 
 Regular readers of my column know that I usually try to find some tangential way to fulfill my contractual obligation to theme week and go on to talk about something else entirely—like sideboards during Halloween Week. I had decided that I was going to stay on topic for the next theme week no matter what. But this week’s theme seemed rather daunting. Flying is such an essential component of the game that I have never given it much thought. I looked for an angle…
 

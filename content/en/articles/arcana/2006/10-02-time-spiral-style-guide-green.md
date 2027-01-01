@@ -129,7 +129,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Today we take a look at *Time Spiral’s* green environments and creatures through peeks at the *Time Spiral* style guide.
+
+</div>
 
 > *A style guide is a document of text and reference illustrations used to guide artists who work on a **Magic** set. The concepts illustrations in the Time Spiral style guide are by Jeremy Jarvis (lead concept illustrator), Anthony Waters, Kev Walker, Mark Tedin, Rob Alexander, and Vance Kovacs.*
 

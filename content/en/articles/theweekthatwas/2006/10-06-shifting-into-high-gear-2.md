@@ -66,7 +66,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 We are in a bubble of slow time for the purposes of this column. The Week That Was has been pretty slow as **Magic** hangs in a weird little limbo waiting for the last suspend counter to be removed from the new and old *Time Spiral* goodies that go on sale… any minute now. Things get going full speed this weekend with a buffet of events that will appeal to almost any **Magic** palette.
+
+</div>
 
 For those of you who either missed your (sometimes not-so) local Prerelease or simply can't get enough of the timeshifted goodness, there are release tournaments going on all over the world at the retail-store level. Looking for a local tournament? You can find full schedules [here](https://web.archive.org/web/20061006000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/release/timespiral). 
 

@@ -48,7 +48,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/1c/7e/1c7ee5d0d01cbc0479658b6c28231c6e2c5e26437ea3785005b2b4414c2b6790.jpg)
 
-I t was an amazing weekend here in sunny Valencia, Spain. Monsters clashed with heroes, Gods bestowed their favors on their devoted followers, and 1,076 players battled for the title of Grand Prix champion. In the end, it was 20-year-old Samuel Marti from Switzerland who defeated all comers and took the title and trophy.
+<div class="drop-cap">
+
+It was an amazing weekend here in sunny Valencia, Spain. Monsters clashed with heroes, Gods bestowed their favors on their devoted followers, and 1,076 players battled for the title of Grand Prix champion. In the end, it was 20-year-old Samuel Marti from Switzerland who defeated all comers and took the title and trophy.
+
+</div>
 
 Grand Prix Valencia marked the third time *Theros* Limited was played at the GP level. Since its debut at the beginning of October hundreds of thousands of games of Sealed Deck and Booster Draft had been played all over the world, and this tournament added quite a few more. The format was well-explored even before the event, but players still found ways to improve on established archetypes, to streamline certain strategies, and to combine the various pieces in new and exciting ways.
 

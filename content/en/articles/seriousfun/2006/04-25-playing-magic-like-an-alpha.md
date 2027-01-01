@@ -238,7 +238,11 @@ render_recovery:
 
 *\- Anthony* 
 
+<div class="drop-cap">
+
 So I'm in trouble, which means work from The Boss. That's right, he insists I call him The Boss now. As in, "Can I go out please, Boss?" and "Why did you forget me outside during zero-degree weather, Boss?" and "Boss, if you could be any tree in the world, why are you such a moron?"
+
+</div>
 
 ![](https://i.ormos.uk/10/a9/10a96003242843e423d427d519931543d0d27d639cb08fbf47ffcf730edfccac.jpg)  
  *The author in repose.* 

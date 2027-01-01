@@ -134,7 +134,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Vous connaissez maintenant la vérité : le magnifique monde joyeux et insouciant de *Lorwyn* cache un sinistre Sombre Reflet à quelque pas sous sa surface : le lugubre inverse de *Lorwyn* connu sous le nom de *Sombrelande*. Le Directeur Artistique de Magic Jeremy Jarvis a écrit un [super article](/en/articles/feature/2008/04-07-shadowmoor-pays-off) cette semaine montrant de quelle façon les races, lieux, apparences et ambiances ensoleillés de *Lorwyn* ont tous pris un tour menaçant au sein de la nuit éternelle de *Sombrelande*.
+
+</div>
 
 Les blocs de l’ère actuelle de **Magic** ont immensément bénéficié d’un soutien mutuel et minutieux entre l’ambiance et les mécaniques, les concepteurs de *Sombrelande* voulaient en faire de même. Il n’était donc pas suffisant pour nous de faire de l’ambiance de *Sombrelande* un Sombre Reflet de *Lorwyn*. Nous avons également fait de nombreuses mécaniques de *Sombrelande* un Sombre Reflet de *Lorwyn*. Comme *Sombrelande* est une grande extension se suffisant à elle-même qui débute son propre bloc de deux extensions, il était également important que les mécaniques et mots-clés de *Sombrelande* soient totalement nouveaux et différents de ceux de *Lorwyn*, et ils le sont bien évidemment.
 

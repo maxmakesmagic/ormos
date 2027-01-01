@@ -132,7 +132,11 @@ render_recovery:
   reason: The archived link runs JavaScript. The preview kept its text.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 We took a look at the characteristic look of Teferi [back in 2004](/en/articles/arcana/2004/12-15-teferis-appearance), but since he’s now a card, it’s worth taking another look.
+
+</div>
 
 Can you name these cards by their Teferi-involving art?
 

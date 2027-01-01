@@ -112,7 +112,11 @@ render_recovery:
   - Crimson Wisps
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Greetings! Are you having trouble telling your Aphotic from your Niveous? That's a problem many people struggle with every day in this world of ours.
+
+</div>
 
 But struggle no more, for this special edition of the [Lexicon](https://web.archive.org/web/20081002181222/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/fullarchive) is here to help you look behind the adjectives to see their hidden meanings. You will never again suffer the shame and humiliation of saying "cerulean" when you really meant "viridescent".
 

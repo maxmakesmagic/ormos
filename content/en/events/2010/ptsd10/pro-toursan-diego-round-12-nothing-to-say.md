@@ -61,7 +61,11 @@ render_recovery: []
 ---
 ### Peter Vieren (White Weenie) vs. Yuuya Watanabe (Jund)
 
+<div class="drop-cap">
+
 Reigning Player of the Year Yuuya Watanabe sat down to his Round 12 feature match with a 6-0 record from two drafts. His opponent, Belgian Peter Vieren, had gone 5-1 in the Limited, but Watanabe seemed to think the European pro was favored in the match.
+
+</div>
 
 "Good Limited, bad Standard," the PoY said with a smile
 

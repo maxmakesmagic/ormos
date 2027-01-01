@@ -76,7 +76,11 @@ archive_source:
   sha256: 4dfab6d67045e596090d710ca4754b59c7c3d4217f32da0fd3708470a39b564a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last week, we [told you the Community Team](/en/articles/arcana/2011/05-24-2011-community-cup-the-community-team) for the 2011 Community Cup. Today, we tell you the Wizards of the Coast team!
+
+</div>
 
 <table><tbody><tr><td>SOM Draft</td><td>Unified Modern Constructed</td><td>Unified Standard Constructed</td>&#10;				</tr><tr><td><a href="#aaron">Aaron Forsythe</a></td><td><a href="#daveg">Dave Guskin</a></td><td><a href="#daveh">Dave Humpherys</a></td>&#10;				</tr><tr><td><a href="#chris">Chris Kiritz</a></td><td><a href="#dwayne">Dwayne St. Arnauld</a></td><td><a href="#davem">Dave Marsee</a></td>&#10;				</tr><tr><td><a href="#gordon">Gordon Culp</a></td><td><a href="#erik">Erik Lauer</a></td><td><a href="#ethan">Ethan Schwager</a></td>&#10;				</tr><tr><td><a href="#mark">Mark Rosewater</a></td><td><a href="#lee">Lee Sharpe</a></td><td><a href="#jason">Jason Radabaugh</a></td>&#10;				</tr><tr><td><a href="#matt">Matt Tabak</a></td><td><a href="#max">Max McCall</a></td><td><a href="#jon">Jon Hickey</a></td>&#10;				</tr><tr><td><a href="#miket">Mike Turian</a></td><td><a href="#troy">Troy Reppas</a></td><td><a href="#kelly">Kelly Digges</a></td>&#10;				</tr><tr><td><a href="#monty">Monty Ashley</a></td><td><a href="#worth">Worth Wollpert</a></td><td><a href="#miker">Mike Robles</a></td>&#10;				</tr><tr><td><a href="#ryan">Ryan Spain</a></td><td><a href="#zac">Zac Hill</a></td><td><a href="#tom">Tom LaPille</a></td>&#10;				</tr></tbody></table>
 

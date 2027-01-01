@@ -71,7 +71,11 @@ archive_source:
   sha256: 689f5b3afc099d6620ad430fa99862f5a027aa3da6c8af0a50d93db85dabde70
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The second set in the [*Lorwyn*](/en/articles/arcana/2007/01-25-announcing-lorwyn) Block, code-named “Butter,” is called *Morningtide.*
+
+</div>
 
 <table><thead></thead><tbody><tr><td><b>Set Name</b></td>&#10;			<td><i>Morningtide</i></td>&#10;		</tr><tr><td><b>Release Date</b></td>&#10;			<td>February 1, 2008</td>&#10;		</tr><tr><td><b>Prerelease Events</b></td>&#10;			<td>January 19-20, 2008</td>&#10;		</tr></tbody></table>
 

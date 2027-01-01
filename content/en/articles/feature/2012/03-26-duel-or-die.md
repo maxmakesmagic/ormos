@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
+<div class="drop-cap">
+
 Hello to everyone in Internetlandia! I haven't written anything for the **Magic** website in many a moon. Let's just say I was on an... extended vacation. But my parole officer is encouraging me to make a "good-faith attempt to re-enter society" (whatever *that* means), so here I am, back at my old stomping grounds. Today I'll be taking you behind the scenes of the creation of *[Duel Decks: Venser vs. Koth](/en/articles/arcana/2011/08-18-announcing-duel-decks-venser-vs-koth)*.
+
+</div>
 
 ![](https://i.ormos.uk/9e/33/9e3322329d805cf573e9b478b0bbaf784fb1a5d6d34ad8bec4969b0eddd8e1ed.jpg)  
 

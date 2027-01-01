@@ -67,7 +67,11 @@ render_recovery:
   - Vampire Nocturnus
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Raymond Swanland's Vampire Nocturnus from ***Magic** 2010*. Enjoy.
+
+</div>
 
 By the way, we recently redesigned the [Wallpaper Archive](https://web.archive.org/web/20130916111646/http://www.wizards.com/magic/magazine/downloads.aspx?x=mtg/daily/downloads/wallpapers) so it's sortable by artist or expansion. And it's got bigger thumbnails, too. [Check it out](https://web.archive.org/web/20130916111646/http://www.wizards.com/magic/magazine/downloads.aspx?x=mtg/daily/downloads/wallpapers)!
 

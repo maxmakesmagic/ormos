@@ -345,7 +345,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/c7/28/c7288be93ceabb955b788e91e929d7247e0a67c44684e80fc8e5a316550d6f87.jpg)
 
+<div class="drop-cap">
+
 My article from two weeks ago, which featured a combo Affinity deck revolving around Words of Wind and Vedalken Archmage, generated a substantial reader response. I posted a preliminary list and asked for suggestions and help in naming the newborn deck. I can’t remember a recent column that provoked so much feedback. The only other times I can remember getting a comparable volume of mail for a column was when I posted a Day of the Dragons deck and another when I posted pair of green-blue decks; Tradewind-Intruder Alarm and the Wirewood Channeler-Pemmin’s Aura combo.
+
+</div>
 
 There were a number of suggestions and modifications, a smattering of deck names, and more than few lessons on the finer points of madness. In the original article I discussed an earlier blue-green attempt at abusing Words of Wind and mentioned that Compulsion, two Basking Rootwallas and a Words of Wind would allow you to create an ersatz Capsize with buyback…
 

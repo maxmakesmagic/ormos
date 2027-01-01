@@ -79,7 +79,11 @@ render_recovery:
   - Minamo, School at Water's Edge
   occurrences: 33
 ---
+<div class="drop-cap">
+
 As both these players settled into the feature match area, I asked them what their record was so far. They both said 1-1, but Olivier chuckled, saying "But I have one little problem: my deck is terrible." 
+
+</div>
 
 Hoaen, who had the chance to watch the end of Olivier's previous match, knew he was playing a four-color Gifts concoction sporting Yosei, Kokusho, and Greater Good. Hoaen said he'd tried the same deck while practicing for the event. 
 

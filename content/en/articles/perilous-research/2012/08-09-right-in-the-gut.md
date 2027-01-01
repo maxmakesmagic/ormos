@@ -89,7 +89,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 M***agic** 2013*'s release events are in full swing on **Magic Online**. The new Standard metagame is beginning to take shape. This week, I'm going to focus on the changes we're beginning to see in popular Standard archetypes and highlight some of the most interesting decks that went undefeated in last Saturday's daily events.
+
+</div>
 
 Surprisingly, the card that seems to have gained the most from ***Magic** 2013*'s release is [Gut Shot](https://web.archive.org/web/20120809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gut+Shot). [Gut Shot](https://web.archive.org/web/20120809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gut+Shot) was commonly seen as a two-of in most White-Blue Delver lists previous to ***Magic** 2013*'s arrival. Now, it seems like almost every Delver list is playing three or four copies in the main. [Gut Shot](https://web.archive.org/web/20120809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gut+Shot)'s newfound strength is far-reaching. The card is being played in some number by most decks that play [Snapcaster Mage](https://web.archive.org/web/20120809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) and it's even being included in most Naya Pod and Black-Red Aggro decks.
 

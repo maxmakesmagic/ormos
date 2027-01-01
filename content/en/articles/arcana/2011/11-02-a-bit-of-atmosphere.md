@@ -71,7 +71,11 @@ archive_source:
   sha256: c34c2fb4ab54da43548f1bbe9569448c93d45a0f2de7b086f8e01a0e22b15605
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There's a cycle of lands in *Innistrad* that do interesting things. And although their art doesn't all tie together the way some cycles do, they do all look pretty keen. So why not have a look at them? In fairly large format, so the atmospheric details are visible? Yes! Let's!
+
+</div>
 
 ### Moorland Haunt
 

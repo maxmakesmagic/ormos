@@ -94,7 +94,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 So we have spent a fair amount of time talking about some of the more mainstream decks in the Standard format, including the really big [Cryptic Command](https://web.archive.org/web/20081120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) decks like [Reflecting Pool](https://web.archive.org/web/20081120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflecting+Pool) Control and the Fae; and the beatdown suite, including the Red Deck, its cousin [Blightning](https://web.archive.org/web/20081120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightning) Beatdown, Kithkin, and/or other White Weenie decks.
+
+</div>
 
 This week I wanted to highlight some of the more unusual decks out there, that while a bit left-of-center, are still quite viable, and in fact, are actually *winning tournaments* all over the world!
 

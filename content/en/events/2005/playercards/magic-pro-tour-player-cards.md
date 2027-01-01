@@ -60,7 +60,13 @@ archive_source:
   sha256: d7d7bcbef63b5bd2e8e675e18af1756af165d15801bf4124ffc287131390a533
 render_recovery: []
 ---
-![](https://i.ormos.uk/8c/3c/8c3c85ed08242093c70d5fbcc3aad75620d0adb80f682ff5e54eb459c386315c.jpg) The **Magic** Pro Tour provides a worldwide stage to play **Magic** in foreign lands and exotic locales for thousands of dollars in prize money. And if you’re good enough, you get your *own card*.
+![](https://i.ormos.uk/8c/3c/8c3c85ed08242093c70d5fbcc3aad75620d0adb80f682ff5e54eb459c386315c.jpg)
+
+<div class="drop-cap">
+
+The **Magic** Pro Tour provides a worldwide stage to play **Magic** in foreign lands and exotic locales for thousands of dollars in prize money. And if you’re good enough, you get your *own card*.
+
+</div>
 
 Wizards of the Coast is placing one Player Card in each *Time Spiral* Tournament Pack, Theme Deck and Fat Pack as an additional card (each pack will still contain the same number of **Magic** cards as previous packs). Thirty players are featured in the set, including all five 2005 Hall of Fame inductees, 2005 Player of the Year Kenji Tsumura, 2005 World Champion Katsuhiro Mori, and many others. The front of each card features a portrait of the player and his national flag, with the back filled with career statistics and personal data. 
 

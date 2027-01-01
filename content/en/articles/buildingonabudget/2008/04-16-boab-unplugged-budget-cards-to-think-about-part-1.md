@@ -822,7 +822,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hello everyone, and welcome back to Building on a Budget! **Magic Online** is currently undergoing an upgrade to version III, so BoaB is going unplugged for the next couple of weeks! Once MTGO is back online, I will immediately return to the [Round Robin](/en/articles/buildingonabudget/2008/04-09-round-robin-part-3) series (picking up with the Bringer / Deathrender deck).
+
+</div>
 
 This column comes to you from England and Italy—I was overseas attending a Vintage tournament in Piacenza over the past week! A special note to Mark Rosewater, who is one of the world's foremost pizza aficionados: if you are ever in Piacenza (which is a short train ride from Milan in Northern), be sure to stop by at "Le Caravelle," a Bar Pizzeria Ristorante. It was recommended by our Italian friends Federica and Federico. I grew up in New York City, so it is not lightly that I say that "Le Caravelle" had the best pizza I've ever had in my life! I went there for dinner four nights straight, and ordered the *buffalo y crudo* (prosciutto and mozzerella) pizza all four nights. Others enjoyed the *pizza flambe* (pizza, set on fire, with tobasco sauce) along with a great cup of *sorbertini* to finish off each meal. I can't recommend this pizzeria enough if you have occasion to be in northern Italy!
 

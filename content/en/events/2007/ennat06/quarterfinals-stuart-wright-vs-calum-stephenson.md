@@ -64,7 +64,11 @@ render_recovery:
   - Sacred Foundry
   occurrences: 24
 ---
+<div class="drop-cap">
+
 Siiiiiiiiiiiiiighs… I really wish I'd had to play literally anyone else'
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/b7/86/b786501a9d543f87772015d60f324f95e52b1b60b57701e4234d1001dbda5027.jpg"></div><div><i>Calum Stephenson</i></div></td></tr></tbody></table>
 

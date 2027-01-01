@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 For those of you who know me pretty well, I'm pretty sure that you're laughing a bit as I look at my Preview card this week (and not just because I have a big head). Here it is:
+
+</div>
 
 ![Gleemax](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gleemax)
 

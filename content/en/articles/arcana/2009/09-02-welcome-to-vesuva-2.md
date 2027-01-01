@@ -84,7 +84,11 @@ render_recovery:
   - Isle of Vesuva
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This is Vesuva, illustrated for *Time Spiral* by Zoltan Boros & Gabor Szikszai.
+
+</div>
 
   
 

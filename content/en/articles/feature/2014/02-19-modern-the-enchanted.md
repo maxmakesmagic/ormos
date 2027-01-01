@@ -75,7 +75,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Even though it's only ever been a fringe card, [Zur the Enchanter](https://web.archive.org/web/20140219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zur+the+Enchanter) has always been on my radar. After all, being able to both search your deck for a specific card and put it into play for free has historically been one of the best things you can be doing in **Magic**.
+
+</div>
 
 ![Zur the Enchanter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Zur+the+Enchanter)
 

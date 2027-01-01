@@ -67,7 +67,11 @@ render_recovery: []
 
 * * *
 
+<div class="drop-cap">
+
 Brian Kibler and David Ochoa both have a long history, both in their **Magic** accomplishments as well as working together as teammates. While Kibler is a Hall of Fame member with two Pro Tour victories, Ochoa earned his first Pro Tour Top 8 finish at Pro Tour *Return to Ravnica* last season.
+
+</div>
 
 And it was the second time that both players made an appearance on the leaderboard as one of the top 16 players of the season, earning themselves the right to play in the 2013 **Magic** World Championship on their Pro Points earned after competing in last year's Players Championship.
 

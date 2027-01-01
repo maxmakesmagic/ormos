@@ -211,7 +211,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 When “the past returns,” it isn’t always for a Core Set or for past-matters sets like *Time Spiral*. Reprinted cards may appear to repeat similar themes, but in fact they often serve as a way to highlight how **Magic** themes *change* over time. 
+
+</div>
 
 ![](https://i.ormos.uk/6e/7c/6e7cf08b957c1b7a417db3c533f4c75cb105ffe7cc72df7f06df8fb02760a5eb.jpg)
 

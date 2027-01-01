@@ -84,7 +84,11 @@ archive_source:
   sha256: 98b94674a3a82a568b6a9453735eea5554ee6de7cf0a18d809090f263328eb35
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This is an interesting theme week for a **Magic** web site. On the surface, bluffing has nothing to do with actually playing the game of **Magic**. Any player can win plenty of games without resorting to tricks and traps. Some people even believe bluffing cheapens the game, a viewpoint I’ll address in a bit. To me, and especially in regards to Limited, bluffing is part of the truer form of **Magic**. That’s **Magic** not just as the card game, but as the strategy game. 
+
+</div>
 
 ![Rathi_Trapper](https://i.ormos.uk/74/66/74661c52ab529f751dc2f4875aeb976325b055dc6ee7a914999d227e29d129b3.jpg) Before we go any further into the discourse of where bluffing belongs, let’s define the terms. What precisely *is* setting a trap / laying a bluff / enacting a deception, etc. in regards to the game? While all those terms mean slightly different things, the essence is the same: misinformation. Control of information is powerful in... everything, no less so in **Magic**. It’s through information that your opponent acts, and it’s through your misinformation that your opponent acts in a manner of your choosing. If perpetual Mindslavers don’t sound exciting, than this week might not be for you.
 

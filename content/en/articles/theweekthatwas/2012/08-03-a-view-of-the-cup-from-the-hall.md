@@ -86,7 +86,11 @@ render_recovery: []
 ---
 [![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw206_halloffame_logo.jpg)](https://web.archive.org/web/20120803000000/https://magic.wizards.com/en/node/574031)
 
+<div class="drop-cap">
+
 It really doesn't happen very often. The times when a new top-tier title is added to the **Magic** trophy case are sometimes decades apart. Zak Dolan was the first person to win the World Championships all the way back during the game's infancy in 1994. Just a couple of winters later, the first Pro Tour title went to Michael Loconto in New York. The first Grand Prix trophy rests somewhere in France on Emmanuel Vernay's mantle. The impossibly elfin Olle Rade became the first Player of the Year, with Randy Beuhler taking the first Rookie of the Year title a few years later. Darwin Kastle's likeness is forever commemorated on [Avalanche Riders](https://web.archive.org/web/20120803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avalanche+Riders) for his win at the inaugural Invitational—Darwin was also one-third of the first team to win a three-person-team Pro Tour alongside fellow Hall of Famers Dave Humpherys and Rob Dougherty. William "Huey" Jensen won the first Masters Series at the start of the last decade—or the end of the previous depending on your accountant—but that has been the extent of new events that get tallied when looking at Hall of Fame resumes for well more than ten years.
+
+</div>
 
 That changes in a big way this August, as the Players Championship and World **Magic** Cup will be giving away shiny new trophies just weeks apart. We will be taking a closer look at the former in the next couple of weeks, but the World **Magic** Cup is barreling down on us. I caught up with a pair of players who know a thing or two about Hall of Fame resumes and who are going to be leading their countries' teams into battle August 17-19 in Indianapolis.
 

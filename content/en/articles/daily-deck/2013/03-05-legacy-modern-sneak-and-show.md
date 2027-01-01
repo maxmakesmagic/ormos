@@ -105,7 +105,11 @@ render_recovery:
   - Tropical Island
   occurrences: 40
 ---
+<div class="drop-cap">
+
 I've heard that the best thing you can do for a joke is to explain it, so here goes:
+
+</div>
 
   
 

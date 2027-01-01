@@ -93,7 +93,11 @@ archive_source:
 ---
 ( *Read [Part 1](/en/articles/feature/2013/11-27-building-toward-a-dream-part-1) here* .)
 
+<div class="drop-cap">
+
 My love—
+
+</div>
 
  
 

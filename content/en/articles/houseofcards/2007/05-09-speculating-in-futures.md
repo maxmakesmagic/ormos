@@ -680,7 +680,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome Johnnies, Timmies, Spikes, Melvins, Vorthoses, Reginalds, Archibalds, and/or Jugheads! Phew! That’s a lot of you to keep track of. I’m glad I’m not in marketing. 
+
+</div>
 
 In my civilian life, I happen to like all fictitious **Magic** players equally. When I’m wearing my House of Cards hat, however, I’m obliged to like Johnnies more than others. Many apologies to all you slighted Reggies and Archies out there. If you existed, I would feel your pain.
 

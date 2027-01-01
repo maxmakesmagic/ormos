@@ -112,7 +112,11 @@ render_recovery:
   - Enatu Golem
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Once there was a card called "Soul Net." When creatures went to the graveyard, its controller gained 1 life.
+
+</div>
 
   
 

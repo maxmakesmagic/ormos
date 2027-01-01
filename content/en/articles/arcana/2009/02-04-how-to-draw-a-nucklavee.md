@@ -76,7 +76,11 @@ render_recovery:
   - Nucklavee
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Let's talk about Nucklavee!
+
+</div>
 
 The concept for Nucklavee changed very late in the process. So late, in fact, that Trevor Hairsine had already provided one sketch. And Brady Dommermuth and Doug Beyer needed to convey the new idea quickly and efficiently. The simple solution was to have concept illustrator Richard Whitters dash off a sketch to show Trevor what Doug and Brady were thinking.
 

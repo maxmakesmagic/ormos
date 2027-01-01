@@ -65,7 +65,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Today we begin the roll out for **Magic**'s next set: *Born of the Gods* and with that comes today's reveal of the set's trailer. Embedded below is the English version, but after that you will find links to the translated versions of the video.
+
+</div>
 
   
 

@@ -106,7 +106,11 @@ render_recovery:
   - A card we all can love
   occurrences: 1
 ---
+<div class="drop-cap">
+
 During *Time Spiral* design, Brian Tinsman (who has just recently returned to Wizards of the Coast, hurrah!) led his team, of which I was a member, through an exercise in which we tried to come up with ways to represent various aspects of normal **Magic** through the lenses of past, present, and future that would be the themes of each of the block's three sets. For instance, we divvied up existing keyword into three groups: mechanics that involved replaying spells that you played earlier in the game, like flashback and buyback, were lumped into the "past" grouping, and many of those appear in *Time Spiral*. Mechanics that present forks in the road when played, like split cards, and entwine, were lumped into the "alternate present" grouping, as you could choose from divergent "realities" when deciding how to use the card. Some split cards ended up in *Planar Chaos* along with vanishing, a keyword that creates creatures so short-lived as to exist only in the "present." Mechanics that dealt with the next few turns of the game, like scry, we slated for *Future Sight*; and I hope you're as happy as I am that scry is in fact returning.
+
+</div>
 
 ![Vhati il-Dal and Braids, Conjurer Adept](https://i.ormos.uk/70/73/7073f11912a9cb04379e502e647f1975a401bb14595e4dd0ec8b0d221946f7a5.jpg)
 

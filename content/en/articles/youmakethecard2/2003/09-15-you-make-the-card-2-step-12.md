@@ -92,7 +92,11 @@ render_recovery:
   - editor@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The votes are tallied, and Ron Spencer's illustration #3 won hands down, no contest, by a landslide, and easily to boot.
+
+</div>
 
 The tally:
 

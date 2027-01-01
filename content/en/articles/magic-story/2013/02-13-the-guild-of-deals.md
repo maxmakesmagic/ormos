@@ -78,7 +78,11 @@ archive_source:
 
 [Orzhov Guildgate](https://web.archive.org/web/20130213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orzhov+Guildgate) | Art by [John Avon](https://web.archive.org/web/20130213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22John%20Avon%22%5D)
 
+<div class="drop-cap">
+
 Bosco unlocked the small but thick wooden side door that granted access through the outer wall into the mansion grounds. He passed a pair of guards, paying them each a coin as he made his way to a building assigned to the janitors and groundskeepers. As he pushed open the old, wooden door, he could feel the cold of the stone walls and rubbed his hands together briskly. Bosco was short, thin-lipped, with black hair that seemed even darker against his pale skin. He was in his early twenties and had already worked for the Orzhov for years scrubbing steps, polishing brass, mopping floors. But Bosco had plans. He wouldn't be a mopper for long. He was making connections and would soon make his mark. 
+
+</div>
 
 ![](https://i.ormos.uk/64/3a/643a5a1972a5c7c4e01c865b00fa2499b1e4f0021ea3d43e570dec4a42c5404b.jpg)
 

@@ -64,7 +64,11 @@ render_recovery: []
 
 > *Taking a sip of coffee, you log on to your computer and begin reading your email. You see a couple of messages from Scott Johns and Monty Ashley about updates to **magicthegathering.com** that need to be made. As you begin to work on those, Mark Rosewater swings by your desk with an idea he would like to try out in his next article and wants to know if you can program it for him. Later, Aaron Forsythe calls you into his office to talk about Gatherer and to thank you for the latest Super Cool Web Widget that you deployed last week...*
 
+<div class="drop-cap">
+
 Does this sound like your normal work day? It could.
+
+</div>
 
 ![](https://i.ormos.uk/67/93/679321782974b14314123e33a23cbca838f238a69b5047d3043ac666eed71d1b.jpg)
 

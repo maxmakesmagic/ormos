@@ -208,7 +208,11 @@ render_recovery:
   - Blistercoil Weird
   occurrences: 425
 ---
+<div class="drop-cap">
+
 Welcome to the hungry earth of the Golgari! Don't let the smell of the rot farms keep you away—it can be quite a nice place when we aren't in churning season.
+
+</div>
 
 Of course, it's almost always churning season here. And today, we're going to look at a deck that definitely takes advantage of the season. It's time to get our hands dirty and put our minds into the gutter—with Gutter Grime, that is! 
 

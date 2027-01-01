@@ -60,7 +60,11 @@ archive_source:
   sha256: 1d31e1d86db83d0bdff4df931f2f27d06c26aae1a8552a1447d35c6433e6ce45
 render_recovery: []
 ---
+<div class="drop-cap">
+
 If you're getting antsy to play *Scars of Mirrodin*, then here's good news: the [Launch Parties](https://web.archive.org/web/20100930000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/releases) start this Friday and run the whole weekend!
+
+</div>
 
 Obviously, the main lure is the fun of playing **Magic**. But there's also a special promo card that you get just by showing up and playing! While supplies last, that is.
 

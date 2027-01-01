@@ -52,7 +52,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/fb/e6/fbe60ebb948c0f8f32743e3b73565b4ee0220a2e37fc42a55d9a50c8b6b63a9b.jpg)
 
+<div class="drop-cap">
+
 Happy holidays from **magicthegathering.com**!
+
+</div>
 
 It's that time of year again—a time for family and feasting, for reflection and repose ... and for the only two weeks each year when the Daily MTG staff lets any of those things overshadow the all-consuming goal of bringing you exclusive **Magic** articles, activities, decks, announcements, and inside information every single weekday.
 

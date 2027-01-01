@@ -102,7 +102,11 @@ render_recovery:
   - Helvault
   occurrences: 53
 ---
+<div class="drop-cap">
+
 Welcome to another exciting week of previews here on **DailyMTG.com**! Today's preview card really shows off the depth of design space available for a mechanic like soulbond. Until now, most soulbond creatures strongly encourage their master to create a bond upon entering the battlefield.
+
+</div>
 
 For example, a card like Wolfir Silverheart essentially adds 4 points of hasty power to the table if you already have a creature in play. Tandem Lookout can replace itself if you have a creature that can make its way to your opponent's face unmolested. Silverblade Paladin grants double strike to your two-drop (ideally a Cloistered Youth or Porcelain Legionnaire).
 

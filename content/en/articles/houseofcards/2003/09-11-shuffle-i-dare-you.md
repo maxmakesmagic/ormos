@@ -356,7 +356,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 One of the perks of preview weeks is that I get to write those grandiose paragraphs that always come right before showing off the new card. They paint an historical picture, creating a context that demonstrates how smoothly the new card fits into the **Magic** universe. And they're so, so cheesy. Here comes one now . . .
+
+</div>
 
 Watch me do this with a straight face.
 

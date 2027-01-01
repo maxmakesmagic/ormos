@@ -89,7 +89,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Alex Horley-Orlandelli's **[Martyred Rusalka](https://web.archive.org/web/20060210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Martyred+Rusalka)** from the *Guildpact* set. Enjoy.
+
+</div>
 
   
 

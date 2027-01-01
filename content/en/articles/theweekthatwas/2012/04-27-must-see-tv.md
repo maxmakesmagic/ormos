@@ -84,7 +84,11 @@ render_recovery:
   - Ludevic's Abomination
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Wizards of the Coast made a huge splash at last year's PAX Prime with the dramatic reveal of double-faced cards during the *Innistrad* preview party at the Showbox Theater. It was an exciting moment from an amazing party and would seem impossible to top, but that isn't stopping Wizards from trying. In the days leading up to PAX, the theater will once again be transformed—but this year it will be into a tournament venue to host a concentration of the game's best and brightest playing for more than $100,000 and the title of Player of the Year.
+
+</div>
 
 ![](https://i.ormos.uk/96/79/9679c89b8d9725279cdc41c32c224a0c0a90e02f28a9bad81592997e56e12f3b.jpg) ![](https://i.ormos.uk/12/8c/128c6cad6313219a9482def50a4f64a73b1698f6a79524844226cf86b26c2ec3.png) ![](https://i.ormos.uk/44/47/4447e272404cd40b541f6568cacf366d47a5214fa2f88105bc56ad53a04700a5.png)
 

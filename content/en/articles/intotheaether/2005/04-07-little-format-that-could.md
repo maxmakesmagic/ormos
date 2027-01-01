@@ -79,7 +79,11 @@ render_recovery:
 ---
 ### Vanguard! Putting those Avatars to Work for You
 
+<div class="drop-cap">
+
 Could we have waited any longer to let you in on what Vanguard abilities your avatars are going to have? Well, sure we could have waited but considering Vanguard is rolling out April 28th, time's a-wasting! I'm going to be rolling some of them out each week from now until release day, so make sure to check back to see what you and your opponent's are going to be able to play with. And in the April 28th column I'll even be previewing a brand new avatar that hasn't been released yet!
+
+</div>
 
 We're going to kick this off with the five base avatars that come with ***Magic** Online*, and to whet your deck building appetite, I'm going to present a deck for each one that takes advantage of the Vanguard ability. For those of you who might not be familiar with Vanguard, it was a format available for Arena League play in real life **Magic** tournaments years ago. Each player chose an oversized Vanguard card that adjusted your starting life and hand size up or down, and gave the player some sort of ability that had varying effects on game play. In a way, they were like Enchant Players. The more powerful the effect, often the harder you'd be hit on your starting hand size and beginning life total. And it wouldn't surprise me if they were the inspiration for the “Auction” format at the **Magic** Invitational.
 

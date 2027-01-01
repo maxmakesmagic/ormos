@@ -73,7 +73,11 @@ render_recovery: []
 ---
 ![Scars of Mirrodin](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/features/feature110_logo.jpg)
 
+<div class="drop-cap">
+
 As is our tradition for the Monday after a new set's Prerelease events, today we post the full card list for the latest set right here on the front page of **magicthegathering.com**. Here is the sortable spoiler list for *Scars of Mirrodin* and the complete visual spoiler for the entire set, in each of the ten languages it was printed in! Enjoy! 
+
+</div>
 
 **[Launch the *Scars of Mirrodin* card list](https://web.archive.org/web/20100927000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/cardlist/scarsofmirrodin)** 
 

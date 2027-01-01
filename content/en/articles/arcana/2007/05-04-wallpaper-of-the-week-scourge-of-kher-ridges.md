@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Daren Bader's **Scourge of Kher Ridges** from the *Future Sight* set. Enjoy.
+
+</div>
 
   
 

@@ -89,7 +89,11 @@ render_recovery:
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/57/96/57963f572938a59d31bd4ca0ebe08df4793c01f15253f9e385d75f6f59a956df.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Luis Scott-Vargas faces a difficult match-up in the 'Tezzerator' deck.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 While Elves! might be the talk of the tournament in terms of putting up numbers, the real big winner at the tournament thus far has been a mythic rare blue planeswalker controlled by a small Swede. Kenny Öberg's "Tezzerator" deck romped to the top of the standings and stayed there all weekend. With a great match-up against creature decks, Öberg has to feel that he has been blessed with an ideal Top 8. Turn-two kills are rough work for him, but if the Elves! deck doesn't achieve that heady dream, it is something of an underdog to the artifact-based lockdown of Tezzeret the Seeker.
+
+</div>
 
 Luis Scott-Vargas is all about the turn-two kill. Unlike the other Elves! decks in the Top 8, his version is very single-mindedly aimed at being the combo deck. Weird Harvest over Chord of Calling makes his version slightly faster, though many commentators have suggested that the small amount of extra speed isn't as good as the versatility and consistency of other builds in the Top 8. 
 

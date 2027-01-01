@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 11
 ---
+<div class="drop-cap">
+
 So last weekend was the start of a new Standard Pro Tour Qualifier cycle with *Rise of the Eldrazi*. We also had a couple of big cash tournaments from Star City Games.com and TCGPlayer.com, basically lots of stuff going on, all different kinds of decks winning ...
+
+</div>
 
 ... and barely any Jund.
 

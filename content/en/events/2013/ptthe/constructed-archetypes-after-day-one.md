@@ -51,7 +51,11 @@ archive_source:
   sha256: 11abf7599be8498d1b49b9f86249519418a02330bd6a365ae344aa2f1769e4eb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 One downside with split-format Pro Tours, though it is an amazing skill tester, is that it tends to skew Constructed archetype representation. A deck may appear to be doing well, when it is actually just doing passably and its pilots are completely rocking the draft pods. So, rather than just highlight the Constructed archetypes appearing in Day Two at all, it might be more helpful to see which decks are performing well against the field, regardless of the limited portion of the event.
+
+</div>
 
 Below is a table of all the archetypes that finished with a 5-0 or 4-1 record in the first five Constructed rounds (and one 3-0-2 for good measure). It is compared against the total amount of people playing the archetype. Though this method also has its flaws (for example, if you started 0-3 in draft, you will not face as-stiff competition in the Constructed rounds), it provides a stronger picture of the Constructed field. And the data is quite illuminating.
 

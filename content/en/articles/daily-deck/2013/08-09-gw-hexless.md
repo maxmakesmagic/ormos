@@ -110,7 +110,11 @@ render_recovery:
   - Unflinching Courage
   occurrences: 40
 ---
+<div class="drop-cap">
+
 While doing coverage for the [World **Magic** Cup](/en/events/2013/wmc13/levy-du-soleil-en-france), one of the decklists from the finals caught my eye. I watched Gabor Kocsis demolish France's Yann Guthmann in the UW matchup, and the amount of damage he put together was impressive. 
+
+</div>
 
 The deck looks a lot like a Hexproof deck, except that almost all of the creatures are targetable instead. That may sound worse, but what you get in exchange is a much more consistent deck with much larger creatures. Most of these creatures can win the game by themselves, and the ones that can't pair very well with the finishers.
 

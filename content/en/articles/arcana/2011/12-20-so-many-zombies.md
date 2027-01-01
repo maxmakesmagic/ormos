@@ -86,7 +86,11 @@ render_recovery:
 ---
 *We're taking a two-week holiday break and will be back with new stuff on Monday, January 2, 2012. Until then, please enjoy our favorite Arcanas of 2011. This article originally ran October 10, 2011.* 
 
+<div class="drop-cap">
+
 Here's the art description for Army of the Damned.
+
+</div>
 
   
 

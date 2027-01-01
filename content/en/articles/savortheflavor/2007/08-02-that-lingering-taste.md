@@ -90,7 +90,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/1c/2d/1c2d39245d18518f368db438151f7a4ff0923a77af767666e307e354288bdb16.jpg)
 
+<div class="drop-cap">
+
 Pepto-Bismol. Sharp cheddar. Garlic. They all leave that lingering taste in the mouth. Though they all have their proper uses, they are all worse off for their persistence in hanging around on the tongue.
+
+</div>
 
 **Magic** flavor, however, can have a lingering taste that is a good thing. In fact, Taste the Magic has some flavor that still hangs around even now, after two whole years of serving it up. That's right, folks, last week's article marked the 100th TTM. Whilst out for a long jog the other day I decided to look back on those 100 articles and see which ones seemed to pop out at me as either important or fun or both. I am happy to report that there was a good bunch of them that have "that lingering taste." 
 

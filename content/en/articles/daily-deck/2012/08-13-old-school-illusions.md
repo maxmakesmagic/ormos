@@ -96,7 +96,11 @@ render_recovery:
   - Stitched Drake
   occurrences: 37
 ---
+<div class="drop-cap">
+
 Think back. Back before Restoration Angel and Talrand, Sky Summoner started making the cut into Delver lists. Back before Lingering Souls had people jumping at the gun to splash black in those very same lists. Back before Porcelain Legionnaire was a debate in Delver. Back before white, Moorland Haunt, or Snapcaster Mage were even a consideration for the deck, mostly because they weren't even printed. Back then, the list that would eventually evolve into Delver was mono-blue, and it was known as Illusions.
+
+</div>
 
  ![Phantasmal Image](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Phantasmal%20Image&options=) 
 

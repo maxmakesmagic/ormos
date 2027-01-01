@@ -70,7 +70,11 @@ archive_source:
   sha256: e8d9675a344c2ab3b884c911581feced44c3571917514d1a665ced58dc466731
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last week we introduced you all to the latest You Make The Card: Waste Not. At ![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg) it is aggressively costed and seems to have a lot of people excited at its potential. Along with revealing it's cost we also revealed the final art by Matt Stewart, but at card size you can't really see it.
+
+</div>
 
 Location: A nasty trash heap outside a small settlement  
  Action: We see a RAG MAN, a hunched and withered humanoid figure who appears to be held together by frayed ropes and worn leather straps. The being is standing triumphantly atop a heap of bones, broken armor and weapons, and other less identifiable trash. It is holding up a skull in one hand; the other hand clutches a filthy sack that is bulging with "treasures." A glow of purplish power surrounds the Rag Man and the skull.  

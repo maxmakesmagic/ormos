@@ -71,7 +71,11 @@ archive_source:
   sha256: 85368c62806b41b3207ab01e585c9d3067e52212bd22cc43c1ca964ba66d469c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to the first week of *Conflux* previews! Here at **Magic** Arcana headquarters, we're determined to participate. Why should the columns and feature articles get all the fun?
+
+</div>
 
 Sure, they'll show you exciting cards from the new set. But when it comes time to show you the token cards, that's Arcana's time to shine!
 

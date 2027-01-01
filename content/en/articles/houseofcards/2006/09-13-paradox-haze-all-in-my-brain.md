@@ -845,7 +845,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 It's that time of year again, folks. The leaves are changing colour, a man from Switzerland is winning the U.S. Open, and this here site here is doing card previews for the latest large expansion, in this case, *Time Spiral*. No doubt, many of you are also heading back to school, whether it's college or university, high school, or, judging by some of the mail I've received, reform school.
+
+</div>
 
 I remember my college days quite fondly. Somehow, between sixteen-hour Diablo sessions and illegally downloading eighty bajillion mp3 files, I managed to get all (most) of my assignments completed within four or five days of the deadline. I'm happy to report that things have changed, I've matured, stopped slacking, become a man, and procrastination is no longer a problem for me. Still, couldn't we all use a little extra time? 
 

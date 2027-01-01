@@ -68,7 +68,11 @@ archive_source:
   sha256: be537ef74bed8ee8706c5059ef0650797d7ad8379b56a88b9fb7a9b0759f0ed1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Event Decks are coming out on February 25, 2011, just before [*Mirrodin Besieged*](https://web.archive.org/web/20120229071558/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/mirrodinbesieged/productinfo) Game Day on March 5-6. There are two of them, and they come handsomely packaged like this:
+
+</div>
 
   
 

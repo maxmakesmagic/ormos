@@ -80,7 +80,11 @@ render_recovery:
   - Burning-Tree Shaman
   occurrences: 35
 ---
+<div class="drop-cap">
+
 You can only go so long here in Hawaii without running into a Kird Ape.
+
+</div>
 
 Tiago Chan and his Owling Mine deck has managed avoiding the furry 2/3 for seventeen straight matches, but his luck has finally run out. Sitting across the table from him here in the Pro Tour semifinals is Mark Herberholz and his Gruul beatdown machine. Most people that have followed this emerging metagame know that the Owl deck cannot beat Kird Ape decks, but Chan is willing to try; he has several sideboard slots dedicated against small creatures.
 

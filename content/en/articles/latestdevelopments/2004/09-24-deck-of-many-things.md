@@ -93,7 +93,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Normally when you go to a Prerelease event, you are looking at cards for the first time. Each new cardboard rectangle represents a world of untapped potential, and it is up to you to determine if that potential is worth fulfilling or not.
+
+</div>
 
 Is this card good? Will it work in my deck? Can I figure out a clever way to abuse this?
 

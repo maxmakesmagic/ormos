@@ -68,7 +68,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/cb/7e/cb7e7ac1bd15e6291ddebc6f0047609a0934e0a20377e03fb240b4b1e161d12f.jpg)
 
+<div class="drop-cap">
+
 The Community Team took an early lead, and never looked back at the 2013 **Magic Online** Community Cup – ultimately crushing the Wizards Team 233-201.
+
+</div>
 
 Going into the 2013 **Magic Online** Community Cup, the hopes of the entire **Magic** community rest in the hands of eight talented players: Reid Duke, Melissa DeTora, Michael Jacob, Matthew Watkins, Tom Delia, Kenji Egashira, Jan van der Vegt, and Keya Saleh. Standing in their way was the powerhouse Wizards team made up of Aaron Forsythe, Mike Turian, Dave Humpherys, Worth Wollpert, Alexis Janson, Sam Stoddard, Ryan Spain, Sean Gibbons, and Brian Clinton. The teams battled across *Modern Masters* Draft, Wacky Draft, "Ironroot Chef" Constructed, and Cube Draft to determine the 2013 winner of the Erik "Hamtastic" Friborg Memorial trophy.
 

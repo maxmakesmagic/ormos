@@ -70,7 +70,11 @@ archive_source:
   sha256: 9a46afc3fdb81c10090cdd162bc69c76eed5a38e11878c9257e7081f5aed55f6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 A*dolmen* is a construction of enormous stones, usually with two or more vertical stones supporting another, horizontal stone, like a table.
+
+</div>
 
 [![Dolmen Gate](https://i.ormos.uk/12/7c/127c6f1f84b2952765a76f1877b1fe50e0af5be6add4df41c52b75654d700956.jpg)](https://web.archive.org/web/20071115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dolmen%2BGate) *[Dolmen Gate](https://web.archive.org/web/20071115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dolmen+Gate) art by Richard Sardinha*
 

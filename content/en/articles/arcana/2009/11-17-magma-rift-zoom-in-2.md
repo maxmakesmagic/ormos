@@ -60,7 +60,11 @@ archive_source:
   sha256: 55754add74a7ecb26f0d3729e3e60e11e5249f944e8b7bbf58928ead78ae9800
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You've seen [Magma Rift](https://web.archive.org/web/20091117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Rift), right?
+
+</div>
 
 ![Magma Rift](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magma+Rift)
 

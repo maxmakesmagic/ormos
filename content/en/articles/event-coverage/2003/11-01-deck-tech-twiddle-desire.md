@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![Twiddle](https://i.ormos.uk/1e/40/1e40941196626f24990ad01455fdb94a1b8cd43979f95eeeeff86c44d2974a9f.jpg)
 
+<div class="drop-cap">
+
 It's no secret that every time a new Extended format rolls around, everyone looks to the Japanese to come up with something spectacular. Somehow they always come up with crazy decks, and not only are they crazy, they're actually highly competitive against the metagame.
+
+</div>
 
 As someone who was fairly involved with the testing and preparation for this Pro Tour, I didn't think they could do it again. So many people were working on the format; so many ideas were brought up and dismissed. How could they possibly come up with yet another deck that the rest of the world had missed?
 

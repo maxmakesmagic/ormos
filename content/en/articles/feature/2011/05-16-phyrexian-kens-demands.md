@@ -68,7 +68,11 @@ archive_source:
   sha256: 8d74a0b682885dcd55d8870de15040de75d81f5df90cdbd87a9ea9cffa87aedf
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In the time since I last led a development team soup to nuts—*Shadowmoor*—not only have I learned a metric ton more about the craft, but I've also led a couple design teams (***Magic** 2010* and ***Magic** 2011*), so I've become more sympathetic to the "plight" of the lead designer.
+
+</div>
 
 Truth be told, development has most of the power when it comes to making **Magic** cards. If they want something to exist, it generally will. If they want something to not exist, it won't. If they want something to be better, it gets better. And so on.
 

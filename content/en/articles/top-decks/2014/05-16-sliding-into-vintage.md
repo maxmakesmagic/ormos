@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Today, I've got a preview card from *Vintage Masters* to show you, and with it comes a trip back through memory lane. This particular card has a special place in my heart, because it's at least partially responsible for getting me into competitive **Magic** to begin with. First, here's the card, in all its tricky glory:
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/td/2014/Astralslide.jpg)
 

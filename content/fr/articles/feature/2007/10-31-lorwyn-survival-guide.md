@@ -145,7 +145,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Bienvenue dans le *Guide de survie dans Lorwyn* [\*](#footnote1), une nouvelle publication dans notre célèbre collection des *Guides de survie* consacrés aux voyages interplanaires. La plupart des arpenteurs penseront que Lorwyn est un peu loin des sentiers battus, mais la visite en vaut réellement le détour. Avec un peu de recherches et de préparation, et en suivant les itinéraires conseillés, une excursion dans l'idyllique Lorwyn peut se révéler être une des expériences les plus gratifiantes et révélatrices de votre carrière d'arpenteur. Ce guide vous aidera à reconnaître les paysages, les légendes et les types de sorcellerie que vous êtes susceptible de rencontrer pendant votre voyage dans Lorwyn.
+
+</div>
 
 **Comment s'y rendre**
 

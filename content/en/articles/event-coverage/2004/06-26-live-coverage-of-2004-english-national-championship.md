@@ -43,7 +43,11 @@ archive_source:
   sha256: 4b0534b73daace6b02e7037fa119777602aa0545f2065fa8cd305a23f80ab208
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Regular readers of this site should already be familiar with Scot Wills who writes the Limited Information Column every Monday. Although down on draft table 9 with a mixture of players on 2-1 and 1-2 Scott's table is really tough. Seven of the eight players have previously played a pro tour with the remaining player, Gideon Moss having been a Wizards employee for 5 years thus limiting his chances of qualifying.
+
+</div>
 
 The table reads 
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: 62d7e697a37bc027b001d68145192ff716c83b50a1bcb68413355072eb5a8aa7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Do you like Commander? When a new release rolls around do you scour the cards, consider the possibilities, and plot your next 99-high deck development? Does a seemingly innocuous card excite you in ways that make your friends concerned for your health? (Or, for that matter, *theirs*?)
+
+</div>
 
 If you suffer from some, or all, of these symptoms, today's Serious Fun might be right for you. I have it [on good authority from one Dr. Gustafson](https://twitter.com/#!/psgreader/status/159303086450544641) that weekly doses can cure all your excitement ills.
 

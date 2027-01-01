@@ -782,7 +782,11 @@ render_recovery:
 ---
 ### I can look in my mailbag too
 
+<div class="drop-cap">
+
 What’s the latest fad sweeping the nation? Full-contact Christmas shopping? No. Taking a broom and *actually* sweeping the nation? No. Being nice to people? NO!!! It’s writing me mail! All the suave and debonair kids are doing it. And today I’m going to share some Do’s and Don’ts on how to participate in the second-most exciting thing you can do on your computer. (The first-most exciting thing being skysurfing while websurfing on a wi-fi laptop.) Rosewater’s not the only one who can do a mailbag column. I figure what’s good for the Mark is good for the suave and debonair Mark.
+
+</div>
 
 ### DO: Send in cool decks!
 

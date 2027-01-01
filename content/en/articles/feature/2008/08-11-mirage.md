@@ -95,7 +95,11 @@ The *Mirage* expansion, originally released in 1996, is a limited, 350 all-new, 
 *   [![Night Terrors](https://i.ormos.uk/87/1a/871aacaad9ba701f8e6342f2237bca91008289550686b7b06fcc07d7aee28fbc.jpg)Night Terrors](https://web.archive.org/web/20080811000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_mirage_themedeck#deck3 "Click to view 'Night Terrors'.")
 *   [![Ride Like the Wind](https://i.ormos.uk/68/ff/68ff568412c6231bcab8180ba1f9d754bbcd7e24f98018617139a2edec536ce5.jpg)Ride Like the Wind](https://web.archive.org/web/20080811000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_mirage_themedeck#deck4 "Click to view 'Ride Like the Wind'.")
 
+<div class="drop-cap">
+
 M**irage is back!**
+
+</div>
 
 Welcome to Jamuraa, a land steeped in magical traditions that have existed for millennia. The northwest of the huge continent of Jamuraa is occupied by three nations: the militaristic kingdom of the Zhalfirins, the religious state of Femeref, and the trading province of the Suq'Ata empire.
 

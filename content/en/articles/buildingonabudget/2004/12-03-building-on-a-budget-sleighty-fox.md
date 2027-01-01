@@ -364,7 +364,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Sleight of Mind" src="https://i.ormos.uk/3e/4a/3e4ad8b5efad070160a7906a4d72ee7f299ab0f5b02c512565efe70a48014d8d.jpg"></a></figure>
 
+<div class="drop-cap">
+
 Once upon a time, in a land far, far away, there was a deck. This deck wasn’t like all the other decks. It was special. It did things that all the other decks wanted to do, but were not allowed. This deck broke all the rules. It was a rebel. It had an adoring public. For throwback week, I wanted to bring an old school deck back to life in this new format with *Champions of Kamigawa*. I found my subject when reminiscing about the decks of the past, and stumbling on a deck that just broke all the rules. You could say it re-wrote the book. In fact, it was probably the only Blue/White aggro archetype of its time.
+
+</div>
 
 Sleight Knight.
 

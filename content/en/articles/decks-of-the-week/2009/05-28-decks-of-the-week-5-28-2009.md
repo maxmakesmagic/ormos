@@ -70,7 +70,11 @@ archive_source:
   sha256: 1e4da5f1ef1ed92f65085f2539cd0dfdcc910d526d067b39e2f087c062290df4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 So many deck lists, so little time! Joel Calafell is the Grand Prix–Barcelona champion, and he did it in the Standard format with his take on Cascade Swans. We've also got PTQs, Regionals, and of course the latest and greatest from the world of **Magic Online**. Make sure to check out all the hottest tech, be it in Standard, *Shards of Alara* Block Constructed, **Magic Online** Classic, or more!
+
+</div>
 
 Enjoy...
 

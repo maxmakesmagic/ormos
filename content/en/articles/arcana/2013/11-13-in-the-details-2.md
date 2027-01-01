@@ -60,7 +60,11 @@ archive_source:
   sha256: 76760e03cf96c7e5214fdb5416af5715421fe3426f6394cfa8e7a596425adc89
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hopefully you've been paying attention to *Theros*! Below are five details from *Theros* cards. Can you identify what cards they come from?
+
+</div>
 
 <table><tbody><tr><td><a href="#">&#10;								<img alt="" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/arc1363_hint1.jpg"></a></td>&#10;						<td><a href="#">&#10;								<img alt="" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/arc1363_hint2.jpg"></a></td>&#10;						<td><a href="#">&#10;								<img alt="" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/arc1363_hint3.jpg"></a></td>&#10;						<td><a href="#">&#10;								<img alt="" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/arc1363_hint4.jpg"></a></td>&#10;						<td><a href="#">&#10;								<img alt="" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/arc1363_hint5.jpg"></a></td>&#10;					</tr></tbody></table>
 

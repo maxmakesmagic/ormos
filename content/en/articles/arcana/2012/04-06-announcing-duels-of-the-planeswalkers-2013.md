@@ -76,7 +76,11 @@ archive_source:
   sha256: 29df13c2f8af2d2d4f5739dcd6a2f621e02d3a3bd821b57a75c82152a68cda17
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As you may already be aware, PAX East is about to happen. It might even be happening right now, depending on when you read this! And that means we finally get to announce something we're pretty excited about: **Duels of the Planeswalkers 2013**.
+
+</div>
 
 ![Duels of the Planeswalkers 2013](https://i.ormos.uk/bf/de/bfdea03299d57e802dcaa6e84c6f658e1e6b22a02a4026cfe31216a03f48e5a5.jpg)
 

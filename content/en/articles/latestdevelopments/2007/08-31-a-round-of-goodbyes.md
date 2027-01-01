@@ -84,7 +84,11 @@ archive_source:
   sha256: 0a7d449e90b333ebd6530a26fd58916eda340200853ec0e32447ed8fe4276456
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In less than two weeks, previews for *Lorwyn* will begin in earnest (to take nothing away from our [planeswalker rollout](https://web.archive.org/web/20070831000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/planeswalkers/home)—definitely worth a look if you haven't checked it out yet). The talk of new sets is always the most exciting time of year, the big set that comes out each fall being the most exciting because it takes us to a new place from the standpoint of flavor and gameplay mechanics. *Lorwyn* will not disappoint on either front.
+
+</div>
 
 But with each new block entering the Standard environments, we have to say goodbye to some things. The stuff that is leaving is often overshadowed (and rightfully so) by the new stuff coming in. But the outgoing deserves one last moment in the sun, so to that end I'm dedicating this article to a whole bunch of things worthy of saying goodbye to.
 

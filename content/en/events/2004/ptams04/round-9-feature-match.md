@@ -85,7 +85,13 @@ render_recovery:
   - Arc-Slogger
   occurrences: 42
 ---
-![](https://i.ormos.uk/02/5c/025c8e9c6177232c87f576a07ab6baa6a609563582e6a4fbeabd5a2cdda6c983.jpg) While shuffling up for their match, Anton Jonsson (currently 9-0) and former Clown Prince of Magic Osyp Lebedowicz shared a story about how Kamiel Cornelissen took a card from Nicolai Herzog during the draft.
+![](https://i.ormos.uk/02/5c/025c8e9c6177232c87f576a07ab6baa6a609563582e6a4fbeabd5a2cdda6c983.jpg)
+
+<div class="drop-cap">
+
+While shuffling up for their match, Anton Jonsson (currently 9-0) and former Clown Prince of Magic Osyp Lebedowicz shared a story about how Kamiel Cornelissen took a card from Nicolai Herzog during the draft.
+
+</div>
 
 "Herzog got this look and just slammed down an Awe Strike and stared at Kamiel. Kamiel had this look on his face like he was five and had just stolen cookies from the cookie jar." - Osyp Lebedowicz
 

@@ -66,7 +66,13 @@ render_recovery:
   - Duplicant
   occurrences: 16
 ---
-![](https://i.ormos.uk/f1/7e/f17ea1ecdf67217efb3fb8211537b6b6b9cee01b6ec8f11ea23ba6fb5ad5cb9d.jpg) Both players come into this round with perfect 6-0 records and are already sure of a place in tomorrow's competition. Mario is playing the Italian Elf and Nail deck and Bas is running the Dutch Goblin deck; a real battle between countries.
+![](https://i.ormos.uk/f1/7e/f17ea1ecdf67217efb3fb8211537b6b6b9cee01b6ec8f11ea23ba6fb5ad5cb9d.jpg)
+
+<div class="drop-cap">
+
+Both players come into this round with perfect 6-0 records and are already sure of a place in tomorrow's competition. Mario is playing the Italian Elf and Nail deck and Bas is running the Dutch Goblin deck; a real battle between countries.
+
+</div>
 
 ### Game 1
 

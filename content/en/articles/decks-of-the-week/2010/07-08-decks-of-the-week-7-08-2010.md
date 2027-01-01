@@ -67,7 +67,11 @@ archive_source:
   sha256: 3d04209e1677bf794dc9c997ef7360071e81e949f475f7c781977f8c1711c898
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Japan staked an early claim as the favorite in the 2010 World Team Championship by putting together one of the most fearsome National Teams in recent memory last weekend at the [Japan National Championship](https://web.archive.org/web/20100708000000/https://magic.wizards.com/en/events/coverage/mori-defeats-ikeda-japan-title-0). Led by 2005 World Champion Katsuhiro Mori, the Japan National Team also includes Tsuyoshi Ikeda (and his 307 lifetime Pro Points) and Shou Tagomori. You can see Top 8 deck lists, top Standard deck lists, undefeated Booster Draft deck lists, and winning Standard Grinder deck lists below. National Championship coverage resumes July 24-25 with Canada, France, and Australia Nationals, when ***Magic** 2011* joins the Standard environment!
+
+</div>
 
 *   **Japan National Championship (Standard and Booster Draft)**
 

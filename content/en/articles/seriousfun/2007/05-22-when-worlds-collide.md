@@ -76,7 +76,11 @@ archive_source:
   sha256: 77390bb7e936d944b50a8b93e59ac5c5c0d5d27310f80ba37a9082e75615e83b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last Tuesday, worlds collided at La Casa Ferrett, causing a significant shakeup in the way our group plays **Magic**. In fact, the nature of *this very column* may change because of what happened.... That fateful, stormy night.
+
+</div>
 
 HUGE CHANGES! FILM AT 11! CATS AND DOGS LIVING TOGETHER! OH, THE HUMANITY!
 

@@ -73,7 +73,11 @@ render_recovery:
   - Whispersilk Cloak
   occurrences: 21
 ---
+<div class="drop-cap">
+
 Aaron is a new player who only started at the *Mirrodin* prerelease, Where as Tom is an old hand having made top8 in this event two years ago. Coverage of Tom's draft can be found [here](/en/events/2004/ennat04/live-coverage-of-2004-english-national-championship-72)
+
+</div>
 
 ### Game 1
 

@@ -75,7 +75,11 @@ archive_source:
   sha256: 480eb6f8da95df2c14b9f0c16fcf188e57f417f846af201c2c4601e306ef7fa2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Once upon a time there was a card called [Survival of the Fittest](https://web.archive.org/web/20100701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Survival+of+the+Fittest). [Survival of the Fittest](https://web.archive.org/web/20100701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Survival+of+the+Fittest) was extremely good. It wasn't so much a "problem" as a barrier. Survival made up one of the walls of the healthy metagame ... not as powerful as [Necropotence](https://web.archive.org/web/20100701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence), not as savage as [Jackal Pup](https://web.archive.org/web/20100701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jackal+Pup) or one of the combo decks, but layered like almost no other card. [Survival of the Fittest](https://web.archive.org/web/20100701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Survival+of+the+Fittest) decks were among the most diverse and uniquely tuned in the history of competitive Constructed **Magic**.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/td/td97_survival.jpg)
 

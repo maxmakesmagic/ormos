@@ -49,7 +49,11 @@ archive_source:
   template: drupal
   sha256: 88b0ed8ff339309aab97a170a635473a1e1580bfad85e722a02a193767246816
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Peter Mohrbacher's Mogis, God of Slaughter from *Born of the Gods*. Enjoy. 
+
+</div>
 
   
 

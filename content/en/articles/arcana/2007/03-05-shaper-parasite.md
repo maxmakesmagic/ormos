@@ -71,7 +71,11 @@ archive_source:
   sha256: bc8cdc24084f9f9fb43f0e2496df74d0a7544c361890b848cd14c3833ad6b2e0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Blue has a theme of shapeshifting in *Planar Chaos*, as you can see from cards like [Erratic Mutation](https://web.archive.org/web/20070305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erratic+Mutation), [Aquamorph Entity](https://web.archive.org/web/20070305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquamorph+Entity), and Pongify. Another example is [Shaper Parasite](https://web.archive.org/web/20070305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shaper+Parasite). Although it’s actually an Illusion, its power/toughness-modifying abilities are often used to “shapeshift” a creature right into the graveyard.
+
+</div>
 
 Like many blue morph creatures, the art of [Shaper Parasite](https://web.archive.org/web/20070305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shaper+Parasite) depicts a bizarre creature bursting from its spiderlike [morph shell](/en/articles/arcana/2006/10-24-hidden-morph-spiders). You may not have noticed, however, that the body of [Shaper Parasite](https://web.archive.org/web/20070305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shaper+Parasite) is actually *composed* of morph crawler legs. Near its head, the legs become clawlike appendages. Creepy!
 

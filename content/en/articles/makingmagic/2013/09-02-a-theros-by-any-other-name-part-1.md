@@ -92,7 +92,11 @@ archive_source:
   sha256: 79fb93e4ec9086a159b80674e2ec50434074e99a89a538704f252dda79c598bd
 display_title: A <i>Theros</i> By Any Other Name, Part 1
 ---
+<div class="drop-cap">
+
 Welcome to the first *Theros* Preview Week! I finally get to talk about the design of *Theros*. I was very proud when I handed off this set sixteen months ago and the fact that I've had to wait so long to be able to talk about it with all of you has been torture. Gladly, today is the day where I get to share with you the origin story of one of my favorite sets I've ever designed. And don't worry, I have a saucy preview card to show off as well. 
+
+</div>
 
 In The Beginning 
 

@@ -71,7 +71,11 @@ archive_source:
   sha256: 67fed566966365f5d41ed8311f38c070cf5e34f0e81bfe65cbc4ba46c35ccf6a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Ryan Yee's lunar [Paraselene](https://web.archive.org/web/20111028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paraselene), from [*Innistrad*](https://web.archive.org/web/20111028000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/innistrad). Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

@@ -82,7 +82,11 @@ render_recovery:
   - Soltari Priest
   occurrences: 58
 ---
+<div class="drop-cap">
+
 Going into the final round, there is quite a tussle for the final few spots in the Top 8. While there are some players that are locks for Sunday play, the same cannot be said for Paulo Carvalho and Christian Flaaten with just one match to go. 
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/3d/07/3d0752df4ed1a4a498dc7b5210297a1c6074b8bf01895b9b9f5e1020d77e37b9.jpg">&#10;      </div>&#10;      <div>&#10;        <i>A spot in the Top 8 sat in the balance.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

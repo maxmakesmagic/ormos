@@ -79,7 +79,11 @@ render_recovery:
 
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/td/td41_cross1.jpg)  
 
+<div class="drop-cap">
+
 The record-breaking Grand Prix in Seattle [this past weekend](https://web.archive.org/web/20090604000000/https://magic.wizards.com/en/events/coverage/massicard-masters-mulligan-madness) showed a very different Top 8 than [the previous week's](https://web.archive.org/web/20090604000000/https://magic.wizards.com/en/events/coverage/calafell-cascades-victory). Brazilian standout Paulo Vitor Damo Da Rosa ran back-to-back Grand Prix Top 8s, but this time with essentially the opposite deck from his Cascade Swans that was so successful in Barcelona. Luis Scott-Vargas also thought better of [Bloodbraid Elf](https://web.archive.org/web/20090604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf)-into-[Seismic Assault](https://web.archive.org/web/20090604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seismic+Assault), and this time was rewarded with what has become an almost expected level of success for him.
+
+</div>
 
 ![](https://i.ormos.uk/fd/fb/fdfb52e64aa093bdf5614143d8d830421f457274a910a0cb3e94fde91c76e8b9.jpg)  
 

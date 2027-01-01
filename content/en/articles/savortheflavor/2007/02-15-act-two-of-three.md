@@ -266,7 +266,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Most of the visual interest in *Planar Chaos* comes from how the set "springboards" from its predecessor, *Time Spiral*. We'll have a look at what was set up in *Time Spiral*, and how *Planar Chaos* picks up the torch and trots it from the past to the alternate present with visual cues, graphic design and artist selection.
+
+</div>
 
 Let's start with an over-the-shoulder glance back at *Time Spiral* and its visual cues for specific mechanics. We haven't really allocated a venue to talk about the visual treatments for split second or suspend within the block, so now is as good a time as any as we work toward our new cue for vanishing.
 

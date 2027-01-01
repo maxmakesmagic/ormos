@@ -68,7 +68,11 @@ archive_source:
   sha256: cf18a41a2ad73cffad941682771f1b56100ce22277c9cd5f658f9cc520553493
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome back to "On the Mirrodin Site," where we show off highlights from the [Mirrodin Site](https://web.archive.org/web/20140223104428/http://www.wizards.com/magic/mirrodin/). For months, Mirran and Phyrexian characters have been providing [field reports](https://web.archive.org/web/20140223104428/http://www.wizards.com/magic/mirrodin/#blogs) about the progress of the war. This week, we're going to share the entire story from one of the reports: Ria of Bladehold.
+
+</div>
 
 ![](https://i.ormos.uk/3f/56/3f566973734bfbbc02339e0bd2745d6f8384404f7bf4a250e4cdca52842f5b9d.jpg)  
 

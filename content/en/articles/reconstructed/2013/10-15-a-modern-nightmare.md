@@ -90,7 +90,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Today's deck is a nightmare. Or rather, it can make plenty of nightmares. Or rather... well, we'll get there in a second. You'll see. 
+
+</div>
 
 Taking a week off of Standard thanks to [the Pro Tour](/en/events/2013/ptths13/dezani-proclaims-allez-les-bleus-at-pro-tour) providing plenty of innovations of its own, this week's submissions were for Modern—and, more specifically, Modern with a featured card from *Theros*! Several interesting decks were sent in: an Elemental tribal deck featuring [Master of Waves](https://web.archive.org/web/20131015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves), Ordeals with graft creatures, Enchantress, and plenty more. (Don't miss the honorable mentions at the end of this article to see several of them!) 
 

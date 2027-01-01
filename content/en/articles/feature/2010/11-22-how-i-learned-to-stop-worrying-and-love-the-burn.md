@@ -68,7 +68,11 @@ archive_source:
   sha256: 9a6157abc28f0dfdb96e98a72fa301385816229f7543030716284805617804ab
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This is the third article I've written for this here web site since I've been a Wizard of the Coast. The first was a reflection on gaming as a catalyst for [personal fulfillment](/en/articles/feature/2009/11-02-got-there); the second, a discussion of how product design can [foster connections](/en/articles/feature/2010/10-04-elspeth-vs-tezzeret) between people. Or something like that. I don't really remember. This article deals with the far more substantive subject of setting things on fire.
+
+</div>
 
 I like setting things on fire.
 

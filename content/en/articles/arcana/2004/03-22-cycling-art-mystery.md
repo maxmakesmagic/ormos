@@ -109,7 +109,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Scott M. Fischer illustrated a cycle of cycling cards (that's right, a group of related cards, each of which bears the cycling ability) that all featured a similar woman in the art.
+
+</div>
 
   
 

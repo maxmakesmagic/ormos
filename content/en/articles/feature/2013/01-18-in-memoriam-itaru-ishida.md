@@ -288,7 +288,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Itaru Ishida, one of Japan's most well-known players of **Magic: The Gathering**, passed away on January 13 at the age of thirty-three. Followers of social media have likely seen the comments of shock and lament from players around the world, as well as from personages connected with the game, regarding Ishida's sudden death. Here, I would like to take a moment to look back at the career of this remarkable player. 
+
+</div>
 
 Born in 1979, Itaru Ishida was in his teens when **Magic** first appeared. Already possessed of a gamer's temperament before he encountered trading card games, Ishida was quickly entranced by the genre and began to play regularly with his friends, who would end up sharing his lifelong commitment to the game. Ishida fast became a fixture in the domestic tournament scene, and soon established his reputation as the "Strongest High Schooler" in Japan by traveling abroad multiple times to play in the highest level of competition **Magic** has to offer, the Pro Tour. Eventually signing a sponsorship contract with the card shop Future Bee, Ishida became Japan's first true professional card-game player. Ishida was one of the pioneers of **Magic** in Japan, but he was never one to rest on his laurels. In his thirty-three years, he accumulated a series of achievements that people twice his age would have trouble boasting of: seventeen Grand Prix Top 8s, including two wins; a 2nd-place finish at a Pro Tour; two 2nd-place finishes in the Masters Series; and thirteen consecutive appearances in the Japan National Championship, a record that still stands as of this writing. 
 

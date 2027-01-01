@@ -87,7 +87,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Most games of **Magic** are skewed to one of the following struggles: a race, or a duel of attrition. 
+
+</div>
 
 In a race, I am trying to implement my plan (my combo, my 20 points of damage, my lock, my unstoppable creature, whatever), before you get yours. In an attrition game, we are trading threats and answers (your [Grizzly Bears](https://web.archive.org/web/20070317000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzly+Bears), my [Shock](https://web.archive.org/web/20070317000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock); my [Stupor](https://web.archive.org/web/20070317000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stupor), your [Mana Leak](https://web.archive.org/web/20070317000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak); your [Disintegrate](https://web.archive.org/web/20070317000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disintegrate), my [Healing Salve](https://web.archive.org/web/20070317000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Healing+Salve)) down to the point where one of us is pretty powerless (often because all of our threats have been killed and we don’t have a good way to find new ones) and the other is left to sail smoothly. 
 

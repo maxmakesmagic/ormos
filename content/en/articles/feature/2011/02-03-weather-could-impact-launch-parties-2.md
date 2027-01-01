@@ -60,7 +60,11 @@ archive_source:
   sha256: 28b1481b7f85790c8db387cddd5b13c076320d0b695df3850075fe510470e998
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As you may already be aware, much of the United States is currently underneath tons of snow and ice. Unfortunately, this includes a part of the United States where our warehouse is located. The *Mirrodin Besieged* Launch Parties are scheduled for this weekend, so here's what you should do:
+
+</div>
 
 > 1) Check to see whether it's safe to leave your home.  
 >  2) Check to see if your local game store is going to be open.  

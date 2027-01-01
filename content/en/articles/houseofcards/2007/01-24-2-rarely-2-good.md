@@ -814,7 +814,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hello and welcome to the **Magic**: The Gathering wordcast. I'm your host, Chris Millar. On today's show, we're going to open up our binders and yank out the jank. Then we're going to put said jank right into our decks. Be warned! This process is not for the faint of heart. In order to find out how to best use a card, in order to separate the hidden gems from the cards that should just stay hidden, you have to be bold. You need to risk embarrassment, and to do that you need guts. You need what I have recently dubbed "jank confidence." Because how will you know if a card is as bad (or as good) as people say if you don't play it?
+
+</div>
 
 ### Wurmcalling to the Faraway Towns
 

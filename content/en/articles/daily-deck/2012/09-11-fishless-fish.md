@@ -95,7 +95,11 @@ render_recovery:
   - Surgical Extraction
   occurrences: 32
 ---
+<div class="drop-cap">
+
 If you were to ask casual Legacy players what defines the format, I am sure you would get a diverse set of answers, but most of them would involve the epic feel of the format. They would chant about the turn-one-win decks and tell stories of the deck that never had to play a land but won anyway. They would tell of the forty-three-land deck and the deck that puts a 15/15 into play on turn two. There are a lot of crazy things in the format, and you would hear about them. But what you would likely never hear about is a deck that just wins with 1/1s...
+
+</div>
 
  ![Jace's Phantasm](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Jace%27s%20Phantasm&options=) 
 

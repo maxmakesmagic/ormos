@@ -230,7 +230,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The mortals of the plane of Kamigawa are at war with its kami -- and there are kami everywhere and in everything! That's of course bad for Kamigawa's mortals, but good for you: it means there are more **spirit-involving casual combos** for your next deck (even though [Combo Week](/en/articles/feature/2004/09-27-magicthegathering-combos-champions-of-kamigawa-edition) is over).
+
+</div>
 
 <figure class="card-frame"><a><img alt="He Who Hungers" src="https://i.ormos.uk/53/78/5378e7cea81b7c7a258f9ccf65349b09e0fd3d5eeccadb26ac1b3c98a14fa8ee.jpg"></a></figure>
 

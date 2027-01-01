@@ -74,7 +74,11 @@ render_recovery:
     card text.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Those of you who have read my columns for some time understand I don't believe “politics” has much of a useful role in multiplayer **Magic**. Put another way, I don't believe wheeling and dealing, forging explicit alliances, or currying favor makes for a particularly fun or effective multiplayer strategy.
+
+</div>
 
 “No politics in multiplayer!” I've cried out periodically, to a chorus of applause (and the occasional, ill-informed jeer). From the feedback I've received over the years, I believe most casual players agree: striking bargains and cutting deals doesn't seem to work as effectively as playing strong threats and backing them up with instant-speed spells and abilities to punish any transgressors. Together over the years, we've forged quite a consensus – perhaps even a community within a community – dare I say, maybe even a family?
 

@@ -78,7 +78,11 @@ archive_source:
   sha256: f8213dfad89db9bdc624ed99339da7e5938fbc449723c4af446ac8e8259d8883
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Each Ravnica Block guild has a legendary guild leader (e.g. [Razia, Boros Archangel](https://web.archive.org/web/20060427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razia%2C+Boros+Archangel), [Ghost Council of Orzhova](https://web.archive.org/web/20060427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Council+of+Orzhova)) and a legendary "guild champion" (e.g. [Agrus Kos, Wojek Veteran](https://web.archive.org/web/20060427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agrus+Kos%2C+Wojek+Veteran), [Teysa, Orzhov Scion](https://web.archive.org/web/20060427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teysa%2C+Orzhov+Scion)). Each "champion" has abilities that combine well with one color of its guild, and combines even better with cards of both colors. The Rakdos guild champion follows suit here:
+
+</div>
 
 ![Lyzolda, the Blood Witch](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lyzolda%2C+the+Blood+Witch)
 

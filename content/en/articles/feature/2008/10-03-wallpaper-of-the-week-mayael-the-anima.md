@@ -60,7 +60,11 @@ archive_source:
   sha256: 8e01fb462fd3da45157abb788f6faee80134eeeb8f64c82abf88a2be860895f8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Jason Chan's **Mayael the Anima** from the *Shards of Alara* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/ef/b6/efb62dae45aebe20a0af2e739fe75c523cb6a7a39bc3f2c2b531580f1f2751ec.jpg)
 

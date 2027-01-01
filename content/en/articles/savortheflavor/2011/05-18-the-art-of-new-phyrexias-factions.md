@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: fb09b0d42c21002c8ccd5c57053a5cbfcbeb0c5a8eb7e761a587ab6e7586e5cd
 ---
+<div class="drop-cap">
+
 Phyrexia has a home plane once more, and their triumph played out in true Phyrexian style: it infected a world, it grew and evolved within its host, and then it metastasized into victory. All the boxes are checked, the ballpoint ichor-etchers are clicked, and the flesh-and-metal clipboards are put away. Operation Turn Mirrodin into New Phyrexia is now concluded. There's cake in the conference room.
+
+</div>
 
 ![](https://i.ormos.uk/f2/03/f203f5e073a56cf13c729420a2255c7ca42d562d9117f4be6508f2bb7e088b44.jpg)  
 

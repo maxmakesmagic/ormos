@@ -46,7 +46,11 @@ archive_source:
   sha256: 5fe2b4aa0acc28bbd82e08edd2a2f8879536b34fa4f8bc7862cb469e5c81407e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The 2007 **Magic: The Gathering** World Championships have just gotten under way with 387competitors representing 61 countries, the largest World Championship on record. First up for competition is the Standard format which has been shaken up quite a bit since a number of control decks took the top honors at the recent Grand Prix–Krakow. Will Sonic Boom and Blue-White Pickles return to take the top slots at the World Championships? We've got five rounds before we'll know for certain, but a quick check with the dealers revealed plenty of blue cards still in stock. The best sellers? Said one dealer "If it's uncommon and in *Coldsnap*, we're out."
+
+</div>
 
 ![](https://i.ormos.uk/36/19/3619a65ce099e73282ec4c85a8a7b1a7a0cad8405ffd6e1ecb5969957ae6bf38.jpg)*The parade of national champions.*
 

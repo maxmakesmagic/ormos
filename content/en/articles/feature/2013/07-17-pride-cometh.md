@@ -76,7 +76,11 @@ archive_source:
   sha256: e48eaa1de3d3b101bcecfca27f74922ea71d19717b2b441c48b90ee977830d07
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Skrikkle wanted grubs.
+
+</div>
 
 Dried skrill slime was fine enough, but there came a time when a *real* goblin needed grub meat to satisfy him, and Skrikkle was at that point.
 

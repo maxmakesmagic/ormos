@@ -81,7 +81,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I*nnistrad* hits the shelves on Friday and will be Standard legal for the weekend. Diving headfirst into a new format requires a lot of trial and error. Many well-known deckbuilders will write columns, but initial lists will be rough and unrefined. Today, I'd like to present to you what I believe to be one of the best decks in the new Standard.
+
+</div>
 
 A new format is often difficult to build for. Fresh control decks are bound to have their numbers wrong when they don't know the questions they need to be answering. Getting as aggressive as possible is one of the most common strategies amongst deckbuilders tackling a new format. Today, I would like to share one of the best aggro decks for post-rotation Standard.
 

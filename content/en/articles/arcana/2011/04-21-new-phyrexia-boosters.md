@@ -70,7 +70,11 @@ archive_source:
   sha256: a3ef3246b040d271089b8fd1c8435e61d02e60f384d94931b8b7d7ded35fe4f2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Imagine that it's the future. Not too far in the future. Maybe only a few short weeks. And you're in your local game store. That doesn't seem too implausible so far, right? Great. So you're in a game store and you look around. And you see this:
+
+</div>
 
 ![](https://i.ormos.uk/0b/ba/0bba2c41e0ab8b20f5ca9d197f896dfa3d5738ca91495254d4e934f664b988c9.jpg)  
 

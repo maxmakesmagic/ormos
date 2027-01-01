@@ -76,7 +76,11 @@ archive_source:
   sha256: 426d306970218626adfa32d98738f4b46ebc800407f1c4b12061b6e58b03791c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 R*eturn to Ravnica* preview season is underway! If you want to stay on top of all of the new cards as they're previewed, then you should make sure to bookmark the *Return to Ravnica* [Card Image Gallery](https://web.archive.org/web/20120905000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/returntoravnica/cig). There are already a few dozen cards for you to look at (including Jace, Architect of Thought) and there will be new ones going up every weekday for the next two weeks—so take a look now, and check back regularly to stay up to date!
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/li/li211_1_1tcnb03fd6.jpg)  
 

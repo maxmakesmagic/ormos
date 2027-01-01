@@ -52,7 +52,11 @@ archive_source:
   sha256: 389381fea1e9cdb5a0119fac267ffe83dec82ae277e2e81424479c094eadb9b9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Devotion to blue paid off for [Pro Tour *Theros*](https://web.archive.org/web/20131018000000/https://magic.wizards.com/en/events/coverage/dezani-proclaims-allez-les-bleus-pro-tour) winner Jérémy Dezani. Congratulations Jérémy, and also Team Revolution, which had *three* players in the Top 8! Wow! Pro Tour decks are already having an influence on the Standard format, so keep abreast of that and of *Theros* Limited (this season's PTQ format) with the decklists linked to below! Speaking of PTQs, find one near you with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#bog)! Good luck; have fun!
+
+</div>
 
 *   **Pro Tour *Theros* (Standard)**
     *   [Top 8 Decklists](/en/articles/event-coverage/2013/10-12-top-8-decks-of-pro-tour-theros)

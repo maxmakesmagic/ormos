@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Last week, I experimented with a [Faithless Looting](https://web.archive.org/web/20120404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faithless+Looting) deck in Modern. You can find [last week's column here](/en/articles/buildingonabudget/2012/03-28-from-the-grave). A lot of readers were interested in the deck and asked if I would continue working on it for another week. I decided to put some more time into it to see if I could make it tournament ready.
+
+</div>
 
 Let's start by taking a look at where the deck was last week.
 

@@ -79,7 +79,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 [Two weeks ago](/en/articles/youmakethecard3/2005/01-25-you-make-the-card-3-step-1-card-art) we asked you to select the art for the third You Make the Card. And you did. The winner was this piece of art, created by Rebekah Lynn Osario, which received 3726 votes.
+
+</div>
 
 ![YMTC3 piece #5 by Rebekah Lynn Osario](https://i.ormos.uk/18/fd/18fd3ca2856eb4f13a80fa9c40705bddf80389aa0828d9bb1df0bdc8d122fff0.jpg)  
 *Art by Rebekah Lynn Osario*

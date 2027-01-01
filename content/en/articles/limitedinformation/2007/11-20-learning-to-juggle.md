@@ -597,7 +597,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Almost all the decks I see in *Lorwyn* draft right now are normally colour-associated tribal decks. If you're Merfolk, you tend to be blue-white, Giants and you're white-red, Goblins and you're black-red, etc. Almost all the decks end up looking like carbon copies of each other once you've worked out which commons to value highly and which you need to succeed with each archetype. This seems pretty narrow, so what room do we have to play with when you're bored of decks that continually look the same, with a different rare or one less duplicate common? Well, I've been having some success with multicolour decks. 
+
+</div>
 
 <figure class="card-frame"><a><img alt="Fertile Ground" src="https://i.ormos.uk/84/15/84153b0e30ad71683b0c5d7254be4b879578132545e5bc876208f76fd119d010.jpg"></a></figure>
 

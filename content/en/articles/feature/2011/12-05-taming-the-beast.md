@@ -73,7 +73,11 @@ render_recovery: []
   
 ![](https://i.ormos.uk/bd/75/bd7526d4106774f263017f6e63ea33aeef49ea1927d3c0276e201d1924dd6c91.jpg)
 
+<div class="drop-cap">
+
 **Magic: The Gathering** is a lot like life: the only constant is change, and change is what keeps things challenging. Just when you thought you'd mastered the basic set, *Ice Age* introduced cantrips and cumulative upkeep. After your deck design caught up to those innovations, *Mirage* added flanking and phasing. And, now that you've gotten every ounce out of those new wrinkles, you have to figure out *Tempest*'s shadow, slivers, licids, and buyback.
+
+</div>
 
 *Ice Age*, *Mirage*, and *Tempest* are three large expansions designed to stand on their own in the **Magic** universe, and three huge beasts that changed the nature of the game. These standalone expansions tested the mettle of **Magic**'s designers in their pursuit of the ideal **Magic** environment. Let's take a look behind the scenes at how these beasts were tamed.
 

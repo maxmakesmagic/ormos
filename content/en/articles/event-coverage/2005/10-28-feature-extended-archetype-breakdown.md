@@ -95,7 +95,11 @@ render_recovery: []
 | U/W Control | 1 |
 | B/W/g Control | 1 |
 
+<div class="drop-cap">
+
 Welcome to the new Extended, where diversity - at least for the moment - looks just like the old Extended. As expected, Affinity, Goblins, and The Rock make up about a third of the metagame. Of course, that leaves two thirds of the field that is playing something interesting and possibly unheard of before Friday.
+
+</div>
 
 ![Mind's Desire](https://i.ormos.uk/f0/fd/f0fd23eddee6bc4d278684a12318d83a029317a68b9948b4e7c2e8ec533d412d.jpg)
 

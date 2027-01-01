@@ -59,7 +59,11 @@ archive_source:
   sha256: ec22185d7ada2a57ca1e907028fe5c6104ed1ee9ec1600a87ffc7fc0184afd54
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to Wallpaper of the Week! It's Fuse Week and we have something special for you! The Facebook header combines both sides of [Ryan Barger](https://web.archive.org/web/20130508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Ryan+Barger%22%5D)'s [Protect & Serve](https://web.archive.org/web/20130508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Protect+%26+Serve).
+
+</div>
 
 We also have a set of wallpapers for each side of the card! Use one, the other, or both! No mana required! If you have two monitors you can enjoy a truly fused experience by putting one on each monitor!
 

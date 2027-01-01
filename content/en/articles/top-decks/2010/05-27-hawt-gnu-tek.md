@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 9
 ---
+<div class="drop-cap">
+
 A few years ago my friend (and fellow columnist on this site) Steve Sadin designed a great and innovative new deck. It was only superficially a red-green beat-down deck. Most decks of that sort at that time played with cards like [Treetop Village](https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village) and [Kird Ape](https://web.archive.org/web/20100527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape); but Steve worked at and honed his deck to the point that it almost didn't resemble other red-green beat-down decks at all.
+
+</div>
 
 ![](https://i.ormos.uk/6d/a8/6da8c1e9dca589544c86b81945e69d66c5b1985bdb927644adfe3e89ef682416.jpg)  
 

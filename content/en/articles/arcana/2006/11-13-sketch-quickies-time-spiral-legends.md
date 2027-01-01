@@ -78,7 +78,11 @@ archive_source:
   sha256: e232cea2e0a64c115b05a3669178d4478b1c2ea8643c4ace873e6b8e2f3359d0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Dominaria's problematic past-present planar pollution has swept legendary creatures onto the scene from the depths of antiquity. All this week we'll learn more about these legends of *Time Spiral* and how they came to be. Today we look at sketches of the art of some of these historical stowaways, and their transition from sketch to final form.
+
+</div>
 
 Mouse over each sketch to see it change into its final *Time Spiral* art.
 

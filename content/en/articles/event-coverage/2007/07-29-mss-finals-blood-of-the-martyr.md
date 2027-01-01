@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ## Greg Poverelli vs. Peter Montalbano
 
+<div class="drop-cap">
+
 This one's for all the marbles-272 players turned out for a chance at $100,000 worth of scholarship money, and we're down to two.
+
+</div>
 
 This is the classic archetypical matchup. Aggro vs. control. [Mountain](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s vs. [Island](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)s. You know the story. At the end of this best-of-three series, the MSS champion will be named and the scholarship money will be given out.
 

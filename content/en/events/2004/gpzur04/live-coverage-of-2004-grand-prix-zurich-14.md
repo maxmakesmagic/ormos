@@ -75,7 +75,13 @@ render_recovery:
   - Duplicant
   occurrences: 29
 ---
-![](https://i.ormos.uk/b5/a1/b5a1f19c8bf28478c80633ce1db333876bd5a9beffef19c885e80a6db4b96734.jpg) The byes are over. The Pro Tour big names finally get to shuffle up their decks. To start things off the always silent Mattias against the always loud Andre Mueller.
+![](https://i.ormos.uk/b5/a1/b5a1f19c8bf28478c80633ce1db333876bd5a9beffef19c885e80a6db4b96734.jpg)
+
+<div class="drop-cap">
+
+The byes are over. The Pro Tour big names finally get to shuffle up their decks. To start things off the always silent Mattias against the always loud Andre Mueller.
+
+</div>
 
 ### Game 1
 

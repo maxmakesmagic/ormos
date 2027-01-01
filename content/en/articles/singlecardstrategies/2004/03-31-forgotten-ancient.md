@@ -72,7 +72,11 @@ archive_source:
   sha256: 9fadb773e0223c06eca7898a4e199352a28f0074e8290c0ad866fe0c60ef0d86
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I ended [last week's article](/en/articles/singlecardstrategies/2004/03-24-echoing-truth) asking people to let me know what cards they would like to see covered. One of the nice things about asking for feedback from your readers is that sometimes they surprise you. Since this column began, the biggest surprise I've received so far was about the [Sundering Titan](https://web.archive.org/web/20040331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sundering+Titan) Challenge. After reading the forums and my e-mails, I had expected that most people were unexcited by the Challenge. That's what it seemed from what I was reading. Instead, an overwhelming amount of you voted positively in *favor* of future Challenges.
+
+</div>
 
 The surprise this week is that a lot of you seem to want to talk about cards that have been out for a while already. At the end of this column, I'll find out exactly *how* far back people want to go. As for this week, I got a few suggestions that I really liked, but Adam Fulton was the first to suggest one of my personal favorites, [Forgotten Ancient](https://web.archive.org/web/20040331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgotten+Ancient). I'm always more predisposed to write an article about a card I've tried very hard to use, and Mr. Babycakes is just such a card.
 

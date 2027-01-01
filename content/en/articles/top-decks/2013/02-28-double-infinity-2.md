@@ -238,7 +238,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 This past weekend set yet another huge record breaker for **Magic**: The Gathering. In Charlotte, NC, we had not only the biggest North American Grand Prix of all time, not just the biggest Grand Prix,... but the biggest **Magic** event ever. [Grand Prix Charlotte](/en/events/2013/gpcha13/skarrens-skarrg-rampage-in-charlotte)—some might say the Grandest Prix—was... Not Constructed. 
+
+</div>
 
 Luckily—and this is truly amazing—at the same time that the largest **Magic** event of all time was raging, a pretty significant Standard Grand Prix was going on in [Quebec City](/en/events/2013/gpque13/turn-three-take-fourteen-christiansen-mauls-quebec-city), up north. The Top 8 there was pretty exciting... and also pretty surprising. 
 

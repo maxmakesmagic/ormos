@@ -76,7 +76,11 @@ render_recovery:
   - Cabal Therapy
   occurrences: 33
 ---
+<div class="drop-cap">
+
 Osyp Lebedowicz took time away from doing live webcast coverage to sit down and chat about the final matchup between Pierre Canali and Shuhei Nakamura. Lebedowicz recently won Grand Prix-Orlando with Affinity, which. Canali played to the top of the standings. Canali was now one match away from starting off the 2005 season with a victory in Pro Tour-Columbus.
+
+</div>
 
 ![Rishadan Port](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Rishadan%20Port&options=)
 

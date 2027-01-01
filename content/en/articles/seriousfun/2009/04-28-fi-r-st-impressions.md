@@ -155,7 +155,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/a9/c8/a9c8c3835235d655422399c0038de50b3cd6c095eda22bbfd01f36c1c3b5891c.jpg)
 
+<div class="drop-cap">
+
 Greetings from the past!
+
+</div>
 
 I suppose I always write you from the past, in a way—since it takes time to put an article up—but it's usually not quite as noticeable. See, you got the chance to experience *Alara Reborn* for the first time at the Prerelease a few days ago, and the [full Visual Spoiler](https://web.archive.org/web/20130702140852/https://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/alarareborn/spoiler) went up on the site yesterday. But I'm writing this from last Thursday, when all of those wonderful things had yet to happen.
 

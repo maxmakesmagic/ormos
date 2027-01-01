@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 First of all, thanks for the flood of e-mails I received wishing me congratulations on my impending daughter. She's not here yet, at least at the time of me submitting this article. Since the due date was last Thursday, though, it figures to be soon. Expect lots of sleep-deprived babbling from me in the coming months.
+
+</div>
 
 Now, back to the final installment of my [Blood Clock](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Clock) deck evolution. You all had a bunch of great suggestions on the Message Boards, many of which lined up exactly with my own thinking on the deck. I think some of what I do today will be a surprise, but I'm happy to see that it won't be as surprising as I had originally feared.
 

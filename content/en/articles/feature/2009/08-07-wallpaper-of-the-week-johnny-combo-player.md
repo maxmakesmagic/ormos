@@ -60,7 +60,11 @@ archive_source:
   sha256: aeccb9b22bc97268402a1157fe27da5a3dab7ea44cc0ee0cef2a710d98ca3968
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's Johnny Week, so this week's desktop wallpaper features Kensuke Okabayashi's [Johnny, Combo Player](https://web.archive.org/web/20090807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Johnny%2C+Combo+Player) art from *Unhinged*. Enjoy.
+
+</div>
 
 ![Johnny, Combo Player](https://i.ormos.uk/4c/63/4c6393a1622dfb4e76c58a5007d49f93e9a6b9b75d03b590d791cfcf3dc8cce3.jpg)
 

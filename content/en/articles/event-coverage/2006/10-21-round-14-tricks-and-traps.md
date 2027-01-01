@@ -43,7 +43,11 @@ archive_source:
   sha256: 537572e641cb36a1c8a5d86da409cace8a28ce4ca2ced152012262d801d238bb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We're nearing the end of the road now. Both of these players are in spitting distance of the Top 8. Wins here and in the last round will place one competitor squarely in Sunday territory. Before dreams of Day Three glory, these two Japanese masters needed to duel.
+
+</div>
 
 ### Game 1
 

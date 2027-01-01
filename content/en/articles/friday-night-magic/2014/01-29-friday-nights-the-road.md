@@ -64,7 +64,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Kathleen and the LoadingReadyRun crew prepare for the *Born of the Gods* Prerelease. Will Kathleen’s unique strategy pay off in the end? Will others bend to her suggestion? 
+
+</div>
 
   
 

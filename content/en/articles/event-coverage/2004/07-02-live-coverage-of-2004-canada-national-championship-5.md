@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/19/2d/192dd0c9affa406ecc81c81d2e64cbb9127333a3bf5208a6f2a4154a206123c0.jpg)
 
+<div class="drop-cap">
+
 Milton's Boyd Hardie is probably best known as "that guy who took his shirt off". Two years ago in this very venue, Hardie won a make-or-break match to put him in the Top 8, and in celebration bared his ample carriage. All photographic evidence was destroyed. Today he's at 2-2 and staring down Gab Tsang, once one of Canada's best, who now wears a goatee, possibly because he is evil. Hardie is with a five-color special loaded with goodies (two Bringers!), and Tsang is a more traditional green-black.
+
+</div>
 
 Hardie kicked off with [Skullclamp](https://web.archive.org/web/20040702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp) and then [Thermal Navigator](https://web.archive.org/web/20040702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thermal+Navigator), which Tsang wasted no time in dispatching with [Echoing Decay](https://web.archive.org/web/20040702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Decay). Tsang started to hit with [Clockwork Condor](https://web.archive.org/web/20040702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clockwork+Condor). Hardie busted out [Auriok Salvagers](https://web.archive.org/web/20040702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auriok+Salvagers). Tsang made a 2/2 [Suntouched Myr](https://web.archive.org/web/20040702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suntouched+Myr) and noticed a suspicious pile of gold coins on the table.
 

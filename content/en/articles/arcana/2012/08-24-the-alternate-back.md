@@ -70,7 +70,11 @@ archive_source:
   sha256: 521843ad2a0fc59a71f1a1b4458537e58eb8f5d5663d5e6a9e87b35d9d33cc36
 render_recovery: []
 ---
+<div class="drop-cap">
+
 What does this screenshot tell you?
+
+</div>
 
 ![](https://i.ormos.uk/76/30/76303644cfc4a5f249f0ad26b3039e15e5a3fff4c61fa597475af13a0566c685.jpg)  
 

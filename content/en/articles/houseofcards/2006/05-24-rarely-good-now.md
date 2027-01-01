@@ -1010,7 +1010,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Before I get going, I'd like to say that I'm a Canadian. It may not be obvious to those of you outside of my increasingly exclusive inner-circle, but I am. Ted knows, because my articles are etched into fresh sheets of birch veneer and bound in hockey-tape. I'm sure they're hell to edit, but it's the way I've been taught to write, so tough-noogies. 
+
+</div>
 
 So even though I can't tell the difference between a South African Cape Hyrax and a North American beaver, I assure you that I still bleed maple syrup. (Don't worry, though, I'm seeing a doctor about it later this week). Like a true Canuck, I like beer, and flannel, and I wear a toque and long-johns six months of the year. I like sports where part of the referee's job is to “repair ice” and shovel teeth off the playing surface.
 

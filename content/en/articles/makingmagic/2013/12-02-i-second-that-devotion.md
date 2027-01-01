@@ -83,7 +83,11 @@ archive_source:
   template: contentful
   sha256: d0bff24bbfc1102b29b755f6fe9bdeda7b0807b3ca5f3bfb55c4d4c1d2366ac9
 ---
+<div class="drop-cap">
+
 Welcome to Devotion Week. This week, we'll be talking all about the devotion mechanic from *Theros* block. By the time you finish this article you will know a lot about the devotion mechanic. How it came to be. How it got to print. How it came to see print again but with a new name and flavor. Devotion (kind of formerly known as chroma)—this is your life.
+
+</div>
 
 *Fifth Dawn* of a Mechanic
 

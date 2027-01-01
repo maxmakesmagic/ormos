@@ -255,7 +255,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Blazing Archon" src="https://i.ormos.uk/14/b3/14b342392e83b5fa8a5d369654cb0f9d12e84e87de1895f484d03829ded896ef.jpg"></a></figure>
 
+<div class="drop-cap">
+
 Tempo week is a nice beginning, but the concept of time management is a constant theme in the Limited arena. Many, many articles will be devoted to the intricacies of the time and card advantage that entails Tempo. Therefore, this week is going to be some broad strokes as an introduction to the concept. By that I mean my concept of Tempo of course; it's a philosophy that seems to have a very many definitions and applications. Some people have trouble defining the term at all, like my main man Justice Potter Stewart when he said (mostly), *“I shall not attempt to define \[tempo\], but I shall know it when I see it”*.
+
+</div>
 
 I'm sure many people remember Tempo's first incarnation in literature. Samuel 17:49, where David laid Goliath out with a sling. Goliath was a mighty…something, but plucky David out-maneuvered his enemy to a victory. Power isn't everything in **Magic** either. If it was, Blazing Archon would be a first pick instead of the 7-9th spot it (correctly) finds itself. Blazing Archon is certainly a powerful card, but who has the time? For that matter, what is time in **Magic**? So many questions! If I'm allowed to step on the purview of the Similac Guild, I have a formula:
 

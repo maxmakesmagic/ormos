@@ -158,7 +158,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Sam Gomersall is fresh off of a Grand Prix victory in *Ravnica* Limited, but will freely admit to you that Constructed is not where his strengths lie. He's hoping that the last three weeks spent having fun (and testing) in the sun here in Hawaii will change his luck and result in a stellar finish. He's looking to his Zoo deck sporting maindeck Flames of the Blood Hand to do it for him.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/ad/a0/ada00f4144e5f931e52ad29991935b18a14bc8031da9f9fe20102953ba81218d.jpg"><br><i>Gomersall's Zoo faced off against Goodman's black-white Attrition</i></td></tr></tbody></table>
 

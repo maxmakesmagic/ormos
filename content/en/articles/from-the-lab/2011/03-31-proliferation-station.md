@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab. It's Thursday, so that's a given. Or is it? Technically, despite our past experiences of From the Lab showing up on Thursdays, the statement "All Thursdays contain a From the Lab column" is an induction, rather than a deduction (meaning it's theoretically possible that next Thursday won't have one). This is obviously the gateway to common philosophical conundrums, such as "How do I know the sun will rise tomorrow?"
+
+</div>
 
 A weird start to the column, maybe, but **Magic** has a fair layer of philosophy nestled in a kooshy spot of its infinity. I'm sure of it. Or I'm crazy. Speaking of crazy things, let's talk proliferate! ...Yes, again.
 

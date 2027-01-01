@@ -86,7 +86,11 @@ render_recovery:
 ---
 ![Birds of Paradise](https://i.ormos.uk/5c/90/5c90d93173a2203519d1e580204bee7e1f35c36846100b6947f08f302b2004eb.jpg)
 
+<div class="drop-cap">
+
 I recently stopped by the Trading Post on ***Magic** Online* and browsed around for [Birds of Paradise](https://web.archive.org/web/20050613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise). I had expected them to be expensive, but I hadn't expected most people to sell them for nineteen tickets apiece. For a set of four, that totals a whopping *seventy-six* tickets. You could buy two and a half [Nate Heiss decks](/en/authors/nateheiss) for that price! In paper **Magic**, the cost isn't terribly far behind.
+
+</div>
 
 Which is all to say that [Birds of Paradise](https://web.archive.org/web/20050613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) is not a “budget” card. I am going to assume that most deckbuilders on a budget have access to either zero or possibly one Birds in their collection, and I'm also going to assume that this is a point of some frustration. After all, the thing is just a stupid 0/1, incapable of winning a game on its own. What's the big deal, and, more importantly: Why can't you afford any to find out?!?
 

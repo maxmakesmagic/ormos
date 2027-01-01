@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
+<div class="drop-cap">
+
 Normally I would write some kind of an opening paragraph, maybe make some kind of clever comments, but this week we have roughly DI deck lists to look at, including not just some wild new strategies but exciting M10 takes on some established designs ... and *DI* of them. All of that, plus my Hall of Fame ballot. 
+
+</div>
 
 Can you see how I wouldn't have the time or inclination to waste on an opening paragraph (or two)?
 

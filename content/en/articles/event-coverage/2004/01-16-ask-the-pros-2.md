@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![Lumengrid Warden](https://i.ormos.uk/8e/6c/8e6c12eafa68d00b64398ca926993430bdd22c43076dd278b82e7d57e769e460.jpg)
 
+<div class="drop-cap">
+
 Over the past few years, every Magic block has forced players to think about the game in a different way, especially when it comes to Limited and drafting. In Invasion, any number of colors was viable, in *Odyssey* the last two packs were heavily weighted towards specific colors, and *Onslaught* had morph and emphasis on tribes. Since this is the first Pro Tour to feature *Mirrodin* Limited, it's interesting to see what the Pros have to say about the new format after getting a feel for it at the highest level of competition.
+
+</div>
 
 Bob Maher- "I don't necessarily have enough knowledge on it to make an educated guess, but I don't like it much. There's certainly a lot of skill involved because there's a lot of quirky picks for each decktype, but I'm so looking forward to when they're going back to typical drafts, when they're all not just artifacts or morphs; when if someone doesn't draft correctly they end up with three colors and it's a bad thing. There can be themes, as long as they're color specific. It makes the drafts a lot more skill based."
 

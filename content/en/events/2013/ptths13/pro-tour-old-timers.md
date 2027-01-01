@@ -58,7 +58,11 @@ render_recovery:
   - Meddling Mage
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Yesterday morning, 428 players sat down for Round 1 of Pro Tour **Theros**, the latest event in a long line of tournaments going back all the way to February of 1996. That's right, the Pro Tour has been going for more than seventeen years, and what's even more crazy is how several people have stuck around for all those years, playing both then and now. 
+
+</div>
 
 ![](http://www.wizards.com/mtg/images/daily/events/ptths13/pikula.jpg) 
 

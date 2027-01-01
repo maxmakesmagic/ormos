@@ -154,7 +154,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to Japan Week! This week we'll be exploring the impact that **Magic** has had on Japan and the impact Japan has had on **Magic**. This is a quirky topic for a design column so I thought it best to reply with a quirky column. This week is the story about my first trip to Japan. (Don't worry, **Magic's** involved, I swear.) Please don't wait for some big message to this column because there isn't one. Just a little story to tell you some things about me, about **Magic**, and about a little country called Japan. 
+
+</div>
 
 ### “Hey Mark, How'd You Like A Free Trip To Japan?”
 

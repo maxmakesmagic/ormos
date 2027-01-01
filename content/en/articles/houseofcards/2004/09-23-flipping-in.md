@@ -687,7 +687,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 I'm going to do something this week that I've never done before: I'm going to pick up where Mark Rosewater left off. Despite the widespread rumors that Rosewater and I loathe each other (he perceives me as a threat; I resent his cult status; he hates that I'm funnier than him; I just can't help it), nothing could be further from the truth. Well, I suppose “The Earth has secretly been invaded by a two-inch tall race of Venusians that burrow into the brains of everyone with the middle name Louis” is further from the truth. (Whew. That should get the heat off.) But Rosewater and I are pals. So, just to be clear:
+
+</div>
 
 *   I did NOT run over Mark Rosewater's dog. That yippy little poodle flew about twenty feet after I rammed into it, but it absolutely never went under my car.
 *   Mark does NOT keep a voodoo doll of me in his desk. Mark is a practitioner of Santeria, not voodoo.

@@ -108,7 +108,11 @@ render_recovery:
   - Krark's Thumb
   occurrences: 21
 ---
+<div class="drop-cap">
+
 The *Mirrodin* design team spent a lot of time early on debating some very theoretical issues about the nature of artifacts. What sorts of things do artifacts do and how do they fit into the rest of the **Magic** game? What makes them special and what makes them fun? Mark Rosewater has already begun sharing some of these conversations with you and I'm sure we'll talk more about them over the coming months, but one issue that seems particularly relevant to artifact creature week has to do with color-affiliated artifacts.
+
+</div>
 
 *Mirrodin* has a bunch of artifact creatures that get better or more useful if you happen to have access to the right color of mana. I'm talking about cards like Soldier Replica, Bosh, Pewter Golem, and Copper Myr.
 

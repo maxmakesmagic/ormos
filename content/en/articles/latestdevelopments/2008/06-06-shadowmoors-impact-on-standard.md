@@ -735,7 +735,11 @@ render_recovery:
 
 (For more details about the recent changes to the [Vintage restricted list](https://web.archive.org/web/20080605001139/http://www.wizards.com/default.asp?x=dci/announce/dci20080602a), please see the end of this article, featuring guest star developer Mike Turian.)
 
+<div class="drop-cap">
+
 Like *Iron Man* and the new *Indiana Jones*, *Shadowmoor* made its Hollywood debut last month, rotating into Standard just in time for inclusion in the Standard-format [Pro Tour–Hollywood](/en/events/2008/pthol08/gindy-puts-name-in-lights). That means the Pro Tour was our first taste of *Shadowmoor* in Standard. Some 371 brave warriors began Day 1 of the Pro Tour, cutting down to the 123 best-performing players for Day 2. To make the cut to Day 2, you have to get significantly more wins than losses, playing against the best in the world, so your deck has got to be good. 
+
+</div>
 
 So I've got a quick quiz: name one red card from *Shadowmoor* that made Day 2. Can you think of one? Once you have your answer, click here to see if you're right. 
 

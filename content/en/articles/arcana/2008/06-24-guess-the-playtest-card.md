@@ -78,7 +78,11 @@ render_recovery:
   - Click to see!
   occurrences: 8
 ---
+<div class="drop-cap">
+
 Today we're doing something pretty straightforward. Here are an assortment of playtest cards from various points in **Magic**'s history. Can you guess what real card each of them turned into?
+
+</div>
 
 Click on a card to see its real-life version.
 

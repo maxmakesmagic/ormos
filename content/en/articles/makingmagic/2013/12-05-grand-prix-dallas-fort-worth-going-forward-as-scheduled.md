@@ -60,7 +60,11 @@ archive_source:
   sha256: 5975f524818f829abe1385aaf9df0910a6f3b42df4589a44a66cbc3d75dc27f6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Legion Events, the organizer for Grand Prix Dallas/Fort Worth, has reiterated that the Grand Prix will continue as scheduled this weekend, despite concerns of the inclement weather hitting the Dallas region.
+
+</div>
 
 Up-to-date information is available on [Legion Events's website](http://legionevents.com/2013/12/04/gp-dfw-the-weather-and-you/). Wizards of the Coast encourages players to monitor this site for information. 
 

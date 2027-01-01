@@ -71,7 +71,11 @@ archive_source:
   sha256: d4ae650b68b5845318fccfb58cf3b440e3d88c77a353175cd9a286774e0c9f8d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Jason Felix's [All Is Dust](https://web.archive.org/web/20101008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=All+Is+Dust) artwork from *[Rise of the Eldrazi](https://web.archive.org/web/20101008000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/riseoftheeldrazi)*. Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

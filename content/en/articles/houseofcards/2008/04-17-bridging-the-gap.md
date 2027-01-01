@@ -945,7 +945,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hi, all. We're in a bit of a no-man's-land, you and I. I'm sad to say that I don't have a preview card to show you this fine Thursday. And with *Lorwyn* block shrinking in the rearview mirror and our arrival in *Shadowmoor* still days away, I'm not sure whether I should take a spin around the new block or satisfy the completist in me and finish exploring some of the still-underappreciated cards from the old one. On the one hand, *Shadowmoor* has only been partially spoiled (usually not the best time to go on a deckbuilding spree with a set), but on the other hand, my usual deck laboratory, **Magic Online** has gone darker than the storybook world of *Lorwyn*. So, after much thought, I decided to do a bit of both.
+
+</div>
 
 ### Through the Twinning Glass
 

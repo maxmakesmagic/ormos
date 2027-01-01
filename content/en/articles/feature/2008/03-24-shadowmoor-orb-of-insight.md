@@ -76,7 +76,13 @@ archive_source:
   sha256: fce90675757d9a7267c146940f0bbcf4bffb9a15125a74c14b685568956d5d40
 render_recovery: []
 ---
-![Shadowmoor Orb of Insight](https://i.ormos.uk/cc/8a/cc8a5d6f3d634e1b11f16710061ddc93796284708030e54317043e0a2ef20fbf.jpg) After more than a year away, the Orb of Insight is back! For those that have never had the chance to use it, you type in a word (or number) and the Orb tells you how many times that word appears on *Shadowmoor* cards. It doesn't count flavor text but you *can* enter numbers and mana abbreviations to try and figure out mana costs and activation costs, including hybrid mana. (For example, you can enter b/r to search for ![Black or Red Mana](http://www.wizards.com/images/Symbols/Symbol_BR_mana.gif).) 
+![Shadowmoor Orb of Insight](https://i.ormos.uk/cc/8a/cc8a5d6f3d634e1b11f16710061ddc93796284708030e54317043e0a2ef20fbf.jpg)
+
+<div class="drop-cap">
+
+After more than a year away, the Orb of Insight is back! For those that have never had the chance to use it, you type in a word (or number) and the Orb tells you how many times that word appears on *Shadowmoor* cards. It doesn't count flavor text but you *can* enter numbers and mana abbreviations to try and figure out mana costs and activation costs, including hybrid mana. (For example, you can enter b/r to search for ![Black or Red Mana](http://www.wizards.com/images/Symbols/Symbol_BR_mana.gif).)
+
+</div>
 
 In theory, if you entered every single word in the English language, plus the words and mana costs in **Magic**, you could put together every single word in the set! Except there are probably some **Magic**-specific words that appear in *Shadowmoor* for the first time, so you'll probably want to enter in every possible string of letters, just to be safe. And then it should be a simple task to arrange all those words into the names, types, and rules boxes of every card in the set! If you hurry, you might even finish before the [Prerelease Event](/en/articles/event-coverage/undated/magic-the-gathering-prereleases-3)!
 

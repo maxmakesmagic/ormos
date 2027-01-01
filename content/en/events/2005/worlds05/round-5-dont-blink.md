@@ -74,7 +74,11 @@ render_recovery:
   - Ink-Eyes, Servant of Oni
   occurrences: 24
 ---
+<div class="drop-cap">
+
 Though both are established pros at this point, these two have never played each other before, not counting an intentional draw in Mexico City. Both players are 3-1, so the winner from this match will be in excellent position going into the final round of the day.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/77/81/7781da415732228902024729e294b7dea3f7eb53ed30c3601435192f4629d062.jpg"></div><div><i>Fabiano and Nuijten in the Feature Match pit.</i></div></td></tr></tbody></table>
 

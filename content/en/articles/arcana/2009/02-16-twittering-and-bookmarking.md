@@ -70,7 +70,11 @@ archive_source:
   sha256: c20257a5cf69dbcb0c8793254759a3de05474cdbb8757a6046dcabb1e14f2483
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let's pretend for a moment that you're looking at an article on magicthegathering.com. To make it easy, we'll pretend that you're reading an Arcana. Like this one. That should be pretty easy.
+
+</div>
 
 Well, if you were to move your eyes up and to the right a bit, you might notice something that looks like this:
 

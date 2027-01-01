@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 275d3c52e1fd3675bba48b7a1709808ac2543e9b779372e5c45d3cef51196e0b
 ---
+<div class="drop-cap">
+
 Next Monday is the release date for *Masters Edition IV*, a **Magic Online**-only set built only from pre-*Mirage* cards and cards from *Portal* and Starter sets. Primarily, *Masters Edition IV* cards come from Limited Edition Beta, *Arabian Nights*, and *Antiquities*. The set is a trip back in time, made entirely of cards built before modern development, but condensed into a set that is meant for drafting and meets modern standards of Limited play.
+
+</div>
 
 ![](https://i.ormos.uk/76/ad/76ad05c3a7953d998207c2d6d53af9687cd78ed8742f445442c78ddeec395362.jpg)  
 

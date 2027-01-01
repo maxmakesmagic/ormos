@@ -79,7 +79,11 @@ archive_source:
   sha256: 2c7693f5badbc4526348d7000575683af5efd25dde2643989b1a891ec47a83b0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Interested in *Future Sight* spoilers? Here's one: [Dakkon Blackblade](https://web.archive.org/web/20070416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dakkon+Blackblade)*loses* the famous soul-sucking sword, the one whose name he took as his own. 
+
+</div>
 
 ![Dakkon Blackblade](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dakkon+Blackblade)
 

@@ -84,7 +84,11 @@ archive_source:
   sha256: 810210ba66911fb7cf9975695ad2bf6439522513a843bb93023f4a08f64cdedc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Today's article came from an interesting place. I have a preview card to show off from the upcoming *Commander* (2013 Edition) and while looking at it to figure out what I wanted to say about it, I got an idea for a column. The column, though, has nothing to do with *Commander* (2013 Edition). The card just got me thinking about a topic that I've been meaning to write about for years.
+
+</div>
 
 So, I'm going to start by showing you the card and then I'm going to veer off in what I hope is an interesting direction. Note that two weeks from now is Commander Week, and I promise, during that article, I'll talk about the design of *Commander* (2013 Edition) and introduce you to the design team. Without any further ado, let's get to the preview card.
 

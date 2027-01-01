@@ -89,7 +89,11 @@ render_recovery:
   - Earthquake
   occurrences: 19
 ---
+<div class="drop-cap">
+
 The greatest ways to play are built to last. 
+
+</div>
 
   
   

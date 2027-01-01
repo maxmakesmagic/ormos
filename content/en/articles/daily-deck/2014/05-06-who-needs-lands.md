@@ -102,7 +102,11 @@ render_recovery:
   - Unmask
   occurrences: 27
 ---
+<div class="drop-cap">
+
 One of the great things about Legacy is that the limits of **Magic** are often pushed to its extremes. This dredge deck is an example of this—it has no lands or other mana sources whatsoever! 
+
+</div>
 
  ![Balustrade Spy](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Balustrade%20Spy&options=) 
 

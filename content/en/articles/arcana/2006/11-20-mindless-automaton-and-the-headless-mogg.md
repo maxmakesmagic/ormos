@@ -87,7 +87,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 [Mindless Automaton](https://web.archive.org/web/20061120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mindless%2BAutomaton), an *Exodus* card enjoying new life in the current Standard alongside its other *Time Spiral* timeshifted brethren, is an artifact creature on a rampage. The brainchild of some mad Rathi artificer, it shreds its way through a crowd of [fleeing moggs](https://web.archive.org/web/20061120000000/http://ww2.wizards.com/gatherer/index.aspx?term=mogg&Field_Name=on&Field_Rules=on&Field_Type=on&typefilter=Creatures). Its skullcap crackles with stolen intellectual energy, the fuel on which it runs. If it feeds on thoughts, then why is it hunting moggs, a race known for its *lack* of, let's say, mental tastiness?
+
+</div>
 
 <figure class="card-frame"><a><img src="https://i.ormos.uk/45/87/4587f8eb2a2ce76ef0455cdc09f89cb6b3ba288638ff019f7b746ce561d5d6e6.jpg"></a></figure>
 

@@ -83,7 +83,11 @@ render_recovery:
   - name@onlyhell.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It's really getting hard to think of titles that might trick Zinger but still refer to the article in question! This week's title gives a nod to the Net's most prolific writer on Type I, while of course the “Oscar” refers to the MTGO Community Contribution Award.
+
+</div>
 
 ### We Have a Winner!
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: e4fc5fd4c0d8229a9026507e097dcae0b49a017776334d6cedc8ceca2622317f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The **Magic Online** Cube has been updated and returns to action on July 11 after the downtime. To ensure the Cube continues to test your drafting skills, fifty cards have been added to the Cube, including additions from *Avacyn Restored* such as [Griselbrand](https://web.archive.org/web/20120703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griselbrand) and [Wolfir Silverheart](https://web.archive.org/web/20120703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wolfir+Silverheart), replacing cards from the previous version. Will old strategies prevail, or will you have to rethink your draft plan? One thing is certain; your deck will contain some of the most powerful cards ever printed.
+
+</div>
 
 If that weren't enough to get you excited, you should also know that this is the exact Cube competitors will be playing at the [2012 **Magic** Players Championship](/en/events/2012/2012/2012-magic-players-championship) in Seattle! Start following all the Players Championship talk on Twitter with the hashtag [#mtgpc](http://twitter.com/#!/search/realtime/%23mtgpc). Who knows, maybe you will battle the eventual 2012 **Magic: The Gathering** Champion in the queue!
 

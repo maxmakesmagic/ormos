@@ -101,7 +101,11 @@ render_recovery:
 ---
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stuffy+Doll)](https://web.archive.org/web/20120725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stuffy+Doll)
 
+<div class="drop-cap">
+
 Can you see it? That red dot high in the night sky? It's a harbinger of destruction. There's not much in this mad world you can rely on. But if I am certain about one thing, that red dot is headed straight for me.
+
+</div>
 
 I am an emissary of pain. I've survived countless battles, seen generations pass into dust, and watched mighty kings tumble into history. I have been tortured and cursed... yet I have survived. I have experienced things that would make most fall to their knees weeping in despair. Yes, I have endured.
 
@@ -115,7 +119,11 @@ In that instant, a golden blade pierced my belly. Staring down at the gilded swo
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stuffy+Doll)](https://web.archive.org/web/20120725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stuffy+Doll)
 
+<div class="drop-cap">
+
 Can you see it? That red dot high in the night sky? It's a harbinger of destruction. There's not much in this mad world you can rely on. But if I am certain about one thing, that red dot is headed straight for me.
+
+</div>
 
 I am an emissary of pain. I've survived countless battles, seen generations pass into dust, and watched mighty kings tumble into history. I have been tortured and cursed... yet I have survived. I have experienced things that would make most fall to their knees weeping in despair. Yes, I have endured.
 

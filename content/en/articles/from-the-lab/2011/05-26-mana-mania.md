@@ -144,7 +144,11 @@ render_recovery:
   - Sphinx Summoner
   occurrences: 149
 ---
+<div class="drop-cap">
+
 Hello, and welcome back to the Lab. This week I'm tackling the fuel behind the entire game of **Magic**, mana itself. There's a wide selection of our favorite intangible energy to choose from; the most commonly used are the five different colors and the pale "colorless" mana. Of course, since **Magic**'s an infinite chasm of mental activity, there are bound to be some oddballs in the mana family. My previous favorite of these was snow mana, introduced in *Coldsnap*. Appearing as a snowflake, this mana came only from snow permanents.
+
+</div>
 
 ![](https://i.ormos.uk/db/70/db70cf02b8e9995cd1a839cc4549f5fe16b4a3536db4edd4d5c6dee8929eef7e.jpg) 
 

@@ -70,7 +70,11 @@ render_recovery: []
 ---
 *Make sure to also check out [Part 1](/en/articles/limitedinformation/2012/10-24-the-decks-of-return-to-ravnica-part-1)*. 
 
+<div class="drop-cap">
+
 I was going to write about Azorius and Selesnya this week, but before I sat down to start typing [Brian David-Marshall](https://web.archive.org/web/20140509061834/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Brian%20David-Marshall) tipped me off to a couple of guilds he had been having a lot of success with. 
+
+</div>
 
   
 

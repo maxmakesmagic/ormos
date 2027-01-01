@@ -101,7 +101,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Bonjour et bienvenue à Magic Academy ! Cette semaine, nous allons vous donner une troisième leçon en tactique de base. Dans la structure d'un tour (qui vous motive naturellement à jouer des sorts et des capacités à des moments précis), il faut prendre aussi en compte d'autres forces. Ces forces, qui sont souvent en conflit, sont l'*information* et les *ressources*.
+
+</div>
 
 Nous allons utiliser un exemple pour illustrer cet aspect tactique tout au long de l’article. Vous avez un Shock et votre adversaire a des Grizzlis dont vous voulez vous débarrasser. C'est votre phase principale. Est-ce que vous les ciblez tout de suite, ou vous attendez ? Et si vous choisissez d'attendre, vous attendez jusqu'à quand : votre phase de combat, votre deuxième phase principale, son entretien, son étape de combat, son étape de fin de tour ?
 

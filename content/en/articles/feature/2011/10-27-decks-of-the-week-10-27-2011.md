@@ -68,7 +68,11 @@ archive_source:
   sha256: 49cc98680511e4d2667b634289a3778243167399382d801dc082ac93c7ef985b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Head to your local WPN location this weekend for [*Innistrad* Game Day](https://web.archive.org/web/20111027000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/gameday-facts) and put your new Standard deck ideas to the test! If you're still looking for inspiration, dive in to the **Magic Online** decklists below, as the new set has made its presence felt across plenty of Daily Events. For scratching your non-Standard itch, check out Legacy decks from Grand Prix Amsterdam and *Innistrad* Booster Draft lists from Grand Prix Santiago and the current Pro Tour Qualifier season.
+
+</div>
 
 *   **Grand Prix Amsterdam (Legacy)**
 

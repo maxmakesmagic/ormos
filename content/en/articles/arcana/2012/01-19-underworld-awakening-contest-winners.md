@@ -68,7 +68,11 @@ archive_source:
   sha256: d476b48b3cf3b0190c01313996630e0aac394b9b00fda851a477b4b3206f0aa5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Two weeks ago, we [announced a contest](/en/articles/arcana/2012/01-02-underworld-awakening-the-contest) that related to *[Underworld Awakening](http://www.entertheunderworld.com/)*, which will hit movie theatres tomorrow, January 20, 2012. To refresh your memory of the movie, here's the trailer again.
+
+</div>
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
 

@@ -80,7 +80,11 @@ render_recovery:
   - Moldervine Cloak
   occurrences: 25
 ---
+<div class="drop-cap">
+
 The room buzzed as China, one of the tournament's unexpected success stories, faced the home team. Hui Zhang, Hua Chao Song, and Zhou Long drifted in a sea of whispering Japanese reporters. In any sport, from judo to badminton, soccer to table tennis, Chinese and Japanese fans are passionate rivals. A win here would help solidify China's chances of reaching the finals. They faced off the solid team of Takuma Morofuji, Ichirou Shimura, and Masashi Oiso.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/b9/b7/b9b7399a341390d2accf5bfb07bea1462653f6123edfd3e769c62286bd9bcaf4.jpg"></div><div><i>The Chinese team was a surprising fifth at the start of Saturday.</i></div></td></tr></tbody></table>
 

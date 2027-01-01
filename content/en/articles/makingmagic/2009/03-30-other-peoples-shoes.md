@@ -86,7 +86,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/56/39/56393c2ae7c4028aaa76de2cc8e0e4defe00552999be2045044cd56b41ad8448.jpg)
 
+<div class="drop-cap">
+
 During college, I took a course in creative writing where at the end of each class, the teacher gave us a two-page assignment to write for the next class. At the end of one class, she asked for us to write a short story about a college student having breakfast. At the end of the next class she asked us to write a short story about a serial killer having breakfast. When we turned the second paper in, she had the class discuss the differences between the two assignments.
+
+</div>
 
 Every one in the class agreed that the first assignment was much easier. Why? Because we all understood what is was like to be a college student. It was easy to enter the mindset of something we could relate to. The mind of a serial killer, though, is a completely different story. No one in the class understood that mindset. Trying to write in it was extremely difficult.
 

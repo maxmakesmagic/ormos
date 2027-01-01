@@ -76,7 +76,11 @@ archive_source:
   sha256: 69bf35356f429a89e4d8f75ae6cbbe286c5d8e1f73b1a1da181cf363cef69b71
 render_recovery: []
 ---
+<div class="drop-cap">
+
 **Warning**: There will be NO *Champions of Kamigawa* limited content in this article. This week is devoted to other things, so if it's draft tips you're after then please move along, nothing to see here (please come back next week though, thanks!). Today we will instead be taking a quick look at one of *Unhinged's* new offerings ahead of [this weekend's release events](https://web.archive.org/web/20041115000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/prereleases).
+
+</div>
 
 Today's preview card is very bad. Not in a “*wow this sucks!*” way or even in a Michael Jackson “*I'm bad! I'm bad! You know it…*” way, but rather in an environmental / politically correct kinda way. For those of you who are already familiar with the Un- sets, the fact that there is a non-PC card or two in the mix probably won't surprise you, but this one has a neater twist than most.
 

@@ -161,7 +161,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/09/7a/097af8cf08a87a169b008f956b561fd364f72932eb98d59bb4df73dafa02c9f1.jpg)
 
+<div class="drop-cap">
+
 Welcome back to the Lab, fellow **Magic** players. Greetings and good tidings to you all! My festive nature has certainly begun to increase lately. It's because of both the upcoming holiday celebrations and the first falling of snow, even though winter isn't one of my favorite seasons. (It's the middle fallings of snow I loathe.)
+
+</div>
 
 But wherever there is a winter wonderland, there is therefore also a grumpy Grinch, behaving completely oppositely from the collective audience. And this leads me into this week's thematic topic: Spikes.
 

@@ -123,7 +123,11 @@ render_recovery:
   - Nezumi Graverobber
   occurrences: 1
 ---
+<div class="drop-cap">
+
 From the [Kamigawa Glossary](/en/articles/arcana/2004/09-14-a-kamigawa-glossary-part-1):
+
+</div>
 
 > **nezumi** (nay-ZOO-mee) Rat. In Kamigawa, short for nezumi-bito, meaning “ratfolk.”
 

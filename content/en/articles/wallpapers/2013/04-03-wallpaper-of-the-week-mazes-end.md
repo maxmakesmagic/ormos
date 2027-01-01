@@ -70,7 +70,11 @@ archive_source:
   sha256: 3b3b968372ed9ed0975d921564fcf52e2f88dcc957851b9242404b575ab40af0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Cliff Childs's Maze's End from *Dragon's Maze*. Enjoy. 
+
+</div>
 
   
 

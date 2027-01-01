@@ -67,7 +67,11 @@ render_recovery: []
 
 * * *
 
+<div class="drop-cap">
+
 Alors comme ça vous voulez construire un deck ? Vous me dites que tous vos amis le font et qu’il est désormais temps pour vous de prendre le train en marche. Je vois. Bien... je ne vais certes pas vous en dissuader. Loin de moi cette idée, bien au contraire. Il arrive un moment où chaque joueur de **Magic** doit prendre son courage à deux mains et construire son deck. Cela fait partie du long et tortueux apprentissage qu’un joueur doit entreprendre pour devenir un vrai magicien. Cet article ne fera pas de vous un champion de la construction de decks. Cela s’acquiert avec du temps et de l’expérience. Mais, en tant que novice, cet article vous donnera les bases qui vous permettront d’acquérir cette expérience. 
+
+</div>
 
 ### Déterminez vos préférences
 

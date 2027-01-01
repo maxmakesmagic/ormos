@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 There are a lot of cards that fundamentally change the way that things work in a game. [Night of Souls' Betrayal](https://web.archive.org/web/20050223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Night+of+Souls%27+Betrayal), for example, changes the lay of the land - every creature being a wee bit tinier (even if it is only a small, small amount like -1/-1) *really* does completely change the way that the game goes. When it comes to making decks with creatures, most people really do include a bunch of one toughness critters because they don't cost much. A card like [Pyrostatic Pillar](https://web.archive.org/web/20050223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyrostatic+Pillar) or [Storm Cauldron](https://web.archive.org/web/20050223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Storm+Cauldron) can also completely change the tone of how the game gets played. Today's card is one of those environment-shifting cards in a different way.
+
+</div>
 
 ![Transcendence](https://i.ormos.uk/88/17/881700aa5b5da2dcc2b92fb581b47d50df64bb63cb5822524739ab78583a5988.jpg)
 

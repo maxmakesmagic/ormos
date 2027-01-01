@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 The [Banned amp; Restricted List announcement](/en/articles/feature/2011/06-20-june-20-2011-dci-banned-restricted-list-announcement-2) earlier this week has put the nail in the coffin of Caw-Blade.
+
+</div>
 
 This upcoming weekend will be something different; maybe something special. For many players—the players who have been plugging at it the past several tournaments—it will represent a last chance to tap four mana for [Jace, the Mind Sculptor](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) in Standard. Some players—especially those who have never summoned a [Stoneforge Mystic](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) or bounced a mana-producing creature with the most vilified of planeswalkers—may see a first chance and a last chance at once.
 

@@ -84,7 +84,11 @@ archive_source:
   sha256: 03ee808a294ab5b6a131741027c029726653668a1ce11c95965171d03bedef7f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Seven different formats. Sixteen individual competitors. More than seventy teams from around the world. A coverage team that numbers in the dozens. Five days of live coverage. There is going to be nothing else like Worlds Week during the tournament season, and it will all start coming to you live on Wednesday, with wall-to-wall coverage straight through to the awards ceremony on Sunday, when we will crown the [2013 World Champion](/en/events/2013/2013/2013-magic-world-championship-event-information) and [World *Magic* Cup winners](/en/articles/event-coverage/undated/2013-world-magic-cup).
+
+</div>
 
 ![](https://i.ormos.uk/6a/43/6a43d29e207ef622aaf1761e1e17b68a41fabe989ae566c9d3625087a1e67f75.jpg)
 

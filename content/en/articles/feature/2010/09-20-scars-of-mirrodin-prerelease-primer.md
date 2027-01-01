@@ -96,7 +96,11 @@ render_recovery:
   - Cudgel Troll
   occurrences: 10
 ---
+<div class="drop-cap">
+
 Welcome back to Mirrodin, a plane in trouble. The Phyrexians are invading from the up-side down, the inside-out, and every which way they can. This weekend, we get the very first chance to play with *Scars of Mirrodin*, and I, for one, cannot wait.
+
+</div>
 
 ![](https://i.ormos.uk/54/a5/54a5342d402e2ecb0889c75fd4c769dd1f9b94c180e52610b57c90ab4aba6534.jpg) 
 

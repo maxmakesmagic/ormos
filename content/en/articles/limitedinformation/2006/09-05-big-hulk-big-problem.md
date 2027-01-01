@@ -941,7 +941,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to another installment of Limited Information. *Time Spiral* speculation seems to be all the rage this week. I hear it's a very fun set, but right now we have current stuff to worry about. *Coldsnap* draft seems to have a lot of people befuddled, and with good reason. This environment has depth, with a lot of borderline decisions. It's a tough set, and that more than makes it worth further exploration. This week, our exploration will take us through a *Coldsnap* walkthrough.
+
+</div>
 
 ### Pack 1
 

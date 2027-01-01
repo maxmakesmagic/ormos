@@ -89,7 +89,11 @@ render_recovery:
   - Leonin Sun Standard
   occurrences: 55
 ---
+<div class="drop-cap">
+
 Schietkoe was the team of former World Champ Tom van de Logt and they met Von Dutch in round 4. Both teams are from Holland and it's always a pity when you go abroad and meet countrymen to play against.
+
+</div>
 
 This match would be particularly interesting, because 3 brothers have to play.  
  Jesse and Stijn Cornelissen joined up the former Champ to play their brother Kamiel in Von Dutch, who played with Jelger Wiegersma and Jeroen Remie.  

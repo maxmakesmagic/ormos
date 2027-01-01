@@ -83,7 +83,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Necromancy and card illustration—one's a dark art, and the other is raising the dead! Ha! Today we take a look at a creepy *Ravnica* Block art connection that you may not have noticed before, one that takes advantage of the necromancer's art and the painter's imagination.
+
+</div>
 
 Below is Brandon Kitkouski's art of Necromantic Thirst. It was created to illustrate to this art description:
 

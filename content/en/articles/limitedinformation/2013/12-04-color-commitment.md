@@ -96,7 +96,11 @@ render_recovery:
   - Nylea's Emissary
   occurrences: 38
 ---
+<div class="drop-cap">
+
 I'm writing the article this week while traveling back from [Grand Prix Albuquerque](/en/events/2013/gpabq13/owen-runs-it-back). It was a great event, capped off by a star-studded Top 8 and a spectacular finish. For those of you who tuned in, you'll know that the seven of the [Top 8 decklists](/en/events/2013/gpabq13/owen-runs-it-back#0) were built around the devotion mechanic. A staggering percentage to be sure. 
+
+</div>
 
 Why am I infecting your brain with talk of sixty-card decks? Because it's Devotion Week, of course. While devotion has been dominating Standard, it's kept a fairly consistent role in our beloved Limited decks. Constructed enables you to build around the mechanic in a very focused manner. The decks are designed to abuse devotion, not just tack on some extra value here and there.
 

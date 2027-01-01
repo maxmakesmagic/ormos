@@ -664,7 +664,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/0c/4d/0c4d1ba3c470f4f4b6fd219182629fc3c00ffbd8ab48b36bd1c185bd0f5b6095.jpg)
 
+<div class="drop-cap">
+
 Although there were no Premier tournaments this weekend, the North American Challenge finals held in Milford, MA certainly felt like a Grand Prix. With about $10,000 in prize money, professional-looking t-shirts, feature matches and a highly experienced judging staff, it really made the players feel they were competing in a very high class tournament.
+
+</div>
 
 All this is a far cry from this tournament circuit's humble beginnings. Started four years ago as a New England Challenge, it involved only a dozen or so stores back then, all located within a couple of hours of Boston. Tom Guevin emerged the winner of the very first NEC. It was Kush Patel who got the top prize in 2002. A few weeks later he went on to make top 8 at the JSS Finals. Last year the circuit was upgraded to a North East Challenge to accommodate for a larger variety of stores eager to participate. Adam Chambers was last year's champion.
 

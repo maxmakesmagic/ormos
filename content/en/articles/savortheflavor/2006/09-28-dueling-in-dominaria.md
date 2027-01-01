@@ -82,7 +82,11 @@ render_recovery: []
 ---
 ![Walk_the_Aeons](https://i.ormos.uk/8a/81/8a81c1d3896c0bf70221146b7a946e5d1b1cc5d9420c7e4b51f0e3e1e04d0349.jpg)
 
+<div class="drop-cap">
+
 When you’re off slinging cards with your pals, it is pretty easy to play “*in-world*.” I explained this term a few weeks back in [Parlez Vous Part Deux](/en/articles/savortheflavor/2006/09-14-parlez-vous-part-deux). It describes the mindset of the player who has become the dueling mage, instead of a card-flipping Earthling. Anyway, it has always been easy to get *in-world*—you’re a mage, and these are your spells, you draw mana from the land to cast those spells, and when you cast them, they do their magical thing. But in post-apocalyptic Dominaria, the setting for *Time Spiral*, being a dueling wizard is not quite so simple. The problem is easily summed up in two words, temporal chaos. These two words were oft repeated by all sorts of folks at Wizards way back when *Time Spiral* was in its creative infancy.
+
+</div>
 
 [Return to Dust](https://web.archive.org/web/20060928000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Return%2Bto%2BDust)
 

@@ -81,7 +81,13 @@ render_recovery:
   - Glissa Sunseeker
   occurrences: 55
 ---
-![](https://i.ormos.uk/e4/9f/e49f022fee858378fb573c9bbe1bf64bf01c5c3152caff381cacddeead13e84b.jpg) They finished very near the top of the standings and this match might be decisive. The classic clash between Affinity.dec and GreenArtifactHate.dec might simply come down to how long Frank spend celebrating his country's football victory last night.
+![](https://i.ormos.uk/e4/9f/e49f022fee858378fb573c9bbe1bf64bf01c5c3152caff381cacddeead13e84b.jpg)
+
+<div class="drop-cap">
+
+They finished very near the top of the standings and this match might be decisive. The classic clash between Affinity.dec and GreenArtifactHate.dec might simply come down to how long Frank spend celebrating his country's football victory last night.
+
+</div>
 
 We had a few minutes to walk around the tournament area while Lauriol changed his sleeves.
 

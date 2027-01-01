@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ## Older cards as inspiration for alternative formats
 
+<div class="drop-cap">
+
 Since we're still in fairly wacky territory this week with continuing *Unhinged* previews (see my colleague Jay's [article](/en/articles/intotheaether/2004/11-16-into-the-dungeon) for today's preview card), I thought I should maintain a random air and keep people guessing, even if I don't have an *Unhinged* card to talk about myself.
+
+</div>
 
 So I went to my oldest box of cards – the stuff from pre-*Mirage* block. I started playing during Rath block (*Tempest-Stronghold-Exodus*), and picking up cards from before *Mirage* was already pretty difficult at that time. Nowadays, it's more trouble than it's worth to me. (I'm sure there are skeighty-eight billion Internet sites that have all sorts of ways to get booster packs from those days. No need to inform me. I just prefer the more modern stuff.)
 

@@ -59,7 +59,11 @@ render_recovery:
   - Skullclamp
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome to day two of Grand Prix Birmingham!
+
+</div>
 
 The format today is 6 rounds of *Mirrodin*-*Mirrodin*-Darksteel Booster draft cutting to a top 8 eight draft. 63 players managed to survive the 8 rounds of sealed deck, pop concert in the next hall and the switch to British Summer Time (we all lost an hour) to return today at 9am.
 

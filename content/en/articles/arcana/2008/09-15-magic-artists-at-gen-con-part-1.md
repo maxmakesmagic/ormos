@@ -60,7 +60,11 @@ archive_source:
   sha256: da3f8f75920929afe14930dc7ea2e6cb8d29e8e2292c4558e28bcd88affb3d4f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Did you go to Gen Con? If you didn't, you missed seeing a lot of **Magic** artists. Luckily for you, we've got some pictures of them We'll run the first batch today and another batch tomorrow. Here we go!
+
+</div>
 
 ![Thomas M. Baxa, Jeremy Jarvis, and Scott Altmann](https://i.ormos.uk/c7/0f/c70f60220d8ac61ed9574391101d32bfcedd52ef824e2484da396ed616102f19.jpg "Thomas M. Baxa, Jeremy Jarvis, and Scott Altmann") 
 

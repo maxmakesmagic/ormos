@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-Maybe[last week's draft primer](/en/articles/limitedinformation/2007/06-12-a-guide-to-reactive-drafting) would've been better served as one of my initial articles; laying down the solid strategy before meddling in the world of drafting. It would be nothing short of wrong to not follow it up with a draft walkthrough, especially now that *Time Spiral* / *Planar Chaos* / *Future Sight* drafts are available on **Magic Online**. Hopefully the draft should hammer home the lessons of last week.
+<div class="drop-cap">
+
+Maybe [last week's draft primer](/en/articles/limitedinformation/2007/06-12-a-guide-to-reactive-drafting) would've been better served as one of my initial articles; laying down the solid strategy before meddling in the world of drafting. It would be nothing short of wrong to not follow it up with a draft walkthrough, especially now that *Time Spiral* / *Planar Chaos* / *Future Sight* drafts are available on **Magic Online**. Hopefully the draft should hammer home the lessons of last week.
+
+</div>
 
 ### Pack 1, Pick 1
 

@@ -74,7 +74,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 With Daily and Premier Events having returned to **Magic Online**, Teh Original Forker took on a metagame filled with devotion decks and went 4–0 with an unusual green-blue deck in a recent Standard Daily. This deck plays accelerants to quickly play large green creatures, perhaps even flashing them onto the battlefield with [Prophet of Kruphix](https://web.archive.org/web/20131217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophet+of+Kruphix). Use [Cyclonic Rift](https://web.archive.org/web/20131217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cyclonic+Rift) to help if you get behind, or to clear your opponent's creatures and deal a fatal blow! 
+
+</div>
 
   
 

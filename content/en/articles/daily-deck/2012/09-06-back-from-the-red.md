@@ -96,7 +96,11 @@ render_recovery:
   - Zealous Conscripts
   occurrences: 33
 ---
+<div class="drop-cap">
+
 Some six months ago or so, the Standard metagame had a lot of different players in it. For starters, *Avacyn Restored* had just hit shelves and ***Magic** 2013* had yet to enter anyone's mind. But outside of a core set, the card pool has remained relatively stable, which would lead you to believe the metagame was similar. It wasn't, though. In the natural adaptation of people, certain decks will always rise and fall without any pressure from rotation or bannings. This is the balance that is created with this metagame that we have talked about a few times here on Daily Decks.
+
+</div>
 
  ![Blood Artist](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Blood%20Artist&options=) 
 

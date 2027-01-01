@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Turbo-Fog decks have been around ever since [Fog](https://web.archive.org/web/20130722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fog) was a card (although maybe they weren't very good when it was just [Fog](https://web.archive.org/web/20130722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fog)). Something about stopping massive armies with one card every turn is just appealing, because people make new versions of the deck whenever possible. I first saw Turbo-Fog in recent Standard at the World **Magic** Cup Qualifier earlier this year, where Matt Nass played it. His build looked very similar to the one I'm looking at today, although the printing of Ætherling has helped the deck morph into a deck that can actually deal lethal damage. 
+
+</div>
 
 The core of the deck is the ten [Fog](https://web.archive.org/web/20130722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fog)s (4 [Fog](https://web.archive.org/web/20130722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fog), 4 [Riot Control](https://web.archive.org/web/20130722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riot+Control), 2 [Snapcaster Mage](https://web.archive.org/web/20130722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage)) plus the card draw that ensures you don't run out of [Fog](https://web.archive.org/web/20130722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fog)s ([Sphinx's Revelation](https://web.archive.org/web/20130722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation); [Urban Evolution](https://web.archive.org/web/20130722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urban+Evolution); and [Tamiyo, the Moon Sage](https://web.archive.org/web/20130722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tamiyo%2C+the+Moon+Sage)). [Supreme Verdict](https://web.archive.org/web/20130722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict)s mean that if your opponent overextends he or she will feel your wrath, and Tamiyo does double duty, giving your opponent incentive to play multiple creatures out. 
 

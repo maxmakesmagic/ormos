@@ -806,7 +806,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Greetings! Today I have the usual Standard roundup and a lowdown of the Vanguard format in store for you.
+
+</div>
 
 This week, I have made a change to the table I always use to show you the 20 most popular Standard decks as seen on the ***Magic** Online* Premier Events last week. In the third column, instead of showing the change in rank, I will now show the change in popularity. The change in rank communicated confusing and inconsistent information. For instance, a change from 1st place to 3rd place is only -2 ranks, but it might entail a popularity change of -10%. Similarly, a change from 18th place to 7th place is a whopping +11 ranks, but it might entail a popularity change of +3%. Therefore, a large increase/decrease in rank does not necessarily mean a large increase/decrease in popularity. Since the change in popularity percentages is actually what it's all about, I decided to make the switch and give you more relevant data. I also highlighted the decks with the highest popularity swings with exclamation points.
 

@@ -91,7 +91,11 @@ render_recovery:
   - Grafdigger's Cage
   occurrences: 16
 ---
+<div class="drop-cap">
+
 Excuses. They're everywhere, every day, making everything in life just a little more complicated and conflicted. When I was younger (and as of probably yesterday, too), I rationalized and explained things away through myriad excuses.
+
+</div>
 
 > *   "I did leave some behind!"—upon being discovered to have eaten all but the entire bag of chips.
 > *   "I ran into timing issues!"—upon delivering slightly later on a deadline after spending a few hours every night that week cruising YouTube.

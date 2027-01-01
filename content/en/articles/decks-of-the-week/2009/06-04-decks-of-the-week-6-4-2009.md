@@ -70,7 +70,11 @@ archive_source:
   sha256: bb407d22e179d71b8a3f0288417bf52b24cd0dedb0e7f4b5ca8f4e8ad9f716dd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 What do a Grand Prix, the **Magic Online** Championship Series, the road to the Pro Tour, Regionals, and Premier Events all have in common? They're all here in the Decks of the Week! Find out what took the top spots at Grand Prix-Seattle, view additional Regionals listings from Japan, check out the latest and greatest from the **Magic Online** Championship Series' second installment, and of course what's been happening in the Premier Events queues.
+
+</div>
 
 Enjoy...
 

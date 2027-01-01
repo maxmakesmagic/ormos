@@ -43,7 +43,11 @@ archive_source:
   sha256: fa1d3566b853d75bd99c0cf2f6765d7895cac8b6df3ed10ced2dcd0e93e14c56
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Interesting tidbit about Anton Jonsson. Despite being one of the game's top Limited players -- I know that the term "top Limited player" is an overused Feature Match staple but we are talking about the very tippy-top here folks -- Jonsson has never once made Day Two of a Team Pro Tour. Last season he took the all-star route with Nicolai Herzog and Tuomo Nieminen to no avail. He decided to play with friends from Sweden this time out, hoping for a better result. ![](https://i.ormos.uk/45/0c/450c5ff15d64e86237a047f1d1341b2281ffbecdbce1ae39d8d159fe6ceb28cf.jpg)*Fennell, right, wasn't happy when he saw his opponent.*
+
+</div>
 
 After four rounds of play, Anton, Thomas Rosholm, and Johan Sadeghpour were facing an elimination match at 2-2. Their opponents were Thaaaat's Me, last seen together when they were winning Grand Prix-D.C. U.S. National team member Bill Stead may be the most well-known member of this team, but when it comes to team events it is all about Charles Gindy. Gindy has played in three different Grand Prix with a different set of teammates each time. His worst finish are finals appearances in Pittsburgh and Chicago, with the win in D.C. sandwiched in between.
 

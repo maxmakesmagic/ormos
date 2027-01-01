@@ -75,7 +75,13 @@ render_recovery:
   - Cranial Plating
   occurrences: 24
 ---
-![](https://i.ormos.uk/fc/1d/fc1d350a5a4ba6d01020bea788c773f35253f39c1c45dad75005a42aa6881816.jpg) Andrei Hayrynen is playing in his first Pro Tour, but qualified for this event by making the national team of Finland, an impressive feat for an amateur. German player Marco Blume of Phoenix Foundation fame is definitely not playing in his first Pro Tour, and is looking to further establish himself as an excellent *individual* player. At stake this round is a coveted 6-0 start to cap off today's Standard format competition.
+![](https://i.ormos.uk/fc/1d/fc1d350a5a4ba6d01020bea788c773f35253f39c1c45dad75005a42aa6881816.jpg)
+
+<div class="drop-cap">
+
+Andrei Hayrynen is playing in his first Pro Tour, but qualified for this event by making the national team of Finland, an impressive feat for an amateur. German player Marco Blume of Phoenix Foundation fame is definitely not playing in his first Pro Tour, and is looking to further establish himself as an excellent *individual* player. At stake this round is a coveted 6-0 start to cap off today's Standard format competition.
+
+</div>
 
 The match-up should be an interesting one. Marco is playing the blue-red control deck covered in an [article by Mike Turian](/en/events/2004/worlds04/2004-world-championships-feature-25). Marco claimed during that article that he hated his deck, and that it didn't even look like a constructed deck, but he was headed into the final round of Standard competition undefeated. When asked how he liked his deck now, he laughed, emphatically stating, "I still hate it!" His opponent is playing the dreaded Ravager Affinity deck, the most popular choice of the field but presumably the best matchup for Marco's deck. Interestingly, both players are undefeated in this matchup. Marco is 3-0 against Affinity, and Hayrynen is 1-0 against the blue-red control. 
 

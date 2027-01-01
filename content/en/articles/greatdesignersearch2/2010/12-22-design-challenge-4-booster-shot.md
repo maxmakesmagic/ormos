@@ -79,7 +79,11 @@ archive_source:
   sha256: e7c38158eef91c29d4d254a6c1f104566bf12283f19af11a67e58bc8b68abcf9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 They say you only have one chance to make a good first impression. For this Design Challenge I am going to give each of you the chance to create the best first impression you can. Imagine a player is opening his or her first booster from your set. I want you to build the perfect booster for that player to open.
+
+</div>
 
 The idea of this challenge is to present your set to someone who has never seen it before in the best possible light using only the contents from a single booster pack. Your booster will have:
 

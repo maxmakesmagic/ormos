@@ -68,7 +68,11 @@ archive_source:
   sha256: b869f0340e6a8693cf9544a4967ce46068465851e531ca12975277265b6fa7f7
 render_recovery: []
 ---
-Official*Lorwyn* card previews don't start for a few weeks, but we thought we'd give you a glance of things to come.
+<div class="drop-cap">
+
+Official *Lorwyn* card previews don't start for a few weeks, but we thought we'd give you a glance of things to come.
+
+</div>
 
 ![](https://i.ormos.uk/1f/5e/1f5e321cbb506c81d61a7665da52c9e622b6f0a98cdad32cfc60f1c5acafc563.jpg)
 

@@ -89,7 +89,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 8
 ---
+<div class="drop-cap">
+
 This is the second part of three articles recapping my time on the writing staff of the TV show *Roseanne*. If you haven't read [Part 1](/en/articles/makingmagic/2011/03-14-a-roseanne-by-any-other-name-part-1), I suggest that you do, as this article assumes you have. The point behind this three-part column is to share with you an important moment in my life, one that had a huge influence on who I was as a person and—because I believe in viewing life holistically—who I am as a designer. The lessons I am sharing are ones that have all had a big impact on how I design **Magic** cards.
+
+</div>
 
 ![](https://i.ormos.uk/cf/11/cf111e0168b851e9480f3476590927302cc91e943e9579fd086df8ab98937a2c.jpg) 
 

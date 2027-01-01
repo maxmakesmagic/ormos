@@ -753,7 +753,11 @@ render_recovery:
 
 One of my most popular columns, this article presented four possible decks for States and actually resulted in an article on another site thanking me!
 
+<div class="drop-cap">
+
 S[tate and Provincial Championships](https://web.archive.org/web/20040815172859/http://www.wizards.com/default.asp?x=events/magic/champs) are going to cause me physical harm. I'm fairly certain I am going to walk into an open manhole cover while trying to figure out what I want to play. Even worse, I am going to finally figure out what to play and while lost in the epiphany I will not see an oncoming truck. There seem to be so many decks that are possible with all of the cards in Core Set and *Mirrodin*. Last week I looked at a smattering of decks that I expected to do well. 
+
+</div>
 
 The big three decks that I expect to be facing are Mono-Black Control, Goblins/Goblin Bidding and Astral Slide. None of those decks really strike my fancy. I want to play with new cards and test out new ideas at States. Yes, I want to win but I want to do it on my own terms with a deck slightly off the beaten path. I think the deck I want to build is an updated version of Aaron Forsythe's [Angry Hermit](/en/articles/deconstructing-famous-decks/2002/12-13-deconstructing-angry-hermit) deck from US Nationals in 2000. I have always had an unnatural affection for both Vine Trellis and Plow Under and I don't know if I can pass up the opportunity to dust off my old foils and play them on Saturday.
 

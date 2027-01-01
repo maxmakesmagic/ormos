@@ -82,7 +82,11 @@ render_recovery:
   - Reveal Fear's fate!
   occurrences: 2
 ---
+<div class="drop-cap">
+
 M***agic** 2010* has some handsome intro packs. We bet you'd like to see them, wouldn't you? You *would*? Well, there's a coincidence. Because we happen to have some to show you!
+
+</div>
 
 ![](https://i.ormos.uk/10/09/1009c8c314b239bc8665e57457d17a9437f1f73f24d65ee5be0347f9e3efdf8e.jpg) 
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: 297369142d9c30b1da192ee38ad106481f4108584c49f0346c0fc1a6e84d4fc8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello, and welcome to this week's "Making Magic."
+
+</div>
 
 > **Aside #1**
 > 

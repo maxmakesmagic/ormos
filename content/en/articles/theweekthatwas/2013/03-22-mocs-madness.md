@@ -84,7 +84,11 @@ archive_source:
   sha256: a35fb681264da4b6d2a51086d13f586b154ca473e1de143771e80c763d0d2ce8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Forget March Madness! it is going to be MOCS Madness this weekend at PAX East, as sixteen of the best *Magic Online* players converge on Boston to fight for the [*Magic Online* Championship](/en/events/2013/mocs2012/2012-magic-online-championship-event-information) and the lion's share of $116,000 in prizes. Our bracket starts with the Sweet Sixteen (you can read about a dozen of the competitors [here](/en/articles/theweekthatwas/2012/12-07-meet-the-mocs-2013-edition) and [here](/en/articles/theweekthatwas/2013/03-15-meet-the-mocs-2013-edition-part-2)), and there is even a Duke you can root for in this one!
+
+</div>
 
 Reid Duke is going to be playing in his third-straight MOCS Championship, going back to 2010 in Chiba, Japan, and through 2011 in San Francisco. He finished better than average in 2010 at 5th place but was far from satisfied. Always a formidable opponent online and in the Open-style event, everything changed for Duke when he requalified the next year and took the trophy home.
 

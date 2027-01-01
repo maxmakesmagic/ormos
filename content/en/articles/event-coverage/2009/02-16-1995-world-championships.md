@@ -43,7 +43,11 @@ archive_source:
   sha256: 3460c62b6935d1f8662e10cb18be6a9f8add5569f5d1c2114a308108b1bc95ea
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As you may know, the Pro Tour began in 1996. But before the Pro Tour, there were World Championships, starting in 1994.
+
+</div>
 
 The first one was one by Zak Dolan, and we've covered it extensively, reprinting [*Duelist* articles and showing never-before-seen pictures](/en/articles/feature/2004/08-23-magics-first-world-championships). But for some reason, the *second* World Championship always gets forgotten. Until now!
 

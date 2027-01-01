@@ -52,7 +52,11 @@ render_recovery:
   - Stonewood Invocation
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Having missed [Pro Tour - Charleston](/en/events/2006/ptcha06/kajiharu80-puts-the-char-in-charleston) and [U.S. Nationals](/en/events/2006/usnat06/cheon-conquers-all-at-u-s-nationals) to get some more time in with my family, I admit unabashedly that I've been jonesing big time to get back out to a coverage gig. One of the perks to a job like mine is all the people I get to meet, and one of the things I hear the most about coverage is how much people enjoy the photo walkthroughs I and others often do to give you a little feel for what it's like to be here for those of you that weren't able to make it in person. Wizards has done pieces like this in all kinds of formats, but I started using this particular format a couple years ago at the ['04 Invitational](/en/events/2004/mi04/as-seen-at-e3). (My wife *still* laughs at me every time she sees [that third picture](https://i.ormos.uk/6d/5e/6d5e8e0a9748a62a1e6d2899e505dc97419e9cfb3c5742e299f1a906ae4ac701.jpg).)
+
+</div>
 
 I bring all that up to thank people for giving me the feedback and to remind you that this site is for *you.* Between email, feedback forms, and the message boards, we read as much as we can from you. One of the reasons I always try to do at least one article like this is because so many people have asked. Got something else you'd like to see us do, or anything else for that manner? Post in the PT - Kobe message board thread; we'll read it! (And, while we're on it, a quick shout out to photographer Craig Gibson for all the hard work and awesome coverage he does for us at these events!)
 

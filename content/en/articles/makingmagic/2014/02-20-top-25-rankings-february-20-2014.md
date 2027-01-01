@@ -67,7 +67,11 @@ archive_source:
   template: drupal
   sha256: 19a84012cf8c6f98e1f5d95daa9384937f6e3881b763e47803486476568d2be0
 ---
+<div class="drop-cap">
+
 With less than a week to go before Pro Tour *Born of the Gods*, it's time to take another look at the **Magic** Top 25 Pro Rankings. It was a strange week—there were two Grand Prix, and almost none of the ranked players attended either! In [Paris, France](/en/events/2014/gppar14/dominguez-dominates-grand-prix-paris) (not Texas), Jérémy Dezani and Christian Calcano tried their hand at Legacy. The Pro Tour *Theros* Champion Dezani lost his win-and-in for Day Two, and although Calcano got his fair share of wins, ending up on 10–4–1 after fifteen rounds, it wasn't enough for Pro Points. 
+
+</div>
 
 For Limited fans, [Mexico City](https://web.archive.org/web/20140220000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpmex14/welcome) was the venue on offer, and another Pro Tour Champion, Craig Wescoe, was in action. Unfortunately, Sealed Deck wasn't kind to Wescoe, and he couldn't advance to Day Two. Meanwhile, Marc Lalague picked up his second career Grand Prix title, putting him in perfect form for the Pro Tour in Valencia later this week. 
 

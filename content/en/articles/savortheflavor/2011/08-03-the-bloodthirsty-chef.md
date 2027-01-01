@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: f39de0f8ad48c967143acc13cec6c33d879fbe62923e8a313035499387acd39c
 ---
+<div class="drop-cap">
+
 Planeswalkers taste the way you'd think.
+
+</div>
 
   
 

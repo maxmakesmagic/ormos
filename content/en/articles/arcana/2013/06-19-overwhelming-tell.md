@@ -72,7 +72,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/14/48/1448bb22ddc345eddf0258a16af27d436146ef128d62d6244cf82a4d13c9e391.jpg)
 
+<div class="drop-cap">
+
 Back in April I unveiled two new promos for our judge program. [That time](/en/articles/arcana/2013/04-05-new-judge-promos) it was Crucible of Worlds and Bribery. This time I'm back with two new judge promos! 
+
+</div>
 
 Before I dive into the promos, though, let me talk to you about the judging community and how it is a crucial part of the community. They help to oversee and facilitate a fun and fair competitive **Magic** scene around the world! 
 

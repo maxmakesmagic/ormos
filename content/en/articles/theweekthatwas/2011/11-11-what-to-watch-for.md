@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: a6c6747a5243b315dadd20ea6280b197235182e51c1ded2a4fabe154b901fbc9
 ---
+<div class="drop-cap">
+
 There are nine players clustered within 14 points of the lead in the Player of the Year race—and a player on a national team 2 points further back. This year's race is easily one of the most hotly contested in the sixteen years of its existence. The 10 pro points on the line for winning this weekend's [Grand Prix San Diego](https://web.archive.org/web/20111111000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/sandiego11) have the potential to let one of these players pull away heading into [Worlds](https://web.archive.org/web/20111111000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=events/magic/worlds) or—should someone lurking behind the pack win—muddy the waters even further.
+
+</div>
 
 ![](https://i.ormos.uk/22/53/2253f46762e86e8942b57e476e040a17e5ec4e7518d90c440fff22333903e423.jpg)  
 

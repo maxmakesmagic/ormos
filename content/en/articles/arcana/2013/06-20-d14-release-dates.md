@@ -70,7 +70,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/5d/6b/5d6b3f1384782d5b32fd6d1d37e1b2e58e2accfdb9bc5bee16b3bb7b77edd55a.jpg)
 
+<div class="drop-cap">
+
 Coming soon to a system near you, ***Magic** 2014—Duels of the Planeswalkers* will be releasing on Xbox LIVE® Arcade, PC/Steam®, PlayStation® Network, iPad®, and for the first time on Android™ tablets next week!
+
+</div>
 
 As with previous years we are rolling out the release of the game over two days across the myriad of platforms. ***Magic** 2014* will release during the date below for the specified platform.
 

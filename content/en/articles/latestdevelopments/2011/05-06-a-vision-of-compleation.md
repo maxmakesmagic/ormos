@@ -95,7 +95,11 @@ render_recovery:
   - Jor Kadeen, the Prevailer
   occurrences: 18
 ---
+<div class="drop-cap">
+
 As a **Magic** developer, I've worked on what is essentially product development for the past three years. One of the lessons I've learned during that time is that it's impossible to create a good product if you don't understand the vision for it. Every product has a big picture, and every little decision you make needs to help create the big picture. This is especially true for the lead of a project, as that is the person who makes both a lot of final decisions and a lot of decisions that are invisible to the team. It is, however, also true for team members, and I was on the *New Phyrexia* team. It was on me to develop my own vision for the set, and see if it matched what everyone else came up with.
+
+</div>
 
 Mark Rosewater talked [during *Scars of Mirrodin* previews](/en/articles/makingmagic/2010/09-19-something-wicked-this-way-comes-part-3) about the four words that he came up with to describe Phyrexia: adaptive, toxic, unrelenting, and viral. I copied that exercise from him, but I didn't want the same results. *New Phyrexia* was, well, new, so I wanted to have some different words.
 

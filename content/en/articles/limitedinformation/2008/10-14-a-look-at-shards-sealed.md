@@ -201,7 +201,11 @@ render_recovery:
   - Tortoise Formation
   occurrences: 235
 ---
+<div class="drop-cap">
+
 S*hards of Alara* Sealed Deck is pretty hot right now. Not only was it the format for the Prerelease and Release events, it is the Swiss format for the Pro Tour–Kyoto Qualifiers ([which are going on right now](/en/events/2008/kyoto08-qualifiers/pro-tourkyoto-2009-qualifiers)) and the next few upcoming Grand Prixs including [Grand Prix–Kansas City](/en/events/2008/kansascity08/grand-prixkansas-city) and [Grand Prix–Paris](/en/events/2008/paris08/grand-prix-paris) which are taking place this weekend. All in all, it's a good time to be a Limited player. 
+
+</div>
 
 So, now that we're done with the hybrid wackiness of *Shadowmoor* and *Eventide*, it's time to get down to the nuts and bolts of *Shards of Alara* Sealed Deck. Before I get to my method for sorting through *Shards of Alara* sealed pools (which fortunately requires a lot fewer piles than *Shadowmoor*/*Eventide* Sealed Deck did) lets talk a little bit about how games of *Shards of Alara* Sealed actually play out.
 

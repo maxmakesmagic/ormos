@@ -68,7 +68,11 @@ archive_source:
   sha256: 3b0c9cef168b44f60415b9d8b5052301d579c149bd0692dec15af027bfcfbb5d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's time for another update in the **Magic** Top 25 Pro Rankings, and this week we focus on the European Grand Prix scene. The last few years have seen huge attendances at Grand Prix, so it was no surprise to see [GP Antwerp](https://web.archive.org/web/20131031000000/https://magic.wizards.com/en/events/coverage/dickmann-unleashes-twins-antwerp) take the record for the largest Modern event ever held, topping out at 1,601 players. 
+
+</div>
 
 Five of the Top 25 came to battle—Stanislav Cifka and Martin Juza of the Czech Republic, the French pair of Raphaël Lévy and Jérémy Dezani, and Israel's Shahar Shenhar. It's worth contemplating what a powerhouse list that is. Cifka is a Pro Tour champion from [Seattle in 2012](https://web.archive.org/web/20131031000000/https://magic.wizards.com/en/events/coverage/ptrtr12). Juza has eighteen Grand Prix Top 8s to his name and was arriving fresh from yet another final at [Grand Prix Hong Kong](https://web.archive.org/web/20131031000000/https://magic.wizards.com/en/events/coverage/nakamura-masters-hong-kong). Raphaël Lévy is in the Hall of Fame. Jérémy Dezani is the defending Pro Tour champion from [Dublin](https://web.archive.org/web/20131031000000/https://magic.wizards.com/en/events/coverage/ptthr13), and Shahar Shenhar is the reigning [World Champion](https://web.archive.org/web/20131031000000/https://magic.wizards.com/en/events/coverage/woc13). That's a *lot* of firepower. 
 

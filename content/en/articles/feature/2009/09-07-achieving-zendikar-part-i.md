@@ -89,7 +89,11 @@ Kelly Digges
 
 ![](https://i.ormos.uk/da/bd/dabd1194cfc4a85a8567fec1829d93732373a4d228e38ef702dd9ba733db55e5.jpg)
 
+<div class="drop-cap">
+
 Welcome to Week 1 of *Zendikar* Previews! Man, you don't know how long I've waited to say that. People often ask me what the hardest part of my job is. My answer is doing things that I'm proud of and excited about and having to wait a year to tell anyone about it. To make matters worse, now that's it's a year later, my head is all caught up in "Lights" block design and how awesome *that* is, but I have to wait a year to talk about that.
+
+</div>
 
 Let me start by taking a moment to remember back to a year ago. I was just about to hand off the set. My team had taken on a real challenge and I was very happy with what we had accomplished. But wait, I'm getting ahead of myself. That's the end of the story. Let's start at the beginning. (And yes, this story will lead to today's preview card.)
 

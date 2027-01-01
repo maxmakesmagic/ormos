@@ -77,7 +77,11 @@ archive_source:
 ---
 ![](https://i.ormos.uk/64/8b/648b0a24b67bce8cf073990af4751c94d28674450357d003af0bfa8235078088.jpg)  
 
+<div class="drop-cap">
+
 During my recent visit to [U.S. Nationals](https://web.archive.org/web/20090811000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat09/welcome) in Kansas City, I had a particularly brutal turn with my [Uril, the Miststalker](https://web.archive.org/web/20090811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uril%2C+the+Miststalker) Elder Dragon Highlander deck. With a 7/7 Uril in play, a [Runes of the Deus](https://web.archive.org/web/20090811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runes+of+the+Deus) in my hand, and two defenseless opponents—plus the "21 general damage is lethal" rule in EDH—I had a choice: Who was I going to kill?
+
+</div>
 
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uril%2C+the+Miststalker"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Uril%2C+the+Miststalker"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runes+of+the+Deus"><img alt="" src="https://i.ormos.uk/1e/32/1e32e889604245da5bfe64c46b955aeaeb26cdddb824979de83f781284087983.jpg"></a></div></div></td></tr></tbody></table>
 

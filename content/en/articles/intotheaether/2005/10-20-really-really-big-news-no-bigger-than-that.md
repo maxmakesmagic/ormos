@@ -74,7 +74,11 @@ render_recovery: []
 
 *(This article originally ran on **magicthegathering.com** on June 30, 2005.)*
 
+<div class="drop-cap">
+
 First off, let me say right up front that this isn't a joke. When you finally read what the really big news is, your first impression may very well be disbelief. You may find yourself checking the calendar, wondering if it's somehow April Fools in June. Let me assure you, this is all genuine news, exclusively revealed here for the readers of Into the Aether (even preempting the press release, whoo hoo!).
+
+</div>
 
 Anyway, about a month ago, I got the following email from my esteemed editor Scott Johns:
 

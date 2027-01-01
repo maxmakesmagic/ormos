@@ -114,7 +114,11 @@ render_recovery:
   - Burst Lightning
   occurrences: 182
 ---
+<div class="drop-cap">
+
 Welcome to Feedback week here on **Magicthegathering.com**. The new core set has a lot of people brewing, and I'd like to respond to a few email requests and build a deck in the process. I've always been happy to explore the furthest reaches of an archetype. 
+
+</div>
 
 The most frequent topic of emails I receive, excluding requests for non-budget lists, is deck building. Newer players often want a quantifiable method to deck building. Unfortunately, deck building is not usually a process that can be broken down into a uniform order of actions.
 

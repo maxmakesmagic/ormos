@@ -136,7 +136,11 @@ render_recovery:
   - Snapcaster Mage
   occurrences: 198
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research, DailyMTG.com’s exclusive **Magic Online** column. Last week, [Ryan Spain](https://web.archive.org/web/20130625135947/https://www.wizards.com/Magic/Magazine/Archive.aspx?author=Ryan%20Spain) wrote an excellent piece on the improvements that have been made to the **Magic Online** Beta Client. Be sure to [check it out](/en/articles/makingmagic/2013/03-13-the-beta-goes-on) if you didn’t get a chance to read it. The new Beta Client offers a ton of features that make **Magic Online**‘s game play more seamless and allow players to operate more as they would in a live game of **Magic**. The new interface may seem strange at first if you’re used to the original, but your collection, trading, and deck building have undergone changes that should make the new client more user friendly than the current **Magic Online**. A full list of changes to the beta client [can be found here](https://web.archive.org/web/20130321000000/http://community.wizards.com/go/thread/view/75846/29466403/wide_beta_changelist). 
+
+</div>
 
 The latest Standard format has been in constant flux since its inception. Once again, the pendulum seems to be swinging toward more aggressive strategies as we see aggressive Naya, Gruul, and Red strategies performing well with consistency.
 

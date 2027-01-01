@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/4b/f7/4bf79c961c59d83e7d660b3d6680d811192bdaacf6a69f87fe5a79a919b316e1.jpg)*Tom Van de Logt, a blast from the past.*
 
+<div class="drop-cap">
+
 Looks like a former World Champion was timeshifted into our midst. Tom Van de Logt was the 2001 Magic world champ, but hasn't been a Pro Tour regular in many years. Shuhei Nakamura has merely taken seventh place at a worlds, in 2005. Shuhei's recent victory at Grand Prix Hiroshima may indicate he's does have some game. Regardless, both of these players find themselves at the 2-2 stage entering this round. Champion statuses notwithstanding, the loser of this match would not be playing Day Two of Pro Tour - Kobe.
+
+</div>
 
 ### Game 1
 

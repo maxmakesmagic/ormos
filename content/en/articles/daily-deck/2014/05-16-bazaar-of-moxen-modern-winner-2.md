@@ -101,7 +101,11 @@ render_recovery:
   - Sunlance
   occurrences: 41
 ---
+<div class="drop-cap">
+
 The [Bazaar of Moxen](http://www.bazaar-of-moxen.com/en/bazaar-of-moxen-coverage-bom9,24.html) tournament series, in Annecy, France, recently added Modern to its suite of Eternal offerings, with the main event drawing 307 players. At the end of the day, Serafin Wellinger was the last player standing, piloting a unique green-white deck with a variety of disruptive elements. 
+
+</div>
 
  ![Leonin Arbiter](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Leonin%20Arbiter&options=) 
 

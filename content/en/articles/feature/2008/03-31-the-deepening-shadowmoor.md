@@ -86,7 +86,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/9e/48/9e489e40c32467c5ba06ba75ccb3cb3cb24a8181c95bc2eda15121cb83559614.jpg)
 
+<div class="drop-cap">
+
 Cinderella's sisters cut off pieces of their feet to fit into the glass slipper, and get their eyes pecked out by birds at the heroine's wedding. The Little Mermaid's legs feel as though she were walking on knives with each step, and she turns into sea foam because she has no soul. In "The Robber Bridegroom," a young woman condemns her cannibalistic husband-to-be to death by showing her wedding party a severed finger from one of her fiancé's unfortunate victims. These were the kinds of stories once told to children all across Europe.
+
+</div>
 
 Fairytales weren't always the light, innocent fare we think of today. Once they were warnings to children to behave properly, or to observe cultural norms—and their tellers weren't afraid to use fear to get the point across. These were stories filled with horrible monsters, bloody death, and hideous fates, and these are the tales that contribute their atmosphere to *Shadowmoor*. This is the dark side of the fairy tale, the kind told by the appropriately named Brothers Grimm, filled with eyes glowing in the dark, slavering goblins, and night that never ends.
 

@@ -88,7 +88,11 @@ archive_source:
   sha256: 48fc099aa04ae582f7831da8ecfe6b27ecda4f588cbaab568d0a06fa4a701b11
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello, everybody! I hope you're all enjoying the lovely month of February. It's one of the good ones, despite being the source of blahs of all kinds. Personally, the highlight of the month will either be last weekend's *Morningtide* release or Valentine's Day a week from today. The jury is still out on that one. Either way, I'm hoping for a [swell of courage](https://web.archive.org/web/20080207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=swell+of+courage) (and *no* [Fire Juggler](https://web.archive.org/web/20080207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fire%2BJuggler)). 
+
+</div>
 
 As you may or may not know, the first week back from our holiday re-runs, I wrote [an article](/en/articles/houseofcards/2008/01-10-house-of-commons-blowout-spectacular) about taking four copies of each *Lorwyn* common and building thirteen, roughly equal decks with them. All in all, it was a fun experiment, a cute stunt that I'm happy to say was very well received—so much so, in fact, that it looks likely that I will attempt to do it again with the commons of *Shadowmoor* a week or so B.D. (Before "Doughnut"). 
 

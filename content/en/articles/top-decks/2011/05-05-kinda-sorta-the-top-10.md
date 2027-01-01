@@ -74,7 +74,11 @@ archive_source:
   template: drupal
   sha256: 23f613f2b135b48645d5389f87d571be419ca35983b730ede4e245541c0d9b1a
 ---
+<div class="drop-cap">
+
 N*ew Phyrexia* is awesome!
+
+</div>
 
   
 

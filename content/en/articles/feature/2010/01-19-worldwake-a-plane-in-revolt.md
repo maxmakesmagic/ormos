@@ -86,7 +86,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/88/7b/887b512a691ddd6ff662f24b68dd58112dc312f8d2253c0f0476b40537c943ae.jpg)
 
+<div class="drop-cap">
+
 It's a force more powerful than history and more far-reaching than gravity. It's more pervasive than time and more all-encompassing than consciousness. It's mana, and it's the force that makes magic possible.
+
+</div>
 
 On Zendikar, mana flows ferocious and wild, containing within it so much raw potential that even the simple act of forming a mana bond there can generate spectacular magical effects. For this reason, planeswalkers flock to the plane, eager to explore its lands, brave its perils, and weave its coveted mana into potent spellcraft. The plane itself, for its part, has always been clear in its reaction.
 

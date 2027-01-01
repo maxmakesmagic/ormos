@@ -162,7 +162,11 @@ render_recovery:
   - Dissipate
   occurrences: 156
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab. This week I've got a mixed bag of sorts for you all. The most obvious party favor in the bag is exalted, the given theme to this week's website coverage. However, I have a lot more Omniscience decks in my inbox that I think deserve a mention, so the second half of today's column will be dedicated to those.
+
+</div>
 
 ![](https://i.ormos.uk/d6/ed/d6edf2a729539bd35fadb998a83e164f8158f2e7c234077c38b95290751ce8ce.jpg)
 

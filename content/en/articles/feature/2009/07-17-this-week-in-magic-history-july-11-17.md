@@ -64,7 +64,11 @@ render_recovery: []
 
 ![Nicolai Herzog](https://i.ormos.uk/4e/2b/4e2b7d2e9aa35431e10b30aea886a1bdc38b8087ba81b911b1bf22cdfc7335df.jpg)
 
+<div class="drop-cap">
+
 It was a weekend when the dinosaurs came out to play, the Japanese dominated, and for the first time in 50 Pro Tours, no American made the final day. In the end, however, it was Von Dutch (Jeroen Remie, Jelger Wiegersma, Kamiel Cornelissen) that conquered all. 
+
+</div>
 
 The mega-team from the Netherlands arrived with seven Pro Tour top 8s to their name, but no final day victories. That is no longer the case, as they qualified for the top 4 with a round to spare, then brushed aside Pocket Rockets (Paul Russell, Joseph Derro, Matthew Wood), a team of Canadian amateurs, in the Top 4 on their way to the finals. 
 

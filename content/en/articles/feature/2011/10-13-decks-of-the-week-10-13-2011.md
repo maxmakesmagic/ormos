@@ -68,7 +68,11 @@ archive_source:
   sha256: 10ce5ee00cf3c02881c9961833d12931e58854752d3d7865811de65557466de4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last weekend threw open the flood gates on *Innistrad* in the Limited environment. Grand Prix Milan saw almost 1,800 players take their shot at glory, with Italy's Marco Ricci emerging out of a strong Top 8 to [keep the title on home soil](https://web.archive.org/web/20111013000000/https://magic.wizards.com/en/events/coverage/innistrad-italy-sees-ricci-run-rampant). The qualifier season for Pro Tour *Dark Ascension* got into full swing as well, with three players already earning their tickets to the first Pro Tour of 2012 in sunny Honolulu. Makes you wonder... do zombies surf?
+
+</div>
 
 *   [**Magic Online** *Innistrad* Prerelease Events](/en/articles/magiconline/2011/09-27-magic-online-innistrad-prerelease-events): October 13-15
 *   *Innistrad* on Sale in **Magic Online**: October 17

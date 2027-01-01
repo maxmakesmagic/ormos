@@ -72,7 +72,11 @@ archive_source:
   sha256: bfc34c7477953ec0a23e31a6646efa8c07474a0ffda2fbb8bdd731f414e6414a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 T*he first round of this [Legends Bracket edition of You Decide!](https://web.archive.org/web/20060307000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/youdecide_legendsbracket.asp) is over. Here's an overview of how the top seeds performed, and some commentary on the seemingly inevitable upsets.*
+
+</div>
 
 The seedings largely held true in the picturesque region of **[Tolaria](https://web.archive.org/web/20060307000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/LegendBracketTolaria_R2.jpg)**, with only the fifteenth-seed [Tolsimir Wolfblood](https://web.archive.org/web/20060307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolsimir+Wolfblood) scoring an upset over second-seeded [Sol'kanar the Swamp King](https://web.archive.org/web/20060307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sol%27kanar+the+Swamp+King). It remains to be seen if anything can get in the way of the mighty [Sliver Queen](https://web.archive.org/web/20060307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Queen). Likewise, the only upset in **[Hammerheim](https://web.archive.org/web/20060307000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/LegendBracketHammerheim_R2.jpg)** was [Ambassador Laquatus](https://web.archive.org/web/20060307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ambassador+Laquatus) taking his thirteenth seed and beating [Gerrard Capashen](https://web.archive.org/web/20060307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gerrard+Capashen) over the head with it. [Hammerheim](https://web.archive.org/web/20060307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hammerheim) still looks set for the glamorous Akroma-vs.-Phage quarterfinal matchup.
 

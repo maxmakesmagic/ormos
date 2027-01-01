@@ -63,7 +63,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 Wizards of the Coast wird zeitgleich zum Erscheinungstermin des Sets *Fragmente von Alara* am 3. Oktober 2008 einige Neuerungen einführen, die das Sammelkartenspiel und andere Veröffentlichungen betreffen. Folgende Änderungen finden statt: 
+
+</div>
 
 ### Produktänderungen beim Sammelkartenspiel
 

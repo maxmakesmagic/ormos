@@ -68,7 +68,11 @@ archive_source:
   sha256: 89d17370af00551c9f0b2e3cc24ca7f28f3e4a653d38c7f77535e5a68ba518b2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's the last weekend to qualify for Pro Tour *Avacyn Restored* in Barcelona. Check out the Modern decklists below and look for one of the 13 [Pro Tour Qualifiers](https://web.archive.org/web/20120330000000/https://magic.wizards.com/en/node/640181) happening worldwide this weekend. April 1 also marks the end of the season to earn invitations to your country's [World **Magic** Cup Qualifiers](https://web.archive.org/web/20120330000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/worldmagiccup/qualifiers) via Planeswalker Points thresholds, so find a tournament near you and earn those invitations! 
+
+</div>
 
 *   **Grand Prix Kuala Lumpur (Standard)**
 

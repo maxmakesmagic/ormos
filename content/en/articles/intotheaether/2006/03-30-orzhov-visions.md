@@ -1638,7 +1638,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 In honor of Orzhov Week and the fact that *Visions* is going to be released on ***Magic** Online* very very soon (tune in next week for details!), I thought I'd take a peek at *Visions* through a lens Dark and Light.
+
+</div>
 
 ### *VISIONS* BLACK
 

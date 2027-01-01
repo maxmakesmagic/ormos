@@ -92,7 +92,11 @@ archive_source:
   sha256: 092d7061623db92464d199f9f7f577401cfb76a6c715f015ef10bb711d687143
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Writing flavor text for *Magic* cards is among the weirdest of ways to get paid for writing. It's still *writing*, of course—that grueling process of opening a vein and pouring your lifeblood into a nearby keyboard. You still get inside characters' heads and compose realistic scenes based on the setting; you still dread the deadlines and pull off marathon writing sessions the night before. But flavor text is its own crazy love-child crossbreed of world-building, poetry and collaboration—an experience unlike any other a writer might undertake. Among the other *Magic* hats I wear at Wizards of the Coast, I write flavor text. Today I take you through some of my experiences writing for *Guildpact*.
+
+</div>
 
 ### One Brief Moment in the *Magic* world
 

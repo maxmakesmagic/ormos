@@ -76,7 +76,11 @@ archive_source:
   sha256: cc8ab8dab04cd2d87cf9bf033329b64514de65864540e7905bff4bc79bdb7e09
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The last couple of Limited Information columns have been dealing with the sealed deck format and whilst I do plan on returning to that before the end of this PTQ season I thought I'd change gears slightly and switch back to draft for this week's column. This is still relevant of course as the Top 8 of the current PTQs are run using Rochester draft so you still need to know how to draft if you want to win that slot.
+
+</div>
 
 I'm not going to devote a whole column to Rochester draft at this point in time as it's pretty easy to sum up. Due to the fact that all of the cards are seen and everyone's colour preferences are known fairly early on in the draft it tends to be a bit more cooperative than booster drafts are. It's rare for two players sitting adjacent to each other to be drafting the same colours and if they are they'll probably be going home early, as they'll be fighting a lot over the best cards. One of the main keys to winning in Rochester is simply to be drafting the most under-drafted colour at the table. If white is very strong then you might be doing well to be one of only three white drafters but similarly if red is very weak then being one of two red drafters might not be a good thing. Figure out how many players each colour can support and try to be in the colour that's being drafted by fewer players than you would expect.
 

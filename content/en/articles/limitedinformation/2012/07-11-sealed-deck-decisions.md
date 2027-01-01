@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Sealed Deck tournaments offer a unique play experience. While you don't have any control over what you open in your sealed pool, you have complete control over how you build your deck.
+
+</div>
 
 ![](https://i.ormos.uk/61/d4/61d40c5d6f5775529d7bf4bdf8ca66bd62d8ed51fad38af5708877e8992d40f7.jpg)
 

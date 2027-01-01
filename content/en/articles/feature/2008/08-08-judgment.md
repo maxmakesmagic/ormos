@@ -87,7 +87,11 @@ The Mirari has bounced around from owner to owner, from zealous aven leaders to 
 *   [![Painflow](https://i.ormos.uk/f7/07/f70731b876ff0c0e6a677448d5266b8cb50a9f8672a837a381ebe7535005aa56.jpg)Painflow](https://web.archive.org/web/20080808000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_judgment_themedeck#deck3 "Click to view 'Painflow'.")
 *   [![Spectral Slam](https://i.ormos.uk/df/1a/df1ae0f6e1a4f4e37ec04a2a979b2cb175cb263d5c6b60350c93ce31915aa825.jpg)Spectral Slam](https://web.archive.org/web/20080808000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_judgment_themedeck#deck4 "Click to view 'Spectral Slam.")
 
+<div class="drop-cap">
+
 In *Judgment*, The powerful forces of white and green ascend to counter the black dominance of the *Torment* expansion. The Mirari has changed hands and Kamahl, who has been instructed to talk to the Nantuko and learn the ways of the druids, now wields the vastly powerful artifact.
+
+</div>
 
 * * *
 

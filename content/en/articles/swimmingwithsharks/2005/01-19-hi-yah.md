@@ -82,7 +82,11 @@ render_recovery: []
 ---
 <table><tbody><tr><td>&#10;						<br><i>Which one would you block?</i></td></tr></tbody></table>
 
+<div class="drop-cap">
+
 On my sixth turn, I laid out two face down creatures. The opponent smashed me with several creatures. It wasn't enough damage to kill me, but it seemed like the right play to ensure I was dead to an alpha strike the next turn. I didn't block: there was only one way I was going to win this game. He played one post-attack blocker and passed.
+
+</div>
 
 I untapped and sent both morphs. With me dead on the board provided he didn't lose to a stupid pump spell after letting all four in, he correctly blocked one of the morphs. Unfortunately for him, he chose *which* creature to block incorrectly. I flipped [Rockshard Elemental](https://web.archive.org/web/20050119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rockshard+Elemental) and killed him with a giant double-striker. Congratulations to me: Welcome to Day Two.
 

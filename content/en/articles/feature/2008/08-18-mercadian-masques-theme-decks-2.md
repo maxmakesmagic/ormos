@@ -72,7 +72,11 @@ render_recovery: []
 
 ### ![](https://i.ormos.uk/1c/49/1c4971cc42791a5f40e35cc9e7974dea0898fbb5a47531a1ffc33b412ff04b92.jpg)Tidal Mastery
 
+<div class="drop-cap">
+
 Master the ocean's surge and thunder with Tidal Mastery. Establish a line of creature defense, counter assaults, then pound away like the ceaseless sea.
+
+</div>
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
 
@@ -137,7 +141,11 @@ Master the ocean's surge and thunder with Tidal Mastery. Establish a line of cre
 
 ### ![](https://i.ormos.uk/bc/48/bc48c2eef6962e886bb5e13ad47347c2a0ff012bf4d00cb80acb6a8f77d776db.jpg)Rebel's Call
 
+<div class="drop-cap">
+
 Recruit creatures straight from your library and overrun opponents with Rebel's Call. Command Rebel creatures that can recruit their comrades, then move in for the final, all-out horde attack.
+
+</div>
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
 
@@ -196,7 +204,11 @@ Recruit creatures straight from your library and overrun opponents with Rebel's 
 
 ### ![](https://i.ormos.uk/2b/1e/2b1ee55f15804b8cb5b6f7643da0c3ba8c8b4eae52b44397f5c84a607c8db550.jpg)Disruptor
 
+<div class="drop-cap">
+
 Lay down some good old-fashioned, gruesome carnage. The Disruptor is all about punishment and pain, with land and hand destruction galore.
+
+</div>
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
 
@@ -271,7 +283,11 @@ Lay down some good old-fashioned, gruesome carnage. The Disruptor is all about p
 
 ### ![](https://i.ormos.uk/25/db/25dbaac5e5287e787f3221b36dec24e6744dc545ea63a6f2b933cb2427bdd9e0.jpg)Deepwood Menace
 
-TTorch the battlefield, then bring on the leaping hordes of destruction. Deepwood Menace keeps the table clear for oblivion's thundering approach.
+<div class="drop-cap">
+
+Torch the battlefield, then bring on the leaping hordes of destruction. Deepwood Menace keeps the table clear for oblivion's thundering approach.
+
+</div>
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
 

@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 10
 ---
-Aftera tournament as big and important as the [2006 World Championships](https://web.archive.org/web/20061207000000/https://magic.wizards.com/en/events/coverage/mihara-dutch-crowned-world-champions) (especially one with two out of three formats being Constructed), there is one thing that the average Swimming With Sharks reader is interested in: decklists!
+<div class="drop-cap">
+
+After a tournament as big and important as the [2006 World Championships](https://web.archive.org/web/20061207000000/https://magic.wizards.com/en/events/coverage/mihara-dutch-crowned-world-champions) (especially one with two out of three formats being Constructed), there is one thing that the average Swimming With Sharks reader is interested in: decklists!
+
+</div>
 
 ### The World Champion's Deck: Dragonstorm
 

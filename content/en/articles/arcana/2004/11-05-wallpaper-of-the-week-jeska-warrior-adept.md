@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper, heading back into past sets for a bit, is rk post's **Jeska, Warrior Adept** from the *Judgment* set. Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

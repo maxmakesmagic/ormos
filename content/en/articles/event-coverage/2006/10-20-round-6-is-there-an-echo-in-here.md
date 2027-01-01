@@ -43,7 +43,11 @@ archive_source:
   sha256: d59619987355b5105548726265b5c093e446d07ce12a05b183c633974561e4a3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Both players were 3-2 entering this round, so only one could advance. (Day One has 7 rounds, but there's a cut after Round 6 that requires at least 12 points to advance. Those that make it get to participate in the third draft of the day, then play the first match of that draft tonight, continuing play tomorrow until the cut to Top 8.) The two players chatted as they shuffled up their decks, but both were clearly thinking about what was at stake. Sam took the roll and decided to play first. I've heard some debate on the play/draw decision for this format over the last couple days, but when I asked Sam if he'd run into anyone choosing to draw first, he very quickly scoffed, "No, and they'd be an *idiot*! It's not even close!"
+
+</div>
 
 (Sam chose to play.) 
 

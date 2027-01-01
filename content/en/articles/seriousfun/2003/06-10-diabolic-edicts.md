@@ -522,7 +522,11 @@ render_recovery:
 ---
 ### Encouraging creativity through restrictions
 
+<div class="drop-cap">
+
 In a theme week where flavor rules all, this column feels quite a bit at home. Mark and Aaron's vision of Serious Fun was always about ignoring what tournament players did (check!) and coming up with strange ideas for readers who felt the same way. The strange ideas might be uses for specific cards, or full-blown decks that only work well in non-sanctioned formats, or thoughts on the formats themselves.
+
+</div>
 
 That last bit – different formats – is something we haven't done in a few weeks here at Serious Fun, so we'll take this week to revisit. Following are six different “top-down” format ideas, each with multiple variants. These are meant to inspire flavor in your group, and get players to come up with crazy stuff outside of their comfort zone. This is because they force restrictions onto players that most decks won't naturally meet, and restrictions breed creativity.
 

@@ -60,7 +60,11 @@ archive_source:
   sha256: e7d97d206c27ac3588913b0ea3e93063c1b79bee2ed8605a6f57199a1b7d6115
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to another edition of [Sketches](https://web.archive.org/web/20060316000000/http://archive.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:)! Today we take a look behind the scenes of the creation of the art of the blue blocker-replicating spell from *Guildpact*, **[Thunderheads](https://web.archive.org/web/20060316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunderheads)**. But first, some background on the artist, Hideaki Takamura.
+
+</div>
 
 [Sowing Salt](https://web.archive.org/web/20060316000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sowing%2BSalt)
 

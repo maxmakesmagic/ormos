@@ -76,7 +76,11 @@ archive_source:
   sha256: caeef7cb9326d9b0b5be21f3805e892474f786478d280e1db89cb4f742ce1f2a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's time once again to take a jaunt through the records of Multiverse, the database we use to store and work on the card files, and see what people were thinking about during the design and development of *Dragon's Maze*. Some comments will be insightful, some will be snarky, but I hope they are all entertaining.
+
+</div>
 
 But first, the cast:
 

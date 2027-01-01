@@ -71,7 +71,11 @@ archive_source:
   sha256: 15d4067f7523cbf245d103c9f0d12277043d0e30e1ec790bdf8e2e20de86271e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We've got two wallpapers this week, and one of them has two things on it. That's like *three* wallpapers!
+
+</div>
 
 First up, to remind you that *Duel Decks: Divine vs. Demonic* hits stores today, we've got a wallpaper that combines Chippy's new [Akroma, Angel of Wrath](https://web.archive.org/web/20090410000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%2C+Angel+of+Wrath) and [Lord of the Pit](https://web.archive.org/web/20090410000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+the+Pit):
 

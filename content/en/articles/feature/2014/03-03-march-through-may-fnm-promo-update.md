@@ -60,7 +60,11 @@ archive_source:
   sha256: 0a9af44a915bb6d4bbd93200994972a632edece586e3370117edcef12142bd28
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to March 2014! Let's take a look ahead and see what FNM Promo you can earn if you hit your local game store this Friday, as well as a peek further into the future to see what is coming down the pike.
+
+</div>
 
 ### March 2014
 

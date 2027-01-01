@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/c9/de/c9de8f1110dfec31b1629236ed062e3dcb5bc25475917bba2b1e295c64ab154b.jpg)
 
+<div class="drop-cap">
+
 It has been a rough adjustment getting reacquainted with the East Coast Winter after spending nine days in Hawaii. Between the cold weather and the jet lag it has been a struggle to get myself in front of a keyboard despite having such an interesting and exciting Pro Tour to follow-up on. 
+
+</div>
 
 One of the most interesting things about my trip to Hawaii was my hat. I have never, ever owned a hat that I could not crumple up and stuff in my back pocket before. Except for a knit winter hat I have never found headwear that could accommodate my skull before my trip to the Royal Hawaiian Hotel gift shop. I was apparently the beneficiary of being in a part of the world frequented by massive Fijian, Samoan, and Hawaiian hat racks. The irony of the whole situation is that finding my hat came only days after having one of the few haircuts I have ever liked in my adult life. 
 

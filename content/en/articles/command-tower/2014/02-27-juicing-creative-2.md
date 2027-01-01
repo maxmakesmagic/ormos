@@ -57,7 +57,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 I love these words. 
+
+</div>
 
 ![](https://i.ormos.uk/32/20/3220f0929039c81006c5df64c94a31d80b29a757be3cfa441ee89520bcf7d752.jpg)
 

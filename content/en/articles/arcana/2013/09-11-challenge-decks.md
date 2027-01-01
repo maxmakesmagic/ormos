@@ -70,7 +70,11 @@ archive_source:
   sha256: d9084726a86fb636787567fb92c0379e288f383d177cbe5096a93e41a0384cb1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Game Day is the third step on *Theros*'s Hero's Path. If you go to your local game store you'll be able to both play in Game Day as well as take on the challege of defeating the Hydra!
+
+</div>
 
 Starting October 19, 2013, stores will begin having a new sort of activity for players to try and it's something we call a "Challenge Deck." This is a completely new way to play **Magic**.
 

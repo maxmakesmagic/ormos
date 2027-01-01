@@ -88,7 +88,11 @@ archive_source:
   sha256: 1c19ec6c1dc3a3cbe46cf61c234f4b2b5a3854362cd27e22399190bababc42ea
 render_recovery: []
 ---
+<div class="drop-cap">
+
  Welcome to the *Lorwyn Survival Guide* [\*](#footnote1), part of the award-winning *Survival Guide* series of interplanar travel books. Lorwyn seems out of the way to most planeswalkers, but is definitely well worth the trip. If you're willing to do your research, prepare adequately, and tread carefully, an excursion to idyllic Lorwyn can be one of the most rewarding and enlightening experiences of your plane-traveling career. This Guide will take you through all the sights, sounds, and spellcraft you'll encounter on your trip to Lorwyn.
+
+</div>
 
 **Travel Routes**
 

@@ -245,8 +245,12 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Last week’s poll starts with a supposition, what if you were drafting a white/green/red deck and you could firstpick a common of your choice in *Guildpact*, knowing you already have a Farseek.  
  When I am drafting Selesnya/Boros, I usually end up with a fourth color as the cards in *Guildpact* aren't too impressive for any of those guilds. Then, I go for either blue or black. I like blue better though, as Ogre Savant, Steamcore Weird and Izzet Chronarch are way less popular than Douse in Gloom, Blind Hunter and Pillory of the Sleepless and therefore, you’ll be able to pick more of them.
+
+</div>
 
 <table><tbody><tr><td colspan="3"><b> After picking a Farseek, what would you take </b></td>&#10;</tr>&#10;<tr><td>Streetbreaker Wurm</td>&#10;<td>812</td>&#10;<td>45.5%</td>&#10;</tr>&#10;<tr><td>Wildsize</td>&#10;<td>520</td>&#10;<td>29.1%</td>&#10;</tr>&#10;<tr><td>Pyromatics</td>&#10;<td>241</td>&#10;<td>13.5%</td>&#10;</tr>&#10;<tr><td>Ghor-Clan Savage</td>&#10;<td>142</td>&#10;<td>8.0%</td>&#10;</tr>&#10;<tr><td>Ogre Savant</td>&#10;<td>70</td>&#10;<td>3.9%</td>&#10;</tr>&#10;<tr><td><b>Total</b></td>&#10;<td><b>1785</b></td>&#10;<td><b>100.0%</b></td>&#10;</tr>&#10;</tbody></table>
 

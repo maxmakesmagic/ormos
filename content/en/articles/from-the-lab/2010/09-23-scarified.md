@@ -149,7 +149,11 @@ render_recovery:
   - Tribal Flames
   occurrences: 117
 ---
+<div class="drop-cap">
+
 Hello all, and welcome back to the Lab! These past couple of weeks, Wizards has been honoring its quarterly tradition of a previewing a new set, card by card. It's like a lamp is slowly lighting up a dark room: The enlightening knowledge trickles in, bit by bit, and builds up to a giant crescendo of light where the whole lamp suddenly turns on. For those still in the dark (get it?) I'd recommend heading over to the newly dropped [Visual Spoiler](https://web.archive.org/web/20130701161434/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/scarsofmirrodin/spoiler), for that moment has arrived. All of *Scars of Mirrodin* is finally viewable!
+
+</div>
 
 ![](https://i.ormos.uk/f3/1c/f31c0a3829ff8b150399776120ff5222a58f207002f9f55a73a0acb67d12ab90.jpg)
 

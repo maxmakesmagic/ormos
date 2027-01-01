@@ -59,7 +59,11 @@ render_recovery:
   - Adarkar Valkyrie
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Magic Weekend 2006 was a smashing success. Congratulations to all the winners, including those in the Contest of the Year and the Create Your Own Magic contests.
+
+</div>
 
 ### Contest of the Year
 

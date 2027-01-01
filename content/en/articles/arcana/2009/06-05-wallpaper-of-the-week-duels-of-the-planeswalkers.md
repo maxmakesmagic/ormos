@@ -60,7 +60,11 @@ archive_source:
   sha256: a2eb79b33d8db07117bec35a1b9b3cf012045b643d7f45a54a8c5f5a21a40c28
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As we told you [on Wednesday](/en/articles/feature/2009/06-03-duels-of-the-planeswalkers-challenge-your-might), *Duels of the Planeswalkers* is coming out on June 17. Go to the [Duels of the Planeswalkers](https://web.archive.org/web/20130905210530/http://www.wizards.com/magic/digital/duelsoftheplaneswalkers.aspx?) web site for how to order. So we thought we'd run up to it with a few wallpapers! Enjoy.
+
+</div>
 
   
 

@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 8
 ---
+<div class="drop-cap">
+
 It was one of those big, crazy ideas where afterward you're never quite sure how it started... except actually I know exactly how it started, because it started in the public folder in Outlook that we use to organize our weekly Draft Club. (We're not actually a club per se—really more of a group, or maybe a pack, if you'll pardon the pun—but the Outlook folder is called Draft Club, and the name stuck.)
+
+</div>
 
 The idea? A *Lorwyn* Rotisserie Draft, in which eight players would draft an entire set of *Lorwyn*. And the beginning of it? Before the set had even been released:
 

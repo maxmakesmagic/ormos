@@ -91,7 +91,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Since everything I'm about to talk about rests on you understanding a key element of *Innistrad* (and yes, I'm talking about "Mechanic X"), I suggest you start by clicking here.
+
+</div>
 
 [Double-Faced Card Rules](https://web.archive.org/web/20110829000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/innistrad/dfcrules)
 

@@ -52,7 +52,11 @@ archive_source:
   sha256: a9880be254a4d71e08369911cafe469c354545738167e7b494c9e4f9c0a88e22
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features [Drown in Sorrow](https://web.archive.org/web/20140305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drown+in+Sorrow) artwork from *Born of the Gods* by Noah Bradley. Enjoy.
+
+</div>
 
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/c9/58/c9585dd05debcdc91698e0b69b220a1e27c17aac13e2b51420feb41a943aa50b.jpg"></td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Drown in Sorrow" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Drown+in+Sorrow"></div>&#10;			</div>&#10;			</td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

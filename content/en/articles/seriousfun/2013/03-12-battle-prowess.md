@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 514ecef3a5c211c17c79c7f6e9f3a8887bbe889389472b928b16c7d3ee009811
 ---
+<div class="drop-cap">
+
 What do you think about when you hear the words "multiplayer **Magic**?" Do you think of a popular format, like [Commander](https://web.archive.org/web/20130312000000/https://archive.wizards.com/Magic/tcg/article.aspx?x=magic/rules/edh)? Do you recall [ways and wonders of making multiplayer happen](/en/articles/seriousfun/2012/08-14-the-eight-rules-for-multiplayer-magic)? Perhaps [historic principles of battling for supremacy among many](/en/articles/seriousfun/2004/08-10-cutting-things-short)?
+
+</div>
 
 When I think about multiplayer, it's what many of us call Free-for-All: each player is out for him- or herself, and the last player standing wins. It's multiplayer at its essential core and it's how I imagine the Gruul would play **Magic**, given their penchant for demonstrating strength within groups.
 

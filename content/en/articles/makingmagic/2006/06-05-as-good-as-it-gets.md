@@ -84,7 +84,11 @@ archive_source:
   sha256: e05fe9fdb636307adae046201560af892b891f8a6322bdcb8c0466063c3ed278
 render_recovery: []
 ---
-Letme begin by explaining that I had a topic I'd been planning for several weeks. I wrote the first draft of the article and it became apparent to me that the topic wasn't working. So at the last moment I had to audible and switch to a new topic. (I'll work with this other topic, but it's going to need a new approach if I'm going to make it work, so it might take some time.) It isn't a theme week, so I can write about anything I want. You know, unless it doesn't have anything to do with **Magic** (and even then, a few loose connectors and even that flies occasionally). Easy as pie, right?
+<div class="drop-cap">
+
+Let me begin by explaining that I had a topic I'd been planning for several weeks. I wrote the first draft of the article and it became apparent to me that the topic wasn't working. So at the last moment I had to audible and switch to a new topic. (I'll work with this other topic, but it's going to need a new approach if I'm going to make it work, so it might take some time.) It isn't a theme week, so I can write about anything I want. You know, unless it doesn't have anything to do with **Magic** (and even then, a few loose connectors and even that flies occasionally). Easy as pie, right?
+
+</div>
 
 Ever wonder why we have a theme week every other week? There are a number of reasons, but one of the most important is it's a helpful tools for the writers. It's hard coming up with a topic week in and week out. The theme weeks help guide the writers to ideas. (Remember my mantra – restrictions breed creativity.) What this means is that I was stuck on my own for this week. All looked lost when I flashed back to an interview I did several weeks ago.
 

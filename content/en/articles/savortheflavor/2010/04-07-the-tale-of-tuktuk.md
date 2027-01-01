@@ -76,7 +76,11 @@ archive_source:
   sha256: 70e32b92a77f6d16a1a12a1da354ad849321357ffac25c52c79be3f6f3970c0d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The Eldrazi have recently risen, but their presence has affected Zendikar in subtle ways for thousands of years. Tendrils of their incomprehensible energies have slunk into certain dark crannies of the world, making the plane even more dangerous than the savage tales would have you believe. Long before they blotted out the sky with their mighty forms, the Eldrazi cast a shadow that spread upward from below.
+
+</div>
 
 ### Eldrazi Ruins and Tainted Hedrons
 

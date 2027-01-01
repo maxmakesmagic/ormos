@@ -67,7 +67,11 @@ render_recovery: []
 
 * * *
 
+<div class="drop-cap">
+
 Young phenom Shahar Shenhar faced down Brazilian graybeard Willy Edel this round, both having enjoyed a victory in their first match of the tournament. As is the rule at this event, the players were given a list of their opponent's picks in the draft, but not their final decklist. During the draft, Edel had sat to Shenhar's immediate right, and so he was surprised to see so many blue cards in Shenhar's arsenal. He was in for a bigger shock as it became clear in Game 1 that Shenhar was, in fact, playing mono-red!
+
+</div>
 
 Shenhar himself had thought he would end up red-blue until the middle of pack three, but after a pair of [Stinkdrinker Daredevil](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stinkdrinker+Daredevil)s and a [Blind-Spot Giant](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blind-Spot+Giant) tabled, he found he had enough depth to cut blue entirely. Shenhar explained, "If you look at my blue cards: [Oona, Queen of the Fae](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oona%2C+Queen+of+the+Fae), [Vedalken Dismisser](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Dismisser), [Æthersnipe](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86thersnipe)... that's a lot of expensive drops, and I've already got three [Thundercloud Shaman](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundercloud+Shaman)s."
 

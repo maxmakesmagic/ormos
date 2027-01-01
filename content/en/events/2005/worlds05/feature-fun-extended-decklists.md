@@ -576,7 +576,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Armadillo Cloak" src="https://i.ormos.uk/a7/01/a7015bcbfc56d80969b343c7ad6108ae835374c5bbb94050db185e4badfc8064.jpg"></a></figure>
 
+<div class="drop-cap">
+
 There's not enough time to give every interesting deck here at Worlds its due, but here are three interesting and at least somewhat competitive decks for players to consider. One of these is The Phantom Menace, a deck apparently designed by New York City native Tim McKenna which uses the power of Tallowisp and Spirits to dig up a toolbox of creature enchantments, including the very saucy ability to cast Armadillo Cloak on Phantom creatures. The other two decks are the latest in Tsuyoshi Fujita tech, compositions always of interest to **Magic** players across the world.  
+
+</div>
   
 
 <section class="archive-deck" data-deck>

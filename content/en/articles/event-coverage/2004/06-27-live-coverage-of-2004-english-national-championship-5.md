@@ -43,7 +43,11 @@ archive_source:
   sha256: 7dba10e6b5516c0d64fe18b6649d6fb57b39595f3eed28f877f0ecc9b1bb10dd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Both players can breathe a sigh of relief. An invitation to World's is in the bag. Now there's a little matter of a title and earning a place on the National team. Paul Willis is running the newer incarnation of the Affinity deck with [Cranial Plating](https://web.archive.org/web/20040627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating). Neil Rigby is running a blue-red control deck that features the awesome power of ...urm ...[Darksteel Gargoyle](https://web.archive.org/web/20040627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Gargoyle).
+
+</div>
 
 'We used to have a reputation for deck constructing,' - Sam Gomersall, from the audience.
 

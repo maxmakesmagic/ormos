@@ -68,7 +68,11 @@ archive_source:
   sha256: a740a5ded8decf5354307fa7c7fb6146e92e1f77e61fc22fa3892dd0e92b40e8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 June 20th marks **Magic Online**'s 7th anniversary! To celebrate we will be offering four full weeks of events. The celebration begins after the downtime on June 17th and ends after the downtime on July 15th. 
+
+</div>
 
 During the MTGO 7th Anniversary Celebration we will feature the following events:
 

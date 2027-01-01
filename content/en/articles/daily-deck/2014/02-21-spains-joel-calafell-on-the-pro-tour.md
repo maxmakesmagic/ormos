@@ -66,7 +66,11 @@ archive_source:
   template: drupal
   sha256: 7b533888254636e3a554088bea686d53721adaa3d58f33550e9530c1d0f77279
 ---
-joel Calafell is something of a torch bearer at Pro Tour *Born of the Gods*. One of Spain's most successful players ever, Calafell is a veteran of more than 20 Pro Tours over more than a decade of play. Prior to the tournament, Spain Community Manager Ines Alcolea sat down with Calafell to discuss his time on the Pro Tour, how Spain's **Magic** scene is changing, and why he keeps having so much trouble getting back to Spain after Pro Tours. 
+<div class="drop-cap">
+
+Joel Calafell is something of a torch bearer at Pro Tour *Born of the Gods*. One of Spain's most successful players ever, Calafell is a veteran of more than 20 Pro Tours over more than a decade of play. Prior to the tournament, Spain Community Manager Ines Alcolea sat down with Calafell to discuss his time on the Pro Tour, how Spain's **Magic** scene is changing, and why he keeps having so much trouble getting back to Spain after Pro Tours.
+
+</div>
 
 ![](http://wizards.com//mtg/images/daily/events/ptbng14/calafell_feature.jpg)
 

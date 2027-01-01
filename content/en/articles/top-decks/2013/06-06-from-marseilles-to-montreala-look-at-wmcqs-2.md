@@ -220,7 +220,11 @@ render_recovery:
   - Purify the Grave
   occurrences: 699
 ---
+<div class="drop-cap">
+
 World **Magic** Cup Qualifiers various have been raging in cities around the globe, off and on, for months now. Top performing players in the various WMCQs will have the chance to represent their parent nations in the upcoming [World **Magic** Cup](/en/articles/event-coverage/undated/2013-world-magic-cup) . Although more-or-less open events, many players consider their WMCQs as a stand-in for their National Championships and approach them with a similar level of severity; here in the United States, it is not unheard of for strong players or even Hall of Famers to fly from one end of the country to the other to try their hands at a WMCQ. Players at all levels can appreciate the performing builds, adopt them for [FNM](/en/articles/event-coverage/undated/friday-night-magic-6) or other Standard tournaments, or use them as starting points to their own further explorations. 
+
+</div>
 
 Today's Top Decks will examine recent WMCQ Top 8 decklists from Montreal, Canada, and Marseilles, France.
 

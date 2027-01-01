@@ -59,7 +59,11 @@ archive_source:
   sha256: 7a10a71382a1eaedc2448d12d362b2f09db4e8e2f49329eee528777df5998b59
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Congratulations to Brian Kibler, your [Grand Prix–Sendai](https://web.archive.org/web/20100610000000/https://magic.wizards.com/en/events/coverage/make-it-three) champion. Brian piloted a Next Level Bant deck to the top of the 905-person Standard event. Check out the Top 8 decks from Sendai for more Standard deck ideas … if that's not enough, we also have Pro Tour–Amsterdam qualifiers, National Qualifiers from Japan, a few more *Rise of the Eldrazi* Game Days, and **Magic Online** events to show off the full state of Standard. 
+
+</div>
 
 *   **Grand Prix–Sendai (Standard)**
 

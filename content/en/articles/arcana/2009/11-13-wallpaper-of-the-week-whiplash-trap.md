@@ -67,7 +67,11 @@ render_recovery:
   - Whiplash Trap
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Zoltan Boros & Gabor Szikszai's Whiplash Trap art from *Zendikar*. Enjoy.
+
+</div>
 
   
   

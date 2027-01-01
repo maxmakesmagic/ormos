@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Hi folks! From this point on, I'll be filling the shoes of the esteemed and creatively titled Jay Moldenhauer-Salazar, whom I believe has stepped aside to pursue a shadow-of-night, avenger-of-injustice project of some kind. I hope I can bring the same great sense of fun to this column as he did. Who am I, though? I'm a longtime **Magic** player (I started at Beta), and a total [Johnny](/en/articles/makingmagic/2002/03-11-timmy-johnny-and-spike). You may have seen my name before on some of the [puzzles](/en/articles/arcana/2002/11-15-magic-puzzle) posted here on the website, in the credits of any **Magic** product released over the past two years, or in some of Randy Buehler's articles noting [wacky playtest exploits](/en/articles/latestdevelopments/2002/01-11-slithery-sky). Of course, everything you *really* need to know about me and my approach to the game you can get by looking at the one **Magic** card I ever designed: [Erratic Explosion](https://web.archive.org/web/20030306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erratic+Explosion).
+
+</div>
 
 I'll write more about my long-term plans and hopes for this column next week, but for now, I'm just going to jump in and get down to the business of Zombies. I've been fascinated by the scintillating deckbuilding possibilities of Zombies ever since Aaron told me that's what I had to write my first column about. The hordes of walking undead, while legion, can be shockingly single-minded. And I mean that among all of them put together, there's maybe a single mind. The Zombies' focus is very compelling, though. There's so much emphasis on death and the graveyard (especially in the *Odyssey* block) that natural synergy is easy to come by. And while you can argue that there's not enough variety among the creatures in the race, I think their similarities make their slight differences that much more pronounced.
 

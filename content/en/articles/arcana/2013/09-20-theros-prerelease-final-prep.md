@@ -83,7 +83,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The *Theros* Prerelease begins arriving around the world later today and I could not be more excited. This is an awesome set and is sure to offer lots of exciting new games as players dive into it.
+
+</div>
 
 Of course you've already read [Mike McArtor's Prerelease Primer](/en/articles/feature/2013/09-16-theros-prerelease-primer), right?
 

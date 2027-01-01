@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Welcome back to the Lab! Today I have two decks to share with you all. These decks are respectively based around two green rares from *Rise of the Eldrazi*. This first theme week after the release of *Rise of the Eldrazi* has presented a challenge. You see, I already used up a bunch of good Eldrazi-related deck ideas [last week](/en/articles/from-the-lab/2010/04-22-the-colorless-crushers). (Oops.) You can check out last week's article for themey goodness, but that still leaves me wondering what to write about. Fortunately, I don't have to wonder too hard, as a plethora of new deck-building options is now on the table. And *Rise of the Eldrazi* certainly has some Johnnytastic "reject rare" potential.
+
+</div>
 
 <table><tbody><tr><td>&#10;						<div><div><img alt="Renegade Doppelganger" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Renegade+Doppelganger"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Thought Gorger" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Thought+Gorger"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 

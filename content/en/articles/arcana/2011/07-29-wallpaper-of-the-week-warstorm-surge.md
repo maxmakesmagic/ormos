@@ -71,7 +71,11 @@ archive_source:
   sha256: 7ce4809eee84c80b7ed41e922f653e930907053b5689b4d04b4875e7a83adaef
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Raymond Swanland's surge of storm-like war, [Warstorm Surge](https://web.archive.org/web/20110729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warstorm+Surge), from the [***Magic** 2012* Core Set](https://web.archive.org/web/20110729000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/magic2012). Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

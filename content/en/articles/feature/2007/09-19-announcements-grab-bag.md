@@ -83,7 +83,11 @@ render_recovery:
   - here
   occurrences: 2
 ---
+<div class="drop-cap">
+
 With the site just about halfway through *Lorwyn* previews, it turns out I've got a building collection of announcements and changes to let all of you know about. Long-time readers know from experience that I pop in from time to time with articles like this to keep everybody up-to-date, and like previous times I'll include some preview sauce to keep things interesting if that's what you're looking for. 
+
+</div>
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img alt="Doug Beyer" src="https://i.ormos.uk/36/ec/36ec6013327716582eaca4dccd0e02a5ff23310016e218e4b883d659190f9844.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>&#10;        <img alt="Devin Low" src="https://i.ormos.uk/b4/cb/b4cb1dbc8b6ce71bfe038cb69426ccfbcc17b7781c40cd762bbfe20c243502e3.jpg">&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 

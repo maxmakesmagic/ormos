@@ -71,7 +71,11 @@ archive_source:
   sha256: b0ebb9e3122ccea7ec770d6de9110dbbde97b35d9e50ed064c942385026bb4f0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Jaime Jones's intimidating **Scorch the Fields**, from *[Dark Ascension](https://web.archive.org/web/20120127000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/darkascension)*. Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

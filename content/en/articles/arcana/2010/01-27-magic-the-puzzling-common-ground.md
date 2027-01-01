@@ -101,7 +101,11 @@ render_recovery:
   - See Answer.
   occurrences: 8
 ---
+<div class="drop-cap">
+
 Let's do something a little different today. We're going to go back to the bygone days of 1996, when *Duelist #14* published a puzzle that is just as relevant today as it was back then!
+
+</div>
 
 ...well, that's not entirely true. In fact, one of the answers isn't really right by today's definitions, and another requires intimate knowledge of 1996-era **Magic** paraphernalia. But we're doing it anyway. Enjoy!
 

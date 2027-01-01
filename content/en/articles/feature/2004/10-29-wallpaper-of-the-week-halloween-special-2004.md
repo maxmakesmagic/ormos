@@ -60,7 +60,11 @@ archive_source:
   sha256: e931a4103bdde8195b44dd52d8365dd5dcb69d65e17289f5fdfca35464ec0f14
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week, in honor of Halloween, we have a special gift for you: THREE spooky desktop wallpapers, including one based on Puddnhead's creepy art for the *Ninth Edition* [Grave Pact](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Pact). Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/3c/dc/3cdc55aabb08b12eb29899fbcceeddd41eab09a82f35cfbbf81d0aa361ca7d6a.jpg)
 

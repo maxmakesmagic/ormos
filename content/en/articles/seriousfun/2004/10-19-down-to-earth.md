@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ## Anthony's story of helping develop *Champions*
 
+<div class="drop-cap">
+
 About a year ago an Internet colleague of mine, Peter Jahn, wrote a great story on Star City Games about how his team helped develop Mirrodin from a multiplayer angle. It was all very top-secret until after the release, and Peter was clearly relieved he could spill the beans a couple of weeks after the set was out. (He couldn't even tell *me* beforehand, even though we both judge at prereleases for Steve Port and Misty Mountain Games, we're both in a secret society of state bureaucrats, I'm under non-disclosure agreements myself because of this column, and I have a long history of keeping my mouth shut on important stuff like this! Bravo to Peter for sticking to his word.)
+
+</div>
 
 As much as I like Peter and his super-judge wife Ingrid, I have to admit the article burned me. *Peter scooped me! On multiplayer testing! For a cool set! Curses, Jahnses! We hates it forever!*
 

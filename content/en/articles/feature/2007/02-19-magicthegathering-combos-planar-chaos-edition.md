@@ -551,7 +551,11 @@ A Beautiful Day for a Murder
 
 ![Gainsay](https://i.ormos.uk/9a/02/9a0217e5f4981a250215d68d85dc53ecf5c8478a64cb42229a3314a8f5442aef.jpg)
 
+<div class="drop-cap">
+
 Victor Luxley strode into the mahogany-lined study and the bickering immediately came to a halt. It had been classic bickering, urgent bickering: The voices were tinged with both malice and anxiety, and though it was impossible to pick out individual words from the roiling sea of chatter, the tenor of the tone was omnidirectionally accusatory. I reveled in the musicality of the verbal tempest for the few brief seconds I could, but Luxley's presence was commanding and silence blanketed the room like a foot of snow on a prairie dog field.
+
+</div>
 
 "Jenkins," Luxley snapped at me, "stop thinking of metaphors and close the door!"
 

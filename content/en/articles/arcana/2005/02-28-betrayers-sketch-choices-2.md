@@ -80,7 +80,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 We've often shown you the process of how an artist's [sketch](https://web.archive.org/web/20080520181337/http://www.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:) becomes final card art. In most cases, the final art ends up being pretty similar to the initial sketch, but in some cases, there's more of an evolutionary process.
+
+</div>
 
 Occasionally, an artist will submit multiple rough sketches of a subject, each with a different perspective or direction, and have the **Magic** creative team choose the direction they most want to see. Here are a few samples from *Betrayers of Kamigawa* in which the artist submitted multiple sketches for the card. Click the art to see what *Betrayers* card it became, and to see which direction was selected. 
 

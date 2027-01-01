@@ -105,7 +105,11 @@ As with the other articles I’ve featured in this occasional Forgotten Lore ser
 
  *This article originally appeared in The Duelist #29. It is presented here in its entirety.*
 
+<div class="drop-cap">
+
 Over the past year aggressive decks have begun to dominate the tournament scene. At the last Constructed Pro Tour event in Los Angeles, six of the Top 8 *Tempest* Constructed decks were extremely aggressive: four were red beatdown decks, one was a mono-black speed deck, and one was a white-weenie deck. Similarly, in the United States Regionals, aggressive decks were a significant force. The three decks that were most highly represented in the Top 8 of U.S. Regionals were mono-red, Suicide Black, and white weenie, in that order. Together, they won roughly half of the qualifying spots for U.S. Nationals.
+
+</div>
 
 Why are aggressive decks so successful? What makes them work? There are three important and distinct aspects to consider when you are planning to take an aggressive deck to a tournament: deck construction, sideboarding, and play style.
 

@@ -115,7 +115,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 It feels a long time ago now, those long hot summers of *Lorwyn*. Just as we are hitting the long hot summer of **Magic**, we finally find ourselves reaching the final chapter of the super-block that started so long ago. With *Eventide* on the horizon, we see the climax of the tale in which the Great Aurora showed us both the light side and the dark side of an entire plan, and forced us to choose.
+
+</div>
 
 The *Eventide* Prerelease is mere days away now. What does that mean for you? Well, chances are, within reasonable traveling distance of where you are right now, there will be a Prerelease tournament to celebrate the second of the dark, hybrid-oriented sets, following *Shadowmoor.* 
 

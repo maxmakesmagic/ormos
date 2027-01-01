@@ -68,7 +68,11 @@ archive_source:
   sha256: d9c5c8e7146d9fb059063167ab8cb9a5ee7128cd1349d5e1ae47211161fa0bb3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Depending upon who you talk to, the 1999 movie *Fight Club* is either an elegant expression of self-development or an overblown, complicated allegory with gratuitous violence. Discussing the film's meaning, or lack thereof, is an excellent discussion. **DailyMTG.com**, being a **Magic** site, means we're not going to be film critics today, but this movie is important for us.
+
+</div>
 
 The title's namesake set individuals to battle one-on-one, a *duel*, to the bloody end. Despite the barbaric nature of the meetings, order is kept through a set of "eight" rules. These rules are practical principles within the movie, and I'm sure some of you can run down all of them off the top of your head.
 

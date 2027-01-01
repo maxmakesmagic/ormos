@@ -140,7 +140,11 @@ render_recovery: []
 
 * * *
 
+<div class="drop-cap">
+
 Beneath the two stone monoliths known as the Horns, ten soldiers stood, sweat glistening on their skin. Heliod's light beat down on them, the shadows of the Horns falling ahead of and behind the line where they stood at attention. The shadow ahead of them had crawled tantalizingly closer as they waited, but it still stood a sword's length out of reach.
+
+</div>
 
 Leandros desperately wanted to settle into that shade and take a nap. Well, what he *wanted* was to go back to Akros for a bath and some pleasant company, but he'd gladly take the shadow—or a fight, if it came to that. Anything was better than waiting.
 

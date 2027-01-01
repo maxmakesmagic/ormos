@@ -71,7 +71,11 @@ archive_source:
   sha256: c338609243fbb9e77c443d78e71417e0de2abc7fc5db3e3f922d0cc1fc401a57
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As you may have noticed on the *Tenth Edition* "man-lands," creature types are showing up in places where they haven't before.
+
+</div>
 
 ![Treetop Village](https://i.ormos.uk/da/9a/da9afaaa00beb5a9a51b710660bc6b7259170d236599582ee2ccc5579bd51b18.jpg)
 

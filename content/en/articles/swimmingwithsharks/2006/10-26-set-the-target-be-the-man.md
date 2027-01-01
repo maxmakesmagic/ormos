@@ -1624,7 +1624,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Champs is this weekend. 
+
+</div>
 
 ![](https://i.ormos.uk/c3/0a/c30a22f69949d166a96cce84a73dab6a2b8c90abb3bf6a19ba852f7bc7090bf9.jpg)
 

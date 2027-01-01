@@ -70,7 +70,11 @@ archive_source:
   sha256: 4e25ff7ba6dc4d5bf724ca58bae7f6d496cd58e44e3378b4725f3ea43ba46c9c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 So here we are in Commander Preview Week. But preview cards don't normally get assigned to Arcana. We got to [break the news](/en/articles/arcana/2011/06-01-sol-ring) that [Sol Ring](https://web.archive.org/web/20110607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sol+Ring) is in all five decks, but that was a special case. Luckily, however, [UltraPro](http://www.ultrapro.com/) has a couple of new things coming out that tie with ***Magic: The Gathering** Commander*. Let''s take a look!
+
+</div>
 
 ![](https://i.ormos.uk/e4/af/e4af5dcf47ec9770008c4e5e62ccca8c6c97fcf60809ba2e0cd6248c9d12774f.jpg)  
 

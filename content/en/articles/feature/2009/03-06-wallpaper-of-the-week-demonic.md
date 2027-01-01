@@ -60,7 +60,11 @@ archive_source:
   sha256: 229738eca337a1e4786b95c199cad6af9064bde21eb2fe5ae2a5cb1ed60649b2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is *two* wallpapers! As a special preview of *Duel Decks: Divine vs. Demonic*, we're going to show you two of **Magic**'s most demonic cards: [Lord of the Pit](https://web.archive.org/web/20090306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+the+Pit) (by Chippy) and [Demonic Tutor](https://web.archive.org/web/20090306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Tutor) (by Scott Chou)! Remember, you can get your hands on the actual cards with *Duel Decks: Divine vs. Demonic* hits stores on April 10!
+
+</div>
 
 ![](https://i.ormos.uk/02/98/02989878e63e68314a1d90aa7f0ce45db297db7a8fbffdbceb0e7535e7479db1.jpg)
 

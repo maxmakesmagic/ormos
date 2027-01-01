@@ -165,7 +165,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Specters have one of the most consistent relationships between their flavor and mechanics of all creature types in **Magic**.
+
+</div>
 
 Almost every Specter is a black flying creature with a "saboteur" ability (an ability that triggers when the creature gets through unblocked, or deals combat damage) that causes the opponent to discard. And almost every Specter is depicted as a brooding, hooded figure riding a flying mount, an undead creature whose frightening appearance and spectral wail causes the mind-draining discard effect.
 

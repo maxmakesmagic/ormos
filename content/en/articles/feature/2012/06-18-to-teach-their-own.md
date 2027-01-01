@@ -76,7 +76,11 @@ archive_source:
   sha256: 2125b605519273637250f6866f31754a1f38e91e94e3fbe51168f6a541b62626
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In two days, **Duels of the Planeswalkers** 2013 gets released to the world. It will be released on the Xbox, the Playstation, the PC through Steam, and, for the first time, on the iPad. I'm quite excited because I believe that **Duels of the Planeswalkers** is one of the best things to happen to **Magic**. The biggest reason is that it helps solve what I consider to be **Magic**'s greatest flaw—it's high barrier to entry. What I mean by that is that **Magic** is hard to learn. Today I want to walk you through why this is true and then explain how you, an existing **Magic** player, can best teach a new person how to play. Finally, I'll show you why **Duels** is such a great teacher.
+
+</div>
 
 ### "Math Is Hard"
 

@@ -78,7 +78,11 @@ archive_source:
   sha256: def25fd5165cde8ebea2c0a2645cb495e3898ea56679d09b1786c09c657d819d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello, and welcome to Magic Academy! This week we're going to look a third time at basic tactics. Within the structure of a turn (which naturally motivates you to play spells and abilities at certain times), other forces are also at work. These considerations, which often conflict, are *information* and *resources*.
+
+</div>
 
 You have a [Shock](https://web.archive.org/web/20070421000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Shock) and your opponent has a [Grizzly Bears](https://web.archive.org/web/20070421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzly+Bears) that you want to kill. It is your first main phase. Do you target it now, or wait? And if so, wait until when; your combat phase, your second main phase, their upkeep, their combat step, their end of turn?
 

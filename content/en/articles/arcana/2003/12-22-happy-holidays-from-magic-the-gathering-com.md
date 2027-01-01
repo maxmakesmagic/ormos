@@ -80,7 +80,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 We here at **MagicTheGathering.com**, and at Wizards of the Coast in general, would like to extend to you our season's greetings (in the form of a 7/7 flying trample – yet oh-so-jolly – [demon-mouse](https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infernal+Spawn+of+Evil) from *Unglued*). Have a happy and safe holiday season, and we'll see you again on Monday, January 5th for *Darksteel* previews!
+
+</div>
 
 – MagicTheGathering.com staff
 

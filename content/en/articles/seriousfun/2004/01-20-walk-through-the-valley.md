@@ -677,7 +677,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 [Last week](/en/articles/seriousfun/2004/01-13-cupid-gone-bad), we looked at a piece of equipment that required an initial investment of nine mana (and a recurring investment of five), and we concluded that it was still a pretty good deal for casual group games. You know, because of card advantage.
+
+</div>
 
 This week, we’re going to analyze a piece of equipment that will require an initial investment of five mana, and no recurring investment. And it will return you a card, and additional bonuses, every turn.
 

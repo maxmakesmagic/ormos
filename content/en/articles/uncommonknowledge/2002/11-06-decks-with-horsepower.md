@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 9
 ---
+<div class="drop-cap">
+
 If you've ever seen a good mana engine work, you know such a thing can be a marvel. An expert player handling a powerful combo deck can turn a seemingly innocuous game state into a flourishing victory in one turn flat, leaving his opponent and any witnesses slack-jawed.
+
+</div>
 
 Granted, such engines and decks are exciting once or twice, but their presence can warp a competitive environment. Good engines become the focus of the metagame, and often cards must be banned in order to straighten things out again. With that knowledge, R&D has managed to keep so-called "degenerate" mana engines out of Standard and block constructed play for a while.
 

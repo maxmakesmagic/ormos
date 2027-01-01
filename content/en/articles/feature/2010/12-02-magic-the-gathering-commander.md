@@ -68,7 +68,11 @@ archive_source:
   sha256: 2a18258ba89c25b8c918a681fd801e2ab40e8b1435b26dbed4452fc5930e5107
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As a follow-up to our recent successful multiplayer offerings, 2009's *Planechase* and 2010's *Archenemy*, we wanted to do something different for our 2011 multiplayer product. We set out to kill two birds with one stone: make new cards specifically for multiplayer play and give a popular fan-created format—Elder Dragon Highlander (or EDH for short)—the attention it deserves.
+
+</div>
 
 ![](https://i.ormos.uk/6e/f0/6ef0a091f1a99d8fcdb17585bc8372df07c8ea6be510c0075c82764b468849c9.jpg)
 

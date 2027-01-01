@@ -799,7 +799,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 My mind is reeling at the deck building possibilities for the upcoming [State and Provincial Championships](https://web.archive.org/web/20050322013222/http://www.wizards.com/default.asp?x=events/magic/champs). It will be the first major tournament to include *Mirrodin*. There have barely been any significant tournaments with *Core Set* so it is a doubly complex environment to sort out. The rotation in of Core Set complicates matters by taking away a number of staple cards and adding some tantalizing possibilities that have yet to be explored. This year's tournaments should provide a wide array of decks from the well worn to classic updates to completely new designs.
+
+</div>
 
 [![State and Provincial Championships - Oct 25](https://i.ormos.uk/82/c8/82c8b3342a48223d1675cf030e4065bcbcd44d14e109d5605314dc70a18bd687.jpg)](https://web.archive.org/web/20050322013222/http://www.wizards.com/default.asp?x=events/magic/champs)
 

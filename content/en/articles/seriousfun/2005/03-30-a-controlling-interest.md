@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ## How to play the control game in multiplayer
 
+<div class="drop-cap">
+
 Here's a humbling experiment, when you're feeling pretty good about your **Magic** skills:
+
+</div>
 
 Try to end a multiplayer **Magic** game with every opponent controlling no non-land permanents.
 

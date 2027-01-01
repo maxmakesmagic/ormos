@@ -68,7 +68,11 @@ archive_source:
   sha256: 72b04ca55362fe847ade0946ad2f03045433173861448fe8e7a6dded6f5fa3ad
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's God Week here at DailyMTG, so let's look at the Gods of—wait... [we've already done that](https://web.archive.org/web/20140327000000/https://magic.wizards.com/en/articles/archive/borns-gods-2014-03-24-0). Fortunately, the gods of *Theros* interact with the plane directly[1](#1) , which is reflected in several *Theros*[2](#2) and *Born of the Gods* cards. So let's look at the art from *those* cards! 
+
+</div>
 
 ![](https://i.ormos.uk/10/93/1093e531c1336ae8036450479151d9e8448d97dcb0b142e0e5b880d19ef0d68e.jpg)
 

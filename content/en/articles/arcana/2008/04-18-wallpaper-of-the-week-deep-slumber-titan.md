@@ -68,7 +68,11 @@ archive_source:
   sha256: ff293643059c1af547f38b56987e94c92ac6f05c39ae1d3e3de6ddf7debb9233
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Steve Prescott's **Deep-Slumber Titan** from the *Shadowmoor* set. Enjoy.
+
+</div>
 
   
 

@@ -90,7 +90,11 @@ render_recovery: []
 ---
 *Put X +1/+1 counters (heads) on Hydra. Each point of damage Hydra suffers destroys one head unless ![Red mana](/assets/mana/red.svg) is spent. During upkeep, new heads may be grown for ![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg) apiece.*
 
+<div class="drop-cap">
+
 Adorable. There wasn't such a thing as "templating" back in Alpha, **Magic**'s first set—the wording of each card was hand-spun and delightfully idiosyncratic, like a flavorful love poem directly from Richard Garfield. Actually, in Alpha, the printed wording of Rock Hydra didn't even say ![Red mana](/assets/mana/red.svg) and ![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg). It said R and RRR. So huggable!
+
+</div>
 
 Nowadays every **Magic** card has to predictably interact with ten thousand or so of its multiverse-spanning fellows, so there's no loose talk about "heads" and whether or not new ones may be grown during various upkeeps. Cards are worded in precise language to make sure that, when you combine two obscure cards created by design teams full of people who didn't even work at Wizards during the same decade, *you still know what happens*.
 

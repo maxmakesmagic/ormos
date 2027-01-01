@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ![Sarpadian Empires Vol VII](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sarpadian+Empires+Vol+VII)
 
-Until*Time Spiral*, the story of the Sarpadian Empires (also known as the *Fallen Empires* set) had only six volumes. But with the introduction of the long-awaited Volume VII, it seems like a good time to go back and look at the story of the previous volumes, as far as we can tell from the fragments that appear on flavor text:
+<div class="drop-cap">
+
+Until *Time Spiral*, the story of the Sarpadian Empires (also known as the *Fallen Empires* set) had only six volumes. But with the introduction of the long-awaited Volume VII, it seems like a good time to go back and look at the story of the previous volumes, as far as we can tell from the fragments that appear on flavor text:
+
+</div>
 
 ### Volume I
 

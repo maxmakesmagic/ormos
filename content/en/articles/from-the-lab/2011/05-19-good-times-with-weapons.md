@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab. This week, on what is yet another auspicious non-theme week, I thought I'd take a look at some cards from *New Phyrexia* that reference Equipment. Ahh... my favorite artifact subtype! (Sorry, Fortifications.)
+
+</div>
 
 Equipment as a subtype has made some great strides within the past couple of years. Living weapon premiered just a set ago, and last year's [Stoneforge Mystic](https://web.archive.org/web/20110519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) proved to be the best Equipment tutor ever printed (maybe a tad too good). [Sword of War and Peace](https://web.archive.org/web/20110519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+War+and+Peace), meanwhile, completes the five-part, enemy-colored [Sword mega-cycle](https://web.archive.org/web/20110519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5Bsword%5D+%5Bof%5D+%5Band%5D) (so mega, it spans both Mirrodin blocks!).
 

@@ -60,7 +60,11 @@ archive_source:
   sha256: 47bf854dbcdeb742778d37db02792188e4c4fcf1f2704753df34ac6e3ae9f602
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The Pro Tour *Dragon's Maze* PTQ season has begun in earnest! Modern returns as this season's format, so see what other players are doing in recent PTQs. And speaking of handy links, find a PTQ near you with [this one](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#dgm)! Enjoy! 
+
+</div>
 
 *   **Pro Tour *Dragon's Maze* Qualifier Season (Modern)**
 

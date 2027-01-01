@@ -78,7 +78,11 @@ render_recovery: []
 ---
 *Wizards of the Coast offices are closed for the Thanksgiving holiday. Last week's article is below in case you missed it, and we'll be back with new articles on Monday, November 29!*
 
+<div class="drop-cap">
+
 Today is the last day of Burn Week. It's been over a month since I did an article that went card-by-card, with occasional Multiverse comments, so I think we're about due. Today, I'll be taking a tour of the burn cards of Standard and musing about things when I feel inspired.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/ld/ld117_card01a.jpg)
 

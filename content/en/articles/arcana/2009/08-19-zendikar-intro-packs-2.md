@@ -60,7 +60,11 @@ archive_source:
   sha256: 0977e6d35d8078c8e26004aaa566e5726afdfa9e891b711ee70fd2dbc8bb36cf
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Do you have time to look at a few *Zendikar* intro packs? You do? Great!
+
+</div>
 
 Each intro pack contains a 41-card deck (including a rare foil) and a *Zendikar* booster, as well as a handy strategy guide. And they look ... like this!
 

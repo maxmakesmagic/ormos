@@ -71,7 +71,11 @@ archive_source:
   sha256: 2f7684a8535fc539895d408ad9c930ad3ae5c33eac3d5080f64dcb3cb16a3655
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The official Launch Parties for *Conflux* are this weekend. After perusing the [information and schedules](/en/articles/event-coverage/undated/magic-the-gathering-launch-parties-4), you might find yourself wondering what the alternate-art foil card will look like.
+
+</div>
 
 The answer, in six different languages (check with your local organizer if you're not sure which one will be available where you live) is this:
 

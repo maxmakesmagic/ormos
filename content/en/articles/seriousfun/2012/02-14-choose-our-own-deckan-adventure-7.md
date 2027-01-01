@@ -67,7 +67,11 @@ archive_source:
   template: drupal
   sha256: 5b42c403614f956d23cafbb1c13c6717ddca84860937971fe4ac520976d5436d
 ---
+<div class="drop-cap">
+
 I enjoy adventures. From fantasy novels—starting early with Tolkien and growing up along with R.A. Salvatore's Drizzt Do'Urden—to [travel and exploration in a new city](http://www.gatheringmagic.com/in-san-francisco-with-love/), and the more mundane means in between, expanding my horizons through experiences is something I crave.
+
+</div>
 
 ![](https://i.ormos.uk/36/6b/366bc5de3461ee40ab2e6fec052b98258ce6d563792153f73dbda327c7ec8e67.jpg)  
   

@@ -88,7 +88,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img alt="" src="https://i.ormos.uk/10/b6/10b61ce0abca8e8f3ff26d5d260f8fb93776f496bff1264323d275c484154119.jpg">&#10;      <br>&#10;      <i>&quot;It's... it's... Just run!&quot;</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 To quote a hot cocoa-drinking demon, I mean beast: It's coming!
+
+</div>
 
 Am I about to say what you think I'm about to say? Might all those internet rumors be true? Could that e-mail campaign have actually worked? Has hell really frozen over? Is it even possible for a hiatus at Wizards to end? 
 

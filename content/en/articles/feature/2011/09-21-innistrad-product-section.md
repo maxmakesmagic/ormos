@@ -71,7 +71,11 @@ archive_source:
   sha256: a19af5cb898733ad37e8fd436d23aabeb348bb60c04610b03851f23fe3842b70
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Do you know what day it is? Wednesday, sure, unless it's still Tuesday or already Thursday, or maybe some other day entirely. But more importantly, it's [*Innistrad* Product Section](https://web.archive.org/web/20110921000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/innistrad) update day! Every card in *Innistrad* has been revealed, and you can see them all in the Card Image Gallery! There's also a new update to the World of Innistrad section, rules pages to help you brush up before this weekend's Prerelease events, and more!
+
+</div>
 
 The [*Innistrad* Product Section](https://web.archive.org/web/20110921000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/innistrad) awaits you!
 

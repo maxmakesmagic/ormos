@@ -574,7 +574,11 @@ render_recovery:
 ![6 Mana](https://i.ormos.uk/2d/12/2d12c8318f11a9188ce9fdd831b87ed97536df32e65841004ce583d399c4b454.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif).  
 ![8 Mana](http://www.wizards.com/images/Symbols/Symbol_8_mana.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif). 
 
+<div class="drop-cap">
+
 Dragons have never been easy to cast, have they? Nor are they getting any cheaper any time soon. (Five of the costs above represent existing Dragons; three are on their way.) We pay two prices for having Dragons in the **Magic** game. First, they're almost always rare. (Nitpicker fodder: Dragon Whelp is uncommon and Nalathni Dragon is promotional.) 
+
+</div>
 
 The second cost we pay is, well, the cost. The upper right-hand corner of a Dragon card always looks like two or three more reasonably costed cards crashed in the middle of a printing run. For every time a player hard casts a Dragon, two or three less-patient players bring one out through a Sneak Attack, a Miraculous Recovery, an Oath of Druids, a Living Death, or a Show and Tell. Quite simply, Dragons cost too much. Even in casual play, we die all the time with the darn things in our hand. Why, oh why, didn't we just play something simple, like a . . . oh, I don't know, like a *Barbarian?*
 

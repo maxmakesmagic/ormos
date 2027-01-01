@@ -80,7 +80,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Three days. Close to four hundred players. Dozens of countries. A brand-new **Magic** expansion. Nineteen rounds of live coverage. 
+
+</div>
 
   
 

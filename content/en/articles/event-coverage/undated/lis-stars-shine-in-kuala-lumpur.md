@@ -48,7 +48,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/f0/69/f0692f02a1114328a59c057d14b5a36df7d9e05bda5806d10a5d26e3fd5acc5d.jpg)
 
+<div class="drop-cap">
+
 Fabien Li is your Grand Prix Kuala Lumpur champion! Taking a break from the UR archetype that served him well all weekend, Fabien battled through a top 8 swath of RB Minotaurs, WB mid-range and BG control piloting UW evasive tempo.
+
+</div>
 
 He was well served by the combination of [Wingsteed Rider](https://web.archive.org/web/20220526070648/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingsteed+Rider) and [Hopeful Eidolon](https://web.archive.org/web/20220526070648/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hopeful+Eidolon), as well as a [Wavecrash Triton](https://web.archive.org/web/20220526070648/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wavecrash+Triton) that worked overtime to keep all his opponents' creatures tapped down. In a nail-biting finale, Fabien threated lethal three times off [Evangel of Heliod](https://web.archive.org/web/20220526070648/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evangel+of+Heliod) before finally taking the game, match and tournament with [Celestial Archon](https://web.archive.org/web/20220526070648/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Archon).
 

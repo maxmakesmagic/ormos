@@ -266,7 +266,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 H**ow many legal ways are there to win or lose a game of Magic, as of right now?**
+
+</div>
 
 *(Thanks to Devin Low for today's Arcana, and to Steve from Chicago for the question that inspired it.)*
 

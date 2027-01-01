@@ -43,7 +43,11 @@ archive_source:
   sha256: 0039bdca2c08db74cfbd9e204335a734f2d40709ee4525ba5150fd7e5aff46eb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Kenji Tsumura is currently in second place in a tight Player of the Year race featuring him, Masashi Oiso, and Olivier Ruel. He has been playing amazing **Magic** this year and is no stranger to the feature match area. Today he has brought the Japanese White-green deck that has been impressing everyone with its strong matchups against much of the field.
+
+</div>
 
 Eivind Nitter, on the other hand, disappeared from the **Magic** scene a couple years ago but has suddenly resurfaced for the World Championships here in Yokohama. He won Pro Tour-Nice in 2002 but it was the only Top 8 of his career. I asked him if he's been playing much recently and he responded, "Well, it's the first time in two years that I've played \[in a big event\], but I tested a lot for this tournament." When I asked if he was happy to be back he smiled, saying, "Yeah, definitely, I'm really glad to be here."
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: 2b3e02c5d0c82aa0f68b42d7ad2030fa5ddf55a983243c26e3cbd6cbcb821719
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Bluff him, Terry! Bluff him real good!" - *Osyp Lebedowicz, competitor for 'luckiest 4-2 player with a bye' in the tournament (competing against Antonino De Rosa).*
+
+</div>
 
 As Terry Soh sat down he asked Frank Karsten what he thought of his deck. The Dutchman sighed and announced that he predicted a 1-2.
 

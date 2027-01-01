@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome back to the laboratory, friends and comrades! Like the pun? I figured as I neared 50 columns (I think this one might actually mark 50) I'd reference an [old column title](https://web.archive.org/web/20090917000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/cm124). Or, there's the possibility that I couldn't think of any other "quest" puns. In any case, welcome and get ready for another exciting *Zendikar* preview!
+
+</div>
 
 ![](https://i.ormos.uk/9c/88/9c8822c233f876933bfced0cbdb3240248b3f22e4ca25cc4fe72294013c2a525.jpg)  
 

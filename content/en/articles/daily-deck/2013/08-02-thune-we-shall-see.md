@@ -105,7 +105,11 @@ render_recovery:
   - Terminus
   occurrences: 36
 ---
+<div class="drop-cap">
+
 In [a recent article](http://www.channelfireball.com/articles/carrie-on-the-new-face-of-standard/), Carrie Oliver posted the decklist that won the first post-**Magic** 2014 Standard event she played in. While Carrie did not emerge victorious with BW tokens, going 3–3, she did report back on an interesting-looking GW deck. 
+
+</div>
 
  ![Archangel of Thune](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Archangel%20of%20Thune&options=) 
 

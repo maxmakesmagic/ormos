@@ -101,7 +101,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Last week I did [a mailbag column](/en/articles/makingmagic/2012/10-08-city-mail) where I answered questions about the design of *Return to Ravnica*. One of the most common questions I got was how did we balance recapturing everything that players liked about Ravnica while still creating something new. I've talked about this conflict a little in the past but I realized that there's an entire article worth of material about it. Today's the day I'm going to examine this age old conflict. 
+
+</div>
 
 ### Meet The Players
 

@@ -86,7 +86,11 @@ render_recovery:
 ---
 ![Counterspell](https://i.ormos.uk/76/d8/76d841e6104eae1cc5c9d4660db73c1886ea607aabddf5400b5065fffc9b2a4b.jpg)
 
+<div class="drop-cap">
+
 Well, I think we must be doing something right because my column on what we’ve been doing with blue resulted in half of my inbox filling up with emails howling, “How dare you make blue so terrible!” and the other half lamenting, “Blue isn’t actually bad.” You know you must be walking down the middle of the road when you’re getting hit by traffic going in both directions…
+
+</div>
 
 One interesting point that was raised in multiple emails is worthy of further discussion. Near the end of last week’s article I commented that "Hopefully \[…\] the result will be a Standard environment where blue is playable, but below average and permission is at a low enough level that slow decks full of interesting but expensive cards can flourish."
 

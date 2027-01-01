@@ -89,7 +89,11 @@ render_recovery:
 ---
 * * *
 
-T this week's desktop wallpaper is Daren Bader's **[Clockwork Hydra](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clockwork+Hydra)** from the *Time Spiral* set. Enjoy.
+<div class="drop-cap">
+
+This week's desktop wallpaper is Daren Bader's **[Clockwork Hydra](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clockwork+Hydra)** from the *Time Spiral* set. Enjoy.
+
+</div>
 
   
 

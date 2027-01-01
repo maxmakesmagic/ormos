@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I have been waiting for this set to come out since I first heard about it. A dedicated multiplayer set? That you can draft!? Count me in! Given that, I've been impatiently waiting for this preview card, and I'm excited for all of you to see it too!
+
+</div>
 
 ...
 

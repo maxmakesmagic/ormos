@@ -68,7 +68,11 @@ archive_source:
   sha256: 429c71b68aed63f12e262b2cf87f0761427214a221989bc332232b32e5eb15c4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Got your summer vacation planned yet? Let us suggest a weekend in tropical San Juan, Puerto Rico to take in all the sun, sand, and **Magic** you can handle! 
+
+</div>
 
 From May 27-30, **Magic: The Gathering** takes over the Puerto Rico Convention Center for [Pro Tour–San Juan](/en/articles/feature/2010/03-25-pro-toursan-juan-artists). Along with the main event, there are four days full of **Magic** events and activities open to the public. Play against Wizards of the Coast R&D in an exclusive premiere of *Archenemy*, meet **Magic** artists, win great prizes in both paper and **Magic Online** tournaments, watch the top Pros battle it out for part of the $230,000 prize purse, and soak in the experience of being among hundreds of **Magic** fans and players from all around the world. 
 

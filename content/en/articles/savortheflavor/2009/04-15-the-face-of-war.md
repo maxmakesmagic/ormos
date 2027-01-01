@@ -77,7 +77,11 @@ archive_source:
 ---
 ![](https://i.ormos.uk/77/40/7740a57cbabc969c7f78532fc0c4e353d0007ad14ef76b4edaee7a9f8d2834d7.jpg)  
 
+<div class="drop-cap">
+
 Rumors spread across the land like a disease. *He* is coming. A dark knight from the hellish gates of Grixis. A dead warrior incapable of pity or remorse. A killer without equal. He takes no sides and covets no kingdoms—the act of war is pleasure in itself. With hordes of undead following him like some fallen messiah, he carves a swath of destruction across the new landscape of Alara. Death itself stalks the land. *He* is coming ... *Thraximundar.*
+
+</div>
 
 ![](https://i.ormos.uk/ed/51/ed5173ec4df4ff22d29752e4eecbed50b8676049ec1e187774e9366ed5b76fef.jpg)  
 

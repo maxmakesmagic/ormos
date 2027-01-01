@@ -87,7 +87,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to Level Four Judge John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20060311000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20060311000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 [](/en/articles/event-coverage/undated/living-on-heezy-street-2)After a wild weekend of Pro Tour Honolulu, **Magic's** best players are winging their way back home around the globe. If you didn't read or watch it as it happened, you can find the coverage [right here](/en/articles/event-coverage/undated/living-on-heezy-street-2). Be careful not to fall into a volcano--or that guy with the trophy's gaping maw.
 

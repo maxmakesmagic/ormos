@@ -87,7 +87,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to Level Four Judge John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20051029000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20051029000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 If it seems like I went insane for a bit [two weeks ago](/en/articles/saturdayschool/2005/10-15-one-week-to-championships-galore), it's because I did. [Boros Fury-Shield](https://web.archive.org/web/20051029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Fury-Shield) played with red mana will indeed kill your opponent if their life is equal to or less than the target creature's. The Fury-Shield deals its damage as the spell resolves, not when the prevention shield is used unlike [Honorable Passage](https://web.archive.org/web/20051029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honorable+Passage), for example. Snap back to reality.
 

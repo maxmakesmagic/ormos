@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: fe572036cc63bb0049b15ed8e76ee5d630556d905c89c68291d5b94863657aa5
 ---
+<div class="drop-cap">
+
 *Everything old is new again.* It's the refrain to a song that is old, yet probably new to you. Consider it a piece of the poetic justice that's Modern Week; without a past, the moniker "modern" means little.
+
+</div>
 
 ![](https://i.ormos.uk/43/ac/43ac1a03bc9ef62f1ba826b98bf23b99088e5bcded2ab00bf7192090bf20dfb6.jpg)
 

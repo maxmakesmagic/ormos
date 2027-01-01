@@ -43,7 +43,11 @@ archive_source:
   sha256: 4811c77fe3541ff4959304f522ac97d2e572c7406c13eb5ba618b1689753aea0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Ten years ago, the first **Magic: the Gathering** World Championship was held at GenCon '94. It was the biggest **Magic** tournament yet: 512 people filled a hall and played Single-Elimination for three days until a single player stood above them all: Zak Dolan became the first World Champion of **Magic**.
+
+</div>
 
 In honor of the tenth anniversary of this historic tournament, we've put together a collection of articles from the time: from *Duelist #3* we've got an article by Mark Rosewater from before he was a Wizards of the Coast employee, when he was a wide-eyed **Magic** player, roaming the halls of his first Gen Con. Mark describes what it was like back when *The Dark* was new and it seemed like every company at the convention was launching a new Trading Card Game to compete with **Magic**. He also covers his own experience playing in the main event (Yes! Mark Rosewater played in the first Worlds!) and watching the finals play out.
 

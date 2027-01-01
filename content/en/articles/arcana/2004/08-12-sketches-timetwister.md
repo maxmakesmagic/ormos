@@ -86,7 +86,11 @@ render_recovery:
   - Zur’s Weirding
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Welcome to another edition of [Sketches](https://web.archive.org/web/20130304181903/http://wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/fullarchive)! This week we’ll be taking a look at the work of Mark Tedin.
+
+</div>
 
 For the upcoming Type 1 Championship event at Gen Con Indy, Wizards of the Coast commissioned Mark Tedin to do a new version of the art for the Type 1 power card Timetwister. We aren’t planning on reprinting this powerhouse anytime soon. Instead, the idea was to let the artist go back and redo the card from today’s perspective, ten or so years later. The final piece would then be presented as a unique prize for the event’s winner. 
 

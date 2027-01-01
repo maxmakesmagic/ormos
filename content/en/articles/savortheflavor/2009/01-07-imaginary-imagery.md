@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 630bea5784a9a732213efda1ffab102064cc0bfa5402025b632d07106fde89e4
 ---
+<div class="drop-cap">
+
 I've never run someone through with a broadsword, feeling their lifeblood pouring hot over the hand-guard.
+
+</div>
 
 Stick with me here. 
 

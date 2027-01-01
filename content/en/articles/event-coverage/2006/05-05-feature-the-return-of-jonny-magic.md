@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/0f/ef/0fef1b2f1e5ac1686195354bd2daea7dabf522e29d5d53c45b32d2f7d7ad5e76.jpg)
 
+<div class="drop-cap">
+
 I honestly thought Jon Finkel was kidding when he claimed that he might attend Pro Tour-Prague when the topic came up during our Hall of Fame induction interview at last season's World Championships. Between amassing more Pro Tour Top 8s than any other player in the game's history, holding every meaningful title there is to hold, and sitting at No. 2 on the all-time money winner's list there seemed to be little left for Jon to conquer in the world of competitive **Magic**.
+
+</div>
 
 A funny thing happened on the way to the Hall of Fame induction ceremony. In case any of the players from the inaugural class wanted to take advantage of their free invite to Worlds, they were all sent a box of every current **Magic** set to help them become familiar with the cards. Jon, who had continued to play off-and-on with his globe-trotting gang of gaming masterminds (their exploits are well-chronicled in "Jonny Magic and the Card Shark Kids"), could not resist the lure of unopened booster packs.
 

@@ -897,7 +897,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/a8/db/a8db56d3dee47dcb528d60bdbf87ef7e4f2fcac5e3a440cd5a5ce078a9f856a2.jpg)
 
+<div class="drop-cap">
+
 [Last week](/en/articles/intotheaether/2005/09-22-tribal-wars-raging) I slipped a poll at the bottom of the column in response to the growing buzz I've been getting from fans of the Vanguard format regarding the Hell's Caretaker avatar. Since it was the participation avatar given away during the *9th Edition* release events, it's pretty ubiquitous, and most anyone with a decent collection can make a pretty gross reanimation deck that can often set up a lock as early as turn 3 or 4 with Yosei, the Morning Star, eventually switching places with Kokusho, the Evening Star for the kill. I was curious whether the metagame would rise up to fight the Tier 1 menace or whether people felt the abilities were just too powerful, so I put it to a poll and here are the results:
+
+</div>
 
 <table><tbody><tr><td colspan="3"><b> What do you think the Hell's Caretaker avatar's Vanguard abilities? </b></td>&#10;</tr>&#10;<tr><td>BAH-ROKEN!</td>&#10;<td>688</td>&#10;<td>44.1%</td>&#10;</tr>&#10;<tr><td>Powerful but not any more than some of the other avatars</td>&#10;<td>670</td>&#10;<td>42.9%</td>&#10;</tr>&#10;<tr><td>All hat but no cattle (or, Don't Believe The Hype)</td>&#10;<td>203</td>&#10;<td>13.0%</td>&#10;</tr>&#10;<tr><td><b>Total</b></td>&#10;<td><b>1561</b></td>&#10;<td><b>100.0%</b></td>&#10;</tr>&#10;</tbody></table>
 

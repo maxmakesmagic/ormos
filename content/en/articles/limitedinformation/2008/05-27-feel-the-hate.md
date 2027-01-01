@@ -77,7 +77,11 @@ archive_source:
   sha256: f12ff0e56ead9bb22661a1d99cbc216181067e9eb05cb9e89babff5b1496c1e6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello. This is Evil Steve Sadin. While my twin was off playing in [PT–Hollywood](https://web.archive.org/web/20080527000000/https://magic.wizards.com/en/events/coverage/gindy-puts-name-lights), he left his laptop unattended. He spent hours and hours toiling on an article about something nice and boring and then, with one sudden strike of the delete key, it was all gone.
+
+</div>
 
 Now, normally I couldn't be bothered to help my twin out. If I took the trouble to delete his article, I would let him know that his article was gone with just enough time for him to rewrite it, but only if he worked at a frantic pace.
 

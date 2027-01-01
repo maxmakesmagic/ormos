@@ -48,7 +48,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/23/87/238753f26c2e0a438c4409179aadf35aef371e80582301d702f233666c9a2a57.jpg)
 
+<div class="drop-cap">
+
 The stars of Nyx shone brightly for Fabrizio Anteri here at Grand Prix in Manchester as the Venezuelan claimed his second Grand Prix trophy in three weeks. With previous Top 8s at Grand Prix in Warsaw, Antwerp, and London, where he is currently living, Anteri had already established himself as one of the household names on the European circuit; now he's firmly enshrined in the pantheon of back-to-back Grand Prix winners.
+
+</div>
 
 The format this weekend has been *Theros* Block Constructed, and while Pro Tour *Journey into Nyx* had certainly set the stage for this Grand Prix, players yet managed to come up with new and exciting ideas. Some combined [Dictate of Kruphix](https://web.archive.org/web/20160325111834/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dictate+of+Kruphix) and [Scourge of Fleets](https://web.archive.org/web/20160325111834/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scourge+of+Fleets) to create a wholly new deck, others added more [Ajani, Mentor of Heroes](https://web.archive.org/web/20160325111834/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani%2C+Mentor+of+Heroes) to existing archetypes to gain an edge in midrange mirrors largely decided by planeswalkers. [Purphoros, God of the Forge](https://web.archive.org/web/20160325111834/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Purphoros%2C+God+of+the+Forge) was brought to the fore, as was [Revel of the Fallen God](https://web.archive.org/web/20160325111834/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revel+of+the+Fallen+God). Top 8 competitors Nikolas Labahn and Sebastian Knörr even unearthed mono-black, in two distinct versions at that, one aggressive, one very much control-oriented. With just over half the players in the Top 8 running [Courser of Kruphix](https://web.archive.org/web/20160325111834/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix), there was more variety on display than many had imagined possible.
 

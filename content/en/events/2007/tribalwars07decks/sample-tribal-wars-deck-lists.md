@@ -1110,7 +1110,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Need deck ideas? We've got you covered! 
+
+</div>
 
   
   

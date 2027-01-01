@@ -72,7 +72,11 @@ render_recovery: []
 ---
 [![](https://i.ormos.uk/7f/2a/7f2a1f785239db492ba4ebdc05494033f82c30bdadbaa7f964b0e8c095e87c17.jpg)](http://vanswarpedtour.com/)
 
+<div class="drop-cap">
+
 The [Vans Warped Tour 2012](http://vanswarpedtour.com/) features over 90 bands performing at 43 stops across North America. And this year, [**Magic: The Gathering** is a sponsor](http://vanswarpedtour.com/sponsor/magic-the-gathering)!
+
+</div>
 
 This means two things that may interest you. First, we have tickets to give away. From May 28 to June 22 our official Twitter Account ([@wizards\_magic](https://twitter.com/#!/wizards_magic)) will be tweeting out trivia questions twice a day. The first person to respond with the correct answer AND the proper hashtag gets a pair of tickets for that city! For the list of when we’re tweeting, what show stop you’ll be competing for, and the proper hashtag for that show stop, go to [www.wizards.com/warpedtickets](https://web.archive.org/web/20120530000000/http://www.wizards.com/warpedtickets).
 

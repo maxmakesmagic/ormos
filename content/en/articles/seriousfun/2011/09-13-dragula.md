@@ -87,7 +87,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 *Innistrad* is almost here. Unlike the dark, looming specter of a corrupting invasion (see *Scars of Mirrodin* for details), the pervasive *sinking feeling* of *Innistrad* is actually comforting. The bits and pieces of "scary things" from all over the gothic horror genre have drawn me in, and set the bar for excitement very high.
+
+</div>
 
 The first week of *Innistrad* previews had me excited—I was [handed a Demon](/en/articles/seriousfun/2011/08-30-demonoid-phenomenon) that functions as a fount of bloodshed, continually killing as things are killed. The second week allowed me to [share something wild](/en/articles/seriousfun/2011/09-06-superbeast) that served as a replicator, converting every new addition to our side of the party into an Avatar. This week is the third, and final, week of previews. I had headed into this week apprehensive that the flow of awesome would taper off, becoming a less exciting trickle of the last scraps.
 

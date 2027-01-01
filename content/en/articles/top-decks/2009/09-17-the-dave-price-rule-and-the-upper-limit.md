@@ -75,7 +75,11 @@ archive_source:
   sha256: 3bfde20095b1c75a12124976723e9e100339e542a498ad4c59dc54065c5407a2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Once upon a time there was a two-drop called [Millikin](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Millikin). 
+
+</div>
 
 ![](https://i.ormos.uk/5b/9b/5b9b74a5893621e27001ddebda03868ea2f64878b2923e5ec54d3e91d854bbd0.jpg)  
 

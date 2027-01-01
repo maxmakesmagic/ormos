@@ -905,7 +905,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Welcome to another edition of House of Cards! Before I begin this week's deck-stivities with arguably the worst coinage ever (oops, too late.), I'd like to spend a little time discussing something near and dear to all of our hearts. No, not our bicuspid valves. I'm talking about baseball.
+
+</div>
 
 ![](https://i.ormos.uk/c9/53/c9535a9243363e8099c45a77c59b3fb6e54861afc7dd1a3791bfd1b9691477eb.jpg)
 

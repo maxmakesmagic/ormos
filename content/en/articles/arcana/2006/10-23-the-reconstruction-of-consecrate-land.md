@@ -91,7 +91,11 @@ render_recovery:
 ---
 <figure class="card-frame"><a><img src="https://i.ormos.uk/e8/d4/e8d4a850ad62608e1f157d19a83334cd4803c1ee6a77d77a3da8f0d6a7539b11.jpg"></a></figure>
 
+<div class="drop-cap">
+
 Consecrate Land has the cool feature of being templated as granting indestructibility to the land it enchants, an ability that was invented *much* later than the card, which last saw print in Unlimited. When R&D wanted to show off [Consecrate Land](https://web.archive.org/web/20061023000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consecrate+Land)’s new wording as part of the *Time Spiral* timeshifted cards, a problem arose.
+
+</div>
 
 The art was missing.
 

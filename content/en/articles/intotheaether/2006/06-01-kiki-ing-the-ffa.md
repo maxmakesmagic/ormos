@@ -1559,7 +1559,11 @@ render_recovery:
 
 *(Breaking news! If you haven't seen the new [banned/restricted list](https://web.archive.org/web/20070616144147/http://www.wizards.com/default.asp?x=dci/announce/dci20060601a) yet, go take a look. There are a few bannings for Prismatic, and a big change for Tribal Wars. Done? Great! Now, on with Bennie Smith and Into the Aether!)*
 
+<div class="drop-cap">
+
 When my schedule opened up and it looked like I'd be able to play in the upcoming FFA, I was really looking forward to it. I had had a ball last time I played ([Sunday Night FFA](/en/articles/intotheaether/2005/07-14-sunday-night-ffa-and-checking-in-with-rainbow-stairwell)); then the format was Singleton Extended, this time it was regular extended.
+
+</div>
 
 These events are timed, so again I wanted to make sure I wasn't going to have too much going on that didn't directly contribute to a overwhelming victory, which ruled out favorites like Sensei's Divining Top and too much deck searching. Recently, I had been testing Kiki-Jiki, Mirror Breaker for Regionals and had rediscovered my love for that five-mana 2/2 goblin legend; while he didn't make the cut for my Regionals deck, I decided he'd be great to build an Extended deck around. With cards like Eternal Witness, Goblin Flectomancer and Mystic Snake to copy, I'd have a ball. This is what I ended up taking to the event:
 

@@ -51,7 +51,11 @@ archive_source:
   sha256: d15f6055c7214ce974e75ca28d97ad016c5fa530c50620f2094969ff4b0d0dc6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Two cards unbanned, one card unbanned, and the entire format changes. Welcome to the new face of Modern. At first glance, it may not look too different from the Modern you played a few months ago. Many of the top decks are the same, and the field is comprised of a fairly predictable mixture of the available decks. Yet there were some places that these changes to the Modern banned list hit (and helped) pretty hard.
+
+</div>
 
 "There's less Jund," Team CFB Pantheon's William Jensen began. "It's all anyone really played, so..."
 

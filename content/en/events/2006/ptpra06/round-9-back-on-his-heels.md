@@ -80,7 +80,11 @@ render_recovery:
   - Repeal
   occurrences: 49
 ---
+<div class="drop-cap">
+
 Ultimate Pro Tour success may have eluded these two for now, but Antonino De Rosa and Andre Mueller are familiar with the bright lights thanks to their National team performances. De Rosa, the defending U.S. National Champion, squared off against Mueller, a fourth-place German Nationals finisher. Andre has already beaten Jon Finkel during the weekend and it looks like he's working on building a nice little set of U.S. Champs over the course of the weekend.
+
+</div>
 
 ### Game 1
 

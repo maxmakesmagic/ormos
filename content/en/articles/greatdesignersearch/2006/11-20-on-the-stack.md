@@ -84,7 +84,11 @@ archive_source:
   sha256: 138a29e9cc2de8bdb812bfa4c1321daffc3aeb8992c20fe90f8a77d675a27d2a
 render_recovery: []
 ---
-Thereare a lot of positive things I can say about [The Great Designer Search](/en/articles/greatdesignersearch/undated/the-great-designer-search), but here's one I hadn't anticipated. It keeps giving me topics for my off-theme week columns. Today's topic came from the audience reaction we got when the judges gave the candidates a little piece of advice: don't mention The Stack. (And yes, normally it isn't capitalized but it just felt right for this column.) (If by the way, you don't know what The Stack is, I highly recommend you click this [link](https://web.archive.org/web/20061120000000/http://archive.wizards.com/default.asp?x=mtgcom/academy/4) to Ted Knutson's "**Magic** Academy" column about The Stack.)
+<div class="drop-cap">
+
+There are a lot of positive things I can say about [The Great Designer Search](/en/articles/greatdesignersearch/undated/the-great-designer-search), but here's one I hadn't anticipated. It keeps giving me topics for my off-theme week columns. Today's topic came from the audience reaction we got when the judges gave the candidates a little piece of advice: don't mention The Stack. (And yes, normally it isn't capitalized but it just felt right for this column.) (If by the way, you don't know what The Stack is, I highly recommend you click this [link](https://web.archive.org/web/20061120000000/http://archive.wizards.com/default.asp?x=mtgcom/academy/4) to Ted Knutson's "**Magic** Academy" column about The Stack.)
+
+</div>
 
 You see, the very first week of the GDS, the judges were reviewing the applicants' original card design tests, and a number of them had cards that referenced The Stack in their text. Universally, Aaron, Devin, Gleemax and I (the judges) said that it was a big no-no. That would have been the end of it had we not gotten a reaction I honestly hadn't expected. The public came out of the woodwork asking why. Not a quiet little "Oh, by the way we were wondering," but more of a "What kind of an idiotic rule is that?"
 

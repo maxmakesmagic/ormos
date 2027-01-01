@@ -960,7 +960,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Did you enjoy the *Shadowmoor* Prereleases? Good! Now that that's out of the way, how would you like to see the contents of the *Shadowmoor* Theme Decks?
+
+</div>
 
 ### Aura Mastery
 

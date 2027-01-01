@@ -53,7 +53,11 @@ render_recovery: []
 ---
 [![](https://i.ormos.uk/b7/c5/b7c56b29f6615166f8bf866c99bac2bc7a91d999ecc7108dcb7868b1b4f367c4.jpg)](https://web.archive.org/web/20100712000000/http://archive.wizards.com/Magic/TCG/Resources.aspx?x=mtg/tcg/products/sorcerersapprentice)
 
+<div class="drop-cap">
+
 On July 14, the Disney movie *[The Sorcerer's Apprentice](https://web.archive.org/web/20100712000000/http://archive.wizards.com/Magic/TCG/Resources.aspx?x=mtg/tcg/products/sorcerersapprentice)* will be released into the world. And it's going to have a **Magic** tie-in!
+
+</div>
 
 One of the characters in the movie is Drake Stone, played by Toby Kebbell. And in the world of the movie, Drake is sponsored by Wizards of the Coast. He's such a celebrity that (in the world of *The Sorcerer's Apprentice*) he even appears on cards.
 

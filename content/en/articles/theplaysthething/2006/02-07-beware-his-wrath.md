@@ -90,7 +90,11 @@ render_recovery: []
 ---
 ![Wrath of God](https://i.ormos.uk/1c/76/1c7633c6007420adc91b0201fe7c065396a3ee0ba40c12278c9d47f8dfa05396.jpg)
 
+<div class="drop-cap">
+
 Michael Turian has some sage advice for those building a creature deck that wants to commit a lot of creatures to the table and worrying about how to beat [Wrath of God](https://web.archive.org/web/20060207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God). That advice?
+
+</div>
 
 Don't. Build the deck as if Wrath doesn't exist. Deal with it over the board.
 

@@ -75,7 +75,13 @@ render_recovery:
   - Blinkmoth Nexus
   occurrences: 34
 ---
-![](https://i.ormos.uk/7d/62/7d623dbed9d1af2d9b672e4be0ffa06d884a6b7490b745e5b358478bbec33d7c.jpg) In what turned out to be a very surprising top 8, the one Pro Tour veteran, Frank Karsten is playing against the Swiss Leonard Barbou.
+![](https://i.ormos.uk/7d/62/7d623dbed9d1af2d9b672e4be0ffa06d884a6b7490b745e5b358478bbec33d7c.jpg)
+
+<div class="drop-cap">
+
+In what turned out to be a very surprising top 8, the one Pro Tour veteran, Frank Karsten is playing against the Swiss Leonard Barbou.
+
+</div>
 
 Frank seems to have finally found the last bit of oomph he needed to put up top finishes and making a name for himself. The last couple of years he's made a couple of top 16's at Pro Tours and a Grand Prix top 8 here and there but this year he's finally been able to take his game to the next level with this being his third GP top 8 and a tenth place finish at San Diego. Leonard, on the other hand, hasn't enjoyed quite the success Frank has. This is his first opportunity to put himself on the Pro Tour map.
 

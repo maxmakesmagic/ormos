@@ -648,7 +648,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Okay, let's talk deckbuilding. 
+
+</div>
 
 If you are thinking of playing in any sort of constructed competition--be it [Champs](https://web.archive.org/web/20070501144509/http://www.wizards.com/default.asp?x=events/magic/champs), [Regionals](https://web.archive.org/web/20070429134350/http://www.wizards.com/default.asp?x=events/magic/regionals), [Friday Night Magic](https://web.archive.org/web/20070501222222/http://www.wizards.com/default.asp?x=events/magic/fnm), a [Pro Tour Qualifier](/en/articles/event-coverage/undated/magic-the-gathering-pro-tour-qualifiers-2), or even just a home-brewed tilt among friends--you are faced with a key initial decision: Build your own deck, or find a deck that someone else has built.
 

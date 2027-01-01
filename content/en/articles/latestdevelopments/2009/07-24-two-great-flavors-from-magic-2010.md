@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: dc741ea2188df68ad3416edea0bb54aa8061314ca2f52e18efc7699961bebde3
 ---
+<div class="drop-cap">
+
 Favorite Flavor Week presents me with an interesting challenge. People come to **Magic** for many reasons, and by far the biggest reason I came to **Magic** was that its game play was amazing. For me, **Magic** replaced games like chess and go. I approached **Magic** for years as just another classic game and was almost completely blind to flavor. 
+
+</div>
 
 ![](https://i.ormos.uk/56/25/5625d989fd5978095686abe8087ad66cb8437c35ca7aa2c5d73280c909f9df19.jpg)
 

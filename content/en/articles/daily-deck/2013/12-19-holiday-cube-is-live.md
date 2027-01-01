@@ -49,7 +49,11 @@ archive_source:
   template: drupal
   sha256: 93173e27b082c8c9f372451d915e73eb53db182e892f9b61bc4af901117802ff
 ---
+<div class="drop-cap">
+
 Just in case you somehow didn't see the news elsewhere, the **Magic Online** Holiday Cube 2013 is up and running, RIGHT NOW! (Through Wednesday, January 8!) 
+
+</div>
 
 It has [Power](/en/articles/arcana/2003/10-15-the-power-nine)! 
 

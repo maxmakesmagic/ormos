@@ -60,7 +60,11 @@ render_recovery:
   - Swamp
   occurrences: 2
 ---
+<div class="drop-cap">
+
 In a match that started worse than badly for Pro Tour clown prince Olivier Ruel, he must have wondered if his opponent's best creature was good enough to win with and move on to 5-0.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/eb/63/eb63ba893d3ca9af8d7e05c4bd2b6a56be1f43f0ec91f0bfd70fe167b8d68b95.jpg"></div><div><i>Gadiel Szleifer</i></div></td></tr></tbody></table>
 

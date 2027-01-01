@@ -81,7 +81,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
-T oday's Top Decks is about Giants. Giant creatures. Fatties!
+<div class="drop-cap">
+
+Today's Top Decks is about Giants. Giant creatures. Fatties!
+
+</div>
 
 Standard currently allows us several routes to obtaining such giants. You can cheat one into play with an [Unburial Rites](https://web.archive.org/web/20130314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unburial+Rites) . You can buff otherwise little guys. You can do both (as little guys often end up getting buffed downriver of some [Unburial Rites](https://web.archive.org/web/20130314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unburial+Rites) ). Or you can do it the old-fashioned way... by tapping the appropriate colors and cost total in the top right and just cast your giant of choice. And this week? There is even a particularly exciting new giant to talk about!
 

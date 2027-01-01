@@ -89,7 +89,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Before I begin today's column, you need to watch the video below. (You might have already seen it [last Tuesday](/en/articles/arcana/2011/03-29-action-is-new-phyrexia-2).)
+
+</div>
 
   
 

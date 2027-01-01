@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I like to brew up a deck that includes some of my favorite new cards whenever a new set comes out. *Shards of Alara* looks to be one of my favorite sets in a very long time. I absolutely love multicolor sets. I'm always excited to draft five-color decks. I wasn't sure if you, my reader base, would want to see me write about cards that haven't been released on **Magic Online** yet. I decided to let you guys decide.
+
+</div>
 
 A lot of people asked me via e-mail to make a deck using cards from *Shards of Alara* this week and there didn't seem to be many people that were upset by the prospect. While I may not be able to have game logs, I'll analyze my card choices in detail and explain how the deck would fair against some of the more common decks that are likely to be played in the new metagame.
 

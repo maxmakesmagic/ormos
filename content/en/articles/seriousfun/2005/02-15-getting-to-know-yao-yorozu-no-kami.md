@@ -286,7 +286,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Today, in deference to this week's illustrious theme, I am presenting small, rice-cake-sized portions of multiplayer **Magic** strategy. Each portion will come after a brief moment of Japanese mythology. If you haven't read much Japanese mythology, I highly recommend it. I've read books and studied a bit under my aikido sensei in the past; but a simple scan of the Internet provided some excellent reminders of the more colorful stories. You can read about the examples I use below [here](https://web.archive.org/web/20050215000000/http://www.wizards.com/leaving.asp?url=http://www.pantheon.org/areas/mythology/asia/japanese/articles.html&origin=mtgcom_daily_aa163) and [here](https://web.archive.org/web/20050215000000/http://www.wizards.com/leaving.asp?url=http://www.st.rim.or.jp/~cycle/myrefE.HTML&origin=mtgcom_daily_aa163). I would also recommend books such as *Myths and Legends of Japan* by F. Hadland Davis and *The Japanese Fairy Book* by Yei Theodora Ozaki. Spellings vary on some of the gods' and heroes' names from source to source.
+
+</div>
 
 While I poke a bit of gentle fun at some of these tales and the characters within, I hope it's clear that I deeply respect the culture responsible for this mythology. I would love to make a trip to Japan sometime in the future, and I'm horribly jealous of those who've had the pleasure. I hear nothing but wonderful stories from these visits.
 

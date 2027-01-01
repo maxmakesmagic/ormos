@@ -80,7 +80,11 @@ archive_source:
   sha256: c55a4630cadf28939058e57a6ad6986d9f6b24093a2fcf8b92e6363a2d75628e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The release of a new set is always exciting for me. As someone who is mostly interested in decks and deck design, new cards -- and in the case of *Betrayers of Kamigawa*, key reprints -- really get my creative juices flowing. The beginning is also the best time to share new ideas and new interactions, maybe revisit old applications of similar cards... before they've been trampled by the next [Tooth and Nail](https://web.archive.org/web/20050126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail) or made obsolete by the discovery of the next [Aether Vial](https://web.archive.org/web/20050126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Vial).
+
+</div>
 
 Now some cards are going to jump out at you as obviously great. [Yukora, the Prisoner](https://web.archive.org/web/20050126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yukora%2C+the+Prisoner), for instance, is about as good a [Juzam Djinn](https://web.archive.org/web/20050126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juzam+Djinn) reprint as we will probably ever see. In a dedicated control deck, Yukora may be even better than the original, and in many decks, this Legendary Demon Spirit will probably have no downside besides the Legend Rule itself. From the perspective of this column, though, I am going to try to hit on cards you might not have thought of as obviously great for constructed. Hopefully I will dig up some good ideas for attacking the metagame or present some decent ideas for decks down the line.
 

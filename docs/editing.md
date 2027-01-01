@@ -87,6 +87,20 @@ Keep an original card link around the image when available. Add a `figcaption` i
 </figure>
 ```
 
+## Drop caps
+
+If the original page used a large initial, wrap that paragraph in a `drop-cap` div. Keep the whole word in the text. Leave a blank line inside each tag so Markdown links and emphasis still work.
+
+```markdown
+<div class="drop-cap">
+
+Welcome back!
+
+</div>
+```
+
+Inside an HTML table, use `<p class="drop-cap">` on the paragraph itself. If a row places an illustration beside the text, use `<tr class="illustrated-row">` so the two fit on a narrow screen. Keep data tables unchanged.
+
 ## Restore image layout
 
 Use the captured page to decide where the text belongs. For an illustration with text wrapped around it, put an `<img>` at the start of the paragraph. Use `class="archive-float-left"` or `class="archive-float-right"` to match the original side. Keep the image dimensions and alt text. Leave inline symbols such as mana costs in the text.

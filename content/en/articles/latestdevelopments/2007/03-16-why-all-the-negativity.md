@@ -355,7 +355,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Let’s begin by looking at three cards:
+
+</div>
 
   
   

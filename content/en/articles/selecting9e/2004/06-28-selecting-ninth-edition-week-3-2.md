@@ -52,7 +52,11 @@ archive_source:
   sha256: a4432052202fa637fa10540ce587f6bd955971c81ab7ab97d2280a92fd0b6238
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to the third week of [Selecting *Ninth Edition*](https://web.archive.org/web/20040628000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/selecting9e/home)! Following on the heels of the hotly debated [Blinding Angel](https://web.archive.org/web/20040628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Angel) vs. [Dawn Elemental](https://web.archive.org/web/20040628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dawn+Elemental) vote, this week features another choice that's likely to generate a lot of discussion. So how did [last week](/en/articles/selecting9e/2004/06-21-selecting-ninth-edition-week-2)'s vote turn out?
+
+</div>
 
 ![Blinding Angel beats Dawn Elemental](https://i.ormos.uk/47/bc/47bc0f4667d5d84eb3be30d162e20efe642a1c85b90b002418a8c4223240ed8f.jpg)  
 **[Blinding Angel](https://web.archive.org/web/20040628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Angel) takes it in a close one!**  

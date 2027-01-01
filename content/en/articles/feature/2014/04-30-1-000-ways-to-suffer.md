@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 M**agic** is full of black cards that put your opponents in some unpleasant situations. You can give them [Smallpox](https://web.archive.org/web/20140430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smallpox), or a [Shrieking Affliction](https://web.archive.org/web/20140430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrieking+Affliction). If you want them to suffer more, you can [Wrench their Mind](https://web.archive.org/web/20140430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrench+their+Mind), [Blackmail](https://web.archive.org/web/20140430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blackmail) them, or put them into [The Rack](https://web.archive.org/web/20140430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Rack). I would not want to face someone with all of these tools at his or her disposal! 
+
+</div>
 
 ![Smallpox](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Smallpox)
 

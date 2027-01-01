@@ -105,7 +105,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 R&D's creative team plus a **Magic** artist is a powerful and sometimes *subtle* combination. Once design and development construct a card's mechanic, the creative team weaves it conceptually into the setting, and the artist realizes that vision in paint and pixels. In the course of all this collaboration, the **Magic** card gets flooded in rich detail, which all gets tucked into a few square inches of cardboard. We'd like to take a moment to zoom in on a few of the more subtle *Coldsnap* art pieces so you can appreciate some of that detail.
+
+</div>
 
 ![](https://i.ormos.uk/6b/96/6b96501e7d2f81811d741487f9cdbb04025dd54242fe7186006116af30feda53.jpg)  
 *[Krovikan Scoundrel](https://web.archive.org/web/20060807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krovikan+Scoundrel) art by Ralph Horsley*

@@ -43,7 +43,11 @@ archive_source:
   sha256: e7bf5338caeedae17e9ef0429e7ee024e522c3f0f904d4f3ac2e72a0c0dfdc50
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Murray "The Mauler" Evans was hoping to make the second Pro Tour Top 8 of his career -- he last appeared on that stage in San Francisco at the end of last season. He started this tournament off on fire with a 6-0 performance playing blue-red decks under the tutelage of Rochester sensei Jeff Cunningham (Cunningham was also responsible for Aeo Paquette drafting Affinity at this same event last year). ![](https://i.ormos.uk/81/09/8109050ed49c7e5271f1df22873d8b271e53dd4df7be957138019f1aa1d26ef1.jpg)*The Mauler eyes another target.*
+
+</div>
 
 He failed to heed Jeff's advice in the third draft, and without blue-red he promptly plummeted to 6-3. Always responsive to negative reinforcement, Murray went back to blue-red and has rattled off four straight wins. He needed to win this round in order to be able to draw his way into the Top 8 during the final round.
 

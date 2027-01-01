@@ -427,7 +427,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to the second Part of my PT Prague report.
+
+</div>
 
   
   

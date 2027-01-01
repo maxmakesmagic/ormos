@@ -68,7 +68,11 @@ archive_source:
   sha256: deb07d7e99fc2a843f0ef72bf90357dac2840e29b5b1f91cfbb4486341cfc9a7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When we began unveiling the maze runners of *Dragon's Maze*, we begin getting a better look at the stories of Ravnica. The Simic maze runner is Vorel of the Hull Clade and he's not what you might expect.
+
+</div>
 
 Here's an excerpt from the creative team's world guide:
 

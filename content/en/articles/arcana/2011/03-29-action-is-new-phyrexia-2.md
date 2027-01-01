@@ -65,7 +65,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The wait is over: "Action" is *New Phyrexia*.
+
+</div>
 
 ![Translate Elesh Norn, Grand Cenobite from Phyrexian](/flash/e3fc96498c593803cede98d37c47df969f5d1a49ca69516c059cee3cecd8b1a6)
 

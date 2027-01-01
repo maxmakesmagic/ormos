@@ -86,7 +86,11 @@ archive_source:
   sha256: 0376c9f7e9b69cd30fd048b68f0e1fb4b65ef8ee69601fc055fb03f535a0378f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 With more than 4,300 players, the **Magic: The Gathering** Grand Prix event in Richmond, Virginia, was one of the largest face-to-face gaming events to ever take place. Many players in attendance were participating in their first-ever **Magic** tournament, and they experienced the courteous and respectful environment full of camaraderie and excitement that the **Magic** community is known for.
+
+</div>
 
 Unfortunately, the experience at Grand Prix Richmond was dampened for many because of the hurtful acts of an onsite participant. Following the event, players reached out to us, expressing their frustration and dismay over the division of the community and how **Magic** players were being treated and portrayed. As a result, we have reached out to the members of the judge community that make up the Investigation Committee, who have communicated with the player. They have reviewed the event, and handed down a recommendation for action that we feel is appropriate, and have acted on.
 

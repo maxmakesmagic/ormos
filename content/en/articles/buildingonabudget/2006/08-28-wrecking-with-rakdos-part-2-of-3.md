@@ -712,7 +712,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome back to Building on a Budget! This article is a continuation of the [Rakdos Bloodsport Theme Deck Evolution](/en/articles/buildingonabudget/2006/08-14-wrecking-with-rakdos-part-1-of-3). The readers voted, and the direction for this evolution will be towards Hellbent. Hellbent you have voted, and Hellbent so it will be!
+
+</div>
 
 There are only fourteen cards in **Magic** which have the Hellbent ability: Anthem of Rakdos, Cackling Flames, Demon's Jester, Demonfire, Gobhobbler Rats, Infernal Tutor, Jagged Poppet, Nihilistic Glee, Ragamuffyn, Rakdos Pit Dragon, Slaughterhouse Bouncer, Slithering Shade, Taste for Mayhem, and Twinstrike (although I'll give an honorable mention to Fool's Tome from *Tempest*). The problems with building a Hellbent deck are threefold:
 

@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 The *New Phyrexia* Event Decks will be available for sale in English, French, German, Italian, and Japanese on June 10, 2011 for $24.99. Unlike Intro Packs, which are for fairly new players, these are designed to let you enter the world of tournament play knowing you've got a powerful deck that will let you be immediately competitive.
+
+</div>
 
 ### War of Attrition
 

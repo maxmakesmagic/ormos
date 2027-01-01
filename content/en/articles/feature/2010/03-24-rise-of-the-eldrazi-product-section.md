@@ -72,7 +72,11 @@ archive_source:
   sha256: b0c27dcf1473dfdf69c58f7ff4acbaaa5402a9793f8f64886e52375db8452f01
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The [*Rise of the Eldrazi* Product Section](https://web.archive.org/web/20100324000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/riseoftheeldrazi) is here! And it's stuffed full of information you want to see! There's an article about the storyline, a puzzle, a wallpaper, and the product information page. And, of course, there's the Orb of Insight *and* an article introducing all the new mechanics in the new set. Look for it in the "Explore *Rise of the Eldrazi*" section.
+
+</div>
 
 But that's not all! There's also the Visual Spoiler, an archive of all preview cards that have been officially released. You might want to keep an eye on that one, because it's going to be updated frequently over the next two and a half weeks as we count down to the *Rise of the Eldrazi* Prerelease on April 17-18.
 

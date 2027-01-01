@@ -86,7 +86,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/05/a1/05a14e5b15f9e1dc6be9f80fbc219958a6807d4780aa9fc42d591c3d8c9e0722.jpg)
 
+<div class="drop-cap">
+
 Ninety-five percent of all crimes portrayed on television are felonies while five percent are misdemeanors. That happens to be almost exactly opposite of reality. So why does television do it? Because murder just makes for a more compelling story than jaywalking. The result of this, though, is that it skews people's image of the world. The world is a dangerous place, television teaches us; just look at all the serious crime going on. 
+
+</div>
 
 I bring this up because I feel Making Magic is equally guilty of such a misrepresentation. I spend the vast majority of my "behind the scenes" time talking about designing cards or discussing color philosophy. While this is essential to the process, it is actually the minority of what goes on in design. The majority of the time is spent on the little details, the nuts and bolts if you will. To use another metaphor: the architect spends far less time than the builders who have to come in and make the house happen. More time is spent painting walls or driving nails than is ever spent at the architect's drafting board. The same is true for card design. 
 

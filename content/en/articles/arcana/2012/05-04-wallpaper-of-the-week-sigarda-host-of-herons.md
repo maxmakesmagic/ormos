@@ -71,7 +71,11 @@ archive_source:
   sha256: 7f8f2b970904902d44e7938a14e01596ac4c587196cae0ce1a754192876f8161
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Chris Rahn's [Sigarda, Host of Herons](https://web.archive.org/web/20120504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigarda%2C+Host+of+Herons) from the [*Avacyn Restored*](https://web.archive.org/web/20120504000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/avacynrestored) set. Enjoy.
+
+</div>
 
 <table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/c0/6e/c06ea6dd66d2710df7add70b3afa9670d8eb17faa94fc6550609382c0b73d788.jpg">&#10;							<img alt="Sigarda, Host of Herons" src="https://i.ormos.uk/87/8a/878aedd82a56290abf469fd68013cbc2e4b941f83321077f9efd091d0f622133.jpg"></a>&#10;					</td>&#10;					<td> </td>&#10;					<td><div><div><img alt="Sigarda, Host of Herons" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sigarda%2C+Host+of+Herons"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 

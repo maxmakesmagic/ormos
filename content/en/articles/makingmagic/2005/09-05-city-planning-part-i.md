@@ -84,7 +84,11 @@ archive_source:
   sha256: 1f1bca43194b968d50d4e0f2565fb93b7e5f8fd6f76e18fec48b00495f8853ab
 render_recovery: []
 ---
-Welcometo *Ravnica* Previews, Week One! The tease is finally over. It's time to actually start talking about what *Ravnica* is about. And I even have a pretty card to show you. (As always I advise you to wait until the card comes naturally in the column.) But as my title hints at, the story of *Ravnica* design is too big for a single column. Too big for two columns even. Yes, all three of my preview columns will be used to tell the tale of *Ravnica's* design. Each, of course, with its own preview card. Sound fun? (And if not, what are you doing reading a **Magic** design column?)
+<div class="drop-cap">
+
+Welcome to *Ravnica* Previews, Week One! The tease is finally over. It's time to actually start talking about what *Ravnica* is about. And I even have a pretty card to show you. (As always I advise you to wait until the card comes naturally in the column.) But as my title hints at, the story of *Ravnica* design is too big for a single column. Too big for two columns even. Yes, all three of my preview columns will be used to tell the tale of *Ravnica's* design. Each, of course, with its own preview card. Sound fun? (And if not, what are you doing reading a **Magic** design column?)
+
+</div>
 
 ### Multi… Multi… Multicolor!
 

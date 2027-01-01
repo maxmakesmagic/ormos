@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Each of the five Gods in *Theros* wields a weapon. 
+
+</div>
 
   
   

@@ -87,7 +87,11 @@ render_recovery:
   - Reiterate
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Dan Scott's **[Reiterate](https://web.archive.org/web/20061208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reiterate)** from the *Time Spiral* set. Enjoy.
+
+</div>
 
 
 

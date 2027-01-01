@@ -230,7 +230,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Seriously? These guys don't make enough money without sponsorship deals? Frank Karsten was playing with the Ruel brothers as tcgplayer.com while the team of Wessel Oomens, Rogier Maaten, and Julien Nuijten - despite their nationalistic orange football jerseys - chose to play as manamaze.com for this weekend.
+
+</div>
 
 In the first two rounds there had been a little tinge of electricity in the air before each match as the players on either side of the red zone tried to sniff out what decks they were facing. There was no mystery here as the two teams were running identical stacks of 225 cards. Wessel and Olivier were both packing a crazy five-color beatdown deck while Julien and Frank were playing the same green-blue-black-white good stuff decks. The biggest difference was in where they chose to place their decks. 
 

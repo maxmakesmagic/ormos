@@ -78,7 +78,11 @@ render_recovery: []
 
   
 
+<div class="drop-cap">
+
 It's an early morning in October. I'm staring at this line of text:
+
+</div>
 
 > *At the beginning of your upkeep, put X 2/2 black Zombie creature tokens onto the battlefield, where X is half the number of Zombies you control, rounded down.*
 

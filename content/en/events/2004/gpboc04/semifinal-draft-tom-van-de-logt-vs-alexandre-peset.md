@@ -81,7 +81,13 @@ render_recovery:
   - Arcbound Stinger
   occurrences: 48
 ---
-![](https://i.ormos.uk/ce/32/ce3256590111d9e31c7a6ced2621819935211647af0c409b578c2f41101178a0.jpg) Tom, member of Schietkoe, is a former World Champion. Peset is coming fresh of a top 8 in Pro Tour Kobe, and is playing on NPC All Stars. Tom drafted an amazing black/white deck featuring 2 Leonin Battlemage, Sword of Light and Shadow, and other assorted goodies. Alexandre got a seemingly suboptimal mono-black deck with a very low manacurve.
+![](https://i.ormos.uk/ce/32/ce3256590111d9e31c7a6ced2621819935211647af0c409b578c2f41101178a0.jpg)
+
+<div class="drop-cap">
+
+Tom, member of Schietkoe, is a former World Champion. Peset is coming fresh of a top 8 in Pro Tour Kobe, and is playing on NPC All Stars. Tom drafted an amazing black/white deck featuring 2 Leonin Battlemage, Sword of Light and Shadow, and other assorted goodies. Alexandre got a seemingly suboptimal mono-black deck with a very low manacurve.
+
+</div>
 
 ### Game 1
 

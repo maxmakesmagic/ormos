@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 First, a couple announcements regarding my article next week: 
+
+</div>
 
 1) I'll be posting my votes for the **Magic** Invitational Writer's Vote  
  2) Next week will be my very last Building on a Budget. 

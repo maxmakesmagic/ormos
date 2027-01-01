@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 We held the **Magic Online** Championship at PAX East this year and the finals feature Butakov vs. Malteko in a quick finale to the event. In case you missed it, check out the finals below, and the two top decks. Or go check out the [entire coverage archive](https://web.archive.org/web/20130404000000/https://magic.wizards.com/en/events/coverage/butakov-tramples-his-way-past-opposition) for the event!
+
+</div>
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
 

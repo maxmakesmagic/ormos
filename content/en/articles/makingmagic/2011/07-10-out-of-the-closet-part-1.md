@@ -84,7 +84,11 @@ archive_source:
   sha256: 33ad3bd956bdf524b39ff7d5e91b1d3bd8d5cce6f78aa82fe27e825209bba220
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello, faithful readers. Today is a very personal column. I'm almost at the ten-year mark (and very close to the five-hundred-week mark), yet there are things I haven't yet shared with you. In fact, I'm about to reveal something that might seem inconsistent for a married man with three children, but I've hidden the truth for far too long. This is kind of hard to put into words, so I'll do it with a picture. Brace yourself.
+
+</div>
 
 My hidden secret is that I'm...
 

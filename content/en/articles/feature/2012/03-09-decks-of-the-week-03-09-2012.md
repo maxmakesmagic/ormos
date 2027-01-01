@@ -68,7 +68,11 @@ archive_source:
   sha256: 9618414a2052e4aa6f8c50b345a82c13039f4058298184937aba6ac1fd5aca8b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's time to head down the home stretch for the [Modern Pro Tour Qualifier season](https://web.archive.org/web/20120309000000/https://magic.wizards.com/en/node/640181). With only four weekends left to earn a trip to Pro Tour *Avacyn Restored* in Barcelona, take some time to check through the huge batch of Modern decklists players have already used to punch their tickets and find a deck to take to your next PTQ.
+
+</div>
 
 *   **Pro Tour *Avacyn Restored* Qualifier Season (Modern)**
 

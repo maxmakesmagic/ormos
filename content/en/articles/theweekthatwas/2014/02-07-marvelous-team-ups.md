@@ -76,7 +76,11 @@ archive_source:
   sha256: 55d0ee5c596f718b8a64a346131f1cdc1a99d398fba77e04dd3198b76867722b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When you look back on the recent history of the Pro Tour, it is definitely the exception to see someone win a title without being part of a large testing team. Both [Alexander Hayne](/en/events/2012/ptavr12/angels-carry-hayne-to-miraculous-victory) and [Stanislav Cifka](/en/events/2012/ptrtr12/cifka-savors-pro-tour-breakfast-of-champions) won their trophies with smaller, less formalized teams, but both had experienced support groups to work with. The idea of a superteam is not a recent development. You can look all the way back to the earliest days of the Pro Tour and find The Pacific Coast *Legends*, Hammer's Hitmen, East Coast Assassins, Team Deadguy, Team CMU, Team YMG, and so on.
+
+</div>
 
 The Pro Tour is the most challenging level of competition a **Magic** player will ever face and it makes sense that players would coalesce to prepare, but the game seemed to change around the 2009 season, when eventual Pro Tour Hall of Famer Luis Scott-Vargas assembled Team [ChannelFireball](http://store.channelfireball.com/landing). They would get to a tournament city well in advance and attack the format. There were multiple events where they simply dominated the field—[Pro Tour Paris](/en/events/2011/ptpar11/stark-flies-high-with-planeswalkers-in-paris) and [Worlds 2011](/en/events/2011/worlds11/japan-stands-tall-at-worlds-again) both leap to mind—and they demonstrated the value of their rigor time and time again.
 

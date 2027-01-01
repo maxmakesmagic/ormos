@@ -861,7 +861,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 If you aren't familiar with Limited Resources, well, then you weren't playing in the time of *Exodus*. (*Wow*, that sounded biblical.) One of the more potent cards ever created for multiplayer, it breaks one of the primary rules of **Magic**: you can have as many lands as you want.
+
+</div>
 
 One of the most successful decks I ever built was this: 
 

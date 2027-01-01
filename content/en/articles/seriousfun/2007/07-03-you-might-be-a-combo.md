@@ -76,7 +76,11 @@ archive_source:
   sha256: c6b0cf2f6733ccbe0e47e38c510cf2100db369bdb478769eb08d7be32562198d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Good evening, fellow **Magic** players—and welcome to the Awards Ceremony for the long-awaited *[Nacatl War-Pride](https://web.archive.org/web/20070703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nacatl+War-Pride) Reader Challenge*!
+
+</div>
 
 ![Nacatl War-Pride](https://i.ormos.uk/83/f9/83f949d467a0194cdae92f6e3c4b2067bacb535befa74770bf4c970725f22f89.jpg)
 

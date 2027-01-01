@@ -60,7 +60,11 @@ archive_source:
   sha256: 7ff53f3ca64036160e302a225bed74a2e2f38839246ab0020f2d53f3a563b34b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let's play a game! You like games, right? Good!
+
+</div>
 
 Here's how this works. We went to [Wordle](http://www.wordle.net/) and whipped up some word clouds using the flavor text of some **Magic** sets. Your challenge is to identify which set each of these word clouds came out of. Ready? Go!
 

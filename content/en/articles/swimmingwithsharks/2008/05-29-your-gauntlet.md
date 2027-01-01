@@ -1150,7 +1150,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 All right, prospective Regionals players. We stand less than two weeks from this year's [U.S. Regional Championships](https://web.archive.org/web/20080512023702/http://www.wizards.com/default.asp?x=events/magic/regionals) (with similar events around the world, such as last week in Perth, Australia event peppered on or about the same date); this year we get a free pass. That's right, we have a Standard Regionals just a couple of weeks out of the Standard Pro Tour!
+
+</div>
 
 In that way, Regionals this year might "feel" a little like the first week of a PTQ season rather than the beginning of the summer Championships.
 

@@ -70,7 +70,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 M**agic** artist Jeremy Jarvis graciously took the time to share some backstory on the illustration of **Rakdos Guildmage**.
+
+</div>
 
 Want to hear the nitty gritty? Read on to find out how, in his own words, Jeremy culled inspiration from multiple sources to create the art for the block's angriest guildmage.
 

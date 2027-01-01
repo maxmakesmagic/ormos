@@ -59,7 +59,11 @@ archive_source:
   sha256: 2801151df13c928a17c82aafd9bf76e17288bb349ff6351e72a88aea4767c003
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The addition of *Dragon's Maze* to complete the *Return to Ravnica* Block has created one of the most intricate, skill-intensive Booster Draft formats we've seen in a long time. Providing the first opportunity all block to have access to all ten of the guilds of Ravnica, *Dragon's Maze* is composed of equal parts familiarity and uniqueness. Many of the tenets of drafting that we have held dear over the past months have to be re-evlauated in the light of this expansive and inclusive new big set. *Dragon's Maze* completely blows the restrictor plate off of the previous two sets. Now, rather than a directed foray into five of the ten guilds, players have access to all of the ten guilds at the same time.
+
+</div>
 
 Taken as a whole, a draft with *Dragon's Maze* is composed of two packs we've spent a good deal of time breaking down, and one that we are seeing for the first time. *Return to Ravnica* and *Gatecrash* were investigated and figured out incredibly well within the confines of their individual environments, and the lessons we learned were relatively similar for the two. First of all, due to the five-guild nature of the two sets, there were certain avenues that were closed off to players at different times over the lives of the formats. It was very hard to draft Gruul in *Return to Ravnica*, since the support for Gruul wasn't going to appear until the following set. We learned the importance of finding out which guild you were supposed to be in based on the table. It paidd dividends to keep yourself open in those formats, taking the monocolored power commons and uncommons and avoiding committing yourself to one of the guilds with gold cards until you figured out which guild was open.
 

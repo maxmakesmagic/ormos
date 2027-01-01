@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Sneak and Show is [a Legacy deck](/en/articles/daily-deck/2012/08-24-championship-sneak-and-show) named for its key cards: Sneak Attack and Show and Tell. It uses these cards to put Griselbrand or Emrakul into play, expecting that an attack with either one will generally be good enough to win the game.
+
+</div>
 
  ![Through the Breach](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Through%20the%20Breach&options=)
 

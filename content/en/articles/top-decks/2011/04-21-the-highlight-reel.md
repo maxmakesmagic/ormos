@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 8
 ---
+<div class="drop-cap">
+
 So... [Jace, the Mind Sculptor](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) count.
+
+</div>
 
   
 

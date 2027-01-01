@@ -78,7 +78,11 @@ render_recovery: []
 ---
 [![Crumbling_Necropolis](https://i.ormos.uk/49/4d/494d8135cc867dd0d6fe3de1881cb99f3941552bd24ad42c1b4cefceeae65b13.jpg)](https://web.archive.org/web/20081022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Crumbling%2BNecropolis)
 
+<div class="drop-cap">
+
 The necropolis at Unx was a city's corpse. The stone of its outer walls crumbled day by dismal day, and zombie drudges patched the holes with the dead. The battlements were formed from the ribs of some enormous dead animal, a species almost forgotten on Grixis, something that had once breathed tongues of fire. The bones of the beast jutted through the wall, bleached-white crenellations, as if it wore the city of Unx as its rotting skin.
+
+</div>
 
 On the boneheap opposite the necropolis waited a young human woman. Eliza's skin was pale, her neck blotched with a subtle purple, but it retained the taut suppleness of living youth. She was one of few vital humans left on Grixis, and she was determined to remain that way. 
 

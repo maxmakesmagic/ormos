@@ -83,7 +83,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Day of Destiny" src="https://i.ormos.uk/33/bf/33bf1046a660d60e2e521723940004804c6b561824e70009e8035cfda3d7fc17.jpg"></a></figure>
 
+<div class="drop-cap">
+
 Daren Bader illustrated *Betrayers of Kamigawa's* legendary enchantment, **[Day of Destiny](https://web.archive.org/web/20050216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day+of+Destiny)**. Not only does the art take a cool perspective from under one samurai's thundering horse, it depicts two -- count 'em, *two* -- legendary creatures from *Champions of Kamigawa*.
+
+</div>
 
 Can you recognize the two legends? Click around on the larger image below to find them.
 

@@ -97,7 +97,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Ogre Marauder" src="https://i.ormos.uk/d2/f1/d2f15a48d19e5eb0dcc2388e6ba1b824e428ef71bc622e92ff59c2f5f05d6dbc.jpg"></a></figure>
 
+<div class="drop-cap">
+
 **Ogre Marauder** is an ogre on a mission. You want to block him? You have to toss a creature in the bin first -- like the poor lizard creature in the background of Adam Rex's awesome art (below).
+
+</div>
 
 Did you know that if your Ogre Marauder attacks more than once in a turn, your opponent has to sacrifice a creature for *each combat* in which he wants to block it? So if you manage to rig up an [additional combat phase](https://web.archive.org/web/20050222000000/http://gatherer.wizards.com/default.asp?term=additional_combat_phase&fields=%7Cname%7Crules%7Ctype&format=Allsets&color=All&output=summary&sort=name&first=1) (perhaps by Seizing the Day, or by delivering a Savage Beating -- perhaps during a Fervent Charge), your opponent gets to decide a *second time* whether to lose a creature just for the privilege of blocking your 3/1.
 

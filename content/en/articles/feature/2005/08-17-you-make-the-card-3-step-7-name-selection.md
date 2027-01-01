@@ -60,7 +60,11 @@ archive_source:
   sha256: eded43c42921a49363ad5c9a0059165a59a59686400b23f2b9db84d3eb31443f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Here’s what we have so far:
+
+</div>
 
 ![Name To Come - 2WU - Instant - Remove target creature from the game and draw cards equal to its power. At the beginning of your next upkeep, return it to play and discard cards equal to its toughness.](https://i.ormos.uk/a9/e9/a9e9f4278c19700fcd7b97195379a0e8a8e6c6ca364b21e48769c3df05101cb8.jpg)
 

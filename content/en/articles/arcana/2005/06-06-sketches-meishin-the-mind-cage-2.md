@@ -134,7 +134,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to another edition of [Sketches](https://web.archive.org/web/20080520181337/http://www.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:)! Today we take a look behind the scenes of the creation of the art of a deceptively powerful blue enchantment from *Saviors of Kamigawa*, **Meishin, the Mind Cage**. But first, some background on the artist, Thomas Gianni.
+
+</div>
 
 ![Frenetic Efreet art by Thomas Gianni](https://i.ormos.uk/10/d0/10d05868b4e501bde9dba119089d7b3bb2a37803e78c72bc443b0823999a3e94.jpg)
 

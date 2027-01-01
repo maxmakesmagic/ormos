@@ -89,7 +89,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 How much mana does a card that costs three have to generate to be playable?
+
+</div>
 
 One mana? Two mana? *Four mana?!?*
 

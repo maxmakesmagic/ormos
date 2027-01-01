@@ -101,7 +101,11 @@ render_recovery:
   - Slayers' Stronghold
   occurrences: 33
 ---
+<div class="drop-cap">
+
 Today, we've got another token Travis Woo deck, which utilizes the dual engines of Young Pyromancer and Ogre Battledriver. Travis wrote about the deck [here](http://www.channelfireball.com/articles/woo-brews-pyrodriver/), and I was drawn to the near-infinite amount of damage the deck can deliver (doing 50 damage is basically infinite, right?). 
+
+</div>
 
  ![Ogre Battledriver](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Ogre%20Battledriver&options=) 
 

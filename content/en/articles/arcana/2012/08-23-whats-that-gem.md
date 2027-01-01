@@ -76,7 +76,11 @@ render_recovery:
   - Click here
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Think about Gem of Becoming.
+
+</div>
 
   
 

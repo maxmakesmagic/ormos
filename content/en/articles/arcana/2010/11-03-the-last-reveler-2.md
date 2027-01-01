@@ -59,7 +59,11 @@ render_recovery:
   - Click here
   occurrences: 2
 ---
+<div class="drop-cap">
+
 The *Lorywn* card [Final Revels](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Final+Revels) portrayes a kithkin and a boggart dancing while under the effect of some unnamed plants.
+
+</div>
 
 ![Final Revels](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Final+Revels)
 

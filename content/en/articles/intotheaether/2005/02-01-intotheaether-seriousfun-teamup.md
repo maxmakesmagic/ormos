@@ -79,7 +79,11 @@ render_recovery:
 ---
 ## JMS and Anthony Alongi team up!
 
+<div class="drop-cap">
+
 It's a secret I have been keeping for months. After my look at [online Emperor](/en/articles/intotheaether/2004/09-14-intotheaether-has-no-clothes), Anthony Alongi wrote me to say that if I ever decided to do another feature on a multiplayer format that he would *consider* getting a ***Magic** Online* account to play. I don't know how serious he was at the time, but I certainly wasn't going to forget the offer.
+
+</div>
 
 Unfortunately, other topics demanded my attention. I looked at Prismatic, PDC, Tribal Wars, Singleton, never quite able to return to multiplayer. Then *Champions of Kamigawa* released online, then previews of *Unhinged*, then came my four-part Preconstructed experiment... all great topics, but still not multiplayer. Anthony's offer sat in the back of my mind like the leftover Indian food in the back of my fridge... always there, and me never sure what to do about it.
 

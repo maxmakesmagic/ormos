@@ -83,7 +83,11 @@ render_recovery:
   - Legacy Weapon
   occurrences: 10
 ---
+<div class="drop-cap">
+
 If you've been following **Magic** for years and years, you know who this is:
+
+</div>
 
   
 

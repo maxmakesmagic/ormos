@@ -74,7 +74,13 @@ render_recovery:
   - Eternal Witness
   occurrences: 25
 ---
-![](https://i.ormos.uk/57/98/579844d0ed01fb61a997254ef30f020de5113e20ea6cb78662815ddd7512a753.jpg) It happens so often in European Grand Prixs. The home players walk in full of hope of keeping the title home and at the end of the weekend they are all out of contention. Christian is the last Swiss hope.
+![](https://i.ormos.uk/57/98/579844d0ed01fb61a997254ef30f020de5113e20ea6cb78662815ddd7512a753.jpg)
+
+<div class="drop-cap">
+
+It happens so often in European Grand Prixs. The home players walk in full of hope of keeping the title home and at the end of the weekend they are all out of contention. Christian is the last Swiss hope.
+
+</div>
 
 He reached the last round of the tournament with a shot at the top 8. He just needs to win this last round.
 

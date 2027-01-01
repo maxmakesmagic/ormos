@@ -58,7 +58,11 @@ archive_source:
   template: drupal
   sha256: 79f368b9d4659485626c5f462a28e5bc230b4cf116c5ff7db423b6d50cbfce35
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Chris Rahn's [Time Walk](https://web.archive.org/web/20131213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Walk) from **Magic Online** Holiday Cube. Enjoy. 
+
+</div>
 
   
 

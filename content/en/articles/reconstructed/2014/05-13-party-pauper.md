@@ -89,7 +89,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 What would you say if I told you there's an exciting, very accessible format that you may have never heard of? That it has a deep card pool, but yet some of the top cards include [Spire Golem](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spire+Golem) and [Loyal Cathar](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loyal+Cathar)? And that it's hidden right under most **Magic** players' noses, nestled in **Magic Online**?
+
+</div>
 
 Well, such a format actually exists and is definitely a lot of fun! Welcome to Pauper.
 

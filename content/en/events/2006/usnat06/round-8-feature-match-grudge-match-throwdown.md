@@ -73,7 +73,11 @@ render_recovery:
   - Skred
   occurrences: 31
 ---
+<div class="drop-cap">
+
 Gabe Walls is several years removed from his U.S. Nationals team appearance but is still a formidable competitor who was in an excellent position to make a run at his third U.S. Nats Top 8 finish at 6-1 on Day One. Gabe hosted an assembly of gamers at his home in Indiana in the weeks leading up to GP St. Louis and Nats. One of the people taking advantage of his hospitality was his opponent this round, Billy Moreno.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/b4/5a/b45aab549952ae510f6f8053270501804dffbfda58830c9e8d8093f9474d561b.jpg"></div><div><i>Does Billy Moreno have the heart of a champion?</i></div></td></tr></tbody></table>
 

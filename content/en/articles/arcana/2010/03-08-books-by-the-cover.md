@@ -79,7 +79,11 @@ render_recovery:
   - Click to hide the title!
   occurrences: 12
 ---
+<div class="drop-cap">
+
 They say you shouldn't judge a book by its cover. But how are you at *identifying* them? We've taken an assortment of **Magic** books and eradicated the titles, leaving just the art, author, and layout. How many can you name?
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/arcana/401_1_partial.jpg) Click to show the title!  
   

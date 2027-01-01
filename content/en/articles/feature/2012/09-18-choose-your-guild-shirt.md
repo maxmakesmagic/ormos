@@ -62,7 +62,11 @@ archive_source:
   sha256: 2a10f73ab62502d721b38dc2f2a5abaeadd8088591898a0393fd98258d22839f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This year at PAX Prime, we sold ten exclusive guild t-shirts in our booth thanks to our new licensing partner, Araca. As word of these shirts spread onto the Internet, we received many requests for us to make these shirts available for purchase by everyone who couldn't make it to the convention.
+
+</div>
 
 Yesterday, we launched a two-week-long pre-sale with all ten guild shirts and a Planeswalker shirt!
 

@@ -132,7 +132,11 @@ archive_source:
   sha256: 30e2f87e0d572cb797d09a4385e143fb2b4554707f486342f507c5d2f635a5d2
 render_recovery: []
 ---
-Helloeveryone. Today I was hoping to show you the evolution of *Mirrodin* design by reviewing the diary I kept as the set was being put together. The problem is that I came up with this great idea now, much too late to actually keep a diary. I talked with the other designers (Mike Elliott, Brian Tinsman, and Tyler Bielman) and none of them had kept a diary either.
+<div class="drop-cap">
+
+Hello everyone. Today I was hoping to show you the evolution of *Mirrodin* design by reviewing the diary I kept as the set was being put together. The problem is that I came up with this great idea now, much too late to actually keep a diary. I talked with the other designers (Mike Elliott, Brian Tinsman, and Tyler Bielman) and none of them had kept a diary either.
+
+</div>
 
 Not one easily discouraged, I hunted around to find anyone related to *Mirrodin* that might have kept a diary. And I found one in the most unlikely of places. It turns out that one of the cards in the set kept a journal. And it's not the kind of card you'd expect to keep a journal. Anyway, I thought it might be enlightening to look at *Mirrodin* from a very different perspective. So without any further ado, let me turn over my column to: [Welding Jar](https://web.archive.org/web/20031020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Welding+Jar).
 

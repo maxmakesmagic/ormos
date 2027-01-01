@@ -80,7 +80,11 @@ render_recovery: []
 ---
 [![Magic Hall of Fame](https://i.ormos.uk/00/1f/001f40b2b7f920761f79e5da81f2daf4a7b30c397764152467a90768f6716cbe.jpg)](https://web.archive.org/web/20100910000000/https://magic.wizards.com/en/node/574031)
 
-LLegendary Dutch **Magic** player Bram Snepvangers will join Gabriel Nassif, Brian Kibler, and Tomoharu Saito in the [**Magic** Pro Tour Hall of Fame](https://web.archive.org/web/20100910000000/https://magic.wizards.com/en/node/574031) Class of 2010.
+<div class="drop-cap">
+
+Legendary Dutch **Magic** player Bram Snepvangers will join Gabriel Nassif, Brian Kibler, and Tomoharu Saito in the [**Magic** Pro Tour Hall of Fame](https://web.archive.org/web/20100910000000/https://magic.wizards.com/en/node/574031) Class of 2010.
+
+</div>
 
 An inconsistency between Wizards of the Coast's published rules and the mathematical formula used to count votes was discovered after announcing the 2010 inductees last weekend at Pro Tour–Amsterdam. After the voting totals were recalculated using the correct .67 multiplier instead of .667 for Selection Committee votes, Snepvangers's weighted total of 40.03% exceeded the 40% threshold necessary for induction.
 

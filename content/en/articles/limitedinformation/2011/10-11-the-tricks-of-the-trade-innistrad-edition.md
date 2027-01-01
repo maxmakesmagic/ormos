@@ -86,7 +86,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It's important to know what's coming. If you don't try to anticipate what cards your opponents could have, you will inevitably walk into almost every trap that your opponents lay for you.
+
+</div>
 
 Did your white-mana-packing opponent "foolishly" attack with all of her creatures and allow you to swing back for lethal damage? Well, don't be surprised when her [Village Bell-Ringer](https://web.archive.org/web/20111011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Village+Bell-Ringer) ruins your day.
 

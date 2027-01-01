@@ -132,7 +132,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week I want to follow the evolution of another removal spell, though this time it is one that probably won’t make green mages as happy as they were [last week](/en/articles/latestdevelopments/2004/01-16-the-evolution-of-oxidize):
+
+</div>
 
 ![](https://i.ormos.uk/17/3a/173af82cf58ed2d8940400fc39198997063f184294550ef03883b6d3e75cde41.jpg)
 

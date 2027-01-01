@@ -92,7 +92,11 @@ render_recovery:
   - Xathrid Necromancer
   occurrences: 35
 ---
+<div class="drop-cap">
+
 Last weekend, Kentarou Yamamoto made the Top 8 of [Pro Tour *Theros*](/en/events/2013/ptths13/dezani-proclaims-allez-les-bleus-at-pro-tour), and I have to say that I enjoyed watching him make a pack of Rats while there. He ultimately lost in the first round, but I liked what was going on with his deck, even the non-Pack Rat part. 
+
+</div>
 
  ![Gray Merchant of Asphodel](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Gray%20Merchant%20of%20Asphodel&options=) 
 

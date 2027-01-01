@@ -84,7 +84,11 @@ render_recovery:
   - Shrivel
   occurrences: 21
 ---
+<div class="drop-cap">
+
 Congratulations to (16) Owen Turtenwald on winning [Grand Prix Albuquerque](/en/events/2013/gpabq13/owen-runs-it-back)! 
+
+</div>
 
   
   

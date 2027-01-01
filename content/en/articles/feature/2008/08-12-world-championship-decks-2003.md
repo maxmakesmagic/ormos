@@ -80,7 +80,11 @@ We gathered four of the best decks from the 2003 World Championships held in Ber
 *   [![Wolfgang Eder](https://i.ormos.uk/5a/e3/5ae3483dab473eb4e6015260af6495e456f3d5ce180e29ea3cd8a77b1915bdb5.jpg)Wolfgang Eder](https://web.archive.org/web/20080812000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_champdeck2003_themedeck#deck3 "Click to view 'Wolfgang Eder'.")
 *   [![Peer KrÃ¶ger](https://i.ormos.uk/00/33/003335ec590e6f2fba9951aefa3a043e04321b6389ce468968e3fdc3f57a155e.jpg)Peer Kröger](https://web.archive.org/web/20080812000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_champdeck2003_themedeck#deck4 "Click to view 'Peer KrÃ¶ger'.")
 
+<div class="drop-cap">
+
 G**ive Your Game A Solid Foundation** 
+
+</div>
 
 Play with four of the strongest decks in the world: The **Magic: The Gathering** 2003 World Championship Decks. Culled from the decks played by the best at the Worlds tournament in Berlin, these decks are a great way to improve your game and have fun doing so.
 

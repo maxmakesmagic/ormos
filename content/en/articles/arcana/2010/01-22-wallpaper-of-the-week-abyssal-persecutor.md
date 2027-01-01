@@ -67,7 +67,11 @@ render_recovery:
   - Abyssal Persecutor
   occurrences: 1
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Chippy's Abyssal Persecutor art from *Worldwake*. Enjoy.
+
+</div>
 
   
 

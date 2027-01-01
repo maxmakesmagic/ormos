@@ -76,7 +76,13 @@ render_recovery:
   - Neurok Spy
   occurrences: 31
 ---
-![](https://i.ormos.uk/1f/58/1f58471c230f6661dbdfb0e8a5a2b0f979ed74f248fce849a98a20449fd22bf1.jpg) Jelger is a well-known pro player from the Netherlands with a Pro Tour top 8 and multiple Grand Prix top 8s. He also told me that he is especially proud of his 4-8 record in Masters series. Lionel is a relatively unknown player from France who is hoping to make his breakthrough here. Only the winner of this match will make top 8. For Lionel there is also qualification for PT Amsterdam at stake.
+![](https://i.ormos.uk/1f/58/1f58471c230f6661dbdfb0e8a5a2b0f979ed74f248fce849a98a20449fd22bf1.jpg)
+
+<div class="drop-cap">
+
+Jelger is a well-known pro player from the Netherlands with a Pro Tour top 8 and multiple Grand Prix top 8s. He also told me that he is especially proud of his 4-8 record in Masters series. Lionel is a relatively unknown player from France who is hoping to make his breakthrough here. Only the winner of this match will make top 8. For Lionel there is also qualification for PT Amsterdam at stake.
+
+</div>
 
 ### Game 1
 

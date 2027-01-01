@@ -76,7 +76,11 @@ archive_source:
   sha256: d3e27cfe454c6c27f3752099d5376eca731e9490605f0e8b374c6d2baf9683e6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 **Author's note:** Sometimes, I do things for this column's readers that I just wouldn't do for anyone else. Honestly. To give as authentic a feel to the material that follows, I read, cover to cover, two completely vapid women's magazines. (Disclaimer time! Not all magazines women read are vapid, women who read magazines can easily be brilliant, "women's magazines" is a generally accepted publishing term that pertains to a specific set of magazines profitably geared toward issues that happen to interest a large number of women, Wizards tries really hard and well to attract women players, and most **Magic** players are still men or boys...who may or may not shower regularly.)
+
+</div>
 
 As a result of this absolutely objective research, I learned at least four things:
 

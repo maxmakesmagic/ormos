@@ -49,7 +49,11 @@ Both these players had rather good decks. Loic had a removal heavy black red dec
 
 ### Game 1
 
+<div class="drop-cap">
+
 Loic won the flip and chose to play first. He came out fast with a first turn [Disciple of the Vault](https://web.archive.org/web/20031026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Vault) but didn't have a two drop to follow it up with. Jeroen played a second turn [Leaden Myr](https://web.archive.org/web/20031026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leaden+Myr), enabling him to accelerate into a third turn [Glissa Sunseeker](https://web.archive.org/web/20031026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glissa+Sunseeker).
+
+</div>
 
 Loic had played a [Vulshok Battlegear](https://web.archive.org/web/20031026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulshok+Battlegear) on his third turn and was definitely facing some trouble. He settled for equipping his Disciple and sending it into the Red Zone. Jeroen destroyed the Battlegear during his turn and summoned a [Goblin Replica](https://web.archive.org/web/20031026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Replica). Loic then drew a [Consume Spirit](https://web.archive.org/web/20031026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consume+Spirit) and had to chuckle, and cast it while sighing "too late too late". 
 

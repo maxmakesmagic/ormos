@@ -52,7 +52,11 @@ archive_source:
   sha256: d572bd574bcc84d530347cb97336eea6e00a9f412851deccfd9b30dc7f5668c3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Daarken's [Kruphix, God of Horizons](https://web.archive.org/web/20140604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kruphix%2C+God+of+Horizons) from *Journey into Nyx*. Enjoy.
+
+</div>
 
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/73/d0/73d08f9e73cb5df53d57dd8ce6fea96f10e2aea995c7ab705e5a4d52e13ce7b2.jpg"></td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Kruphix, God of Horizons" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Kruphix%2C+God+of+Horizons"></div>&#10;			</div>&#10;			</td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

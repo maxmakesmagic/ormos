@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: d40419c136cefacb2d1eb4379a36802bd838d57656720050c89d1d4ae51d4e89
 ---
+<div class="drop-cap">
+
 Some cards just scream "multiplayer." Or, well, *"MULTIPLAYER!"* You know what I mean.
+
+</div>
 
 There are lots of different ways for a card to do that—power, resilience, reusability, mass destruction—but by far my favorites are the ones that include the phrase "each player" (or its close cousin, "each opponent").
 

@@ -60,7 +60,11 @@ archive_source:
   sha256: bb9161003def8dc121270fe691f0b98259615587c4087f1865a50a3658ff5833
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Jason Chan's [Ancient Hellkite](https://web.archive.org/web/20100917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Hellkite) artwork from *[**Magic** 2011](https://web.archive.org/web/20100917000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/magic2011)*. Enjoy.
+
+</div>
 
 ![Ancient Hellkite](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/540_thumb.jpg)
 

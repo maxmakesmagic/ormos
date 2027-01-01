@@ -117,7 +117,11 @@ render_recovery:
   - Sacred Mesa
   occurrences: 57
 ---
+<div class="drop-cap">
+
 Hello and welcome to **Duels of the Planeswalkers** 2013 preview week! **Duels of the Planeswalkers** has become a big part of **Magic**. With increasing frequency, I meet **Magic** players who tell me they learned the game by playing **Duels of the Planeswalkers** on Xbox Live. I enjoy hopping online and playing a few matches now and again; the interface is beautiful and the controls are intuitive.
+
+</div>
 
 **Duels of the Planeswalkers** 2013 introduces a number of brand new cards that are going to be in the ***Magic** 2013* Core Set. Today, I'm going to introduce two exciting creatures that encourage you to have a massive presence on the battlefield.
 

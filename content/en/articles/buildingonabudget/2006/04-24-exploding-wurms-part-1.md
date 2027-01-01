@@ -864,7 +864,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hello everyone! I've got some grand and fabulous news this week – along with the strange and macabre. It seems that Boab, my robotic deck-building friend, has gone missing. When last I saw him, he was cackling to himself (which is unnerving as is, given that he's a robot) about Moxen. The next day, he wasn't in the house. Believe me – I checked everywhere. Hopefully he'll show up by next week.
+
+</div>
 
 That's the bad news – the good news is that I've got a killer new budget deck that I'm stoked about! I had an idea about six months ago to build this deck, and the idea has been percolating around the ol' noggin' ever since then. Well, I finally got together with Ted and told him that I was going to sally forth and build ye olde deck. Here's how the conversation went:
 

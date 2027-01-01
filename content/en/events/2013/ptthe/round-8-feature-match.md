@@ -100,7 +100,11 @@ Jon Finkel
 
  
 
+<div class="drop-cap">
+
 The final round of play on Day Onea pitted two Hall of Famers against each other—and two teammates too. Both had tested together on Team StarCityGames and knew each others' decks. When they sat down in the feature match area they even went so far as to discuss the specific numbers of certain cards in their decks and sideboards.
+
+</div>
 
 "How many [Doom Blade](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade)s in your deck?"
 

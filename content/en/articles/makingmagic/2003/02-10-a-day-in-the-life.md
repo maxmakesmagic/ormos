@@ -87,7 +87,13 @@ archive_source:
   sha256: 9a4478e92545f1282631e1161df1b04a3aa916269b5119eca71bed57ef19169a
 render_recovery: []
 ---
-![R&D](https://i.ormos.uk/66/85/668567f86c50b632c8fcb2bb3368bfedeebe084d93e8a799f51947ad3b1f2099.jpg) One of the questions I’m often asked is what is an average day like as a member of R&D. I could tell you but then I realized that with the Internet I could do even more. I could actually show you.
+![R&D](https://i.ormos.uk/66/85/668567f86c50b632c8fcb2bb3368bfedeebe084d93e8a799f51947ad3b1f2099.jpg)
+
+<div class="drop-cap">
+
+One of the questions I’m often asked is what is an average day like as a member of R&D. I could tell you but then I realized that with the Internet I could do even more. I could actually show you.
+
+</div>
 
 So, welcome to "Making Magic's" first Choose Your Own Adventure. In this column, I will allow each one of you to experience a day in the life of an R&D member. More specifically, a day in my life as I cannot speak for anyone else. Each R&D members has a different skill set so each person’s day is unique. To keep in the spirit of the Choose Your Own Adventure genre, there are ways to lose.
 

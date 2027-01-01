@@ -83,7 +83,11 @@ render_recovery:
   - seriousfun@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I've done a couple of articles on Emperor format recently. Today, I'll focus on strategies that work not only in Emperor, but most other team formats. You may catch me using examples and language closest to Emperor format; but I'm sure you're all bright enough to adjust grammar and terminology where necessary.
+
+</div>
 
 Team play can really bring out new aspects of your **Magic** play. The biggest change is that instead of being the last person standing, everyone's striving to be the most valuable player on their team. It's a fun, healthy dynamic – but how *do* you become the Most Valuable Player?
 

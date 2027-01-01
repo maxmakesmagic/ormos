@@ -102,7 +102,11 @@ render_recovery:
   - editor@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 We’re back! We had such a positive response to the first “[You Make the Card](https://web.archive.org/web/20090602122532/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive),” we’ve decided to do it all over again. For those unfamiliar with this feature, let me quickly explain. We are going to let all of you, the MagicTheGathering.com readers, design a **Magic** card. Each step we will give you decisions and let you vote. The outcome of the vote will determine what step we take.
+
+</div>
 
 ![You Make The Card 2](https://i.ormos.uk/36/00/3600e106ef0c689865d5e9d2207ee205a7d1768ad48443d4187b83b444fc6a08.jpg)
 

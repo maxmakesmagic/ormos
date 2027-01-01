@@ -43,7 +43,11 @@ archive_source:
   sha256: 94c497f15b7956c4d1e7d503c532a9e247aed3e27de8cc6c21e89970d4b96e79
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Pour le deuxième draft, j'ai suivi Alexandre Peset, star montante du moment. Il est alors à 6-0.
+
+</div>
 
 Premier booster : *Mirrodin*
 

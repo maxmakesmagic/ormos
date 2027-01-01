@@ -84,7 +84,11 @@ archive_source:
   sha256: b9524ff9004c9cc8a8a44613c0a5f6253e8bf5b2d9be42c5f4d3fd874c5313e9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Arcane spells have their own dirty little secret. I know most of you buy lots and lots of cards from us, or at least pay attention to them all, but there is a significant portion of the **Magic**-playing audience that experiences new sets a few packs or a few cards at a time. Some of them only spend $10-$20 on each new set, some of them acquire singles just by poking around in commons bins, and most of them don't read the Internet regularly. So let's say you're one of those people. You open your three packs and you see these cards:
+
+</div>
 
 Now, without any context, what do you think of these cards? One is [Boomerang](https://web.archive.org/web/20050617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boomerang), but a sorcery. One is [Fallow Earth](https://web.archive.org/web/20050617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fallow+Earth), but one mana more. And the last is [Demolish](https://web.archive.org/web/20050617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demolish), but double red. All have the subtype “Arcane,” but that doesn't appear to mean anything!
 

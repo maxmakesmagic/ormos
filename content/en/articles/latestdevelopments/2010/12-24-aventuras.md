@@ -107,7 +107,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Wheels on pavement. Slowing down, fast. Loud tone. Voices. People moving.
+
+</div>
 
   
 

@@ -74,7 +74,11 @@ render_recovery:
   - Click here to see it
   occurrences: 1
 ---
+<div class="drop-cap">
+
 You may be familiar withe the *Mirrodin Besieged* card Unnatural Predation. Then again, you may not. How would I know? Just to be safe, here it is.
+
+</div>
 
  ![Unnatural Predation](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Unnatural%20Predation&options=) 
 

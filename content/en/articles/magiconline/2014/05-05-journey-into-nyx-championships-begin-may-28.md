@@ -68,7 +68,11 @@ render_recovery: []
 [Hall of Triumph](https://web.archive.org/web/20140505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hall+of+Triumph)  
  Promo Card
 
+<div class="drop-cap">
+
 The **Magic Online** release of *Journey into Nyx,* the capstone set in the *Theros* block, happens Monday, May 12. That means it's time to gear up for the capstone event of the set: the *Journey into Nyx* Championships!
+
+</div>
 
 There will be two *Journey into Nyx* champions, one for the Limited format and one for the *Theros* Block Constructed format.
 

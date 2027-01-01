@@ -136,7 +136,11 @@ render_recovery:
   - Lotus Cobra
   occurrences: 111
 ---
+<div class="drop-cap">
+
 There are lots of different ways to excel at tournament **Magic**. In recent years we have seen pure power rewarded to an arguably disproportionate degree. Last year's Constructed Top 8s featured the fastest version of the best and fastest deck, the fortune of topdecking Cruel Ultimatum at precisely the right moment, and the cleverness to play Bitterblossom and Mistbind Clique in the same deck. Sometimes we see really powerful decks get those single-digit-turn kills, pick up the crowd-pleasing seven on the last possible draw step, or grind that hated Clique into our once-high spirits before we even have that fourth land in play. We can easily dismiss an opponent's good fortune as simply "getting lucky," but the fact of the matter is that these decks are built with certain capabilities .... Anyway, sometimes the opponent isn't getting lucky at all!
+
+</div>
 
 ![](https://i.ormos.uk/01/b8/01b8e98bfafccc4741ea1b289ba7df70cd4a77df9ec8b0b9aa5848a11f17c920.jpg) 
 

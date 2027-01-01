@@ -43,7 +43,11 @@ archive_source:
   sha256: 068301fcd6e1cffe401afc4e962f8b09752ceabab75b7d915157ba11cf52958c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Takuya Osawa is a 21-year-old Japanese pro with four Grand Prix Top 8's to his name, but no Pro Tour Sunday appearances. Picked by Tim Aten as one of the drafters to watch this weekend (at least partially because Osawa often manages to beat Aten at the side draft tables), Takuya is looking to add a third Pro Tour victory to Japan's exploding Pro Tour resume. ![](https://i.ormos.uk/2c/81/2c812c663b0e9ef50af9cb64f58ebbc695e2e4b28eb7f751bb2d44d175dba121.jpg)*Cameras zoomed in on the final between Brackmann, left, and Osawa.*
+
+</div>
 
 This chance comes in spite of the fact that the vast majority of notable Japanese pros bowed out of the action on Day 1. Osawa's opponent is Aaron Brackmann, a 21-year-old student from Frankfurt, Germany. Brackmann is also a Pro Tour Sunday debutant, and had to be excited by the *at least* $22,000 he had already pocketed on the weekend. If he wasn't pleased with his performance already, however, he was in for a bit of a downer when he saw Osawa's decklist. Takuya's deck looked to be a beating, and it would take savvy play and a healthy share of luck for Brackmann to come out on top.
 

@@ -84,7 +84,11 @@ archive_source:
   sha256: 6e57fc1790eb097ae4594450c7d936c0b39df9316eea3af791ad15374ea43f7d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Wow," said the New Guy. "You had six players, but the game just chugged along." 
+
+</div>
 
 "Well, yeah," I shrugged. "We want to play more than one game an evening." 
 

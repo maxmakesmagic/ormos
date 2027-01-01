@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 The ***Magic** 2013* core set is going to be on the shelves of your local game shop in less than three weeks. Many powerful cards have already been announced. I can't begin to explain how excited I am for Thundermaw Hellkite; there are few things I love more than five-mana bomby flyers. This week, I'm going to introduce another exciting card from M13.
+
+</div>
 
 Playing Standard these days can be pretty volatile. There are games where your opponent has multiple copies of [Delver of Secrets](https://web.archive.org/web/20120627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) that manage to flip in the first few turns. Many strategies, like White Weenie, are simply unequipped to deal with a flying onslaught of 3/2s. Traditional white aggro decks will be unable to race the Delver menace without something that can reliably trade with [Delver of Secrets](https://web.archive.org/web/20120627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets). How can a creature match up well against [Delver of Secrets](https://web.archive.org/web/20120627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) at only one mana?
 

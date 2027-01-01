@@ -76,7 +76,11 @@ archive_source:
   sha256: 43a73f63118bebc91aeb90cdb8227c20e4bc342998c3e1059a618dd16cadffcb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Some cards are quite good in a certain Limited format, but would be quite weak outside of that format. Take for example, [last week's preview card](/en/articles/limitedinformation/2010/03-30-a-whole-new-world), Vent Sentinel. This 2/4 defender is going to be good specifically in the context of this upcoming format. In most formats, a 2/4 defender that lets you spend several mana a turn to ping your opponents wouldn't be anything too special. It would simply be something you would play if you absolutely needed an extra blocker, or a way to win very long games. However, in *Rise of the Eldrazi* Limited, Vent Sentinel promises to be a very good card due to the format's high density of good defenders.
+
+</div>
 
 ![](https://i.ormos.uk/c4/6d/c46d29da422ee4f33ee46d66c1832f0df5dc65b583e5d556df0eb99f23052254.jpg)
 

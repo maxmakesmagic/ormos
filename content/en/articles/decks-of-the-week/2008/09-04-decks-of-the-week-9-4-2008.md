@@ -70,7 +70,11 @@ archive_source:
   sha256: 82c7f433dbf9e2802f3f4c796726a0d24bee31105e7d033cdc4da09f58ddba04
 render_recovery: []
 ---
+<div class="drop-cap">
+
 On this week's edition of Decks of the Week we've got the final few PTQs of the season, including a late arrival from last weekend, all the Day 2 decklists from Grand Prix-Manila (thanks to Ray "blisterguy" Walkinshaw), the Top 8 from Israel Nationals, and in celebration of reaching our second installment, all the Standard lists from this year's 2008 U.S. Nationals. Enjoy!
+
+</div>
 
 *   [Grand Prix–Manila Day 2](/en/articles/uncategorised/undated/grand-prix-manila-day-2-decklists) (*Lorwyn/Shadowmoor* Block Constructed)
 *   [Top 8 Israel National Championships](/en/articles/uncategorised/undated/israel-national-championship-top-8-decklists) (Standard)

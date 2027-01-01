@@ -560,7 +560,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 There's a saucy preview card tucked away in this article, but I think you will enjoy it even more if you let me lead you there than if you scroll down right away. I'll have more time to give the fun-loving *Morningtide* development team their proper introductions when the preview weeks are over, but for now I gotta get previewing!
+
+</div>
 
 One of *Lorwyn*'s big innovations over *Onslaught* block is adding creature types to cards that aren't even creatures, including "Tribal Instant – Goblin," "Tribal Sorcery – Merfolk," and "Tribal Enchantment – Elemental." Being 150 cards to *Lorwyn*'s 301, *Morningtide* is in many ways the final third of *Lorwyn*, and we specifically held some things back from *Lorwyn* so that we could put them into *Morningtide*. One of those was tribal artifacts, which debut in *Morningtide* as seen on Tuesday's preview Obsidian Battle-Axe (available on the *Morningtide* Minisite [preview archive page](https://web.archive.org/web/20080105150717/http://www.wizards.com/default.asp?x=magic/morningtide/preview)). The final frontier was putting creature types on lands. But there was a huge problem with doing that: the *Lorwyn* design team and *Lorwyn* development team had each experimented with putting creature types on lands, and both experiments had failed miserably. Perhaps you remember this tidbit from my Lorwyn [preview](/en/articles/feature/2007/09-21-revenge-of-the-two-color-weenies) of Gilt-Leaf Palace: 
 

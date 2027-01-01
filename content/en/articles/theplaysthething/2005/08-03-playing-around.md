@@ -79,7 +79,11 @@ render_recovery:
   - What would you do if instead of Lantern Kami your hand included a Celestial Kirin?
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Before I begin, I'd like to reiterate the purpose of this column. When I talk about picking the correct Urza's land to destroy, the goal is not to demonstrate how to play against [Tooth and Nail](https://web.archive.org/web/20050803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail). The fact that the exact situation I describe frequently happens is a nice plus, but the bigger picture point is to show how to extract information from your opponents' plays (and also feed them disinformation through your plays). Those principles have wide application, with Urza's lands only being a special case of the principle. Last week I chose opponents that made rules mistakes because that is the purest, most extreme example of a strategic error, but the reason your opponent doesn't want to attack into the Cutthroat or use his [Oblivion Stone](https://web.archive.org/web/20050803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Stone) does not actually matter. What matters is that you have to work to take advantage of that mistake. Maybe *your* opponent will remember that Cutthroat can't block, but I guarantee plenty of your opponents will be making plenty of mistakes against you (more than most of you think). The key from that column was learning how to adjust your play from what would normally be "correct" because your opponent's incorrect play has allowed better plays on your side, if you can find them.
+
+</div>
 
 Put another way, this column involves using very specific scenarios to learn the overarching lessons that will help you actually get better in your own games. As Scott Johns pointed out when he pitched this column to me, it's the difference between reading an article that tells you what deck to play this weekend and an article that gives you the tools to start making that decision on your own.
 

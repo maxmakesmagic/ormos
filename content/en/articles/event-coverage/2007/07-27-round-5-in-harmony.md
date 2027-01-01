@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ## Craig Krempels vs. Alex Majlaton
 
+<div class="drop-cap">
+
 The match looked to be entertaining as cut-ups Craig Krempels and Gerard Fabiano (from the adjacent Feature Match) were sitting next to each other, harassing everyone within earshot. Alex Majlaton, the name from the pairing most readers are less likely to recognize, even had a following in the peanut gallery.
+
+</div>
 
 ![](https://i.ormos.uk/ea/73/ea73d45ae4be5e4e6a7f5366816e9a3eb49b74ed15ebbd76281b67bf2310279b.jpg)*THE Alex Majlaton*
 

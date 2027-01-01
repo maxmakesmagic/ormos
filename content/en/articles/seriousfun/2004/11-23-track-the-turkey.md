@@ -89,7 +89,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/5b/b1/5bb1e235050af0e0e3af7fa94fdb1dc1df7b8703dee630d7c8484204687c0d4c.jpg)
 
+<div class="drop-cap">
+
 In America and a few other places around the world this week, it's Thanksgiving. The rest of you will just have to hang tight. Put this sucker in a time capsule and read it in May, or February, or Schnauzenember, or whatever month your particular corner of the globe celebrates good times and fine family.
+
+</div>
 
 When I first moved out from Massachusetts to Minnesota to go to college, I spent a good deal of time with this gorgeous model. Seriously! She had bleach-blond hair, legs that went on forever, and kissed like a dream. (She ended up being my wife, so don't try to get me into any trouble.)
 

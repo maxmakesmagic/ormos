@@ -43,7 +43,11 @@ archive_source:
   sha256: ece9de008ce3392e770a11b7700976d1143b7ed859ad3a689067668653666b7d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 For Tamas Glied, making it into the Top 4 was a joint effort. While he felt confident in his chances in Standard, Modern was a weak point for him due to his lack of understanding. "Matej Zatlkaj helped me with Jund, and Modern was the format I feared the most since I don't play a lot of Modern," Glied said. 
+
+</div>
 
 For Standard, however, it was different. Glied felt confident in his chances going into yesterday's Standard event. "I think I have a good chance," Glied said in regards to his chances in his Semifinal match. "I would be much happier to choose who starts, since the blue versus black match-up is heavily determined by who is on the play."
 

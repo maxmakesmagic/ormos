@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research! It's a new year, but Standard has continued to evolve since we last visited the format at [Grand Prix Dallas](/en/events/2013/gpdfw13/gutierrez-seizes-victory-in-fort-worth). Today, we'll be taking a look at the new face of Standard. Black and Blue Devotion strategies continue to enjoy success, but the other big decks of the format seem to change with the wind. We will examine and discuss the major players of the Standard format.
+
+</div>
 
 ### Black Devotion
 

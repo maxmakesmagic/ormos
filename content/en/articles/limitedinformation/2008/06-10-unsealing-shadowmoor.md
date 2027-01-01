@@ -716,7 +716,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hello, class, and welcome to Limited Information. Your normal teacher, Steve Sadin, is still on the mend, so I'll be covering this week's lesson plan. (Word on the street is that someone played an Engineered Plague naming "Steve's foot" and the doctors didn't have a Disenchant handy, so they had to use a Reality Acid.)
+
+</div>
 
 I'll start by introducing myself as a **Magic** player, then we'll get to the nitty-gritty.
 

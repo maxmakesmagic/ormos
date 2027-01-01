@@ -60,7 +60,11 @@ archive_source:
   sha256: 5b44dd655dda946dad812f5918e65133eb67b1d3d82ba179954a94a9698bd9db
 render_recovery: []
 ---
+<div class="drop-cap">
+
 For those of you who enjoy the more visual of the social media networks out there, you'll likely be excited to know that we launched our presence on Instagram last week!
+
+</div>
 
 [![](https://i.ormos.uk/29/fe/29fe6b46957a7155e3f8ae3a8d9fdea7087d29f3e0bb815fdf7946ead8399a87.jpg)](http://www.instagram.com/wizards_magic)
 

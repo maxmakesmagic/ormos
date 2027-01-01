@@ -736,7 +736,11 @@ render_recovery:
 
 ![Anton Jonsson](https://i.ormos.uk/37/c5/37c55780471af73a845aaccd4aa09265afc8193bb4d2f3b89071b86b16ae8eb8.jpg)
 
+<div class="drop-cap">
+
 Jonsson and Ruel are no strangers to the Top 8, but neither has ever won the whole thing. This is particularly significant for Jonsson, who is now playing in the Top 8 for the fourth time in his career. Another interesting aspect of this match-up is the level of effort both players have put in. Jonsson is notorious for practicing quite a bit, especially on Magic Online. Ruel visited practically every Grand Prix during the *Mirrodin* Block draft season, going on a two month tour of the world and perfecting his understanding of the format in the process. Obviously, the practice has paid off since they both made it to this point, although two more wins would mean a lot more for either player.
+
+</div>
 
 ### Game 1
 

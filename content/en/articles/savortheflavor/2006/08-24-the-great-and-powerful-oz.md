@@ -88,7 +88,11 @@ archive_source:
   sha256: 51284f9fa2982c17894d24b77fa59e626f04ef126091e57a09e43812fad5b3ca
 render_recovery: []
 ---
+<div class="drop-cap">
+
 A couple weeks ago I took at trip down a bright golden road. No, not the Yellow Brick Road, but the wondrous walk known as Imagination Lane. I sauntered down the lane, taking in the scenery and an ice cream cone, thinking about the [Protean Hulk](https://web.archive.org/web/20060824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Protean+Hulk). The article, [The Incredible Hulk](/en/articles/savortheflavor/2006/08-09-the-incredible-hulk), was an exploration into the nitty-gritty surrounding the flavor of the egg-toting beast. (If you have not read it yet, I encourage you to do so now—because it really helps clarify some important stuff in this article.) As it turned out, my ramblings struck a chord with many readers. I received a bunch of emails inquiring about the background of the “hulk,” its art description, and its place in the grand scheme of *Ravnica*. The message boards for that article seemed to echo these inquiries as well. One email message, from Greg Krajenta, contained questions that lead to a few important points:
+
+</div>
 
 > I enjoyed your article about [Protean Hulk](https://web.archive.org/web/20060824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Protean+Hulk), but it left me with a big question: how much of this information did you create for the article and how much already existed? I'm sure a good portion of the "what" elements were already a part of the card concept before you painted it, but the background information seemed so much more in-depth than would be sensible to devote to the flavor of a single card. If all card concepts are given that much depth, I will be extremely impressed.
 

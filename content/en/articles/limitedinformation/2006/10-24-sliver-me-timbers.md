@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 With the release of *Time Spiral*, **Magic** players around the globe are once again caught in the wake of sliver madness. You know how it goes: one guy drafts the deck and then another guy drafts the deck, and soon every Wizard Gamer Human is enjoying the fruits of the sliver tree. It's certainly a fun deck; playing creatures that promote and receive a variety of useful abilities is highly entertaining. For the majority of the readers of this column though, amusement is not really the issue. The question the Limited connoisseur is concerned with is more pointed. Does this deck have game?
+
+</div>
 
 Potentially, the answer is yes. The slivers of *Time Spiral* have some amazing abilities, even in solitary. Giving *all* your creatures those abilities, and gaining some in return, makes a powerful army indeed. In addition, most Sliver decks are at least three colors, with five being within reason. With access to more colors, your range of inclusion increases. To put it another way, you're able to play more bombs when you're playing more colors. Having a deck with great creatures, great spells, and excellent mana seems like living the dream, and sliver decks can pull this off. However, the deck is not the easiest to draft or master. Pick evaluations are much more fluid when your multi-colored status allows you to grab whatever crazy power is sent your way. On the other hand, your picks are more restricted, as you'll be passing potentially stronger cards now for a more tuned deck later. It's awkward as a Green player to pass [Penumbra Spider](https://web.archive.org/web/20061024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Penumbra+Spider) for [Gemhide Sliver](https://web.archive.org/web/20061024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gemhide+Sliver), or even [Spinneret Sliver](https://web.archive.org/web/20061024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spinneret+Sliver), but that's a pick the sliver deck often needs to do.
 

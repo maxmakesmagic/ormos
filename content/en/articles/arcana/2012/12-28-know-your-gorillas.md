@@ -112,7 +112,11 @@ render_recovery:
 ---
 *This Arcana originally appeared on July 30, 2012.* 
 
+<div class="drop-cap">
+
 For today's Arcana, we have a quiz that appeared in the July 1996 issue of *The Duelist*. *Alliances* had just come out, and it was time to tell the world about the secret gorilla history of the set.
+
+</div>
 
 ![](https://i.ormos.uk/f2/a8/f2a854791343d3cedb3d54741e04a25630734ea127739e08ce62129350317330.jpg) 
 

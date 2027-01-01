@@ -70,7 +70,11 @@ archive_source:
   sha256: 3a67280f99c5d3d0aebc62b42baf5a7d48fc9bf9d1f0fee00f05105116f2d618
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Jaime Jones's Jace, Architect of Thought from [*Return to Ravnica*](https://web.archive.org/web/20120912000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/returntoravnica). Enjoy.
+
+</div>
 
 [![Jace, Architect of Thought](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/activity/da1058_thumb.jpg)](https://i.ormos.uk/c8/19/c81988ea0b725eec140b2df2fb3664d2eef45c0f44fe07ac87600a95734d1687.jpg)
 

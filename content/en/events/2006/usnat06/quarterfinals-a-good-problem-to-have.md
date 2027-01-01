@@ -73,7 +73,11 @@ render_recovery:
   - Quicksand
   occurrences: 54
 ---
+<div class="drop-cap">
+
 You may remember John Sittner from Pro Tour-Charleston as a member of the Jack Stanton-led team that was near the front of the standings seemingly all weekend. They had appeared to be a lock for Sunday until a couple of inconvenient pairings found them on the outside looking in. Sittner - who prefers to be called Alex - was the resident genius on that squad and built all of their decks.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/7a/55/7a55469c78056eab8a6f60498ba8e3c87a78d8f18462b7490d09c9ed105526e7.jpg"></div><div><i>John 'Alex' Sittner tips his hand.</i></div></td></tr></tbody></table>
 

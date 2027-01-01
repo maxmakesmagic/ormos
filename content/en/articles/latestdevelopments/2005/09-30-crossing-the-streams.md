@@ -310,7 +310,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Let's say you're building a white weenie deck, and you have to decide between the following two cards. Which one would you want in your deck?
+
+</div>
 
   
 

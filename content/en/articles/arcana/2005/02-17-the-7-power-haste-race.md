@@ -102,7 +102,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 I*ce Age's* Chaos Lord ties with *Betrayers'* Ashen Monstrosity and *Onslaught's* Blistering Firecat for the highest-power creature with haste, both weighing in at 7.
+
+</div>
 
 However, if you got all three of them out on the same turn, Ashen Monstrosity and Blistering Firecat would win the race to deal 7 to your opponent's face.
 

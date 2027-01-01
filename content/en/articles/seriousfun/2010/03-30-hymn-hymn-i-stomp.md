@@ -102,7 +102,11 @@ render_recovery:
 
 *And there was much rejoicing.*
 
+<div class="drop-cap">
+
 If you somehow missed swinging by yesterday, welcome to the first week of *Rise of Eldrazi* previews! There is quite a bit going on, and I can't even begin to get a handle on how much my mind has been blown.
+
+</div>
 
 The Eldrazi are the very definition of badass.
 

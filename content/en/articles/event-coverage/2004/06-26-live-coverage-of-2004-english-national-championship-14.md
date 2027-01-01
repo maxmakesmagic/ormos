@@ -43,7 +43,11 @@ archive_source:
   sha256: 1221e11b722a66d1f9ec396954ea6eaaed68c4485f99e4358d4b5cc19b1694ab
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The table Sam finds himself at contains:
+
+</div>
 
 Gideon Moss  
  Matthew Ballie  

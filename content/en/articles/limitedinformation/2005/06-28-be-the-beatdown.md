@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 It's rare these days that my limited column gets to participate in the theme weeks, as the themes tend to be more appropriate to constructed or casual **Magic**. However, this week is Beatdown Week and if there's one thing that players like to do in draft as much as any other format it's beat down.
+
+</div>
 
 The recipe for a good beatdown deck is pretty simple. You want a whole bunch of solid, aggressive creatures, some removal spells and maybe one or two mid-to-late game finishers. Mana curve in this deck style of deck is very important, and I'll get to the reasons why shortly, but that's something you can focus on during a draft. Throughout the draft you should be aiming to pick up a good spread of creatures but your early picks will most likely be the removal spells that everyone wants. It doesn't matter whether your deck is beatdown, control or a mid-range deck: you're going to need those removal spells. However, there are numerous creatures that function well in beatdown decks that no-one else wants and you can usually grab a few of these with your later picks.
 

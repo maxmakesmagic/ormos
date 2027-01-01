@@ -480,7 +480,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to Gruul Week, the most Gruul-ing week of the year! 
+
+</div>
 
 What's that? Mark Rosewater already used that one? Dang it! Sorry, folks. You have my sincere apologies for re-subjecting you to this kind of, er, Gruul and unusual pun-ishment. (Save some of those groans for later – you'll need 'em.) 
 

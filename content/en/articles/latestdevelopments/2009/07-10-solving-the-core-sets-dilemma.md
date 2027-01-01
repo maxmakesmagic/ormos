@@ -91,7 +91,11 @@ render_recovery:
   - Serra Angel
   occurrences: 18
 ---
+<div class="drop-cap">
+
 M***agic** 2010* marks a shift in the way we see core sets. When Aaron Forsythe [introduced it](/en/articles/feature/2009/02-23-recapturing-the-magic-with-magic-2010), he wrote about how we wanted **Magic** to have as much fantasy resonance as possible, and that is a large part of what drove its creation. However, we were also excited to use the ability to make new cards for the core set in other ways. The ***Magic** 2010* development team worked to make the set just as accessible to new players as any other core set while also making it something that players who have been with **Magic** for a very long time would want to play with. We did this by making a set that we would want to play with ourselves. ***Magic** 2010* contains many evocative new cards. We also used that ability to make new cards to sculpt the Limited environment so that it was both balanced and new. Of course, there are also plenty of old favorites returning. I'll talk about each of these categories in that order.
+
+</div>
 
 ### New Cards
 

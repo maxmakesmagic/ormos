@@ -851,7 +851,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Casting aside the hallowed, ancient traditions of House of Cards, I have renamed the "Deck Challenge" as the "Deck Dare." Mostly because I will be taunting you throughout the course of this column. For your convenience, I will be highlighting my taunts as such: Don't feel bad if you're not up to submitting a deck this time; it's probably over your head.
+
+</div>
 
 First things first, though. Prepare to have your mind blown.
 

@@ -65,7 +65,11 @@ render_recovery: []
 *   [*Unglued* Spoiler List](https://media.ormos.uk/29/a4/29a47d7f008958d1fa7d8b8f4c8c9c41dab3885d8c8e864fd513791df706f298.txt)
 *   [*Unglued* Checklist](https://media.ormos.uk/11/85/1185b4b8d8bc978729c96aee5b3186fb0eefdf86af6d7f3a8e536eee4022cb1f.txt)
 
+<div class="drop-cap">
+
 S**erious Fun for Eggspert Players!**
+
+</div>
 
 The new *Unglued* supplement for the **Magic: The Gathering**; TCG takes a humorous look at serious competition. But don't let that fool you.
 

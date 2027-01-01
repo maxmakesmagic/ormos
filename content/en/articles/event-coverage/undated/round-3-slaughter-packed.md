@@ -46,7 +46,13 @@ archive_source:
   sha256: 587ab70bfc0b31b5f6fca0edebff3b437dbd6fc9ac8d9ebc2d88d831b0bd3dd4
 render_recovery: []
 ---
-![](https://i.ormos.uk/57/8e/578eedc94478a5cd51ef046dc85a71eada6c54d685570af590b14370073f1798.jpg)*Andre Müller shrugs and goes for it.*Kenji Tsumura is generally credited as being one of (if not *the*) best players in the game today. The former Player of the Year's accolades are plentiful, and he entered the third round of the 2007 World Championships undefeated. That said his opponent for the round, German player Andre Müller, is no slouch himself. He entered the matchup fresh off a finals finish at Pro Tour–Valencia with six match points himself.
+![](https://i.ormos.uk/57/8e/578eedc94478a5cd51ef046dc85a71eada6c54d685570af590b14370073f1798.jpg)*Andre Müller shrugs and goes for it.*
+
+<div class="drop-cap">
+
+Kenji Tsumura is generally credited as being one of (if not *the*) best players in the game today. The former Player of the Year's accolades are plentiful, and he entered the third round of the 2007 World Championships undefeated. That said his opponent for the round, German player Andre Müller, is no slouch himself. He entered the matchup fresh off a finals finish at Pro Tour–Valencia with six match points himself.
+
+</div>
 
 ### Game 1
 

@@ -66,7 +66,11 @@ render_recovery:
   - Decklist
   occurrences: 13
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research, DailyMTG.com's exclusive [**Magic Online**](https://web.archive.org/web/20140424154230/http://www.wizards.com/magic/digital/magiconline.aspx?) column. We've taken a bit of a hiatus from Standard since the release of *Dragon's Maze* on **Magic Online**. This week, I'm going to make up for lost time and present a complete [Standard Deck Compendium](https://web.archive.org/web/20130703185029/http://www.wizards.com/magic/magazine/features.aspx?tag=standard%20deck%20compendium), wherein I take a look at every archetype that has 4–0ed a Daily Event or Top 8ed a Premier Event since *Dragon's Maze* was introduced on **Magic Online**. Having complete knowledge of the top tier of the Standard metagame will give you a huge advantage in your next PTQ or other Standard event. 
+
+</div>
 
 This article offers a glimpse at the current metagame in its entirety. You might find a deck that speaks to you. You might have a [Eureka](https://web.archive.org/web/20130523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eureka)! moment where you invent a new deck that crushes the existing metagame. A comprehensive Standard overview provides you and your friends with decklists to playtest with and against, and gives you near-perfect knowledge when crafting your line of play against a particular deck. 
 

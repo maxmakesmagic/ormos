@@ -60,7 +60,11 @@ render_recovery:
   - Island
   occurrences: 2
 ---
+<div class="drop-cap">
+
 So the original plan was for me to play in the Grand Prix and do coverage of the event from a player's perspective. If I failed to make day two, I would then play in the PTQ and continue my reporting from there.
+
+</div>
 
 After a dismal performance with a deck that was designed less than 24 hours before the tournament started, I realized that there was no way I could play another round with yesterday's deck. The problem with that realization is that I loaned my good deck (read: Affinity) to Jordan Berkowitz when he heard I was foregoing the most powerful deck in the format. Jordan made it through to today's competition, and it seemed like bad form to ask for the deck back so I could play in the PTQ.
 

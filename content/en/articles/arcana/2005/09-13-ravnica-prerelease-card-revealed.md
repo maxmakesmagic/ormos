@@ -76,7 +76,11 @@ archive_source:
   sha256: 1d8f4ca0e65d25d0b838d611e30f5c387c8c46e58d307c4958ede68f9bd62436
 render_recovery: []
 ---
+<div class="drop-cap">
+
 So you're thinking about going to the [*Ravnica* prerelease](https://web.archive.org/web/20050913000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/prereleases). You've seen the animated trailer and the [ads on Adult Swim](https://web.archive.org/web/20050913000000/http://archive.wizards.com/playravnica/default.asp?dcmp=ILC-ASTV). What you've seen of the [set so far](https://web.archive.org/web/20050913000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/expansion/rav) looks great.
+
+</div>
 
 You've just got one question: you know you'll be receiving a special alternate-art premium card from the set, but you don't know what it's going to be.
 

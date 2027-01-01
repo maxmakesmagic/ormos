@@ -76,7 +76,11 @@ archive_source:
   sha256: c848092a0374adde8c856fc24b38bd388976a444844c887f25a58c1c21e023de
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When I first started doing event coverage for the Pro Tour the most dreaded assignment was the Top 8 Player Profiles which were, at the time, written features about each player. They took a long time, had to happen overnight after an already long day of coverage, and at events where time was a rare commodity, that process would occasionally get sacrificed for the greater good of the coverage and the coverage team.
+
+</div>
 
 The quick questionnaire profile became de rigueur and while the new guy on each coverage team still gets stuck typing them, it is hardly the six-mile, in-the-snow, uphill climb that I had to make way back when. It was hard to see the value of those expanded pieces—especially when you were standing at the base of that metaphoric climb—but whenever I am researching a player for the Hall of Fame or just looking for some good tidbits to use for a column or commentary, I find myself going back to the ones before we used a questionnaire. With a little hindsight, some time, and the internet I decided to put together an expanded Top 8 profile piece for the [Austin](https://web.archive.org/web/20091023000000/https://magic.wizards.com/en/events/coverage/ptaust09) Top 8 with some reactions from the players whenever possible.
 

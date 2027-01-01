@@ -78,7 +78,11 @@ render_recovery: []
 ---
 *On Theros, Elspeth hopes the gods will keep her safe from the evils of the Multiverse. But the powerful Planeswalker comes to the attention of the sun god, Heliod, who believes she is destined to be his champion. As the gods quarrel with each other, Elspeth must face a massive hydra that was unleashed from the realm of the gods.* 
 
+<div class="drop-cap">
+
 Part 1 of the *Theros* eBook, *Godsend*, is available now! You can download it for Kindle and Nook for $1.99. Scroll down to read a sample chapter of the story.
+
+</div>
 
 [![](https://i.ormos.uk/54/87/5487e11fb515246b6160b5115655c77d79a2c667beb2dbf9a9f2c7d2a2340810.jpg)](http://www.amazon.com/Theros-Godsend-Part-Jenna-Helland-ebook/dp/B00FUZNL7O/ref=sr_1_1?ie=UTF8&qid=1389991470&sr=8-1)
 

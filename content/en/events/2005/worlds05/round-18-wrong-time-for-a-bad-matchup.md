@@ -72,7 +72,11 @@ render_recovery:
   - Chromatic Sphere
   occurrences: 20
 ---
+<div class="drop-cap">
+
 There are times when it is difficult to do feature matches and be impartial, and there are other times as a **Magic** fan, when you would really rather both players could win the match. This is one of those times.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/e3/a7/e3a7994c341c4028f9b59c87a72504bd06d8fb6ebbcca867cb22f0de9b67ce68.jpg"></div><div><i>Craig faced a brutal matchup standing between him and the Top 8.</i></div></td></tr></tbody></table>
 

@@ -60,7 +60,11 @@ archive_source:
   sha256: ea8fcb3c5a4996a3d6cfed263709c260f66c60bb9371f728369b13aa2c662659
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to another edition of [Sketches](https://web.archive.org/web/20050615000000/http://archive.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:)! Today we take a look behind the scenes of the creation of that uncastable instant from *Saviors of Kamigawa*, **[Evermind](https://web.archive.org/web/20050615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evermind)**. But first, some background on the artist, Matt Thompson.
+
+</div>
 
 [Savage Beating](https://web.archive.org/web/20050615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Savage%2BBeating)
 

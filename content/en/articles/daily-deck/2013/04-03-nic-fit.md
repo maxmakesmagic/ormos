@@ -118,7 +118,11 @@ render_recovery:
   - Thoughtseize
   occurrences: 45
 ---
+<div class="drop-cap">
+
 Tim Wilson recently made the Top 8 of StarCityGames.com Open: Kansas City with a deck called Nic Fit. I was about to write about how it was one of the many Legacy decks with an absurd name that makes no sense, which I'll never understand, but I thought it might be more informative to google it and let you know what's up instead of complaining about asinine deck names. 
+
+</div>
 
  ![Cabal Therapy](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Cabal%20Therapy&options=) 
 

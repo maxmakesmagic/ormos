@@ -108,7 +108,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 La perfection absolue est impossible, et d'autant plus dans les mondes de **Magic**. Serra aura bien essayé avec son Royaume, mais sans succès. Urza aura voulu créer la défense ultime contre les Phyrexians, mais finira sous la coupe de leur maître, Yaugzebul. Et même si Lorwyn est bucolique et ensoleillé, le danger et les problèmes demeurent présents sur le plan. *Lèveciel* ouvre la porte à quelques sources de danger et de problèmes supplémentaires, tout en restant fidèle à la nature de base de Lorwyn. Le monde entier a beau être un véritable conte de fées, on oublie trop facilement que tous ne se terminent pas par 'et ils vécurent heureux et longtemps'.
+
+</div>
 
 Le roman *Lèveciel* en est la preuve tangible, montrant ce qui se cache dans les ombres de ce monde qui ne connaît pas la nuit. Rhys, autrefois un grand chasseur parmi les elfes, a deux gros problèmes. On le considère responsable d'un événement cataclysmique qui a tué bon nombre de ses compagnons. Et pire encore, ses cornes ont été brisées, ce qui le rend hideux. Pour la société elfe, ce sont deux crimes méritant la mort. Connaissant ses talents et sa réputation, ses congénères mettent tout en œuvre pour lui faire subir leur justice redoutablement vicieuse. Et comme si cela ne suffisait pas, il est aussi préoccupé par l'Aurore. Qu'est-ce que l'Aurore ? Pour la majeure partie de la population, c'est une manifestation de belles lumières dans le ciel et, à l'exception des sangamis pour qui l'événement marque la date d'une grande fête, personne ne s'y intéresse vraiment. Mais quelques sages s’inquiètent de l’Aurore qui arrive, ce qui suffit à attiser la curiosité de Rhys. 
 

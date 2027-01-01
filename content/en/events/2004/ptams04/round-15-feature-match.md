@@ -79,7 +79,13 @@ render_recovery:
   - Lightning Greaves
   occurrences: 50
 ---
-![](https://i.ormos.uk/a8/db/a8dbf3d37852644afa82fc8b6ee58dd510d9fbb8cf40c43f4b6d3e752afcca16.jpg) When I started covering the match, Farid was already down a game and had Auriok Transfixer, Skyhunter Cub, and Hematite Golem in play. His opponent, Luis, had Tel-Jilad Chosen, Viridian Joiner, and a fourth turn Tel-Jilad Archers.
+![](https://i.ormos.uk/a8/db/a8dbf3d37852644afa82fc8b6ee58dd510d9fbb8cf40c43f4b6d3e752afcca16.jpg)
+
+<div class="drop-cap">
+
+When I started covering the match, Farid was already down a game and had Auriok Transfixer, Skyhunter Cub, and Hematite Golem in play. His opponent, Luis, had Tel-Jilad Chosen, Viridian Joiner, and a fourth turn Tel-Jilad Archers.
+
+</div>
 
 Farid played out an Auriok Steelshaper and a second Transfixer. Tel-Jilad Chosen attacked and traded with Transfixer, and then Luis played Mirror Golem and removed the Chosen. Farid cycled a Spellbomb and said go.
 

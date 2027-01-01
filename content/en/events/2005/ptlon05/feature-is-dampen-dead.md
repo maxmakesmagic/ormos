@@ -63,7 +63,11 @@ render_recovery:
   - Petals of Insight
   occurrences: 9
 ---
+<div class="drop-cap">
+
 Way back when, Brian Weissman created a deck that dominated **Magic** to such a great extent that it was simply referred to as "The Deck." A blue-white control deck, it was as defensive as any **Magic** has ever seen, with merely a pair of Serra Angels with which to deliver the killing blows. Ever since, Constructed players have revelled in the Weissman ideal, taking their opponents to the brink of madness with seemingly impenetrable defences and a win condition that only really kicks in once they have already "won" by establishing control.
+
+</div>
 
 ![Dampen Thought](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Dampen%20Thought&options=)
 

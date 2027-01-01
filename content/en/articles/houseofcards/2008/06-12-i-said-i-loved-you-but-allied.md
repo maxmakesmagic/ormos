@@ -1137,7 +1137,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Welcome, Johnnies, to Allied Colour Week! Finally, a week devoted to my favourite New Zealand-based chemical plant. I guess we've got to cover the important themes first, like [Mulligans](/en/articles/houseofcards/2004/09-30-parts-and-parcel), [Squirrels](/en/articles/houseofcards/2002/07-25-an-army-of-squirrels), and Allied Colours. Meanwhile, Elf-boy here is still waiting for Elf Week. Sigh.
+
+</div>
 
 What can I do with allied colours? Well, now that I know the five of them [like to go to make-out parties](/en/articles/makingmagic/2008/06-09-im-legend) with Mark Rosewater, I have a few more options. But as fun as elaborating on this scenario would be, I think I'll build some decks instead. After all, what would a house of cards be without a deck or two or five? An apartment of cards, sure. Possibly a lean-to of cards. Let's not overthink this.
 

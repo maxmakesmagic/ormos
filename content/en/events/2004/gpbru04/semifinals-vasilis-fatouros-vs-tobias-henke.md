@@ -68,7 +68,13 @@ render_recovery:
   - Glimmervoid
   occurrences: 17
 ---
-![](https://i.ormos.uk/59/3c/593c5ff4fe1e43c3207a2aa8823eb769b1d9e990509171da91791265106ed3f6.jpg) Both semifinals feature the same matchup : Goblins vs Affinity. Tobias is piloting the Ravager deck while Vasilis is with Goblins, both decks powered up by Skullclamp. You probably know by now that Vasilis is from Greece, where he won a trial getting his flight paid in the process while Tobias is from Germany, and is part of team mir.
+![](https://i.ormos.uk/59/3c/593c5ff4fe1e43c3207a2aa8823eb769b1d9e990509171da91791265106ed3f6.jpg)
+
+<div class="drop-cap">
+
+Both semifinals feature the same matchup : Goblins vs Affinity. Tobias is piloting the Ravager deck while Vasilis is with Goblins, both decks powered up by Skullclamp. You probably know by now that Vasilis is from Greece, where he won a trial getting his flight paid in the process while Tobias is from Germany, and is part of team mir.
+
+</div>
 
 The german won the die roll and kept his opening seven unlike his opponent who has to paris once but is fine with his next six.
 

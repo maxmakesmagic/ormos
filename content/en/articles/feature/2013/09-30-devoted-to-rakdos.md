@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 One of the cards I was most interested in playing after doing my set review was Gray Merchant of Asphodel. It just so happens that Josh Silvestri wrote about a sweet list that utilized him. In [his article](http://www.channelfireball.com/articles/silvestri-says-standard-week-one/) Josh goes over a number of Standard decks, but the Black-Red Devotion deck is the one I'd like to focus on. 
+
+</div>
 
 ![Gray Merchant of Asphodel](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gray+Merchant+of+Asphodel)
 

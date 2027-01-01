@@ -87,7 +87,11 @@ render_recovery:
   - Angel of Despair
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Todd Lockwood's **[Angel of Despair](https://web.archive.org/web/20060127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Despair)** from the *Guildpact* set. Enjoy.
+
+</div>
 
 
 

@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 In the pro play coverage game we deal in Top 8 performances when discussing a player's career. When voters are casting their Pro Tour Hall of Fame ballots each year the first thing they do is go to the [Pro Tour Top 8: Lifetime](https://web.archive.org/web/20110225000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=protour/standings/top8byplayer) page. It is no coincidence that all the players with eight or more PT Top 8 finishes were all first-ballot Hall of Famers. We argue about the merits of Patrick Chapin's Juniors Pro Tour Top 8 and whether or not it should count toward his career Top 8 stats vs. Justin Gary's multiple Top 8 finishes at US Nationals. Everything comes down to Top 8 performance when trying to sum up a player's career.
+
+</div>
 
 And yet to get onto the Hall of Fame ballot no Top 8 finishes are needed. Players become eligible when at least ten years have passed since their first Pro Tour appearance and they have accumulated 100 lifetime Pro Points. Of course, they do hand out Pro Points for finishes outside of the Top 8—and for doing well in Grand Prix, Nationals, and World Team Championships too—and as it turns out there are more than a few players who are either Hall of Fame–eligible or will be when their career reaches the ten-year mark.
 

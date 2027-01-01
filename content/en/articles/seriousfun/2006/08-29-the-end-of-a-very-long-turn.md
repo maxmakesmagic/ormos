@@ -105,7 +105,11 @@ render_recovery:
   - Lhurgoyf
   occurrences: 1
 ---
+<div class="drop-cap">
+
 As Scott Johns hinted several weeks ago, another writer will be leaving his column at this web site. After the *Time Spiral* previews (the next three articles), I will be done with Serious Fun, and indeed with **Magic** writing altogether. While Serious Fun will continue without any significant change in direction, it will do so under another writer's name. It is, you might say, my end of turn phase.
+
+</div>
 
 I am moving on because time demands it. In two different ways.
 

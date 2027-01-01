@@ -70,7 +70,11 @@ archive_source:
   sha256: 8e4283028547c1a8473302ea0b11496386122e41964d50375ff88c821f85e5bc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Way back in 2010, the six remaining Great Designer Search 2 finalists received [feedback from the judges](/en/articles/greatdesignersearch2/2010/12-22-gds2-episode-4-trading-places) on their Challenge #3 submissions. One of them was [cut from contention](/en/articles/greatdesignersearch2/2010/12-22-gds2-episode-4-design-challenge-elimination), and the remaining five were given [the fourth Design Challenge](/en/articles/greatdesignersearch2/2010/12-22-design-challenge-4-booster-shot).
+
+</div>
 
 ![](https://i.ormos.uk/5e/de/5ede02836f681b499142a989409534b5e633bdfce12af1d7a533cf9ddafea3ea.jpg) 
 

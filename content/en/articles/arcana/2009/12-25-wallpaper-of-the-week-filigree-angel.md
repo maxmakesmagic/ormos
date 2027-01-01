@@ -72,7 +72,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Richard Whitters's Filigree Angel from *Alara Reborn*. Enjoy.
+
+</div>
 
   
 

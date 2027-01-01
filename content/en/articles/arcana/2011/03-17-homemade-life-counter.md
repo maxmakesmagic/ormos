@@ -70,7 +70,11 @@ archive_source:
   sha256: c54b5e651bc936565c05c1933f606e2af06516e88574900a9c87e99c2e13a34f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We spend a lot of time in Arcana showing you cool things made by Wizards of the Coast. But from time to time, we like to turn the spotlight onto *you*! Specifically, that segment of "you" that makes cool things and sends in pictures.
+
+</div>
 
 So! Adam Halstead has created a homemade electronic life counter. Take it away, Adam!
 

@@ -106,7 +106,11 @@ render_recovery:
     card text.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The *Alara Reborn* Prerelease was fun, right? [Kelly Digges](/en/articles/seriousfun/2009/04-28-fi-r-st-impressions) seems to have enjoyed it. And judging by this smattering of responses to @[dailymtg](https://web.archive.org/web/20090428000000/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.twitter.com/dailymtg&origin=), some of you did as well!
+
+</div>
 
 Here's how it started:
 

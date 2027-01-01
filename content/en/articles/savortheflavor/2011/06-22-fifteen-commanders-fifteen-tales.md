@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 1a533121158047a456dd03c303a9336cf220ef59fb0ec0f55d2cc23d5fc7b60d
 ---
+<div class="drop-cap">
+
 If you pick up all of the ***Magic: The Gathering** Commander* decks, your hands will feel the heft of fifteen all-new legendary creatures in your hands. Sure, there are *also* a bunch of other newly designed cards and hand-picked goodies *besides* the legends, but it's especially those legendary creatures who stir my Vorthosian coals. Who are these two- and three-colored personalities from around the Multiverse? What are the doubtless-oddball stories behind this motley assemblage? Why does [Ghave](https://web.archive.org/web/20110622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghave%2C+Guru+of+Spores) hate mammals, and what exactly are [Nin](https://web.archive.org/web/20110622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nin%2C+the+Pain+Artist)'s thoughts on the subject of nerve endings?
+
+</div>
 
 Turns out we wrote short bios of each of the fifteen new legends in the ***Magic: The Gathering** Commander* decks—you'll find them in the fold-out inserts that come with the decks. I wanted to share them all together here this week, in part because it's handy and a great excuse to show off some high-resolution art, but also because it's so rare for new legends to appear in the game without a setting or story to ground them. These mini-bios give little snippets of context to house these otherwise free-floating, settingless figures. Enjoy!
 

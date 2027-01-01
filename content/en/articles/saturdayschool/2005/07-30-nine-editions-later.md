@@ -87,7 +87,11 @@ render_recovery:
   - John Carter
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Send your rules questions to Level Four Judge John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20050730000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20050730000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
+
+</div>
 
 ![](https://i.ormos.uk/ce/9a/ce9ace009b6cef4bdf78001355a15a274c3f1b4f4789e659efc8a290de7bf654.jpg) This weekend players all over the world will be attending [release events](https://web.archive.org/web/20050730000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/release). Release events are a way to premiere a new set at your favorite retailer's local store. *Wizards of the Coast* is giving away unique gifts for gamers, and you'll be some of the first to get your hands on the *Core Set* that will be reshaping the way players think about *Core Sets*. 
 

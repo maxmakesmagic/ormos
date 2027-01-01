@@ -678,7 +678,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Are y'all ready for a *Champions of Kamigawa* preview card?
+
+</div>
 
 Are you sure?
 

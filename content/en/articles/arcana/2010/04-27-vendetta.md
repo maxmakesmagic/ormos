@@ -70,7 +70,11 @@ archive_source:
   sha256: f09f2046d0a5282fdea3523611cb6cae112133a675f8b9c3538e2f1d7fc6eeb1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Anyway you slice it (so to speak), "[Vendetta](https://web.archive.org/web/20100427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendetta)" is a pretty serious name for a spell. The first time around, in *Mercadian Masques*, the art showed [Starke of Rath](https://web.archive.org/web/20100427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Starke+of+Rath)—a familiar face to those following the storyline at the time—falling victim to his mind-controlled daughter Takara.
+
+</div>
 
 ![Vendetta](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vendetta)
 

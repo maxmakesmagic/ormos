@@ -154,7 +154,11 @@ render_recovery:
   - Lightning Helix
   occurrences: 138
 ---
+<div class="drop-cap">
+
 Welcome back to the Lab! 2012, that fateful year, is finally upon us. After two weeks of lounging around, accomplishing nothing, I'm glad to stride through the doors of this laboratory once again and shake off the rust. Here's to a stellar year of whimsical deck building and universe pondering.
+
+</div>
 
 I hate to start the new year off on a sour note, but I have never found the early weeks of January to be that interesting. In fact, we're smack dab in the middle of what I like to call the Frigid Feelings period. Beginning with Thanksgiving, magnified by the bleak winter, and ending with Valentine's Day, with toxic emotions strewn here and there, this period usually involves my self-image shattering and being hastily reassembled.
 

@@ -85,7 +85,11 @@ render_recovery:
   - Maze of Ith
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Grand Prix Seattle-Tacoma was not the **Magic** event to attend if you were a fugitive from justice. There were cameras everywhere. Rashad Miller and the guys from [GGSLive](http://www.ggslive.com/) made it easy for Marshall Sutcliffe and me to watch Owen Turtenwald (as well as more than 1,100 of his closest friends) *en route* to his 11th career GP Top 8. It should be noted that puts the young player into the Top 20 in terms of lifetime Top 8s, alongside some of the biggest names in the history of the game. It was Sutcliffe's first full weekend of coverage and he knocked it out of the park.
+
+</div>
 
 You might remember the amazing videos Nate Holt and Shawn Kornhauser put together in the wake of Pro Tour Philadelphia and last year's World Championships. They were seated at the ever-expanding coverage table for this past weekend and had the cameras rolling from start to finish.
 

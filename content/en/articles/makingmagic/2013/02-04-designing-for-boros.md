@@ -96,7 +96,11 @@ render_recovery:
   - Ordruun Veteran
   occurrences: 17
 ---
+<div class="drop-cap">
+
 Welcome to Boros Week. In a completely unforeseen chain of events, we are doing five theme weeks to match the five guilds featured in the set. Also completely unpredictably, I am going to do the same treatment with these five guild weeks that I did with the five guild weeks from *Return to *Ravnica** ([Selesnya](/en/articles/makingmagic/2012/10-01-designing-for-selesnya), [Azorius](/en/articles/makingmagic/2012/10-29-designing-for-azorius), [Izzet](/en/articles/makingmagic/2012/11-12-designing-for-izzet), [Golgari](/en/articles/makingmagic/2012/11-26-designing-for-golgari), and [Rakdos](/en/articles/makingmagic/2012/12-10-designing-for-rakdos)). If you want to know more about the philosophies of each guild, I did that the last time we had a series of guild theme weeks back during the original *Ravnica* block. (You can see those [here](https://web.archive.org/web/20130520091853/http://www.wizards.com/magic/magazine/features.aspx?tag=color%20pie).) 
+
+</div>
 
 Here's how the "Designing for" articles work. For each, I answer the same four questions and then I explore how each of the two guild's mechanics were designed (the one from the original *Ravnica* block and the one from, in this case, *Gatecrash*). Hopefully, this is the sixth one you've read so you already get the hang of what's going on. 
 

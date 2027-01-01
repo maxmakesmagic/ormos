@@ -65,7 +65,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 5
 ---
+<div class="drop-cap">
+
 How well do you know the denizens of *Shards of Alara*? Sure, anyone can identify a card by looking at the giant creature in the foreground. But what about the little critters of nature in the background? Using just the small visual cues below, can you name the *Shards of Alara* cards each of these creatures appears on?
+
+</div>
 
 <table><tbody><tr><td><a><img alt="Click to see!" src="https://i.ormos.uk/ae/ff/aeff2df95a563cf248c020bb0fd48c54d03192b655b9234ec09394802019d115.jpg"></a></td>&#10;			<td><a><img alt="Click to see!" src="https://i.ormos.uk/f7/c5/f7c59417ff84155d24dba3afa076c255fe841041e5380f0f5c9b8813ad0fb8d4.jpg"></a></td>&#10;			<td><a><img alt="Click to see!" src="https://i.ormos.uk/36/71/36718fce674f3e2dae2eef6d1f90789d9185f29acc593737488c44d98e55fff7.jpg"></a></td>&#10;			<td><a><img alt="Click to see!" src="https://i.ormos.uk/4f/1c/4f1cb9908e53ef4e2f9c1a600e625cc1f773baf87207cac5922704eb978354bc.jpg"></a></td>&#10;			<td><a><img alt="Click to see!" src="https://i.ormos.uk/09/d5/09d54435be837110ecd922ab6452a98fbebc39e41ce950faa61f81ecaabbfe18.jpg"></a></td>&#10;		</tr><tr><td colspan="5"><i>After you guess, click the images above to see the full art</i></td>&#10;		</tr></tbody></table>
 

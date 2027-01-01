@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 As many of you know, I won a PTQ about two weeks ago with a three color UGW control deck that used [Pristine Angel](https://web.archive.org/web/20040813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pristine+Angel)s and [Rude Awakening](https://web.archive.org/web/20040813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rude+Awakening)s as its path to victory. A great number of you have requested that I take a crack at building this deck on a budget. Those who ask shall receive! Luckily [Pristine Angel](https://web.archive.org/web/20040813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pristine+Angel)s aren't too expensive on ***Magic** Online* right now, and the deck only uses two [Rude Awakening](https://web.archive.org/web/20040813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rude+Awakening)s. The only corners that really need to be cut are the [Solemn Simulacrum](https://web.archive.org/web/20040813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum)s, since they are very expensive right now.
+
+</div>
 
 The original concept for the deck came from a friend of mine, known to the **Magic** community only as Cartman. He showed me a three color control deck that used [March of the Machines](https://web.archive.org/web/20040813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=March+of+the+Machines), [Mycosynth Lattice](https://web.archive.org/web/20040813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycosynth+Lattice), and [Pulse of the Fields](https://web.archive.org/web/20040813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pulse+of+the+Fields). I turned it into something a little more dangerous…
 

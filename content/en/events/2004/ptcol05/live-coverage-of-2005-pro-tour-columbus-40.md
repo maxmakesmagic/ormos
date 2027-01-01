@@ -294,7 +294,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to the finals of Pro Tour-Columbus 2005, site of an awesome new Extended format that featured eight different deck archetypes in the Top 8.
+
+</div>
 
 The eight that started Sunday were narrowed to two for the final. On one side of the table was a French salsa dance instructor named Pierre Canali. He fought through Geoffrey Siron's Blue-green Madness in the quarters and countryman Olivier Ruel's Goblin Red Army deck in the semis to put himself in the final of his first Pro Tour ever.
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: 909050dd1ee37e0375d6e9b2869f2834941b8763650b2eee058267d3c078bc30
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to the *Dark Ascension* Prerelease Primer!
+
+</div>
 
 As you are reading this, there is less than a week to go until your local Prerelease. As I'm writing it, there is quite a bit more time than that. The full set is [already viewable](https://web.archive.org/web/20140428184513/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/darkascension), and in just a few short days you will be able to play with the cards for the first time. This is Tim from the past telling you: I'm pretty jealous of you right now. All the secrets are out in terms of what the new cards are, for those of you who want a look. However, there are still a few surprises yet to be revealed, and one of them in this very article. Keep reading to find out the secret of the *Dark Ascension* Prerelease that promises to make it apocalyptically good fun.
 

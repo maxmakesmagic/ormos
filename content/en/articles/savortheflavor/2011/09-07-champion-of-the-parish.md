@@ -76,7 +76,11 @@ archive_source:
   sha256: 736452bfea9044f2a9247d3005232a7cb9ca54809c7575613e04d7a75d5a57b7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Even in a world of vampires, werewolves, ghouls, and geists, some are not content to be victims.
+
+</div>
 
 ![](https://i.ormos.uk/d2/b0/d2b04f2a639c7fed0c2efcfcfe9d9ff62541b1770d285f8aa390eba11fa0084a.jpg)  
 

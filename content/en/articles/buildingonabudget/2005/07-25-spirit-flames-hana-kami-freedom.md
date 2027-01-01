@@ -896,7 +896,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hello and welcome to the final installment of my [Spirit Flames evolution](/en/articles/buildingonabudget/2005/07-11-spirit-flames-of-kannushi-and-garami). I seem to have thrown many of you off with my Lure announcement last week. I'm happy to report that this decision has led to a fun -- and surprisingly effective -- final decklist. Read on, gentle deckbuilder, and let me regale you with stories of glowing, two-headed, roaring, tiger-spirit... um, things.
+
+</div>
 
 When I left off last week, here is how the deck looked:
 

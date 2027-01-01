@@ -214,7 +214,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 A while ago, I began an occasional series on game theory, which readers seemed to like. I promised to return to game theory topics from time to time, and now is one such time. It won't consume the whole article; but it's certainly relevant.
+
+</div>
 
 ![](https://i.ormos.uk/ed/49/ed49eb1d674f6c4035b987354bcff24e59c303f97070c44b061e62f35863a7f3.jpg)
 

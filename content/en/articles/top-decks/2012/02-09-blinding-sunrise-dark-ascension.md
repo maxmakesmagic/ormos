@@ -98,7 +98,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 The brand spanking new set? *Dark Ascension*.
+
+</div>
 
 The locale-to-be? Paradise (aka "Hawaii").
 

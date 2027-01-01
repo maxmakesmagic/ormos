@@ -109,7 +109,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 An art swap, such as the swap that happened to some of [the *Lorwyn* elementals](/en/articles/arcana/2007/11-28-lorwyn-elemental-swaps), happens when final art ends up not fitting the mechanical feel of the card. Sometimes it's an elaborate swap involving multiple cards—Shriekmaw gets Æthersnipe's art, Æthersnipe gets Ingot Chewer's, and Ingot Chewer gets Shriekmaw's. 
+
+</div>
 
 But more often it's a straight one-for-one swap. An example is two burn spells in *Lorwyn*.
 

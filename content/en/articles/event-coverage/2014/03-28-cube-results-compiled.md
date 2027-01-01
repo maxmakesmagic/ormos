@@ -43,7 +43,11 @@ archive_source:
   sha256: ab36d8239831e66f532dbbaf7a08fdae182b6134d9783941c64e1c924712ed40
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The results from today's three rounds of Cube Draft have come in, and despite a solid effort from Hannes Kerem to earn the White Weenie archetype that he drafted an undefeated record, it was Rune Andersen's green-oriented ramp strategy that came out on top in his pod, with a lot of blue accompanying the green for card-drawing monsters like [Consecrated Sphinx](https://web.archive.org/web/20140328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consecrated+Sphinx). Joining him is Tamas Glied, who also drafted a green ramp deck that delves into red for [Chandra, Pyromaster](https://web.archive.org/web/20140328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Pyromaster) and some removal. 
+
+</div>
 
 ![Chandra, Pyromaster](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chandra%2C+Pyromaster)
 

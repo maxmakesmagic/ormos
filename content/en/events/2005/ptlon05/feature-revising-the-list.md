@@ -60,7 +60,11 @@ render_recovery:
   - Kiri-Onna
   occurrences: 11
 ---
+<div class="drop-cap">
+
 Frank Karsten is an interesting character. On the outside, he appears to be a quiet Dutchie, thoughtful but somewhat shy. Once you get him talking about something that interests him, he turns downright chatty. After his success in Nagoya and another Day Two appearance here in London, we decided to check in with Frank on the evolution of his vaunted Limited list.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/4f/be/4fbe756983df0a8b540bf7bc1783f3919d7a1cf85c429a59a2d0abdaf5377a2d.jpg"></div><div><i>Karsten revamped The List for London.</i></div></td></tr></tbody></table>
 

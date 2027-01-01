@@ -59,7 +59,11 @@ archive_source:
   sha256: 1aa6ebdf840a01e58247e1d73ff9311dc91ce17c290ebcdf8e0cf0f93ca855a0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Greg Staples's **[Hunted Troll](https://web.archive.org/web/20060106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunted+Troll)** from *Ravnica: City of Guilds*. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/fd/07/fd079a25503c0d8a70a3bcd0f7b0b4a1bbab9054069e46d3ea16758f928f492c.jpg)
 

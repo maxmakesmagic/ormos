@@ -539,7 +539,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hi again, everyone. A few months back I [wrote about](/en/articles/feature/2007/10-15-building-a-better-faerie-realm) creating names and flavor text for *Lorwyn*. Here I am again to offer a few observations on the ever-intriguing process of writing for the second set of the *Lorwyn* block, the eagerly anticipated *Morningtide*.
+
+</div>
 
 *Morningtide* takes up where the preceding setleft off, offering a chance to wander further down Lorwyn's crooked forest wynds, meadow paths, and meandering currents. But you need only take a few steps among the trees to realize that something new is afoot. Mechanically the most notable new development is the changed emphasis among tribal cards, whereby creature classes gain dramatically in importance, though not at the expense of racial affiliations—and a little further exploration reveals that this change is an expression of the shifting experiences of Lorwyn's denizens themselves. The bonds of kinship that had seemed to define the destiny of every creature are being shaken as the folk of this verdant realm forge new alliances in an attempt to cope with the hidden truth that is gradually dawning upon them: *Something is coming*. And whether (like the fae queen Oona or the ancient yew Colfenor) they well know what the Aurora forebodes, or whether (like the passionate flamekin and the chaotic boggarts) they merely sense a disturbing difference in the wind, all will soon be challenged by changing circumstances. For the folk of this seemingly idyllic world, life is getting interesting. 
 

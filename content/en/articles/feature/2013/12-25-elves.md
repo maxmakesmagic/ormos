@@ -87,7 +87,11 @@ Wizards of the Coast Staff
 
   
 
+<div class="drop-cap">
+
 I've always had a [soft spot for Elves](https://web.archive.org/web/20221004224523/https://magic.wizards.com/en/node/502416), and I have gotten good feedback on [the last](/en/articles/daily-deck/2013/08-22-an-enchanting-dream) few [Pauper lists](/en/articles/daily-deck/2013/07-24-razing-the-stakes) I've put up, so when I saw a ten-Forest Elf deck, I knew I had a winner. This is more of a beatdown Elves list than a combo list, but the [Gitaxian Probe](https://web.archive.org/web/20131225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe)s, [Manamorphose](https://web.archive.org/web/20131225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manamorphose)s, and ten lands do indicate that a certain combo element is present. 
+
+</div>
 
 ![Elvish Visionary](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Visionary)
 

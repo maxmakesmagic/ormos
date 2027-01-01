@@ -98,7 +98,11 @@ render_recovery:
   - Jayemdae Tome
   occurrences: 29
 ---
+<div class="drop-cap">
+
 Next Monday begins our *Innistrad* preview weeks here on **DailyMTG.com**. While I'm excited to start talking about *Innistrad*, which I helped both design and develop, ***Magic** 2012* is the first set I led the development of. The end of its time in the sun strikes me as being slightly bittersweet.
+
+</div>
 
 Before we move on to *Innistrad*, though, I've got some more Multiverse comments to go through! Today's cast of characters is a little smaller than normal. Here they are:
 

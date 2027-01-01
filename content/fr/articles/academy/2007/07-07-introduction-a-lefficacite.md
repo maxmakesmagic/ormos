@@ -212,7 +212,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Bonjour et bienvenue à Magic Academy ! 
+
+</div>
 
 Cette semaine, nous allons étudier quelques conseils de base qui sont néanmoins importants. Ils entrent tous dans la catégorie de l'*efficacité*. 
 

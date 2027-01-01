@@ -70,7 +70,11 @@ archive_source:
   sha256: 3c8f4fa6ac4c859fe80249cea3c92a847d6ad7fe5c0a89b5a6a9552773953ceb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Greg Staples' [Sphinx of the Chimes](https://web.archive.org/web/20121003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=+Sphinx+of+the+Chimes) from [*Return to Ravnica*](https://web.archive.org/web/20121003000000/http://archive.wizards.com/magic/tcg/products.aspx?%0Ax=mtg/tcg/products/returntoravnica) . Enjoy.
+
+</div>
 
 [![Sphinx of the Chimes](https://i.ormos.uk/d9/a7/d9a782ca59a570e7a58600a710837b018015d92d436daeb05895abb41e1fca8e.jpg)](https://i.ormos.uk/fc/93/fc9307b842ca5641cb57e15adeeb5399daa79bdba209cec6f98e4cb25954d52f.jpg)
 

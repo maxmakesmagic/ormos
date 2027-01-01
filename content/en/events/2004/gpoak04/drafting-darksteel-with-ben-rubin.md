@@ -508,7 +508,11 @@ render_recovery:
   - Ur-Golem's Eye
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Ben Rubin did not know it but he was sitting down with his next round's opponent drafting to his left. Both he and Alex Alepin were undefeated yesterday. Ben was the winner of the last Grand Prix in this country. The last tournament that Alex won was a Grand Prix Trial just this past Saturday. Despite his relative anonymity to the world at large, Alex is a fixture in the Bay Area Magic scene. He has been to Pro Tour several times and has been waiting to ratchet his game up to the next level. His 8-0 run yesterday was a good start.
+
+</div>
 
 The two players were unwittingly cooperative in the draft. Ben took a first pick Somber Hoverguard over two viable green cards. Alex took Skeleton Shard over Domineer and the two players steered clear of each other's colors for the rest of the draft. Alex took One Dozen Eyes with his second pick while Ben c=found nothing affinity-ish in his next pack and took an unexciting Bottle Gnomes. 
 

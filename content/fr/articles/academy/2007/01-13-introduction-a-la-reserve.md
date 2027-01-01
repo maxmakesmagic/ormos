@@ -94,7 +94,11 @@ render_recovery:
 
 ![Sleight_of_Hand](https://i.ormos.uk/e4/bc/e4bc53b0fdb9bb8e3dacc1671eea4ebe777bea2e4126f25f456b1e15b77fb950.jpg)
 
+<div class="drop-cap">
+
 Salut tout le monde, et bienvenue à Magic Academy ! Cette semaine, nous allons étudier un aspect de Magic en format Construit appelé la *réserve*, ou 'sideboard'.
+
+</div>
 
 Un match de Magic en tournoi se gagne en remportant deux parties sur les trois, et les decks de tournoi doivent contenir 60 cartes au minimum. En plus, une réserve de 15 cartes est autorisée. Après la première et la deuxième partie, un joueur peut échanger le nombre de cartes de son choix de son deck principal contre le même nombre de cartes de sa réserve.
 

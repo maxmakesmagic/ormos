@@ -77,10 +77,14 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Have you ever seen the movie “High Fidelity” by Stephen Frears?  
  John Cusack plays a record store owner, and there is this one thing he does all the time, Top 5. Like the Top 5 heart breaks, the Top 5 songs to play at a funeral...  
  The movie is not fantastic but definitely worth watching and Jack Black is pretty good in it. Hmm, so, well, where's the point?  
  I'm gonna play John Cusak and give you a few Top 5.  
+
+</div>
   
 **My Top 5 best memory at Magic**  
   

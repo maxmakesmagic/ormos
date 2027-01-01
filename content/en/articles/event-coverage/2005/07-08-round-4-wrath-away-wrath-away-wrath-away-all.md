@@ -50,7 +50,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Featuring two colorful personalities, this match promised to be entertaining. The festivities started right off the bat with a friendly argument over which table to sit at in the feature match area, with both players just sitting down at their preferred tables and staring across the area at each other. A coin flip later and we were ready for action. ![](https://i.ormos.uk/ec/a2/eca250cd214f0f5264a03288c6ae36aea0da4bac5a3755267742d55f130a863a.jpg)*After arguing about seats, Gadiel and Paul got down to business.*
+
+</div>
 
 For this draft, Paul Rietzl ended up with a 19-land special that sports a lot of power but is all over the map in terms of focus. As I walked by him in the deckbuilding area, he gestured me over, saying, "Look at this deck I drafted. It's all over the place! Those spells are my whole deck; it's got no idea what it wants to be. Beatdown, control, who knows what's coming out of this each game." Staring a bit at his deck's super-sized helping of mana, he could only smile. "Humphreys would be proud."
 

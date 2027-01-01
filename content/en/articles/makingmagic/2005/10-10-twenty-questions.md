@@ -84,7 +84,11 @@ archive_source:
   sha256: a1690c86ce96ab41bc87c8866558ffdd3604097d01f62758654a949f64aad5f9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 **Iguess I'll start with the question on everyone's mind. Why are you interviewing yourself?**
+
+</div>
 
 Well Mark, I'm glad you asked. In my ten years working in R&D, I've done my fair share of interviews. I've done interviews for professional magazines, professional web sites, not-so-professional web sites, convention panels, school projects, inquisitive interns, etc. Several years back I even did an interview in “Making **Magic**” where I let all of you interview me (“[Inquiring Minds Want To Know, Parts I](/en/articles/makingmagic/2003/03-10-inquiring-minds-want-to-know-part-1) & [II](/en/articles/makingmagic/2003/03-24-inquiring-minds-want-to-know-part-2)”). And during most of these interviews (but not yours, you guys actually asked some pretty good questions), I notice somewhere in the middle of the interview I start thinking to myself “Man these aren't the questions I'd ask.”
 

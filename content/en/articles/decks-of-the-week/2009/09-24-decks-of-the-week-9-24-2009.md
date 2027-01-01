@@ -70,7 +70,11 @@ archive_source:
   sha256: 5ce6d66f9effd882e2e78b496500e93d5d69f3fff7401d777358b8a85e0a1d8e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Are you ready? The world of *Zendikar* is nearly upon us! Prereleases for the latest set to venture out from the Multiverse will be happening this weekend. Of course, if you're looking for something to do in the meanwhile, Decks of the Week has you covered! We've got all the latest happenings from the world of **Magic Online**.
+
+</div>
 
 Enjoy!
 

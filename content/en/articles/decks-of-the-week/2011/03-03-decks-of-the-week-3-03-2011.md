@@ -52,7 +52,11 @@ render_recovery: []
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;&#10;&#10;&#10;&#10;&#10;<div id="storelocatorsearchbox76396246">&#10;    <img src="https://i.ormos.uk/89/88/89880afc17b67cf3336e773b09744e5cc870cac0995abb1caf6595d812315413.png">&#10;    <div>Find a Game Day Near You!</div>&#10;    <div>Find a Game Day Near You!</div>&#10;    <img src="https://i.ormos.uk/aa/2d/aa2d856b8b1852be77c7f1ab5a2a8d77bb1a0a6905da307d9b4e020d21db0d65.png">&#10;    <div id="storelocatorinput76396246">&#10;        &#10;        <div id="storelocatorsearchbutton76396246"></div>&#10;    </div>&#10;</div>&#10;&#10;&#10;&#10;<div>&#10;&#10;</div></td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Get your Standard deck together and head down to your local game store this weekend for *Mirrodin Besieged* Game Day! The **Magic Online** metagame has been churning with the new card set for almost two weeks, so check out the slew of deck lists below for deck ideas. All Game Day participants receive a Treasure Mage promo card (while supplies last), and the Top 8 competitors get an alternate-art Black Sun's Zenith. But the big prizes may well be the preview cards from *Mirrodin Pure* (Pristine Talisman) and *New Phyrexia* (Suture Priest) given to the Top 2 finishes with faction-affiliated decks. For more information on Game Day, [go here](/en/events/2009/gameday-facts/world-wide-game-day).
+
+</div>
 
 *   **Pro Tour Nagoya Qualifier Season (Extended)**
 

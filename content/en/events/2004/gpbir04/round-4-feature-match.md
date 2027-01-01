@@ -81,7 +81,13 @@ render_recovery:
   - Clockwork Condor
   occurrences: 27
 ---
-![](https://i.ormos.uk/46/a9/46a936e54481517c803278523b9c3ec15387d5b35380d8fc18bef8006a746d5b.jpg) Round 4 and in come the big guns. Tuomo Nieminen is a Finnish pro and part of the national team that made the final of the team event at World's last year. He also made the Semi's of the individual event. Budde is possibly the biggest gun of them all, but this year faces a strong challenge to the throne from players like Gabriel Nassif despite winning the largest ever Grand Prix in Madrid last month.
+![](https://i.ormos.uk/46/a9/46a936e54481517c803278523b9c3ec15387d5b35380d8fc18bef8006a746d5b.jpg)
+
+<div class="drop-cap">
+
+Round 4 and in come the big guns. Tuomo Nieminen is a Finnish pro and part of the national team that made the final of the team event at World's last year. He also made the Semi's of the individual event. Budde is possibly the biggest gun of them all, but this year faces a strong challenge to the throne from players like Gabriel Nassif despite winning the largest ever Grand Prix in Madrid last month.
+
+</div>
 
 ### Game 1
 

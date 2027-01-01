@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Howdy! Welcome back after a week of Memorial Day-induced hiatus. If you need a refresher on where we've been, check out the [first week](/en/articles/buildingonabudget/2005/05-16-rats-nest-ratimation) of my Rat's Nest preconstructed evolution, then check out the [second week](/en/articles/buildingonabudget/2005/05-23-rats-nest-jitte-versus-the-queen) to see how the deck has turned away from its black weenie roots (and [Umezawa's Jitte](https://web.archive.org/web/20050606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte)) to embrace more of a reanimation flavor. Once you've done all of that, you'll see that I ended up here:
+
+</div>
 
 <section class="archive-deck" data-deck id="ratimation_v">
 <h2>Ratimation v.1.5</h2>

@@ -84,7 +84,11 @@ render_recovery:
   - Rend Flesh
   occurrences: 3
 ---
+<div class="drop-cap">
+
 It's Spirit Week -- how rude it is for the straw hat-wearing jushi (wizard) in the art of Rend Spirit to blast that big oni (demonic spirit).
+
+</div>
 
  ![Rend Spirit art by Stephen Tappin](https://i.ormos.uk/44/e8/44e8db0ba7fe0f9ef0ef024beb6a26898898ae84c03e64da25bd1eb59cd96721.jpg)  
  *Rend Spirit art by Stephen Tappin* 

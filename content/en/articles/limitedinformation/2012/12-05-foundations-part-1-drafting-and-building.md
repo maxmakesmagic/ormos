@@ -68,7 +68,11 @@ archive_source:
   sha256: c893b5046bae065796302fd6d5805938800dafb40ec5ee44f4616f63f61ec1a5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Five years ago, [Quentin Martin stepped down](/en/articles/limitedinformation/2007/12-18-giants-faeries-and-farewells) as the Limited Information columnist, giving the position back to [former writer Noah Weil](/en/articles/limitedinformation/2008/01-08-back-in-black-blue-red). Noah had written the column for nearly a year prior to that point, and while he was happy to take up the position again for a little while, he knew he wouldn't be able to commit the time that a weekly column required for more than a couple of months. 
+
+</div>
 
 The fact that Noah was only going to be writing the column for an interim period gave me an opportunity to audition to be the (then) new Limited Information columnist.
 

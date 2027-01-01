@@ -101,7 +101,11 @@ render_recovery:
   - Snapcaster Mage
   occurrences: 39
 ---
+<div class="drop-cap">
+
 Dimir, unlike blue-black in other sets, is known for trying to kill the opponent by running him or her out of cards. In Constructed, players have a lot of cards in their libraries, so that can be difficult. Fortunately, these days, Dimir has a number of creatures that can feed off the opponent's graveyard, so you can build around that element without actually needing to rely on it to win a game. 
+
+</div>
 
  ![Duskmantle Guildmage](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Duskmantle%20Guildmage&options=) 
 

@@ -71,7 +71,11 @@ archive_source:
   sha256: 337d925eec64cc41f22157904b9dc47d22a70e8304b31d127f7f6aee9b6a4e39
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Peter Mohrbacher's wraithlike [Drogskol Captain](https://web.archive.org/web/20120330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drogskol+Captain), from *[Dark Ascension](https://web.archive.org/web/20120330000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/darkascension)*. Enjoy.
+
+</div>
 
 <table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/45/fc/45fc2d6a5199af2f674890e8d679fe3b98538fa71cd621eab8c36fd46daa4817.jpg">&#10;							<img alt="Drogskol Captain" src="https://i.ormos.uk/9f/f5/9ff5a1b02aec4838e5a8d368d8a9468ac13ea2afadca896650780e8a12547ad4.jpg"></a>&#10;					</td>&#10;					<td> </td>&#10;					<td><div><div><img alt="Drogskol Captain" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Drogskol+Captain"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 

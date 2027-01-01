@@ -1936,7 +1936,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 I have a special guest with us this week. I am still stuck in Asia and cannot draft, so I have asked Limited genius Richard Hoaen to provide us with one of his own. This is from an 8-4 queue, and it presents us with some interesting decisions. Rich's stye of drafting is very similar to my own, but we differ when it comes to favourite colour combinations, as becomes evident in this draft. I will be looking at how this colour preference would've caused two completely different decks to be drafted, both of which were very strong in their own right.
+
+</div>
 
 ### Pack 1, Pick 1
 

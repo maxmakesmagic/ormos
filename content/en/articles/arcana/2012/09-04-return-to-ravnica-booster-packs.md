@@ -68,7 +68,11 @@ archive_source:
   sha256: 2b30dae9107f3f4a13b24827d45040691e5f6081d52615aeda744b8855b5f8a2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let's have a look at some *Return to Ravnica* booster packs, shall we?
+
+</div>
 
 ![](https://i.ormos.uk/7f/6a/7f6a0d78e9388da972889bd93dbecca717c5e53d66f7eea8ffce53b0cc95ef91.jpg) 
 

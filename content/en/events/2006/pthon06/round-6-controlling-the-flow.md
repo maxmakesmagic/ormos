@@ -76,7 +76,11 @@ render_recovery:
   - Cranial Extraction
   occurrences: 32
 ---
+<div class="drop-cap">
+
 This match pits Pro Tour-Nagoya '05 champion Shu Komuro of Japan against Pro Tour-Venice '03 champion Osyp Lebedowicz of the United States. Shu is playing a four-color Gifts Ungiven/Greater Good deck, while Osyp is running a blue-red control deck that features the Urzatron land set. Both players are at the top of the standings at 5-0 and are already looking to set up a run at a spot in Sunday's Top 8.
+
+</div>
 
 ### Game 1
 

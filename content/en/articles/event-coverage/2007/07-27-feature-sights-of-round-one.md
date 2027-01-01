@@ -43,7 +43,11 @@ archive_source:
   sha256: ea541830d76ac1e899d0ba78cd4c41b76d9cf59ab29499d048a4841a78da128f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 A chicken in every pot? A [Tarmogoyf](https://web.archive.org/web/20070727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) at every table? Maybe not *every* table, but it was close.
+
+</div>
 
 ![Tarmogoyf](https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg)
 

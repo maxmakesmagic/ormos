@@ -76,7 +76,11 @@ render_recovery:
   - Skyship Weatherlight
   occurrences: 2
 ---
+<div class="drop-cap">
+
 If we had to pick one question that we're asked more than any other, it would be "How can I build my own version of Predator, Flagship or Skyship Weatherlight?"
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Predator, Flagship" src="https://i.ormos.uk/ee/34/ee34d8a012647083a39de2848c5cdcc83204b374110ef361062f8b634fa81053.jpg">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Skyship Weatherlight" src="https://i.ormos.uk/9d/eb/9deba254980e7476380b9ff6363162828befc46eb93973b242e327ac9f459100.jpg">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

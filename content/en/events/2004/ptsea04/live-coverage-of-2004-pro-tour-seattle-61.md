@@ -704,7 +704,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/b9/0b/b90b21c5b3810f6a2201e1cff15d10236eead66f1b6e9ff3d84251f44a8761cf.jpg)
 
+<div class="drop-cap">
+
 When I sat down with Phoenix Foundation, the first thing I noticed was how excited Marco Blume was. While Kai Budde and Dirk Baberowski sat calmly on the other side of the table, Marco seemed like a kid in a candy store as he waited to open the Sealed Decks.
+
+</div>
 
 Two Pro Tour wins and a Top 4 in the past three seasons gave Phoenix Foundation a lot to be excited about. Bill Clinton was President of the United States the last time Phoenix Foundation was not in the Top 4 of a Team Pro Tour.
 

@@ -84,13 +84,21 @@ archive_source:
   sha256: 5c669b5158d0683a4263493fbe18ccfe7314cbfa344294681db331f86ed186fe
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I'm writing this article from an interesting perspective. I filled a unique role in the creation of *Zendikar*: I was the designer/developer for the set. This is a lot like being a fighter/wizard, with the exception that I don't have to rest to memorize my spells. Being the designer/developer meant I was a fully functioning member of both the design team and the development team. Later on I will go into more details on what this role entails, but first, how did I get the job?
+
+</div>
 
 ### My Theory on How I Multiclassed
 
 ![](https://i.ormos.uk/40/ef/40ef4d4134849feaa4a92ade38631e6de31f15f6264dfd7a06cc96d5be06c37a.jpg)
 
+<div class="drop-cap">
+
 Like many sets before it, *Zendikar* had a rough idea of its theme many years before any design meetings were held (thank you, Mark Rosewater!). Now, some sets have obvious themes that lend themselves well to exciting hooks—for example, *Ravnica*'s guild model. However, the set theme that Mark had in mind for *Zendikar* did not have quite that super theme like *Ravnica*. The theme proposed for *Zendikar* was "Lands Matter." When I first heard this proposal, I was not impressed. It felt a bit on the tame side (or maybe something that rhymes with tame?).
+
+</div>
 
 Every so often, Mark would bring up "Lands Matter" as a set idea for sometime in the future, and I would respond, "Finally! Lands haven't mattered in any games so far. Now finally they will!" Yes, I can be sarcastic and mean. But before you feel too sorry for Mark, keep in mind that he dishes it out too. For example, his mini-biography (which will be on display at Pro Tour–Austin) says something to the effect of "Everything wrong with **Magic** is Matt Place's fault." That is pretty mean, right? And now that I think about it, why is that mentioned in *his* bio?
 

@@ -60,7 +60,11 @@ archive_source:
   sha256: 2ce88ac862a3c05a9792a9f3e7e67a71fd061ecb0bdf1cd1b1feb5095ac55277
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to another edition of [Sketches](https://web.archive.org/web/20060214000000/http://archive.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:)! Today we take a look behind the scenes of the creation of the art of the powerful bat-generating flyer from *Guildpact*, **[Skeletal Vampire](https://web.archive.org/web/20060214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skeletal+Vampire)**. But first, some background on the artist, Wayne Reynolds.
+
+</div>
 
 [Tide of War](https://web.archive.org/web/20060214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tide%2Bof%2BWar)
 

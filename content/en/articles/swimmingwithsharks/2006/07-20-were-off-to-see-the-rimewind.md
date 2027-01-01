@@ -80,7 +80,11 @@ archive_source:
   sha256: 7921d8a0e1ad7d714dcad36adf88194a4a3cf76cdb0c195c128fc0747590e0e6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 A young girl, displaced by natural disaster, travels by song and golden path towards the legendary metropolis of a faraway magician (just don't look behind the curtain). Her traveling companions: an unfortunate pooch, from home, doesn‘t count; local retinue: a tin man, armed with an axe; a coward; someone quite flammable, yearning for a brain. This, altogether, is *Darksteel*.
+
+</div>
 
 *Darksteel* was a set of peerless vigor. It gave us [Arcbound Ravager](https://web.archive.org/web/20060720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager), the potent tin man with [Skullclamp](https://web.archive.org/web/20060720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp) strapped to its side. *Darksteel* gave white its most annoying card to hide behind, *ever*, in [Pulse of the Fields](https://web.archive.org/web/20060720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pulse+of+the+Fields), a cowardly tool never played in the same deck as [Savannah Lions](https://web.archive.org/web/20060720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savannah+Lions). In [Pulse of the Forge](https://web.archive.org/web/20060720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pulse+of+the+Forge), the set provided a card that, on its face, was less powerful than Pulse of the Fields, but rewarded expertise in mathematical offense, a thinking man's burn spell stapled to a sort of expressly Red look at card advantage, perfect for someone interested in pushing the limits of his **Magic** brain.
 

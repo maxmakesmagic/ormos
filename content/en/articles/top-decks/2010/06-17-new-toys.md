@@ -85,9 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 11
 ---
-I
+<div class="drop-cap">
 
-know I wrote [last week](/en/articles/top-decks/2010/06-10-little-changes-big-results) about how crazy open the present Standard is. This week just seems to reinforce that idea.
+I know I wrote [last week](/en/articles/top-decks/2010/06-10-little-changes-big-results) about how crazy open the present Standard is. This week just seems to reinforce that idea.
+
+</div>
 
 We have a couple of epic events pouring in Standard tech for your Pro Tour Qualifiers-to-be, and will be checking in with the godfather of White-Blue Control, Shaheen Soorani. Let's go!
 

@@ -94,7 +94,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Red doesn't take slights well—what color does? But red repays insults in a different way from the other colors. It's not like white's sense of community that drives it to shelter its brethren or promise to strike back with larger armies. It's not like black's single-minded inevitability that punishes you long after life's last breath. When you mess with red, you see its temper flare. You get a reaction founded in a gut-level sense of—not justice exactly—but something like schoolyard bully ethics. You push me, you *know* I'm going to push you back—and harder.
+
+</div>
 
 Take *Dissension's* Stalking Vengeance, for example. Here's the art description provided to artist Anthony S. Waters:
 

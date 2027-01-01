@@ -69,7 +69,11 @@ render_recovery: []
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/td/td242_1_mqb9hkmzdj.jpg)
 
+<div class="drop-cap">
+
 One fact for which I will be eternally grateful (that you probably didn't know about me, or either of us) is that [Mark Rosewater](https://web.archive.org/web/20140501120753/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Mark%20Rosewater) gave me my first break at a professional writing gig. Mark and I used to write a sort of "split card" column in [*The Duelist*](https://en.wikipedia.org/wiki/The_Duelist), which was an honest-to-God paper magazine publication that used to come out every month (long ago, before there was any such thing as DailyMTG). Mark would write a half that was a glance into the secret halls in Renton, WA,... not unlike the column he has sustained so brilliantly over hundreds of Mondays here. My half, though, you might not recognize from any of my later theoretical, technological, or strategic punditry on the **Magic** Internet. Rather, it was about the language and culture of **Magic**, stories from the Pro Tour, how if people said "janitor" they might mean [Sanctum Custodian](https://web.archive.org/web/20130411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sanctum+Custodian), or how Patrick Chapin won a long game with [High Tide](https://web.archive.org/web/20130411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=High+Tide) despite having his combo pieces removed. Tiny inside jokes or jargon, little winks about what we love in living **Magic** from the other side.
+
+</div>
 
 Now, both Mark and I, in earlier years, attended lots more big events than we might be able to today... Mark was one half of some of the most entertaining Pro Tour Top 8 booth commentary teams ever and I was what you might kindly call a Pro Tour "irregular"—almost every appearance I made at the big show I had to earn the hard way.
 

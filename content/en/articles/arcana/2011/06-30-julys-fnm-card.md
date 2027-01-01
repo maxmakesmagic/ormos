@@ -76,7 +76,11 @@ render_recovery:
   - Stoneforge Mystic
   occurrences: 2
 ---
+<div class="drop-cap">
+
 It's Thursday, which means that tomorrow is Friday. And *that* means that tomorrow night is [Friday Night **Magic**](/en/articles/event-coverage/undated/friday-night-magic-6)! And since Friday is the first day of July, there's a new card being given out at FNM. Check it!
+
+</div>
 
 ![Jace's Ingenuity](https://i.ormos.uk/f7/97/f79778adc314f3c7102534a3d8ab2d8ede6f3806dfe6fa39f1370c42c684a362.jpg "Jace's Ingenuity") 
 

@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 023a5a6ddf32160e62316877b498649d348c43ad2a170b08c7dd8c2cf42a3f0b
 ---
+<div class="drop-cap">
+
 This Limited format is defined, in many ways, by mana Myr, such as [Iron Myr](https://web.archive.org/web/20101123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iron+Myr). In addition to providing acceleration and a warm body (which can sometimes wield Equipment to become a particularly fearsome threat), they also count towards metalcraft. This can be huge—allowing you to turn your [Chrome Steed](https://web.archive.org/web/20101123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Steed)s into 4/4s and your [Vedalken Certarch](https://web.archive.org/web/20101123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Certarch)es from vanilla 1/1s into free [Icy Manipulator](https://web.archive.org/web/20101123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icy+Manipulator)s.
+
+</div>
 
 Cards like [Embersmith](https://web.archive.org/web/20101123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Embersmith), [Arc Trail](https://web.archive.org/web/20101123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc+Trail), and [Contagion Clasp](https://web.archive.org/web/20101123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contagion+Clasp) are amazing in *Scars of Mirrodin* Limited in large part because of how many mana Myr tend to make their way into people's decks.
 

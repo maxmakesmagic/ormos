@@ -60,7 +60,11 @@ archive_source:
   sha256: f1f908fb96f2cae51e6fac72fe7fafe487e9f0571faf40a7e9ef336cf590882b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to another edition of [Sketches](https://web.archive.org/web/20051012000000/http://archive.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:)! Today we take a look behind the scenes of the creation of that enormous 15-mana trampler from *Ravnica: City of Guilds*, **[Autochthon Wurm](https://web.archive.org/web/20051012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Autochthon+Wurm)**. But first, some background on the artist, Michael Phillippi.
+
+</div>
 
 [![Light of Sanction](https://i.ormos.uk/8c/47/8c47e74a5f18d6b545c0ee020db5f2b35477029d797f1c1c4d47c282393fd409.jpg)](https://web.archive.org/web/20051012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Light%2Bof%2BSanction)
 

@@ -81,7 +81,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/f0/93/f093509e9b42b5c1d8512f3452cb61e85ddaef477c4be61549ba813e987513c7.jpg)
 
+<div class="drop-cap">
+
 Thanks for tuning in this week. I hope you enjoyed the article!
+
+</div>
 
   
 

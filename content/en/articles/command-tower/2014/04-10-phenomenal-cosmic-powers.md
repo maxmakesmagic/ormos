@@ -92,8 +92,12 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 We're finally here.  
   
+
+</div>
 
 ![](https://i.ormos.uk/87/89/8789b3cb4f4cb29a79c862eec05b06f155684b6eb155dfe5deb1d99d413f7e94.jpg)
 

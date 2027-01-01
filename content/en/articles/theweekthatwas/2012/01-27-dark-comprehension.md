@@ -90,7 +90,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 There is no better feeling than having the entirety of a new set virtually laid out in front of you and trying to get a feel for what cards will fit into what formats. I don't generally play Eternal formats and rarely Cube, but other than that I have spent the last week or so thinking about how these new cards will fit into my existing Draft strategies; what new strategies they will open up; and what Block, Standard, and Modern implications these cards will have in the coming months. Along with the forty- and sixty-card implications, I also think about what handful of cards I want to add to my [Momir Vig, Simic Visionary](https://web.archive.org/web/20120127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Momir+Vig%2C+Simic+Visionary) Commander deck and what cards I have to be wary of around the table.
+
+</div>
 
 I am going to be headed to a local game store—New World Manga in Livingston, NJ—this weekend for my first chance to play with the cards. I played there for my first experience with *Innistrad* Sealed Deck and did very well with a super-aggressive red-white deck that curved from cheap creatures into efficient removal. We have seen that aggressive white approach win many byes over the past few months of Limited Grand Prix, but without six packs of *Innistrad* will there be enough creatures to fill out the roster?
 

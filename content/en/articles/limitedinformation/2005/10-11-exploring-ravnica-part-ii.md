@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 After tackling two of the guilds in last week's article it only makes sense to follow up with the remaining two this week. [Last week](/en/articles/limitedinformation/2005/10-04-exploring-ravnica) I tackled Selesnya and Boros, which leaves Golgari and Dimir for this week.
+
+</div>
 
 Just as Boros and Selesnya get to share the white cards in the set the black cards get split between the two remaining guilds. As black contains most of the removal spells in the set there are a lot of cards these two guilds fight over. Luckily both guilds try to win in different ways and so there are differences in the cards they look for. 
 

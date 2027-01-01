@@ -234,7 +234,11 @@ render_recovery:
   - Stab Wound
   occurrences: 261
 ---
+<div class="drop-cap">
+
 If you're interested in a unique infinite-combo deck that's also built on a budget, then you've come to the right place. 
+
+</div>
 
 Budget weeks here on ReConstructed are always some of my favorite weeks to write. First of all, when you all are on a budget, it always generates some cool ideas. And then, secondly, the budget restriction on me when revising forces me to dabble into some unique choices. As Mark Rosewater always says, restrictions breed creativity!
 

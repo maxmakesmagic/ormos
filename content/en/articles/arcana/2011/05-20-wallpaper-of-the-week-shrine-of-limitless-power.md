@@ -71,7 +71,11 @@ archive_source:
   sha256: 44a83294f3bdbcfbcec95f270482a2830ca118b1592acf60888c408ba8f46663
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Min Yum's mighty statue of Karn: [Shrine of Limitless Power](https://web.archive.org/web/20110520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrine+of+Limitless+Power) from *New Phyrexia*. Enjoy.
+
+</div>
 
 <div class="archive-wallpaper">
   <figure>

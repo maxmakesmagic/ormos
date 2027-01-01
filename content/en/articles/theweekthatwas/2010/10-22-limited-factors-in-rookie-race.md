@@ -91,7 +91,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/f4/74/f474240a8b13828eed4201f3cb634876db1d4b70c0d6d13fd4ff0a6b67224dca.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Christian Calcano</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 I have known Christian Calcano for the bulk of his **Magic** playing career going back to when he made the transition from the side of Neutral Ground where people were playing "those other card games" to the Friday Night Magic half of the room. It has been about six years since he started playing and despite making the Top 8 of his very first Pro Tour Qualifier (back in the *Champions* Rochester Draft Top 8 era), it was just this season in San Juan that he finally got to play on the Pro Tour.
+
+</div>
 
 He has posted some solid results, getting within shooting distance of the Top 8 for both [Grand Prix–Gothenburg](/en/events/2010/gpgot10/the-tezzerator-dominates-gothenburg) and [Pro Tour–Amsterdam](/en/events/2010/ptams10/rietzl-sweeps-to-victory-in-amsterdam), and has thrust himself into the Rookie of the Year race despite only starting his season at the second Pro Tour of the year. With 14 points he is tied for 6th place and preparing to log some airline miles to hit as many Grand Prix as possible, lock down his invite for Worlds, and chase down the only title you can win only once. 
 

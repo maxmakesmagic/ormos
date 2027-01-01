@@ -80,7 +80,11 @@ Kelly Digges
  Daily MTG Editor  
 **magicthegathering.com**
 
+<div class="drop-cap">
+
 In this **Magic** variant, players take the roles of dueling planeswalkers exploring a newly discovered continent. Because they don't know the lay of the land, they summon creatures to scout out the terrain before they can tap it for mana. 
+
+</div>
 
 Players of Frontier **Magic** will find they already know most of the rules; you'll cast spells, tap creatures, and try to reduce your opponent to 0 life just like in the regular **Magic** game. But there are two big changes to the **Magic** game you're familiar with: Your creatures move around a board composed of land cards, and those land cards take the place of the ones in your deck. 
 

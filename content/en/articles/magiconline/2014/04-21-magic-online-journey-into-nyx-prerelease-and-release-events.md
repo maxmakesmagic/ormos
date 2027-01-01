@@ -81,7 +81,11 @@ All times are PDT (for UTC, add 7 hours)
 
 Rival the Gods! 
 
+<div class="drop-cap">
+
 Theros has become a battlefield. The gods have sent their forces against the mortals to punish the hubris of a few. But the mortals have risen up in defiance, and the time has come when you will be tested against a god. 
+
+</div>
 
 [*Journey into Nyx*](https://web.archive.org/web/20140416041816/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/journeyintonyx/productinfo) Prerelease Events begin Friday, May 9. The set officially goes on sale in **Magic Online** and Release Events begin on Monday, May 12. 
 

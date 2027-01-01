@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpcal13/closing.jpg)
 
+<div class="drop-cap">
+
 So, apparently Jund is a thing.
+
+</div>
 
 With nearly one out of every six players slinging some powerful Red, Green and Black spells, it's not terribly surprising to see the midrange deck clogging the top of the standings. But when four out of the five undefeated players come to battle with [Olivia Voldaren](https://web.archive.org/web/20130728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Olivia+Voldaren) and [Scavenging Ooze](https://web.archive.org/web/20130728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze) at their side, you know they've hit on something strong.
 

@@ -86,7 +86,11 @@ render_recovery: []
 ---
 <table><tbody><tr><td><p><b>What is Oracle?</b></p>&#10;							<p><b>Magic</b> is a game made up of over 9,000 interchangeable pieces—the cards. Over the years, we've felt the need to update the wordings of older cards, because we've introduced a new keyword, or a card was printed with a mistake, or we have a clearer wording for what a card does, etc. Rather than sneak into your room at night and change your cards with a magic marker, we keep a database of the &quot;modern wordings&quot; (what the cards would say if we printed them today) of every tournament-legal card ever printed. These wordings are considered the official wordings of the cards and accurately reflect their functions.</p>&#10;							<p>You can access a card's Oracle wording by looking it up in <a href="https://web.archive.org/web/20070829000000/http://ww2.wizards.com/gatherer/index.aspx?">Gatherer</a>.</p>&#10;						</td></tr></tbody></table>
 
+<div class="drop-cap">
+
 As we announced on the web site, there will be a special Oracle update in advance of the release of the *Masters Edition* set on **Magic Online**. This update will take effect on Friday, September 7. This document details the functional changes that will be included in this update. There will also be some minor, nonfunctional changes to make *Masters Edition* cards simpler or bring them in line with more modern templates.
+
+</div>
 
 Oracle changes usually incur a wave of emails and message board posts pointing out the places where I contradicted myself, or violated our own stated policies, or the like. While we do have policies, updating Oracle is done on a case-by-case basis, and it's all judgment calls. What matters most for a card is different on different cards. Some things we consider:
 

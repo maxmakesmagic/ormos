@@ -71,7 +71,11 @@ archive_source:
   sha256: 7a212f929984fcfa2f4f599c7cc9423294363dcab838199d0334dc586cd6b179
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let's take a look at one of the promos revealed yesterday, Pain Seer. Here's a look at the normal version you can get out of a booster pack and the Game Day promo you can earn at the event.
+
+</div>
 
 <table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/53/ad/53ad43d1ec797c353e34d198f7ed2cfd6b46892d03fe127404e76e96a3a8d839.jpg"></div>&#10;			</td>&#10;			<td>&#10;			<div><img src="https://i.ormos.uk/03/24/03249ed34739e4e754eb9111a2b3c2573333eb3cdea32b86bd4ab5d72426b209.jpg"></div>&#10;			</td>&#10;		</tr></tbody></table>
 

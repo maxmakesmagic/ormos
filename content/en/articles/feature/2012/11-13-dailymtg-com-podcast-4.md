@@ -60,7 +60,11 @@ archive_source:
   sha256: 52c6b53687c9ad9aaa2830c90d866d079ab031e0297f695f53d098a81860dcb5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This is the biweekly audio podcast for DailyMTG.com. Intro music by Bern Menth.
+
+</div>
 
 [**Episode 4 - "Unlimited Resources"**](https://media.ormos.uk/86/d4/86d4fb7e328f0fa2af22d433b05d9592bad7578872a8ea154e5c8ae843c41e55.mp3): *(51:34)* This episode’s guest is Ryan Spain, who, along with Tifa, Mike, and Trick discuss **Magic Online** and Ryan’s role with it as well as the Wide Beta which is underway. Along with **Magic Online** the discussion turns to *Return to Ravnica* and to Ryan’s favorite format: Draft. (24 MB)  
   

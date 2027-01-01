@@ -67,7 +67,11 @@ render_recovery:
   - Eternal Witness
   occurrences: 42
 ---
+<div class="drop-cap">
+
 With all due respect for the American players in this Top 8, this is the Quarterfinal that tells the tale of the tournament. Two major Japanese powerhouses - soon to team-up on P.S.2 for the Team Pro Tour according to Ted "Pro Tour Trivia King" Knutson - crossed the Pacific and stomped through the Swiss before going head to head in this Quarterfinals. We could NOT pick a different match (Although the Lebedowicz-Glavin was tempting). Just don't expect any funny quotes, my Japanese is sadly nonexistent.
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/d1/00/d100ae1e8f8de434f9bf2d4c68dbd48706be12f6de87dbbde7038a409d969c05.jpg"></div><div><i>Oiso &amp; Morita, Japan's Double Menace.</i></div></td></tr></tbody></table>
 

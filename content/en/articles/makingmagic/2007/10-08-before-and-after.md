@@ -200,7 +200,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to Tribal Week! The theme? The card type? All of the above. Yes, this week's about everything, and I mean everything, tribal. That said, let's talk about *Lorwyn*. The release of a new set is always an exciting time for players. It's also an exciting time for designers but for slightly different reasons. You all want to see what we've done, while we want to see what you think of what we've done. For *Lorwyn* this has been an interesting experience. Today I'm going to walk you through some of my thoughts about all of your thoughts. (If you ever wondered how an internet article differs from a magazine article, here's a shining example.)
+
+</div>
 
 ![Lash_Out](https://i.ormos.uk/5a/22/5a22c3cddaf58a2af0966c495d2ce30e27f1d15a78fbaa313cad307ba6337111.jpg)
 

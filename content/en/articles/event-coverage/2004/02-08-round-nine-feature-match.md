@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![What extra half chin are you referring to?](https://i.ormos.uk/f3/78/f37842f3db5096bfbbaa5ebba8fc3c3470a312df82b785c6d06e75f15d941652.jpg)
 
+<div class="drop-cap">
+
 Alex Alepin was not happy with how his deck turned out. He had many solid black-green cards but was worried about getting run over. "I was looking for Myr and I just did not get them. My deck is kind of slow."
+
+</div>
 
 He was also concerned about his first pick [Skeleton Shard](https://web.archive.org/web/20040208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skeleton+Shard). "I probably did not get enough guys to make this good. It was either Shard or [Domineer](https://web.archive.org/web/20040208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domineer) and I don't like to be blue."
 

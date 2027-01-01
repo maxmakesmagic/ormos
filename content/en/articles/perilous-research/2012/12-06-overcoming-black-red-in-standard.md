@@ -173,7 +173,11 @@ render_recovery:
   - Tragic Slip
   occurrences: 214
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research, DailyMTG.com's exclusive **Magic Online** column. Today, we're going to discuss the ubiquitous Black-Red deck in an attempt to find its weaknesses. When *Return to Ravnica* first entered the fray of Standard, we saw a flurry of aggressive Zombie decks gain footing as the deck to beat. Midrange Jund decks quickly put those decks in their place. Out of those ashes rose three-, four-, and five-color Unburial Rites decks that abused Angel of Serenity. These reanimation strategies quickly found themselves outmatched by Bant Control and four- and five-color control brews with many Planeswalkers. These hard control decks remained top dog for a few weeks until Adam Prosak and Gerry Thompson introduced the world to White-Blue Flash, a deck that performed exceptionally well against Bant Control in its original state. And so began the era of Black-Red Midrange. Almost identical versions of Black-Red won both [Grand Prix Charleston](/en/events/2012/gpcha12/bolding-thunders-to-victory-in-charleston) and [Grand Prix San Antonio](/en/events/2012/gpsan12/lytles-zombies-big-in-texas). 
+
+</div>
 
 ![](https://i.ormos.uk/7e/15/7e157b706a6bcaf4e150f3bfa8bd57ddbcab87295189afe4b66570eed7cf45da.jpg)
 

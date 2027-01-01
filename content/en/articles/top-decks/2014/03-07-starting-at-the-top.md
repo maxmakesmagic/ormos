@@ -74,7 +74,11 @@ render_recovery:
   - Decklist
   occurrences: 7
 ---
+<div class="drop-cap">
+
 Now that Standard is in full swing, there's no better time to live up to the Top Decks name and look at what's currently on top. Some clear frontrunners have emerged, and by looking at them, we can figure out what to play, what you need to beat, and what are interesting modifications to these proven powerhouses.
+
+</div>
 
 [Grand Prix Melbourne's Top 8](https://web.archive.org/web/20140307000000/https://magic.wizards.com/en/events/coverage/nam-annihilates-melbourne) actually showcases perfectly all the decks I want to talk about today, and that's not just because those are the decks that made Top 8. The Standard standouts right now are Red-Green-based Monsters decks, White-Blue-based Control decks, Mono-Blue Devotion, and Mono-Black-based decks. GP Melbourne just happens to have a Top 8 made up of representatives from all those categories, which is convenient. 
 

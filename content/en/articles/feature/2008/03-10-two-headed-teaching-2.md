@@ -331,7 +331,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Show of hands: how many of you have ever taught someone to play **Magic**?
+
+</div>
 
 I'm guessing most of you raised your hand (or would have, if you played along when internet writers tell you to do silly physical things like raise your hand). After all, **Magic** is fun, and at some point most of us have shared the game with a friend, family member, or significant other.
 

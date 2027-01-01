@@ -118,7 +118,11 @@ render_recovery:
 ---
 [![](https://i.ormos.uk/a7/30/a73034315d35d3a27dd1b414b7b2ea14250d83b623ce2e124d79721c4c057074.jpg)](/en/events/2009/worlds09/all-roads-lead-to-victory-for-coimbra-china)
 
+<div class="drop-cap">
+
 The 2009 **Magic** tournament year came to a close in Rome, with André Coimbra being crowned the World Champion, Bo Li, Wu Tong, and Zhiyang Zhang of China taking World Team Championship, and Yuuya Watanabe taking the Player of the Year title. The titles will be remembered forever, but what may get lost to time is how they got there. 
+
+</div>
 
 Worlds is easily the most grueling tournament to play in, with preparation required for three formats at a minimum. Those fortunate enough to represent their country in the team portion could have a fourth format to test for! This all culminates in four days of rigorous tournament play and eventually a winner. Surviving the tournament is a feat by itself; walking out on top is a monument not only to skill, but also to endurance. 
 

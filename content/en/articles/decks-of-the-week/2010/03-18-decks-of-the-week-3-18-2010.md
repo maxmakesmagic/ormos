@@ -67,7 +67,11 @@ archive_source:
   sha256: 84324eead61974b3534108c28d975b8b7dcf72a560ef7e62e854a9b8ba54778b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Formats continue to evolve as deck builders around the world work *Worldwake* into their plans. This week we showcase every Day 2 Standard deck from Grand Prix–Kuala Lumpur along with a few new Game Day locations. But that's not the only format we have covered here—the Extended PTQ season for San Juan has three weeks left, including six **Magic Online** qualifiers. One of those happens to be [today at 5 p.m. PT](https://web.archive.org/web/20100318000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/events/ptqmtgo/sanjuan10), so comb through the lists from previous PTQs and **Magic Online** events and find the right deck for you! 
+
+</div>
 
 *   **Grand Prix–Kuala Lumpur (Standard)**
 

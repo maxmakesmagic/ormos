@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: bd1deb0599c9db7f6234a1ada917826f6995e96342ed840f7f4a730b69c3b917
 ---
+<div class="drop-cap">
+
 A friend of mine recently did his first ever *Rise of the Eldrazi* Draft on **MagicOnline**, he had drafted a pretty solid white-black deck with a lot of good creatures and some great removal spells. If his opponents' decks came out slow, or stumbled even a little bit, he would be more than ready to take over the game with his abundant supply of removal spells and big creatures. His first round opponent played a turn two [Kiln Fiend](https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiln+Fiend) on the play. My friend cast a [Knight of Cliffhaven](https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+Cliffhaven) and passed the turn looking at a hand with [Cadaver Imp](https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cadaver+Imp), [Bala Ged Scorpion](https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bala+Ged+Scorpion), [Consuming Vapors](https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consuming+Vapors), [Corpsehatch](https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corpsehatch) and a couple of lands. He was feeling pretty good about his chances ...
+
+</div>
 
 ![](https://i.ormos.uk/50/fe/50fef9a974fe01a31ec7196b4d8beb0dedb2dcdd25c9f3204a1bdbe4626e5730.jpg)  
 

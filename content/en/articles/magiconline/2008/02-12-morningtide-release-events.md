@@ -62,7 +62,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 On Monday, March 3rd at 9:00 am PST, *Morningtide* goes on sale in the Magic Online store.
+
+</div>
 
 NOTE: *Morningtide* becomes legal in ALL Constructed formats the day it goes on sale (March 3). All casual rooms, constructed queues, and Premier Events will use *Morningtide* starting on March 3.
 

@@ -249,7 +249,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Writing a weekly column is a pretty daunting task. Sometimes I like to think of my column as a hungry monster that I have to constantly feed (with words, hmm... a Lexivore). What always fascinates me is how from week to week I find inspiration from different sources. This week’s column was inspired by the article thread on someone else’s column. On July 4th, in [Latest Developments](/en/articles/latestdevelopments), Devin Low had a column entitled [When Mana Symbols Attack](/en/articles/latestdevelopments/2008/07-04-when-mana-symbols-attack), where he previewed *Eventide*‘s first chroma card, Light from Within. The seventh post in the thread was by Pegaweb (whose name might be familiar if you ever spent time reading the mammoth [Great Designer Search thread](http://forums.gleemax.com/showthread.php?t=690286m)—currently the longest thread on the **magicthegathering.com** response forums), which said the following:
+
+</div>
 
 > Chroma should not be keyworded.
 > 

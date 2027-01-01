@@ -71,7 +71,11 @@ archive_source:
   sha256: 9ecc7cfd66e9411eea99439ec54153bcf06ebd35464921858998e7214f127e69
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The [*Worldwake* Product Section](https://web.archive.org/web/20100113000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/worldwake) is here! And something *new* has been added! In addition to all the usual goodies (a puzzle, a wallpaper, product information, a setting preview, and the **Orb of Insight**), there's an introduction to the mechanics you'll find in *Worldwake*! Look for it in the "Explore *Worldwake*" section.
+
+</div>
 
 And, of course, there's the Visual Spoiler, an archive of all preview cards that have been officially released. You might want to keep an eye on that one, because it's going to be updated frequently over the next two and a half weeks as we count down to the *Worldwake* Prerelease on January 30-31.
 

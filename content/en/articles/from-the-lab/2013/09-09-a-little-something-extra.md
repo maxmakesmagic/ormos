@@ -76,7 +76,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 It's always nice to get more than you bargained for. Sometimes it's that little something extra that makes everything worthwhile. My preview card for today does not give you a little something extra. In fact, it gives you a very big something extra. 
+
+</div>
 
 \>> Click to Show
 

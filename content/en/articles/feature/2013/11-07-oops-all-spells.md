@@ -68,7 +68,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 One of the reasons that Legacy is awesome is that there are multiple manaless or near-manaless decks that see play, with this being the newest one. Dredge is the most-played manaless deck, and one- or two-land [Goblin Charbelcher](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Charbelcher) makes the rounds as well, but Oops, All Spells! is definitely the coolest. With the release of *Gatecrash*, two specific cards provided enough incentive to play zero lands, and both are members of the Dimir guild.
+
+</div>
 
 ![Laboratory Maniac](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Laboratory+Maniac)
 

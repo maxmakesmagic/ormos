@@ -617,7 +617,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Welcome to Old Favo(u)rites Week! Whew. Finally, an opportunity to get nostalgic.
+
+</div>
 
 Contrary to what you or I might expect, I don't have to be on-theme this week. That duty (or privilege) fell to my Wednesday compatriot, Frank Karsten. I have no doubt that he is at present being both absurdly informative and ridiculously thematic. I, on the other hand, will be barely informative and my column will have only a tenuous connection to this week's theme.
 

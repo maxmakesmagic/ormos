@@ -68,7 +68,11 @@ archive_source:
   sha256: 0612f312182ccf94b8236fd014755dc875f0a4665c49d03555d69bc373b11587
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Scott M. Fischer's **[Telling Time](/en/articles/swimmingwithsharks/2005/09-08-blinkys-revenge)** from *Ravnica* (as previewed by Mike Flores on Thursday!).
+
+</div>
 
   
 

@@ -43,7 +43,11 @@ archive_source:
   sha256: 4701d5ce95dcdd39f8f9942186bdac6402130410c0744da534e67ee18a620e48
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In keeping with the style of my [Tooth or Scale feature](/en/events/2004/ptams04/ask-the-pros-2) from Pro Tour-Amsterdam, I've identified a new dilemma that has Pro Tour players split almost evenly. "Flesh or Spirit," or in other words: which would you take, [Rend Flesh](https://web.archive.org/web/20050128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rend+Flesh) or [Rend Spirit](https://web.archive.org/web/20050128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rend+Spirit)?
+
+</div>
 
 ![Rend Flesh](https://i.ormos.uk/95/af/95afc3a8ef0eb22c3ffdb4aa7a852c3f74c3d07a3dec817ab176d29c08b7b92b.jpg)
 

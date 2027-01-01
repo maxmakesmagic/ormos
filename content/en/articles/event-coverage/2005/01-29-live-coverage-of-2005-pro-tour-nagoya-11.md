@@ -43,7 +43,11 @@ archive_source:
   sha256: 44e20a8fcb65da62dc5eba0570067d0e81c223d81c21a2416e8b5088dbeebdd7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 With the Anton Jonsson-Masashiro Kuroda and Frank Karsten-Terry Sho matchups casting long shadows across the quarterfinals, the other two showdowns didn't disappoint. ![](https://i.ormos.uk/0e/5c/0e5c9452ea2aa7f08d98a1e58f7ac91f127515c0a7ec6b7d98e0d87873a58c7d.jpg)*Evans, left, and Harkonen faced off in the quarterfinals.*
+
+</div>
 
 The other side of the bracket pitted Shu Komuro against Vasilis Fatouros while Murray Evans would be looking to take out Jarno Harkonen. As the various matches prepared to play, Harkonen informed me with a laugh that his preparation for this event hadn't exactly been comprehensive. After a two-year break from the game he came back and played a ton of Magic Online for three days leading up to Grand Prix-Helsinki. For this event, he got in a full seven days of practice -- by just about any pro standards that's a phenomenally low amount of drafting to prep for a PT.
 

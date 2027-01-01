@@ -71,7 +71,11 @@ archive_source:
   sha256: bfc4736f024ff9a1d5387db4ab499d1a62296642bf016cef03cbd1dbe247df28
 render_recovery: []
 ---
+<div class="drop-cap">
+
 [*Duel Decks: Elves vs. Goblins*](https://web.archive.org/web/20071113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/expansion/elvesvsgoblins) releases **this Friday, November 16th**. It's got new alternate-art versions of [Ambush Commander](https://web.archive.org/web/20071113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ambush+Commander) and [Siege-Gang Commander](https://web.archive.org/web/20071113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege-Gang+Commander) to go along with their new, pleasantly foily forms:
+
+</div>
 
 ![](https://i.ormos.uk/92/bb/92bb0b2c74f5184ea72f291321940a6d795d6247fcf89234fa91c33a757dd536.jpg)
 

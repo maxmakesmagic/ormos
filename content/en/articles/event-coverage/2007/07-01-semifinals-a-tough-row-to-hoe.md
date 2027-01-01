@@ -43,7 +43,11 @@ archive_source:
   sha256: ceb297651bb9f23ffd75c0ddfdc1ca8f5cba4b0ed2794f44df0f17695926f2a6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The other half of Sunday's American dream are three-time PT Top 8er Eugene "Eugenius" Harvey and his longtime TOGIT teammate John Fiorillo. Lately, however, Harvey's responsibilities away from the game have been keeping him from events, and he has suffered mediocre results in those he does make. Fiorillo has been ratcheting up his game, and this Sunday appearance leapfrogs his previous best finish.
+
+</div>
 
 The Japanese duo of Kentaro Yamamoto and Yuuta Takahashi have been taking the hard road to the Pro Tour for a while now, dominating PTQ after PTQ, and now they have the breakout performance they've been looking for. With a little luck, they would walk away Champions.
 

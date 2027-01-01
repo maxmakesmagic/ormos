@@ -97,7 +97,11 @@ render_recovery: []
 > 
 > Renton, Wash. (April 25, 1995) -- Alongside Canada's inaugural National Magic: The Gathering(tm) tournament in Toronto this June, the world premier of cards from the next Magic expansion, Ice Age(tm), will sizzle. Wizards of the Coast, Inc., the publisher of the trading card phenomenon Magic, is holding its first-ever Ice Age sealed-deck tournament at the Canadian Comic and Card Spectacular, June 3-4. Ice Age is unique in being both a standard Magic expansion set and stand-alone game.
 
+<div class="drop-cap">
+
 I still remember seeing this post on the Usenet as anticipation about the first ever stand alone set for *Magic* loomed on the horizon. To this day, I regret not making the trip to Canadian Nationals to take part in what was an unprecedented event at the time. Not only was it the first ever prerelease tournament, but the term “prerelease” had not even been coined yet.
+
+</div>
 
 I have been thinking back on my missed opportunity to travel to Toronto as *Coldsnap* - the “lost” *Ice Age* expansion - is about to crest over the horizon line. As is the case each time a new set is released, my job is to convince you not to make the same mistake I made in 1995, and instead [get out there and play](https://web.archive.org/web/20060703000000/http://archive.wizards.com/Default.asp?x=mtgcom/prerelease/coldsnap)! Why should you stay home this weekend when you could travel back in time to your local tournament and the era of cumulative upkeep and snow-covered lands? I have not missed a prerelease since that very first opportunity, so I can promise you that I practice what I preach.
 

@@ -86,7 +86,11 @@ render_recovery: []
 
 *This article originally appeared on July 10 and July 17, 2002.*
 
+<div class="drop-cap">
+
 Here we are, smack in the middle of Cycle Week. Some weeks ago, I called up Aaron and asked him if I could do an abnormally long article about the cycles of **Magic**. Coincidently, he had been thinking about making a cycle theme week for MagicTheGathering.com. My call just expedited the process, and I'm thankful that we've gotten to this topic sooner than later. Why's that, you ask? I love cycles!
+
+</div>
 
 Go back and read [Mark's article](/en/articles/makingmagic/2002/07-08-zen-and-the-art-of-cycle-maintenance) from Monday about the aesthetics of cycles. There's just something really appealing about a set of five cards that have symmetry with one another. They are the cards that each of the colors share and compare, since each color has a variation on the theme. Indirectly you might argue whether [Serra Angel](https://web.archive.org/web/20021225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Angel), [Sengir Vampire](https://web.archive.org/web/20021225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sengir+Vampire), or [Shivan Dragon](https://web.archive.org/web/20021225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Dragon) is the most powerful, but directly you can compare the uses of [Perish](https://web.archive.org/web/20021225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perish) in *Sixth Edition* versus [Warthog](https://web.archive.org/web/20021225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warthog) (obviously [Perish](https://web.archive.org/web/20021225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perish) way out-powered [Warthog](https://web.archive.org/web/20021225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warthog). [What were they thinking?](/en/articles/makingmagic/2002/02-18-enemy-mine)).
 

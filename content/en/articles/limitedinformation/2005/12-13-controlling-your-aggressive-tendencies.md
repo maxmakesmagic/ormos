@@ -93,7 +93,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Wow. 
+
+</div>
 
 In the days leading up to [last Tuesday’s article](/en/articles/limitedinformation/2005/12-06-pt-atlanta-1996-continues) I was getting increasingly excited about the new draft machine that Wizards web dev Kevin Endo did such an amazing job developing for my article. And you guys did not disappoint. With 25 forum responses in the first half-hour, and almost 300 by noon Friday when this was submitted, it is second only to the 311 comments disputing Mark Rosewater’s suggestion that [Mike Long be nominated for the Hall of Fame](/en/articles/makingmagic/2005/06-20-decking-the-hall). I like to be #1 so if you haven’t done the draft walk-through yet, I highly suggest you try it out and then post your picks!
 

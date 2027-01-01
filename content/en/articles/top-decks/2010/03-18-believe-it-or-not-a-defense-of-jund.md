@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 7
 ---
+<div class="drop-cap">
+
 In my opinion, Jund is the least offensive boogeyman in the history of **Magic: The Gathering**.
+
+</div>
 
   
 ![](https://i.ormos.uk/4c/2e/4c2e72a28653dafa7a27f8737cd5ec0f80a15696726344c5488f9bb737cf64bb.jpg)  

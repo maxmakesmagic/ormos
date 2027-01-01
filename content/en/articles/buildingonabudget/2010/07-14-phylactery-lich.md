@@ -128,7 +128,11 @@ render_recovery:
   - Destructive Force
   occurrences: 189
 ---
+<div class="drop-cap">
+
 The new core set is ready to be released this next weekend. Like last year's core set, ***Magic** 2011* introduces a number of new and exciting cards alongside old favorites. I haven't had the pleasure of opening up a Titan yet, but I've had the misfortune of playing against one and I can assure you of their power levels. 
+
+</div>
 
  ![Grave Titan](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Grave%20Titan&options=) 
 

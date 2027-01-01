@@ -1767,7 +1767,11 @@ render_recovery:
   - Blackmail
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Following is your 2007 Regionals wrap-up. I am going to do a couple of new things differently this time, in part because we have a rich, if not perfect, amount of data and we can crunch the numbers to take some interesting looks at how the various decks performed. 
+
+</div>
 
 Let's start off with the Swimming with Sharks classic and apply our usual top-down analysis to the reported U.S. Regionals results. The format for Regionals this year was cut to the Top 8 for a single single-elimination round. After a grueling number of Swiss rounds (New Jersey was nine before the break), it all came down to one battle per man: winners go to the National Championships, losers... well... *lose*, go home with their tails tucked between their legs, relate bad beat stories to their friends all night during the depressing car rides home, &c. As usual, blue boxes indicate a qualification (that is a win in the round of eight) and white boxes indicate a Top 8 finish but no blue envelope (and no resultant blue box).
 

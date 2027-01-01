@@ -75,7 +75,11 @@ render_recovery:
   - Click here
   occurrences: 1
 ---
+<div class="drop-cap">
+
 This is Nils Hamm's Illness in the Ranks from *Gatecrash*.
+
+</div>
 
   
 

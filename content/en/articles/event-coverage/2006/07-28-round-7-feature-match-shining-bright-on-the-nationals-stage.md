@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ## Mike Patnik vs. Craig Krempels
 
+<div class="drop-cap">
+
 Mike Patnik, a former Team CMU prodigy who holds a 0-1 lifetime record against me in Prereleases, comes in 4-2, with Craig Krempels, former U.S. National Champ and TOGIT property through and through, at 5-1, so Day Two implications and a good night's sleep hang heavy in the air - especially for Patnik. If he wants to repeat his 2005 alternate-on-Team-USA performance, he'll have to negotiate the dangerous curves that are Krempelsville.
+
+</div>
 
 ### Game 1
 

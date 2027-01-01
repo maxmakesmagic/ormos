@@ -68,7 +68,11 @@ archive_source:
   sha256: c9ccc03ed8cb87e5b5dedc0fb3f57a61ef0a458af1dcbb92cb8984be7973c1ba
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Experience *Mercadian Masques* Block like never before! 
+
+</div>
 
 The *Mercadian Masques*, *Nemesis*, and *Prophecy* sets come to **Magic Online** on December 5, 2011, in the form of *Mercadian Masques* Block Booster Packs! Each *Mercadian Masques* Block booster pack contains 15 random cards (1 rare, 3 uncommon, 10 common, and 1 basic land) drawn from throughout the entire block. *Mercadian Masques* Block cards will become legal in ALL appropriate Legacy and Classic-based formats after the downtime on November 30. 
 

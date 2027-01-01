@@ -179,7 +179,11 @@ render_recovery:
 ---
 [![](https://i.ormos.uk/44/37/4437799b50577e7100a8fbc2a8c23043eb3538a3b306967642bcf7df74b62216.jpg)](/en/events/2009/ptkyo09/nassif-the-greater-power)
 
+<div class="drop-cap">
+
 There seems to be something magical about the first Pro Tour of the season. I missed [last year's kickoff event](/en/events/2008/ptkl08/the-magic-is-back), where Jon Finkel showed up and demolished the field, to a bout of pneumonia. This year I spent most of February fortifying myself with vitamins and various saline treatments to make sure I would not miss Kyoto. Needless to say, I was not disappointed. Matt Place and Randy Buehler both joked that Kyoto was the second best Pro Tour of all time—although they did not agree on the top slot. Both placed only their own wins from the late 90s—Matt's in Mainz and Randy's in Chicago—ahead of the called shot by Nassif. 
+
+</div>
 
 Of course after being confined in a metal tube for umpteen hours on the flight home I promptly collapsed into a puddle of NyQuil and DVRed episodes of *Lost*, *24*, and *Top Chef*. It was well worth it to have one of the best seats in the house for one of the most dramatic topdecks in the history of the game followed by the first individual title for one of the game's elite players: Gabriel Nassif. 
 

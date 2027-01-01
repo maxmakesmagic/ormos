@@ -80,7 +80,11 @@ archive_source:
   sha256: 03954844346a0a781824e6b03ad63c877a98bb63a620b5c998a319e8cb2b7484
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Today's *Ravnica* Preview card is, as the title claims, basically the awesomest card ever:
+
+</div>
 
 ![](https://i.ormos.uk/05/a9/05a9c5770a68eff659fb7577377f5e0d3123066db8ba440c2c409c63e6c6b69c.jpg)
 

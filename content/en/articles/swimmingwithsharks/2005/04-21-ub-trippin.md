@@ -750,7 +750,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The most difficult hurdle in tuning a good deck is without a doubt "getting the mana right." You might have your core idea down, you might iron out the last creature in the last slot of your deck, but sub-optimal mana decisions might not surface until you are deep into an actual tournament. 
+
+</div>
 
 For example, back at [Bob Maher's Pro Tour-Chicago](https://web.archive.org/web/20050421000000/http://www.wizards.com/sideboard/article.asp?x=PTCHICAGO9900/welcome), there was a Blue-green-white mid-range deck that played with just enough Plains (specifically Savannahs and Scrublands) to Tithe for two four times; what never came up until the tournament was that Demonic Consultation could screw up that precise math. After the first couple of turns of sequencing land normally, an ostensibly correct Demonic Consultation for Tithe might yield a library no longer capable of producing two Plains, and worse yet, a deck that still had Tithes in it..
 

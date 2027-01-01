@@ -1843,7 +1843,11 @@ render_recovery:
   - Trapmaker's Snare
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome back to the Draft Viewer! Today we've got another *Zendikar*-*Zendikar*-*Worldwake* draft from a Premier Event Top 8. Enjoy!
+
+</div>
 
   
   

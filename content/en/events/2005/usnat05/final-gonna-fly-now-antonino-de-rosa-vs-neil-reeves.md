@@ -72,7 +72,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 In recent years, Neil Reeves has made U.S. Nationals his personal playground, finishing 5th in 2003, and then 14th in 2004 after getting a game loss in the final round for a deck registration error. But none of those before storming into the Top 8 once again this year on the back of his extremely well-tuned Monoblue Control deck and an excellent draft performance. Even if Neil hasn't been playing the game as much recently, he always seems to raise his game at U.S. Nats, and for the first time finds himself in the finals of what was once hailed as the "World's Toughest **Magic** Tournament."
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/27/f9/27f9b4f2457328bf00acee53504919b098bc42b8270ffc78d4bfa594338f9435.jpg"><br><i>A thick crowd gathered around the Feature Match pit for the final.</i></td></tr></tbody></table>
 

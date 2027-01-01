@@ -80,7 +80,11 @@ archive_source:
   sha256: 4bf532744e72a3fbc2ede72bc71f85605ea2e94ca77079decbddf433dbdadead
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As we discovered in "[Digging Into The Conclave](/en/articles/savortheflavor/2005/10-05-digging-into-the-conclave)", the Selesnyans throw us a little color pie curveball with their not-so-Green-White message of cult-like. The Golgari are not so shifty. They take their piece of color pie and happily gobble it up sans whipped cream or utensils. Green and Black overlap nicely in the cycle of life and death, and this is the playground of the Golgari. While the Selesnya use their Green to grow "more," the Golgari use it to grow "back." (We'll have to wait ‘til Guildpact and Dissension to see the Simic grow "different" and the Gruul grow "angry.") The Golgari take the life cycle that is so perfectly green and twist it to a deeper shade. A pensive Golgari might wonder, "If life and death are natural, what difference should it make which comes first?" The wheel keeps turning, from life to death, or from death to life. Of course, it's not so natural that they control which way the wheel turns. They may have Green thumbs, but it's their Black hearts that make their gardens so…interesting 
+
+</div>
 
 ![](https://i.ormos.uk/98/95/9895c753c7c8922db4427280e59c110d1e814225c602fa5f6f16c306cac1351f.jpg)
 

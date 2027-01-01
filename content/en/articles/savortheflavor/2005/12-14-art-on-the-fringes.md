@@ -95,7 +95,11 @@ render_recovery:
   - email 'em to me
   occurrences: 1
 ---
+<div class="drop-cap">
+
 There has been talk both inside and outside the walls of Wizards about the perceived homogenization of **Magic** art. I cannot speak for the opinions of others, but I can let you know what my position is on the whole thing. In my humble opinion, it's not as bad as the rabble rousers would have you think, but it is not as good as it could be. I do absolutely believe that a no-holds barred approach would be a bad idea. It would prohibit us from digging deeply into any flavor concepts, like *Ravnica's* guilds, for example. But on the flip side, I think our Camel Clutch on the art can be loosened and still maintain the control that we need for worldbuilding.
+
+</div>
 
 I decided the other day to do a little educational trip through the halls of recent **Magic** art. I was not looking to see if the art showed a sameness that was tangible. This I already know to be true, because it is in some ways meant to be that way. I am not qualified to give you a primer on why a successful brand needs a cohesive and recognizable look, but I can tell you that I believe it to be true. Instead, my little trip down recent memory lane was to try and identify the edges of our art boundaries. I wanted to see what does qualify as **Magic** art (anything we currently print is considered fair game) but does not necessarily fall into the standard fantasy art category that some people think **Magic** has been limited to. I have to say I was very happy with what I found. This is when I decided to show some of my findings to the TTM faithful.
 

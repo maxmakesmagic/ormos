@@ -76,7 +76,11 @@ archive_source:
   sha256: 2dac33e9a47d8ba5ed89a41a2a7c56f9d29c4e7cfda2e7e83afd37960425aace
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Theme weeks are a special little animal. Every once and a while, Scott Johns sends out an edict to his galley of writers and we work hard to make him happy. “Cycling!” he cries out, or “Flying!” Of course, every now and again, we try to sneak something past him. Brian David-Marshall's clever use of Spiders for flying is my favorite one, but it's a time honored tradition to stage these little rebellions and say, wide-eyed, “Oh, but I thought that would count!”
+
+</div>
 
 Well, okay, most of that happened before Scott joined the site, but the point stands. This week Scott yelled out something a little different than in previous times. “*Mirrodin's* Hidden Gems!” At first, I looked at the artwork for various cards, trying to figure out if I wanted to use any pictures that had gems hidden in the background. Then, I started thinking in earnest about the cards that I might want to use. Unfortunately, all of my fellow writers got dibs on them before I could figure out what I wanted to write about. Finally, I looked at the *Mirrodin* card list again. One card jumped out at me.
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: 4cfeec8ed38e8f9c7a8ff7f62117f721e3939d9cea424bf4803b8b9ff898ec93
 render_recovery: []
 ---
+<div class="drop-cap">
+
 By way of introduction:
+
+</div>
 
 *   The [*Fifth Dawn* flavor article](https://web.archive.org/web/20051010000000/https://magic.wizards.com/en/articles/archive/perspectives-writing-grunt-2004-06-07)
 *   The [*Champions of Kamigawa* flavor article](/en/articles/feature/2004/10-04-land-of-ten-thousand-legends)

@@ -82,7 +82,11 @@ render_recovery: []
 
 *This article originally appeared on October 11, 2002.*
 
+<div class="drop-cap">
+
 So there we were, playing five-player, free-for-all **Magic** with tribal-themed *Onslaught* decks. Mike Donais and I had gradually formed an alliance over the course of the game and things had pretty much boiled down to three against two. The two of us had each gotten solid draws, me with my Cleric deck and him with his Goblins, so it was ok that we were on the smaller “team.” It didn’t hurt that Donais is a master politician and he’d been setting them up the whole time.
+
+</div>
 
 You see, he’d snuck a seemingly innocuous Goblin onto the table pretty early in the game and it just sat there, looking innocent (well, as innocent as a goblin can look) and doing nothing. Heck, that thing doesn’t even untap, how much trouble could it really cause?
 

@@ -65,7 +65,11 @@ render_recovery: []
 
 [Team France vs. Team Hungary (Unified Standard)](/en/events/2013/wmc13/finals-return-to-glory)
 
+<div class="drop-cap">
+
 One of the big surprises of the tournament was Team Iceland. Despite having only 12 lifetime Pro Points between them and coming from a relatively small country with only 300,000 inhabitants, they carved a path through the tournament this weekend, making it all the way to the semifinals.
+
+</div>
 
 Standing in Iceland's way is Team France, championed by Pro Tour Hall of Famer Raphaël Lévy, one of the game's longtime greats. To illustrate the difference in experience between the two teams: Raphaël Lévy alone has more than forty-five times as many lifetime Pro Points as the four members of Team Iceland combined. So, if **Magic** cards would work in real life and you could use [Progenitor Mimic](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Progenitor+Mimic) to make 44 copies of every Icelandic team member, then even that gigantic group of 190 Icelandic players would lose against Raphaël Lévy on lifetime Pro Points.
 

@@ -192,7 +192,11 @@ render_recovery:
   - here
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It has been a crazy week. There is a lot of stuff to cover in the wake of [Pro Tour–Amsterdam](/en/events/2010/ptams10/rietzl-sweeps-to-victory-in-amsterdam) and on the cusp of Grand Prix–Portland. Not to mention the fact that we are smack dab in the middle of *Scars of Mirrodin* previews and I just happen to have a card to show you. 
+
+</div>
 
 [![](https://i.ormos.uk/d4/2a/d42af8f8f659ce2c6ae9baab717608bc09dbf57efbdfa200d77da3912eee625e.jpg)](/en/events/2010/ptams10/rietzl-sweeps-to-victory-in-amsterdam)
 

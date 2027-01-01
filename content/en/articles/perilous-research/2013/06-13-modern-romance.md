@@ -285,7 +285,11 @@ render_recovery:
   - Sin Collector
   occurrences: 374
 ---
+<div class="drop-cap">
+
 Hello and welcome to the latest installment of Perilous Research, DailyMTG.com's exclusive **Magic Online** column. We've spent the last few weeks talking about [Block Constructed](/en/articles/perilous-research/2013/05-30-the-dust-settles) and [Standard](/en/articles/perilous-research/2013/06-06-freaks-oddities-and-innovations). Today, I'd like to discuss the state of the Modern format. [Grand Prix Kansas City](/en/events/2013/kansascity13/grand-prix-kansas-city-event-information) is only a few weeks away and it has been well over a month since we've analyzed the state of the metagame. I'm going to take a look at the Modern decks that have been performing well on **Magic Online** in the wake of Sam Pardee's [Grand Prix Portland](/en/events/2013/gppor13/its-pardee-time) victory with Birthing Pod. 
+
+</div>
 
 Modern has the most diverse tier one of any format. At any given moment, there are as many as ten different archetypes posting multiple undefeated records in Daily Events or Top 8ing Premier Events. Let's jump right into some decklists!
 

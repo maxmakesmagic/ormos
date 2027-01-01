@@ -71,7 +71,11 @@ render_recovery:
 ---
 ### Fire, Wherefore Art Thou?
 
+<div class="drop-cap">
+
 This week was the first time I've been tapped as an “in-theme” columnist. As a theme, “Fire Week” is pretty wide open (which Scott Johns really stressed with us). [Anthony Alongi](https://web.archive.org/web/20050602000000/https://magic.wizards.com/en/articles/archive/serious-fun/you%E2%80%99re-fired-2005-06-01) quickly called dibs on Trumpism “You're fired!” so I wracked my brain for a suitable thematic element to include in the chronicles of my journey here on ***Magic** Online*. My first thought was to try and contact Dan Paskins, he who has inherited Dave Price's old mantle of Red Mage Extraordinaire. I was curious whether Dan might play MTGO, and if he did, what heinous red decks had he concocted for the various online formats? I've never had the pleasure of exchanging emails with Dan, but I thought I knew someone who could hook me up. Unfortunately, the person I sent the email to (he who shall remain nameless but may or may not also be featured on this site today) never bothered to reply to me. *\*shakes fist\**
+
+</div>
 
 So Dan, if you're listening—I tried to slip you in on Fire Week, my man! Sorry it didn't work out as planned.
 

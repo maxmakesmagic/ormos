@@ -65,7 +65,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Last weekend, Mark Rosewater, Mark Purvis, Jenna Helland, and Dave Guskin presented the **Magic** panel at San Diego Comic-Con (SDCC) and Aaron Forsythe did the same at PAX Australia. Both panels covered the same information, but provided a few different preview cards. Enough words, here is the video from SDCC! 
+
+</div>
 
   
 

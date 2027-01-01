@@ -68,7 +68,11 @@ archive_source:
   sha256: 92f67a7c8a3d5deea183fd027b1ab27caf12c32edbc92d30f5b3e102e965d63a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The results are in from the first week of voting! You'll find out the artist results in just a couple weeks once the sketches are in and you get to start picking your favorites. In the meantime, we've got the results from the first basic land art vote as well as [Hurricane](https://web.archive.org/web/20060621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hurricane) vs. [Earthquake](https://web.archive.org/web/20060621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earthquake). First off, here's how the first card vs. card vote came out.
+
+</div>
 
 ![](https://i.ormos.uk/b4/bf/b4bfe48f4f31fee670d5896f807e480798e74761893f79a8c87bed5dd28688ab.jpg)  
 **Hurricane wins the first card vs. card vote!**

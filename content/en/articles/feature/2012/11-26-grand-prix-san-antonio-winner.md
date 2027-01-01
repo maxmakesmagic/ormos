@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Congratulations to Tyler Lytle, your Grand Prix San Antonio champion. You can find complete coverage of [Grand Prix San Antonio](https://web.archive.org/web/20121126000000/https://magic.wizards.com/en/events/coverage/lytles-zombies-big-texas) on the official event coverage page. 
+
+</div>
 
 <section class="archive-deck" data-deck id="tyler_lytle_top_">
 <h2>Tyler Lytle Top 8</h2>

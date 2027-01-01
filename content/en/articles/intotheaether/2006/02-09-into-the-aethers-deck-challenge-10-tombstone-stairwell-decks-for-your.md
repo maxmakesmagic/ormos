@@ -1267,7 +1267,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Tombstone Stairwell" src="https://i.ormos.uk/47/75/47757bcb2e8eef0038fe85928bfb95a2e73d577ca4303e93b7177ad3746ce390.jpg"></a></figure>
 
+<div class="drop-cap">
+
 Fifty-five Tombspawn-lovin' deckbuilders sent in Tombstone Stairwell decks for the second Into The Aether Deck Challenge, and it was extremely tough to make a cut to just ten decks. In the end, creativity and cleverness provided the edge over some of the other close calls. That's not to say some submissions were strictly better or worse than the semi-finalists, but these particular decks caught my attention for a variety of reasons, with the overriding factor of being builds I'd like to give a spin in one of the casual rooms.
+
+</div>
 
 As in the Greater Good deck challenge, I've made the first cut and present you with the decks to select which one you feel is most worthy to progress to the final four. Once those four have been selected, I will give each of them a workout online to see which one provides the best balance of fun, power, and consistency. The winner will receive four **premium foil** Tombstone Stairwell cards for their online collection! The other three finalists will each receive three MTGO booster packs of any currently available set, including *Guildpact* when it becomes available! So, without further ado, here are your choices.
 

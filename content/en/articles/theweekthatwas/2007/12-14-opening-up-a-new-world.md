@@ -84,7 +84,11 @@ archive_source:
   sha256: 3da5dc9825fcdda51a76c848cb90f47340277fad66c8caa7256b2e2e796a74d5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Uri Peleg had been playing **Magic** for a long time when we sat down to talk after winning the [2007 **Magic: The Gathering** World Championships](/en/articles/event-coverage/undated/historic-wins-for-peleg-swiss-at-worlds-2) held last weekend in New York City—both over the course of his relationship with the game and throughout the week of the World Championships. He became the first Israeli player not only to reach the Top 8 threshold at a Pro Tour, but the first to hoist a trophy. He was tired by the time we spoke Sunday evening, showing some of the wear and tear of five days of **Magic** and **Magic**-related activities.
+
+</div>
 
 ![](https://i.ormos.uk/ec/6e/ec6ee48091cc89fea370ae1b6588b1abfc432b0230f69aabee20a0b1fd6d5835.jpg)*A weary Peleg poses with trophy and giant check.*While the majority of the players attending the tournament were able to sneak in brief respites on Wednesday evening and all day Saturday, as a member of the Israeli National team Uri had to take part in Wednesday's Flag Ceremony and the Saturday Team competition. He was not even fully sure of how his quarterfinal matchup against former World Champion Katsuhiro Mori was supposed to play out.
 

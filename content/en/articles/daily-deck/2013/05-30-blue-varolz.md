@@ -99,7 +99,11 @@ render_recovery:
   - Negate
   occurrences: 43
 ---
+<div class="drop-cap">
+
 I've written about a deck like this in the past, but Gertjan Schreur sent in a decklist that accurately points out that the BUG Skirsdag High Priest shell got much better with the printing of Varolz, the Scar-Striped. 
+
+</div>
 
  ![Varolz, the Scar-Striped](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Varolz,%20the%20Scar-Striped&options=) 
 

@@ -67,7 +67,11 @@ archive_source:
   sha256: f3a3ef6ba43843fc17ee7aba3fbcec46d188f75e15e627db85215cd896b85a27
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Sebastian Thaler is the 2009 Germany National Champion! Check out who'll be representing Germany alongside him and what they played to get onto the team with our handy link to the Top 8 decks. 
+
+</div>
 
 We hope that merely whetted your appetite for Standard deck lists, because ***Magic** 2010* Game Day was also last weekend and we have nearly 50 Top 8s to share, showcasing the local champions from all around the world.
 

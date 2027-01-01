@@ -174,7 +174,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/0a/0f/0a0fac039b513f0739ca10d7167b05a2ddfdbf9afe9611f24485b44f61695f3a.jpg)
 
+<div class="drop-cap">
+
 Welcome again, fellow Johnnies and other potential **Magic** players across the web, to my diabolical laboratory. Today we'll be painfully dissecting, reassembling, and reanimating by lightning ... mana? I know it's a bit of a departure from actual cards, but just bear with me. Besides, I usually (read: always) stick with the biweekly themes, and Mana Fixing Week will be no different.
+
+</div>
 
 It would seem as though mana fixing is sort of a boring topic, when there are hundreds of exciting aspects of the game to devote a column to. However, I'm actually quite eager to discuss the joys of mana fixing, simply because it is so incredibly vital when I build decks, whether they be for this column, or just for fun. In my mind, mana fixing is an important piece of deck building for any Johnny, because you have to set up your madcap six-piece combo somehow! I'd be willing to wager that throughout the history of From the Lab (including the numerous years of it bearing the friendly "House of Cards" moniker), many of the crazy deck lists relied on some form of either mana acceleration or color fixing or both to perform the goal of the deck.
 

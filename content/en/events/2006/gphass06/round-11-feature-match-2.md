@@ -74,7 +74,11 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/f7/95/f7953ca710bce4f85325a64cf167bb757883be0f886ee2d3eb84246f926dd373.jpg">&#10;      </div>&#10;      <div>&#10;        <i>2004 Player of the Year, Gabriel Nassif</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 It's the second round on this Sunday morning, both Gabriel and Bernardo have 8-2 scores coming into this match. Before play gets underway Bernardo talks about the good cards in Nassif's deck. Apparently, Gabriel has double Lightning Helix, double Devouring Light and double Legionnaire.
+
+</div>
 
 Bernardo has a great start though. It's turn one Elves of Deep Shadow, turn 2 Farseek, turn 3 Three Dreams fetching Faith's Fetters, Moldervine Cloak and Clinging Darkness. What makes it even better is the fact that he is also holding Strands of Undeath, which should be enough to gain control of this game. In the meantime Gab's Viashino Fangtail gets Brainspoiled, while a Nightguard Patrol deals some points of damage. Finally the Strands gets played, netting Mindmoil and Firmemane Angel. Even though Gabriel is up to 32 life points due to Firemane Angel and two Helixes, Bernardo is never in danger of actually losing this game. A few turns later a Drooling Groodion comes down on Cabral's side, along with Bramble Elemental and Scion of the Wild. This team has no problem in dealing 32 damage to Gabriel, who drew a lot of blanks after his hand got discarded.
 

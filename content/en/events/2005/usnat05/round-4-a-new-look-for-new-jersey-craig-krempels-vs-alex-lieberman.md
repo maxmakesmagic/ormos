@@ -68,7 +68,11 @@ render_recovery:
   - Mending Hands
   occurrences: 25
 ---
+<div class="drop-cap">
+
 TOGIT ain't what it used to be. The team's ascendancy to a superpower is very much rooted in U.S. Nationals history when a young New Jersey college student came back form studying at Carnegie Mellon University with a newfound understanding of the game to his friends back at The Only Game in Town in Somerville, N.J. The year was 2001 and Eugene Harvey and Osyp Lebedowicz - both very much unknown quantities at the time - drove down to Florida and grinded into the Nationals with a Fires deck called $42 Ticket.
+
+</div>
 
 Eugene ended up making the U.S. National team that year and helped to forge a relationship between the dominant CMU squad and the nascent group of TOGIT players. It was not soon thereafter that the team became known as CMU/TOGIT and was one of the most powerful thinktanks in the game for several years.
 

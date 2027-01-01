@@ -94,7 +94,11 @@ render_recovery:
 ---
  ![Reap and Sow](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Reap%20and%20Sow&options=) 
 
+<div class="drop-cap">
+
 MagicTheGathering.com labs continue to push the boundaries of the conventional so-called science of statistics. To this end they've bombarded the two hundred and thirty-nine decklists from this event with gamma rays and extracted whatever information they could. Below is a rough approximation of Day 1 of a Block Constructed Pro Tour, as if seen from very far away.
+
+</div>
 
 ### Affinity - 110
 

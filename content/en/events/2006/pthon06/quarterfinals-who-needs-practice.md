@@ -204,7 +204,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The Dutchman Ruud Warmenhoven and Portugal's Tiago Chan are both long-time Pro Tour veterans (and Level 3 mages) that had never made a Top 8 prior to this weekend. Now, thanks to this pairing, one of them is guaranteed a spot in the Top 4 as well.
+
+</div>
 
 Ruud was unable to playtest much for this event because he's been backpacking around the world (he came here from Thailand), so he got a black-white aggressive deck from his countryman Wessel Oomens and played it more or less blind. The first five rounds of the tournament were his "practice rounds," wherein he went 2-3. A quick learner, Ruud then rattled off 10 wins in a row and was able to draw into the Top 8.
 

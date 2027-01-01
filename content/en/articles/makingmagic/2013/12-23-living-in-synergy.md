@@ -90,7 +90,11 @@ Welcome to the first of two Best-Of Weeks. Each December, we give our hard-worki
 
  
 
+<div class="drop-cap">
+
 Today's article is about an important element of game design: synergy. I'm going to talk about why it's important and how one creates it in game design. Before I get to that part, I'm going to begin with a little detour. I promise it will circle back.
+
+</div>
 
 One day, in one of my college creative writing classes (I minored in creative writing and majored in broadcast and film at my communication school, with an emphasis on screenwriting, for inquiring minds who want to know), my professor made a bold statement. "If you take the works of any famous writers and look at them all as a whole, you will find that there is one unifying theme that runs through their work. Deep inside, there's just some basic theme that they care about that they will hit, often in different ways, again and again, throughout their writing career. The reason this is important is that this is true not just of famous writers but of all writers. Which means that each one of you also has a major theme. Perhaps it would be worth your while to figure it out."
 

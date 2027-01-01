@@ -84,7 +84,11 @@ render_recovery:
   - Previous
   occurrences: 25
 ---
+<div class="drop-cap">
+
 Welcome to Mirrodin Week. Technically, I could have considered this *Mirrodin* Week but I've already spent quite a few articles talking about the design of *Mirrodin* ([Someday My Imprints Will Come](/en/articles/makingmagic/2003/09-01-someday-my-imprints-will-come), [Equip of the Iceberg](/en/articles/makingmagic/2003/09-08-equip-of-the-iceberg), [A Mind Is A Wonderful Thing To Waste](/en/articles/makingmagic/2003/09-15-a-mind-is-a-wonderful-thing-to-waste), [Bacon Bits](/en/articles/makingmagic/2003/09-22-bacon-bits), and [Dear Diary](/en/articles/makingmagic/2003/10-20-dear-diary), to name a few). So instead I wanted to use today's column to talk about the creation of Mirrodin, the plane as opposed to the expansion.
+
+</div>
 
 While I have designed a lot of sets, I haven't had my hand in the design of all that many worlds. I was very involved in the creation of the plane Rath (from *Tempest*) and had a hand in the idea of a merchant world which turned into *Mercadian Masques* (although I had no input on the actual construction of that world). Other than that, the only world that I had a hand in building was Mirrodin. How did that happen? Well, luckily I have a whole column to talk about it.
 

@@ -59,7 +59,11 @@ archive_source:
   sha256: b1765061189be7c61e39bca7ba65284c58852fe261bdd471bfab656476150548
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This weekend, we are getting to witness the inclusion of *Theros* to Standard for the first time at a Pro Tour. Hundreds of the very best and brightest *Magic* pros have tested and tuned their decks for the past couple of weeks, and soon it's going to be time to reveal the results of their hard work. But not quite yet. While the first three rounds of *Theros* Booster Draft were winding down, I got the chance to talk to some people about what cards they expect to make a big splash this weekend; what additions from *Theros* spawn new deck types? Which are the sleepers to watch out for? Which cards will live up to the early hype? And which cards from *Return to Ravnica* block will return with a vengeance and really get their chance to shine in the new environment?
+
+</div>
 
 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20131010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nykthos%2C+Shrine+to+Nyx) was the first card that came to Frank Karsten's mind, though the Dutch Hall of Famer actually referred to the card as "[Tolarian Academy](https://web.archive.org/web/20131010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolarian+Academy)." The comparison to one of the most unfair cards from *Magic*'s past may not be entirely fair, but for Karsten Nykthos stood out as the foremost breakout card from the new set. "For our team at least," he said, sporting his brand-new ChannelFireball jacket. Never one to exaggerate, Karsten was quick to put the hype into perspective. "Overall, I expect a usually diverse field: Selesnya-based creature decks, red decks, control decks, the usual. But we're surely going to see some of the new mechanics from **Theros** as well, devotion in particular." As for older cards exerting a somewhat bigger influence than before, he lowered his voice to a whisper and offered, "[Frostburn Weird](https://web.archive.org/web/20131010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostburn+Weird)?"
 

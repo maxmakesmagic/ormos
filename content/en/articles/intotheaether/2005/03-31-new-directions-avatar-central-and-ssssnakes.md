@@ -416,7 +416,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Thanks, everyone, for the kind words and show of support in my first week here! I have to admit to being a little bit worried how everyone would take me, especially after such a great run by Jay. But those of you who've taken the time to comment in the forums or send me an email, or messaged me online have really made me feel welcome!
+
+</div>
 
 ### The Aether Has Spoken!
 

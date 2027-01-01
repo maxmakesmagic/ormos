@@ -43,7 +43,11 @@ archive_source:
   sha256: 3460c4dee57eb552fdc741e5e7e5362014b286d7d69b0f2b8d10ce341bc8ed6a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Invitational winner Terry Soh sat down to watch the feature match from the sidelines alongside some of the game's biggest names. Like Osyp Lebedowicz and Anton Jonsson, Terry had taken a third loss and was effectively eliminated from making Day Two. ![](https://i.ormos.uk/c0/b4/c0b42027f3f1f1fb657a376323ea450294f24439a9143e4f0c826789a79f652e.jpg)*Disgruntled railbirds perch above Postlethwait, left, and DeRosa.*
+
+</div>
 
 "Terry, don't you know you can't Day Two a tournament after winning the Invitational? You should have gone to a GP first or something," Osyp chided the Malaysian player.
 

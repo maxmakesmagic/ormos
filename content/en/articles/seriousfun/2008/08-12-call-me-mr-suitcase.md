@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 When I reported [last week](/en/articles/seriousfun/2008/08-05-star-power) on my multiplayer experience at [**Magic** Weekend](/en/articles/event-coverage/undated/jacob-re-ignites-great-chicago-fire-2), you may or may not have noticed that I didn't actually build any of the decks we used. We had one deck that Laura Casperson made, two decks that Chris Millar had brought for gunslinging, one more that Chris had thrown together 20 minutes before the game, and one that Seamus Campbell borrowed from U.S. Nationals competitor Mat Marr.
+
+</div>
 
 We scraped together five decks, but wow, that was a lot of work! The decks also weren't really meant for multiplayer and weren't especially equal in power level, but that's bound to happen to some degree any time you sit down for casual. As the person who is, more often than not, bringing the game together, my main concern was that I really ought to have some decks I could hand out to get things rolling rather than scrambling around for decks at the last minute.
 

@@ -240,7 +240,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Bonjour et bienvenue à Magic Academy ! 
+
+</div>
 
 Aujourd'hui, nous allons mettre en pratique la [méthode étape par étape](/en/articles/academy/2007/03-03-seven-steps-to-a-better-mana-base) de la semaine dernière en utilisant un véritable deck.
 

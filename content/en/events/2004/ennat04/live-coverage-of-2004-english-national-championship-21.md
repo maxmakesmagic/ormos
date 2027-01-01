@@ -68,7 +68,11 @@ render_recovery:
   - Thoughtcast
   occurrences: 13
 ---
+<div class="drop-cap">
+
 Jake has a 2nd place finish at Pt Boston, while Mark won the 1999 UK nationals.
+
+</div>
 
 The match is u/w control Vs incubator ironworks. The match favours the works deck Game 1 but after side-boarding, stifle and March of the Machines are hard to overcome.
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: e1f120e89df4cb89c39ccdcc6657394d770e0798165529cc5f0e83145768ed69
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Gen Con. Gamer Mecca. It's not called "the best four days in gaming" for nothing. Each year, thousands upon thousands of people descend on Indianapolis to whet their appetites, quench their thirsts, and generally devour as many games as they possibly can in the 96 hours that the convention lasts. For four days, downtown Indianapolis is awash in a sea of gamers like some sort of unnatural disaster. Somewhere in the eye of this perfect storm, I sat with my camera and computer, ready for the time of my life.
+
+</div>
 
 ![](https://i.ormos.uk/d8/fb/d8fb6e481eb8e4c142a25548da3b64395e893f4c1ff5f400c327d1b0c1ee1abf.jpg)  
 

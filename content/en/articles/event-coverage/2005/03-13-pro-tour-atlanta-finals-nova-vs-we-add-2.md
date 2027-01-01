@@ -43,7 +43,11 @@ archive_source:
   sha256: 17822424c79a4edf325f4b837ff8447c47c334adaae58eb58511ea3fef4ae94b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Honestly . . . who do you think is going to win this match?
+
+</div>
 
 Now I know what you are thinking, but just because you haven't heard of Adam Chambers before this weekend don't assume this is a slam dunk for the much more experienced -- and Kobe jersey-wearing -- Gabriel Nassif.
 

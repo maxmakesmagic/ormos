@@ -78,7 +78,11 @@ archive_source:
   sha256: 8f4ee9228da36a28debcc92cae58e4afb90474c966dc26fb66314a0bd3b77718
 render_recovery: []
 ---
+<div class="drop-cap">
+
 One of the cards in *Shadowmoor* takes one creature and makes all other creatures copies of it. And as the art for [Mirrorweave](https://web.archive.org/web/20080422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirrorweave) shows, that can have some odd consequences in their everyday lives.
+
+</div>
 
 ### 1\. Art Description
 

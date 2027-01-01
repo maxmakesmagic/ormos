@@ -84,7 +84,11 @@ archive_source:
   sha256: c8520d686d76e0c0bd18514b86eb872dfe68cb2e0835724c46c78bec21b2fad9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello everyone, and welcome back to Building on a Budget! We're still in that gap between the online release and paper release of *Morningtide*, so I'll continue to focus on broader budget issues this week and next week, then get back to playtesting two weeks from now. This week's column will be dedicated to exploring the best budget commons and uncommons in *Morningtide*, along the same lines as my column that explored [the best budget cards in *Lorywn*](/en/articles/buildingonabudget/2007/10-31-the-best-budget-cards-in-lorwyn). There are lot of tribal-oriented cards in *Morningtide* (moreso, by density, than in *Lorwyn*, because of the smaller set size). What I'm going to review are the commons and uncommons from this set that you'll want to play in multiple decks. Sure, you want a [Wolf-Skull Shaman](https://web.archive.org/web/20080213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wolf-Skull+Shaman) in your Elf deck, but if you're not playing Elves, what good is it? Not great, whereas there are some tribally oriented cards (which I'll get to in a short bit) that have uses outside of one specific deck.
+
+</div>
 
 I've broken the list below down by color—I'll review the best commons and uncommons by color, and give some ideas about how these cards could be used. This is an ideas column for the deck builders in all of us! Enough of the chit and the chat—let's take a look at the meat and potatoes of the deckbuilding gems in *Morningtide*!
 

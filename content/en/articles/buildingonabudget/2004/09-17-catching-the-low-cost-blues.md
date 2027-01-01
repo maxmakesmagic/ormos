@@ -280,7 +280,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 When you are on a budget and you want a really strong deck, there is one thing you can resort to that will at least be serviceable in any situation. Sure, it might not be that much fun for you or your opponent, but you only had like 20 tickets and a bunch of random cards, and your tournament was starting soon, right? There were a bunch of Condescends and Talismans in your pile of cards anyhow, so why not play Control Blue?
+
+</div>
 
 Here we have your most basic blue control deck, supplemented with Vedalken Shackles for an added control element. It has very few ways to actually win; only with Stalking Stones, Guardian Idol, or attacking with Morphs – Voidmage Apprentices. Sound interesting? Here is the decklist:
 

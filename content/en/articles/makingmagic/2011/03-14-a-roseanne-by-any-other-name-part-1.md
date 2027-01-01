@@ -84,7 +84,11 @@ archive_source:
   sha256: 3a287f85ae86545b76d0571e14e8c8dc92ab1ed38676cc64afc7491ecdbdc5e6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Making Magic has sub-categories that I write about. One of them is when I share personal stories about my life and explain how I feel they've impacted me as a designer. As I've said numerous times, I have a holistic view of life and I feel that it all interweaves. Anything learned in one aspect can be applied in another. Today is another chapter in what I've dubbed the Mark Rosewater Files. Here is a quick rundown of the highlights:
+
+</div>
 
 [**Topical Blend #1: To Err Is Human**](/en/articles/makingmagic/2005/03-07-topical-blend-1-to-err-is-human) – This is the article that started this sub-category. In it I explain some classic mistakes designers (and humans in general) make through the foibles of my love life.
 

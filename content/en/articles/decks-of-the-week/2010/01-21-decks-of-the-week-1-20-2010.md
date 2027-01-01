@@ -67,7 +67,11 @@ archive_source:
   sha256: 075759e56c9e47b0fa18c33f80756026b66ee19d1dd28b04c60d5cbca1da90c8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 While *Worldwake* still waits in the wings before its [January 30 prerelease](https://web.archive.org/web/20100121000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/prerelease-facts), take some time to devour the latest tech from the world of **Magic**. Several players earned tickets to Pro Tour–San Juan playing a variety of winning Extended decks, including an updated take on Elves that won Pro Tour–Berlin in 2008. If that's not enough Extended for you, two online qualifiers showcase the top 32 decks from each event for an even more in-depth look at the metagame!
+
+</div>
 
 *   **Pro Tour–San Juan Qualifier (Extended)**
 

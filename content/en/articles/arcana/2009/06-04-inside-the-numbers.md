@@ -436,7 +436,11 @@ render_recovery:
   - Yoked Plowbeast
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Do you like numbers? Do you like decklists? Do you like when decklists are broken down and reassembled to create pleasing tables and graphs? Then we have some good news!
+
+</div>
 
 In today's [Decks of the Week](https://web.archive.org/web/20090604000000/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/204&date=6/4/2009), we've got all 246 decklists from the **Magic Online** Championship Series. If you're interested in *Shards of Alara* Block Constructed, this is a treasure trove of information. First of all, here are the ten most popular cards:
 

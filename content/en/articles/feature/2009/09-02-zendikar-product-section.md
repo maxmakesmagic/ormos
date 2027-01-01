@@ -72,7 +72,11 @@ archive_source:
   sha256: df7b2694331651ea06a764fd7a988713143636ab4e16440582613736abf6fe7a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The [*Zendikar* Product Section](https://web.archive.org/web/20090902000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/zendikar) is here! And that means a puzzle, a wallpaper, product information, a setting preview, and the **Orb of Insight**! Oh, and the Visual Spoiler, an archive of all preview cards that have been officially released. You might want to keep an eye on that one, because it's going to be updated frequently over the next three and a half weeks as we count down to the *Zendikar* Prerelease on September 26-27.
+
+</div>
 
 [![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/features/feature54a_ss.jpg)](https://web.archive.org/web/20090902000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/zendikar)\
 

@@ -181,7 +181,11 @@ render_recovery:
   - Boros Charm
   occurrences: 236
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research, DailyMTG.com's exclusive **Magic Online** column. [Pro Tour *Dragon's Maze*](/en/events/2013/dragonsmaze13/pro-tour-dragons-maze-event-information) starts tomorrow. Be sure to follow along with the live coverage here on [DailyMTG.com](/en/events/2004/webcast/magic-the-gathering-webcast-schedule) or [Twitch.tv](http://www.twitch.tv/magicprotour). Pro Tour *Dragon's Maze* will pit the best players in the world against each other in matches of *Return to Ravnica* Block Constructed and DGR drafts. [Last week](/en/articles/top-decks/2013/05-09-pummeling-the-prerelease), I examined the new Limited format and talked about some of the archetypes I've had success with thus far. This week, I'm going to take a look at the new Block Constructed format in an effort to better understand what's about to unfold tomorrow on the biggest stage in competitive **Magic**. 
+
+</div>
 
 ![](https://i.ormos.uk/fb/dd/fbdd77f3284636fd129b6666638b06fe9b23730e8ac716aea231ae1fa8338d1b.jpg)
 

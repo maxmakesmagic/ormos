@@ -710,7 +710,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hello and welcome back to Online Tech! Today I will cover the *Time Spiral* Block Constructed format. I will go over the online metagame as it has evolved since [Pro Tour–Yokohama](/en/events/2007/ptyok07/wafo-tapa-tops-them-all), and I will discuss my own deck choice for the Pro Tour. I played a black-based control deck, which I would consider to be a solid, fun deck choice for your Block tournaments.
+
+</div>
 
 ![Terramorphic_Expanse](https://i.ormos.uk/62/f6/62f67229dc5fb663b0856979770583725e4d6304d90b1af25c51b089346422b2.jpg)
 

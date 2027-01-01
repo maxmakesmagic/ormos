@@ -780,7 +780,11 @@ render_recovery:
   - Barbed Lightning
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Well we're back. Back from the *Ice Age*, back to that crazy world of twisted metal, *Mirrodin*. The relevant format is, of course, *Mirrodin* Block Constructed; if you want to go to the Pro Tour, this is the format to know. The decks we talk about in this column will be the decks you have to be prepared to beat, if not adopt yourself.
+
+</div>
 
 Before he handed the reins of [Swimming with Sharks](https://web.archive.org/web/20090602122532/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive) over to me, BDM picked up one last set of PTQ deck lists. I have in front of me over 100 deck lists from the recent Harrisburg PA PTQ... but you only get to lay eyes on the most significant nine. Before we get too deep into the analysis, here are the lucky sharks who made Top 8 and how the Top 8 played out.
 

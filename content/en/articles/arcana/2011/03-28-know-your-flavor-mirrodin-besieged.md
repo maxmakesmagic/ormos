@@ -91,7 +91,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 You've been crackin' *Mirrodin Besieged* packs for months now. You know all of [Tezzeret, Agent of Bolas](https://web.archive.org/web/20110328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tezzeret%2C+Agent+of+Bolas)'s abilities, put [Sword of Feast and Famine](https://web.archive.org/web/20110328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Feast+and+Famine) in all your decks, and battle cried your way to victory with [Hero of Bladehold](https://web.archive.org/web/20110328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero+of+Bladehold), but have you been paying attention to the flavor text? Yes? Good, because we have a quiz.
+
+</div>
 
   
 

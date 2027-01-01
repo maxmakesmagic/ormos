@@ -76,7 +76,11 @@ archive_source:
   sha256: baa9bb6476d01753c94f6aff1fc03c6e0586f2b1915a0dd9be1ab082d51f66cb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 L[ast week](/en/articles/feature/2003/02-11-mental-magic-the-beginning), I outlined the basic rules of how to play a game of Mental **Magic**. To recap: Mental **Magic**can be played with any old stack of **Magic**spells. Cards are either played face down as special "basic lands" that can tap for any color of mana or played "normally" as any legal spell with the same mana cost ([Wall of Blossoms](https://web.archive.org/web/20030219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Blossoms) can be [Wall of Roots](https://web.archive.org/web/20030219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Roots) or [Nomadic Elf](https://web.archive.org/web/20030219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nomadic+Elf), for instance, or of course [Wall of Blossoms](https://web.archive.org/web/20030219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Blossoms) itself). For a more in-depth description of this format's fundamental rules, check out [last week's article](/en/articles/feature/2003/02-11-mental-magic-the-beginning).
+
+</div>
 
 This week, we will talk about the basic plans you make to win a game of Mental **Magic**. Mental **Magic**, because of its inherently adaptive nature, follows different strategic rules than you would typically associate with intuitive **Magic**play. One of the most significant differences involves a decision before the first spell is cast, before the first land is played, and even before the first card is drawn from the top of the library: Play or draw? 
 

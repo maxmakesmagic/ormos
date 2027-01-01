@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 5e3bafbed9df76a30843ec8f4e95adf089fd5b1944dac8a9f7dfe0b36e2540d9
 ---
+<div class="drop-cap">
+
 The earliest reports about *Rise of the Eldrazi* indicated that the format would be slow. Much slower than anything we've seen in years. However, that does not mean that you can't get significant value out of drafting an aggressive deck, especially if that aggressive deck has a good mid-late game to fall back on.
+
+</div>
 
 Rather, the very fact that *Rise of the Eldrazi* Limited is a relatively slow format means that there are significant benefits to be gained for being faster than your opponents. With an aggressive deck you can punish opponents who have decided to ignore their early game, as well as those whose draws caused them to stumble a bit.
 

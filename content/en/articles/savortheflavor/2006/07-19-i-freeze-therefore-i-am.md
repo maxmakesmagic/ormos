@@ -78,7 +78,11 @@ render_recovery: []
 ---
 <table><tbody><tr><td><a href="https://web.archive.org/web/20060719000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Deathmark"><img alt="Deathmark" src="https://i.ormos.uk/06/69/0669be53072e7196818974f874d9df747cb08c4beb0110dfc2fb0b15dee54889.jpg"></a><br><i>I wonder if they have a word for this kind of snow?</i></td>&#10;			</tr></tbody></table>
 
+<div class="drop-cap">
+
 It is said that the indigenous peoples of the North American Arctic regions have more than a hundred different words for snow. There’s a word for light, crystalline snow, and one for heavy wet snow. There are words for the crust-like snow on the top and the downy puff beneath. There are words for all of it. But something tells me that even the most verbose would not have a word for the snow that comes to life in the form of a bird-creature-thing, or for snow that is comprised not of frozen water but of frozen magic. Well move over igloo-dwellers, because we have a word for these! It’s called…SNOW!
+
+</div>
 
 While the word itself seems pretty ho-hum, there is a lot to it beyond these four obvious letters. While the *Ice Age* creative folks found it acceptable to have just one kind of snow, we decided to take it a step further and make all sorts of snow cards. Once the rules issues were hammered out, it seemed to be an easy decision to make: all permanent types could be “snow” permanents. It was an easy decision for the card designers, but it was not so easy for the Creative team to deal with.
 

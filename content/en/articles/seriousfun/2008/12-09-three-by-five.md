@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Howdy all! I've recovered from the storytelling bug I caught from Mark Rosewater last week, and now I'm back to tell you about some games that, you know, actually happened.
+
+</div>
 
 The weekend before last was Thanksgiving here in the States, and apparently one of the things I was thankful for was more time to play **Magic**. Laura invited me and fellow far-from-home friends Nik and Rebecca to have Thanksgiving with her family, who are generous in taking in strays. All four of us play **Magic**, as does Laura's brother Matt. (Not to be confused with Laura's friend and classmate Matt, who's appeared in this column a few times.)
 

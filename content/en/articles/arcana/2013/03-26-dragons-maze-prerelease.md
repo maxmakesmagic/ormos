@@ -73,7 +73,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 At PAX East 2013 this past weekend, we announced the *Theros* block, but the main focus was the upcoming **Magic** set: *Dragon's Maze*, happening on April 27-28, 2013. We'll have the full panel online later this week for those of you who want to see it from start to finish. Until then, here are just a few of the things we talked about: We revealed the Maze Runners for each guild, such as Teysa, Envoy of Ghosts (representing Orzhov); the Dimir's Mirko Vosk, Mind Drinker; and even the full reveal of Gruul's champion: Ruric Thar - including his card!
+
+</div>
 
 ![Ruric Thar, the Unbowed](https://i.ormos.uk/95/0a/950aecf7cd449546b3d56323c8f2d3b8c3b68bbb20403b0de941b90955ed84ac.jpg "Ruric Thar, the Unbowed") 
 

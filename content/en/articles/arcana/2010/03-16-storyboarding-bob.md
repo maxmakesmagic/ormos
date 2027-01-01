@@ -71,7 +71,11 @@ archive_source:
   sha256: b9f081086b2408ff6124dfeae16a26496d38259011c0719d67531d9e29b5bfe5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Here's a commercial for **Magic** from twelve years ago. We're not just showing it to you because it sells **Magic**, honest. It's funny, and we have something cool to show you about it when you're done watching it.
+
+</div>
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
 

@@ -71,7 +71,11 @@ archive_source:
   sha256: 48205fbc978c61e39cd3e401d88113c1baa20162363ba13f89019470bfda9407
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You have perhaps heard that the **Magic Online** [Holiday Cube](/en/articles/magiconline/2013/01-22-the-magic-online-cube-returns) returns [the Power](/en/articles/makingmagic/2012/11-27-power-cubed) introduced last year? Well, with great Power comes great... uh... new art. For the online Cube, we commissioned [Volkan Baga](https://web.archive.org/web/20131217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Volkan+Baga%22%5D) to create all-new images of the iconic and beloved Moxes. Let's take a look! 
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/arc1387_pearl.png)
 

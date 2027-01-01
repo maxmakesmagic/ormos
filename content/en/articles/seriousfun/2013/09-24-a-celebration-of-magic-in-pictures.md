@@ -68,7 +68,11 @@ archive_source:
   sha256: 65249f73422762286ec3465cf5be5bb3ac8b7e67fa9975f799160d5a89bd6f8a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There are few things more rewarding than watching young players play **Magic** and knowing that you had a big part in making that happen. When the signup window for the **Magic** Celebration came, I jumped at it. There is no single **Magic** event more kid-friendly than the **Magic** Celebration! Everyone gets a pack of ***Magic** 2014* and a sample half-deck of the color of his or her choosing. Each player makes a thirty-card deck and plays against anyone else there. It is a great way for new players to start into organized play. There are no rounds, so you are always playing.
+
+</div>
 
 Based on my previous tournaments, Wizards of the Coast sent me a box of M14. I talked to our store owner and explained that I already had more than twenty players signed up and we needed to find a way to make this work. We split the cost of another box, used twenty of the sample decks left over from another promotion, and we were all set to go! We ended up having just enough for the thirty-two players who attended!
 

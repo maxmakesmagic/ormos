@@ -59,7 +59,11 @@ archive_source:
   sha256: b0870f17ca865ed5bd73bea0e0bc80ef95b660184edb43c7b1ce59f0f52a480d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Zoltan Boros & Gabor Szikszai's **[Incinerate](https://web.archive.org/web/20070914000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incinerate)** from the *Tenth Edition* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/b1/28/b128bdaed72ca145d8efe5ff91a6e0535f31521e0b47522be3e8734a154f07cb.jpg)
 

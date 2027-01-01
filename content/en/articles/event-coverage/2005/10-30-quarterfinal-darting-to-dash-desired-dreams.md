@@ -43,7 +43,11 @@ archive_source:
   sha256: d060d39a18efa408ab2213cf11010000b2696c1aa4c2a689f594f8bd30b860d1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The Sunday stage was new territory for both of these players. Chih-Hsiang Chang brought a Red Deck Wins deck and took it to a 12-4 finish in the Swiss. That was good enough to make him the first player from Taiwan to make it to the Top 8. ![](https://i.ormos.uk/f5/16/f51690f80b482fbbb0280ed831b59cb84db3c3fa75a6ab8b1e71af5d20954763.jpg)*McDaniel, left, and Chang were making their Pro Tour Top 8 debuts in Los Angeles.*
+
+</div>
 
 Chris McDaniel has earned the nickname "Star Wars Kid" early in his Magic career. His success this weekend was an example of how mastery of one deck can pay off in a format where so few people have experience. He piloted his Blue-Green [Mind's Desire](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Desire) deck to a third-place finish in the Swiss but now he will have to try to overcome [Pyrostatic Pillar](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyrostatic+Pillar) in a best-of-five matchup to advance to the semifinals.
 

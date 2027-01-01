@@ -76,7 +76,11 @@ archive_source:
   sha256: 78737b569c7b105198ca95eba7b8c034fa1537f42f1a077f7c9de0bf72eff056
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When they are at their best, Auras are pretty amazing. With just a single card and a couple of mana, you can turn a dorky creature into something remarkable. With the aid of a [Drake Umbra](https://web.archive.org/web/20100608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drake+Umbra) a boring, vanilla, [Lagac Lizard](https://web.archive.org/web/20100608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lagac+Lizard) becomes a fierce, menacing 6/6 flyer that leaves behind a 3/3, should it be destroyed.
+
+</div>
 
 Heck, even a cheap [Hyena Umbra](https://web.archive.org/web/20100608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hyena+Umbra) can give you a huge leg up on the competition, turning something like a [Wildheart Invoker](https://web.archive.org/web/20100608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wildheart+Invoker) into a force to be reckoned with.
 

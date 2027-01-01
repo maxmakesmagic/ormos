@@ -86,7 +86,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 We've all had these days.
+
+</div>
 
   
 ![](https://i.ormos.uk/af/3f/af3fb069bc33be9718ebeb85675eb4e582513179c5345b2be5099ee8947f4f30.jpg)

@@ -54,7 +54,11 @@ render_recovery:
 
 ![Tim Aten](https://i.ormos.uk/47/c9/47c96b727781b9241b5a52a63c0e351c2471f38f81fe9167c3feb97575af48a7.jpg)
 
+<div class="drop-cap">
+
 If there's one thing beloved Internet curmudgeon Tim Aten can't stand, it's being in a Feature Match. He even came to the table armed with a statue of a young version of himself holding a sign reading "I Hate You". Opposite him, resplendent in his red Che Guevara T-shirt is none other than Ben Rubin, the two-time Masters Champion. Both players are at 9-4-1.
+
+</div>
 
 "See, in a way, I'm happy. Because one of you has to lose." - Worth Wollpert.
 

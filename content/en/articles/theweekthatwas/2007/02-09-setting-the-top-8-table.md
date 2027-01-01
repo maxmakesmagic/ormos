@@ -84,7 +84,11 @@ archive_source:
   sha256: f7aca26a045e3e133428c6f71b3ad2f09a4bdbc3e48b1c21b8c7ecd73991478a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Another Pro Tour season is upon us. I am writing this with less than 24 hours until Pro Tour–Geneva gets under way, sitting on what will soon be the scorekeeper's stage at one of the few available power sources while the tournament set is assembled around me. Mox-themed metal towers are being erected all throughout the site (they serve as signage for the main event, side events, the artist area, etc.), [Serra Angel](https://web.archive.org/web/20070209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Angel) is being assembled, tablecloths are billowing across bare tables, and Last Chance Qualifier hopefuls are piling up and pawing against the glass to the venue like it's the Monroeville Mall instead of the Palexpo Congress Centre.
+
+</div>
 
 I was talking with DCI Program Manager Scott Larabee earlier this afternoon for the latter half of this week's column. He had been working on an update to the Invitation Policy that involved Players Club levels. He attempted to link to the 2007 Players Club standings but quickly realized that page does not exist yet ... but it most certainly will after this weekend when we have thoroughly explored the mysteries of drafting *Time Spiral* with the addition of *Planar Chaos* for three days.
 

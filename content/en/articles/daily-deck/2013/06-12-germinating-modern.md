@@ -110,7 +110,11 @@ render_recovery:
   - Qasali Pridemage
   occurrences: 63
 ---
+<div class="drop-cap">
+
 I played Melira Pod in [Grand Prix Portland](/en/events/2013/gppor13/its-pardee-time), and I was extremely impressed with Voice of Resurgence and Kitchen Finks, but not so thrilled with the card Birthing Pod. I've been wondering about other things a deck like that could do, and I've begun to wonder about Golgari Germination. 
+
+</div>
 
  ![Golgari Germination](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Golgari%20Germination&options=) 
 

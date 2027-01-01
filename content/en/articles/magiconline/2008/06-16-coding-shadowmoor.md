@@ -84,7 +84,11 @@ archive_source:
   sha256: 205210a3c02522134f21387a4389f5454a64873c32f742426c126e2faf25c79d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello everyone! My name is Ryan Dhuse (pronounced just like when you're tied in tennis. Don't worry, the silent "H" gets everyone). I'm the lead for the Client and Rules Engine Team for **Magic Online**. You're probably familiar with the position, even if you're not familiar with me. It's the position that Michael "elf" Feuell had before his promotion. 
+
+</div>
 
 My team is responsible for coding new card sets and ongoing client development. Over the last couple of months, we've been focusing on some client fixes that are in the pipeline to be released soon.
 

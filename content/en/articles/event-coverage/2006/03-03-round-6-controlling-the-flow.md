@@ -43,7 +43,11 @@ archive_source:
   sha256: ef0603462c4cfdb36b8e1272be06c0aed3933f58f9cbf1d4bf56741a4303d483
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This match pits Pro Tour-Nagoya '05 champion Shu Komuro of Japan against Pro Tour-Venice '03 champion Osyp Lebedowicz of the United States. Shu is playing a four-color [Gifts Ungiven](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven)/[Greater Good](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Good) deck, while Osyp is running a blue-red control deck that features the Urzatron land set. Both players are at the top of the standings at 5-0 and are already looking to set up a run at a spot in Sunday's Top 8.
+
+</div>
 
 ### Game 1
 

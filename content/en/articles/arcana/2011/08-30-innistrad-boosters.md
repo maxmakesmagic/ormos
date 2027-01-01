@@ -70,7 +70,11 @@ archive_source:
   sha256: dab5c7cd25baf94575732c80f2d69804b492002dcc44deae82842d8d3869a2d1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 If you've scoured through the [*Innistrad* site](https://web.archive.org/web/20110923135643/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/innistrad), you might have seen some small pictures of the booster packs. And if you haven't, good news! We're going to look at *big* pictures of the booster packs right now!
+
+</div>
 
 ![](https://i.ormos.uk/7c/a3/7ca3a7084bc1a3211a3764a4f5249b997994571cb1582e9fa5ac837b8bac74bd.jpg) 
 

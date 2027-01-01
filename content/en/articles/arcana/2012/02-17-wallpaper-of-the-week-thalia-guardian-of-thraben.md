@@ -71,7 +71,11 @@ archive_source:
   sha256: 3a31e17d97e47fdc279e3c488245952e7f1d8d28abf8910fa6f0e413c49caab9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Jana Schirmer & Johannes Voss's noble [Thalia, Guardian of Thraben](https://web.archive.org/web/20120217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%2C+Guardian+of+Thraben), from *[Dark Ascension](https://web.archive.org/web/20120217000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/darkascension)*. Enjoy.
+
+</div>
 
 <table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/c0/a9/c0a9755c605336a6ced00a659e99828635eae0a23930169ea9636cadf888d5be.jpg">&#10;							<img alt="Thalia, Guardian of Thraben" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/910_thumb.jpg"></a>&#10;					</td>&#10;					<td> </td>&#10;					<td><div><div><img alt="Thalia, Guardian of Thraben" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Thalia%2C+Guardian+of+Thraben"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 

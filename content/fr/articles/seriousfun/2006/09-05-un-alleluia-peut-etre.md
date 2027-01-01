@@ -81,7 +81,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Tout d’abord, mille mercis à tous les lecteurs qui ont pris le temps de laisser un message sur les forums ou de m’envoyer un Email cette dernière semaine, à propos de mon départ imminent. Cela fait plaisir de voir l’impact que cette rubrique a eu. 
+
+</div>
 
 J’ai appris récemment qui était mon remplaçant et je pense que c’est un excellent choix. Je ne peux pas (et je ne vais pas) en dire plus à ce sujet. Vous n’aurez qu’à venir voir une fois que les Previews Spirale Temporelle seront finies ! 
 

@@ -127,7 +127,11 @@ render_recovery:
   - editor@wizards.com
   occurrences: 1
 ---
+<div class="drop-cap">
+
 After a long delay with the mechanics, “You Make The Card 2” has picked up speed. Last week we asked you to select a card concept. Here’s how the vote turned out:
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <b>Letter</b>&#10;    </td>&#10;    <td>&#10;      <b>Concept</b>&#10;    </td>&#10;    <td>&#10;      <b>Submitted by</b>&#10;    </td>&#10;    <td>&#10;      <b>Votes</b>&#10;    </td>&#10;    <td>&#10;      <b>%</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>C</td>&#10;    <td>Hourglass</td>&#10;    <td>Hugo Carneiro</td>&#10;    <td>1412</td>&#10;    <td>22.10%</td>&#10;  </tr>&#10;  <tr>&#10;    <td>D</td>&#10;    <td>Jewel</td>&#10;    <td>Kalev Tait</td>&#10;    <td>1254</td>&#10;    <td>19.63%</td>&#10;  </tr>&#10;  <tr>&#10;    <td>J</td>&#10;    <td>Mechanical Tree</td>&#10;    <td>Alan Mills</td>&#10;    <td>829</td>&#10;    <td>12.98%</td>&#10;  </tr>&#10;  <tr>&#10;    <td>E</td>&#10;    <td>Mirror</td>&#10;    <td>Nate Hannon</td>&#10;    <td>751</td>&#10;    <td>11.76%</td>&#10;  </tr>&#10;  <tr>&#10;    <td>G</td>&#10;    <td>Plow</td>&#10;    <td>Dan Solow</td>&#10;    <td>651</td>&#10;    <td>10.19%</td>&#10;  </tr>&#10;  <tr>&#10;    <td>A</td>&#10;    <td>Bag of Soil</td>&#10;    <td>Peter Bradshaw</td>&#10;    <td>393</td>&#10;    <td>6.15%</td>&#10;  </tr>&#10;  <tr>&#10;    <td>F</td>&#10;    <td>Painting</td>&#10;    <td>Benjamin Wolf</td>&#10;    <td>322</td>&#10;    <td>5.04%</td>&#10;  </tr>&#10;  <tr>&#10;    <td>I</td>&#10;    <td>Sundial</td>&#10;    <td>Remus Shepherd</td>&#10;    <td>268</td>&#10;    <td>4.20%</td>&#10;  </tr>&#10;  <tr>&#10;    <td>B</td>&#10;    <td>Puzzle Globe</td>&#10;    <td>The_HounDs</td>&#10;    <td>261</td>&#10;    <td>4.09%</td>&#10;  </tr>&#10;  <tr>&#10;    <td>H</td>&#10;    <td>Floating Pyramid</td>&#10;    <td>Richie Procopio</td>&#10;    <td>247</td>&#10;    <td>3.87%</td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <b>Total</b>&#10;    </td>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;      <b>6388</b>&#10;    </td>&#10;    <td>&#10;      <b>100.00%</b>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

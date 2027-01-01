@@ -78,7 +78,11 @@ render_recovery: []
 ---
  
 
+<div class="drop-cap">
+
 Welcome to Worlds Week! My first idea was to do an article where I walk you through all the past World Championships, but then I realized I did that during a previous Worlds Week (back in 2009 in an article called "[Around the Worlds in Fifteen Years](/en/articles/feature/2009/11-16-around-the-worlds-in-fifteens-years)"). Maybe I could talk in depth about the very first World Championship, the only one I ever played in. Nope, already covered that as well ("[A Different Worlds](/en/articles/makingmagic/2005/11-28-a-different-worlds)"). All right, I could talk about the second **Magic** World Championship where I played a big role in getting the team event involved in Worlds. No, did that one too. ("[Numbers on a White Board](https://web.archive.org/web/20130729000000/https://magic.wizards.com/en/node/655951).") Okay, how about I do a trivia column based on the many World Championships? I haven't done a trivia article in a while. Have I done that one yet? No, I haven't. Whew!
+
+</div>
 
 Since I know many of you will not know much Worlds trivia, I'll try to make sure some of these questions tie into interesting stories. Let's get started.
 

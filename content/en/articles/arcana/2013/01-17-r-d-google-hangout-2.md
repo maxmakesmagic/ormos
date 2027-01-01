@@ -68,7 +68,11 @@ archive_source:
   sha256: dedd6b063540895615f7ea81d40e8aa43a045976a9c994ca5ac989944d94f91d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 How would you like to ask questions of Mark Rosewater and Dave Humpherys about *Gatecrash*? And how would you like to see them answer your questions live, in glorious streaming video?
+
+</div>
 
 Well, good news! On January 24, that's just what's going to happen! We're having a Google+ Hangout where Mark Rosewater (co-lead designer of *Gatecrash*) and Dave Humpherys (lead developer of *Gatecrash*) will answer select questions asked on any of the following venues:
 

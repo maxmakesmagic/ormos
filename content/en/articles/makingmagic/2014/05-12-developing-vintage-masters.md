@@ -96,7 +96,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 Hi all! I'm Ian Duke and I work as a developer in **Magic** R&D. I've been with Wizards for about two years, and *Vintage Masters* was my first opportunity to lead the development of a set release. I'm super excited to dive in and tell you all about the process of building this awesome draft format, but since this is a preview article, I'll have to restrain myself a bit! 
+
+</div>
 
 Being a developer is all about solving problems and overcoming challenges. Today, I'll share with you the story of one of the challenges our team faced in developing *Vintage Masters*, and how we not only met and exceeded that challenge, but also introduced a new draft archetype in the process. But first—just what is *Vintage Masters*? 
 

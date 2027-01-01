@@ -824,7 +824,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Soltari Priest" src="https://i.ormos.uk/18/69/1869a6c023ab4be889f81fdd034aeb3be0c3c219201736093cb7ba9e6074fe45.jpg"></a></figure>
 
+<div class="drop-cap">
+
 Last week in [Online Tech](/en/articles/onlinetech/2007/04-18-constructing-time-spiral), fanatic Frank "[sick as hell](/en/events/2007/ptyok07/pro-tour-yokohama-blog-2#6)" Karsten told the story of a **Magic Online** Premiere Event that featured *eight* copies of White Weenie in the Top 8! For many players, this was a clear signal: as far as *Time Spiral* Block Constructed and the (then-) upcoming Pro Tour goes (went?), White Weenie was not just *a*, but *the* Deck to Beat. For those players and pundits who paid attention to that Top 8, the elimination rounds of [Pro Tour–Yokohama](/en/events/2007/ptyok07/wafo-tapa-tops-them-all) had to have been a surprise. In a complete reversal of what seemed "known," there was not a single White Weenie deck in the Top 8. In fact, there were only two White Weenie decks in all the Top 50!
+
+</div>
 
 So what happened? 
 

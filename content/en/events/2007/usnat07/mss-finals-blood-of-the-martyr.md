@@ -82,7 +82,11 @@ render_recovery:
   - Stampeding Wildebeests
   occurrences: 41
 ---
+<div class="drop-cap">
+
 This one's for all the marbles-272 players turned out for a chance at $100,000 worth of scholarship money, and we're down to two.
+
+</div>
 
 This is the classic archetypical matchup. Aggro vs. control. Mountains vs. Islands. You know the story. At the end of this best-of-three series, the MSS champion will be named and the scholarship money will be given out.
 

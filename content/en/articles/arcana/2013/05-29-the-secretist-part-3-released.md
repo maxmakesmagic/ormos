@@ -68,7 +68,11 @@ archive_source:
   sha256: 800796b9af923f4cc501bdc4b528cca68dfdd42678cd3835128970f20dbab04e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The end is nigh! The end is nigh! The end is... well okay, it's here. The third and final novella of Doug Beyer's *The Secretist* is now available for purchase!
+
+</div>
 
 [![](https://i.ormos.uk/ca/d4/cad407ffcf581b181b5f051df79b91d126ed534971deed4061c6d190015c2cdc.jpg)](http://www.amazon.com/Dragons-Maze-Secretist-Three-ebook/dp/B00AD2OXLM)
 

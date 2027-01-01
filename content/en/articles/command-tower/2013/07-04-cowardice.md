@@ -182,7 +182,11 @@ render_recovery:
   - Urban Evolution
   occurrences: 124
 ---
+<div class="drop-cap">
+
 I like [Cowardice](https://web.archive.org/web/20130703000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cowardice).
+
+</div>
 
   
   

@@ -86,7 +86,11 @@ render_recovery:
   - What balance of forests and swamps do you go with, given the above choices?
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Today's topic is another one I get asked frequently about in emails. Many players feel that a lot of time is spent discussing what cards are good and bad, and what particular deck types work and what don't, but that no time is actually given over to how you choose what your mana base should look like. Today's column will hopefully address that. 
+
+</div>
 
 The mana base of a deck simply refers to the lands and spells that help provide the mana for that deck. Defining exactly what is and isn't part of the mana base is a good place to start.
 

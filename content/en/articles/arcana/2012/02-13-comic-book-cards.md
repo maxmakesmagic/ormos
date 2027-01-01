@@ -70,7 +70,11 @@ archive_source:
   sha256: fca500722e804063cac2151dff136927d8aa03577f8d7e4d422457e973ead8fb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We have two pieces of news today, and they're both related to the [**Magic: The Gathering** comic book](/en/articles/arcana/2011/10-27-comic-book-previews) published by IDW. The first piece of news is straightforward: the first issue is out! It's a real physical object! And it looks like this:
+
+</div>
 
   
 

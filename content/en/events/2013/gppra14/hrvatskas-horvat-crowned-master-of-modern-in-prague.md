@@ -279,7 +279,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 We have been spoiled by great **Magic** the entire weekend here at Grand Prix Prague. 1,396 players came to enjoy the Modern format, with players ranging from local FNM'ers to seasoned pros practicing for the next Pro Tour. After 9 rounds on Day One the big story was a deck built around Fist of Suns and Emrakul, the Aeons Torn. Together with 184 others, it made it to the second day of competition. Among the eight who then fought valiantly enough to make it to the single elimination rounds, 9th ranked Jeremy Dezani was the biggest name. But he fell already at the first hurdle in the quarter-finals. Instead it was 27-year-old Croatian Vjeran Horvat who took his countries colors Red and White, added Blue and played well enough to claim the trophy. With a deck built around Geist of Saint Traft, removal and countermagic he defeated creature decks all weekend and his final opponent's Red/Blue Splinter Twin deck proved no different.  
+
+</div>
 
 The Modern format also came out strong this weekend showing a variety of decks that hadn't made the big stage before. We leave the tournament halls with fond memories of Fist of Suns, Blue/Red Delver, Mono Green Devotion and even an Infect deck that made the top 16. 
 

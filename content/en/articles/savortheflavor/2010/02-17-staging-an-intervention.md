@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 950fecc3a15c050a1ba4d95afaf5a9d89b0a58353d34a29807bed8962ac406a0
 ---
+<div class="drop-cap">
+
 We're going to have a little talk with my old friend flavor text today, as I have some things to say that I think it needs to hear. Sort of an intervention, but not one of those reality-show types with all the drama and the tearful embraces and the cameraman running to catch up when it bolts for the door. Well, that might happen—we'll see when it comes over for its "surprise party."
+
+</div>
 
 Pro Tour–San Diego Artist Interviews
 

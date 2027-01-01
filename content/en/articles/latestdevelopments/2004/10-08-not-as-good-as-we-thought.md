@@ -84,7 +84,11 @@ archive_source:
   sha256: ca99792b3b5efe50337c9387e8df0c034f8b94cd39a4cca07a8ebb1e71f12ed9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 After my “[Combos? What Combos?](/en/articles/latestdevelopments/2004/10-01-combos-what-combos)” article last week, I received a bit of mail along the lines of: “It’s good that you don’t want to give away information on the new set too early, but how about information on old sets?” In general, readers were asking for me to pull the curtain back even *further* than I do already with regards to sets that no longer have a major impact on constructed **Magic**. Well, now that we can bid adieu to the *Onslaught* block in Standard, perhaps a little more information is in order. Not much more, mind you, but at least a little.
+
+</div>
 
 ### Ranking the Cards
 

@@ -72,7 +72,11 @@ render_recovery:
   - Lotus Cobra
   occurrences: 16
 ---
+<div class="drop-cap">
+
 From time to time I like to do letter columns where I answer questions sent to me. Today I've decided to do something in this area but a little different. I've chosen to do a letter style column but one that was themed. Today's theme is "how." I am going to answer questions about how we do things in design and in R&D. 
+
+</div>
 
 To get my questions I went to my Twitter feed (@[maro254](http://twitter.com/maro254)) and wrote the following:
 

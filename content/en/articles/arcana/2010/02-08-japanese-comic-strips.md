@@ -70,7 +70,11 @@ archive_source:
   sha256: 534ea2780d4ef760053363147c3542ce80ad4173be8f79026c21c4f8de5fd81a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Okay. This one is kind of complicated, and we're not going to be much help explaining it. But we're going to convey the basic idea and then look at the pretty pictures.
+
+</div>
 
 Our story begins with Game Japan, a magazine that, unsurprisingly, is about games. In Japan. It looks like this:
 

@@ -74,7 +74,11 @@ archive_source:
   template: drupal
   sha256: 0f67aafe632e411f2b8a61c127f1b1f92265dcf6f67421ce3c3eed7480e3c57d
 ---
+<div class="drop-cap">
+
 Hello all, and welcome back to the Lab. This week happens to be Multiplayer Week, a week fully dedicated to playing our favorite game with at least three people. Of course, this number could be four, or seven, or even eleven (I've seen giant games from each number of players.) It's the beauty of **Magic** that allows the game play to remain just as stimulating and exciting in a larger environment of players.
+
+</div>
 
 Not only is multiplayer fun, it's made up of hysterical banter, table politics, and amazing plays. Whereas you can simulate a duel (one-on-one **Magic**) through **Magic Online** and capture the same experience of playing face to face, the same cannot be said for multiplayer. It's a style of play that demands human contact for often hilarious and thrilling results. In short, multiplayer is awesome.
 

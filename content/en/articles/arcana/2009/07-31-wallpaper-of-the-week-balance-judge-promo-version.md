@@ -67,7 +67,11 @@ render_recovery:
   - Balance
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Kev Walker's amazing Balance art, from the Judge Promo version. Enjoy.
+
+</div>
 
   
   

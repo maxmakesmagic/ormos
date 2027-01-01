@@ -68,7 +68,11 @@ render_recovery:
   - Aluren
   occurrences: 13
 ---
+<div class="drop-cap">
+
 We've secretly transmogrified the Day 2 standings at an undetermined point Saturday, exchanging player names with their deck archetypes. Here's a look at how the decks stack up.
+
+</div>
 
 <table><tbody><tr><td><a href="/en/events/2004/ptcol05/live-coverage-of-2005-pro-tour-columbus-4"><b>Deck</b></a></td><td><a href="/en/events/2004/ptcol05/live-coverage-of-2005-pro-tour-columbus-4"><b>Played on Day 1</b></a></td><td><a href="/en/events/2004/ptcol05/live-coverage-of-2005-pro-tour-columbus-4"><b>Played on Day 2</b></a></td><td><a href="/en/events/2004/ptcol05/live-coverage-of-2005-pro-tour-columbus-4"><b>% from Day 1 to advance</b></a></td></tr><tr><td>Reanimator</td><td>31</td><td>16</td><td>51.60%</td></tr><tr><td>Goblins</td><td>55</td><td>16</td><td>29.00%</td></tr><tr><td>Rock</td><td>61</td><td>12</td><td>19.60%</td></tr><tr><td>Tog</td><td>24</td><td>10</td><td>41.60%</td></tr><tr><td>Madness</td><td>15</td><td>8</td><td>53.30%</td></tr><tr><td>Red Deck Wins</td><td>27</td><td>7</td><td>25.90%</td></tr><tr><td>Affinity</td><td>8</td><td>5</td><td>62.50%</td></tr><tr><td>Aluren</td><td>9</td><td>5</td><td>55.50%</td></tr><tr><td>Mind’s Desire</td><td>10</td><td>5</td><td>50.00%</td></tr><tr><td>Cephalid Breakfast</td><td>6</td><td>4</td><td>66.60%</td></tr><tr><td>White Weenie</td><td>8</td><td>3</td><td>37.50%</td></tr><tr><td>Scepter Control</td><td>4</td><td>2</td><td>50.00%</td></tr><tr><td>Rector?</td><td>1</td><td>1</td><td>100.00%</td></tr><tr><td>Pattern</td><td>1</td><td>1</td><td>100.00%</td></tr><tr><td>Squirrel Opposition</td><td>1</td><td>1</td><td>100.00%</td></tr><tr><td>Elf and Nail</td><td>1</td><td>1</td><td>100.00%</td></tr><tr><td>Life</td><td>1</td><td>1</td><td>100.00%</td></tr></tbody></table>
 

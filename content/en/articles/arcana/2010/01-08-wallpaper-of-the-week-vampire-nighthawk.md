@@ -67,7 +67,11 @@ render_recovery:
   - Vampire Nighthawk
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Jason Chan's Vampire Nighthawk art from *Zendikar*. Enjoy.
+
+</div>
 
   
 

@@ -60,7 +60,11 @@ archive_source:
   sha256: 0430a21289d0805921af17e14adefde8efa7e024801320b2298d1a2453b3319e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In honor of Exiled Week, this week's desktop wallpaper features Christopher Moeller's [Goblin Lackey](https://web.archive.org/web/20090821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Lackey) art from *From the Vault: Exiled*. Enjoy.
+
+</div>
 
 ![Goblin Lackey](https://i.ormos.uk/34/52/3452fe9e0d9c8097fcf0a038976e77f7fc827526cad2a3315bb379a43a2ebf9a.jpg)
 

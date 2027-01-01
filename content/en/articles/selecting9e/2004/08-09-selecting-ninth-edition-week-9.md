@@ -62,7 +62,11 @@ archive_source:
   sha256: 5c9067cd3526989b634f24217ed9aa72ebdc50c13d2b88383fe13fc4c80f8ad6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last Week’s [Selecting *Ninth Edition*](https://web.archive.org/web/20040809000000/http://archive.wizards.com/default.asp?x=mtgcom/selecting9e/home) card vote was between the hasty Viashino beaters and this time it was the smaller guy that won out, with almost twice the votes of his beefier competitor.
+
+</div>
 
 ![](https://i.ormos.uk/56/ce/56ce069ded24fb176ec5d9d2e4825f0ab5f44243993b49824ccc10b9c477e2b8.jpg)  
 **[Viashino Sandstalker](https://web.archive.org/web/20040809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viashino+Sandstalker) makes it into *Ninth Edition!***  

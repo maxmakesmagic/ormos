@@ -76,7 +76,11 @@ archive_source:
   sha256: 454ae5833335646796c5ae4037fa86f4e9d61d408b0979a97580fd3479202efe
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Yo guys!"
+
+</div>
 
 "Yeah?"
 

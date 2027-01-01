@@ -190,7 +190,11 @@ render_recovery:
   - Minion Reflector
   occurrences: 238
 ---
+<div class="drop-cap">
+
 In my continuing quest to categorize all of [Serious Fun's treasure trove of ways to play](https://web.archive.org/web/20130904013053/http://www.wizards.com/magic/magazine/archive.aspx?tag=serious%20fun&description=serious%20fun), I've been reading a lot of [Anthony Alongi](https://web.archive.org/web/20130812080438/http://www.wizards.com/magic/magazine/archive.aspx?author=anthony%20alongi). He holds a prominent place in my own **Magic** history, having kept me interested in trying new things and exploring the great **Magic** unknown throughout the years.
+
+</div>
 
 He was also a mighty fine writer, so you'll have to excuse me for borrowing some of his efforts. I plan to *Steal Like an Artist*, as Austin Kleon wrote. (It's a short but engaging book.)
 

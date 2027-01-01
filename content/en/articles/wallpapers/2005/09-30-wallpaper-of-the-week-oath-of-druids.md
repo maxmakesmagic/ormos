@@ -59,7 +59,11 @@ archive_source:
   sha256: a30a22f85a68baab51ba063390053ef85c477efd87ed268dcd9b80d63f952d44
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week we set the way-back machine to *Exodus* for a look at the classic power-card **[Oath of Druids](https://web.archive.org/web/20050930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Druids)** by Daren Bader: the card that defines what it means to "oath up" a creature. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/78/7b/787bed8966b12728fe43d4c286c642b680039bb39e69505a232f30005f97ba40.jpg)
 

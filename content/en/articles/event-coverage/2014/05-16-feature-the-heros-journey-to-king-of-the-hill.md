@@ -43,7 +43,11 @@ archive_source:
   sha256: 1a8e226776f056f999cd72a7693f8a1997deb702ba9a4088775da813907abfce
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There's new royalty at the Grand Prix main events and the Pro Tour. Crowned by feats of individual strength in tournaments before, Day One begins with a King of the Hill to claim dominion over a table in the feature match area. As the tournament progresses the dominion of King of the Hill expands, rising in rank and standing until the cut to Top 8 where the King of the Hill will always be the top seed going into the end.
+
+</div>
 
 Today's King of the Hill path is a hero's journey that left plenty of fallen players in the wake.
 

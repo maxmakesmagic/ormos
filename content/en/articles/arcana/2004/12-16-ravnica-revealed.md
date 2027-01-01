@@ -81,7 +81,11 @@ render_recovery: []
 ---
 ### The City of Guilds
 
+<div class="drop-cap">
+
 I***n the largest metropolis of a city-covered plane, perspectives will clash and laws will be tested. From the depths under the city to its lofty spires above, Ravnica's citizens eke out an existence even as all around them ancient guilds vie for control and power.***
+
+</div>
 
 The first set in the block codenamed "Control - Alt - Delete" is called *Ravnica: City of Guilds*, and will release on October 7, 2005. For more information, be sure to watch **magicthegathering.com** as we approach the set's release date.
 

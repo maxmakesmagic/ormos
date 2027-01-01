@@ -76,7 +76,11 @@ archive_source:
   sha256: ee330016ff789f8ce319e6a584fded1e8f67dd56b148240a82f9b9ac005a39a1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 How does a person go from fledgling **Magic** player to a two-time Grand Prix champion looking to jumpstart his or her Pro Tour career? For
+
+</div>
 
 Grand Prix Philadelphia Champion Frank Skarren, it all started with his admiration for the illustration of [Enormous Baloth](https://web.archive.org/web/20140425000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enormous+Baloth) from *Legions*. Now a twenty-three-year-old strategy writer with a day job, Skarren was once a middle school student who stumbled across **Magic** being played in the school library.
 

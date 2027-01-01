@@ -76,7 +76,11 @@ archive_source:
   sha256: e8f6423e22019a76bcc903a89ab4996ad45e889fe7885b8afd925fac4d617e27
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There has been an increasing trend over the past few Pro Tours of bringing back the age-old (or at least eighteen-year-old) tradition of holding fantasy Pro Tour drafts in the weeks prior to the event. Social media means that the picks can be done in full view of your peers and take place over the course of a couple of hours that could otherwise be spent working, learning, or some other productive activity. It also means you get a pretty good idea of who the rank-and-file players think are first-pick material, sleeper picks, and rising stars. And sometimes you find a player that stands alone.
+
+</div>
 
 I have seen at least one of these online drafts in which Luis Scott-Vargas is fantasy-banned.
 

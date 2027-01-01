@@ -76,7 +76,11 @@ archive_source:
   sha256: 65b4f45ff0c7eefb7ae28de9d05f9327c214f17a55860b2bfb5b4c279856c79d
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I[play Limited at lunch](https://web.archive.org/web/20220126052046/https://magic.wizards.com/en/articles/archive/serious-fun/lunch-gathering-magic-2011-10-11). While it would be faster to simply come with a Constructed deck ready to go, both Craig and I enjoy a very specific feature of Limited: Using cards that you wouldn't consider otherwise.
+
+</div>
 
 What cards you might consider for *Return to Ravnica* Sealed and Draft is [the domain of Steve Sadin](https://web.archive.org/web/20130706223423/https://www.wizards.com/Magic/Magazine/Archive.aspx?author=Steve%20Sadin), but the idea of using more than the ordinary happens to overlap with another way I play often, Commander. In fact, using something different was a driver to building [my Commander box](/en/articles/seriousfun/2011/11-08-boxing-day), which [I shared had grown](/en/articles/seriousfun/2012/09-04-game-breaker) twice over.
 

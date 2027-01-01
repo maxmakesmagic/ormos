@@ -569,7 +569,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This was my third Invitational. My first Invitational mattered a lot to me, and I went all out. I worked on all the constructed formats, worked out a deal with Neutral Ground to get the cards I'd need to play Vintage. I had a great new build for Standard of an Accelerated Blue deck, a Keeper deck in Vintage I'd done a lot of work on and a Block deck I had a lot of faith in with Awakening. This was the All-Star game and no one was going to take me out and call it a tie after eleven innings! I was making my own **Magic** card. When I came back the next year, I managed to crash and burn, finishing dead last to invoke “The Curse”. Most Invitationalists go to the event to have a good time but they all share at least one goal that goes all the way back to the very first Invitational: Please don't let me finish last. 
+
+</div>
 
 The Curse is well known to participants in the Invitational and around the Pro Tour circuit. Like all curses it began life as an odd coincidence and then grew sufficiently improbable enough to get its name, first “The Invitational Curse” and now simply “The Curse”. The first person to invoke it was Steven O'Mahoney Schwartz. After finishing last at the Invitational, he went on to win a draft Pro Tour on the Queen Mary and everyone noted that he had gone from last place to first. The next year Gary Wise finished last and went on to win the Team Pro Tour as part of Potato Nation and a legend was born. When I was the last place finisher for the next Invitational and went on to win in Tokyo that legend was solidified. The next last place finisher would go on to get a second place but miss his chance to win outright, and Pikula's failure last year is blamed on his being so careless as to not attend any Pro Tours. 
 

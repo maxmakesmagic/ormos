@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 7881a070756f7bbdc276056c54e3b4676c25a2cdca8236761ac7a36052c3d52a
 ---
+<div class="drop-cap">
+
 I don't think I have had the chance to do a preview card with this incarnation of my column before this week. I was able to do them when I was Swimming with Sharks and would regularly feature a card during my run on the Prerelease Primers. It really doesn't fit in with the news and personality driven nature of this column. We all fill pretty specific roles here on the so-called mother ship, which comes into play with the previews; [Mark Rosewater](https://web.archive.org/web/20080919000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?tag=Making%20Magicamp;description=Making%20Magic) writes about over-arching design philosophy of the new cards, [Mike Flores](https://web.archive.org/web/20080919000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?tag=TopDecksamp;description=Swimming%20With%20Sharks) gets to talk about cards in the context of building competitive decks, and new author [Noel deCordova](https://web.archive.org/web/20080919000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?tag=FromtheLabamp;description=House%20of%20Cards) gets to build crazy decks around crazy new cards.
+
+</div>
 
 Speaking of crazy new cards....
 

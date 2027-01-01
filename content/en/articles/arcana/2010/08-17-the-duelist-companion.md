@@ -68,7 +68,11 @@ archive_source:
   sha256: 61bff4ba985ea367119f7c1f291211d76d3f88df00b899c63c9484b4864c0276
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We're going to go into Deep History now, so hang on tight and try not to step on any bugs or anything.
+
+</div>
 
 This is the Duelist Companion.
 

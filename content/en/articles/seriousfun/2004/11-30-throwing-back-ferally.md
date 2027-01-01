@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ## A walk down memory lane
 
+<div class="drop-cap">
+
 During "Throwback Week," it would be silly not to include this little fellow somewhere along the way:
+
+</div>
 
 ![Feral Throwback](https://i.ormos.uk/ea/01/ea01a00c825b39b70577e38ecc6a37847b19cce0af5c9d943cef986ce5f447c9.jpg)
 

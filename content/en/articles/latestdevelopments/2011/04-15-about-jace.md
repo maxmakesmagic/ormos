@@ -76,7 +76,11 @@ archive_source:
   sha256: 94c4622dbff8ae0cb32f4791110075f07c5de3a113ef8865b48310c99c5984df
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This past weekend, nearly twelve hundred **Magic** players descended on the Fort Worth Convention Center, each hoping to be the eventual champion of [Grand Prix Dallas](/en/articles/event-coverage/undated/shiels-stands-alone-in-dallas). The format was Standard, which is played at Friday Night **Magic** tournaments across the globe every week and on **Magic Online** every minute of every day. The results of this tournament would help define the face of Standard for weeks to come.
+
+</div>
 
 ![](https://i.ormos.uk/08/3b/083b9a18ea3999c0d3fd3ebc77754631fec8cc93b08be1f73917d0cf99a7bfcb.jpg)  
 

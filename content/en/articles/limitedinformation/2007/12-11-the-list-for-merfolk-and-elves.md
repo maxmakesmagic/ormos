@@ -90,7 +90,11 @@ render_recovery:
   - Merchant_Scroll
   occurrences: 1
 ---
+<div class="drop-cap">
+
 [](https://web.archive.org/web/20071211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Merchant%2BScroll)This is my fortieth article writing for **magicthegathering.com**. It also follows on the footsteps of [Worlds](/en/articles/event-coverage/undated/historic-wins-for-peleg-swiss-at-worlds-2) and the beginning of a new season. I feel like this article should be something epic. In honour of the now demised Online Tech column and its mastermind, Frank Karsten, I will endeavour to bring you "the list". Well, technically not *the* list, although if I have time I will add that at the bottom of the article. I will bring you a list of picks for each of the five tribes I've had the most success with and a brief summation of what to look out for with each one. I focus on these tribes because they alter the pick order of cards enough to justify their own list. Elementals drive the entire list screwy as it is completely dependant on which crazy cards you pick up to splash. For today, I will look at Merfolk and Elves. 
+
+</div>
 
 In each archetype, I make the assumption that you are already in that archetype, not foraging around the first few picks of the draft, for which the ultimate list is more relevant. It is also incredibly important to note that these lists are both very subjective and prone to error. There will be many draft situations where scarcity or deck irregularities mean you are forced to pick a lowly common over a powerful rare. These lists are also far from perfect as it really is a very fine line between a lot of the cards, and when in doubt with something that's very close, it is normally always better to pick what goes better with the deck.
 

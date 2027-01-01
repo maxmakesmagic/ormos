@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 In his introduction to Nonbasic Land Week, [Mark Rosewater](/en/articles/makingmagic/2003/03-31-this-land-is-my-land) talked about R&D's rule that a nonbasic land cannot be strictly better than a basic land. He used the most famous example of nonbasics -- the so-called "dual lands" -- as an illustration of where this rule was broken. 
+
+</div>
 
 ![Taiga](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Taiga)
 

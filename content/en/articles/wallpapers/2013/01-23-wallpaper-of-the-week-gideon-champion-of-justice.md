@@ -57,7 +57,11 @@ render_recovery:
   - Gideon, Champion of Justice
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features David Rapoze's Gideon, Champion of Justice from *Gatecrash*. Enjoy. 
+
+</div>
 
 We’ve added a new graphic for Twitter headers. It downloads as a zip file as it also includes a new icon template which can be used to go along with this wallpaper.
 

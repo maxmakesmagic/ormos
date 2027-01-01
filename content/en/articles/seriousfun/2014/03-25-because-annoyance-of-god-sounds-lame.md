@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It's God Week here at DailyMTG.com, but I'm going to go down a slightly different path. When we get to the end, you'll see we're still mostly on theme. Just bear with me for a paragraph or two. 
+
+</div>
 
 As a young boy in Catholic school, we learned that God basically had two moods: New Testament Mood and Old Testament Mood. If you stole candy from the corner store, and God was in New Testament Mood, He would ask you if you were sorry you did it. If you were, then it was okay and you should try to never do it again. If God was in Old Testament Mood, He would shout from Heaven, "Thou Shalt Not Steal!" and you knew you were doomed to burn in a fiery hell for that Jawbreaker.
 

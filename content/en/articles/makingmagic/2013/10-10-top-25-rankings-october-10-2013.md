@@ -68,7 +68,11 @@ archive_source:
   sha256: 11e57c0e5cbadd9542919d5631fde783ff35d3e1ff0ab29fb1a8391f638e9d04
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's Week 2 of the Top 25 **Magic** Pro Rankings, and it's very much the calm before the storm. For many of the Top 25, their plans last weekend were literally up in the air, with many *en route* to Dublin for Pro Tour *Theros*. While [Grand Prix Brisbane](/en/articles/event-coverage/undated/justin-robb-triumphant-in-brisbane) might have been the closest available for the Japanese contingent, Shuhei Nakamura opted instead for *Theros* Limited practice at [Grand Prix Oklahoma City](https://web.archive.org/web/20131010000000/https://magic.wizards.com/en/events/coverage/mondon-devoted-victory-okc). He was joined there by [World Champion](https://web.archive.org/web/20131010000000/https://magic.wizards.com/en/events/coverage/woc13) Shahar Shenhar, Brazil's Willy Edel, and [ChannelFireball](http://store.channelfireball.com/landing) mainstays Eric Froehlich and Ben Stark.
+
+</div>
 
 Through the Gods, monsters, and heroes of Sealed Deck play, neither Froehlich nor Shenhar could advance to Day Two, leaving the other three to try to make progress up the rankings. Both Edel and Stark nudged their Pro Point total nicely upwards with top 32 finishes, while Nakamura came closest to a big jump when missing out on the Top 8 by just one place.
 

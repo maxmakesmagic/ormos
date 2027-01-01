@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/97/16/9716571df0e61d73ec1f6c208e3b8c9db15b1ca65428a03502f44c889c3603d8.jpg)
 
+<div class="drop-cap">
+
 Both players are 6-0, although Jonsson was quick to point out that he felt he had been getting lucky all day. Turian responded, "Well, you have to get lucky to go 6-0." This is the third draft of the day, and the winner will go to sleep with a perfect 7-0 record, and both will start tomorrow with the exact same deck.
+
+</div>
 
 ### Game 1
 

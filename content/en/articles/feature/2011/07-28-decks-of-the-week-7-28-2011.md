@@ -60,7 +60,11 @@ archive_source:
   sha256: e4eb7f5968bc64ccbcc44e0a773e33ebade46e2bee9129c6846e078dfda315ac
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The summer **Magic** scene is heating up with players taking aim at invitations to Pro Tour Philadelphia and spots at the 2011 World Championships. Two major National Championships were held last weekend featuring a variety of decks in their respective Top 8s, plus eight Pro Tour Qualifiers have Standard decks to put on display. The qualifier season ends this weekend, so find a PTQ near you and grab that invite to Philly! 
+
+</div>
 
 *   **France National Championship (Standard)**
 

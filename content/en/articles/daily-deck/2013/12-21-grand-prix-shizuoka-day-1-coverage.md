@@ -60,7 +60,11 @@ render_recovery:
 amp;amp;auto\_play=falseamp;start\_volume=25"/> '; orb = orb.replace('orbject','object'); $('videowrapper').replace(orb); });  
 -->![](http://wizards.com//mtg/images/daily/events/gpshi13/closing.jpg)  
 
+<div class="drop-cap">
+
 The cruel blade has fallen, and where once there were 1784, now there are only 228. Japan's pro community has performed to expectations, putting many big names across into Sunday's competition, but tonight belongs to the undefeateds. Six players managed to put up perfect records: Kazuki Mutou, Ryo Nakada, Masayasu Tanahashi, Shota Takao, Toshiaki Murata, and Kazuto Mochiki. 
+
+</div>
 
 Of these, Tanahashi is probably the best known, with his Top 8 appearance at Pro Tour Kyoto in 2009. They've given themselves Pole Position, but who among them will be able to close out the race to the Top 8. Hot on their heels will be such names as 7th Ranked Yuuya Watanabe, former Player of the Year Shouta Yasooka, and captain of the last year's World Champion Chinese Taipei team, Tzu-Ching Kuo. There won't be any room for error.
 

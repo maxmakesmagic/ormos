@@ -93,7 +93,11 @@ archive_source:
 ---
 ![](https://i.ormos.uk/2d/5c/2d5ce0ba83a4ab09cbb74616252a019a0844c465a37d39b46a40849d004a5e16.jpg)
 
+<div class="drop-cap">
+
 A town crier hollered the evening news on the cobblestone street below the open window. "Execution at Bloodless Wall! Tomorrow at sunrise! The Healers of Heron are at Child's Wall tomorrow..."
+
+</div>
 
 When Odric last looked out the window, it had been early afternoon. Now a cold mist had settled on Thraben, and the city was cloaked in evening shadows. *Where is the moon?* Odric's arm jerked involuntarily, nearly upending his ink jar. *No*, he reminded himself. *It no longer matters*. The phases of the moon were no longer predictors of life and death now that Avacyn had returned and cleansed the world. *Or at least begun to...*
 

@@ -75,7 +75,11 @@ render_recovery:
   - Mountain
   occurrences: 2
 ---
+<div class="drop-cap">
+
 If you're just getting here, you should know that we've been showing off some of the *Zendikar* basic lands this week. Monday was [Plains](/en/articles/arcana/2009/08-10-zendikar-plains) and Tuesday was [Islands](/en/articles/arcana/2009/08-11-zendikar-islands), and Wednesday had [Swamps](/en/articles/arcana/2009/08-12-zendikar-swamps). Today is Mountains.
+
+</div>
 
 First, let's look at the ones that come in Intro Packs.
 

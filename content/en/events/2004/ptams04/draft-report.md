@@ -790,7 +790,11 @@ render_recovery:
 ---
 ### Nicolai Herzog and Christophe Haim
 
+<div class="drop-cap">
+
 TableSix's draft order went a little something like this;
+
+</div>
 
 1 Nicolai Herzog \[NOR\]  
  2 Christophe Haim \[FRA\]  

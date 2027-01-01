@@ -90,7 +90,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 As Mark Rosewater instructed me when he recruited me to do this column several years ago, Serious Fun is first and foremost a column about "alternate formats". We do spend quite a bit of emphasis on conventional multiplayer formats – and a couple of those formats have even begun to get detailed rules attention from Wizards. But it's not enough to stick around the formats we all know well. I do feel, from time to time, a frequent pull to suggest something more daring in how you play **Magic**.
+
+</div>
 
 Among the more popular topics in reader emails I get is a call for "more new ideas for formats." The reader has thought up a format and wants an opinion on it; or has a group that's bored and wants to try something new, but doesn't feel they know enough about alternate formats to make a good one; or they've tried something and it didn't seem to work.
 

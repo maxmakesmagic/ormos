@@ -117,7 +117,11 @@ render_recovery:
   - Wizened Cenn
   occurrences: 219
 ---
+<div class="drop-cap">
+
 One of my favorite cards from *Conflux* is Master Transmuter. The card's power level is absurdly high and if your opponent ever gives you the chance to untap with it, there's little or no chance of them ever catching up.
+
+</div>
 
 [![](https://i.ormos.uk/7e/a8/7ea84b8a394b39a02d99ba51d63a8c409794feb072cc4875d87f4f219fa6b195.jpg)](/en/articles/arcana/2009/01-30-wallpaper-of-the-week-master-transmuter) 
 

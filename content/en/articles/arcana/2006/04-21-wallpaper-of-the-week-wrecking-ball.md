@@ -86,7 +86,11 @@ render_recovery:
   - Wrecking Ball
   occurrences: 1
 ---
-T this week's desktop wallpaper is Ron Spears's **[Wrecking Ball](https://web.archive.org/web/20060421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrecking+Ball)** from the *Dissension* set. Enjoy.
+<div class="drop-cap">
+
+This week's desktop wallpaper is Ron Spears's **[Wrecking Ball](https://web.archive.org/web/20060421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrecking+Ball)** from the *Dissension* set. Enjoy.
+
+</div>
 
   
 

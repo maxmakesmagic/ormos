@@ -84,7 +84,11 @@ archive_source:
   sha256: 078d748bb5aa950cb1947bbfbf8547ee1f1490734758dff07c396bd705e1e409
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We here at Wizards of the Coast have been getting a lot of questions lately asking how we feel about poker and the fact that some of the stars of our Pro Tour have been successful in recent poker tournaments. Are we worried about this newly growing competitor to *Magic: The Gathering*? The short answer is “no.” Anything that brings more interest and attention to the gaming world is ultimately good for *Magic*, because we've got the best game going. The long answer is more subtle and I want to take the time in this article to answer these questions and lay out our position for those of you who want more details.
+
+</div>
 
 ![](https://i.ormos.uk/9a/c0/9ac018a8bd8db6984195a64912205733934de90cc24c141b981955ad40b6d2eb.jpg)  
 *Congratulations Dave!*

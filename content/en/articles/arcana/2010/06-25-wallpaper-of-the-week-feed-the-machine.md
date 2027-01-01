@@ -71,7 +71,11 @@ archive_source:
   sha256: bd4fefd804119ac559b566e066f4670718415273f263b88af65e8e27571f438a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's wallpaper features Wayne Reynolds's [Feed the Machine](https://web.archive.org/web/20100625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feed+the+Machine) artwork from *[Archenemy](https://web.archive.org/web/20100625000000/https://magic.wizards.com/en/node/642781)*. Enjoy.
+
+</div>
 
 ![Feed the Machine](https://i.ormos.uk/17/bc/17bc64ffc8b13eb4c58213c878b1e4ee932d1acfcc148250708bb8f74b098a8d.jpg)
 

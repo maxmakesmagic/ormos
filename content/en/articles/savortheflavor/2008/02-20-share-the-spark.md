@@ -704,7 +704,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 In the **Magic** multiverse, a person generally only becomes a planeswalker through a traumatic experience. Some sort of incredible stress, like the loss of a loved one, a near-death experience, or an astonishing revelation, shocks their planeswalker spark to life, and kindles in them the potential to walk the myriad planes of the multiverse.
+
+</div>
 
 But here on Earth, a person's planeswalker spark can awaken in an afternoon of playing cards. The process is rewarding, fun, and a great use for those excess pages of your grimoire. On top of all that, it's an experience infused with flavor. Today we're talking about welcoming new players into the game, and how flavor can help.
 

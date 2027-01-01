@@ -131,7 +131,11 @@ render_recovery:
   - Kor Skyfisher
   occurrences: 71
 ---
+<div class="drop-cap">
+
 I am counting the days until the World Championships in Rome for a number of reasons. First of all...It's Rome! I've never been there and a chance to see such a marvelous and historic city is just one of the perks that makes working on and around the Pro Tour such a sweet gig. I am going to get there early to do some sightseeing, eat some great food, and do whatever Romans do when in Rome.
+
+</div>
 
 ![](https://i.ormos.uk/4d/a7/4da7d542965f1d129ef5c78a8d5e48b0fa7b453b3a756a43761a97619e02dfe7.jpg) 
 

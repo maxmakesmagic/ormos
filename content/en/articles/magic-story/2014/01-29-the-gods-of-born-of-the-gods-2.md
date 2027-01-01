@@ -59,7 +59,11 @@ archive_source:
   sha256: a6ad52a44ff19a82af134364f012a505c865c10d6ff7a71cc5ad3bc88f32d3f6
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Theros has a pantheon of fifteen gods, five of which appear in *Born of the Gods*. Four of the gods are presented here. The fifth, [Xenagos, God of Revels](https://web.archive.org/web/20140129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xenagos%2C+God+of+Revels), is talked about in the "[Planeswalker's Guide to *Born of the Gods*](/en/articles/feature/2014/01-08-planeswalkers-guide-to-born-of-the-gods)". 
+
+</div>
 
   
 

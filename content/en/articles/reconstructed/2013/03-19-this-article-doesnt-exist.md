@@ -210,7 +210,11 @@ render_recovery:
   - Mizzium Skin
   occurrences: 359
 ---
+<div class="drop-cap">
+
 If there were a Dimir, they might have a theme week. And, *if* they did, then I would select a deck and write about them. If that happened, I would probably choose to look at a deck that involved a mechanic theoretically called cipher, seeing how the Dimir would theoretically have a mechanic of their own. 
+
+</div>
 
 That might be something I would do. You know, *if* there really was a Dimir. 
 

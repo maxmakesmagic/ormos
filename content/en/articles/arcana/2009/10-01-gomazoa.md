@@ -79,7 +79,11 @@ render_recovery:
   - Gomazoa
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Let's talk about [Gomazoa](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gomazoa) for a minute, okay?
+
+</div>
 
   
 

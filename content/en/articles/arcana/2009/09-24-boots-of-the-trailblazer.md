@@ -70,7 +70,11 @@ archive_source:
   sha256: 0a5bd0077e4cc194f030d240e2c921771442862b234e7b09d87d32416d9790e2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Yesterday, the @[dailymtg](https://web.archive.org/web/20211207043726/https://magic.wizards.com/en/articles/archive/2012-07-10) Twitter feed showed three pieces of *Zendikar* equipment. And today, we're going to take a closer look at one of them. Here's the card.
+
+</div>
 
 ![Trailblazer's Boots](https://i.ormos.uk/7c/e4/7ce4a9b0ed6c919c3977ff08b4a101e6c51d1eaa95956bdd289eb43a42c2d900.jpg)  
 

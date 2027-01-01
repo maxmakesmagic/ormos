@@ -70,7 +70,11 @@ archive_source:
   sha256: 0a7530eb8347c2a227cb648347da4d700877b835f198545da5f55345f933f506
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's time to brag a little. You've heard, no doubt, of the *Guinness Book of World Records*? Here's a couple of pages from the edition that's coming out now.
+
+</div>
 
 ![](https://i.ormos.uk/5d/3c/5d3c6ab5d015fcbf1d7719aa08dd6c1d346dd12218125716726188b1c408052d.jpg)  
 

@@ -571,7 +571,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 I know that many of you are looking for our annual Regional Championships breakdown, but we here at **magicthegathering.com** are still waiting to hear from a Tournament Organizer or two (*or ten...*). Rather than cram this week, I decided to wait a bit and get the broadest look at the qualifying decks that we are reasonably able to get. Look for the breakdown of all (or at least most) North American Regional Championship results to start next week. If there is a ton of information or a lot of new and interesting decks to explore, we may stretch it for two weeks! Remember, these tournaments are going to set the tone for the next several months of ***Magic** Online*, Friday Night **Magic**, and any and all local *Dissension*-legal Standard events, so I think getting the lists right is worth the wait (you have my apologies anyway). In the interest of "new and interesting decks," though, I decided to focus this week on just one very new and very interesting specimen, the finalist from Newington, Connecticut's Southern New England Regional Championship.
+
+</div>
 
 Without further preamble, here is a list that I was calling "that crazy deck" during the tournament, but Kartin' Ken Krouner coined with a much more marketable moniker:
 

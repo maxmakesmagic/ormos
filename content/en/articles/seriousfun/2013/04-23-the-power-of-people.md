@@ -70,7 +70,11 @@ render_recovery: []
 ---
  *If anyone isn't having fun when they play **Magic** with you, you are doing it wrong.* 
 
+<div class="drop-cap">
+
 For the longest time, I believed this was a statement of fact, a truism that was never questioned by anyone. I knew there were people out there who were using decks that most people would not play against, but I believed those people simply weren't aware of how miserable their opponents were when they played against them. Then I discovered a type of deck referred to as a "griefer" deck. The sole purpose of a griefer deck is to create a board state that produces a slow grinding victory where your opponent can do little or nothing to stop you. If people were knowingly playing griefer decks, then they were specifically playing **Magic** in a way that ensured others would not be having fun and they knew it. In fact, that was the goal! 
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/sf/sf244_korozdagorgon.jpg)
 

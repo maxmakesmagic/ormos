@@ -76,7 +76,11 @@ archive_source:
   sha256: 142fadc7b3013128ed243379c7d2d7e436b1638de4a54e5f1ebcb9fa130de7f5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Pro Tour *Dragon's Maze* is [this weekend](/en/events/2013/dragonsmaze13/pro-tour-dragons-maze-event-information). I will be in San Diego with the rest of the coverage team to bring you the high-level action, [live on the stream](http://www.twitch.tv/magicprotour). This is traditionally one of the more exciting times for Limited fans. *Dragon's Maze* is still fresh, and the competitors in this particular Pro Tour have to grasp what is ultimately a very complex format in a relatively short period of time. While that may mean endless nights of drafting for them, it also means we are going to see many different things on camera.
+
+</div>
 
 ![](https://i.ormos.uk/f8/e5/f8e583c85c693b4bd2a3fcbc0944701711c4bd9ecfba4a2591cfde8ec32f2e5c.jpg)  
 [Krasis Incubation](https://web.archive.org/web/20130515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krasis+Incubation) | Art by [Marco Nelor](https://web.archive.org/web/20130515000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22marco%20nelor%22%5D)

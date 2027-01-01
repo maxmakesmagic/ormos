@@ -78,7 +78,11 @@ render_recovery:
   - Manamorphose
   occurrences: 52
 ---
+<div class="drop-cap">
+
 Whenever a new set comes out, it releases a veritable treasure trove of new art into **Magic**. The vast majority of those are pieces on new cards with only occasional new art pieces on reprinted cards. With *Modern Masters* we have a bunch of cards with completely new art, as well as a handful of cards with art never before put in booster packs (such as art from promos, From the Vault, or other places.)
+
+</div>
 
 Today, I'm going to do a quick look at all the cards with completely new art, as well as showing you a select few in the larger view. I don't want to do this for all of the cards because, well, I need topics for future Arcana.
 

@@ -102,7 +102,11 @@ render_recovery:
   - Riven Turnbull
   occurrences: 38
 ---
+<div class="drop-cap">
+
 M**agic** is a game, but it is also an experience. Whether we play in seven-player EDH games, drafts at Friday Night **Magic**, or Pro Tours, we all play **Magic** to feel something. It is hard for **Magic** developers to exert fine control over the experience you have playing casual **Magic**, and although we do our best to ensure that Standard constructed looks the way we want it to, there are so many cards in that format that we don't have a perfect record of creating fun Standard formats. However, draft is a place where we can sculpt every nuance of a **Magic** experience. Today, I'll tell you about how we sculpted the draft environments for two very different sets that you've seen in the past year.
+
+</div>
 
  ***Magic 2010*** 
 

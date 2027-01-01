@@ -71,7 +71,11 @@ archive_source:
   sha256: ed76edfb9b055c0c863462855794b516141d4a066b4ef006683faf1330b23bde
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Remember [Braincat](/en/articles/arcana/2008/03-04-braincat)? It was a playtest card that looked like this:
+
+</div>
 
 ![](https://i.ormos.uk/39/b6/39b6d34f575580b443f1e37a0f6a9457e077f84a85e85962e5a37686fc9db17c.jpg)\
 

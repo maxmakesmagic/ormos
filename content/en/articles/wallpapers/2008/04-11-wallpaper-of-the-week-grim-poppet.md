@@ -59,7 +59,11 @@ archive_source:
   sha256: 6b88f799fd5fc7476d99aaac3fcc0e259eee6ce2b832e82a793d27ea156e33c3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Kev Walker's **Grim Poppet** from the *Shadowmoor* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/cf/89/cf89ef145c539a86adccc6ec1529afee77dd0b09430fb77f519b55794a9d0e76.jpg)
 

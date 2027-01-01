@@ -50,7 +50,11 @@ archive_source:
   sha256: bed49c577c0b2368404acd5159aa301e8eff5efd52b0e521d5c1146162ebff56
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's a tie!
+
+</div>
 
   
 

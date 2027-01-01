@@ -72,6 +72,10 @@ render_recovery: []
 
 ![](https://i.ormos.uk/8c/32/8c329439f41885d99be284dbbd0764cadba881e2e6b35aca8262baae4c1b6d3b.jpg)  
   
+<div class="drop-cap">
+
 Hi there, due to different time zone's and jetlag Olivier is unable to provide you with his articles at this moment. For more information check out our site soon.  
+
+</div>
 
 ![](http://www.wizards.com/magic/images/ads/Be%20Oc%20Ooo.jpg)

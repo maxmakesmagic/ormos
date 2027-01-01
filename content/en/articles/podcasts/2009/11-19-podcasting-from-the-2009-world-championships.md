@@ -60,7 +60,11 @@ archive_source:
   sha256: c106a6008e0608aba78822bb99d3c5b7d5667b47e87c10434cb0e525c8ac0cf8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let Richard Hagon be your guide through the [2009 World Championships](/en/events/2009/worlds09/all-roads-lead-to-victory-for-coimbra-china), the crowning event of the 2009 season. If you're not a regular reader of event coverage, this is a great starting place to learn the top players and storylines that have shaped this season. With exclusive player interviews, analysis of deckbuilding strategies, explanations of formats and the PT season, and much more, it's a cornucopia of information. 
+
+</div>
 
 **2009 WORLD CHAMPIONSHIPS** 
 

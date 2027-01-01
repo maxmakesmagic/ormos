@@ -62,7 +62,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 Here’s what we have so far:
+
+</div>
 
   
 

@@ -112,7 +112,11 @@ render_recovery:
     card text.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 My [article two weeks ago](/en/articles/seriousfun/2006/02-07-hail-hail-the-gangs-all-here) about ganging up in multiplayer generated a nice amount of email and message board discussion. Here's a comment I saw quite often (paraphrased for comic effect):
+
+</div>
 
 > *Dear Anthony,* 
 > 

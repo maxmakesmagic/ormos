@@ -77,7 +77,11 @@ render_recovery: []
 ---
 <table><tbody><tr><td><br><i>Artist Arnie Swekel at home with his two children.</i></td>&#10;		</tr></tbody></table>
 
+<div class="drop-cap">
+
 The greatest assets an artist can have are creativity and a love for his or her work. For Arnie Swekel, both are certainly in place. As an avid science fiction fan and gamer in his youth, Arnie developed an interest in monsters, aliens, and other staples of the fantasy genre. As a mostly self-taught artist, Arnie has been able to make a living off of his sci-fi and fantasy obsession by creating some breathtaking, iconic images for the **Magic** game and other games and publications, as well as commercial art.
+
+</div>
 
 Arnie always had an interest in art, but he didn't see it as a career opportunity until later in life. "I've been sketching creatures since I could pick up a pencil. \[I\] didn't start actually making a living at it until I was twenty-seven though." He did aim for a career by going to art school, but one semester was all it took for Arnie to lose interest. "I didn't have much in the way of education. I went to Art School for half a year and hated it. I was an idiot. I should've stayed and gone through the process and learned. It sounds great to say that I'm self-taught, but in reality, my life would've been much easier if I \[had\] wised up and stayed in school." Despite this, Arnie has managed to become a very successful artist, which he attributes to the kind of real-life experience you can't get in a classroom. "With all the eclectic jobs and strange places and people I've met in my life, it's almost as if I got my art education outside school. Each situation, person you meet, and place you visit influences your art and writing. Writers and artists are all students of life. What we see, do, and experience affects our work."
 

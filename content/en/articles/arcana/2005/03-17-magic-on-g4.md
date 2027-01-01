@@ -64,7 +64,11 @@ render_recovery: []
 
 <table><tbody><tr><td><a href="https://web.archive.org/web/20050317000000/http://www.wizards.com/leaving.asp?url=http://www.g4tv.com/screensavers/&amp;origin=mtgcom_arcana_779"><img alt="G4TV's The Screen Savers" src="https://i.ormos.uk/1f/29/1f29858a33c732c529912d9e775e3a5db88d7833fc2468abbeec7e3d202dc880.jpg"></a><br><i>Watch two segments on <b>Magic</b> on tonight's The Screen Savers on G4.</i></td>&#10;</tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 The video game network [G4TV](https://web.archive.org/web/20050317000000/http://www.wizards.com/leaving.asp?url=http://www.g4tv.com/&origin=mtgcom_arcana_779) will feature two segments on **Magic: The Gathering** on tonight's episode of [The Screen Savers](https://web.archive.org/web/20050317000000/http://www.wizards.com/leaving.asp?url=http://www.g4tv.com/screensavers/&origin=mtgcom_arcana_779). In one segment, G4TV follows a team of pros as they make their way through last weekend's [Pro Tour Atlanta](/en/events/2005/ptatl05/nova-burns-brightest-in-atlanta). The other segment is an informative spot introducing viewers to the game.
+
+</div>
 
 **The episode airs tonight, March 17, at 4 PM Pacific and again at 9 PM.**
 

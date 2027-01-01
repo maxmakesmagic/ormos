@@ -70,7 +70,11 @@ archive_source:
   sha256: 1195494731df79cdcfcdc69dad8de994ca230ff474a73c1e40803767e257c331
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We've [seen before](/en/articles/arcana/2005/11-15-evidence-of-the-other-guilds) that art and flavor text can function as very early previews of future **Magic** sets.
+
+</div>
 
 One of the most splashy examples of a piece of art giving away future information was the art of the *Onslaught* card, **[Riptide Replicator](https://web.archive.org/web/20060322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riptide+Replicator)**:
 

@@ -78,7 +78,11 @@ render_recovery: []
 ---
 * * *
 
+<div class="drop-cap">
+
 As we wrap up 2005, I guess it's only right to wrap up You Make the Card #3. The final step is choosing the flavor text for the card. As a reminder, here is the card as it stands now:
+
+</div>
 
 ![Vanish Into Memory](https://i.ormos.uk/24/cd/24cd87d4732efeb3576bf053fbdef3b3acb26a960ea546cf11d5f1e4c63333a8.jpg "Vanish Into Memory")
 

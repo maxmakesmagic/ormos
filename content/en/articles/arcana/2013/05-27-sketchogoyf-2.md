@@ -60,7 +60,11 @@ archive_source:
   sha256: e79cd98798bf7daedffd9c984d11a9bfec5487c583c5a108ce7f2c4a524023a1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You already know about a few cards from *Modern Masters*, and as this week proceeds you will learn even more (so keep checking the [Card Image Gallery](https://web.archive.org/web/20140217215307/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/modernmasters/cig)). [The first card revealed](https://web.archive.org/web/20130527000000/https://magic.wizards.com/en/node/647341) for the set came as the large and moving [Tarmogoyf](https://web.archive.org/web/20130527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf), originally printed in *Future Sight*. And hey, look, it has new art! 
+
+</div>
 
 ![](https://i.ormos.uk/a6/5b/a65b11f58252a651a6fbec4467ce9c8fd79d51c29e5d39433990952f46b25c69.jpg)  
 

@@ -167,7 +167,11 @@ render_recovery:
 ---
 ![](http://www.wizards.com/mtg/images/daily/sf/sf65_rome.jpg)
 
+<div class="drop-cap">
+
 It's Worlds Week here this week, which means the best and brightest stars of the professional **Magic** world will be slinging cards in some little event in Rome. Rome, it feels, is a world away from the tables I play at each week. Of course it's at these tables that I really enjoy **Magic**: I can't imagine sitting down with a better group of guys than those who I high five every Thursday.
+
+</div>
 
 But Rome, Brussels, Melbourne, Calgary (Go Flames!), and other cities are great places to visit—**Magic** featured or not. Travelling to "exotic" locations is like adventuring to a different world. While some things may be familiar, customs and culture will obviously be a completely new experience, or at least one that's different from normal.
 

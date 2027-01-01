@@ -656,7 +656,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 For spirit week, I'm going to revisit a creature I had the pleasure of previewing back when *Legions* came out: Seedborn Muse. Really, looking at any other card in a column that talks so much about different multiplayer formats would be inexcusable. The thing's high in the Hall, and many readers feel it should be #1. Whatever alternative format you play, Seedborn Muse is an absolute bomb. So today, we pay homage to this terrific card.
+
+</div>
 
 <figure class="card-frame"><a><img alt="Seedborn Muse" src="https://i.ormos.uk/c5/75/c575c6b017a1378663397dcac088d5da66ecd6a64015c634651b262a6eab024b.jpg"></a></figure>
 

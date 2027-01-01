@@ -84,7 +84,11 @@ archive_source:
   sha256: 2ec2a23e0ef766846edf7b775bce31ddec9b909d0644b2dd8b69fb48dc51e4aa
 render_recovery: []
 ---
-Welcometo the third and final week of *Darksteel* previews. Hopefully this weekend you’ll have a chance to [attend a prerelease](https://web.archive.org/web/20040119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/prereleases) and get a chance to experience *Darksteel* first hand. (If you’re unfamiliar with what a prerelease tournament is, Brian David-Marshall wrote [a great overview article](/en/articles/feature/2003/01-24-prerelease-primer) that you’ll want to take a look at.)
+<div class="drop-cap">
+
+Welcome to the third and final week of *Darksteel* previews. Hopefully this weekend you’ll have a chance to [attend a prerelease](https://web.archive.org/web/20040119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/prereleases) and get a chance to experience *Darksteel* first hand. (If you’re unfamiliar with what a prerelease tournament is, Brian David-Marshall wrote [a great overview article](/en/articles/feature/2003/01-24-prerelease-primer) that you’ll want to take a look at.)
+
+</div>
 
 While I will, of course, be previewing a card, I also wanted to use my column this week to explore an important part of **Magic** design: design conservation. And as the title probably gave away, I’m going to use affinity to explain it. I touched upon this issue in a column a year and a half ago (“[Cycling Cycling](/en/articles/makingmagic/2002/09-16-cycling-cycling)”), but I felt the topic was worthy of an entire column.
 

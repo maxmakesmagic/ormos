@@ -136,7 +136,11 @@ render_recovery:
   - Plains
   occurrences: 130
 ---
+<div class="drop-cap">
+
 Welcome back to Perilous Research, DailyMTG.com's **Magic Online** column. Today, we're going to dive head first into the world of *Dragon's Maze*. Face-to-face Prerelease events happen all over the world this weekend. **Magic Online** Prerelease events start on May 9 and continue through May 13. *Dragon's Maze* Prerelease events will be a little different than other Prereleases you may have been to. You'll be receiving one guild pack of your choice and another random guild pack that shares a color with it. Be sure to check out Mike McArtor's [Dragon's Maze Prerelease Primer](/en/articles/feature/2013/04-22-dragons-maze-prerelease-primer-2) for full details on what you'll be receiving to build your deck and how the new mechanics of *Dragon's Maze* work. 
+
+</div>
 
 ### The Prerelease!
 

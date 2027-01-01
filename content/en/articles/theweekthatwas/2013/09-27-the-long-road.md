@@ -68,7 +68,11 @@ archive_source:
   sha256: d6256309da454f9a89d246b96c307fcde3ba7189a00c01dcaaaac431fc921185
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It has been a very long week. I got to play in a *Theros* Prerelease this past Saturday at The Compleat Strategist and have spent this week waiting for every chance to crack more packs and start playing. I chose the Path of Honor for my Prerelease experience because [Celestial Archon](https://web.archive.org/web/20130927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Archon) seemed reasonable to play and I hoped to get white heroic cards from my seeded booster.
+
+</div>
 
 I ended up getting rewarded with a pair of [Phalanx Leader](https://web.archive.org/web/20130927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phalanx+Leader)s and built a pretty aggressive blue-white deck that topped out with the Archon, [Prescient Chimera](https://web.archive.org/web/20130927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prescient+Chimera), and [Medomai the Ageless](https://web.archive.org/web/20130927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Medomai+the+Ageless). [Opaline Unicorn](https://web.archive.org/web/20130927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opaline+Unicorn) quickly displaced any notions I had about the best common artifact in last week's column and my MVP card was [Triton Tactics](https://web.archive.org/web/20130927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triton+Tactics). The blue instant saved my creatures from burn, ambushed attackers, undid the work of tappers, and—most importantly—gave me cheap targeting for my heroic triggers.
 

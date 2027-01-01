@@ -105,7 +105,11 @@ render_recovery:
   - Wipe Away
   occurrences: 41
 ---
+<div class="drop-cap">
+
 Gen Con, for those who have not been before, is quite the ordeal. Thousands of people gather to celebrate the common thread among us all—gaming. The entire convention center can be quite daunting, but even just the **Magic** section is packed to the brim with eager and excited mages, slinging spells and cracking packs. Each year at Gen Con, both the Vintage World Championships and Legacy World Championships are held, capping off a huge four days of everything **Magic** you can think of.
+
+</div>
 
  ![Sneak Attack](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Sneak%20Attack&options=) 
 

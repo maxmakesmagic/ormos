@@ -60,7 +60,11 @@ archive_source:
   sha256: c7c4dac655e8e06f9c591302c90a655036ef2f1ae63c9316e207b51b972d6268
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Four years ago, the ***Magic** 2010* rules changes hit, revolutionizing not only what a core set could be, but redefining the game as we know it. It helped pave the way to unprecedented growth and success for **Magic** since then. This year's core set update isn't quite that dramatic, but it does includea significant set of changes, and it's time to review them with all of you. 
+
+</div>
 
 Thanks to ***Magic** 2014* —*Duels of the Planeswalkers* [on sale on a variety of formats](https://web.archive.org/web/20140508181032/http://www.wizards.com/magic/digital/duelsoftheplaneswalkers.aspx), some of the new rules have been known for a while now. I wrote [a preview article](/en/articles/makingmagic/2013/05-23-magic-2014-core-set-rules-preview) a while back, but now it's time for the whole enchilada. Several cards received new Oracle wordings to reflect the rules changes, including all cards that mentioned indestructible or unblockable. 
 

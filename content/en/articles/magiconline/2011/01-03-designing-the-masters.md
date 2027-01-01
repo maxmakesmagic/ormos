@@ -70,7 +70,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/eb/70/eb70e561e7bdef0d8f75f9544ba6922d51a6b80554e8614f718355ce36f9a0a0.jpg)
 
+<div class="drop-cap">
+
 The original *[Masters Edition](https://web.archive.org/web/20110103000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=%5B%22Masters%20Edition%22%5D)* was designed to bring some important pre-*Mirage* cards to **Magic Online**, but it left plenty of room for later releases. In early 2007 I had an idea of how to design the next three *Masters Edition* sets. They would break the release of pre-*Mirage* **Magic** sets into release periods. The three intervals that seemed to work were:
+
+</div>
 
 1.  Limited Edition Beta, *Arabian Nights*, *Antiquities*
 2.  *Legends*, *The Dark*

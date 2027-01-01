@@ -118,7 +118,11 @@ render_recovery:
   - Sire of Insanity
   occurrences: 33
 ---
+<div class="drop-cap">
+
 A couple weeks ago, Tom Ross (AKA The Boss) [wrote an article](http://www.starcitygames.com/article/27920_Fear-The-Jund-Machine.html) advocating Jund in *Born of the Gods* Standard. He tuned the deck, made the mana more manageable, and came out with an excellent-looking final product. 
+
+</div>
 
  ![Rakdos's Return](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Rakdos%27s%20Return&options=) 
 

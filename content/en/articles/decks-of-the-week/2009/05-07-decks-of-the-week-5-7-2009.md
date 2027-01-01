@@ -70,7 +70,11 @@ archive_source:
   sha256: 6d7ece12628e96ce463fdc2412c4e6406a0e81905b60690f9fe67fffa106c039
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The first season of the **Magic Online** Championship Series has come and gone! A number of players battled to see who would come out on top, but in the end, only one earned the right to compete at the World Championships in Rome to be held this winter. Of course, there are plenty of more opportunities for *you* to qualify too! Get busy on **Magic Online** soon [to make the cut for the second season](/en/articles/magiconline/2009/03-10-magic-online-2009-championship-series)!
+
+</div>
 
 Of course, [Regionals](/en/articles/event-coverage/undated/regional-championships-2008) is also just around the corner, as well as the [Pro Tour–Austin Qualifier season](/en/events/2009/austin09-qualifiers/pro-touraustin-2009-qualifiers). The format du jour? Standard, and we've got all sorts of deck lists from the latest Premier Events on **Magic Online**. On top of that, Extended, Classic, and *Shards of Alara* Block Constructed; what are you waiting for? Start clicking now!
 

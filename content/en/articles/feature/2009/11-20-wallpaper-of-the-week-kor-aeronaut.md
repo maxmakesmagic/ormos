@@ -60,7 +60,11 @@ archive_source:
   sha256: f2d910e23917a24ebaddc8304e310cba712bd3a2b06956635272744364afbc0e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Karl Kopinski's [Kor Aeronaut](https://web.archive.org/web/20091120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Aeronaut) art from *Zendikar*. Enjoy.
+
+</div>
 
 ![Kor Aeronaut](https://i.ormos.uk/f3/fc/f3fc03bb5ac00c00b35c8d0e104dc6981d61c60c9f4082ce90df170f16fcc5e5.jpg)
 

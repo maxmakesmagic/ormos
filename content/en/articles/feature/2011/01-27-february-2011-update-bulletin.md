@@ -68,7 +68,11 @@ archive_source:
   sha256: eef120af7522ee6fb771edd1134aba07d119473383a2612cb3892b475ee48ce1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Come one, come all, to the glorious spectacle that is the Update Bulletin! As we approach springtime in my part of the Multiverse, I am reminded that **Magic** is, at its heart, a game of change. Formats change. Cards change. Rules change. But through all this, one thing is constant. That constant is, of course, change. So let's get to it.
+
+</div>
 
 We have two new keyword abilities thanks to *Mirrodin Besieged*, one for each side of the war raging between the Mirrans and the Phyrexians. A popular casual format got an overhaul as EDH compleated—er ... completed its evolution into Commander. And we still found time to poke at some existing cards, clarify some existing rules, and hopefully change things for the better.
 

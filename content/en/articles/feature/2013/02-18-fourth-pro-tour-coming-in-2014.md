@@ -68,7 +68,11 @@ archive_source:
   sha256: 61ed177712f9f266eec98c3a20c09f9881f2216ef34025cd11a5d701295d02b7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Wizards of the Coast is excited to announce the addition of a fourth Pro Tour in 2014. This event will be associated with the **Magic** Core Set release in the summer, providing another high-profile opportunity to showcase the top players in the world and energize all players about the new set.
+
+</div>
 
 The growth of **Magic** around the world, and in particular the increased participation in tournaments, displays the strong demand for more competitive **Magic**. Adding a fourth Pro Tour will increase the number of Pro Tour Qualifiers run worldwide to 800—up from the current 660—and give thousands of players more chances of competing on the Pro Tour. This growth rate of PTQs also preserves the size of each Pro Tour at approximately 350 participants. It's important to keep the Pro Tour a special event, and growing beyond that target would reduce the value of the experience for many players.
 

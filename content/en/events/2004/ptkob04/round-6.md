@@ -72,7 +72,13 @@ render_recovery:
   - Tree of Tales
   occurrences: 25
 ---
-![](https://i.ormos.uk/58/9a/589ae4073015d4ba70ce365aff68dd1e1af9359da0f09091886d812ad0a81980.jpg) Even though there has been much speculation about who will be the first Japanese Pro Tour Champion, many forget that there are Japanese Masters Champions. Back in Venice, Katsuhiro Mori, Masahiko Morita and Masashiro Kuroda won the Team Masters event. As a result, Kuroda is a respected player in Japan, and with a 5-0 record thus far he's on his way to another major finish on his career resume.
+![](https://i.ormos.uk/58/9a/589ae4073015d4ba70ce365aff68dd1e1af9359da0f09091886d812ad0a81980.jpg)
+
+<div class="drop-cap">
+
+Even though there has been much speculation about who will be the first Japanese Pro Tour Champion, many forget that there are Japanese Masters Champions. Back in Venice, Katsuhiro Mori, Masahiko Morita and Masashiro Kuroda won the Team Masters event. As a result, Kuroda is a respected player in Japan, and with a 5-0 record thus far he's on his way to another major finish on his career resume.
+
+</div>
 
 ### Game 1
 

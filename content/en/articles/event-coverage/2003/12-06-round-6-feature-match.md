@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/1e/de/1eded067a7c0789b2c60394995476eceec5a458bc573cc6927586e3ded0da65e.jpg)
 
+<div class="drop-cap">
+
 When you talk about Magic's European old-timers you can't really avoid these two names. Long before there was Kai Budde, Kroger was one of Germany's top stars. He recently came back into the spotlight with a Top 8 at Worlds this year. LoMoro has a Top 8 at Worlds as well, just not as recently.
+
+</div>
 
 ### Game 1
 

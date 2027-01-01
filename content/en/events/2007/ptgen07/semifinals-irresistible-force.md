@@ -87,7 +87,11 @@ render_recovery:
 ---
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/ec/09/ec099cc4fecf536ecd71766f05385f381a58e9b017901410deb46e1e07c41cb6.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Mike Hron and Kenji Tsumura trade blows.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
+<div class="drop-cap">
+
 Mike Hron was playing first for the opener of this Semifinal, playing off a six-card hand from a mulligan. He ended up with just lands for his first two turns, while Kenji Tsumura had turn-two Magus of the Library on the draw, a play that threatens to start drawing a free card every turn for zero mana and just happens to line up exactly right with going second. However, Hron had a Midnight Charm to break up that plan, dodging what likely could have been a game-deciding card had it been given even a few turns to start firing.
+
+</div>
 
 Hron was still slow out of the gates turn three, just dropping a land and passing the turn back again, while Kenji had a Suq'ata Lancer, dropping the American to 18 immediately. From here Hron finally got some game going in the form of Trespasser *il-*Vec followed by Thallid Germinator. However, Kenji suspended a Nantuko Shaman, then when attacking next turn killed the Germinator with a Thrill of the Hunt and using his other four mana to suspend a second Nantuko Shaman, making a jump in tempo and card advantage in the same turn. Trespasser dropped Kenji to 13, and then a Spectral Force plopped onto the table for the Japanese player. 
 

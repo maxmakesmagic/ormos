@@ -67,7 +67,11 @@ archive_source:
   sha256: 8bc5b3be994179b29009e20a64cc980455db34f9d99fd23cff3d21ab42f07650
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This past weekend, sixteen **Magic Online** players descended upon Fisherman's Wharf in San Francisco to determine who would become the latest [**Magic Online** Champion](https://web.archive.org/web/20140404000000/https://magic.wizards.com/en/events/coverage/dam-crowned-magic-online-champion). After fourteen rounds of Swiss play across four different formats, the last four players standing were [Tamás Glied](/en/articles/makingmagic/2014/03-24-mocs-2013-profiles-part-3), reigning **Magic Online** Champion [Dmitry Butakov](/en/articles/makingmagic/2014/03-10-mocs-2013-profiles-part-1), [Cory Lack](/en/articles/makingmagic/2014/03-24-mocs-2013-profiles-part-3), and eventual champion [Lars Dam](/en/articles/magiconline/2014/03-17-mocs-2013-profiles-part-2). Finalists Dam and Lack sat down with me for a roundtable about the tournament, playing at the next level, and what **Magic Online** players at home can take from their experiences. 
+
+</div>
 
 ![](https://i.ormos.uk/d9/a1/d9a1cf89f348949e81131a54914644433e1dfc5d175428f9f3f4ccad9579d800.jpg)  
 

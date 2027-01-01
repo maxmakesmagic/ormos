@@ -80,7 +80,11 @@ render_recovery:
   - Skyreach Manta
   occurrences: 44
 ---
+<div class="drop-cap">
+
 Despite playing against many of the top players in the field so far, Franck Canu is still undefeated. After he took out Olivier Ruel last round, that honour is shared by only one other, Alexandre Peset. Alexandre has a PT top eight this season, and made top eight in this event last year as well. The winner of this match would still not be a lock for top eight, with a record of 9-2-1 likely to be necessary, but they would definitely be in a very nice position.
+
+</div>
 
 ### Game 1
 

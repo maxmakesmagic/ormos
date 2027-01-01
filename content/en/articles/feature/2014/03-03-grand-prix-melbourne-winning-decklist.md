@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Congratulations to Nam Sung-Wook, your [Grand Prix Melbourne 2014](https://web.archive.org/web/20140303000000/https://magic.wizards.com/en/events/coverage/nam-annihilates-melbourne) Champion! 
+
+</div>
 
 <section class="archive-deck" data-deck id="nam_sung-wook">
 <h2>Nam Sung-Wook</h2>

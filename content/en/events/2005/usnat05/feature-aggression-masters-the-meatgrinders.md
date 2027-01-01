@@ -574,7 +574,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The U.S. Nationals Grinders have historically been the pinnacle of watching the metagame as a spectator sport. In years past, we have glimpsed the first appearance of Kjeldoran Outpost, the rise to dominance of Oath of Druids, and in the hands of young David Williams, even the hairline fracture Survival of the Fittest before its big *break* at Worlds 1998. Legendary teams have been forged in the Nationals Grinders with their $42 Tickets and long bus rides, and these tournaments have historically set the metagame for Nationals itself, and for the rest of the Championship season.
+
+</div>
 
 But who could have predicted this?
 

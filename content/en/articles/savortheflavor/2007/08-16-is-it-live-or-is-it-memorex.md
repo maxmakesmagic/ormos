@@ -76,7 +76,11 @@ archive_source:
   sha256: 41d0f83ad3af25087eab9b3e3b7cce0d4cd6efdacc52604ed5f048f66593e576
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Sometimes I know exactly what I am going to write about. (I think that has happened maybe twice.) Often I rely on theme weeks to lead me toward an interesting topic. Most often, though, I find my inspiration in the email I receive each week. This week is just such a week.
+
+</div>
 
 Gabriel sent me an email with his reaction to last week's article, [10, on a Scale of 1 to 5](/en/articles/tastethemagic/2007/08-09-10-on-a-scale-of-1-to-5). I got a lot of email regarding this article, mostly just folks taking me to task for leaving out their favorites and for including art that they do not like. (Side note: for the life of me I cannot figure out what people have against D. Alexander Gregory's [Warrior's Honor](https://web.archive.org/web/20070816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warrior%27s+Honor). Maybe it's just the artist in me, but what I see is an amazing distillation of the human form, the kind of simplicity and grace you don't "try" to get—you either got it or you don't. Trust me folks, he's got it.) Anyway, Gabriel's email was one of the many that had issue with one piece or another, but it raised a subject that I've never really touched upon specifically. Here's some of what he wrote:
 

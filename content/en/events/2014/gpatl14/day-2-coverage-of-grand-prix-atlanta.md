@@ -308,7 +308,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 It's Sunday here in Atlanta, and 167 players have returned after nine rounds of Sealed Pack. The format today is *Theros* block Booster Draft, and these players will have two drafts and six rounds to go before the Top 8 is decided. 
+
+</div>
 
 Leading the pack are some big names such as No. 24 Ranked Player William "Huey" Jensen, Jon Stern, Nathan Holiday, and Alex Majlaton. Alongside these big names is John Esposito, who also finished undefeated alongside the other four. However, undefeated when there are six rounds only means something if these players can retain their solid records. There are plenty of players behind them with, at worst, only two losses, meaning anything could still happen today. 
 
@@ -347,7 +351,11 @@ Day 1 Coverage](http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/e
     *by Olle Råde*
   
 
+<div class="drop-cap">
+
 Not only did Canadian Jon Stern end up Day One with a 9-0 record. He did it with a deck that on first sight didn't look spectacular. It was Green/Blue, looked a bit slow, and Stern opted to play only 16 lands, smoothing out his draws with two Font of Fertility, a Divination and two Font of Fortune. It turns out the sealed portion was a good sign of his preference in draft as well. 
+
+</div>
 
 "Green/Blue is really where I want to be in this format, and in a lot of our practice drafts I've ended up as the Green drafter," he explained.
 
@@ -449,7 +457,11 @@ On a side note, this coverage reporter was extra impressed not only by Jon Stern
     *by Mike Rosenberg*
   
 
+<div class="drop-cap">
+
 At just 15 Pro Points, Grand Prix mainstay Nathan Holiday needed the assist of another solid Grand Prix finish to lock up Silver, which would guarantee him entry into Pro Tour at Honolulu with his other locked finishes. A Top 16 is the only thing that can improve Holiday's Pro Point standing at the Grand Prix level, although Holiday was unsurprisingly hoping that he just wins today instead. 
+
+</div>
 
 Hall of Famer and No. 24 Ranked Player William Jensen, however, had only one more accomplishment to set his eyes on: the World Championship invitation. While Player of the Year was far out of his reach – with his teammate and good friend No. 1 Ranked Player Reid Duke currently in the lead – Jensen can really only improve on his already stellar Grand Prix season with a Top 8. A Grand Prix following a Pro Tour in the same city was too good for Jensen to pass up. The man loves some **Magic**. 
 
@@ -492,7 +504,11 @@ While Holiday bounced back with Flurry of Horns, Jensen's Ephara's Enlightenment
     *by Olle Råde*
   
 
+<div class="drop-cap">
+
 Round 11 saw two players both with 10-1 records, but Jasper Johnson-Epstein had actually won his first match of the draft, where Jon Stern had lost his to Alexander Hayne. 
+
+</div>
 
 Coming into the event Canadian Jon Stern has 32 Pro Points, being virtually locked for Gold by showing up at Pro Tour **Magic** 2015 this summer. With Platinum status right around the corner he is on the hunt for more points. But has to make top 16 to earn any, since he already has Pro Point finishes from five Grand Prix. Johnson-Epstein might not be as well known as his opponent with four Grand Prix top 8's, but according to fellow Madison-resident Sam Black, he has numerous PTQ top 8's and is looking for his first Grand Prix one this weekend. 
 
@@ -543,7 +559,11 @@ The only surprise of the game was that Johnson-Epstein managed to stay in it for
     *by Frank Karsten*
   
 
+<div class="drop-cap">
+
 I'm really happy I get to draft," Martin told me last night. Although he is a Platinum pro with multiple Grand Prix trophies to his name, he has not had the best of seasons so far. At the last couple of Limited Grand Prix tournaments he participated in, he had failed to make Day 2, and he is currently in danger of missing the Gold status that would qualify him for next season's Pro Tours. 
+
+</div>
 
 So, Martin was in dire need of pro points.
 
@@ -609,7 +629,11 @@ So, Blue/White it was. Sometimes it pays off to stay open and switch colors duri
     *by Mike Rosenberg*
   
 
+<div class="drop-cap">
+
 Going into Round 12, the final round of the first Booster Draft for today, there are a few facts to keep in mind: 
+
+</div>
 
 *   39 Points before Round 15 locks you in the Top 8 with this event size
 *   Since only 36 points are possible at this point, nobody is safe for Top 8 going into Draft #2
@@ -682,7 +706,11 @@ While No. 4 Ranked Player Owen Turtenwald keeps his Top 8 hopes alive against te
     *by Olle Råde*
   
 
+<div class="drop-cap">
+
 With both players at 11-1 this round 13 feature might just be the last win needed for either player to be able to draw into the prestigious Top 8. For Jon Stern, with four previous Grand Prix Top 8 it would be his first one in limited. For Yuuya Watanabe it would be his umpteenth. Even though there was a a lot at stake, the discussion was rather relaxed before the match when the players debated their chances to draw into top 8 with a win. 
+
+</div>
 
 "I don't think so, since there are nine people with x and 1-records, but I haven't done the math," Jon Stern was quick to point out.
 
@@ -748,7 +776,11 @@ Stern moves on to 12-1, hopefully in good shape to make his first limited Grand 
     *by Olle Råde*
   
 
+<div class="drop-cap">
+
 Okay, so you've seen the best players in the games draft at these GP's. You've seen them make the correct picks and perfectly reading what colors are open. We thought we'd give you a little different feature this time, by covering an unnamed player who went 0-3 in his first draft to show how complicated draft can be. Maybe all the choices aren't correct, maybe you agree with some of them and maybe some could be done better. We will, as good as possible feature the difficult decisions in the draft, and give you the deck list of how the deck turned out. And a the end of the Swiss we will see how the deck did, and maybe, just maybe, who the player is. Since it's not certain he or she wants to be portrayed as the 0-6 drafter if that's how the second deck ends up doing. 
+
+</div>
 
  ![Underworld Coinsmith](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Underworld%20Coinsmith&options=) 
 
@@ -855,7 +887,11 @@ Deck list for the drafter:
     *by Mike Rosenberg*
   
 
+<div class="drop-cap">
+
 For No. 18 Ranked Player Fennell, one additional Pro Point will lock him into Platinum once he attends Pro Tour **Magic** 2015. However, a second-place finish or a win would do him even better, giving him Platinum before he event gets to the Pro Tour, a huge upgrade to an already stellar position to be in. 
+
+</div>
 
 For his opponent Ben Friedman, more points before the last Pro Tour of the season are always welcome. The Baltimore pro is sitting at 28 Pro Points right now, and a few more points would be critical in bringing Platinum into reach with even a Top 25 finish at the next Pro Tour.
 
@@ -916,7 +952,11 @@ When Friedman passed without a land on turn two, the match looked all but over. 
     *by Olle Råde*
   
 
+<div class="drop-cap">
+
 So, who was the mystery drafter who went 0-3 in his first draft and had high hopes for his second? None other than Pro Tour *Journey into Nyx* competitor Trey van Cleave. Who said he was surprised how badly he has been doing in draft lately, as he went 10-5 in his team's test drafts before the Pro Tour. 
+
+</div>
 
 His record in the second draft today? A little better than the first, but not a lot, ending it at 1-2 after losing to Jeremy Dezani, who drafted Blue/Black on van Cleave's left. A first picked King Macar, the Gold-Cursed won at least one of the games for the Frenchman. 
 
@@ -942,7 +982,11 @@ Hopefully we have all learned something from his draft. If not, there are more i
     *by Olle Råde*
   
 
+<div class="drop-cap">
+
 Eight players entered the feature match area for the last round of Swiss in Atlanta. Four left as happy top 8 competitors and four left disappointed losing the last round barely missing the draft for the title. 
+
+</div>
 
 ### (12) Shaun McLaren (Blue/White) vs. (5) Owen Turtenwald (4 color Boulderfall)
 
@@ -997,7 +1041,11 @@ Chris Fennell has been on somewhat of a streak lately, adding fine finishes to h
     *by Mike Rosenberg*
   
 
+<div class="drop-cap">
+
 For No. 18 Ranked Player Chris Fennell, drafting is just another day. There are few players in the room more focused and on-target when he finds a signal than he is in drafts, proven by his consistent string of cash-finishes in Limited Grand Prix over the years. 
+
+</div>
 
 And there have been fewer times than today where that consistency really needed to come into play. Fennell sits at mere points away from Platinum Pro status, and a Top 8 here would lock him into Platinum as long as he shows up to Pro Tour **Magic** 2015. A 3-0 would be necessary for that. Nothing else would be good enough. 
 

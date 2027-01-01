@@ -75,7 +75,11 @@ render_recovery: []
 
 <h3 id="deck1"><img src="https://i.ormos.uk/8d/44/8d449d187001c7ca6d5b876c7b383049e3c347cf75b88d50c03292c796969b48.jpg" alt="">Master Blaster</h3>
 
+<div class="drop-cap">
+
 The point of the "Master Blaster" deck is to blow things up. Well, that's not the whole point. It's also about cards that are really tough to deal with. In other words, the "Master Blaster" deck tries to destroy as much as it can while making it as difficult as possible for opponents to slog through its powerful threats.
+
+</div>
 
 [Darksteel Brute](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Brute) is virtually unstoppable. It attacks and blocks forever. It lives through [Wrath of God](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) and [Naturalize](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize). It just will not die. Your opponents will absolutely hate it. Another troublesome creature for opponents is [Duskworker](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duskworker). Because it's very hard to destroy when it attacks, you can just stay on the offensive with it every turn without fear. Most people don't play decks that can block high-powered monsters coming across the table turn after turn, so Duskworker can be pretty intense.
 
@@ -101,7 +105,11 @@ There are two main ways to win with the "Master Blaster" deck. The simplest is t
 
 <h3 id="deck2"><img src="https://i.ormos.uk/65/56/655637e33dee16ee43a75ddc2f65fe8cdabbb829f45bba6276a7987c8065664b.jpg" alt="">Mind Swarm</h3>
 
+<div class="drop-cap">
+
 The "Mind Swarm" deck is fun to play because it has multiple paths to victory. At heart it's a black weenie deck that tries to quickly reduce your opponent's life total with aggressive flying creatures. It includes several excellent pieces of Equipment to enhance these creatures. But "Mind Swarm" also features a strong discard theme, and you can use these "hand destruction" cards to disrupt your opponents' game plans before they get going. [Geth's Grimoire](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geth%27s+Grimoire) combines very well with these effects--every time you force opponents to discard a card, you get to draw a card. If you hit them with [Wrench Mind](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrench+Mind), you may even be able to draw two cards!
+
+</div>
 
 For the midgame, the deck has a number of decent creature-removal spells. In general, save these for any creature that can stop your fliers from getting through (as opposed to, say, an annoying ground-pounder). It's fine to trade damage with your opponent. Use [Leonin Bola](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Bola) to tap potential blockers or to stop opposing monsters from attacking you. If you have multiple untapped creatures and enough mana, you can even use Leonin Bola to tap multiple creatures in a turn; after one creature throws it, just pass it on for another creature to use.
 
@@ -125,7 +133,11 @@ A couple of cards excel in the long game. [Relic Bane](https://web.archive.org/w
 
 <h3 id="deck3"><img src="https://i.ormos.uk/42/48/4248dd2498e780279391e92c4995fcc1a71acec64318267095b47a375c77e99b.jpg" alt="">Swarm &amp; Slam</h3>
 
+<div class="drop-cap">
+
 The "Swarm & Slam" deck wins by bringing out lots of creatures, then making them too tough to handle. Once you get started, you'll never stop producing creatures--except to improve on them. If you get a little time to build up, you'll have an overwhelming force.
+
+</div>
 
 The key card in the "Swarm & Slam" deck is [Echoing Courage](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Courage), since many of your cards create multiple creatures with the same name. A single Echoing Courage turns six 1/1 Insects into 18 damage headed straight at your opponent. For a really nasty surprise, play [Raise the Alarm](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raise+the+Alarm) and then Echoing Courage. You suddenly go from no blockers to a pair of 3/3 Soldiers, ready and waiting to chew up your opponent's attackers. A late-game [Stir the Pride](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stir+the+Pride) can be devastating. Giving your multitude +2/+2 and the ability to gain life for you makes for a huge swing.
 
@@ -149,7 +161,11 @@ If you're upgrading this deck, try to select creatures that have the abilities y
 
 <h3 id="deck4"><img src="https://i.ormos.uk/b7/f7/b7f7f3ec5694a24926288d55acb85e8c371aa10de50e7bd4e9f97b1ee276f6b9.jpg" alt="">Transference</h3>
 
+<div class="drop-cap">
+
 What's the next best thing to creatures that can't be destroyed? How about creatures that pass along their power and toughness when they're destroyed? The "Transference" deck explores the *Darksteel* set's modular ability. It runs plenty of Arcbound creatures, all of which have modular, plus there's a little blue for faster mana (that's right, blue for mana!) and some other zany tricks. Drop the Arcbound creatures, send them into battle, and you'll have an 11/11 flier in no time.
+
+</div>
 
 Some of the interesting plays in this deck involve eliminating your own creatures to make your fliers bigger. [Rust Elemental](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rust+Elemental) in particular is a doozy. Have no fear when playing this 4/4 flier, because the Arcbound creatures turn its drawback into a feature. Sacrifice an Arcbound creature to the Elemental and drop those counters right on it. Attack. Repeat as necessary. But just in case "Ol' Rusty" gets out of control, a nifty blue sorcery called [Reshape](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reshape) can simply mold it into a whole new artifact. Another keen ploy is to play Reshape on your Arcbound creature and put its counters onto something with a little more "get-through," such as [Spincrusher](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spincrusher).
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: b11644a25427b9c3184e4f61e993eb6e9410d120168d98e08fc5c859031ff2e5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to the final week of voting! This week you'll be getting results from the previous three votes as well as making your final round of choices, including the decision the Brand Managers don't want you to get!
+
+</div>
 
 Last week's card vs. card vote let you choose which benefit you'd like with your colorless mana acceleration. When the vote was complete "Draw a card" won out, and starting next year we'll be finding out if certain R&D members were right in calling [Mind Stone](https://web.archive.org/web/20060816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Stone) "too good".
 

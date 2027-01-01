@@ -43,8 +43,14 @@ archive_source:
   sha256: 3cb7155749782d324bf84f7146c70a3823a8a43153bef1daeaa0aa2c3e0add07
 render_recovery: []
 ---
-![](https://i.ormos.uk/b8/af/b8af92b796f6a8336dd91f73af00a4808d1b1c7895a941639efcbcacda718493.jpg)Both are respected players. Mueller has some previous good finishes, with at Top 4 in GP Genova, and has won some money at the Pro Tour. Knapen is a solid Dutch player.  
+![](https://i.ormos.uk/b8/af/b8af92b796f6a8336dd91f73af00a4808d1b1c7895a941639efcbcacda718493.jpg)
+
+<div class="drop-cap">
+
+Both are respected players. Mueller has some previous good finishes, with at Top 4 in GP Genova, and has won some money at the Pro Tour. Knapen is a solid Dutch player.\
  Both have good R/W decks with lots of tricks.
+
+</div>
 
 ### Game 1
 

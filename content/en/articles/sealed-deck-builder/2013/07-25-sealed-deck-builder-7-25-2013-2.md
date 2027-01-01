@@ -63,7 +63,11 @@ render_recovery: []
   
  [![](https://i.ormos.uk/a3/0d/a30db303aa05a79a19f9310647633595e0df5b18cb6a94400e2546f32653c8e8.jpg)](#)
 
+<div class="drop-cap">
+
 Welcome back to the **Magic: The Gathering** Sealed Deck Builder! This week, we feature a sealed pool with 6 ***Magic** 2014* Core Set boosters. 
+
+</div>
 
 [![](https://i.ormos.uk/2a/7a/2a7aeaff64c1d7acc7979f9abccf68735c2248a25e8558e02a20f16bc81a0408.jpg)](#) 
 

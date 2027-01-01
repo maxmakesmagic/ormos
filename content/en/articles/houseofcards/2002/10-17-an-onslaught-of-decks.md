@@ -1472,7 +1472,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 More than 700 people sent *Onslaught*-only decks to me for [Deck Challenge 3](/en/articles/houseofcards/2002/10-03-here-comes-the-onslaught). I'll pause a moment so that number can sink in, because it *really* impresses me.
+
+</div>
 
 There is no way on this green Earth that I can properly summarize 700 deck submissions. Moreover, the sheer variety and creativity of the submissions surpassed the first two [Challenges](/en/articles/houseofcards/2002/06-06-into-the-light), which is saying quite a bit. Picking ten from the bunch seemed silly, but I did it anyway.
 

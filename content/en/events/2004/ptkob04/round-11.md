@@ -224,7 +224,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/49/a3/49a39f2b01c5d07901cf0491167ad897cdd80de9e95fc8e96c64eb6aca6d5225.jpg)
 
+<div class="drop-cap">
+
 Both competitors have respectable records, sitting at 7-3, and both are playing a respectable deck, TwelvePost. I haven't yet seen how the mirror match plays out, but I imagine it revolves around Duplicants imprinting indestructible monsters, Oblivion Stones blowing up the world, and Mindslavers making players throw the game away against their will.
+
+</div>
 
 ### Game 1
 

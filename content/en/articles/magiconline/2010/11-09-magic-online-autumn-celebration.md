@@ -68,7 +68,11 @@ archive_source:
   sha256: b5ca5924ee6896bf3c3c157596f12f258c0e0a909dc4ad94e4dfd7cbbb0dbf82
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The fall weather is progressively getting worse and it is clear that winter is almost here. Stay out of the cold, bundle up in front of your computer, and join us on **Magic Online** for our Autumn Celebration!
+
+</div>
 
 **Update:** The Autumn Celebration begins after the scheduled downtime on Tuesday, November 23 (not November 24 as previously indicated) and ends prior to the downtime on December 1. The Autumn Celebration includes:
 

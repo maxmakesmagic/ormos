@@ -81,7 +81,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/ac/7d/ac7db9401f74071a76cf7e3810d41c34e28f62503655204c83c7031352779c6c.jpg)  
 
+<div class="drop-cap">
+
 The "Kor Armory" deck puts you in command of the Kor, a resourceful race of adventuring nomads who use Equipment to survive as they wander their dangerous world. Their ingenuity will be your opponents' downfall.
+
+</div>
 
 Almost all of your creatures are Kor. Play them out quickly to overwhelm your opponent's defenses. Many of them have kicker abilities that give you a bonus if you pay extra mana when you cast them. For example, [Kor Aeronaut](https://web.archive.org/web/20090930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Aeronaut) can give another creature flying for the turn if you pay ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg) extra.
 
@@ -159,7 +163,11 @@ With the Kor and their Equipment on your side, you'll conquer any obstacle your 
 
 ![](https://i.ormos.uk/ae/33/ae33f4762803a2f0e42e606af2bc748c9d13be440743b4810d1ee4f215f8daca.jpg)  
 
+<div class="drop-cap">
+
 The "Unstable Terrain" deck lets you harness the primal energy of the indigenous wildlife of Zendikar. This dangerous plane's powerful beasts will run roughshod over your enemies.
+
+</div>
 
 ![Roil Elemental](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Roil+Elemental)
 
@@ -230,7 +238,11 @@ With the feral might of Zendikar at your fingertips, you'll easily trample any o
 
 ![](https://i.ormos.uk/f9/04/f9048161795a77fde9de6aa1794cc77ecb21be291f313c73e066e20490d4913f.jpg)  
 
+<div class="drop-cap">
+
 The "Rise of the Vampires" deck puts you in command of a relentless army of undead that's ready to drain the life out of your enemies.
+
+</div>
 
 Vampires are the bulk of your fighting force. Small creatures like [Guul Draz Vampire](https://web.archive.org/web/20090930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guul+Draz+Vampire) and [Child of Night](https://web.archive.org/web/20090930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Child+of+Night) come out quickly. Use them to get your opponent down to 10 or less life, when [Guul Draz Vampire](https://web.archive.org/web/20090930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guul+Draz+Vampire) becomes larger and much harder to block. [Acolyte of Xathrid](https://web.archive.org/web/20090930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acolyte+of+Xathrid) isn't a Vampire, but it fits right in with them when its ability activates to make your opponent lose 1 life. If your Vampires aren't big enough to do the job, try sending in [Zombie Goliath](https://web.archive.org/web/20090930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombie+Goliath) or a pumped [Vampire Aristocrat](https://web.archive.org/web/20090930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Aristocrat).
 
@@ -297,7 +309,11 @@ The *Zendikar* set contains many other Vampires that can improve the "Rise of th
 
 ![](https://i.ormos.uk/0e/bf/0ebf68230a55cfd407f6f7836a1b3bd37b97936265efe2a5b19b39a04264eb5d.jpg)  
 
+<div class="drop-cap">
+
 The "Pumped Up" deck lets you command the elemental power of fire and lightning. You'll leave a trail of ashes behind as you burn opposing players and their forces to a crisp.
+
+</div>
 
 Use your direct damage spells to decimate your opponent's army. [Burst Lightning](https://web.archive.org/web/20090930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burst+Lightning) is great for taking down small creatures, while [Spire Barrage](https://web.archive.org/web/20090930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spire+Barrage) and [Fireball](https://web.archive.org/web/20090930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball) can deal with larger ones. Your creatures can get into the destructive act too. [Torch Slinger](https://web.archive.org/web/20090930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torch+Slinger) deals 2 damage to a creature when it enters the battlefield if you paid its kicker cost, and [Prodigal Pyromancer](https://web.archive.org/web/20090930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prodigal+Pyromancer) deals 1 damage to a creature or player of your choice every turn.
 
@@ -372,7 +388,11 @@ With fire and lightning leaping from your fingertips, you'll leave destruction i
 
 ![](https://i.ormos.uk/e0/c5/e0c5115c0e1a701be0d023044103033ff089b1ad26249edd91f418e22984d4e0.jpg)  
 
+<div class="drop-cap">
+
 The Adventurers" deck puts you in control of an intrepid party of adventurers who have banded together to explore their hostile and dangerous world. With them at your side, you'll overcome any obstacles your opponents can put in your path.
+
+</div>
 
 ![Joraga Bard](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Joraga+Bard)
 

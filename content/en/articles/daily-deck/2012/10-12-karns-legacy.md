@@ -112,7 +112,11 @@ render_recovery:
   - Vendilion Clique
   occurrences: 46
 ---
+<div class="drop-cap">
+
 Legacy is a pretty wide-open format, but you do tend to see the same cards show up again and again because they are just that good. Brainstorm is a great example of this. Despite the fact that decks featuring the card can be just about anything, from combo to control, the card remains a central link between them. New combinations of cards pop up all of the time, but for a new card to breakinto the format, a lot has to go right. Caleb Durward is known for trying to get just that to happen in Legacy, and I think his latest brew catches even the most dedicated Legacy connoisseur off guard. 
+
+</div>
 
  ![Karn Liberated](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Karn%20Liberated&options=) 
 

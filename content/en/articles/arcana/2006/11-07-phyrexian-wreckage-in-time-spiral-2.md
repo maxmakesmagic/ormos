@@ -60,7 +60,11 @@ archive_source:
   sha256: 94067f74885d466a86e4b18c535ff4519f4b00bf1102f574b9bd5fc11abf0bc5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Part of the look of *Time Spiral's* black-aligned environments is the dripping carcasses of Phyrexian horrors. When [Karn, Silver Golem](https://web.archive.org/web/20061107000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Karn%252C%2BSilver%2BGolem) became the manifestation of the assembled [Legacy Weapon](https://web.archive.org/web/20061107000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Legacy%2BWeapon) and blasted Yawgmoth to smithereens, Phyrexian invaders of all shapes and sizes perished throughout Dominaria. What you see in the background of many *Time Spiral* black cards represents the viscera and vehicular wreckage of those Phyrexians.
+
+</div>
 
   
 *From the Time Spiral style guide: Phyrexian remains*

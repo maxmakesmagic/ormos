@@ -86,7 +86,11 @@ archive_source:
   sha256: 30aa043d7780c9976d06405c4da25f2095b84f64fb7b1aea82868d906fc70bb5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I suppose by now that everyone has read the [December B&R announcement](https://web.archive.org/web/20041203000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/announce/dci20041201a) and seen the news, or lack thereof: We didn't ban anything in Standard.
+
+</div>
 
 That decision was not easy. I suppose there is some amount of irony in the fact that the decision-making process leading up to this point was the most intense, drawn-out, and involved of any banning discussion I have ever seen in my years here at Wizards, and somehow we decided the best plan of action was to do nothing.
 

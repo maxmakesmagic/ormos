@@ -81,7 +81,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Ever since [you voted](/en/articles/selecting10e/2006/08-23-selecting-tenth-edition-wrap-up) for Aleksi Briclot’s [Story Circle](https://web.archive.org/web/20060912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Story+Circle) sketch in Selecting *Tenth Edition*, he’s been madly crafting new art for this powerful defensive enchantment. He was generous enough to share with us several work-in-progress stages of his piece, from his first sketches to **today’s premiere** of the final *Tenth Edition* art! Aleksi even provides some comments on each stage of the art. Check it out.
+
+</div>
 
 ![](https://i.ormos.uk/0d/fb/0dfb77954390650f7f5929285cc9408c0eabbf90a1d53caaf05563927580618c.jpg)  
  Stage 1: “It was the first doodle, just trying to find an interesting composition focused on a circle.”  

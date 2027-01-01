@@ -68,7 +68,11 @@ archive_source:
   sha256: cdc80c684f0fda7ea7390b963ee72140f0e5c15f7e513b33376c0bd6c1268b34
 render_recovery: []
 ---
+<div class="drop-cap">
+
 M**agic Online** turns nine years old on June 20 and we can't think of a better way to kick off an Anniversary Celebration than with the 2011 Community Cup. Starting June 15 we will offer several ways for you to celebrate nine great years of MTGO. The Anniversary Celebration will last until June 29.
+
+</div>
 
 The **Magic Online** 9th Anniversary Celebration will consist of the following: 
 

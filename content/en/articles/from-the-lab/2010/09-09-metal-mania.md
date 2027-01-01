@@ -138,7 +138,11 @@ render_recovery:
   - Scourglass
   occurrences: 95
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab! Here at the official laboratory of crazy combos and overall wackiness, I've previewed many a broken artifact during many spoiler seasons. ([Master Transmuter](/en/articles/from-the-lab/2009/01-21-a-masterful-transmutation) and [Time Sieve](/en/articles/from-the-lab/2009/04-15-dont-strain-yourself) especially come to mind.) And now that we're in the thick of previews for *Scars of Mirrodin* (surely the most artifact centralized block since its 2003 predecessor, *Mirrodin*) it would seem fitting that the pattern be continued. Right?
+
+</div>
 
 Apparently, the **Magic** gods have a thing for 'fitting', so indeed I do have the honor of unveiling another broken artifact. Kuldotha Forgemaster is a master of many things: Forging, Tinkering, and Not Appearing to Be a Creature At All. To see his (her? its?) likeness, simply click here and be amazed.
 

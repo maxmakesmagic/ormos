@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Easter Egg Week? I wasn't really familiar with the practice, Easter being a holiday my family didn't celebrate growing up. A little research revealed that an Easter Egg is actually brightly painted chicken ovum. I'm not sure precisely sure what that has to do with **Magic: The Gathering**, but I guess we can make it work.
+
+</div>
 
 Today's topic is the discussion from [last week's](/en/articles/limitedinformation/2006/12-05-errors-and-judgment) Limited pointing exercise. I'll give my scores and explanation, along with the averages of the voting public. As a special treat, R&D member and Limited specialist Mike Turian chimes in with his values as well. To stay in theme, Mike's comments will appear in bright pink. 
 

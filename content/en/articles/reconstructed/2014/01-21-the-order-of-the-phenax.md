@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 The Gods you'll find in *Born of the Gods* are cut from a much different cloth than in *Theros*. 
+
+</div>
 
   
 

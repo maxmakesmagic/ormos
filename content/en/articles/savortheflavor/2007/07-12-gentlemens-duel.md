@@ -1280,7 +1280,11 @@ render_recovery:
 
 ![Magus_of_the_Arena](https://i.ormos.uk/a3/89/a38975d6fbb422ad79dddaae68cf058f5dd2efd938c8a332f6598d4d2286c8ff.jpg)
 
+<div class="drop-cap">
+
 A motley crowd of Dominarian riff-raff had gathered in the makeshift arena. It was a shabby, cobbled-together structure with the same rough-around-the-edges feel as the people filling its seats. This fighting arena was run by the magi, a rare sect of battlemages whose purpose was to recreate the glory and grandeur of one-on-one combat—the way it was before war and apocalypse pitted Dominaria's finest warriors and wizards against salt, storm, and starvation. Dominaria was healing—lands were beginning to blossom again, green creeping across their salt-blanched skin. But Dominaria's warriors and mages grew hale as well, with an urge to paint her greening lands red with the glorious brush of battle.
+
+</div>
 
 Among the bloodthirsty rabble were two old friends, though neither was yet aware of the other's presence. It had been some years since the two had seen each other, years since each found himself with an unexpected power. Masrath and Tessebik had been accomplished mages since their youth, each with a knack that befuddled their schoolmasters and infuriated the bookworms and grovelers in their class. Their rare skills set them apart from the others, but brought them together immediately. Masrath, the hot-headed, impatient one, had a potent smile and nose for trouble that landed he and the more even-keeled Tessebik in hot water too many times to recount. Tessebik acted as if Masrath was a bad influence, but was quick to take advantage of his friend's ability to find excitement and action seemingly anywhere. "Someone with a cool head has to watch out for you," Tessebik would jest, "or you'll end up toast." Jest or not, Tessebik had bailed Masrath out of trouble many times. But that trouble was always fun.
 

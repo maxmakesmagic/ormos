@@ -76,7 +76,11 @@ archive_source:
   sha256: 979b8f70e766cfcf4fc828a70466299617df009d867fd3a1ed9b3468e12a2a16
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Last week you opened up your first pack of the draft, and it contained:
+
+</div>
 
 [Tidehollow Strix](https://web.archive.org/web/20090127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidehollow+Strix)  
 [Bant Panorama](https://web.archive.org/web/20090127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bant+Panorama)  

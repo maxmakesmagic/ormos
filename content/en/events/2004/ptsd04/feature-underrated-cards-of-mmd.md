@@ -76,7 +76,11 @@ render_recovery:
   - Lumengrid Sentinel
   occurrences: 25
 ---
+<div class="drop-cap">
+
 In every format, as time goes on, cards that had previously been dismissed as chaff are discovered to actually be quite strong. It didn't take a genius to figure out that cards like Shatter were high picks in this environment, but quite a few other cards have flown under the radar, waiting to be unveiled by strong showings at a Pro Tour or in articles written by some of the Internet's top players. Some quick examples:
+
+</div>
 
 **Viridian Longbow** - When a select few started taking this over Bonesplitter in Amsterdam, many thought they'd lost their minds. Then it turned out they were almost definitely right. The Longbow combines a cheap casting cost with a huge effect on the game state, as your opponent's creatures with low toughness are suddenly facing death at all moments. Late in the game, it turns into a virtual machine gun as you move it from creature to creature, gunning down anything that moves. On top of all this, a single Longbow on your side of the board means that you have inevitability. If your opponent can't do anything to put the pressure on, you'll win the long game. It's that simple.
 

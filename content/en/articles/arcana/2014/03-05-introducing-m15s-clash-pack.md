@@ -68,7 +68,11 @@ archive_source:
   sha256: 988fb573b622c4e666f7276699c77cc943fe7e15c7cee40236418d20811d45e7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 With the announcement of ***Magic** 2015* , came the quiet introduction of a new product: the Clash Pack. We didn't say anything about it during the announcement but now it's time to share some more of what this actually is. 
+
+</div>
 
 ![](https://i.ormos.uk/98/2d/982dc57af1637e3b7d8b9c9bfebbdf95930d3be36fe0852d00972db8c0972674.jpg) 
 

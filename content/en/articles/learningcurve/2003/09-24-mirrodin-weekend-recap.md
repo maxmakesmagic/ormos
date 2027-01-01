@@ -68,7 +68,11 @@ archive_source:
   sha256: 62151ad110afbd57fed1558020cd71ba0d9b1f83eb09681114531112d1c2845a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Have I mentioned that I love prerelease weekends? In addition to all the reasons I mentioned in the [Prerelease Primer](/en/articles/feature/2003/09-18-mirrodin-prerelease-primer), I get to write about Sealed Deck and Draft strategy after a prerelease—subjects that are often left untouched on this page.
+
+</div>
 
 I was at Neutral Ground in New York this past Sunday and had some opportunities to play with *Mirrodin* with a group of friends. One of the advantages to waiting until Sunday to show up is that all of your friends that played on Saturday will likely have packs from placing highly in Sealed Deck flights and booster drafts the day before. There were more than enough packs to go around and we were able to draft well into the night.
 

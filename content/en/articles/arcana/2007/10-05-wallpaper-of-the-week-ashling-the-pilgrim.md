@@ -78,7 +78,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This week's desktop wallpaper is Wayne Reynolds's **Ashling the Pilgrim** from the *Lorwyn* set. Enjoy.
+
+</div>
 
   
 

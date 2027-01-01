@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 This weekend marks the first of a series of events over the next five weeks that make up the bulk of the second quarter of the 2011 Pro Tour season. The festivities will kick off with [Grand Prix Prague](https://web.archive.org/web/20110520000000/http://archive.wizards.com/Magic/tcg/events.aspx?x=mtg/event/grandprix/prague11) and the *New Phyrexia*–infused Limited format. The first thing the coverage team will do once the Sealed product is handed out is to see where Martin Juza is sitting to get his take on building a Sealed Deck in the new format. Talking to Juza is something every **Magic** player can appreciate—a two-for-one. Not only is he the most high-profile **Magic** player from the Czech Republic, but he is widely considered to be one of the game's elite Limited players.
+
+</div>
 
 ![](https://i.ormos.uk/dd/58/dd5808010467678d12c24064775132e2e6ae378cfb9dc5015d8bc8efb851f0a9.jpg)
 

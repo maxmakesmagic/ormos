@@ -93,7 +93,11 @@ render_recovery:
   - Extinquish All Hope
   occurrences: 1
 ---
+<div class="drop-cap">
+
 There is a lot of work that goes into building each and every world **Magic** visits, both from the creative team and the rest of R&D. 
+
+</div>
 
 So when trying to determine how to tackle Greek mythology for *Theros*, R&D designer Ethan Fleischer wrote a short book called *Classical Mythology in **Magic: The Gathering***, which he described a few months ago in an [article on adapting the mythology to **Magic**](/en/articles/makingmagic/2013/09-02-an-even-handed-tale). 
 

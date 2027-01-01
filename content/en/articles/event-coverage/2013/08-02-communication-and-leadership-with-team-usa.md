@@ -51,7 +51,11 @@ archive_source:
   sha256: 5134db9929cbc2f81b78c1b819e477f4fff16167b9d25aea460d1032b2f21f77
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Here at the World *Magic* Cup, there are over 70 countries represented, each comprised of a National Team Captain, the player from each country with the highest number of Pro Points last season, and three other members who qualified through World *Magic* Cup qualifiers. With each team helmed by last year's best player, each team is guaranteed to have at least some veteran guidance from their Captain. Some teams, such as Belgium and Sweden, are stacked with talent. Others combine players with much less experience on the professional side of *Magic*.
+
+</div>
 
 As we've seen from last year's World *Magic* Cup, it is impossible to write off the teams that might lack the experience of the stronger teams in the field. One of last year's biggest storylines was Team Uruguay, which was one of the least experienced teams in the field. Despite this disadvantage, they rallied, defeating some of the top teams in the world to finish just shy of making it to the final rounds of play. Last year's finalists from Puerto Rico were more experienced than Uruguay, but they still lacked the raw power of, say, the United States, which featured Hall of Famers Brian Kibler and Luis Scott-Vargas, who finished outside of the Top 8.
 

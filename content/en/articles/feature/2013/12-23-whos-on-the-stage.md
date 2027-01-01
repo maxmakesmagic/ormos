@@ -78,7 +78,11 @@ During the holiday rerun weeks, we are presenting some of the year's most popula
 
  
 
+<div class="drop-cap">
+
 Let's talk about [Thespian's Stage](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thespian%27s+Stage). As you may already know, "thespian" is a highfalutin' word for "actor," and the card shows two actors, well, acting:
+
+</div>
 
 ![Thespian's Stage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thespian%27s+Stage)
 

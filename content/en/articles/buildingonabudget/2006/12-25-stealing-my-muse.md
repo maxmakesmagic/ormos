@@ -690,7 +690,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Ye be sailing the seas today, into the great Blue are ya? Well mates, I've got a story for you. A story about theft, betrayal, and battles most foul. A tale, if you will, about a wizard who took all from others, and gave to himself. Most of all, I give to you the story of that which brings inspiration for all stories…
+
+</div>
 
 “Self”, I thought to me, “there comes a time in every young boy's life when he has to take a rare and build a deck around it with his own two hands.” “Well,” I countered to myself, “wherein creativity and productivity lay in congress, therein is found said deck ideas.”
 

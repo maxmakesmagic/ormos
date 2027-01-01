@@ -66,7 +66,11 @@ render_recovery:
   - Echoing Truth
   occurrences: 20
 ---
+<div class="drop-cap">
+
 Normally you don't feature someone at 0-2, but at this point Japan's only Pro Tour Champion is fighting for survival, and we'd like to make sure we get him in the coverage while it's still relevant. Last year, Kuroda came out of the first day of Nationals undefeated, but couldn't piece together a solid day two in order to make the Top 8. This added to his reputation as a player who could be spectacular on day one, but often had trouble on day two of events. Obviously, that reputation went away in Kobe a few months ago.
+
+</div>
 
 This round Kuroda is up against two-time Japanese National Champion Toshiki Tskuamoto, and both desperately need a win before heading into the draft rounds.
 

@@ -98,7 +98,11 @@ reprint_of:
 
   
 
+<div class="drop-cap">
+
 Welcome back, everybody! Today I've got a smattering of brilliant ideas from readers just like you. A recent wave of creativity has washed a bunch of crazy combos ashore, onto my metaphorical beach. Not a *Plastic Beach*, sadly, but some ideas did involve some "Superfast Jellyfish" ([Dormant Gomazoa](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dormant+Gomazoa)), and one reader was taken "To Binge" on Eldrazi ([Spawnsire of Ulamog](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spawnsire+of+Ulamog)). [Kiln Fiend](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiln+Fiend) and [Splinter Twin](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin), meanwhile, are just "Broken".
+
+</div>
 
 ![](https://i.ormos.uk/35/d4/35d414a4356d3af3a7f18ce627cf78c66319643857ac216c88b2ed571475eda4.jpg)  
 

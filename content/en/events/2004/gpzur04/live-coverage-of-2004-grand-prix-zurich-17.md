@@ -78,7 +78,13 @@ render_recovery:
   - Vault of Whispers
   occurrences: 35
 ---
-![](https://i.ormos.uk/8a/f9/8af95674ed9c54315e7bcf32dec956553241759cd3bc4fd1832086ca7433be53.jpg) Two big names in the European Circuit. Yann sneaked into the second day in 63rd place. Even if they are a bit out of the running (at 21 points) we can't resist a peek at their decks.
+![](https://i.ormos.uk/8a/f9/8af95674ed9c54315e7bcf32dec956553241759cd3bc4fd1832086ca7433be53.jpg)
+
+<div class="drop-cap">
+
+Two big names in the European Circuit. Yann sneaked into the second day in 63rd place. Even if they are a bit out of the running (at 21 points) we can't resist a peek at their decks.
+
+</div>
 
 ### Game 1
 

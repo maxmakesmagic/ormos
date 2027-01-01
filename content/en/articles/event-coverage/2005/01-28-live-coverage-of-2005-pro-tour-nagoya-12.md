@@ -50,7 +50,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 These two players sat down at the table with perfect 5-0 records. A conversation revolving around Anton Jonsson almost accidentally drawing a card last match (when his [Reach through Mists](https://web.archive.org/web/20050128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reach+through+Mists) plus [Glacial Ray](https://web.archive.org/web/20050128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial+Ray) had its target removed in response) led to an exchange of amusing **Magic Online** stories as the players shuffled up.
+
+</div>
 
 "Got to mulligan. Got to look," said Anton as he checked the top cards of his deck. "Two lands…should've kept," he said, chuckling. He shuffled up for a new six. The players started with Anton wishing good luck and Josh Ravitz replying with "Thanks."
 

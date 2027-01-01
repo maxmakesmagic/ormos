@@ -63,7 +63,11 @@ render_recovery: []
 
 ![](https://i.ormos.uk/55/36/5536612af908986337dfc327e63e71cd432955b151d44d75ad689d50070f8214.jpg)*Robert Jurkovic of Slovakia is in with a win ...*
 
+<div class="drop-cap">
+
 Entering the final round of competition, Japanese player Naoki Shimizu sat down to lock horns with Slovakian Robert Jurkovic. Either player was “in with a win,” and the two settled in for a tough match. Robert had brought a version of the blue-black [Dark Depths](https://web.archive.org/web/20091017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Depths) deck he had designed in conjunction with Czech star Martin Juza. The two had performed masterfully with the stack of 60 on the weekend (Juza was presumed to be a lock for Top 8 after Round 15). Shimizu was battling with an equally powerful strategy in the form of Dredge. The question was which player’s deck would be more powerful in this final round?
+
+</div>
 
 As Shimizu shuffled to prepare, he showed off the Pro Tour merchandise he had picked up over the years: a bag marked Hollywood, an emblazoned deck container from the city of Berlin, and so on. “I need to get something from Austin!” the plucky pro said with a smile. And if he wins this round, he’s got a shot at taking home a Pro Tour trophy.
 

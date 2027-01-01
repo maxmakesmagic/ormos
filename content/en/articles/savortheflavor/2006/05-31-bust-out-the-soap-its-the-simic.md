@@ -188,7 +188,11 @@ render_recovery:
   - peek
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It is the ninth out of ten *Ravnica* block guild theme weeks. Back at the beginning, these theme week articles were pretty down and dirty with the basics of the guilds’ themes, attitudes, and characters. Now that we have had since September to experience the guilds in art, flavor text, novels, and game play, I just don’t feel like it’s necessary to rewind back to the basics. Instead, we’re going to have a little fun at the expense of the guild that, in my opinion, has the least fun of them all. 
+
+</div>
 
 ![](https://i.ormos.uk/fe/e7/fee72cb87c3695704ab2e2fb75c1311343552abf4d13239ac9378f5fc36d274f.jpg)
 

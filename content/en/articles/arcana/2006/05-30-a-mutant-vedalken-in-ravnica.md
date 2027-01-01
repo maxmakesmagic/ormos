@@ -86,7 +86,11 @@ render_recovery:
   - Vigean Graftmage
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Remember the Vedalken from *Mirrodin* block? The four-armed water-breathing guys? To refresh your memory, the Vedalken Mastermind looked like this:
+
+</div>
 
   
 

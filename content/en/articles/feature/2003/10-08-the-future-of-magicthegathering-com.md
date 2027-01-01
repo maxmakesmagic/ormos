@@ -78,7 +78,11 @@ render_recovery: []
 ---
 > *"I may steal Aaron from you someday. What do you think about that?"*
 
+<div class="drop-cap">
+
 When Bill Rose (V.P. of R&D) first said those words, we were at a barbeque at Jeff Donais' house on some random sunny Seattle weekend and I just kept thinking to myself... *man... I knew this would happen!*.
+
+</div>
 
 ![Cultural Exchange](https://i.ormos.uk/29/15/29151db073288e36348f1bc943a12811745b88d9b9792faa9172972094bd6218.jpg)
 

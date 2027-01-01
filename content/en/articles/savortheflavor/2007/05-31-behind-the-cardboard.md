@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ## The unsung heroics of the *Future Sight* names and flavor text team.
 
+<div class="drop-cap">
+
 When a **Magic** card comes off the assembly line looking all spiffy, it feels pretty good to have had a hand in its creation. I've been lucky enough to get that feeling from cards I have illustrated over the last 8 years. I've even had the supreme luck of being able to watch cards that I have designed roll out onto the showroom floor. That feels cool too. But, for some reason, nothing gives me more pride than looking at the cards that sport the best work of the names and flavor text team.
+
+</div>
 
 As the fortunate Wizard who has played skipper to the writing team, it makes sense that I would feel the most pride when admiring the part of the cards in which I was most involved. While designing *Future Sight* cards was darn cool, I was still just one of Rosewater's toadies, and while working one the development team, I was pretty much the random dude called upon for the layman's (read: scrub's) opinion. But with names and flavor text, the ship was mine to sink or sail.
 

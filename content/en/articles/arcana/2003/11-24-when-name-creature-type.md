@@ -78,7 +78,11 @@ archive_source:
   sha256: e1007da98e0da4fdfc957bdd1466088fe0504c9c829586621b65c2facb3ba6aa
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Some no-nonsense creature cards just come out and say what they are right in their name. How many cards can you think of that have the same name as creature type?
+
+</div>
 
 Several cards with one-word names share that word with their creature type, such as [Orgg](https://web.archive.org/web/20031124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orgg), [Cockatrice](https://web.archive.org/web/20031124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cockatrice), [Clone](https://web.archive.org/web/20031124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone), [Fungusaur](https://web.archive.org/web/20031124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fungusaur), [Nekrataal](https://web.archive.org/web/20031124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nekrataal), and [Nightmare](https://web.archive.org/web/20031124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightmare). 
 

@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 I started playing a long time ago. We are talking *Ice Age*/*Fourth Edition* long time ago. My first games were with a group of friends who had been playing for six months to a year, and no one even considered playing one on one. The games were huge and epic. There was a mystery about the game, since none of us, especially me, knew all the cards. When someone built a new deck or bought packs, we never knew what we were going to see.
+
+</div>
 
 In those early games, huge Dragons and impressive creatures were the top of the heap. [Baron Sengir](https://web.archive.org/web/20140408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baron+Sengir) was my big gun and everything else was valued based on how big it was or how it would help get the Baron out a little faster.
 

@@ -74,7 +74,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I've always thought it was a shame how often Kiki-Jiki just ends the game, so I set out to build a Commander deck where he wouldn't. The idea is that Kiki-Jiki is sweet, and has a ton of combos, but none of them are actually infinite. I wanted to figure out a way to only slightly crack the mirror, not just full-on break it.
+
+</div>
 
 I divided the creatures I was planning on playing into two main categories, the first being "creatures that are awesome to copy."
 

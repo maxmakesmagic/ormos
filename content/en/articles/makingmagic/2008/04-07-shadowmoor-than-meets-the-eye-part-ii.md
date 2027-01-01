@@ -267,7 +267,11 @@ display_title: <i>Shadowmoor</i> than Meets The Eye, Part II
 
 > [*Previously in Making **Magic***](/en/articles/makingmagic/2008/03-31-shadowmoor-than-meets-the-eye-part-i) *– Created during* Ravnica *block as a means to approach multicolor from a different vantage point than* Invasion *did, hybrid was born. But hybrid combined with traditional multicolor was a little too brain- numbing, so hybrid was sent packing. Until development, that is, when it was decided that* Ravnica *block would just use a wee bit. The big thrust was being saved for* Time Spiral*. Until that is, nostalgia muscled it out of the set. Then along came* Lorwyn *and* Shadowmoor *with its wacky two mini-block year.* Lorwyn *was chosen to be tribal, and Mark was looking for another set theme that would mesh with it. Realizing that tribal worked well because cards in the next block had to have creature types and thus could play along with* Lorwyn *block's themes without having to dedicate any rules text to* Lorwyn*'s tribal theme, Mark stumbled upon the idea of using color as a theme for the second block which, of course, allowed him to bring back the mechanic he'd be dying to use for the last three years: hybrid. All that was left now was figuring out how exactly to build a set around hybrid.*
 
+<div class="drop-cap">
+
 Welcome to *Shadowmoor* Preview Week, Part Deux. This week I'll be continuing my story of *Shadowmoor*'s design. I will also be showing off another preview card, this time something I hinted in my pre-preview tease [several weeks back](/en/articles/makingmagic/2008/03-24-shaman-you). As usual, I'll drop it in when the time is right. I've spent several different columns hinting at all the potential hybrid had. Last week I explained that I've been dying to build a block around it. This week I am going to dive into how exactly I did just that.
+
+</div>
 
 ### Two for the Price of One
 

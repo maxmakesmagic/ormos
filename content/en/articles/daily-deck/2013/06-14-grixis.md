@@ -108,7 +108,11 @@ render_recovery:
   - Slaughter Games
   occurrences: 49
 ---
+<div class="drop-cap">
+
 It's unusual to see a blue control deck in Standard without Sphinx's Revelation, but Purpler managed to 4–0 a Standard Daily Event with an honest Grixis deck. 
+
+</div>
 
  ![Jace, Architect of Thought](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Jace,%20Architect%20of%20Thought&options=) 
 

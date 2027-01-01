@@ -62,7 +62,11 @@ render_recovery: []
 ---
 [](https://web.archive.org/web/20040922000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/chk/kikijiki)
 
+<div class="drop-cap">
+
 Ready for another story about the heroes of Kamigawa? Check out the [*Champions of Kamigawa* site](https://web.archive.org/web/20040922000000/http://archive.wizards.com/magic/displayexpansion.asp?set=chk&page=1) for an update in the "Meet the Champions" area.
+
+</div>
 
 This week's story is "**[The Dragon's Errand](https://web.archive.org/web/20040922000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/chk/kikijiki)**" by Alexander O. Smith. It's the story of the akki legend Kiki-Jiki got his epithet, "the [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20040922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kiki-Jiki%252C%2BMirror%2BBreaker)." Enjoy!
 

@@ -1269,7 +1269,11 @@ render_recovery:
 ---
 ![House of Cards](https://i.ormos.uk/a5/e4/a5e415c1e42be76a221aca168e1ca459fe50babdb66a779073ff1a9de4e307c3.jpg)
 
+<div class="drop-cap">
+
 Today marks the fiftieth "House of Cards" article, of which I'm quite proud. Several weeks ago, I decided I wanted to do something different and cool for #50. I thought about getting a guest columnist or loading the article with decklists or maybe doing another Deck Challenge. None of these options felt quite right, though.
+
+</div>
 
 As I look back on this past year, the only thing I've wanted to do and haven't done is provide a window into the evolution of a deck—from initial idea to polished decklist (understanding that "polished" means that you feel happy with the deck, not necessarily that it will win you fame and fortune). I haven't yet circled back to an initial deck idea and shown how the deck changed through playing. In fact, my numerous "House of Cards" first drafts never make it to a second draft, much less a final draft. 
 

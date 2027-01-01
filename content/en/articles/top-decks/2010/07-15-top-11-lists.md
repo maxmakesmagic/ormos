@@ -75,7 +75,11 @@ archive_source:
   sha256: 3280f87fafee45d3bbfe5fb860222f6815aefcfdf242adeb5e7c2ec37b17dd76
 render_recovery: []
 ---
+<div class="drop-cap">
+
 So, in honor of ***Magic** 2011* I decided to do some top *eleven* lists; specifically, one for each of **Magic**'s five colors.
+
+</div>
 
 Plus, in addition to the eleven best from each color for Constructed, I am adding some additional discussion around some cards that just seem interesting, promising, or provocative ... anybody can like [Primeval Titan](https://web.archive.org/web/20100715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan); but *talk about* [Frost Titan](https://web.archive.org/web/20100715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Titan)? That takes a real mage.
 

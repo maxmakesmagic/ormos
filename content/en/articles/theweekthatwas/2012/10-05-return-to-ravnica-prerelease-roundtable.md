@@ -76,7 +76,11 @@ archive_source:
   sha256: 1074d0b986f2779e48490c3beb557206d42b7f5d6846e6a2017e5eb1b0cb1569
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As record-breaking numbers of you are very well aware, this past weekend was the first threshold crossing on the *Return to Ravnica*. There were Prerelease tournaments held all around the globe, with attendance numbers exceeding the previous high-water mark set during the *Innistrad* Prerelease weekend. In the days leading up to the weekend, with so much excitement built up around the set, there was extra scrutiny paid to the stores and tournament organizers and whether or not they would be up to the task at hand.
+
+</div>
 
 <table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Isperia, Supreme Judge" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Isperia%2C+Supreme+Judge"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Niv-Mizzet, Dracogenius" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Niv-Mizzet%2C+Dracogenius"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 

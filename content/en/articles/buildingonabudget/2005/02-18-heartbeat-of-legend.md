@@ -86,7 +86,11 @@ render_recovery:
 ---
 ![Mana Flare](https://i.ormos.uk/35/b0/35b045392cd7c719e86a5029ec0c3c9bcea9b2b3671c5caa72fdb2d535554aa1.jpg)
 
+<div class="drop-cap">
+
 Back when we started playing **Magic**, we all had our favorite pet cards that we tried to do cool things with. The very first deck that I put real effort into revolved around one such card. For me, that card was [Mana Flare](https://web.archive.org/web/20050218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Flare). Ah, beautiful, bountiful mana. The [Mana Flare](https://web.archive.org/web/20050218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Flare) provided me with an awesome way to abuse platinum hits like [Fungal Bloom](https://web.archive.org/web/20050218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fungal+Bloom) and [Stream of Life](https://web.archive.org/web/20050218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stream+of+Life)…
+
+</div>
 
 Ok, so maybe the deck wasn't such a smashing success, but it was a lot of fun. At least my [Rock Hydra](https://web.archive.org/web/20050218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rock+Hydra)s has a lot of heads to go around! In one particular game against Mike Turian, I had cast all four [Stream of Life](https://web.archive.org/web/20050218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stream+of+Life) and gained over a hundred life! At the time I was simply shocked that I managed to do such a crazy thing…of course, two hours later he still beat me, but then again, Mike was always pretty sharp at **Magic**, even back in the old days.
 

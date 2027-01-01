@@ -904,7 +904,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Hello! Thanks to everyone who gave me such a warm reception last week in my [“Building on a Budget” debut](/en/articles/buildingonabudget/2005/03-21-ninjutsu-from-samurai-to-ninja). I was especially impressed by the number of people who really dug into last week's Ninja deck to offer suggestions and card-choice analysis. Keep up the good work!
+
+</div>
 
 A few tidbits before we get started:
 

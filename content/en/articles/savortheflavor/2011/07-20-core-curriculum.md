@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: c6537f9c29b65e6029e385a282429f0308ce8ad4436af9e023d54a2bdcb95dff
 ---
+<div class="drop-cap">
+
 It's Core Set Week, and I want take the opportunity to talk about the kinds of decisions that get made in designing a core set, and the lessons we've learned from doing so. This article is not about any particular cycle or individual card—I'll pick back up on the [card-by-card set flyby](/en/articles/savortheflavor/2011/07-13-m12-from-the-inside-part-1) next week. (Or possibly some other week. Don't try to pin me down, man! I live the spontaneous, schedule-be-damned life of a **Magic** creative designer. \*dons sunglasses, points chiseled chin into breeze\*) (\*clears throat, doffs sunglasses, humbly resumes typing article\*) Instead of about individual cards, this article is about *lessons.* Principles. Philosophies. Making ourselves into smarter people. And it's about fulfilling the goal of what the core set is there to do.
+
+</div>
 
 ![](https://i.ormos.uk/a2/b9/a2b97e03fd171120a0e48f3988f8b479618873521daf948ecce9ee9f1af7ac92.jpg)  
 

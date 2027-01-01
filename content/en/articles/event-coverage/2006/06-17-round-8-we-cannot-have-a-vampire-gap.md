@@ -43,7 +43,11 @@ archive_source:
   sha256: 333e59d2d20a9043b48b3f8c8d895616d2b4649e1b6c8442a05a9180f90199b1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Who Would You Do Zis?' came from Nassif," noted the notoriously grumpy Rich Hoaen. "We were all at efro's house for the last week and Nassif just kept saying that phrase, so we stole it. Then we played Nassif's team yesterday and Nassif was like, 'Why would you?'"
+
+</div>
 
 Hoaen is teamed up with a pair of Swedes this weekend in the equally grumpy and no less amusing Anton Jonsson and Pro Tour-London Top 8 member Johan Sadeghpour. Sitting across from Rich and company are Tim Aten's former children from :B, Gadiel Szleifer and John Pelcak.
 

@@ -75,7 +75,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Earlier this week, [I covered Makihito Mihara's Standard deck](https://web.archive.org/web/20140220000000/https://magic.wizards.com/en/articles/archive/perfect-curve-2014-02-18-0) with *Born of the Gods*. Today, I have Aaron Lewis's decklist, which is absolutely chocked full of *Born of the Gods* cards! 
+
+</div>
 
 ![Meletis Astronomer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meletis+Astronomer)
 

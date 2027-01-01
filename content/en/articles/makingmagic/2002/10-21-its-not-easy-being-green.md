@@ -100,7 +100,11 @@ archive_source:
   sha256: 809069a472f6c82f3fa2f4c6b2606a65451cb1f89e9419adce97803f5db9dc70
 render_recovery: []
 ---
-Welcometo Green Week! This week we'll be exploring the color of nature and growth. This, by the way, is the first of five theme weeks dedicated to the colors of **Magic** (expect to see future color weeks later this year and early next year).
+<div class="drop-cap">
+
+Welcome to Green Week! This week we'll be exploring the color of nature and growth. This, by the way, is the first of five theme weeks dedicated to the colors of **Magic** (expect to see future color weeks later this year and early next year).
+
+</div>
 
 As I've mentioned in previous columns, I believe one of Richard Garfield's most innovative creations when he made the game of **Magic** was the color wheel. The color wheel is the one thing that ties together all the flavor and mechanical aspects of the game. To me, it is the heart of **Magic**. As such, I have spent a great deal of time understanding how the color wheel works.
 

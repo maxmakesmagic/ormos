@@ -68,7 +68,11 @@ archive_source:
   sha256: 128abbf6bcbeaa36210e69acbb8e57d3600713c59a648bf852ce195b841a3142
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello **Magic Online** players. Since [my last article](/en/articles/feature/2014/03-17-wide-beta-update), we've officially left winter behind and said hello to spring, which in the Seattle area means rain, rain, and more rain. Spring also represents new beginnings and transformations, however, and the Wide Beta has reached a major milestone, so let's check in on its progress and announce the date of our next Wide Beta Spotlight.
+
+</div>
 
 ## April
 

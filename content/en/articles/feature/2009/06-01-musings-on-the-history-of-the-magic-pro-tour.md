@@ -68,7 +68,11 @@ archive_source:
   sha256: fbcc13ba677c0681d25757977490afc2457b3d733a8a0fdd5720c4a9b3c65b85
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I first heard about the concept of the Pro Tour one autumn afternoon in 1995. Henry Stern and I were listening to someone from Wizards of the Coast spout nonsense about a paid professional circuit that would begin the following year with a large prize pool and tournaments spanning the globe. This all sounded too good to be true. After all, I'd only received a Hurloon Minotaur jacket and a cool life counter for winning Nationals that year, and taking third at Worlds netted me a box of *The Dark* boosters. 
+
+</div>
 
 Then came the call. Mark Rosewater informed me I would be one of about ten players to get an automatic invitation to the first Pro Tour event in New York City. (The rest of the players qualified by being the first to call and register. The phone lines were busy, to say the least.) First prize would be more than $10,000. The thought of actually making money at the hobby that consumed my time astounded me. I began to practice immediately. 
 

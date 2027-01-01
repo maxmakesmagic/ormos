@@ -84,7 +84,13 @@ archive_source:
   sha256: 49ab3dc89603cdb9b296288f2c54c6837e229e4c9e5cda4dd70546c1a89b666b
 render_recovery: []
 ---
-[To Arms!](https://web.archive.org/web/20070720000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=To%2BArms%2521)First off, a big thanks to all of you that participated in last week's [pointing exercise](/en/articles/latestdevelopments/2007/07-13-making-sealed-work). I hope thinking about *Tenth Edition* cards for Limited play was helpful preparation for [your Game Day experience](https://web.archive.org/web/20070720000000/http://boards1.wizards.com/showthread.php?t=886635).
+[To Arms!](https://web.archive.org/web/20070720000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=To%2BArms%2521)
+
+<div class="drop-cap">
+
+First off, a big thanks to all of you that participated in last week's [pointing exercise](/en/articles/latestdevelopments/2007/07-13-making-sealed-work). I hope thinking about *Tenth Edition* cards for Limited play was helpful preparation for [your Game Day experience](https://web.archive.org/web/20070720000000/http://boards1.wizards.com/showthread.php?t=886635).
+
+</div>
 
 Now that Game Day is over and most of you had a taste of actually playing the format, let's compare your pointing results with those from R&D. But first, a caveat about the system. We call what we do "Limited pointing" and not "Sealed Deck pointing" because we give the cards one number that more or less covers their power in both Sealed Deck and Booster Draft. I fully understand that some cards get more powerful from format to format, especially those that require some critical mass of support to play well, like Slivers or the "collect me" cards from *Coldsnap* (such as [Surging Flame](https://web.archive.org/web/20070720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surging+Flame) and [Krovikan Mist](https://web.archive.org/web/20070720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krovikan+Mist)). But it is a much simpler system just to give them one number, which is more or less an average of the card's usefulness in the two formats, and that number does a lot to help us keep the colors balanced in Limited and casual Constructed.
 

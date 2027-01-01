@@ -60,7 +60,11 @@ archive_source:
   sha256: 93c207345aaee812ac7dfb2ae60bb455eefc463c0479acca5711d3506470870e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper features Raymond Swanland's [Roil Elemental](https://web.archive.org/web/20091002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roil+Elemental) art from *Zendikar*. Enjoy.
+
+</div>
 
 ![Roil Elemental](https://i.ormos.uk/77/fe/77fe01ec518bd3c0c96b63af8d84d7d4a425d6c1f3c39287b66052789f5fcaad.jpg)
 

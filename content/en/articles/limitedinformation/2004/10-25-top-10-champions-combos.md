@@ -183,7 +183,11 @@ render_recovery:
   - Blind with Anger
   occurrences: 170
 ---
+<div class="drop-cap">
+
 I like lists. I'm sure everyone does really, especially people who play **Magic**, as they typically will have a logical mind and putting things in lists is a very logical thing to do. Given that this week is Top 10 Week I hope you like lists too because you may well see one or two!
+
+</div>
 
 Before we start, I want to give some feedback on the results of the poll I ran a couple of weeks ago asking for opinions on what formats this column should cover. 
 

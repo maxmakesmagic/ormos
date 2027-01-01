@@ -124,7 +124,11 @@ render_recovery:
   - Sword of Body and Mind
   occurrences: 311
 ---
+<div class="drop-cap">
+
 Last week I worked on a rareless deck that had the ability to compete with some of the most established decks in the metagame. Since that column, a lot of you have sent me emails asking what rares I would add to the deck if I was not overly concerned with keeping the rareless theme.
+
+</div>
 
 This week, I'm going to take the rareless deck [from last week](/en/articles/buildingonabudget/2011/03-23-rareless-and-careless) and upgrade it with a few different rare cards. We'll start by taking a look at the deck from last week:
 

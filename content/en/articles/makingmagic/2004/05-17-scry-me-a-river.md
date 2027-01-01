@@ -84,7 +84,11 @@ archive_source:
   sha256: 21be8e9c78dff2525b06d9c5d90d20bde9ac108f6f7c51c842cadfd767a04adc
 render_recovery: []
 ---
-Let'snot waste any time getting to the preview card.
+<div class="drop-cap">
+
+Let's not waste any time getting to the preview card.
+
+</div>
 
 ![](https://i.ormos.uk/45/7c/457cd58d21ce476910a327d2281800d94e55211c52cf6c31208586550bc7ff72.jpg)
 

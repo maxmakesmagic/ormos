@@ -76,7 +76,11 @@ archive_source:
   sha256: d1543003594269be7301b4ac4dc90b7c3e0bdc4cf5a699e27da730038a864f13
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Remember how cool the [9th Edition Fat Pack](https://web.archive.org/web/20050919000000/https://magic.wizards.com/en/node/608941) looked?
+
+</div>
 
 ![](https://i.ormos.uk/67/a2/67a2ad1db92425009c7820d40f32ffe847514977cbd612bdb70adae28795f4a7.jpg)
 

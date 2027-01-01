@@ -67,7 +67,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Making a mashup can be difficult, but it's easily one of the most rewarding things to do in **Magic**. Occasionally, you can take the finer points of two different decks, splice them together, and end up with something that is well-positioned to dominate a format. It happens infrequently, but when it does, it's usually pretty powerful. 
+
+</div>
 
 ![Stormbreath Dragon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stormbreath+Dragon)
 

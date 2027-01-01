@@ -81,7 +81,11 @@ render_recovery:
 
 > *"Dragon creatures you control get +3/+3."*
 
+<div class="drop-cap">
+
 Seriously? That's a lot of pumpage. I've had this strange soft spot for [Crucible of Fire](https://web.archive.org/web/20081218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crucible+of+Fire) ever since the first time I got one fourteenth pick in a draft. The reason the soft spot is strange is because I've never actually taken the time to build a deck around it. That's about to change, however.
+
+</div>
 
 <table><tbody><tr><td><p><br><i><b>&quot;The dragon is a perfect marriage of power and the will to use it.&quot; <br>—Sarkhan Vol</b></i></p></td></tr></tbody></table>
 

@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: b2e96f456cc69ac6da26f7c6d06f2c3705eb367308a3a1dc9a6c2a39c46e7306
 ---
+<div class="drop-cap">
+
 United States Nationals in Indianapolis have come and gone, and in their wake they have left a national team helmed by Ali Aintrazi, with David Ochoa and Haibing Hu as his wingmen. The players navigated eight rounds of Standard and six rounds of ***Magic** 2012* Booster Draft before cutting to Top 8—a Top 8 that will be remembered for having six of eight players piloting Caw-Blade despite a wide variety of decks performing at the top of the Standard pack.
+
+</div>
 
 Aintrazi seemingly picked the perfect deck for the Top 8, where he defeated Caw-Blade decks in two out of three rounds. Throughout the tournament Aintrazi only lost two *games* to Caw-Blade with his Blue-Black Control deck, and both of those were in the Top 8. I first became aware of Aintrazi at the beginning of 2010 when he was advancing to the semifinals of an Atlanta area tournament with Jund.
 

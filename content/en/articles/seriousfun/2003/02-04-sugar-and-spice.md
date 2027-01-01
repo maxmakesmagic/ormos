@@ -629,7 +629,11 @@ render_recovery:
 ---
 ### White need not be so nice
 
+<div class="drop-cap">
+
 Of the five colors, I enjoy white the least. Part of this is because of life gain like Congregate. Part of this is the legacy of cards like Armageddon and Limited Resources. And part of this is the gradual weakening of white's resources over time - the years since the Rebel chain have not been kind.
+
+</div>
 
 Put briefly, white slows down group games, makes them boring, and has no recent champion to blaze a path to victory. Recent storyline notwithstanding, it's the "nice" color. Who plays this game to be nice?
 

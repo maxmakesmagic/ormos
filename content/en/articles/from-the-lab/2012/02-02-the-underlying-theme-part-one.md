@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab. Although my attention has recently been devoured by *Dark Ascension* and all of its goodness, I have some thematic matters to attend to for this week and next. Before last year ran out, I announced another of my silly but endearing contests.
+
+</div>
 
 ![](https://i.ormos.uk/cf/73/cf73bb9c4fc4550f608b698322e25c12160f6bfd85a154efa4e793eacf2a9560.jpg)  
 

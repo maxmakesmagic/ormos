@@ -83,7 +83,11 @@ archive_source:
   template: contentful
   sha256: 7046e42e0a40086db79a40522bbfeb91d0572d38e4e7102256c11ac73d7a1894
 ---
+<div class="drop-cap">
+
 Sarusin sat in a dimly lit room far beneath the cobbled streets of Ravnica. He knew by the air that he was underground—the smell and sounds were different underground. Where he was exactly he had no idea, which was strange, as Sarusin knew the tunnels under the Seventh District quite well. He should; he grew up in them.
+
+</div>
 
 Now he looked about, but nothing seemed familiar. He was somewhere else, although he could not remember how he got there. Just as he moved to get up out of the chair, a soft voice poured out of the darkness at the edge of the candlelight.
 

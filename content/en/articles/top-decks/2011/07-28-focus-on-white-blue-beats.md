@@ -101,7 +101,11 @@ render_recovery:
   
   
 
+<div class="drop-cap">
+
 You can take the [Stoneforge Mystic](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) and the [Jace, the Mind Sculptor](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) out of Caw-Blade... but apparently leaving the "Caw" ([Squadron Hawk](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk)) and the "Blade" ([Sword of Feast and Famine](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Feast+and+Famine)) leaves a heck of a deck list. Several recent tournament results—including more than one high-profile event just this past weekend—saw Caw-Blade reappropriations in top spots (including *the* top spot, on more than one occasion).
+
+</div>
 
 The most impressive of these was probably the 2011 France National Championship. The now-reigning king of France had to go through Pro Tour Hall of Famer Olivier Ruel on the way to his title; his weapon of choice... You guessed it! Caw-Blade!
 

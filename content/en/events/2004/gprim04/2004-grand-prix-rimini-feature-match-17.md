@@ -74,7 +74,13 @@ render_recovery:
   - Thirst for Knowledge
   occurrences: 24
 ---
-![](https://i.ormos.uk/91/57/9157c4e8ff0bb1c14e31bd2fa4c91ee95af79a1eab2900ae21a9196acca67a62.jpg) Both players have three losses and have to win out to have a shot at top 8 and both of them are running the KCI (Krark-Clan Ironworks) combo deck.
+![](https://i.ormos.uk/91/57/9157c4e8ff0bb1c14e31bd2fa4c91ee95af79a1eab2900ae21a9196acca67a62.jpg)
+
+<div class="drop-cap">
+
+Both players have three losses and have to win out to have a shot at top 8 and both of them are running the KCI (Krark-Clan Ironworks) combo deck.
+
+</div>
 
 They both kept their opening hands, Summersberger taking a little longer to decide himself.  
  But it was Jose who missed two land drop after sacking a Chromatic Sphere and casting a Serum Visions, while the Austrian player got a leonine Elder and a prism out. He safely played an Ironworks next while Jose was still stuck on one land, helpless. The Argentinean finally drew a second land and tried to summon his own Elder of his Talisman of Dominance but I just couldn't let that happen. It didn't matter anyway as Summersberger had the Fabricate to end the game on the next turn.

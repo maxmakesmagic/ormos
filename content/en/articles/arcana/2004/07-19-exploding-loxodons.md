@@ -99,7 +99,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Engineered Explosives" src="https://i.ormos.uk/60/61/60617e66d42ccdc1f9d3d3d1585ad1c71881d3610f1efca075ac9e7faa157577.jpg"></a></figure>
 
+<div class="drop-cap">
+
 The art of [Engineered Explosives](https://web.archive.org/web/20040719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engineered+Explosives) by Ron Spears illustrates rather well what the card does, and even gives an example about a specific use of it.
+
+</div>
 
 The concept of [Engineered Explosives](https://web.archive.org/web/20040719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engineered+Explosives) is that it's a mystical bomb, infused with energy from several of the Mirrodin suns, that can selectively destroy certain objects but not others. You can see the "bomb" exploding in the foreground.
 

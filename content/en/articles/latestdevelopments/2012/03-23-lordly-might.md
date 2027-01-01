@@ -76,7 +76,11 @@ archive_source:
   sha256: 96e07d01e7d211a2947a4260b254d60777e36f71dee8376be171d9a9c3c0ad45
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I remember distinctly that I was defeated in my election for 8th-grade class president by a guy named Jordan whose slogan was "Lordy, Lordy, Vote for Jordy."
+
+</div>
 
 That is not what I intend to write about for Lord Week.
 

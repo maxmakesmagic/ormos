@@ -1078,7 +1078,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Last Sunday was the finals of the MTGO World Championship Qualifier. This is now the second time that MTGO play has put someone on the Pro Tour (Andrew Cuneo was the first, from last year's Worlds Qualifier). Congratulations to Toshinori Shigehara of Japan, who piloted his Tooth and Nail build to victory in the finals! Here are the top 8 decklists:
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h2>“tori3” - Toshinori Shigehara, Japan</h2>

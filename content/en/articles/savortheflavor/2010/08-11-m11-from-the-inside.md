@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 8d6c367e6a77534fcbb4827c6e1d3a2581e04b7c175c5043b3f48c5703b847e1
 ---
+<div class="drop-cap">
+
 Despite how many dream of being a designer for **Magic**, I have to confess: I didn't set out to design any ***Magic** 2011* cards. I'm here to wrangle sentences and make up words. To me, officially, that rules text box is *terra incognita*, except for when there's room for our writing teams to plant some flavor text in it.
+
+</div>
 
 So when I showed up to my first M11 meeting, the possibility of actually forging hunks of rules text—gloves and goggles on, smacking away at it with the hammers of playtesting while it cooled—was barely on my radar. I was there as a "Creative rep," a kind of combination Imagination Facilitator and Bad Cop; there to point the designers toward resonant fantasy tropes while policing individual card designs so we didn't end up with cards that wouldn't fit **Magic**.
 

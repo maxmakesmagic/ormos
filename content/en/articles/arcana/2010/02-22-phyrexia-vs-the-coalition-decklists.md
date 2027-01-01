@@ -133,7 +133,11 @@ render_recovery:
   - Urza's Rage
   occurrences: 68
 ---
+<div class="drop-cap">
+
 As you may be aware, *Phyrexia vs. The Coalition* was played at [Pro Tour–San Diego](/en/events/2010/ptsd10/gortzen-goes-all-the-way-in-san-diego) this weekend by *Robot Chicken* writers. If you weren't aware of that, we apologize for springing this information on you like that. You can get [the whole story here](/en/events/2010/ptsd10/theyre-alive-robot-chicken-and-phyrexia-vs-the-coalition).
+
+</div>
 
 The action looked like this.
 

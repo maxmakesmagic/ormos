@@ -504,7 +504,11 @@ render_recovery:
 
 ![Ben Stark](https://i.ormos.uk/3a/b0/3ab0cfe3876ed56d76281181f1097bfb49aee67be55f827a6b8f6acae1f47722.jpg)
 
+<div class="drop-cap">
+
 USA's Ben Stark and the Netherlands' Frank Karsten are both looking good at 8-2. Stark made the Top 8 of the most recent Pro Tout (Kobe) with an affinity deck, so it is fitting that he sits down with a draft version of the same deck. His opponent, Frank Karsten, is one of the best Dutch players and has had great success in the team format.
+
+</div>
 
 "Have a die?" asked Stark as they shuffled up. Karsten said that he did, and Stark commented that Karsten was "the first pro ever to bring a die. Usually little kids have them…"
 

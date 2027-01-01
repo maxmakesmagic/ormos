@@ -76,7 +76,11 @@ archive_source:
   sha256: f96cf3624cdb29921f3be8ac46c5ab8de6bba45ec8ec97ec436b05f49468813e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Shudder off those icicles. Dump that wrapping paper in the mana-powered incinerator. Scour your mind of resolutions. Time's been wasting. We're already five days into 2011—well over one percent of our world's current helio-orbital journey—and we haven't peeped a word about **Magic** flavor yet.
+
+</div>
 
 In less than two weeks this site will bloom open with *Mirrodin Besieged* previews like a confident sea anemone made of *clandestine truth*. So we have to cram in all we can today. Carpe vorthem: seize the flavor. So for the most efficient injection of today's content syringe, I'm gleaning some of the goods from my fortnight-neglected mailbox. Today we'll address some significant fraction of those questions that need answered before we get all *Besieged*. Flavor text. Geomancers. A few further thoughts on the properties of darksteel. And the role of cultural anthropology in world-building. Yep, it's a mailbag column all right. Let's get to it.
 

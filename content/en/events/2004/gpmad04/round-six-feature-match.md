@@ -84,7 +84,13 @@ render_recovery:
   - Slith Bloodletter
   occurrences: 42
 ---
-![](https://i.ormos.uk/20/05/2005d744e4822b87d73f36311d9330f39a3d80dd96f256672910a78217dd92e2.jpg) Gutierrez is another trial winner riding his deck to a perfect score so far. Across from him sits a player we have been calling a veteran for years. Levy is a perennial top finisher in European Grand Prix's and was one of the victims of the huge crowd in Grand Prix Munich (where despite over one thousand players only sixty-four reached the second day, meaning a 7-1-1 score was NOT enough for day two).
+![](https://i.ormos.uk/20/05/2005d744e4822b87d73f36311d9330f39a3d80dd96f256672910a78217dd92e2.jpg)
+
+<div class="drop-cap">
+
+Gutierrez is another trial winner riding his deck to a perfect score so far. Across from him sits a player we have been calling a veteran for years. Levy is a perennial top finisher in European Grand Prix's and was one of the victims of the huge crowd in Grand Prix Munich (where despite over one thousand players only sixty-four reached the second day, meaning a 7-1-1 score was NOT enough for day two).
+
+</div>
 
 ### Game 1
 

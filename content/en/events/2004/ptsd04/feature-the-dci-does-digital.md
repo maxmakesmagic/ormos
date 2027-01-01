@@ -52,7 +52,13 @@ archive_source:
   sha256: d93fa16d477fdcbba347e94180965c2d4315aba12a60da4c06cdb1d959359234
 render_recovery: []
 ---
-![Get her digits, dawg!](https://i.ormos.uk/43/a0/43a034590d9918fa8e52eef87cce74b65fe5d6ce8b0cda1b1007fdffaae1ec65.jpg "Get her digits, dawg!") The word "technology" gets tossed around quite a bit in these circles, and it usually refers to advancements in deck building within a metagame. Not this time; this article deals with an actual technological advance that impacts players here at the Pro Tour.
+![Get her digits, dawg!](https://i.ormos.uk/43/a0/43a034590d9918fa8e52eef87cce74b65fe5d6ce8b0cda1b1007fdffaae1ec65.jpg "Get her digits, dawg!")
+
+<div class="drop-cap">
+
+The word "technology" gets tossed around quite a bit in these circles, and it usually refers to advancements in deck building within a metagame. Not this time; this article deals with an actual technological advance that impacts players here at the Pro Tour.
+
+</div>
 
 Wizards of the Coast's Organized Play department has been working for the past year or so with an electronic messaging service to provide information to DCI members over their cell phones. The project, spearheaded by OP Logistics and Operations Director R.E. Dalrymple, already successfully gives players weekly updates whenever their [ratings are updated](/en/articles/event-coverage/2004/03-16-want-instant-notification-when-your-dci-information-is-updated), and is now being used on a smaller scale to give players their pairings and standings at the beginning of each round.
 

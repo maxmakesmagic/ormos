@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 04a58e51a747ac1feafa68a3c9d823e2c6c26b1a9677ea35bcc4b691cc615848
 ---
+<div class="drop-cap">
+
 If a card is common, does that mean you can rely on getting it? Well, it depends on what card it is.
+
+</div>
 
   
 

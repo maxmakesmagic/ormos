@@ -252,7 +252,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 One of the common themes I talked about when discussing *Coldsnap*, whether it be in this column or in one of the many interviews I did, was the idea that designing an *Ice Age* expansion was a challenge because design technology had changed so much in the last eleven years. This, of course, begs numerous questions. What exactly has changed in those eleven years? How is design now different from design then? Which of these changes has the biggest impact on how **Magic** is designed? All good stuff. So good, in fact, that I've decided to dedicate today's column to the issue. 
+
+</div>
 
 Here's how it's going to work. For each section, I'll begin with an example from *Ice Age* to show how things were. Then I'll talk about how things are done today. Before I begin, I want to stress that this article is not meant as a slight to the designers of *Ice Ag*e and *Alliances*. They were cutting edge **Magic** designers. The evolution that has occurred in the last eleven years is a direct result of all the designers who built upon their work. Yes, modern cars put the Model T to shame, but you have to respect the Model T for its day. In 1995, *Ice Age* was amazing **Magic** design. My comments today are only to show how much we've grown not to belittle where we came from.
 

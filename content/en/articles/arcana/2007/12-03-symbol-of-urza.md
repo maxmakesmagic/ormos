@@ -118,7 +118,11 @@ render_recovery:
   - Brand
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Burnished on the chest of the silver golem Karn is the symbol of his creator, Urza.
+
+</div>
 
 
 

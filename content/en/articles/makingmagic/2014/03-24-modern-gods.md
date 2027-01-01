@@ -84,7 +84,11 @@ archive_source:
   sha256: 16d46319fe6e0c5851eb8950b017b33c0378d5e2cab5260a1cc94e830134accf
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to God Week. This week, we're going to be talking about the legendary enchantment creatures of *Theros* block. Erik Lauer wrote an article where he talked about [the design and the development of the Gods](/en/articles/feature/2013/09-09-developing-theros), but their story is a complex one, so I thought I would try to tell it through a very different kind of article.
+
+</div>
 
 Here's what I've done. I chose one of the Gods, Heliod, and then I went back through our database to pull out every version of the card—twenty versions in all. I'm going to start from the beginning and then walk you through each incarnation and explain what was changed and why. This will give you a chance to see a single card evolve from early design all the way until print. Enjoy!
 

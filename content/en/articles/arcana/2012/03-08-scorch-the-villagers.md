@@ -71,7 +71,11 @@ archive_source:
   sha256: be1a4f0989f87257041373cb2a55291b3f500b64601f7dca3ff0f8de61e38cb2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 If you live in a world where there's a **Magic** set going on, you're going to have to accept the occasional dragon attack. And the worst part is that when you get attacked, you might not even be visible on the card.
+
+</div>
 
 ![Scorch the Fields](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scorch+the+Fields)
 

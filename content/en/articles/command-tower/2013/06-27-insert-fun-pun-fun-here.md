@@ -92,7 +92,11 @@ render_recovery:
   - Child of Alara
   occurrences: 17
 ---
+<div class="drop-cap">
+
 Commander is about experiences. While [crafting a communal](/en/articles/command-tower/2013/05-30-melek-commander-paragon) Melek, Izzet Paragon deck is great, and [working to tweak it together](/en/articles/command-tower/2013/06-13-the-experiment-must-go-on) is solid, the goal of building decks is to create something fun. Firing up to build a new deck comes with [plenty of ways to start](/en/articles/top-decks/2013/06-20-whos-on-first) . But there's more ways to have fun than shortcut to games as quickly as possible. 
+
+</div>
 
 Commander is a communal experience, with rules and intention geared to help everyone sit down to fun games. But Commander is also a personal experience, one where your personality and style is on display with ninety-nine card decks and a commander to lead the way. It's also why I asked you an innocuous question two weeks ago: What's the most fun part of building a Commander deck?
 

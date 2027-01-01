@@ -75,7 +75,11 @@ render_recovery:
   - poison counters
   occurrences: 1
 ---
+<div class="drop-cap">
+
 It's the first of two weeks of previews for *Unhinged*, a set that grew out of the ashes of the never-released proto-set, *Unglued 2*. Over the next two weeks Magic Arcana will bring you behind-the-scenes factoids of *Unhinged* and even some peeks at the *Unglued 2* that never was. 
+
+</div>
 
 Today, for example, we look at anthropomorphized vegetables. That's right.
 

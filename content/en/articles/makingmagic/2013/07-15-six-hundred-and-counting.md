@@ -102,7 +102,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Last week was my six-hundredth week of writing [Making **Magic**](https://web.archive.org/web/20140409205012/http://www.wizards.com/Magic/magazine/archive.aspx?tag=making%20magic&description=making%20magic) (I started back in January of 2002). As is my tradition, every hundred weeks I look back at the previous hundred weeks and grade each article on a scale from one to five, with five being the best. I do this for two reasons. One, for established readers, it's a chance to look back at the last two years' worth of columns, and it gives me a chance to say a few things about each one. Two, for my newer readers, the "Hundred and Counting" series is a tool to help them see which articles they might want to read.
+
+</div>
 
 This is the sixth in the series. Here are the first five.
 

@@ -183,7 +183,11 @@ render_recovery:
   - Strionic Resonator
   occurrences: 222
 ---
+<div class="drop-cap">
+
 Few creature mechanics can be quite as explosive as heroic. 
+
+</div>
 
   
   

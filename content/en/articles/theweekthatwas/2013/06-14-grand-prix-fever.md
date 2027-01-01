@@ -68,7 +68,11 @@ archive_source:
   sha256: 50661d123b8842f9459a75a0e833aeed9ab3aae763d685130d512a3d7b04388a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 There have been a flurry of emails on our local drafting lists as more and more people got swept up in the epidemic fever from seeing two teams of players—and a third in the Top 8—we game with on a regular basis qualify for Pro Tour *Theros*. There were abundant bleary eyes on Monday as we all stayed up right through the end to see Andy Longo, Eric Berger, and Eric Phillipps become the [Grand Prix Providence champions](https://web.archive.org/web/20130614000000/https://magic.wizards.com/en/events/coverage/old-friends-new-champions-providence).
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw251_winnershot.jpg)
 

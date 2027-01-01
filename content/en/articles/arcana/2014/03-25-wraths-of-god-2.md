@@ -67,7 +67,11 @@ render_recovery:
   - Wrath of God
   occurrences: 9
 ---
+<div class="drop-cap">
+
 As one of **Magic**'s most well known spells, Wrath of God (or just "Wrath") seems like a fitting topic to discuss during God Week here on DailyMTG. Let's take a trip through history as we look at each artwork that has appeared on the card.
+
+</div>
 
 ### *Limited Edition* Alpha through *Sixth Edition*
 

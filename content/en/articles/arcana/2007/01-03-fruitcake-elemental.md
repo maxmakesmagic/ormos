@@ -78,7 +78,11 @@ archive_source:
   sha256: aca1f4623b524538937ab5ac71e449e84a5be21d4da0982106882c7cf6042ee2
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Happy New Year! You may have seen a foily holiday surprise mentioned in the coverage of [The Finish Line](/en/events/2007/thefinishline/the-finish-line), Wizards of the Coast’s holiday party to celebrate the winner of the Great Designer Search (congratulations to Alexis Janson).
+
+</div>
 
 That foily surprise was Fruitcake Elemental, a special gift to all the Finish Line attendees and to Wizards’ internal teams and business partners. Check it out:
 

@@ -52,7 +52,11 @@ render_recovery: []
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;&#10;&#10;&#10;&#10;&#10;<div id="storelocatorsearchbox669352261">&#10;    <img src="https://i.ormos.uk/08/18/08185f1c0bcea1779a3d0307df423ad529c2d56a33bf60e17f7fd2daaa0c479d.png">&#10;    <div>Find a Qualifier Near You!</div>&#10;    <div>Find a Qualifier Near You!</div>&#10;    <img src="https://i.ormos.uk/aa/2d/aa2d856b8b1852be77c7f1ab5a2a8d77bb1a0a6905da307d9b4e020d21db0d65.png">&#10;    <div id="storelocatorinput669352261">&#10;        &#10;        <div id="storelocatorsearchbutton669352261"></div>&#10;    </div>&#10;</div>&#10;&#10;&#10;&#10;<div>&#10;&#10;</div></td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 For players searching for the newest in Standard, check out the Top 8 from Grand Prix Barcelona plus a few break-out deck techs from the event and the 18 winning decks from the last-chance Grand Prix Trials. Over in Extended, nine more Top 8s from Pro Tour Qualifiers are in the books for those players chasing the final slots at Pro Tour Nagoya. There are only two more weekends to qualify for the second Pro Tour of the season! 
+
+</div>
 
 *   **Grand Prix Barcelona (Standard)**
 

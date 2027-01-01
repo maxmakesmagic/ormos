@@ -822,7 +822,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Ah, the mighty mechanic of card drawing. When I read Aaron's email telling me that was the theme for this week, the first question that popped into my head was, “I wonder if I have any Tater Tots left?” Hey, I was hungry. But never fear, dear reader: I did indeed have Tater Tots.
+
+</div>
 
 Once I sated my desire for overprocessed potato nuggets, I turned my attention to the matter at hand. Card drawing, it turns out, is good. You can trust me on this because I read it online somewhere. There's this theory called card advantage, which states that if you have more cards, you have the advantage. Or something. Uh-oh, I feel a story digression coming on — and here it goes: Way, way back, sometime after *Legends* but before *Ice Age*, I would occasionally play in unsanctioned Constructed tournaments at my college. I had a single deck back then, an 81-card green-black proto-reanimator deck that used Bazaar of Baghdad and Animate Dead to bring out the monsters. It wasn't very good. I was not sophisticated about **Magic** theory, but I did notice a trend in my games: Whenever I had my Library of Alexandria in my opening hand, I won. It was that simple. I didn't draw any deep conclusions about the power of card advantage; I just enjoyed drawing twice as many cards for the entire game.
 

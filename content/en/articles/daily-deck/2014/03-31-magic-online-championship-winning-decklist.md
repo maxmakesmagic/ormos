@@ -87,7 +87,11 @@ render_recovery:
   - Slaughter Games
   occurrences: 27
 ---
+<div class="drop-cap">
+
 Congratulations to Lars Dam on winning the [**Magic Online** Championship](/en/events/2014/mocs13/dam-crowned-magic-online-champion)!
+
+</div>
 
   
 

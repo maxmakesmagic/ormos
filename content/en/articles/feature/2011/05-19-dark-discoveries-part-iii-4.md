@@ -60,7 +60,11 @@ archive_source:
   sha256: 3a676d6b87e3bfb2fce5ecb1316ca81231d692f936ea4489e6a83049973585ec
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's time for the third part [Dark Discoveries](https://web.archive.org/web/20110915161416/http://www.wizards.com/magic/multiverse/article.aspx?x=mtgcom/feature2/143a)! We don't want to spoil anything about what Tezzeret finds, so just go ahead and read it for yourself!
+
+</div>
 
   
 

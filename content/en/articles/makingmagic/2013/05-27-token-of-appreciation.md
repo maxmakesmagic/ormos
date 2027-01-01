@@ -76,7 +76,11 @@ archive_source:
   sha256: ae416d3be1cf2cc51b7b506c32b7772d4a67649b4f23fb038bae95d3a8ed9d1a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to *Modern Masters* Preview Week. This week, we're going to be showing off a bunch of the cards that will be appearing in the upcoming *Modern Masters* set. I personally have four cards to show you today. But we want to change things up a little, so we've decided to approach this preview from a slightly different vantage point. *Modern Masters* was designed to be a complex draft environment for the more experienced player. To help show off the breadth of drafting possibilities, the previews for the set have been broken up into different drafting themes. I was given one of my all-time favorite themes—tokens. So today, I thought I'd walk you through a little of the history of the token, designwise, and then one by one show of my four preview cards. (I did write a token-themed column during Token Week back in 2002 if you want to [take a peek](/en/articles/makingmagic/2002/05-27-tokens-of-my-affection).) Hopefully, that sounds like fun.
+
+</div>
 
 ![](https://i.ormos.uk/2d/7d/2d7ddb74f41d7d43fbda02797368dc879ed24a3c6c0cd9957dfe6607e689271e.jpg)
 

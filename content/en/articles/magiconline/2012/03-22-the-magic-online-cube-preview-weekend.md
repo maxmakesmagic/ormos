@@ -68,7 +68,11 @@ archive_source:
   sha256: e7100c5e03151ef0c200a21e88374e2355a01b20f18577a9624ba5f1b33a2dee
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Cube drafting has been a major part the paper **Magic** scene for many years now, and it can be found at all levels of play. From professional players looking to unwind with a fully 'powered' Cube after a long day at a Pro Tour to a group of friends with a Pauper Cube at their kitchen table, one thing is clear…Cube is here to stay. 
+
+</div>
 
 For those who are unfamiliar with Cube, it is a format where players draft from a pool of cards specifically chosen to be drafted together. While a Cube can have a theme (or even themes), the experience is often just about drafting and playing with really great **Magic** cards. Traditionally a player (or playgroup) will design the Cube and share it with their friends, a process that requires a lot of time, collaboration, and cards. 
 

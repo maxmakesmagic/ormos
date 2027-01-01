@@ -656,7 +656,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 **Ciao e benvenuti alla Magic Academy!** Oggi scopriremo le principali categorie usate per classificare i mazzi Constructed.
+
+</div>
 
 ![Catalog](https://i.ormos.uk/92/4e/924eaa626f89aaac114e17464167f432e11022cc05baa2b951f36bb6f267e67f.jpg)
 

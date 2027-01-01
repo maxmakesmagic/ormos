@@ -96,7 +96,11 @@ render_recovery: []
   
 ![](https://i.ormos.uk/f3/77/f377f5403df104316ef5815b01ddc3131689a2e38df45364f5958bcc76f1f21f.jpg)  
 
+<div class="drop-cap">
+
 While no official multiplayer rules were originally published with **Magic: The Gathering**, many unofficial play variations have evolved. Some of these methods of play are outlined in the [*Pocket Players' Guide*](http://www.goodreads.com/book/show/1037494.The_Pocket_Players_Guide_for_Magic). One of the best of these is a version of the game that I have started calling Melee **Magic**.
+
+</div>
 
 Unless specifically designed to avoid them, multiplayer games often fall prey to certain problems. In group games, players tend to team up. Not everyone sees this as a problem, of course. The game then becomes a matter of diplomacy—but when you have played as many games of *Diplomacy* as I have they begin to run together and the strategies become predictable. This is particularly true when your actions can affect any player equally. Some multiplayer games handle this situation by restricting the player's choices when attacking: in *Cosmic Encounters*, for example, you draw your defender randomly each turn, and even in *Diplomacy* your enemies are effectively restricted by your geographic location.
 

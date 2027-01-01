@@ -90,7 +90,13 @@ render_recovery:
   - Arcbound Ravager
   occurrences: 83
 ---
-![](https://i.ormos.uk/04/18/041850f99b08bb430edba5639c781f07b837a846f038c1e28a8ddd2e54539c08.jpg) Masashiro Kuroda's dubious claim to fame is four premier level events with perfect Day One records followed by spectacularly fiery crash and burn finishes. After going 8-0 yesterday he had a few matches to give today to remain within spitting distance of the Top 8. After three rounds he had to be getting that old familiar feeling with an unimpressive 1-2 record on the day. Kuroda was playing Big Red, a deck which sported plenty of Affinity hatred and burn. After the first game he also had Furnace Dragons which put him as the heavy favorite to reverse his losing ways this round.
+![](https://i.ormos.uk/04/18/041850f99b08bb430edba5639c781f07b837a846f038c1e28a8ddd2e54539c08.jpg)
+
+<div class="drop-cap">
+
+Masashiro Kuroda's dubious claim to fame is four premier level events with perfect Day One records followed by spectacularly fiery crash and burn finishes. After going 8-0 yesterday he had a few matches to give today to remain within spitting distance of the Top 8. After three rounds he had to be getting that old familiar feeling with an unimpressive 1-2 record on the day. Kuroda was playing Big Red, a deck which sported plenty of Affinity hatred and burn. After the first game he also had Furnace Dragons which put him as the heavy favorite to reverse his losing ways this round.
+
+</div>
 
 Ben Stark has also had a couple of perfect Day One records recently. He went 8-0 at both GP Kansas City and GP Anaheim. He finished in the Top 8 of both events. Ben is considered to be one of the finest American players in the game today. He was playing Ravager Affinity and his deck had no good answer to a Furnace Dragon--what Affinity deck does after all? Ben was 3-0 on the day so far after a solid if not spectacular 6-2 start.
 

@@ -111,7 +111,11 @@ render_recovery:
   - Longhorn Firebeast
   occurrences: 85
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab of all things Johnnyness! Now that ***Magic** 2011* has completely settled in your consciousness, let's go ahead and build some sweet decks! I've got the craving for some good old-fashioned synergy, and today it comes in two steaming dishes. If I were a restaurant, I'd be called Red Labster.
+
+</div>
 
 Recovered yet? I know, that was an especially numbing pun, but I'm ordering you to forget about it. I'm getting all authoritarian because the three ***Magic** 2011* cards I'm speaking of today are all authority figures of some sort. Garruk's Packleader is just that, the leader of the Wildspeaker's beastly pack. Two of the flagship Titans, Inferno Titan and Sun Titan, make a giant appearance later on.
 

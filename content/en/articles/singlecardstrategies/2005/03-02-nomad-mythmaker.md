@@ -496,7 +496,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The first time that I really noticed the Mythmaker was during Regionals. My friend Ben Dempsey and I were each playing mono-red packed full of burn and we'd finished our round early. Just then, a friend came up to me to pull me to the top table. And on the table, there it was, the Nomad Mythmaker. The Mythmaker might not have looked that impressive, but he did have a little help from his friends: a pair of Wild Mongrels adorned by an Elephant Guide and a Mythic Proportions. I was lucky I got there when I did, as the game really didn't last much longer than that…
+
+</div>
 
 <figure class="card-frame"><a><img alt="Nomad Mythmaker" src="https://i.ormos.uk/4a/d6/4ad64dc56b4578067c98f58fe0f45b32a8e3fc81fd6e6e0ac7f82e9fc6028a51.jpg"></a></figure>
 

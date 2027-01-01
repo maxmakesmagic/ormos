@@ -320,7 +320,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/7d/19/7d1975b980af951e55c7e906c3063156677b0364f9959688fd202f10f9a74d5e.jpg)
 
+<div class="drop-cap">
+
 Nothing beats the feeling of a Spikeshot Goblin with a cool toy. I can remember countless limited games that were won simply on the power of Spikeshot Goblin and Bonesplitter.
+
+</div>
 
 Today's article takes this idea that extra step by using a new card from *Fifth Dawn* that has been getting lots of exposure: Cranial Plating. This particular headgear can turn an innocent little Spikeshot Goblin into a firebreathing monster. Just imagine how big that guy could get….5/2? 8/2? Even 10/2? Needless to say, shooting your opponent with one of these is likely to end the game in a hurry.
 

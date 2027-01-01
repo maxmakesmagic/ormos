@@ -83,7 +83,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Poor, poor *Scourge*. It gets a few short weeks in the spotlight before it’s rudely shoved aside by the attention-hogging *Eighth Core Base Edition Set*™. [Last week](/en/articles/houseofcards/2003/06-26-instant-soup) I made some decks around *Scourge* instants, so this week I’m taking a look at some of the other card types.
+
+</div>
 
 First, my failures. I’m still trying to puzzle out possible uses for [Grip of Chaos](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grip+of+Chaos) and [Dimensional Breach](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimensional+Breach) (in separate decks, of course). In a [Grip of Chaos](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grip+of+Chaos) deck, do you want untargetable creatures or not? Do you pack your deck with spells and abilities that have either no targets or multiple targets so you’re completely unchaoticized, or do you do the exact opposite to get as much wacky random-targeting fun as possible? I have no answers yet. If you have the answers, let me know! As far as [Dimensional Breach](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimensional+Breach) goes, what permanent do you want to pull back from the Breach first so you own the game? And if it’s that good, why would you ever want to remove it with the Breach in the first place? The best ideas I had were [Tainted Aether](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tainted+Aether) and [Lethal Vapors](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lethal+Vapors), but I didn’t get too far with the deck. And [Tainted Aether](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tainted+Aether) didn’t make it into *Eighth Edition;* it was apparently cut to make room for a good card.
 

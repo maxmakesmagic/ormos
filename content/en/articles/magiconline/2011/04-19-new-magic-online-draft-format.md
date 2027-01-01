@@ -68,7 +68,11 @@ archive_source:
   sha256: 4faabc77a9c0b80a44587a0efe3c5223e79acce14d43b06a03c230907431314a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Originally released as two separate draft formats, *Zendikar* Block and *Rise of the Eldrazi* were never meant to be played together…until now! 
+
+</div>
 
 Starting after the downtime this Wednesday, you will be able to play *Zendikar* Block and *Rise of the Eldrazi* draft queues in the 8-Player Draft room. In addition, ZEN Block + ROE 64-Player Premier Drafts will be scheduled over the weekend to celebrate this new draft type. 
 

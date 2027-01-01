@@ -83,7 +83,11 @@ render_recovery:
   - Blade of the Bloodchief
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Let's talk about Nirkana Cutthroat for a moment, if you don't mind. It's a creature from *Rise of the Eldrazi* with Level Up.
+
+</div>
 
 ![Nirkana Cutthroat](https://i.ormos.uk/10/c4/10c402eb5331d41e3c0a16c15e0584274927a22a78b82b80cc128c4395fff023.jpg "Nirkana Cutthroat") 
 

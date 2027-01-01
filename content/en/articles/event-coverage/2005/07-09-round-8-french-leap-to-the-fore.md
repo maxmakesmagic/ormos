@@ -43,7 +43,11 @@ archive_source:
   sha256: 5e4ec7f8e3e240576a7a97fc821a49847b323825e330fa14b83089db22ac750f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 With a Round 6 exit from the Pro Tour on Friday, Player of the Year frontrunner Olivier Ruel has opened the door to his would-be challengers, including two of his countrymen sitting in the feature match area. ![](https://i.ormos.uk/2c/28/2c280bd5d7581e20f7df9e837668b2a90a21f47ee71465fa9bbd82c61a14eba5.jpg)*Antoine Ruel was still playing Saturday, unlike his brother.*
+
+</div>
 
 One of these challengers is his brother, who until recently had posted results nearly as impressive as Olivier's. The other challenger is reigning Player of the Year Gabriel Nassif, who proved in Atlanta that he's not ready to let his title go without a fight, and is showing once again this weekend that he's more than capable of turning in results, regardless of whether the format is Limited or Constructed.
 

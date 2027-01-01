@@ -68,7 +68,11 @@ archive_source:
 
   
 
+<div class="drop-cap">
+
 The journey for a card from concept to final card is fraught with peril. Many cards never make it out of design, and those that do make it undergo intense trial and experimentation during the development of the set. And then, even as they are being tweaked by the numbers, they gain ongoing creative tweaks as the name is finalized and the art is commissioned.
+
+</div>
 
 In today's Arcana I'm going to give you a playtest name of a current *Theros* card and you guess what card we're talking about.
 

@@ -60,7 +60,11 @@ archive_source:
   sha256: d76548b87fbad08ab87aa319cb1e2b165d45977d1b01728214193cde331edc6e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 What's it take to bring an army of frozen Phyrexian monsters to life? Here's a fun recipe that follows the *Coldsnap* storyline. Follow along in your own kitchen at home!
+
+</div>
 
 <table><tbody><tr><td>&#10;							<p>1 leader, insane</p>&#10;						</td><td>&#10;							<img src="https://i.ormos.uk/c9/df/c9dfecd83a0be903011f4ce1927373d94020befcb056ff7a46790e7d34b46c6a.jpg"></td></tr></tbody></table>
 

@@ -73,7 +73,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Our friends at [Penny Arcade](http://www.penny-arcade.com/) have a new Internet reality show called [Strip Search](https://www.youtube.com/playlist?list=PLjZRIC6PMEFmsifnzKPim7L1weoKpDkiD) where they brought awesome webcomic artists to Seattle to compete for an amazing prize: "$15,000 in cash and a year integrated into the Penny Arcade machine."
+
+</div>
 
 [![](https://i.ormos.uk/b9/ad/b9ad34b5956e334379dcb44546fc10248943d8797bb6aeb5c997be239aa64b7b.png)](http://www.stripsearch.tv/) 
 

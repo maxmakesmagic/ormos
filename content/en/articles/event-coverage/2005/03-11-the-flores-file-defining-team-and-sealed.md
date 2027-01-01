@@ -43,7 +43,11 @@ archive_source:
   sha256: bea7164e483f6d039c8ddfd3c37b93e2c570745a8f8e6fd509de445f599ef742
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Pro Tour-Atlanta is a Team Limited Pro Tour, you all know that by now. While Day Two of the event is Team Rochester -- a format that has been called the most skill-testing in all of Magic -- Day One is Team Sealed.
+
+</div>
 
 Over the course of Friday's six rounds of Swiss competition, players received three Sealed Decks: two starter decks of Champions of Kamigawa and four Betrayers of Kamigawa booster packs, refreshing them with new card pools them every two rounds; this helps to ensure that teams with really good card pools don't have too much of an unfair advantage -- and that teams with terrible ones aren't saddled with them overlong. The story of Day One is the story of the two words comprising the format's name: "team" and "sealed" (deck, that is).
 

@@ -189,7 +189,11 @@ The perturbed Henry of this universe, too, scratches off 4 more life.
 
   
 
+<div class="drop-cap">
+
 Will Paul win his game? Will Jay? 
+
+</div>
 
 Both of these Red Deck mages look to be in commanding positions against their respective, hapless, Henrys.
 

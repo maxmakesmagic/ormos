@@ -70,7 +70,11 @@ render_recovery: []
 ---
 *What is up everybody? Welcome to another episode of... Limited Information?* 
 
+<div class="drop-cap">
+
 That's how I start my podcast, [Limited Resources](http://lrcast.com/), every week. For those of you who don't know me, my name is Marshall Sutcliffe and I am a drafter. 
+
+</div>
 
 ![](https://i.ormos.uk/11/f4/11f413e6f631da9edb6b32613755896f493cedf0c72aa8ec570c93d350bffdd5.jpg)
 

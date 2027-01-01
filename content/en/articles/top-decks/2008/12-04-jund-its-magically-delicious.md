@@ -188,7 +188,7 @@ render_recovery:
   - Verdant Force
   occurrences: 254
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <p>&#10;        When I think of a &quot;Jund&quot; Week, I think of the theme coming from two different paths. On the one hand, I think of the actual Jund Shard and the cards and mechanics from <i>Shards of Alara</i> that define that shard specifically ... and from the other, I think of the black, green, and red decks of times past that have been played to important finishes before there was ever any specifically defined shard. Let's deal with the second first.</p>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <p class="drop-cap">&#10;        When I think of a &quot;Jund&quot; Week, I think of the theme coming from two different paths. On the one hand, I think of the actual Jund Shard and the cards and mechanics from <i>Shards of Alara</i> that define that shard specifically ... and from the other, I think of the black, green, and red decks of times past that have been played to important finishes before there was ever any specifically defined shard. Let's deal with the second first.</p>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 

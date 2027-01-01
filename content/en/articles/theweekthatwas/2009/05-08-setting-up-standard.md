@@ -87,7 +87,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/df/e2/dfe2282d821407ca929237df7b6ba3586a517f67a5b147723a0abe73d798380b.jpg)
 
+<div class="drop-cap">
+
 For almost as long as there have been PTQs there have been players clamoring for Standard PTQ seasons and starting this past weekend they got their wish with the commencement of the [Pro Tour–Austin Qualifier season](https://web.archive.org/web/20090508000000/https://magic.wizards.com/en/node/640101), which coincides perfectly with the addition of *Alara Reborn* to the format. If that was not enough Standard to satisfy you, the first [qualifier](/en/articles/magiconline/2009/03-10-magic-online-2009-championship-series) for the 2009 **Magic Online** Championship took place this past weekend, with more than 350 players vying for a seat in Rome at the [World Championships](https://web.archive.org/web/20090508000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=events/magic/worlds). But wait, there's more. Next weekend will be [Regional Championships](https://web.archive.org/web/20090508000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=events/magic/regionals) here in North America which will be closely followed by [Grand Prix–Seattle-Tacoma](/en/articles/feature/2009/04-16-grand-prixseattle-tacoma-event-information).
+
+</div>
 
 Congratulations to Stefan Steiner for winning the 354 **Magic Online** Championship Series [Season 1 Championship](https://web.archive.org/web/20090508000000/http://archive.wizards.com/magic/magazine/events.aspx?x=mtg/daily/eventcoverage/mtgochampseries09/season1). (Congratulations to the **Magic Online** team as well. It was the largest tournament ever held in the current version of **Magic Online** and is the largest online tournament in quite some time.) Stefan is a 23-year-old sales associate from Linz, Austria who will be heading to his first Pro Tour in Rome for the World Championships (unless he wins a paper qualifier for Austin in the next few weeks). He began playing the game with the release of *Torment* and has been at it steadily since then.
 

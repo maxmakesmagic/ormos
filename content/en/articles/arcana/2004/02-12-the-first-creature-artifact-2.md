@@ -60,7 +60,11 @@ archive_source:
   sha256: 18edba4b9cdae7fdf9ecdd44f51d0b21e5bb8ec4465538f52b41b2c8b1905fe1
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Recent cards like [Chimeric Egg](https://web.archive.org/web/20040212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chimeric+Egg) and [Darksteel Brute](https://web.archive.org/web/20040212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Brute) are inheritors of a long tradition of artifacts that can temporarily become creatures. Way back in *Alpha*, **Magic**'s first set, [Jade Statue](https://web.archive.org/web/20040212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jade+Statue) began that tradition.
+
+</div>
 
 Today, the rules for such artifact-to-creature changes are well-established (as are those for [Stalking Stones](https://web.archive.org/web/20040212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stalking%2BStones), [Hidden Gibbons](https://web.archive.org/web/20040212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hidden%2BGibbons), [Myr Landshaper](https://web.archive.org/web/20040212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Myr%2BLandshaper), [Convulsing Licid](https://web.archive.org/web/20040212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Convulsing%2BLicid) and other crazy transformations). But back in [Jade Statue](https://web.archive.org/web/20040212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jade+Statue)'s days, things weren't as well ironed out. 
 

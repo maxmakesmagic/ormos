@@ -92,7 +92,11 @@ archive_source:
   sha256: 274ce26be62f36f482186551b414932ab9bd8e3c20d4300652a4d4142bb9ec37
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello again! I'm writing this article from Paris, where I'm helping out with coverage of the World Championships and also keeping an eye on what the world's best **Magic** players are actually doing with our cards. For The Past Returns Week here at **magicthegathering.com**, I figured I'd start out with a brief update about what I've been up to since I stopped writing Latest Developments and then quickly dive into a breakdown of all the lessons R&D is learning here at Worlds.
+
+</div>
 
 ![](https://i.ormos.uk/97/3a/973a1ed6e4fc50dd97283623ca21f2d1865794381d1565a421903f5165096def.jpg)
 

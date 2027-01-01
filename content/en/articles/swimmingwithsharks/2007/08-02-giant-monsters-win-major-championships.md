@@ -1881,7 +1881,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 The Onslaught doesn't begin this week, but after seeing the finishes from both United States and Great Britain National Championships (and the Magic Scholarship Series!), my only impulse is to quote the Bard, ("the Bard" being onetime Grand Prix coverage prodigy Josh Bennett) and say that [Giant Idiots Ruin Games](/en/articles/feature/2002/09-13-introducing-the-pit-fighter-legends).
+
+</div>
 
 The most appropriate fit is of course the deck played by US National Team member-turned-US National Champion Luis Scott-Vargas. 
 

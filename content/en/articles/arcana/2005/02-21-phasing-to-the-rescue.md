@@ -88,7 +88,11 @@ archive_source:
   sha256: cd2e4c705e10ff57ed0112bd3cf1cb1a4ff0b522320826e87306a60d22c73fc9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Phasing isn't what you'd normally call a well-understood mechanic -- see [below](#below) for phasing's entry in the current [Comprehensive Rules](https://web.archive.org/web/20050221000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/comprules).
+
+</div>
 
 However, it's still cleaner than the printed wordings of some old cards. In fact, the phasing mechanic has been used to clean up a few Oracle wordings.
 

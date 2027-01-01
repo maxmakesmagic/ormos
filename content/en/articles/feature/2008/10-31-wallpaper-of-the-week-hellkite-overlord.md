@@ -60,7 +60,11 @@ archive_source:
   sha256: 95f586f8b8f34a771c8d6eea0bf509c86b7401c976cc50bbf5d933099f8ddb82
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Justin Sweet's **Hellkite Overlord** from the *Shards of Alara* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/c7/df/c7dfbf86c6e0a31bf2247c47efd77d5b5acb7025ec9fd9df7ee7c971f521ba8d.jpg)
 

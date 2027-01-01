@@ -43,7 +43,11 @@ archive_source:
   sha256: e77c8b58b4faa0e81483a3aae74099b27992d8664b81db069e07456beee58e2c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Olivier Ruel enters this weekend as the frontrunner in the Player of the Year race. With one Pro Tour and Worlds left in the season, he has a three-point lead over Gadiel Szleifer and Masashi Oiso, and this year the Top 10 is officially crowded, with only ten points separating the first six players on the list the title is anyone's to win. ![](https://i.ormos.uk/2b/90/2b9087b6479065821c72f726c8e7c9a9a48e6e6dfef0f4f6b67113455dd4e656.jpg)*A quick exchange of player cards was a prelude to a quick match.*
+
+</div>
 
 Sitting across from Ruel is none other than Terry Soh, the young Malaysian who exploded onto the Magic scene last year at Worlds and managed to defeat Tsuyoshi Fujita in the finals of the Magic Invitational, thus ensuring that his face will be immortalized on a Magic card.
 

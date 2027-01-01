@@ -84,7 +84,11 @@ archive_source:
   sha256: a0272d5cb2aed7651baf2775c158579cae568bc542c3d72355dbb57e92d4de71
 render_recovery: []
 ---
-Oneof my favorite parts of "[Making **Magic**](/en/articles/makingmagic)" is that I have the ability to write all sorts of different types of columns. Today I got the inkling to write a design philosophy column. How did this happen? Well, let's take a little walk, shall we?
+<div class="drop-cap">
+
+One of my favorite parts of "[Making **Magic**](/en/articles/makingmagic)" is that I have the ability to write all sorts of different types of columns. Today I got the inkling to write a design philosophy column. How did this happen? Well, let's take a little walk, shall we?
+
+</div>
 
 Two weeks ago (in my column "[The Amazing Race/Class](https://web.archive.org/web/20080204000000/https://magic.wizards.com/en/node/617616)") I talked about how I felt the race/class model had an amazing amount of design potential. In response to me saying this, I got a number of letters questioning whether the race/class model had, in fact, created any new design space. Perhaps this letter can sum up these feelings:
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: 3fbf9c7c3a8e9da10f50c2286e3321dc5a14b121edad6c4cb8923bc33de5b721
 render_recovery: []
 ---
+<div class="drop-cap">
+
 So in July I tell Scott Johns, this site's content manager, that I regrettably must end my time at **magicthegathering.com**. Yes, I still love everyone at Wizards; yes, I will always look back fondly on my time here; but time has just plain caught up with me. So my last article will be the end of August.
+
+</div>
 
 Then he sends me an email:
 

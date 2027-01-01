@@ -2150,7 +2150,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to ELF Week! Today we're going to look at ELF, the Executable and Linking Format (formerly called the Extensible Linking Format), which is apparently a common standard file format for executables, object code, shared libraries, and core dumps.
+
+</div>
 
 ![Wellwisher](https://i.ormos.uk/31/04/3104b2a3ab4710952b6b21949b1e3d6834472645b97f206faf6fbc3fc39cbd54.jpg)
 

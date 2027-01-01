@@ -52,7 +52,11 @@ archive_source:
   sha256: c448c929fbb001a3406662a57ab9439e181724c9fbce5c1d993f5277460e9555
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Let's draft! was the rallying cry here at Grand Prix Hong Kong.
+
+</div>
 
 The professional players were happy to have the Sealed Deck portion of the weekend behind them and draft packs in front of them as they sat down at the start of Day Two. Almost all of the name pros in attendance had advanced to Day Two. Most of them seemed to be bunched up at draft table four. Seven of the players there had Pro Tour Top 8 on their resume and two of those players had multiple Sunday performances--Anton Jonsson and Jens Thoren.
 

@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/66/21/66214d281c77e9b48ba86ee41c7de6e3a6a24d067c794b420590c79dc2e14c33.jpg)
 
+<div class="drop-cap">
+
 Rene Kraft is a German player who's found success on the GP circuit in recent times, just missing out on taking the title back in Birmingham earlier this year. Bernardo da Costa Cabral is one of the host nation's finest and came close to a GP title himself before falling to the Juggernaut in Madrid at the start of the year.
+
+</div>
 
 I joined this game a few turns in. For a lot of games that might be too late but as Bernardo is one of the crazy few to try running blue-white control the game was actually just getting going. It didn't look to rosy for the Belgian player as Kraft's Elf and Nail deck had just bust out [Vernal Bloom](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vernal+Bloom) and had the Empath/Symbiote combo to fetch whatever fatty it wanted.
 

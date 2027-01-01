@@ -86,7 +86,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I was at [Worlds](/en/events/2011/worlds11/japan-stands-tall-at-worlds-again) this past weekend doing coverage, and I was struck by just how many different uses players were finding for cards in *Innistrad* Limited. There were a bunch of cards that were serving as lynchpins in aggressive decks and controlling mill decks alike.
+
+</div>
 
 Want to know what multipurpose cards stood out to me the most this past weekend?
 

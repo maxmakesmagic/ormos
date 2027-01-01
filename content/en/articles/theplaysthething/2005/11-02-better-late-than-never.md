@@ -68,7 +68,11 @@ archive_source:
   sha256: 08e165e9d790f0cb6f894666303d341a2cbb800dc827d14a332185190bca6bca
 render_recovery: []
 ---
+<div class="drop-cap">
+
 John White writes in:
+
+</div>
 
 > I am the tournament organizer for the local tournaments. Last week in a triple *Ravnica* draft, time ended in the round with one match still being played. The match was at 1-1 and time was out, so the extra 5 turns had started. On turn two (after the draw phase) the game looked like this:
 

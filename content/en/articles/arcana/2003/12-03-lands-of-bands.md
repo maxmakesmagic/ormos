@@ -54,7 +54,11 @@ render_recovery: []
 ---
 ![Adventurers' Guildhouse](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Adventurers%27+Guildhouse)
 
+<div class="drop-cap">
+
 So, maybe the cycle of *Legends* lands that grant banding abilities to certain-colored legends aren't exactly the most powerful cards in the game. They're even "hosed" by another banding-related land from that same set -- [Tolaria](https://web.archive.org/web/20031203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolaria) -- just in case!
+
+</div>
 
 But they are highly flavorful, and they have cool art. Check out some great old-school fantasy art from some unappreciated banding-era cards. Wouldn't your [Adun Oakenshield](https://web.archive.org/web/20031203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adun+Oakenshield) feel right at home in one of these places, banding with his buddies [Hunding Gjornersen](https://web.archive.org/web/20031203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunding+Gjornersen) and [Ramirez DePietro](https://web.archive.org/web/20031203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ramirez+DePietro)?
 

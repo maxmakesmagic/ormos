@@ -77,7 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I'd like to start by thanking everyone who sent me their thoughts on my Invitational card suggestions. I certainly got a lot of new nice ideas or tweaks to think about. Today, I'll be doing two different things. First I have a *Lorwyn* preview card for you, and then I will introduce the new *Masters Edition* Vanguard avatar for online play.
+
+</div>
 
 ### A Threshing Preview
 

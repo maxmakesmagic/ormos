@@ -68,7 +68,11 @@ archive_source:
   sha256: 97844184263e9d3801ee28b309bb5af35c3a8ba5fb2012f8c8de871805f725ba
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This weekend is [Pro Tour *Gatecrash*](/en/events/2013/gatecrash13/pro-tour-gatecrash-event-information), and the first Pro Tour–level event to see the new Standard environment. We at Wizards have been happy with how the *Return to Ravnica* metagame turned out, with many players calling it the most diverse and balanced Standard metagame in years. To this format, *Gatecrash* adds the second half of the shocklands, which will have an immediate impact by themselves, as well as powerful cards like [Boros Reckoner](https://web.archive.org/web/20130215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Reckoner); [Domri Rade](https://web.archive.org/web/20130215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domri+Rade); and [Obzedat, Ghost Council](https://web.archive.org/web/20130215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obzedat%2C+Ghost+Council). I'm really excited to see what the pros come up with this weekend, and see how the metagame evolves to include the new set.
+
+</div>
 
 ![](https://i.ormos.uk/a3/6a/a36a81114e5163ed7c15133d723777be81f6d0a6e4d7da1190f8630a823b9c0e.jpg)
 

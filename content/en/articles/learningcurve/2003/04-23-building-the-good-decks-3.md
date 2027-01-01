@@ -603,7 +603,11 @@ render_recovery:
 ---
 ### Blue-Green Madness and Psychatog
 
+<div class="drop-cap">
+
 When preparing to play in the Standard environment, whether you are competing at [Regionals](https://web.archive.org/web/20041207043815/http://www.wizards.com/default.asp?x=events/magic/regionals) or trying to win [Friday Night **Magic**](https://web.archive.org/web/20041207040920/http://www.wizards.com/default.asp?x=events/magic/fnm) at you local store, there are two decks that you should expect to see quite a bit of. Not only are they economically easy to build but they have been the two dominant archetypes in Standard for more than a year. Until they are dethroned at a major event, Psychatog and Blue-Green Madness remain the decks to beat—or to beat with, depending on your perspective.
+
+</div>
 
 Both decks had high finishes at the [Masters event](/en/articles/event-coverage/2003/01-17-live-coverage-of-2003-masters-chicago) at Pro Tour - Chicago, which was prior to the inclusion of *Legions* in Standard, although neither deck gained anything from the all-creature set.
 

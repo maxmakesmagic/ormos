@@ -43,7 +43,11 @@ archive_source:
   sha256: 5c871820878e376221cf8a4e56765ab2e945a3d9aff2a633ecd5068309af5376
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Absolute Samuals are a German team that have been going for a long time although the current roster is a little changed. Blech is better known for a good run on the Grand Prix circuit at the moment. Currently based in England, Blech has flown over to team up with former European Champion David Brucker and Dirk Hein.
+
+</div>
 
 The players were eager to go after the byes but had to wait for a deck check, ten minutes later the game could begin.
 

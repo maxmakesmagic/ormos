@@ -68,7 +68,11 @@ archive_source:
   sha256: 33ae07ab9cbb75d7dfd79756e4a1e0dbe90cd3091d919f0e1dacf2b6cc60276c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Stay indoors and celebrate the holidays with **Magic Online**'s Winter Celebration! This year's celebration has a little something for everyone and includes the following events: 
+
+</div>
 
 *   The Classic Format Celebration  
 

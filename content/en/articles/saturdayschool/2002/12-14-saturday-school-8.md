@@ -74,7 +74,11 @@ render_recovery: []
 ---
 ### Comment on last week's column
 
+<div class="drop-cap">
+
 There was a question last week involving **[Glacial Chasm](https://web.archive.org/web/20021214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial+Chasm)**. The person asking the question indicated that he got himself down to –35 life with it in play. First, you can't pay the upkeep with life you don't have. Second, Glacial Chasm only prevents damage, it does not prevent loss of life, and it doesn't keep you alive if you're at zero life or less. The same goes for **[Soul Echo](https://web.archive.org/web/20021214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Echo)**; you can't replace the life paid for the Chasm's upkeep by removing echo counters instead.
+
+</div>
 
 ### Beginner Questions
 

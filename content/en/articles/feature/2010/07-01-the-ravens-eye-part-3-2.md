@@ -60,6 +60,10 @@ archive_source:
   sha256: 76b548c042eaefeda2d127d5ac0e555965c3429252e497c56ebf4a276a19b9e7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Right now, you're one click away from reading the thrilling conclusion to [The Raven's Eye](https://web.archive.org/web/20100701000000/https://magic.wizards.com/en/node/629616). And who are we to stand in your way? [Go](https://web.archive.org/web/20100701000000/https://magic.wizards.com/en/node/629651)!
+
+</div>
 
 [![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/features/feature97a_thumb.jpg)](https://web.archive.org/web/20100701000000/https://magic.wizards.com/en/node/629651)

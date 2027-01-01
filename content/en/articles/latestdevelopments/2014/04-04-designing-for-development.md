@@ -91,7 +91,11 @@ render_recovery:
   - bear
   occurrences: 12
 ---
+<div class="drop-cap">
+
 Greetings! My name is Shawn Main. My proudest accomplishments include directing a punk-rock adaptation of Euripdes's [*Bakkhai*](http://en.wikipedia.org/wiki/The_Bakkhai), coming in 2nd in the [Great Designer Search 2](/en/articles/greatdesignersearch2/2011/03-07-the-great-designer-search-2), and lead-designing the *Conspiracy* set, which comes out this summer.
+
+</div>
 
 ![](https://i.ormos.uk/10/1e/101e5182aca13bfa59096088f6f550d49c5247e492db14f6a54cd22ea588b2cd.jpg) 
 

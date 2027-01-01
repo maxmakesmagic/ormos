@@ -663,7 +663,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome back to Online Tech! Last week, Paris became the center of the **Magic** universe as the city served as the host for [the 2006 World Championships](/en/events/2006/worlds06/mihara-dutch-crowned-world-champions). Players from around the world – including yours truly – flocked to the Louvre with dreams of being crowned World Champion, and in the end Makihito Mihara went home with the title. Congratulations! I personally scrubbed out with a disappointing 10-8 record, which I can mainly attribute to drafts gone awry. Constructed actually went pretty well for me. I was quite happy with my Standard and Extended decks and in fact, Tiago Chan piloted the exact same lists to a Top 8 finish! So I'll feature my decks later. 
+
+</div>
 
 But first, let's return to the ***Magic** Online* metagame. Even though the eyes of the **Magic** community were on Paris, the ***Magic** Online* tournaments continued as usual. So as always I will report on what was going on in the digital landscape, but this week with an extra twist. I will research how similar the real life and online metagames are. I will compare the ***Magic** Online* results with the World Championships results side by side. Will they be in sync or wide apart?
 

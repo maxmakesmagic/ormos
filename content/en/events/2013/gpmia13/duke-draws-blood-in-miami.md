@@ -203,7 +203,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 We came to Miami expecting a good show, and we were not disappointed. Reid Duke gave us an epic show as he played some incredible matches in the Top 8 on the way to taking down his second Grand Prix title here at Grand Prix Miami 2013! In the finals, Duke dropped his first game to Josh McClain's Junk Reanimator deck and mulliganned to five in his second, further increasing the tension in the Feature Match area. As Duke drew back from the brink of defeat thanks to Olivia Voldaren, the crowd erupted as he pulled out a game that most people had written off. Then, in the final game of the tournament, Duke once again relied on the Vampiress to lift him over McClain and on to his second Grand Prix title ever. 
+
+</div>
 
 As always, Standard proved its incredible diversity. Twenty-six different archetypes made Day 2 of Grand Prix Miami, an utterly astounding number, and seven different archetypes advanced through to the Top 8. A few of the archetypes we saw in force this weekend were considered dead, such as Bant Control, the third most-played deck in Day 2. Others continued trends, such as Junk Reanimator and Bant Hexproof, both of which have shown up in overwhelming numbers in the past two Standard Grand Prix.
 
@@ -1063,7 +1067,11 @@ Drove an hour to get the deck from Peter Sonegra at Card Advantage, read article
     *by Jacob Van Lunen*
   
 
+<div class="drop-cap">
+
 Samuel Tharmaratnam, a Toronto native, came into the second day of competition with two losses. After six rounds and six wins in a row, he found himself facing off in the Top 8 against Platinum pro, Reid Duke. Duke wasted no time taking advantage of Samuel's suboptimal draws and quickly secured his spot in the Semifinals. 
+
+</div>
 
 Both players sat quietly, head in hands, while studying the other's decklist. Tharmaratnam occasionally glanced up at Duke. On the other side of the table, Brad Nelson and Matt Costa joked with one another. 
 
@@ -1118,7 +1126,11 @@ Duke and his good buddy, the Primal Hunter, systematically tore Tharmaratnam apa
     *by Justin Vizaro*
   
 
+<div class="drop-cap">
+
 Before the start of Game 1, a playful Mackl and the obliging Ingram's exchange foreshadowed the "just 1 short" theme of their entire match. Little did Ingram know that his Naya Zoo deck would fall 1 point short of besting Mackl's Bant Aura deck, but he wouldn't let him take it without an intense third game.
+
+</div>
 
 Ingram: "You don't want the extra card?" 
 
@@ -1199,7 +1211,11 @@ Ingram's draw phase showed him Unflinching Courage, which he promptly glued to h
     *by Nate Price*
   
 
+<div class="drop-cap">
+
 Whether you like your threats big and concentrated or small and numerous, this Quarterfinals match between Brad Nelson and Matt Costa had something to keep you entertained.
+
+</div>
 
 While Nelson admitted that this matchup wasn't the greatest, his Junk Aristocrats deck was able to pull ahead of Matt Costa's UWR Flash deck thanks to the powerful role-Gavony Township, a card that Nelson hadn't really gotten to use all weekend long. The power of the land combined with a slew of tokens from Lingering Souls was able to wrest two of three games away from Costa's Thundermaw Hellkites, giving Nelson a spot in the semifinals. 
 
@@ -1254,7 +1270,11 @@ Costa didn't have the Hellkite, but the play was effective nonetheless. Costa di
     *by Nate Price*
   
 
+<div class="drop-cap">
+
 The match may have been three games, but these two superstars waited until the final possible moment to bring out the biggest of their fireworks in this incredibly thrilling Semifinals match.
+
+</div>
 
 In the end, Reid Duke used a combination of Kessig Wolf Run and what Nelson described as "the best Curse of Death's Hold ever" as he piloted his Jund Midrange deck to a 2-1 victory over Brad Nelson's Junk Aristocrats deck. These two had played earlier in the Swiss, and Duke's Kessig Wolf Run off the top of the deck was one of the more memorable topdecks in recent **Magic** play. 
 
@@ -1319,7 +1339,11 @@ Nelson could just shake his head in disbelief as Duke revealed the Tragic Slip i
     *by Jacob Van Lunen*
   
 
+<div class="drop-cap">
+
 After 18 grueling matchs of competitive **Magic** only one competitor remains. Reid Duke uses Olivia Voldaren to defeat Josh McClain and secure the title of Grand Prix Miami Champion! 
+
+</div>
 
 Both players studied the other's decklist before the match. 
 

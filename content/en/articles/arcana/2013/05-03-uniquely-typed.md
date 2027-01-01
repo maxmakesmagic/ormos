@@ -65,7 +65,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 9
 ---
+<div class="drop-cap">
+
 Simic experiments are well known for their unique types. Of any group in **Magic** they have some of the most memorably unique type lines, but they aren't the only ones. Here's a little quiz for you to use to test your knowledge of the type line:
+
+</div>
 
  **[Creature — Crocodile Frog](#)** 
 

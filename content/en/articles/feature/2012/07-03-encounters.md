@@ -68,7 +68,11 @@ archive_source:
   sha256: 70e0150441a4a8b476c2973435e82aa67675eb0c1bdcfb19b951a28219575d56
 render_recovery: []
 ---
+<div class="drop-cap">
+
 I'm Ken Troop, the digital design manager for **Magic** R&D and also lead designer for **Duels of the Planeswalkers** 2013. We wanted to do some Dev Diaries that explored deeper topics about **Duels of the Planeswalkers** 2013 (in addition to these useful primer articles from Max McCall [here](https://web.archive.org/web/20120703000000/https://magic.wizards.com/en/node/681551) and [here](https://web.archive.org/web/20120703000000/https://magic.wizards.com/en/node/681571)). Today I'm going to talk about a new form of content we introduced in **Duels** 2013: Encounters.
+
+</div>
 
 ### An Early Encounter
 

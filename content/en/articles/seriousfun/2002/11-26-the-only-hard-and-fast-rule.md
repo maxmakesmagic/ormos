@@ -76,7 +76,11 @@ archive_source:
   sha256: fcdb0206b368adb22a60fc9bd8c1eb8c1453f10d97163a96da49aebc3d5bd397
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Earlier this year, I responded to a request for Wizards to make formal rules for multiplayer. While there are some [basic optional rules](https://web.archive.org/web/20021126000000/http://archive.wizards.com/default.asp?x=magic/rules/multiplayer) provided by Wizards, by and large the company has passed on this, and rightly so I believe – **Magic** has enough structure within the DCI tournament hierarchy, and those of us playing casually don't need or want people telling us what to do or how to play our favorite game.
+
+</div>
 
 <table><tbody><tr><td><br><i>Don't play like a bunch of dummies! Figure out the multiplayer problem areas in advance.</i></td>&#10;			</tr></tbody></table>
 

@@ -112,7 +112,11 @@ render_recovery:
   - Sin Collector
   occurrences: 36
 ---
+<div class="drop-cap">
+
 At the latest [StarCityGames Invitational](http://www.starcitygames.com/events/280314_charlotte.html), Pro Tour heartthrob Reid Duke rode a pair of Archangel of Thunes to 10th place. On the same weekend, Farand Lee was piloting a similar-looking Naya deck in the [**Magic Online** Championship](/en/events/2014/mocs13/dam-crowned-magic-online-champion). Both players recognized the power of the Archangel, especially in a format where RW Burn is starting to make a name for itself. 
+
+</div>
 
  ![Archangel of Thune](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Archangel%20of%20Thune&options=) 
 

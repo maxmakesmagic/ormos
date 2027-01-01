@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/45/3c/453c12a04792840ecbf38d811ffe97fa008a8157efefb64e65370892ba8ab36d.jpg)*Moreno was on the verge of a second Top 8 in as many Pro Tours*
 
+<div class="drop-cap">
+
 Billy Moreno has certainly proven this weekend that his finals appearance in Los Angeles was not a fluke. Craig Jones finally overcame his own curse and entered the Top 8 two rounds ago courtesy of Moreno technology, and Billy has given himself a chance of making the Top 8 as well if he can overcome one final opponent.
+
+</div>
 
 Sitting in Moreno's way is pint-sized fireball Ben Goodman, playing the Ghost Dad spiritcraft deck that has turned quite a few heads here this weekend. Goodman gave as good as he got in his match with Osyp Lebedowicz a couple of rounds ago, and is hard not to root for, especially when he is piloting such a saucy rogue creation. Regardless of who wins, they will still need external help from results in other matches to swipe the eighth and final Top 8 slot.
 

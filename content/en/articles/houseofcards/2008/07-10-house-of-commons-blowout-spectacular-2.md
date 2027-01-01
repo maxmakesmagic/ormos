@@ -1206,7 +1206,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome, all! With *Eventide* nearly upon us and *Shadowmoor* about to be swept away, I think it's about time that I revisited one of my favourite things that I've ever done on the site. The last [House of Commons Blowout Spectacular](/en/articles/houseofcards/2008/01-10-house-of-commons-blowout-spectacular) generated a lot of mail from people wanting to know if (and hoping that) I would do the same thing again once *Shadowmoor* came out. Well, this is it.
+
+</div>
 
 In case you missed it last time around, I took four of every *Lorwyn* common (no more, no less) and used those cards to make thirteen roughly equal decks. Once those four copies were used up, I couldn't put that card in another deck. Sorry, Mulldrifter! The goal was to find a home for every card and to make the most playable decks possible. We're looking for the greatest good for the greatest number here. It's like a cross between doing a Sudoku puzzle and [Building on a Budget](/en/articles/buildingonabudget).
 

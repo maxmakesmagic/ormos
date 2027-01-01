@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 In [last week's column](https://web.archive.org/web/20091009000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/twtw/58), I left you with a Sealed Deck pool of *Zendikar* cards to chew on. It was the material I had to work with for the last Sealed flight I played in during Prerelease weekend and took to a 3-1 record. Looking at the forums it seems that most readers opted for a blue-black build to take advantage of a suite of removal that included [Hideous End](https://web.archive.org/web/20091009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hideous+End), [Heartstabber Mosquito](https://web.archive.org/web/20091009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartstabber+Mosquito), and double [Disfigure](https://web.archive.org/web/20091009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disfigure). I certainly considered playing my black and knew immediately I was going to play blue. [Sphinx of Jwar Isle](https://web.archive.org/web/20091009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx+of+Jwar+Isle) dies to nothing in the format except [Day of Judgment](https://web.archive.org/web/20091009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day+of+Judgment) and the situational [Gatekeeper of Malakir](https://web.archive.org/web/20091009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gatekeeper+of+Malakir) and, and it could fly in formation with a squadron of cheap fliers carrying Equipment. I decided to complement the blue with red for some allies, three removal spells, and a couple of [Zektar Shrine Expedition](https://web.archive.org/web/20091009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zektar+Shrine+Expedition)s to try and steal some quick wins. Here is the deck I ended up playing:
+
+</div>
 
 <section class="archive-deck" data-deck id="sealed_deck_">
 <h2>Sealed Deck #3</h2>

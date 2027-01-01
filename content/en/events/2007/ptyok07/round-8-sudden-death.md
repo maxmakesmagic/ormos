@@ -76,7 +76,11 @@ render_recovery:
   - Sudden Death
   occurrences: 34
 ---
+<div class="drop-cap">
+
 We arrived at the final round of Day 1 with two competitors standing at the precipice. Robert Jurkovic of the Slovak Republic was matched against popular Japanese player Kenji Tsumura. Facing elimination, sitting down across from one of the world's best is not exactly the pairing you're looking for. Yet Jurkovic was definitely doing something right on the day. The Slovakian came with four wins and nearly the exact same deck as Kenji. Recognizing a blue-black control mirror, the competitors and audience settled in for a potentially grueling match.
+
+</div>
 
 ### Game 1
 

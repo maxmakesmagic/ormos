@@ -109,7 +109,11 @@ render_recovery:
   - Ancient Grudge
   occurrences: 181
 ---
+<div class="drop-cap">
+
 Heartless Summoning is one of the most interesting cards introduced with *Innistrad*. This is the type of "build-around" card that I can really get behind. All my creatures cost ![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif) less to cast? Yes, please! There are a lot of ways that you can abuse this powerful enchantment. Today, I'd like to talk about some of my favorite interactions and explain how they can be used most effectively.
+
+</div>
 
  ![Heartless Summoning](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Heartless%20Summoning&options=) 
 

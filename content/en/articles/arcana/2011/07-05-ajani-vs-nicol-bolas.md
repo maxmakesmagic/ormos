@@ -70,7 +70,11 @@ archive_source:
   sha256: eb22b816e318efee266736c4082b9e4b10f7be397abb6fdb1ec293a38cc21d5c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As we [may have mentioned](/en/articles/arcana/2011/02-22-announcing-duel-decks-ajani-vs-bolas), *Duel Decks: Ajani vs. Nicol Bolas* will be coming out on September 2. But what we have *not* mentioned is what that will look like! So let's remedy that right now: it looks cool!
+
+</div>
 
 Okay, that didn't take up as much space as an Arcana is normally supposed to. Maybe instead of just mentioning its appearance, we should let you actually see it. "Show," that is, as opposed to "tell."
 

@@ -76,7 +76,11 @@ archive_source:
   sha256: 4ed94d710d3ca0362b178bd614bff3a1a543d7e4cbb295845a7f58ace438e4bd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The day comes when you realize you're not a kid anymore. Many of you have personally experienced this day. For some of you, it's still to come. If you're in this latter group, I'll let you know that it's pretty nice. At first, there's this twinge of anxiety: Am I going to miss anything? What can't I do any more? Will I be able to cut it when nobody is standing by to catch me if I fall? Soon enough, though, you find your confidence. Soon enough, you appreciate the respect. Soon enough, you learn all the benefits.
+
+</div>
 
 In February of 1996, the first **Magic: The Gathering** Pro Tour occurred in New York City. While I wouldn't be joining the Wizards crew now known as the Organized Play department until a few months after that, I knew most of the people who made it happen. I can tell you that nobody knew if would work. A less charitable (but possibly more honest) statement could be that nobody knew for sure what they were doing. I know I didn't. Just like the newly hatched Pro Tour, everyone involved, seemingly, was still a kid.
 

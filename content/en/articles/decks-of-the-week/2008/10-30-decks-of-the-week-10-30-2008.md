@@ -69,7 +69,11 @@ archive_source:
   sha256: 2367df3cd8fd3269a63275e24e67b1fa4f3df598d91032b4eba0820defdc963a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's cool new tournaments and formats week here on "Decks of the Week!" To kick things off, we update the Cruise Qualifier tournament Top 8s. For those who haven't heard, the **Magic** Cruise is a special opportunity put together by Legion Events. It features a cruise vacation filled with **Magic** including a PTQ on board the ship, a *Conflux* release event, special **Magic** V.I.P.s, R&D panels, and so much more. You can read more about it [at the official Legion Events page](https://web.archive.org/web/20081030000000/https://magic.wizards.com/en/events/coverage/magic-cruise-qualifying-season-top-8-decklists). To find a qualifier tournament near you, which awards a free cruise to the winner, check out Legion Event's [official Cruise Qualifier schedule](http://www.legionevents.com/cruise/CruiseQualifier.htm) (the cruise is open to all; you don't have to win a qualifier to participate). And of course, the Standard lists from the Cruise Qualifiers are a perfect way to get your feet wet before the upcoming [State Championships](/en/articles/feature/2008/10-10-states-and-champs-information-update). Find out where yours is located at [MTGChamps.com](http://www.mtgchamps.com/).
+
+</div>
 
 Of course, what would Decks of the Week be without a PTQ update? The Kyoto qualifying season is well underway, and results keep pouring in from all over the nation. We've got your official update on who won and with what draft strategy all here for convenient perusal!
 

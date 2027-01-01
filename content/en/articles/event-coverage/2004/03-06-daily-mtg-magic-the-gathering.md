@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/04/54/0454c2fb8320f3f8f5ecab8aad26e53e4ac2af100379d03041106cbe1f22124c.jpg)
 
+<div class="drop-cap">
+
 As all of the players slowly drizzled in on Sunday morning there was one constant subject of conversation in an array of languages. Table number four had the tournament abuzz. There were seven players with a Pro Tour Top 8 to their credit drafting at the table and a total of ten Top 8 appearances among them.
+
+</div>
 
 Poor Hon Ming Au Young, he was the only player sitting down for this draft who had not experienced the glare of the Day Three spotlight. As he looked around the table the local Hong Kong standout saw Anton Jonsson, Jens Thoren, Jin Okamoto, Osamu Fujita, Ben Stark, Albertus Law, and Tsuyoshi Ikeda. Not the table you wanted to find yourself at as you made your run toward the Top 8. Especially since all of the players had taken two losses to this point in the tournament.
 

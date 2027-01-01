@@ -76,7 +76,11 @@ archive_source:
   sha256: fd2ddb9d25dea8c1532ff641c74ca7084c02b09b7e264c7c055387896df71249
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It’s been two weeks since “[Parlez Vous Vorthos](/en/articles/savortheflavor/2006/08-31-parlez-vous-vorthos)” and the beginning of our Vorthos card design exercise. In that time, there has been a great response via email and the message boards, with lots of agreement, disagreement, and new ideas for Vorthos’s cardboard debut. One thing that there definitely was not is consensus. I did not expect it, but I had a faint glimmer of hope for it. Consensus on any facet of the card would make its creation so much easier. But if anything is true about you guys—the real Vorthoses out there - it’s that your opinions are many and they are strong. After all, you are flavor lovers, and not everybody likes the same kind of ice cream.
+
+</div>
 
 Let’s run down the list of all the parts of the card and I’ll try to summarize the general sentiment of those who emailed or posted on the boards. Let me just say that the response was overwhelmingly positive. Of course, there were a few spikes in Vorthos clothing who were too worried about how this card would fare in duel or who would ever bother drafting it. I have two things to say about that: 1. The Timmy, Johnny….Vorthos cards are (would be) in “Un” sets. We play with these cards for kicks, not for clams. 2. *Vorthos doesn’t care about drafting!* Pointy comments aside, let’s just remember what we’re trying to do here; we’re trying to make a card that will not win games, but will act as a great 2.5” x 3.5” coat of arms for the gooberdom of **Magic**. With that in mind, let’s plow forth…
 

@@ -68,7 +68,11 @@ render_recovery:
   - Bident of Thassa
   occurrences: 2
 ---
+<div class="drop-cap">
+
 T*heros* releases today! So before we dive into the upcoming Friday Night **Magic** promos, let's first go over everything you can get at tonight's FNM.
+
+</div>
 
 First up, you can still get the September FNM Promo: Experiment One.
 

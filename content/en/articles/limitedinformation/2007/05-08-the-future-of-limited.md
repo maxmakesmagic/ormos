@@ -76,7 +76,11 @@ archive_source:
   sha256: 252bc21adcb53049f30c58a4f5e4e9b95af69c67c3bdb468bde886a45afd558b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It is time to take a closer look at the new set. I will break down the colours individually— examining what they lack and what strengths they bring to their colours. I will, of course, be dealing only with the commons as these are the cards you will be thinking about as you head towards your third booster. Before I delve into each colour, it is important to note that [Gathan Raiders](https://web.archive.org/web/20070508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gathan+Raiders) will feature in every single colour. It will be a high pick, one you will probably only pick either removal, a bomb, or a very synergistic card over it. 
+
+</div>
 
 ### White
 

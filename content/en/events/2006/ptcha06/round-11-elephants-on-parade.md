@@ -68,7 +68,11 @@ render_recovery:
   - Steam Vents
   occurrences: 24
 ---
+<div class="drop-cap">
+
 Jack L. Stanton is one of those pieces of ancient Pro Tour history that few people know about. A former reporter for The Sideboard from waaaay back in the day, he's met Zak Dolan and perhaps every World Champion at one time or another - and is willing to regale those patient enough to listen to him with hours of tales about forgotten people and deeds of **Magic**'s yesteryear. That's why it's somewhat surprising to find Jack, Steve Jarvis, and Alex Sittner sitting at table two here in Charleston, especially this late in the tournament. Everybody knows the old guard can no longer play and expect to win, right?
+
+</div>
 
 <table><tbody><tr><td><div><img src="https://i.ormos.uk/76/ec/76ec8c4c39c7747578bf7149afa67038e64f478c77faf618a357e2de2ff7ecb8.jpg"></div><div><i>C'mon Ant, it's not that bad.</i></div></td></tr></tbody></table>
 

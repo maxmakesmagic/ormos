@@ -99,7 +99,11 @@ render_recovery:
   - Threads of Disloyalty
   occurrences: 34
 ---
+<div class="drop-cap">
+
 Congratulations to Mitchell Manders, your Grand Prix Bilbao champion. You can find complete coverage of [Grand Prix Bilbao](/en/events/2013/gpbil13/manders-is-modern-man-of-the-moment) on the official event coverage page. 
+
+</div>
 
 <section class="archive-deck" data-deck>
 <h2>Mitchell Manders</h2>

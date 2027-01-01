@@ -43,7 +43,11 @@ archive_source:
   sha256: 6ae10425973b7c3556ec1e9e0d1d189411a9e2c801cbf533db3acd2cde19057f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Both of these competitors are playing Red, but their decks qre very different. Nassif has a very heavy land-destruction deck, and Peset is playing Goblins with both Biddings and [Read the Runes](https://web.archive.org/web/20040718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Read+the+Runes) (not to forget the key one [Echoing Truth](https://web.archive.org/web/20040718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Truth)). At this point every deck left in the tournament was base-red, with only a few splash cards stopping the color's total domination.
+
+</div>
 
 ### Game 1
 

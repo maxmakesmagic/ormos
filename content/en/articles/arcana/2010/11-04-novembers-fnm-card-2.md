@@ -60,7 +60,11 @@ archive_source:
   sha256: 90780f4a17fb5841223864204d5403de45b841bdd06b7b87a324b0b20d749c20
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Each month, at [Friday Night **Magic**](https://web.archive.org/web/20101104000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=events/magic/fnm), a different FOIL card will be given out. The cards feature the FNM logo in the text box and many have original flavor text and updated wordings.
+
+</div>
 
 It's a new month, so here's November's prize foil!
 

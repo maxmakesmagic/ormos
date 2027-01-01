@@ -43,7 +43,11 @@ archive_source:
   sha256: 2dc49abb2f579bcc725940de1308e39c05e3108cc11ed41cd7b51461c5c1a28c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In one of the biggest powerhouse matchups yet, Masashi Oiso and Rogier Maaten faced off against Jon Finkel and Josh Ravitz. The Japanese and Dutch **Magic** pros have grown close in the last few years, communicating through MTGO and various instant messengers. Maaten added, "If I need a deck for a Grand Prix, I just IM Kenji." A lot of **Magic** players would love to be able to say that. 
+
+</div>
 
 Both teams were undefeated. Oiso was playing black-green splashing white with Maaten finishing off the color pie with red-blue. Ravitz brought white-green, and Finkel played a red-black-blue deck with tons of discard enablers including 2 [Looter il-Kor](https://web.archive.org/web/20070629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Looter+il-Kor), [Bonded Fetch](https://web.archive.org/web/20070629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonded+Fetch), [Lightning Axe](https://web.archive.org/web/20070629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Axe), [Trespasser il-Vec](https://web.archive.org/web/20070629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trespasser+il-Vec), and Urborg Syphon Mage, combined with lots of madness cards including triple [Grave Scrabbler](https://web.archive.org/web/20070629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Scrabbler).
 

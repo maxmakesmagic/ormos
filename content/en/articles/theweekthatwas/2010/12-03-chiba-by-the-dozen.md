@@ -76,7 +76,11 @@ render_recovery:
   - 套牌列表
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I cannot recall being more excited for a World Championships than I am for the event taking place in Chiba next weekend. By the time the next installment of the [The Week That Was](/en/articles/columns/undated/the-week-that-was-archive) rolls around we will already have inducted a new Hall of Fame class and have a much greater understanding of what the next few months of Standard will look like. Here is a checklist of some of the things that have me particularly excited about this year's event.
+
+</div>
 
 ### 1\. The Hall of Fame
 

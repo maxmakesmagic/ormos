@@ -121,7 +121,11 @@ render_recovery:
   - Mind's Desire
   occurrences: 296
 ---
+<div class="drop-cap">
+
 Before the break, I [talked about](/en/articles/buildingonabudget/2009/12-16-standard-with-flare) a rogue strategy for the current Standard that used Runeflare Trap to deal huge amounts of damage to my opponent. This week I'd like to talk about Extended again. The PTQ season is approaching fast and I would like to make sure all of you have powerful decks that don't cost a lot to build.
+
+</div>
 
 ![](https://i.ormos.uk/94/73/947335534ff792b825f4ce8f063c8fec2d8cf1d070820955a71930b4d6b17d3f.jpg) 
 

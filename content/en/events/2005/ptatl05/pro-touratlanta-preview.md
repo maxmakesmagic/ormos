@@ -61,7 +61,11 @@ render_recovery:
   - Heart of Light
   occurrences: 4
 ---
+<div class="drop-cap">
+
 This weekend marks the return of the Pro Tour to Atlanta, Georgia, for the first time in nine years. The last time the Pro Tour graced these southern streets was in 1996 for the fourth Pro Tour -- which also marked the release of *Mirage*. In fact, the players in the Pro Tour used *Mirage* for the tournament, marking the first and only time that a Pro Tour was played as a Prerelease. 
+
+</div>
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/d1/f1/d1f1beb15d063e24e298ef1273b58a2f2df28cd0f383167a32695d8a02d4762b.jpg">&#10;      <br>&#10;      <i>Poulter, Justice and Johns from Atlanta's past.</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

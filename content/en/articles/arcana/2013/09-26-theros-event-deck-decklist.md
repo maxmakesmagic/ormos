@@ -97,7 +97,11 @@ render_recovery:
   - Triton Tactics
   occurrences: 31
 ---
+<div class="drop-cap">
+
 The *Theros* Event Deck is called "Inspiring Heroics." WIth this deck, you'll command an organized assault, using military prowess and powerful enchantments to win.
+
+</div>
 
 ![](https://i.ormos.uk/8d/1d/8d1dc8b76b34615c53501e7ab2a4d99c078237dce3af423210ecdc9bf0240665.jpg) 
 

@@ -108,7 +108,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 As the rifts of *Planar Chaos* splinter the timeline into countless alternate realities, there's no telling *where* you might find certain creatures or characters. Using just the small visual cues below, can you name the *Planar Chaos* cards each of these creatures appears on? 
+
+</div>
 
 <table><tbody><tr><td><a><img alt="Click for answer" src="https://i.ormos.uk/3c/cb/3ccbf40fcd408464b02857c22b705c6c9a8d680b714131927b955a3477ab1b45.jpg" title="Click for answer"></a></td>&#10;<td><a><img alt="Click for answer" src="https://i.ormos.uk/03/6d/036d65054086c8b87267c9294bfc43b4bb51bf8a658202c5e782c5083c17c08a.jpg" title="Click for answer"></a></td>&#10;<td><a><img alt="Click for answer" src="https://i.ormos.uk/47/1a/471a874869982da19f9547ccfa44b7eff0b7e0f166dcc9bd7e75d428e5d07a3f.jpg" title="Click for answer"></a></td>&#10;<td><a><img alt="Click for answer" src="https://i.ormos.uk/1a/07/1a07ad08d0673420c39497488fc0070f0fb9f27ddb736e2f7d77b54114f9dc1c.jpg" title="Click for answer"></a></td>&#10;<td><a><img alt="Click for answer" src="https://i.ormos.uk/a7/1d/a71d434c4a68d0982bd8147b4c13c8752731cc4439f9ddab1acfc9f419ce0f7d.jpg" title="Click for answer"></a></td>&#10;</tr>&#10;<tr><td colspan="5"><i>After you guess, click the images above to see the full art</i></td>&#10;</tr>&#10;</tbody></table>
 

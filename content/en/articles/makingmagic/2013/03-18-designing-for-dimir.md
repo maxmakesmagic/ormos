@@ -97,7 +97,11 @@ render_recovery:
   - Midnight Recovery
   occurrences: 11
 ---
+<div class="drop-cap">
+
 Welcome to Dimir Week. This is the ninth installment of the *Return to Ravnica* block guild theme weeks. [Selesnya](/en/articles/makingmagic/2012/10-01-designing-for-selesnya), [Azorius](/en/articles/makingmagic/2012/10-29-designing-for-azorius), [Izzet](/en/articles/makingmagic/2012/11-12-designing-for-izzet), [Golgari](/en/articles/makingmagic/2012/11-26-designing-for-golgari), [Rakdos](/en/articles/makingmagic/2012/12-10-designing-for-rakdos), [Boros](/en/articles/makingmagic/2013/02-04-designing-for-boros), [Simic](/en/articles/makingmagic/2013/02-18-designing-for-simic), and [Gruul](/en/articles/makingmagic/2013/03-04-designing-for-gruul) have all had their turn (and Orzhov is next week), so it's time to talk Dimir. During the original *Ravnica* block, I did [a series of ten columns](https://web.archive.org/web/20131105013418/http://www.wizards.com/magic/magazine/features.aspx?tag=color%20pie) about the philosophies of each guild.This time around, instead of talking philosophy, I'm talking the craftsmanship of design. How does one design for blue and black in general and for Dimir in particular? Stick around and I'll tell you. 
+
+</div>
 
 Each of these "Designing for" articles follows a similar structure. I'll begin by answering the same four questions and then I will walk you through the design of the guild mechanics, the one from the original *Ravnica* block and the one from the *Return to Ravnica* block. 
 

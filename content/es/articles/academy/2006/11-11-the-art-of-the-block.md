@@ -145,7 +145,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Bienvenido de nuevo a nuestra clase semanal de **Magic**. En [nuestra última clase](/en/articles/academy/2006/11-04-the-dynamics-of-a-turn), hice un recorrido contigo a lo largo de todo un turno intentando llenar tu cabeza con un montón de reglas, de consejos sobre cómo jugar y sobre el control de los tiempos, todo sin llegar a provocarte un dolor de cabeza. También prometí que volvería a la fase de combate en concreto porque gran parte de la acción ocurre allí y que merecía incluso más tiempo y explicaciones de las que le destine en ese artículo. Así que, esta semana toca un artículo centrado en el combate y más concretamente, en el bloqueo. 
+
+</div>
 
 Iba a adentrarme en el ataque esta semana pero hubo un momento en el que mi pequeño cerebro se dio cuenta que muchos ataques se producen cuando tu oponente no tiene buenos bloqueadores. Por tanto, definir lo que es un “buen” bloqueo y separar los “buenos” bloqueos de los “malos” es mucho más importante. También voy a hablar antes de los bloqueos porque es ahí donde creo que los jugadores más nuevos tienden a cometer más errores. Las criaturas son recursos muy valiosos y aprender a bloquear con prudencia no solo hará que vivan más sino que también te permitirá vivir, y ganar, más. 
 

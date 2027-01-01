@@ -73,7 +73,11 @@ render_recovery:
 > 
 > **Rest well. It will be a long event.**
 
+<div class="drop-cap">
+
 Required presence be damned, I was going to say no. I had things going on, and fighting for ultimate power was not on the day's to-do list. But the missive was not kidding. Evil Tony, the Tournament Organizer From Beyond, would not take "no" for an answer. I had retired with my books and papers, ready to spend a quiet weekend at home. But as they say, the best laid plans. A presence appeared. It transported me and many other people to some alternate space, seemingly against our will. But were we captured? Or did Tony just ask the right people? Regardless, at the appropriate time there arrived 58 of us. Most of us, including me, were just tired. Some looked very excited.
+
+</div>
 
 Conversation among us was curt, presumably to size up the enemy, make alliances, plant seeds of discord, and so on. There was nothing else to do. Our location was simply the interior of a featureless room. It *appeared* we were in a nondescript gray box. Once in a while, though, the illusion would waver and we could see that we were fighting and dying in some otherworldly space, travelling at indescribable speeds. It was almost beautiful, and terrifying. Ironically, much later I would get ruined by another otherworldly journey.
 

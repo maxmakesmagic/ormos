@@ -110,7 +110,11 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Due to work commitments I was not able to spend any extra time in Paris this time out—I spent an extra week there with my wife the last time the Pro Tour rumbled through France—and as such **Magic** Weekend Paris was quite a whirlwind of decks, faces, and events. I have been trying to sort it all out since getting back on Valentine's Day with a bagful of chocolates—and a promise that the two of us will go there in Spring on a completely non-**Magic**al trip—for my wife. 
+
+</div>
 
 ![](https://i.ormos.uk/2a/3a/2a3aa91232bdd55aeeee016f27b0b4cf7a970c56331d3a6a0e9ef61bc1a18b47.jpg) 
 

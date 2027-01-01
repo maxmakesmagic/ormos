@@ -79,7 +79,11 @@ archive_source:
   sha256: 4e2a2a1f071cc5c76a3cb05d3f409aa44cda32908218f94c127aae7a92a0bfc8
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Y*ou might know* about the exciting new *Conspiracy* set releasing on June 6, 2014.
+
+</div>
 
 ![](https://i.ormos.uk/09/9c/099c7b412e9b55ee073c851f5b56d47beb4a16fc9fcd00e8f2d72b8ec2ee3c61.jpg)
 

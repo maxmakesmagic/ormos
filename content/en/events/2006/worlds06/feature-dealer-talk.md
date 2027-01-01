@@ -82,7 +82,11 @@ render_recovery:
   - Trickbind
   occurrences: 35
 ---
+<div class="drop-cap">
+
 Card dealers on site are an information mine for coverage reporters. They are the ones who know what's going over the tables, what players frantically search for just to get those last six cards for their decks. This time, though, they were lost in the masses. From Flagstones of Trokair and Teferi to Proclamation of Rebirth and Bogardan Hellkite, the opinions were all over the place, spread across five dealers.
+
+</div>
 
  ![Muse Vessel](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Muse%20Vessel&options=) 
 

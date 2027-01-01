@@ -233,7 +233,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Dear listener, let me tell you a tale of trials, endurance, and **Magic**. It took place a long time ago, when the ways of **Magic** were not set and things were not as they are now. In fact, it begins before there even was a **Magic**--but it was on its way.
+
+</div>
 
 ### Magic in the Stone Age (1993)
 

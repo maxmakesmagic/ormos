@@ -185,7 +185,11 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Squee, Goblin Nabob" src="https://i.ormos.uk/bc/de/bcdea8213de7ad2e94585aa03a02cfc122b892f1213f09da8a1c5fe74da2733f.jpg"></a></figure>
 
+<div class="drop-cap">
+
 As a brains-challenged cabin hand, a lover of bug cuisine, a fierce protector of one part of the Legacy, and arguably the worst cook that ever served aboard a skyship, Squee is an irrepressible character of **Magic** continuity.
+
+</div>
 
 As Squee, Goblin Nabob is reprinted in *Tenth Edition*, he's getting back in the limelight for his "immortality" mechanic. But he had quite a history in the storyline before becoming so famously hard to kill.
 

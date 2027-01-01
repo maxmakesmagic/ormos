@@ -84,7 +84,11 @@ archive_source:
   sha256: b02b455a7419e2b465f622ed2997468f837c69ab4aba854ca38c46732b1332fd
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello. Before I continue, I'd kindly ask that you read this column until at least the end of this paragraph. After that, feel free to move on to [Scott Will's column](/en/articles/limitedinformation/2004/04-26-keep-it-simple) (which is very good, by the way, if you are at all interested in limited play). So what am I talking about that I'm worried will drive readers away? Collecting. Today's column is going to talk about the impact of collecting on the making of **Magic**. At this point I expect a number of you are planning on skipping out after the first paragraph because, well, you're not collectors. But you know what. I believe you are. I, in fact, believe *all* **Magic** players are collectors. But that's really more of a topic for the second paragraph.
+
+</div>
 
 ### C'mon, You Know You Want To
 

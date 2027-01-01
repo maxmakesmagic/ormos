@@ -68,7 +68,11 @@ archive_source:
   sha256: ad4a9564d778f629ec2a52169f0439359dbdf14d90a5688bbeefdbc7f03fb0b5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 After four years of writing From the Lab, [Noel deCordova](https://web.archive.org/web/20121015000000/http://www.wizards.com/magic/magazine/archive.aspx?author=noel%20decordova) has shuttered his laboratory of Johnny-fueled experiments. His writing has been a regular feature for the site and his contributions will be missed. He followed in the steps of [Chris Millar](https://web.archive.org/web/20130520092932/http://www.wizards.com/magic/magazine/archive.aspx?author=chris%20millar) and [Mark Gottlieb](https://web.archive.org/web/20130518221510/http://www.wizards.com/magic/magazine/archive.aspx?author=mark%20gottlieb) carrying on the joy of fun and crazy deckbuilding. 
+
+</div>
 
 ### Time for a Tune Up!
 

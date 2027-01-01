@@ -76,7 +76,11 @@ archive_source:
   sha256: 3c6ee11eefbf2855d8fb0af0638b0b30a4d0e9d73086f7a50251f8aa4ee0dddb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 They say a picture is worth a thousand words. Since these articles are normally between 1500 and 3000 words, I guess all I have to do is show you 2 or 3 Style Guide illustrations and call it quits. But I would not do that to you. I have already made you wait an extra week so I could clear up some stuff I should have communicated in Style Guide Part 1. No, you will not just see 2 or 3 pictures, but many, many fine works of artistic and conceptual wonder. Let's tarry no longer and get right to the good stuff.
+
+</div>
 
 ![](https://i.ormos.uk/45/6e/456e04daa0a1f9e89f0e49a1bec4e4ba5030f047bfd5bcb41cbf8421add87450.jpg)
 

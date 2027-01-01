@@ -68,7 +68,11 @@ archive_source:
   sha256: 4c41a0b724dd47e2440386e49e335b261176b8337fed1b58ac09c4c346bf49e5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 When **Magic** started, the minimum deck size was forty cards, not sixty. And there was no four-of rule. If you wanted to make a Constructed deck, you were free to take twenty [Black Lotus](https://web.archive.org/web/20110322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus)es, nineteen [Timetwister](https://web.archive.org/web/20110322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timetwister)s, and a [Lightning Bolt](https://web.archive.org/web/20110322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) if you wanted to. That example would probably involve a lot of shuffling, but you can go ahead and think of other degenerate decks on your own.
+
+</div>
 
 So Wizards of the Coast invented the Duelists' Convocation, which invented the sixty-card limit and the four-of rule. But everyone wasn't sold on it and a few other ideas were thrown around. So here, from *Duelist #9*, are the proposed point-based deck-building rules.
 

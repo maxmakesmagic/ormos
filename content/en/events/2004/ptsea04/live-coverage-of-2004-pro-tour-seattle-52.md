@@ -75,7 +75,13 @@ render_recovery:
   - Leonin Squire
   occurrences: 26
 ---
-![](https://i.ormos.uk/eb/5d/eb5d1437d854c710cc40cbf31f9dcac0a8fd296d3c52480a4696e9ce37cf3a60.jpg) As I sat down to cover this draft, I asked Gary Wise to verify his team name for me. He concentrated for a moment, then listed off the entire team name. After a pause he got a big smile and threw his hands into the air in triumph. "I got it! That's the first time I got it!" His teammates smiled proudly at the accomplishment.
+![](https://i.ormos.uk/eb/5d/eb5d1437d854c710cc40cbf31f9dcac0a8fd296d3c52480a4696e9ce37cf3a60.jpg)
+
+<div class="drop-cap">
+
+As I sat down to cover this draft, I asked Gary Wise to verify his team name for me. He concentrated for a moment, then listed off the entire team name. After a pause he got a big smile and threw his hands into the air in triumph. "I got it! That's the first time I got it!" His teammates smiled proudly at the accomplishment.
+
+</div>
 
 Joining Gary for this event are former U.S. champ Eugene Harvey and former Car Acrobat Team member Andrew Cuneo. Though all three players have strong resumes, it's the Wise one who is going for the record this weekend: first player to make four Sundays in Team Limited. 
 

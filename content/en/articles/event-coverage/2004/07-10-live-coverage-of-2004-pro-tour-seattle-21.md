@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/99/4a/994abfd2b6b59ece5b636900a6765f3d994728e41c3247e9f73651636f4abdc3.jpg)
 
+<div class="drop-cap">
+
 While Ichiro Shimura may not be a household name, his team was where every team hoped to be -- 7-0. Tim Aten sat down talking about how his team, :B, qualified for PT Seattle. At Grand Prix Washington D.C., :B qualified when the last slot passed down to eighth place. Aten also spoke about being frustrated by the *Fifth Dawn* packs. He felt his deck was very good until *Fifth Dawn*, and then the lack of cards in black and red really hampered him. Shimura (winner of Grand Prix Sendai) and his teammates, Masami Ibamoto and Ryuuichi Arita, laughed about how in the two drafts they hadn't seen a single [Spikeshot Goblin](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spikeshot+Goblin) but had seen four [Pulse of the Forge](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pulse+of+the+Forge)s and four [Fireball](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball)s.
+
+</div>
 
 ### Game 1
 

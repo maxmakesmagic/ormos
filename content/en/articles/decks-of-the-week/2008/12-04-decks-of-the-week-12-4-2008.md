@@ -67,7 +67,11 @@ archive_source:
   sha256: 5da49f8e3246739d66d3e42819a76e53217d85ec330b03569e0e677753705e7e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello, and welcome back to Decks of the Week, post-Thanksgiving edition! To help our American readers recuperate from their holiday, we're providing everyone with plenty of reading material: two weeks worth of decklists!
+
+</div>
 
 First on the docket are *Shards of Alara* Sealed Top 8 lists from the PTQ season for Kyoto. There are a few weeks left to qualify, so if you haven't made it out yet, [what are you waiting for](https://web.archive.org/web/20081204000000/https://magic.wizards.com/en/node/640906)? You can prepare for the event by scoping out the strategies that have been successful so far this season, and of course [you can practice 24/7](https://web.archive.org/web/20081204000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/digital/magiconline.aspx) thanks to **Magic Online**.
 

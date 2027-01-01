@@ -59,7 +59,11 @@ archive_source:
   sha256: 3c32fad8310591ec9f3ed29f1353c9503af61900a4501e335f6fd1a1502e7f7e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to the new Standard metagame! *Rise of the Eldrazi* saw wide use throughout the world as new deck types emerged showing off the new cards. Want to turn a humble 0/1 plant token into [Emrakul, the Aeons Torn](https://web.archive.org/web/20100506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn)? Check out the winning deck from Montreal's PTQ. How about dropping an [Eldrazi Conscription](https://web.archive.org/web/20100506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Conscription) on a [Baneslayer Angel](https://web.archive.org/web/20100506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel)? Then Salt Lake City and San Diego have the deck for you. With the [Pro Tour–Amsterdam qualifier season](https://web.archive.org/web/20100506000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/amsterdam10-qualifiers) in full swing plus [National Qualifiers](https://web.archive.org/web/20100506000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtg/tcg/events/nationalqualifiers) being run around the world, there are lots of opportunities to put the new tech to work.
+
+</div>
 
   
 

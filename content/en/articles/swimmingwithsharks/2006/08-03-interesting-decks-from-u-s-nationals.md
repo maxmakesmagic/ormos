@@ -1352,7 +1352,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 In case you didn't know, last weekend several National Championships took place, including Italy and England (where Star City Games Managing Editor Craig Stevenson took top honors), as well as the battle to see who the top player in a little country called the United States of America is.
+
+</div>
 
 The big deck of U.S. Nationals was without a doubt Solar Flare or “Japanimator,” a three-color control deck that has been building steam on ***Magic** Online* in recent weeks. Last week here on Swimming With Sharks we focused on the u/W Weenie decks of French Nationals, but at the same time, Solar Flare was posting multiple copies in the Top 8 Down Under, including a first place finish for the Australian Champion. The deck veritably exploded in popularity with maybe two days notice in the United States, and ultimately took two of the three spots on the U.S. National Team, including our eventual Champion, Paul Cheon.
 

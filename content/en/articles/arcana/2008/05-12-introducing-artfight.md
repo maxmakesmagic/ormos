@@ -110,7 +110,11 @@ render_recovery:
   - Counsel of the Soratami
   occurrences: 1
 ---
+<div class="drop-cap">
+
 M**agic** is a game of battle: battles between planeswalkers, battles between fierce creatures, battles of wits. Now, the battle rages on in a new way: art against art!
+
+</div>
 
 [![](http://www.wizards.com/magic/images/mtgcom/arcana1000/1588_jaceartfight.jpg)](http://apps.facebook.com/artfight)
 

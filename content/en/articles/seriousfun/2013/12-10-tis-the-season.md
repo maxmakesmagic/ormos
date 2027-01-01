@@ -76,7 +76,11 @@ archive_source:
   sha256: 1779a9be259ee7707c6162a8d21ebf11d804ead6f41ffecc244b602ce78c028b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We've reached that time of year when many of us are struggling to come up with gift ideas for our loved ones. If the people in your life happen to share your love of **Magic**, you have come to the right place. I'm going to give you some gift ideas that stretch the gamut, from your friend who only plays tournaments to the player who loves to follow the storyline, and everyone in between. Maybe you'll add some of these to your list! 
+
+</div>
 
 ### Cards (duh!)
 

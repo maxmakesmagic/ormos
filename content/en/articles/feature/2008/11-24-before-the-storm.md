@@ -76,7 +76,11 @@ archive_source:
   sha256: 9104942e27cf8ebad386129c21faa41c26fb435b4ba2bd3d89a1e66825007048
 render_recovery: []
 ---
+<div class="drop-cap">
+
 To most **Magic** players, card development is a big mystery. Everyone knows that some one makes the cards, but few know how it all happens. The lead designer on *Tempest* takes this opportunity to walk through both design and development in order to explain how a **Magic** expansion is created.
+
+</div>
 
 ### In the Beginning
 

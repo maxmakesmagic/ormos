@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Some people seem to have problems with my friendly introductions week in and week out, but I think they're effective in introducing myself every seven days. You just never know when a new reader might first click on From the Lab. And, since we're about to release a new set relatively soon (*Worldwake*, for those out of the loop) there might be a couple new readers out there. To reiterate one of my normal openings: Hi, and welcome to From the Lab, the Johnnyest column around!
+
+</div>
 
 Today, as I mentioned at the end of [last week's preview](/en/articles/from-the-lab/2010/01-21-get-invigorated) of Amulet of Vigor, I have another preview card to show off.
 

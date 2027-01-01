@@ -76,7 +76,11 @@ archive_source:
   sha256: e3b8e9470af1952494ff3bb1b6f38b74aef4a713917c54a7aa4c84e394dad33f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 If the Mirrans had known of the evil that was incubating inside their planar core, they may have had a chance to thwart it before it took even a single Mirran life. They might have been able to send teams of specialists down into the core, protected by a halo of summoned creatures and shielding spells, on the path to hunt the source of the corruption and wipe it out once and for all. 
+
+</div>
 
 ![](https://i.ormos.uk/10/68/106887e115fb78c108c3b4ad6a6408f99cd156823d8cfb55f12271917f70e927.jpg)
 

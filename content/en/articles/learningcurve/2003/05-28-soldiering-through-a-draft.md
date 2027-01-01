@@ -68,7 +68,11 @@ archive_source:
   sha256: c5e78167a3f0397a0d3b2edf011966b6817b2b98c50404d2f2cf308ae3e31d3a
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Theme weeks are always tough for me. Soldier Week is such a broad topic and I wasn't sure as to how I would narrow it down. Then I noticed something. All week long I have been playing in *Onslaught*, *Legions* and *Scourge* drafts using packs that my friends had won during the prerelease weekend. Time and time again I found myself drafting Soldier decks (usually of the blue and white variety). I also noticed that I seemed to end up playing the U/W Soldier deck in Team Limited tournaments when it was just *Onslaught* and *Legions* and it is beginning to look like this will continue now that *Scourge* has been tossed into the mix.
+
+</div>
 
 There are a number of interesting card interactions that make the archetype tricky in addition to brutally fast. My favorite new card in this regard is [Pemmin's Aura](https://web.archive.org/web/20030528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pemmin%27s+Aura). Pemmin's has so many uses that I can't imagine listing all of them. One of the card's most important functions is in giving blue/white decks a way to remove a [Sparksmith](https://web.archive.org/web/20030528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith). (Note: They actually get a few out of *Scourge* including [Guilty Conscience](https://web.archive.org/web/20030528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guilty+Conscience) and [Frozen Solid](https://web.archive.org/web/20030528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frozen+Solid).) With one fewer pack of [Onslaught](https://web.archive.org/web/20030528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Onslaught) appearing in a draft now, [Sparksmith](https://web.archive.org/web/20030528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith) becomes less of a problem, which is a good thing since there are so many other uses for the "Morphling Enchantment", not the least of which is turning one of your guys into a [Morphling](https://web.archive.org/web/20030528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morphling) and winning the game.
 

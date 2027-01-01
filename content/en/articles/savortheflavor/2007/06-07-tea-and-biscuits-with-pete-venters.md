@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ## Q&A with one of Magic's early guardians of continuity.
 
+<div class="drop-cap">
+
 I don't suppose it would surprise anyone when I say that **Magic**'s art director has often been a **Magic** artist as well. Jesper Myrfors, Sandra Everingham, Dana Knutson, Matt Wilson, Ron Spears, Jeremy Jarvis—all **Magic** artists, all **Magic** art directors. And so here I am, a **Magic** artist, holding down the fort in the Creative department as a writer. Odd, eh? Well, not so odd. In fact, I am not even the first one to do it.
+
+</div>
 
 ![](https://i.ormos.uk/54/61/546172461dcd95db84b5b0cfd5e24e030f1cd44b122ac3abbe1cf83b5af5ff30.jpg)
 

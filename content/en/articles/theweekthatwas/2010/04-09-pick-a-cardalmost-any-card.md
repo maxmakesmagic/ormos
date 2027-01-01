@@ -196,7 +196,11 @@ render_recovery:
   - Darkblast
   occurrences: 191
 ---
+<div class="drop-cap">
+
 I have been thinking about my preview card this week within the context of the Top 8 decks from [Grand Prix–Houston](/en/events/2010/gphou10/yurchick-first-at-last) that took place last weekend. The card is a single-mana pinpoint discard spell in the tradition of Duress, Thoughtseize, and Ostracize. There are restrictions on which cards it can take, but it is also more open-ended than either Duress or Ostracize. Let's take a look at the card in question:
+
+</div>
 
 ![](https://i.ormos.uk/af/9b/af9b759a2446b996945499ee4cb4a6409fd1c234c532e26d2504accff1f2c5e4.jpg) 
 

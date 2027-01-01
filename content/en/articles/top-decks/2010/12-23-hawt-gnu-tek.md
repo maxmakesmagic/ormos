@@ -207,7 +207,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 A few years ago my friend (and fellow columnist on this site) Steve Sadin designed a great and innovative new deck. It was only superficially a red-green beat-down deck. Most decks of that sort at that time played with cards like Treetop Village and Kird Ape; but Steve worked at and honed his deck to the point that it almost didn't resemble other red-green beat-down decks at all.
+
+</div>
 
 ![](https://i.ormos.uk/6d/a8/6da8c1e9dca589544c86b81945e69d66c5b1985bdb927644adfe3e89ef682416.jpg) 
 

@@ -68,7 +68,11 @@ archive_source:
   sha256: 25ca7ed0b7db1c0817291e5595fda5402c4eb18be0dd37684694df0fe5520c9f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 T*he resistance is building! Urza continues to build a collection of artifacts that will defeat the Phyrexian invasion. With the assistance of his student Jhoira and Karn, the silver golem, Urza surveys the Thran mana rig in Shiv and uncovers its primary purpose.* 
+
+</div>
 
 *Urza's Legacy*, the second set in the *Urza's Saga* block, goes on sale in the **Magic Online** Store on Monday, June 21 at 9:00 AM PDT (16:00 UTC). *Urza's Legacy* becomes legal in ALL appropriate Legacy and Classic-based formats following the June 16 downtime. Classic-based formats include Classic, Tribal Wars (Classic), Classic with Vanguard, Prismatic, 100-Card Singleton, and Pauper. 
 

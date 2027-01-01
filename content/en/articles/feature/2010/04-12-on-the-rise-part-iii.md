@@ -82,7 +82,11 @@ Previously on [Making **Magic**](/en/articles/makingmagic/2010/04-05-on-the-rise
 
 ### Quite a Nice Spread
 
+<div class="drop-cap">
+
 One of the difficulties about writing about design is that writing tends to be linear. (I mean that in the English sense of the word and not the **Magic** definition—check [here](/en/articles/makingmagic/2003/10-06-come-together) if you don't know the **Magic** definition.) That is, you have to write about things in a specific order. Thing A happens, then Thing B happens, then Thing C and so on. Here's the problem: That's not how design works.
+
+</div>
 
 Design has an evolution that I call "spread." Here's how it happens. You start with Thing A. You explore what Thing A offers to the set. Thing A will lead you to Thing B. As you start thinking about Thing B, you don't stop thinking about Thing A. Thing A is still being processed in your head. All you've done is realize the need to also start thinking about Thing B. Thing A or B—or A *and* B—will beget Thing C. Eventually you'll get a Thing D and a Thing E. But the creation of each new concern for the set doesn't shut off the previous concerns. Each idea continues to spread.
 

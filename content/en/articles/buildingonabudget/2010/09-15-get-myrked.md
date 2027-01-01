@@ -100,7 +100,11 @@ render_recovery:
   - Myrsmith
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Hello and welcome to the second week of previews here on **magicthegathering.com**. I've always been a fan of Myr. I used to Incubate them all the time. *Scars of Mirrodin* brings back the cuddliest of artifacts and they look as if they've gained a lot of power since their debut in *Mirrodin*. If you're as eccentric as me you've probably been wondering the same thing: Where do Myr come from? Well, when a mommy Myr and a daddy Myr love one another very much ... No wait, that's something different. Myr are made by Myrsmiths. What the heck is a Myrsmith?
+
+</div>
 
 This is a Myrsmith:
 

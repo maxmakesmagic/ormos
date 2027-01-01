@@ -74,7 +74,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Congratulations to Philippe Monlevade, winner of [Grand Prix Buenos Aires 2014](https://web.archive.org/web/20140317000000/https://magic.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpba14/welcome)! 
+
+</div>
 
   
   

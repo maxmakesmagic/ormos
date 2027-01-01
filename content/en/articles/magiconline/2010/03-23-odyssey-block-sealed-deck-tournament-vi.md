@@ -68,7 +68,11 @@ archive_source:
   sha256: ce13612eddc9461d4786f1b54b622256e1a2dc5b48e6338ffff57536161539cc
 render_recovery: []
 ---
-T *he meek shall inherit the Earth. But not Dominaria.* 
+<div class="drop-cap">
+
+T*he meek shall inherit the Earth. But not Dominaria.*
+
+</div>
 
  *Odyssey* focuses on two new mechanics designed to harness the power of your graveyard: Flashback and Threshold. Play with this classic block and compete for great prizes.
 

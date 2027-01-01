@@ -71,7 +71,11 @@ archive_source:
   sha256: c9f4da959e51a74f9bbbe1d0324ea16fba4a346a75bcdfdd633b63d1ed16d61b
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's Wednesday, and that means it's time for another update on the [*Alara Reborn* Product Section](https://web.archive.org/web/20090415000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/alarareborn). A new flavoriffic story, a new puzzle, and the latest Visual Spoiler are all available.
+
+</div>
 
 All you have to do is head over to the [*Alara Reborn* Product Section](https://web.archive.org/web/20090415000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/alarareborn) and your *Alara Reborn* dreams will come true!
 

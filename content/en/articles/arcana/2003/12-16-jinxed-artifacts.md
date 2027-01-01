@@ -60,7 +60,11 @@ archive_source:
   sha256: 4445ffc79d212e1ed14ad5257f7861a9d353644460e6ff64a845808f42005b42
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Unless you're the size of a [Sneaky Homunculus](https://web.archive.org/web/20031216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sneaky%2BHomunculus) or are wearing powerful [Glasses of Urza](https://web.archive.org/web/20031216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Glasses%2Bof%2BUrza), it can be hard to make out small details of **Magic** card art. 
+
+</div>
 
 Have you seen the [little surfer](/en/articles/arcana/2002/06-12-surfs-up) on [Flame Wave](https://web.archive.org/web/20031216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Wave), for example?
 

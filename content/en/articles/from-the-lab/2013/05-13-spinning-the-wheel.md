@@ -158,7 +158,11 @@ render_recovery:
   - Beetleback Chief
   occurrences: 176
 ---
+<div class="drop-cap">
+
 Welcome to the Lab, my precocious pupils. Today, I'll be doing something a bit different than the usual laboratory fare. For those who weren't aware, the [Gatherer](https://web.archive.org/web/20130513000000/http://gatherer.wizards.com/Pages/Default.aspx) has a Random button that shows you a card chosen at random from the entirety of **Magic**. So, I've laid out a challenge. I'll hit the Random button until I hit a card that's not a land or a vanilla or French vanilla creature. Then I have to build a deck around that card. So, let's get things started. 
+
+</div>
 
 And the first card is... High Tide. Well, that's an auspicious start. High Tide has a long history of Legacy play, being powered up by cards like Mind Over Matter and Turnabout to make enough mana to funnel into a lethal Blue Sun's Zenith. 
 

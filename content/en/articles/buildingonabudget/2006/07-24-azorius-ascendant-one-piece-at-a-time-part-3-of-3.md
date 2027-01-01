@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Welcome back to my little corner on MTG.com I call Building on a Budget. Actually, this column is way larger than a corner, and I didn't get to name it. In fact, my vote goes out to renaming this column “Savin' Monies for the Honeys” and having it be the only link on the front page every Monday.
+
+</div>
 
 If wishes were fishes, my breath would smell like Merfolk sushi.
 

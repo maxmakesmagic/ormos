@@ -724,7 +724,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/bb/eb/bbeb7db1b05552790a9c8948c1254a344d823ed51dbebdc7d20ded9d30cdc768.jpg)
 
+<div class="drop-cap">
+
 Even if you're not sure what he does, Scott Larabee is a name that is bound to sound familiar. He shows up in various Into The Aether and other columns quite frequently. Since his [**Magic Dossier**](/en/articles/arcana/2003/09-03-magic-dossier-scott-larabee-2) is a bit out of date, I thought it would be nice to reintroduce everyone to Scott and find out all of what he does for this game we love. If we're lucky, and don't rough him up too much, maybe we can squeeze some information out of him about MTGO 3.0!
+
+</div>
 
 **ITA: I was checking out your “Magic Dossier” and was wondering if there were any updates you'd add now that 3 years have gone by since then?**  
  SL: Well...I am 38 -- as of December 27 :)

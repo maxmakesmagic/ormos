@@ -910,7 +910,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Shu Komuro is a Pro Tour Champion (Nagoya '05), and his teammate for San Diego, Akira Asahara, is no slouch either, with a Worlds Top 8 that same year. They found themselves sitting at arguably the toughest table in the San Diego Convention Center for the first draft of the Pro Tour, with multiple Pro Tour Championships and Grand Prix Top 8s spread across all four teams. On top of that, every single player at the table made the trip from Japan.
+
+</div>
 
 While it may be a bummer to travel halfway around the world only to find yourselves guaranteed to face countrymen during your first two rounds of play, the Pro Tour offers precious little time for reflection, and the judge's cadence quickly put the draft in motion. Komuro, the dominant head for the draft, opened the first booster. Initially the pack seemed weak with Thallid Shell-Dweller, Orcish Cannonade, Durkwood Tracker, and Premature Burial as the first cards pulled to the front for "consideration." That is until they got to the very back.
 

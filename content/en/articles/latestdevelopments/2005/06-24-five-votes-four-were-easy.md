@@ -101,7 +101,11 @@ render_recovery:
   - Cadaverous Bloom
   occurrences: 3
 ---
+<div class="drop-cap">
+
 From a meeting between then-Commissioner of Baseball Bart Giamatti and Hall of Fame pitcher Sandy Koufax:
+
+</div>
 
 * * *
 

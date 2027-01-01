@@ -60,7 +60,11 @@ archive_source:
   sha256: 6a59c5296f536579bf140f8c9740576a6deb6d547a6c26a897343ca88c92367c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 To the news—[Pro Tour *Journey into Nyx*](/en/events/2014/ptjou14/chapins-journey-takes-him-to-pro-tour-title) changed up the **Magic** Top 25 Pro Rankings from top to bottom, so let's get to it. The headlines: 
+
+</div>
 
 **Reid Duke claims the No. 1 spot, toppling Jérémy Dezani:** The emotions when Reid Duke claimed his first Pro Tour Top 8 were quite something in Atlanta, and although his Sunday could have gone better (an unfortunate quarterfinal exit), he had still done enough to enter the final phase of the Pro season as the world's No. 1. 
 

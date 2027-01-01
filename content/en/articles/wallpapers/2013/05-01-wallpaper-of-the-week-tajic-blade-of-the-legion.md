@@ -70,7 +70,11 @@ archive_source:
   sha256: 34402eb29e9cc0c6343eb45e9988bd0eb3675cd60f70dc4cadac2ab83304acdc
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features James Ryman's [Tajic, Blade of the Legion](https://web.archive.org/web/20130501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tajic%2C+Blade+of+the+Legion) from *Dragon's Maze*. Enjoy.
+
+</div>
 
 [![Tajic, Blade of the Legion](https://i.ormos.uk/59/8a/598a56962eb697d7377e769a1d4581afc7db1bdb7531612765b761e80a659d7c.jpg)](https://i.ormos.uk/54/e7/54e79e07a3c26133f519fe28fa5eb2fbee5aca501b465b5ea42e4983da9e2966.jpg)
 

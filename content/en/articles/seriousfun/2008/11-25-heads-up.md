@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 When you're getting a group together for a **Magic** night, you don't always know how many people you're going to get. A lot of people have written in to say that they pick their format for the night based on how many people show up, an approach I've been quick to adopt.
+
+</div>
 
 ... Case in point: my now-weekly gathering last Wednesday. I'd hoped to have five for another go at the Star format, but when only four showed up, we had to improvise. Recently I've played Attack Left/Right and Free-for-All with four people, so I suggested we try something else—namely, Two-Headed Giant.
 

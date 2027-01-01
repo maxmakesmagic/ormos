@@ -63,7 +63,11 @@ archive_source:
   sha256: 2cb7779aada3e3ba750b9fb4c1981157d64e76d7d4a46071d48f84734b46dcf4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 You can have a hand in who gets invited to **Magic**'s all-star event, the 2007 **Magic** Invitational. Antoine Ruel, Shota Yasooka, and Makihito Mihara have received invites based on their incredible performances last year, and Raphaël Lévy got voted in as Road Warrior last week. Who will join these four Invitationalists in Essen, Germany?
+
+</div>
 
 [](/en/events/2007/mi07/2007-magic-invitational-voting)
 

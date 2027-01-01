@@ -76,7 +76,11 @@ archive_source:
   sha256: 194f7c87200a26464047116fcb479109eca1f7dff69900dfa2ffe99868893ab4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hi, it's me, Mark Rosewater. The good twin. For those that don't know, I don't make [the puzzles](https://web.archive.org/web/20061129000000/https://magic.wizards.com/en/articles/archive/magic-puzzling-copy-2006-11-27-0). They're the work of my evil twin. He gets a real kick out of inflicting pain on **Magic** players. As a sort of penance, I write the answer column where I explain how to solve my evil twin's evil creations. With that said, let's get on with the solution.
+
+</div>
 
 The first thing you need to do to solve this puzzle is to examine your routes to victory. Adam is at 4 life. Even if you copy the [Prodigal Sorcerer](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prodigal+Sorcerer), you only have the ability to deal 2 damage to him directly. This means you are going to have to attack for at least some, if not all, of the damage.
 

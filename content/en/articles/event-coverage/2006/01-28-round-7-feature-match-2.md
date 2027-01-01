@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/ee/e1/eee100467facb636d6ec27568b1b5fb12abb4fcdce61a526d63ca0566d39aa45.jpg)*Pierre Canali shows off his best card*
 
+<div class="drop-cap">
+
 At the beginning of the round, both players had 15 points. They knew that another loss would most likely eliminate them from the competition, and both played very deliberately. Canali got the early lead with an Selesnya Envangel, that allowed him to play out a [Siege Wurm](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Wurm) despite having only three lands. Cabral had a [Snapping Drake](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapping+Drake), a [Bramble Elemental](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bramble+Elemental) and a [Surveilling Sprite](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surveilling+Sprite), but slouched a bit when Canali transmuted a [Dimir House Guard](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+House+Guard) to find his bomb, [Glare of Subdual](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glare+of+Subdual). Canali's tokens subdued Cabral's creatures, and the Wurm kept hitting him. When [Pollenbright Wings](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pollenbright+Wings) hit the Wurm, Cabral conceded.
+
+</div>
 
 1-0, Canali
 

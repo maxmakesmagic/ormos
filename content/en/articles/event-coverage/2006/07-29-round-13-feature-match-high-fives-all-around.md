@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ## Antonino De Rosa vs. John "Conrad" Kolos
 
+<div class="drop-cap">
+
 Even if you had never read a page of event coverage before this year's Nationals coverage you would be well aware of reigning U.S. National Champion Antonino De Rosa. After a modest 4-3 performance Friday - including a 1-2 start in the Standard portion - he had rattled off five straight wins on Saturday before his matchup with John "Conrad" Kolos: "You could call me John, but you would sound like my dad."
+
+</div>
 
 Regular readers of The Week That Was may remember Conrad from my Regionals wrap-up column. He was the Regionals winner who lost his plaque in the aftermath of a party that saw a fire, fistfight, and car accident take place. He would probably prefer to be remembered for qualifying for Nats through Regionals in back to back seasons.
 

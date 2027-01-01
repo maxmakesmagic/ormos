@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab! I hope everyone strapped on their flavorful hats [last week](/en/articles/from-the-lab/2010/02-18-planeswalk-this-way-part-1) to view the first results from the Planeswalker Contest. I received a couple of positively charged emails about it, which happily convinced me that I hadn't left the results hanging for too long. Don't forget, next week we'll see the rest of winning decks!
+
+</div>
 
 For now though, let us turn our undivided (multiplied?) attention to multikicker, the newest keyword to explode onto the **Magic** scene. Multikicker is a riff on good old kicker. Whereas you can only kick a [Torch Slinger](https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torch+Slinger) once (while he's down or not is up to you), you can kick a [Skitter of Lizards](https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skitter+of+Lizards) a multitude of times. I'd imagine any planeswalker willing to shell out for a multikicked [Wolfbriar Elemental](https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wolfbriar+Elemental) should be packing some sturdy, sturdy shoes.
 

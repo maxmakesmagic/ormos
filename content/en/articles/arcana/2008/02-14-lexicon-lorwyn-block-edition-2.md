@@ -60,7 +60,11 @@ archive_source:
   sha256: a68fead80616b8591b40ac02d183e54db542cc0d7c025e15d7b506d5d1f8dddf
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to the *Lorwyn* Block edition of the [Lexicon](https://web.archive.org/web/20080214000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/fullarchive&tablefilter=lexicon), in which we explore the meanings of some of the more obscure words we use in the names of those cards. While many offbeat names in **Magic** (like “[Squeaking-Pie Grubfellows](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Squeaking-Pie%2BGrubfellows)”) are simply made up, we often dig around dictionaries for real little-used and archaic words for inspiration.
+
+</div>
 
 ![Stonybrook Banneret](https://i.ormos.uk/c9/68/c9684bb4864ea5b9f45b31bf53aff7ecd33f9a9fa1bda8f7bee88488f0f57dfe.jpg)
 

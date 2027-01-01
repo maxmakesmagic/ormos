@@ -59,7 +59,11 @@ archive_source:
   sha256: 9de3f133fb005ec83cd5621095d2feb001de159d05f05ec628667c134cdb7e86
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Mark Zug's **[Doran, the Siege Tower](https://web.archive.org/web/20080118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doran%2C+the+Siege+Tower)** from the *Lorwyn* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/9b/7e/9b7e17ab324c82ac8f755480a7123b3036c7687003ad345472bf30dd26150387.jpg)
 

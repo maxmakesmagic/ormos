@@ -79,7 +79,11 @@ archive_source:
   sha256: bd66e5ebd51f33515ad6e427f62221ff984e4a8f65bcf270a5ae2d3021a7ce6c
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The *Dissension* worldwide prerelease events are **this weekend!** Be sure to check out the [prerelease schedule](/en/articles/feature/2006/03-28-dissension-worldwide-prerelease-locations) to find the prerelease event nearest you.
+
+</div>
 
 The *Dissension* promo foil prerelease card, featuring alternate art by rk post, is **Avatar of Discord**:
 

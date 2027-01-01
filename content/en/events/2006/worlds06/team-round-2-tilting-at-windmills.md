@@ -76,7 +76,11 @@ Seat A: Mai Junwei vs. Robert van Medevoort
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/02/30/0230128b86565a73e902246b152b31f03a31ad216dd2ed999aa515af3b9fa634.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Julien Nuijten , Kamiel Cornellison, and Robert van Medevoort</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
+<div class="drop-cap">
+
 Two very interesting teams square off for our feature match this round. Coming into the week the Dutch were clearly one of the favorites in the team competition, and their chances seemed even better when Germany went tumbling from the standings on the back of a pair of disqualifications. However, in spite of a roster containing former World Champion Julien Nuijten and likely future Hall of Famer Kamiel Cornelissen, their individual performance left something to be desired. Then came their opening match against Argentina, which was contentious to say the least. Numerous judge calls, much trash talking, and heated gestures were exchanged, but the Dutch pulled that one out, and it looks like that match might have been enough to light a fire under them - one they are hoping will propel them into the team finals on Sunday.
+
+</div>
 
 Facing the Dutch this round are the surprising Chinese. It seems like we say this every year, but in spite of a small player base and difficult travel arrangements, the Chinese have put up solid Worlds performances recently, and this week has been no different. They even managed in the first round to defeat a scrappy American team, who were looking at Team Limited as one of their better formats. The Chinese National Champion is downright charismatic, and his teammates appear to be very loose in their play, generally enjoying the experience and winning in general.
 

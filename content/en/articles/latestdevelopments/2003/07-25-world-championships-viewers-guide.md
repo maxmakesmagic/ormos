@@ -78,7 +78,11 @@ render_recovery: []
 ---
 ## Yes, viewers guide...
 
+<div class="drop-cap">
+
 When you go to one of the [Global Celebration events](https://web.archive.org/web/20030725000000/http://archive.wizards.com/default.asp?x=mtgcom/resource/10aStores) this weekend, take a moment to thank the tournament organizer for hosting it. Organized play has been an important part of **Magic** since the very beginning and the game wouldn’t be celebrating this momentous occasion if it wasn’t for all the hard work put in by the staff of all the stores that have put on events over the years.
+
+</div>
 
 Speaking of cool events, I’m away at [Gen Con](http://www.gencon.com/) right now. Gen Con is the gaming convention to end all gaming conventions and **Magic** has a huge presence there this year. There’s a **Magic** Museum and a whole slate of guests of honor and Global Celebration events running around the clock for four days, along with lots of other **Magic** tournaments. The Type 1 World Championship happens there on Saturday too – check out [Star City](http://www.gencon.com/)’s coverage if you want to follow that event live. Hopefully we’ll be able to get some more coverage up after this weekend, but if you’re in the Midwest, you might consider driving to Indianapolis to spend a day or two.
 

@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/da/04/da04ae1b1b1d45b3d69094ea322b70812eec3e6a3412a26d390f7e22aa2db97e.jpg)
 
+<div class="drop-cap">
+
 Both players came into this round at 8-2, and are inching closer to a seat at the Top 8 draft table.
+
+</div>
 
 Me- "You haven't won a Pro Tour this season yet, have you?"  
  Budde- "This is only the third one."

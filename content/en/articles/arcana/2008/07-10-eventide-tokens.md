@@ -85,7 +85,11 @@ render_recovery:
   - Click here
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Boy, these *Eventide* token cards are pretty cool, huh? Wait, what do you mean you haven't seen them? Well, surely we can fix that. In fact, let's do that right now!
+
+</div>
 
 ![Goblin Soldier Token](https://i.ormos.uk/6a/89/6a890cd18f149d5207883784025d743b65baa34bbef0780be3ac09f832f23da3.jpg)
 

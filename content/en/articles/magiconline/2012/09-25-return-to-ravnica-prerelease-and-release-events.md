@@ -68,7 +68,11 @@ archive_source:
   sha256: c15fa04ecdfd31e5a5b24e518cff5576447fe3281354301179cf584e52f9ca52
 render_recovery: []
 ---
+<div class="drop-cap">
+
 ## Choose your allegiance carefully, Planeswalker.
+
+</div>
 
 The *Return to Ravnica* set marks the long-awaited return to the city-plane of Ravnica and its ten ancient two-color guilds. *Return to Ravnica* focuses on five guilds—Azorius, Izzet, Rakdos, Golgari, and Selesnya—but the city is home to many different races and many different intrigues. *Return to Ravnica* doesn’t just take you back to one of the most popular **Magic** settings of all time, however, this set also heralds several exciting new changes for **Magic Online** set releases!
 

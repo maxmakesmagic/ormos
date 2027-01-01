@@ -203,7 +203,11 @@ render_recovery:
   - Simic Cluestone
   occurrences: 140
 ---
+<div class="drop-cap">
+
 Time to dive into the *Dragon's Maze* Intro Pack decklists! 
+
+</div>
 
   
 

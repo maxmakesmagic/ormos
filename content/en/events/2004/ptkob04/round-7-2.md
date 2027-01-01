@@ -77,7 +77,13 @@ render_recovery:
   - Myr Retriever
   occurrences: 52
 ---
-![](https://i.ormos.uk/5a/4f/5a4f65e0b8a1dc38b46ada6950a669d06322f989839058abed3a0d99f578e441.jpg) It was all evil genius action this round as the mad Frenchman Nicolas Labarre squared off against Dave Humpherys's goatee-wearing twin. It was affinity on both sides of the table, but the build specifics were different. Labarre was in high spirits, whistling a jaunty tune while he shuffled up. Humpherys remained stoic.
+![](https://i.ormos.uk/5a/4f/5a4f65e0b8a1dc38b46ada6950a669d06322f989839058abed3a0d99f578e441.jpg)
+
+<div class="drop-cap">
+
+It was all evil genius action this round as the mad Frenchman Nicolas Labarre squared off against Dave Humpherys's goatee-wearing twin. It was affinity on both sides of the table, but the build specifics were different. Labarre was in high spirits, whistling a jaunty tune while he shuffled up. Humpherys remained stoic.
+
+</div>
 
 ### Game 1
 

@@ -280,7 +280,11 @@ render_recovery:
 
 ### The Invitational
 
+<div class="drop-cap">
+
 This is going to be a busy week, with **Magic** Invitational in progress and the Pro Tour starting tomorrow. Sixteen of the game's best or most prolific players gathered at the Electronic Entertainment Expo in Los Angeles, to compete in this year's **Magic** Invitational. This is a second year in a row that this event is taking place on ***Magic** Online*. Last year we got to play at Wizards of the Coast offices in Seattle – which is cool, but not exactly flashy. This year WOTC managed to select what seems like a perfect venue – computer gaming's largest, most important gaming convention. What's more – it takes place only hours away (by distance) and days away (by time) from the Pro Tour in San Diego! Pros attending the Invitational this year will simply take the bus to San Diego to attend the Pro Tour as well as the Invitational finals.
+
+</div>
 
 Invitational always has sixteen players in it and all of them get one chance to play each other. This means fifteen rounds of swiss, cutting to the final match between the two players at the top of the standings. The format changes every three rounds, attempting to test the players in as many aspects of playing **Magic** as possible.
 

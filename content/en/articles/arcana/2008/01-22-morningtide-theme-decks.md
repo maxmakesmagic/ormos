@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
+<div class="drop-cap">
+
 Welcome to the wonderful world of *Morningtide* Theme Decks! 
+
+</div>
 
 ### Battalion
 

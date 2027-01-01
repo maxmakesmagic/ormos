@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 The first time I ever remember hearing about Guillaume Wafo-Tapa was after Pro Tour–Columbus in 2005 when Pierre Canali shocked the world with his Affinity deck. In the Top 8 profiles for that event, Pierre shared the design credit for the deck with a pair of Guillaume's, Matignon and Wafo-Tapa (although it was incorrectly transcribed as Wago Tapa at the time.). Two years later, Mssr. Wafo-Tapa was [hoisting his own trophy in Yokohama](/en/articles/event-coverage/undated/wafo-tapa-tops-them-all-2) and was kind enough to spend some time with me discussing how he got from being Canali's lab partner for Columbus to the Yokohama spotlight. 
+
+</div>
 
 ![](https://i.ormos.uk/96/d0/96d04d96da5ce7649279d4d3865d7d30bd07941e9eda6b7515ea66dd872a26c0.jpg)*Wafo-Tapa went home from Yokohama $40,000 richer.*
 

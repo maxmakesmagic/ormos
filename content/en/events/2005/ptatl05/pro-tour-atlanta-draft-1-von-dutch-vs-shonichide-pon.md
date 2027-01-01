@@ -254,7 +254,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Von Dutch -- Jeroen Remie, Kamiel Cornelissen, and Jelger Wiegersma -- were a lock to make Day 2 after Round 4, they started 4-0 but now have found themselves on a slide. They have lost their last two rounds and now sit at a 4-2 record. Shonichide Pon -- Masashi Oiso, Katsuhito Mori, Masahiko Morita -- need to win out to keep the dream of a Top 4 alive. Only three Japanese teams made Day 2 but they have come to own the Rochester Draft format in the past year.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/ec/62/ec62d0fd965aacb90dd347561be493e9d7a76b09b90b182313c99e707871004c.jpg"><br><i>Von Dutch had their work cut out for them.</i></td></tr></tbody></table>
 

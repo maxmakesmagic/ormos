@@ -74,7 +74,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 I had an opponent try to reach the end of the maze at [Pro Tour *Dragon's Maze*](/en/events/2013/ptdgm13/voice-raises-wescoe-above-all-at-pro-tour) earlier this year, but unfortunately for him, I was able to slay him before that happened. He wasn't the only one trying to run the maze at that Pro Tour, but since then the deck has mostly disappeared. 
+
+</div>
 
 That all changed last week, when I got an email from one Brian Griggs. He made Top 8 at a [TCGPlayer Open 5k in Hartford](http://magic.tcgplayer.com/db/deck_search_result.asp?Location=TCGplayer%20Open%205K%208/31/2013%20-%20Hartford) using a pretty amazing deck. He did recommend running a second [Witchbane Orb](https://web.archive.org/web/20130909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Witchbane+Orb), and swapping the sideboard [Ætherling](https://web.archive.org/web/20130909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86therling) for an [Assemble the Legion](https://web.archive.org/web/20130909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assemble+the+Legion), but otherwise he liked the deck. 
 

@@ -120,7 +120,11 @@ render_recovery:
   - Vengevine
   occurrences: 44
 ---
+<div class="drop-cap">
+
 I like playing **Magic** a lot. I have traveled across the country to play two straight days of **Magic** at a Grand Prix more times than I can count, and several times I have played four straight days of **Magic** at a convention. Although I can no longer participate in sanctioned **Magic** tournaments, I still take advantage of opportunities to play that kind of **Magic** when they come up. 
+
+</div>
 
 This past weekend, I had the chance to be part of a Seattle tradition called the Draft Extravaganza, a near-annual event put on by Tony Mayer and Eric Reasoner that is a full day of drafting different formats, some recent and others from long ago. We were to draft four different formats; the most recent was triple *Lorwyn*, and the oldest one was *Urza's Saga* block. The process of preparing the packs for the day was quite a sight. Here's what it looked like when they had just finished ...
 

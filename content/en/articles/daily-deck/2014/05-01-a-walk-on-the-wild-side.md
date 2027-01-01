@@ -100,7 +100,11 @@ render_recovery:
   - Skylasher
   occurrences: 26
 ---
+<div class="drop-cap">
+
 This deck is wild! Sometimes, it is best to build a deck that simply lowers its head and runs straight for its goal, largely oblivious to what potential obstacles might be in the way. This mono-green deck, played by **Magic Online** user Havik917, is a great example of a deck that just wants to attack with the largest creatures it can. 
+
+</div>
 
  ![Wild Beastmaster](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Wild%20Beastmaster&options=) 
 

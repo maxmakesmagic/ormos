@@ -60,7 +60,11 @@ archive_source:
   sha256: 49a3562a93b1bfa7e3a7f1fcb4b7bf1c3e1398766eff4e24c45ae055b620c977
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to another edition of [Sketches](https://web.archive.org/web/20040623000000/http://archive.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:)! This week we take a look behind the scenes at the art of *Fifth Dawn*'s **[Silent Arbiter](https://web.archive.org/web/20040623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silent+Arbiter)** by Mark Zug. 
+
+</div>
 
 ### 1\. Art Description
 

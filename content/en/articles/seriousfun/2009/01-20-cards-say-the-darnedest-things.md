@@ -86,7 +86,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Welcome to *Conflux* previews! I'm really excited about today's preview card, so let's jump right in.
+
+</div>
 
 This preview card is perhaps the most awesome—
 

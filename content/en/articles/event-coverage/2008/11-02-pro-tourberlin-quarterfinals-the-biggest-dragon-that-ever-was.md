@@ -47,7 +47,11 @@ render_recovery: []
 
 ![](https://i.ormos.uk/ba/54/ba543ba3da15f603ec4220f7a23fe51d0f41316c6a72f79be6f1333deed3d997.jpg)*Martin Juza and Sebastian Thaler in the throes of a grueling Elves! mirror match.*
 
+<div class="drop-cap">
+
 Here's a riddle for you: What's better than a hugemongous [Predator Dragon](https://web.archive.org/web/20081102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Predator+Dragon)? Two such Dragons, flying over a field of Elves, smashing into each other and faces like universes colliding! Or at least, that's the image that was running through quarterfinalists Martin Juza and Sebastian Thaler's heads as they shuffled up to duel in this PT–Berlin Top 8 match. Not only that, but these friendly foes tested together before the tournament, coming in with nearly the same Dragon Elves maindeck. Thaler had the slight edge with an extra [Summoner's Pact](https://web.archive.org/web/20081102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summoner%27s+Pact).
+
+</div>
 
 Juza is a 21-year-old from the Czech Republic. He is a semi-regular on the tour, with about a dozen entries on the circuit. He's doing extremely well this year, with 25 Pro points after a 19th-place finish in Hollywood, and a 10th-place in Kuala Lumpur. Thaler keeps pace with him on those accomplishments as 2006 Rookie of the Year. Since then he has made it to nearly every PT he could, with more than a dozen appearances and two PT Top 8s.
 

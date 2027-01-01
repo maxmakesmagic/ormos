@@ -66,7 +66,11 @@ render_recovery:
   - Decklist
   occurrences: 16
 ---
+<div class="drop-cap">
+
 It's Gate Week here on DailyMTG.com! And that can only mean one thing for ReConstructed: it's time to use all of the Gates to run the maze!
+
+</div>
 
 Of course, I wouldn't just choose to run the maze any *normal* way. Read on...
 

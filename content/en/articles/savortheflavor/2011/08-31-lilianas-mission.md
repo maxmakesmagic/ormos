@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: daa98d0ad879d14afc066d0455cf70eefae5e45e5953a44e77089a7fed204174
 ---
+<div class="drop-cap">
+
 Liliana Vess had a problem.
+
+</div>
 
  
 

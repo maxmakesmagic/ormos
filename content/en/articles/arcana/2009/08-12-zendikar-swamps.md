@@ -86,7 +86,11 @@ render_recovery:
   - Swamp
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This week, we're showing off some of the keen *Zendikar* lands. Monday was [Plains](/en/articles/arcana/2009/08-10-zendikar-plains) and Tuesday was [Islands](/en/articles/arcana/2009/08-11-zendikar-islands), so today is clearly going to be Swamps.
+
+</div>
 
 First, let's look at the ones that come in Intro Packs.
 

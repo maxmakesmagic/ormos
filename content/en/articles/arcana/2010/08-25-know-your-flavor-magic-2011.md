@@ -52,7 +52,11 @@ archive_source:
   sha256: e488cd5c3c79e1f6f67b2c6396823107cc6234f52846892fe959c5e91b3b9b6f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 How well have you been paying attention?
+
+</div>
 
 Some reprinted cards in ***Magic** 2011* received new flavor text. Some cards lost their flavor text. Some cards are completely new.
 

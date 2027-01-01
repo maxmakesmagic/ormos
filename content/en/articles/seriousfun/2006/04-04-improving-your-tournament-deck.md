@@ -696,7 +696,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 It may come as a shock to most of the tournament enthusiasts who have clicked on this link hoping for Grand Prix strategy – but your finely tuned decks are not quite as good as they could be.
+
+</div>
 
 Sure, they're filled with really expensive rares and foily things. Sure, you've spent weeks tuning them against the best gauntlet of metagame samples you can uncover. And sure, every spell you play is ultra-efficient.
 

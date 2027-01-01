@@ -60,7 +60,11 @@ archive_source:
   sha256: 619e6d06f09ddc44b84ae420e39924e1131a0860dd22bbe87133912f0412c1e4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 At first glance, [Skred](https://web.archive.org/web/20060727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skred) seems like an odd choice for a red card. Since when does red use snow to kill things? Well, red has never purely relied on fire to get its point across.
+
+</div>
 
 Sure, there are plenty of burn spells that actually burn; cards like [Blazing Salvo](https://web.archive.org/web/20060727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blazing+Salvo), [Flame Jet](https://web.archive.org/web/20060727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Jet), and, of course, [Fireball](https://web.archive.org/web/20060727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball), are staples of red's approach to damage. But electricity, in the form of [Shock](https://web.archive.org/web/20060727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock), various forms of Lightning ([Arc Lightning](https://web.archive.org/web/20060727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Arc%2BLightning), [Jagged Lightning](https://web.archive.org/web/20060727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jagged%2BLightning), [Barbed Lightning](https://web.archive.org/web/20060727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Barbed%2BLightning), [Lightning Bolt](https://web.archive.org/web/20060727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lightning%2BBolt), etc.) has always been around.
 

@@ -884,7 +884,11 @@ render_recovery:
 ---
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img alt="Musician by Drew Tucker" src="https://i.ormos.uk/b5/bb/b5bb4fac10caf19ac7b5594d2a9cb3efe9bddaba2bc7f3f9ed3cc7e5138e2416.jpg">&#10;        <br>&#10;        <i>What do you mean, &quot;What are they?&quot; They're musicians! Hey, I didn't paint it...</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
+<div class="drop-cap">
+
 Wow. I challenged you, and you came through like the crazy people I know you are. The response to my first deck challenge was extraordinary. I was sent 88 decks—and before you start thinking that's a low number, consider that not only did *every card* in *every deck* had to have a strong connection to that deck's thematic rock band, but the deck itself had to work. Or at least looked like it worked. I was stunned by the thought, passion, and goofiness you folks poured into creating these decks. They were brilliant, they were surprising, and I loved going through them. Thank you to everyone who played along.
+
+</div>
 
 Because so many decks warrant attention, I'm splitting this article into two parts. This week I'll feature decks from the four most popular bands, as well as a deck based on a song rather than a band. Two weeks from now, the rock decks will be back for an encore as I shine the spotlight on six of my other favorite submissions. 
 

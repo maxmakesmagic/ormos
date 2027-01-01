@@ -77,7 +77,11 @@ render_recovery:
   - Durkwood Baloth
   occurrences: 38
 ---
+<div class="drop-cap">
+
 The current Pro Tour policy has the semifinalists and finalists given their opponent's decklists for review. While the two players were setting up for their first game of the best of five series, a judge came by and dropped off numerous tokens for Edel. 
+
+</div>
 
 Didierjean: "I can't imagine what those are for." Oh, those subtle Pro Tour players.
 

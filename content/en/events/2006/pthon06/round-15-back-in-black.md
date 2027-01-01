@@ -182,7 +182,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 With just one more round to go, both players come into this match looking for one win to get them into the coveted Top 8. For Osyp (11-2-1) a win here should lock him in for a Sunday appearance. For Ben (11-3) to make it takes a little more help, probably needing a win here plus at least a draw in the final round. Either way, there's an enormous amount on the line.
+
+</div>
 
 ### Game 1
 

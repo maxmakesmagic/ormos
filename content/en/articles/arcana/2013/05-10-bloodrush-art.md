@@ -79,7 +79,11 @@ render_recovery:
   - Pyrewild Shaman
   occurrences: 8
 ---
+<div class="drop-cap">
+
 Were you to visit the plane of Ravnica you might continually be surprised by the utter size of many animals. For example, the Rubblebelt Maaka appears to be a simple predator cat, but in truth is actually thought to be a terrifyingly large fifteen feet nose to tail! See here in the art description for it.
+
+</div>
 
 Show us a "Maaka" a type of giant, Ravnican cat. It is roughly 15' in length, it has six eyes, a big maw full of sharp fangs. Show it surprising a couple of intruders who have wandered into its domain. It guards the Gruul territory, basically ruins, big stones from old buildings that are now painted with Gruul symbols and guild colors (green and red). 
 

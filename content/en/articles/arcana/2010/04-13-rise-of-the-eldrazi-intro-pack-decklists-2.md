@@ -59,7 +59,11 @@ archive_source:
   template: drupal
   sha256: fff9d1ca111e973d7b00cf8c3ab6d42b7885135af62e45676139fb55133c9212
 ---
+<div class="drop-cap">
+
 As you might have heard, R&D members fanned out and went to local Friday Night **Magic** events last weekend. And they showed off *Rise of the Eldrazi* Intro Packs! So we thought now would be a good time to show you the decklists. Note that the actual *Rise of the Eldrazi* cards will remain a mystery for now. But at least you get the card names!
+
+</div>
 
 ![](https://i.ormos.uk/fa/35/fa35307b40ec50fa8e8c5a24d81599eb4efdd72e12a984b2594f0a0318eb426e.jpg)  
 

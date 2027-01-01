@@ -76,7 +76,11 @@ archive_source:
   sha256: 3898d1ba405bea881488d88754ec88186b88d647e3a6af8f871884b70206d999
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The *Time Spiral* prereleases are in the books, and hopefully everyone had a great time at their local events. If you missed out on the action, release tournaments are just one week away. The [Pro Tour Qualifier season for Geneva](/en/events/2006/geneva07/pro-tourgeneva-07-qualifiers-2) starts off with a temporal bang on Release Tournament weekend if you are looking for some higher stakes. For those of you looking to run the vicarious release experience, Grand Prix-Sydney is one week away as well. Grand Prix-Athens follows close on the heels of Sydney and then we go straight on to Kobe for the final Pro Tour of the 2006 season before World Championships. 
+
+</div>
 
 ![](https://i.ormos.uk/39/1d/391d199c27979264e5cef3993744182e4b16e1919d23ac12267f07ff9a6c86d3.jpg)*Paulo Vitor Damo Da Rosa hasn't finished lower than 30th at a PT this season.*I caught up with two of the game's rising stars who are sure to be in the thick of the action in Kobe. You may remember Paulo Vitor Damo Da Rosa as the leader of [Pro Tour-Charleston finalist team Raaala Pumba](https://web.archive.org/web/20060929000000/https://magic.wizards.com/en/events/coverage/kajiharu80-puts-char-charleston). The Brazilian National team member has been rattling off money finish after money finish, making at least the top 30 in all three Pro Tours this season. 
 

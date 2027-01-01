@@ -78,7 +78,13 @@ render_recovery:
   - Electrostatic Bolt
   occurrences: 30
 ---
-![](https://i.ormos.uk/d7/01/d7019207c792df8e963083f3688838a5c8515764bcc8c1a31ba17668d781e98d.jpg) Ontario Regional Champion Sacha Bakht and Montreal's Guillaume Belanger sat down in the Feature Match area at 8-3. They consulted the pairings and standings, and Belanger was convinced that a draw would put them both in Top 8. Bakht was not confident in his tiebreakers, and forced a playoff.
+![](https://i.ormos.uk/d7/01/d7019207c792df8e963083f3688838a5c8515764bcc8c1a31ba17668d781e98d.jpg)
+
+<div class="drop-cap">
+
+Ontario Regional Champion Sacha Bakht and Montreal's Guillaume Belanger sat down in the Feature Match area at 8-3. They consulted the pairings and standings, and Belanger was convinced that a draw would put them both in Top 8. Bakht was not confident in his tiebreakers, and forced a playoff.
+
+</div>
 
 Bakht opened with Seat of the Synod and Ornithopter, then Darksteel Citadel and Cranial Plating. Belanger meanwhile showed mountain, island, Darksteel Citadel and Darksteel Ingot, a board that indicated Obliterate. Bakht dropped a second Plating, Glimmervoid, and Frogmite before hitting for six. Belanger mopped up with Pyroclasm.
 

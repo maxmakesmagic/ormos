@@ -52,7 +52,11 @@ render_recovery:
 ---
 ### Game 1
 
+<div class="drop-cap">
+
 Bransfield's opening draw was extremely unimpressive, but he was stuck with it after a mulligan. So unlike the normal Affinity game, he did nothing but play lands for the first two turns of the game.
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/nac04/aBransfield.jpg)*Justin Bransfield*Olivson, on the other hand, was on the attack from the start. He opened with [Birds of Paradise](https://web.archive.org/web/20040610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise), then cast [Wirewood Herald](https://web.archive.org/web/20040610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Herald) and a [Wirewood Symbiote](https://web.archive.org/web/20040610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Symbiote). With the Symbiote he began recurring a [Fierce Empath](https://web.archive.org/web/20040610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fierce+Empath), searching out [Triskelion](https://web.archive.org/web/20040610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triskelion) and [Kamahl](https://web.archive.org/web/20040610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kamahl) from his library. 
 

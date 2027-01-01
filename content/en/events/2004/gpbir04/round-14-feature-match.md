@@ -95,7 +95,13 @@ render_recovery:
   - Neurok Prodigy
   occurrences: 90
 ---
-![](https://i.ormos.uk/ad/47/ad479bd8c243e5efa6e92f9eefd83a0c6704346a2b01a38ab961cceedc9fb898.jpg) Stefan is no stranger to GP success, having won GP Prague last year. Kai of course needs no introduction, the "German Juggernaut" looking to add another GP top eight to his long, long resume.
+![](https://i.ormos.uk/ad/47/ad479bd8c243e5efa6e92f9eefd83a0c6704346a2b01a38ab961cceedc9fb898.jpg)
+
+<div class="drop-cap">
+
+Stefan is no stranger to GP success, having won GP Prague last year. Kai of course needs no introduction, the "German Juggernaut" looking to add another GP top eight to his long, long resume.
+
+</div>
 
 The players chatted in German as they shuffled up, and we're quickly underway at quite a pace!
 

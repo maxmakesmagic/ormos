@@ -97,7 +97,11 @@ render_recovery:
   - Thragtusk
   occurrences: 28
 ---
+<div class="drop-cap">
+
 With Nihil Spellbomb gone and *Innistrad* taking center stage in Standard, it makes sense that reanimator strategies would become more popular. What we generally don't expect to happen, though, are for four or five different reanimator strategies to be viable at the same time. You see, bringing back a large creature from the graveyard is a powerful tactic to use, but usually there is one clearly defined best big guy in any format, which limits variety. In current Standard, though, that remains far from the truth. 
+
+</div>
 
  ![Craterhoof Behemoth](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Craterhoof%20Behemoth&options=) 
 

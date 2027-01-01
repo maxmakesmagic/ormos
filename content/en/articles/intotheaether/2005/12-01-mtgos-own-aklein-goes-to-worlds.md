@@ -746,7 +746,11 @@ render_recovery:
 
 [![](https://i.ormos.uk/47/b0/47b0f14cc69a4e3d9cab07904b480ee7530f98102d90cb33d710714a9a858d0a.jpg)](/en/events/2005/worlds05/worlds-2005-japans-crowning-achievement)
 
+<div class="drop-cap">
+
 Today, December 1st marks Day 2 of the penultimate **Magic** tournament—[the **Magic** World Championship](/en/events/2005/worlds05/worlds-2005-japans-crowning-achievement)! For 12 years pros from around the world have gathered to battle it out and see who will win the coveted prize of World Champion. 2005 marks the third year ***Magic** Online* has sent one of it's own to compete, along with providing airfare and accommodations. In 2003, Andrew Cuneo (US) won and went on to place a very respectable 42nd and pocket a cool $825. Last year, Toshinori Shigehara (Japan) finished in 210th place. This year, Adam Klein (US) emerged victorious to represent the Aether in the world of paper **Magic**. I thought we'd get to know Adam a little bit before we hop over to see his progress in the standings.
+
+</div>
 
 **Q: Tell us a little about yourself-- name, where you live, age, etc.**  
  A: My name is Adam Klein, I live in Latrobe Pennsylvania and I am 18 years old.

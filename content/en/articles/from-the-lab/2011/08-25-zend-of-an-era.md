@@ -158,7 +158,11 @@ render_recovery:
   - Wheel of Sun and Moon
   occurrences: 167
 ---
+<div class="drop-cap">
+
 Hello and welcome back to the Lab. On this last week before *Innistrad* previews, I feel like I'm teetering on the brink of a watershed of top-down **Magic** design. The set has successfully hummed with interest, although that could just be my supernatural hearing. I've always got Leyline of Anticipation on my personal battlefield.
+
+</div>
 
 Anyway, I realized a while ago that I would need a juicy theme to slide into this week every year. That's why, before the first preview week of each new fall release (or sometime around there), I like to dedicate a column to the block that rotates to make room. This year, it's *Zendikar* block. You can check out my previous farewells to [Alara block](/en/articles/from-the-lab/2010/08-26-adios-alara), [*Lorwyn* and *Shadowmoor*](/en/articles/from-the-lab/2009/09-24-waving-goodbye-to-lorwyn-and-shadowmoor), and [*Coldsnap*](/en/articles/from-the-lab/2008/09-24-the-final-snap) through the power of internet linkage if you wish.
 

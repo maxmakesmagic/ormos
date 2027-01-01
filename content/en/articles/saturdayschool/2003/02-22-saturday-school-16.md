@@ -68,7 +68,11 @@ archive_source:
   sha256: 323a4667d6eebbdf55230cd0afee62c39acfc88365108cba42832252ecacc5a7
 render_recovery: []
 ---
+<div class="drop-cap">
+
 In our ongoing mission to get the rules to make more sense, the gurus would like a little information from you, the players. Which of these answers would you give, if you were asked?
+
+</div>
 
 Please have a go at answering, even if you're not sure which is the right answer. (Especially if you're not sure.)
 

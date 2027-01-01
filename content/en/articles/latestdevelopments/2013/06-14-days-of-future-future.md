@@ -150,7 +150,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Last week, [I asked](/en/articles/latestdevelopments/2013/06-07-dragons-maze-multiverse) what kinds of articles people were interested in reading. The topics I received the most email about: "What is the Future Future League like?" "And how close was your projected metagame to the metagame of the real world?" "And what cards saw play internally that didn't see play in the real world?" Well, the answers are "pretty awesome," "vaguely close," and "I'll get to that later," in that order. 
+
+</div>
 
 We certainly see a number of matches in the real world play out in ways we would've expected from our testing just from the cards on the table, but the details of the decks and their construction is often radically different. We didn't play much Boros Reckoner in a control shell, as an example. While we did have the Blasphemous Act combo with him, we didn't have the unlimited life combo. Things are recognizable, but not the same. 
 

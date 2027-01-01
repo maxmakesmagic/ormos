@@ -1248,7 +1248,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/98/a5/98a57c849f5332139612e521b936cf0a0ea70b490b82d81bb46856e62325c1e5.jpg)
 
+<div class="drop-cap">
+
 Are you cats cool enough to hear the legend of how Malfegor came to be and how I built a Commander (Elder Dragon Highlander) deck around him? It all began when *Conflux* was in early development and the team sent around an e-mail asking for some designs to fill holes.
+
+</div>
 
 One of those holes was a legendary creature with the types "Demon" and "Dragon." When I read that, my eyes lit up like a child faced with a birthday present five times his size. After sending in my design I turned to my cube-neighbor at the time, Nik Davidson, and asked him what he had submitted. "When CARDNAME comes into play, discard your hand. You may destroy target creature for each card discarded this way," was his reply, and I immediately knew that it would win out over mine and probably all others as well. I was right.
 

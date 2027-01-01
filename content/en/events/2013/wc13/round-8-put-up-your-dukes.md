@@ -67,7 +67,11 @@ render_recovery: []
 
 * * *
 
+<div class="drop-cap">
+
 Overnight, there were three players, all tied at 5-1, leading the pack. The first of them was Brian Kibler, one of the most experienced competitors at this tournament, with a Pro Tour debut in 1996. The other two were Reid Duke and Shahar Shenhar, who are currently facing off in this *M14* draft match. As Kibler lost his Round 7 match, while Shenhar and Duke both won theirs, this meant that we got to see a match between the two point leaders.
+
+</div>
 
 Interestingly, Duke and Shenhar are basically the complete opposite of Brian Kibler: they are young, not as experienced, and haven't posted a Pro Tour Top 8 finish yet. Nevertheless, in the short amount of time that they have been competing at the Pro level, they have already shown that they are very, very good at **Magic**.
 

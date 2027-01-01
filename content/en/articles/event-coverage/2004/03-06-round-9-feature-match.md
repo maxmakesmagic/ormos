@@ -52,7 +52,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/ce/8e/ce8e64f4ce90b431895229b014dd6fa9d89de0e7a019d4ea1f341ae8fc8d13bc.jpg)
 
+<div class="drop-cap">
+
 The modest Jens Thoren could not figure out why his match had been selected for coverage out of all the possible matches at their illustrious table, "I am guessing I got to him or we wouldn't have been featured."
+
+</div>
 
 Jens had opened his Invitational card in the second pack but took [Shrapnel Blast](https://web.archive.org/web/20040306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast) instead. The [Solemn Simulacrum](https://web.archive.org/web/20040306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum) made it no further than Jin Okamoto and Osamu did not know what Jens was referring to. Jens laughed at the opportunity to open his own card, "I think the fix was in so I would open myself."
 

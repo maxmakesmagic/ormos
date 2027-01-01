@@ -134,7 +134,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 It’s the seventh week of [Selecting *Ninth Edition*](/en/articles/selecting9e/2004/06-13-selecting-ninth-edition), and the competition is heating up! [Last week](/en/articles/selecting9e/2004/07-19-selecting-ninth-edition-week-6) featured a three-way brawl of the fatties for Red Week, pitting Balduvian Horde, Goblin Goon, and Rathi Dragon against each other. Yet again there was heated debate on the message boards but this vote too had a clear winner.
+
+</div>
 
 ![Rathi Dragon makes it into Ninth Edition!](https://i.ormos.uk/78/7a/787aaa0da237b1abca442ff00c1b487d4038da623c843fdb9d8d1160cccf0a30.jpg)  
 **Rathi Dragon makes it into *Ninth Edition!***  

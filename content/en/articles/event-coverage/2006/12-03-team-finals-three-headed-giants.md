@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/4e/e8/4ee84c0912d6a014340c5c5ffa8c5277957034b94136a6640402b4020d269f8b.jpg)*The Dutch and Japanese National Teams are closely matched.*
 
+<div class="drop-cap">
+
 Having met in a close-fought and ultimately inconclusive match in Round 21, the Dutch and the Japanese had been in agreement then that they would rather draw than face each other. That match had provided a tantalizing taste of what was destined to be an intense and tightly played Finals round.
+
+</div>
 
 How do you cover a teams match comprehensively? With a team of reporters, of course. With Tim "Wallaby" Willoughby watching Seat A, blisterguy on B, and Hanno Terbuyken in our C seat, we were ready to catch the action.
 

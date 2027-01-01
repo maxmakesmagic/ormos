@@ -249,7 +249,13 @@ render_recovery:
   - Pithing Needle
   occurrences: 598
 ---
-![](https://i.ormos.uk/62/84/62840bb40c5a252017476b5c4b20601bcfe10d795da10a8220d31b69b88cc7dc.jpg) There's an adage within the Vintage community that says the decent Vintage players are the ones who don't take burn from Mana Drain, and the good Vintage players are the ones who actually remember to attack with Goblin Welder. 
+![](https://i.ormos.uk/62/84/62840bb40c5a252017476b5c4b20601bcfe10d795da10a8220d31b69b88cc7dc.jpg)
+
+<div class="drop-cap">
+
+There's an adage within the Vintage community that says the decent Vintage players are the ones who don't take burn from Mana Drain, and the good Vintage players are the ones who actually remember to attack with Goblin Welder.
+
+</div>
 
 I'm here to report that the new Vintage Champion is a gentleman who attacked with Goblin Welders, so all went as expected, right? Maybe yes, maybe no. Follow along with me as I recount the happenings from Gen Con and the 2005 Vintage Championship.
 

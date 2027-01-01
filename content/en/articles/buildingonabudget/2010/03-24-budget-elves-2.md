@@ -111,7 +111,11 @@ render_recovery:
   - Eldrazi Monument
   occurrences: 205
 ---
+<div class="drop-cap">
+
 Last week we made [a budget-friendly version of Jund](/en/articles/buildingonabudget/2010/03-17-know-your-enemy) that specializes in mirror matches. This week I'd like to focus on my inner Timmy. Some of my favorite reoccuring themes in **Magic** are tribes. Slivers get the nod as my favorite tribe for obvious reasons, but Elves have always been a close second for me. Elf decks always seem to flow beautifully for me. Just playing a generic Elf deck would probably be pretty boring, though. I'd like to introduce you folks to an exciting new card interaction.
+
+</div>
 
 I have received a bunch of emails since the release of *Worldwake* that pointed out the interaction between Joraga Warcaller and Quest for the Gemblades. The potential of something like this is really absurd. An active Quest for the Gemblades becomes a very scary board presence. At first, I was skeptical of using Quest for the Gemblades; I assumed that it would be situational most times and outright mediocre if I did not draw a Joraga Warcaller.
 

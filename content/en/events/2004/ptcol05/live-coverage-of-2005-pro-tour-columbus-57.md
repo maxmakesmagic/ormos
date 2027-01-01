@@ -254,7 +254,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 This was the first individual Pro Tour Top 8 for both players. England's Nicolas West was playing a unique blue-white Scepter Control deck of his own design. He has been testing and tweaking the deck for more than three months since he first qualified for this tournament at a local PTQ. He appears to have anticipated the field quite well and has seemed to have all the answers every time I watched him play.
+
+</div>
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/72/d6/72d6966619fa8b68aa5e54f4267afc3c61dcad0a538a590aade61c463b1e4afb.jpg"><br><i>Nicholas West, left, and Ryuichi Arita</i></td></tr></tbody></table>
 

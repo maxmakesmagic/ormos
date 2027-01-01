@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 1ef856f8fe1db7c9e1882a2a6a8d2185e7a1b615c92f3548e4973a82bb831aaa
 ---
+<div class="drop-cap">
+
 No big intro. Just self-entertainment!
+
+</div>
 
   
 

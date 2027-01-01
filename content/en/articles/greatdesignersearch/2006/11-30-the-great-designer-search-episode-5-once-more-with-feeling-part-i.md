@@ -68,7 +68,11 @@ archive_source:
   sha256: 562d064f96cd5465aaee5b4f363421a2a0ac476678b290cd9d42c39bc5a2d6a3
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Hello everyone. It's time for the fourth Design Challenge, so let's get right to it. Here's what was sent to the seven remaining applicants:
+
+</div>
 
 > Dear Applicants,
 > 

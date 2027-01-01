@@ -92,7 +92,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
+<div class="drop-cap">
+
 Hello everyone, and welcome to a new year for Building on a Budget! For those just reading this column for the first time, Building on a Budget is a column dedicated to building decks that cost 30 tickets or less using **Magic Online**. I'm Ben Bleiweiss, and you can find my bio and blurb at the bottom of the page. My user ID on **Magic Online** is BuildingonaBudget, so look me up some time if you want to help playtest for this column!
+
+</div>
 
 This is my third calendar year working on Building on a Budget! It seems like only yesterday that I first started working on Building on a Budget, so I guess that's a good sign—time flies when you're having fun!
 

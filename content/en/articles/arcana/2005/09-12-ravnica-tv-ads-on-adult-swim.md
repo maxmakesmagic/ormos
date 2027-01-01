@@ -81,7 +81,13 @@ render_recovery:
   reason: The archived link runs JavaScript. The preview kept its text.
   occurrences: 1
 ---
- ![[adult swim]](https://i.ormos.uk/27/ba/27baf35d9ca853efbec96a808571a5e575d74d0017f3b0405a549f9c5cd93183.jpg) If you've ever stayed up late and aimed your bleary eyeballs at several hours of animated randomness -- and our market research shows that it's a good bet that you have -- then you've probably seen Adult Swim. It's a block of late-night animation programming that takes over Cartoon Network after the kiddies have gone to bed. 
+ ![[adult swim]](https://i.ormos.uk/27/ba/27baf35d9ca853efbec96a808571a5e575d74d0017f3b0405a549f9c5cd93183.jpg)
+
+<div class="drop-cap">
+
+If you've ever stayed up late and aimed your bleary eyeballs at several hours of animated randomness -- and our market research shows that it's a good bet that you have -- then you've probably seen Adult Swim. It's a block of late-night animation programming that takes over Cartoon Network after the kiddies have gone to bed.
+
+</div>
 
 And for the next two weeks, Adult Swim is airing *Ravnica* prerelease ads.
 

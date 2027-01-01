@@ -68,7 +68,11 @@ archive_source:
   sha256: 197fedb713504d59d2608cf2e7bb4709c47035410b7b0638ba69ab67de25be06
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As we did with [*Lorwyn*](/en/articles/feature/2007/11-26-one-delicious-draft) and *Shadowmoor*, the Wizards Draft Club did a Rotisserie Draft with a full set of *Shards of Alara*. The set is a little smaller, so we only had six people in the draft instead of eight. It might just be me, but in hindsight I think it would have been better with eight. There would be have been more competition for the good cards, but I like Limited formats in which you are forced to play cards you might otherwise avoid putting in a deck.
+
+</div>
 
 I am not the best drafter in R&D. I know this, so I prepared for the draft by making a list. It's several lists really—I put all the cards in the set into categories, and within each category the cards are in order of how much I wanted to draft them.
 

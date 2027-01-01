@@ -99,7 +99,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 As recently as a few weeks ago, when players explained that they had drafted mill-yourself decks in *Innistrad* Draft, it would (very reasonably) be assumed that they had drafted blue-black decks full of synergistic cards like [Armored Skaab](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armored+Skaab), [Stitched Drake](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stitched+Drake), [Think Twice](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Think+Twice), and [Silent Departure](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silent+Departure).
+
+</div>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/li/li173_armored.jpg)
 

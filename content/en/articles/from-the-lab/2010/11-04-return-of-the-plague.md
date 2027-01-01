@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
+<div class="drop-cap">
+
 Hello again and welcome back to the Lab. If you're a Mirran, you've no doubt come in search of a cure for that mysteriously infecting oil that's spreading throughout your land. To which I must reply, with my best mad scientist laugh, TOO BAD! I'm all about the Phyrexian side today, indulging my newly rekindled love for all things poison. (Which means if you're a Phyrexian, come on in. There's refreshments by the operating table \[specifically the one from [Instill Infection](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Instill+Infection)'s artwork\].)
+
+</div>
 
 ![](https://i.ormos.uk/81/ab/81ab4d400eaabeee8fa503fd96132c5d40eff059e6deea17ed018cde01146a7a.jpg)
 

@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 7
 ---
+<div class="drop-cap">
+
 For Fate Week, I decided to highlight some (more) of the various—and widely varied—ways players have earned themselves Blue Envelopes over this mighty Modern meta.
+
+</div>
 
 Coming up:
 

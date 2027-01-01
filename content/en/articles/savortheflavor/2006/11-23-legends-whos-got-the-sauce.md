@@ -84,7 +84,11 @@ render_recovery: []
 
 *Scott Johns, **magicthegathering.com** Content Manager*
 
+<div class="drop-cap">
+
 Everybody loves lists. Not shopping lists or to-do lists - those stink. But top ten lists and best-to-worst lists get the townsfolk going. *Time Spiral* has 16 "new" legends (not counting lands). I put the word new in quotes because the cards are new, but the legends themselves have been around for a long time. In many cases, these cards already had an incredible amount of flavor, backstory, and fan appreciation before their names ever hit the upper left corner of a card. Since it's really not possible to fairly judge these "new" comers against the "timeshifted" legends (many tried and true faves of **Magic** history), we're going to pit these 16 new legends against each other in flavor fisticuffs. Who's got the sauce?
+
+</div>
 
 Before we see who has the sauce, there are a couple of criteria I need to clarify. First of all, I am looking at these cards as if their mountains of pre-existing story flavor were not working *for* them. A card for a novel protagonist is automatically going to feel more flavorful than one that was plucked from a single line of flavor text. What we're really going to be looking at is not the mountain of flavor, but how well the *Time Spiral* card delivers it. Secondly, we cannot hold it against a card for not having flavor text. We can only judge them based on what they do have. A card with sub-par flavor text is worse off than a card with none at all. So without further ado, let's see who has the sauce, starting with the unsalted pretzels at the bottom.
 

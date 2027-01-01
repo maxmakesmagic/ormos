@@ -85,7 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 This is a nice time to be a fan of Sealed Deck. *Dissension* just got released on ***Magic** Online*, and all the release events that entails are underway. In addition, Pro Tour--Kobe PTQ season just started, with all the RGD sealed deck that entails. With those fun, starter cracking events in the immediate future, now seems like a good time to begin exploring the nuances of sealed deck.
+
+</div>
 
 Sealed is often compared to draft in an unfavorable light. A lot of people seem to think that Sealed is the kiddy version of drafting, and after a certain point sealed decks make themselves. There may have been times in the past where that was true, but these days sealed deck can be at least as difficult as draft. Draft gives a player quite a bit of control, to force a strategy or alter one at will. Sealed deck doesn't allow you the option of playing a strategy you feel is strongest or safest. The sealed player's responsibility is to find the best deck within the marble, so to speak. Like all Limited formats these days, that requires a keen understanding of synergies and environmental factors. Certainly some sealed decks appear to build themselves, but that's also true of draft. The real challenge of Sealed, and the common one, is to make the difficult choices, of again managing power and consistency.
 

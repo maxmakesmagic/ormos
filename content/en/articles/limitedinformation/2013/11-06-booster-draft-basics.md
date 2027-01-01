@@ -81,7 +81,11 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Booster Draft is one of my most favorite things in this world. I know it sounds a bit strange to put booster drafting up there with a great meal, a stunning landscape, or a perfectly done movie. But for many others, and me, that's exactly where it is. Booster Draft offers a unique combination of mental challenge, on-the-fly experimentation, excitement, and stories, that few other experiences can.
+
+</div>
 
 ![](https://i.ormos.uk/0e/a9/0ea9887de97223cd161c5353a6395d70519ba74deb82ba478e597eb0c01f213c.jpg) 
 

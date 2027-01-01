@@ -420,7 +420,11 @@ render_recovery:
   - Wildslayer Elves
   occurrences: 2
 ---
+<div class="drop-cap">
+
 For the last three weeks, I've been talking about the "big picture" of *Shadowmoor*. Today I'm setting my sights a little lower. Every design has a thousand stories and insights. For today's column, I decided to go through the card file and talk about any card that strikes my fancy.
+
+</div>
 
   
 

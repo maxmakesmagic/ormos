@@ -71,7 +71,11 @@ archive_source:
   sha256: a9abf2bd1721ecf273c83ec75e9ec74a786b0a58c0efa1bdcb04e9ac20a311ac
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The first [Yotian Soldier](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yotian+Soldier) appeared in *Antiquities*. The flavor text explains that Urza created the soldiers to protect his allies while he was busy elsewhere.
+
+</div>
 
 ![](https://i.ormos.uk/e2/ad/e2ad047bed0baf6212bf35691ed5c3a07fb220fabad2bd2f46312524b322c771.jpg)
 

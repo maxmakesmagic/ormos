@@ -719,7 +719,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Here’s the challenge for today, Tuesday of Enchant Creature Week. (Set aside for the moment the fact that any day in a span of time dubbed “Enchant Creature Week” already has an uphill climb.)
+
+</div>
 
 We’re going to talk about all of the great creature enchantment possibilities born of *Odyssey* block’s blazing loins. And we’re going to do it *without* invoking any green enchantress. This column is not for the faint-hearted, my friends. Read on at your own risk.
 

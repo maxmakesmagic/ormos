@@ -43,7 +43,11 @@ archive_source:
   sha256: 82a345568be122e8d2c3642b22289b40ccc54d61306478fe9d87bdd819d93daf
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Tsuyoshi Fujita is a legend of Japanese **Magic**. He's the current Japanese National Champion and is widely regarded as the best Constructed deckbuilder in the world, but for someone with "legend" status, you would think he would have a few more Pro Tour Top 8 appearances. In fact, the last appearance of the name Fujita on the list comes from Tsuyoshi's cousin Osamu - the Resident Genius himself hasn't been to a Top 8 since he broke Japan's curse at Pro Tour-Tokyo back in 2001. All of that changed this weekend and did so in unexpected style, as Fujita showed that his cousin isn't the only player with drafting skills in the family. ![](https://i.ormos.uk/d8/7e/d87e09009a6420c6230162a87a0c4b69003fb5881e0120707bfde382677424d4.jpg)*Malin and Fujita survived tough matches to make it to the semifinals.*
+
+</div>
 
 Sitting across from the Japanese master is 22-year-old Finnish student Antti Malin. Prior to this weekend, Malin had posted a string of solid finishes at Pro Tours, but never put in a strong enough performance to earn high regard among his peers. In order to reach the semifinals this weekend, Malin had to take out countryman Tomi Walamies in four very well-played games while Fujita mounted an incredible comeback against Arnost Zidek, clawing his way back from an 0-2 deficit to take the match.
 

@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![Loxodon Warhammer](https://i.ormos.uk/04/d4/04d4d316ef40c33bb78d68fcee4ed503fb6425282b3e13ea242cf58cd868c9af.jpg)
 
+<div class="drop-cap">
+
 I spent the entire first draft walking between the tables, looking for elephants. Well, not just any old elephants, and especially not [Loxodon Mender](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Mender)s. The card I was looking for does feature a large elephant in the art, but the actual focus is on a different subject: the gigantic hammer that is lofted high above its head. [Loxodon Warhammer](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Warhammer) has been one of the most talked about cards in *Mirrodin*, with some players saying they'd take it almost over anything, and others like Ken Krouner saying it's expensive and unwieldy enough that they like it less than [Mask of Memory](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mask+of+Memory).
+
+</div>
 
 Of the twenty-five Warhammers that I personally saw opened, a full twenty-four of them went to the player who opened the pack. The only person brave enough to buck that trend was Justin Scheider, who selected [Barter in Blood](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barter+in+Blood) over it. When asked what prompted that pick, he said that his table had at least seven [Rustspore Ram](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rustspore+Ram)s, along with an unusually high number of other artifact removal spells. Rather than spend all day playing out an expensive piece of equipment that would often be destroyed, he decided to select a card that would always have a profound effect on the game.
 

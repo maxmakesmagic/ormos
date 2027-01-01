@@ -87,7 +87,11 @@ render_recovery:
 ---
 <figure class="card-frame"><a><img alt="Aura of Dominion" src="https://i.ormos.uk/20/fe/20fe5506c517c9f28e5c945a3e7cf8bc032f66b034cdcebb34d0ebc39264ca94.jpg"></a></figure>
 
+<div class="drop-cap">
+
 The flavor or concept behind *Champions of Kamigawa's* [Aura of Dominion](https://web.archive.org/web/20041124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aura+of+Dominion) is that the spell makes others respect the authority of the enchanted creature. As you can see in the card's art below, a human cleric is bowing to a soratami aristocrat. The card's rules text allows you to make other creatures literally "bow" to the one with the Aura (or in game terms, to tap them as part of the cost of the Aura's ability).
+
+</div>
 
 <table><tbody><tr><td><img alt="A cleric bowing to an Aura of Dominion'ed creature" src="https://i.ormos.uk/30/66/306680510e4928dbe47e967cc3e2614f48e7717bf8648a783ffd5f36b38d67f7.jpg"><br><i>&quot;Bowing&quot; to the Aura'ed creature</i></td>&#10;</tr>&#10;</tbody></table>
 

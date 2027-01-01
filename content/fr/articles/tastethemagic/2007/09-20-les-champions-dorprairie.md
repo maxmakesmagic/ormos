@@ -93,7 +93,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Le vent qui souffle à travers Orprairie mêle les senteurs du blé et du cuir de bataille huilé. Orprairie est l’un des plus petits clachans ; ses rares bâtiments sont entourés de fermes. Mais pour chaque fermier et berger de sautelièvre veillant sur les champs, il y a un soldat s’entraînant pour la milice paysanne. Parfois, ils ne font qu’un. Après tout, il n’y a pas tant de différences entre battre le blé lors des moissons et trancher des enquiquinants boggarts partis à l’assaut de votre garde-manger. 
+
+</div>
 
 Aujourd’hui nous parlons des sangamis. 
 

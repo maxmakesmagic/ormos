@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 8b955a4323e0862180179d99046ded9d5e264b95bbb8084ce4b43f1de5ea670e
 ---
+<div class="drop-cap">
+
 My inbox is buzzing like a hive of self-satisfied bees. I feel a little bit like someone overloaded the Compliment Cannon and fired it right at my eardrums. The reason? Simple, my friend! The reports are coming in from the four corners of the earth (and bare with me on that turn of phrase, as I realize that the earth is not the kind of thing that has corners, nor is it the kind of thing that, even if it had corners, would have four of them, which frankly makes little sense three-dimensionally) that *Shards of Alara* is a hit!
+
+</div>
 
 We're pretty freaking excited about it. It's safe to say that late September to early October, when a new block debuts, is always a giddy time around the Wizards of the Coast offices, and *Shards* has all the makings of an all-time favorite.
 

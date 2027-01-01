@@ -68,7 +68,11 @@ archive_source:
   sha256: 183ecf0f73443a56dfc742974c1991b5fe177cbd4d44af0f8cd4af13b7566c37
 render_recovery: []
 ---
+<div class="drop-cap">
+
 It's difficult for Christmas to sneak up on you. With shops full of tinsel and cheesy Christmas music, its approach is as inevitable and tantalizing as a swarm of zombies on the horizon bearing gifts. I have never quite managed to forget that my birthday is coming either, though I have been warned by those older than myself that someday I might want to.
+
+</div>
 
 This summer though, I will confess that the now imminent ***Magic** 2012* Prerelease did rather catch me unawares. It was but a few short weeks ago, on ***Magic: The Gathering** Commander* release weekend, when like a bolt from the blue I learned what it must be like to suddenly realize that the season to be jolly was approaching at a rate of knots. It was **Duels of the Planeswalkers** that shook me from my reverie. Visiting friends for a bit of Commander action, I had a chance to play through the latest update, taking my best shot at helping out in the Archenemy part of the game.
 

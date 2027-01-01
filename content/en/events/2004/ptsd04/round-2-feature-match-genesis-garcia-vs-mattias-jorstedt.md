@@ -85,7 +85,13 @@ render_recovery:
   - Raise the Alarm
   occurrences: 51
 ---
-![Genesis Garcia](https://i.ormos.uk/4c/fa/4cfa90ce335e555607e5c2c2e4863a7c12cc4fcd494f498ca874428f39819215.jpg "Genesis Garcia") Both players drew first round in their respective matches when time ran out. In a situation where you need four wins (twelve points) to qualify for day two, a draw is essentially a loss. Therefore, this match is very important with both players- a loss will mean being backed into a corner, with a 4-0 record being the only way to play tomorrow.
+![Genesis Garcia](https://i.ormos.uk/4c/fa/4cfa90ce335e555607e5c2c2e4863a7c12cc4fcd494f498ca874428f39819215.jpg "Genesis Garcia")
+
+<div class="drop-cap">
+
+Both players drew first round in their respective matches when time ran out. In a situation where you need four wins (twelve points) to qualify for day two, a draw is essentially a loss. Therefore, this match is very important with both players- a loss will mean being backed into a corner, with a 4-0 record being the only way to play tomorrow.
+
+</div>
 
 ### Game 1
 

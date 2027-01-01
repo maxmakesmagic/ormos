@@ -76,7 +76,11 @@ render_recovery:
   - Darksteel Pendant
   occurrences: 41
 ---
+<div class="drop-cap">
+
 Scott Smith lost the coin flip and Jake Hart decided to play first. The two are full of conversation as they send banter back and forth. Smith comments that his deck is block and that he wishes he could run into some affinity decks as his was designed to crush them. Smith also asked me to make sure he didn't sound like a scrub this time as apparently the coverage I did of him for last nationals made him sound like he lost despite having a winning board position when this was not the truth. Unfortunately for him he's starting out this match with a triple mulligan
+
+</div>
 
 ### Game 1
 

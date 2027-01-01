@@ -70,7 +70,11 @@ archive_source:
   sha256: c40e14e9cd8ec60ded1f78f5275fb3dae13c2748f8ffd6d26947c936048ac842
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Doug Beyer previewed Ethersworn Canonist in his [column this week](/en/articles/savortheflavor/2008/09-17-time-for-esper), but we think the art deserves a closer look. Starting with the art description!
+
+</div>
 
 **Art Description** 
 

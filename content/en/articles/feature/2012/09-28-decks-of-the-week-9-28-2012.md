@@ -68,7 +68,11 @@ archive_source:
   sha256: ce79c21224597d1db1a205a183a6ee0fc5aef9af859b8c586912479ee654e2fa
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Thanks to the [*Return to Ravnica* Prerelease](https://web.archive.org/web/20120928000000/http://archive.wizards.com/%20http://www.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts) happening this weekend, the only PTQs scheduled are for **Magic Online**. When paper-based PTQs resume on October 5, players will be drafting and building sealed decks with cards from *Return to Ravnica*. Find out more about the Pro Tour *Gatecrash* PTQ season [here](/en/events/2012/gatecrash13-qualifiers/qualifiers-for-pro-tour-gatecrash). Check out the Top 8 decklists from recent PTQs (including those on **Magic Online**). Enjoy! 
+
+</div>
 
 *   **Pro Tour *Gatecrash* Qualifier Season (Standard)**
 

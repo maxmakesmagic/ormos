@@ -766,7 +766,11 @@ render_recovery:
 ---
 * * *
 
+<div class="drop-cap">
+
 Welcome to Akroma Week from Swimming With Sharks!
+
+</div>
 
 Akroma won You Decide, an honor of no mean magnitude, doubtless borne on the nimble clicks of fatty-loving Power Gamers… But unlike many other expensive and enormous creatures, our belle du jour actually has quite the Constructed pedigree, one that even the most die-hard spikes can appreciate. Moreover, Akroma was singularly instrumental in the reformulation of **Magic's** rules, some ten years after its unveiling. This week, in honor of the sometimes angry, sometimes protective, Legendary Angel, Swimming With Sharks is going to revisit some key, influential, and money-hungry, Akroma-centric decks from the past couple of years on the Pro Tour.
 

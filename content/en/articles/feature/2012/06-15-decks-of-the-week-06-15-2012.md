@@ -68,7 +68,11 @@ archive_source:
   sha256: 7f25914f92861441ed597db89db703f9e640309ddf0542ebdfd03c95b2811170
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The [Pro Tour *Return to Ravnica*](/en/articles/feature/2012/03-15-qualifiers-for-pro-tour-return-to-ravnica-in-seattle) Qualifier season continues. Congratulations to the recent winners! If you'd like a shot at joining them in Seattle this October, [check for a PTQ near you](https://web.archive.org/web/20120615000000/http://locator.wizards.com/)! At the same time, [World **Magic** Cup Qualifiers](/en/events/2012/qualifiers/2012-world-magic-cup-qualifiers) across the world are beginning to wind down as the teams finalize for this August's [World **Magic** Cup](/en/articles/event-coverage/undated/2012-world-magic-cup) at Gen Con, in Indianapolis, Indiana! Check out the Top 8 decklists from some of the recent PTQs (including those on **Magic Online**) and WMC Qualifiers! 
+
+</div>
 
 *   **Pro Tour *Return to Ravnica* Qualifier Season (Standard)**
 

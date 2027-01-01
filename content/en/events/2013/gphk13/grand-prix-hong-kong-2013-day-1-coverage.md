@@ -252,7 +252,11 @@ render_recovery:
 
   
 
+<div class="drop-cap">
+
 After nine rounds of intense competition battling a plethora of minotaurs and pegasuses and centaurs and griffins and hydras and sphinxes and cyclopes and whatnot, only four players remain undefeated!
+
+</div>
 
 Leading the pack are Grand Prix Beijing Top 4 competitor, Wong Wei Quan, fellow Singapore Ng Soon Lye, Yu Hung Yi as well as Christopher Tong. These few players are promised a good night's sleep and a much easier path to the Top 8 tomorrow.
 

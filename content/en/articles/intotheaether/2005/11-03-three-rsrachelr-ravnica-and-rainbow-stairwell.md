@@ -1610,7 +1610,11 @@ render_recovery:
 
 ### IntoTheAether Goes To Champs
 
+<div class="drop-cap">
+
 While I'm relatively new to the online scene, I've been playing paper **Magic** almost since it first rolled out. I still vividly remember opening my very first **Magic** cards, an Unlimited starter deck, and gazing in awe at the Swamp-Thing-like Force of Nature. 8/8!! *Trample*?!? The Mox Pearl didn't seem nearly as exciting.
+
+</div>
 
 While within my chest beats the heart of a casual player, I also really enjoy paper **Magic** tournaments—I enjoy the competition, and the camaraderie of sharing the experience with your friends, swapping bad beats stories and tales of come-from-behind victories. One of my favorite tournaments has always been State Champs, since it features brand new, relatively unexplored territory. Three sets rotate out of Standard, one brand new base set rotates in. It's a whole new ballgame for those who want to dig into it.
 

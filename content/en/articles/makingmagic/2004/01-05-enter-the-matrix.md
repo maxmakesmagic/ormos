@@ -76,7 +76,11 @@ archive_source:
   sha256: c1f22bbf3fc678941ece5849d3c0d814317cc3c0ff4969cc9ec0bbe735f312d4
 render_recovery: []
 ---
+<div class="drop-cap">
+
 We’re back! **magicthegathering.com** is out of reruns and back with original programming. And to start the new year off right, welcome to the first week of *Darksteel* previews! We’ll be bringing you the latest on the upcoming set right up until the [*Darksteel* prerelease](https://web.archive.org/web/20040105000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/prereleases) on January 24. 
+
+</div>
 
 Having read thousands of reader’s letters, I feel I’m starting to get a sense of what my readers think when I’m writing. Let me see if I can tap into the larger “Making **Magic**” readership’s psyche: Stop talking. Show us the preview card. We want to see the preview card. Odds are we haven’t even read what you’ve written thus far as we are busy searching for the preview card. Preeeview card! Preeeeeview card! 
 

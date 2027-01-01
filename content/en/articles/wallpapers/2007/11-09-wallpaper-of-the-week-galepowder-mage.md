@@ -59,7 +59,11 @@ archive_source:
   sha256: 1d225a9b923da0fde9b0a05b5fb6bb43fe12537926f316eb863ec86fb1842911
 render_recovery: []
 ---
+<div class="drop-cap">
+
 This week's desktop wallpaper is Jeremy Jarvis's **[Galepowder Mage](https://web.archive.org/web/20071109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galepowder+Mage)** from the *Lorwyn* set. Enjoy.
+
+</div>
 
 ![](https://i.ormos.uk/f2/5a/f25aea396c7ba1648a4e7d1de211772ac9f3bd95675fc5a4f2a2b436f6ce8596.jpg)
 

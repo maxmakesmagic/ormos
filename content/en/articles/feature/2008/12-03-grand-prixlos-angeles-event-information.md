@@ -70,7 +70,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/41/ec/41eca202de4e516b06754ce34fd4d4dcf551260fd3dedaf603f6585fafc3bbf2.jpg)
 
+<div class="drop-cap">
+
 Bring your shades, shorts and sandals. January in Los Angeles means 68ºF (20ºC) highs and time for **Magic**. The stars will be out, hotter than ever looking for the first invites of the 2009 Grand Prix season. Success means even more heat with Honolulu on the horizon and fat checks to chase away wintertime blues.
+
+</div>
 
 The 2009 Grand Prix season kicks off [January 17-18 in Los Angeles](/en/articles/feature/2008/12-19-grand-prixlos-angeles-trials) and showcases the Extended format across two days of exciting tournament action. Like with all Grand Prix, Day 1 is open to all players--no invitation needed! Day 2 features the new 2009 policy on second-day cuts with all players X-2 or better advancing to Sunday.
 

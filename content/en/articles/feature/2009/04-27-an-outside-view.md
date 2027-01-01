@@ -76,7 +76,11 @@ archive_source:
   sha256: 848638382518d794482a6ab3aa851f97c6640e3c2768e8e747aa4ef79c737568
 render_recovery: []
 ---
+<div class="drop-cap">
+
 For almost three years, from *Dissension* through *Shards of Alara*, I was on every design team. While it was exhilarating, it was also very tiring, and thus I was happy to take a breather during *Conflux* and *Alara Reborn* (and by breather, I mean merely leading the design of *Zendikar*, the 2009 large fall expansion). While I was involved in a macro sense as Head Designer, I was not involved in the day-to-day design that goes on with every set. As such, I come to *Alara Reborn* with much fresher eyes than I do with the average set of the last few years.
+
+</div>
 
 What this means is that this set isn't filled with cards that I watched continually evolve. I don't have design stories about them because, with only a few exceptions, I wasn't involved in designing them. This does allow me to let you see what happens when I look at a **Magic** set that I wasn't intimately involved with. Today, I am going to peruse the set and make comments on different cards based on my perspective as a guy that's designed a lot of **Magic** cards, just not these **Magic** cards. Hopefully, my insights on the cards will prove entertaining.
 

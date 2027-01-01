@@ -61,7 +61,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Can't make it to San Diego Comic Con this weekend? Tune in right here for a live video stream and CoverItLive chat from the **Magic: The Gathering** panel Friday at 6 p.m. PT (9 p.m. ET).
+
+</div>
 
 The panel features:
 

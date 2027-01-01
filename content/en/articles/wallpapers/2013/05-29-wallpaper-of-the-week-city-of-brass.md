@@ -70,7 +70,11 @@ archive_source:
   sha256: b2bd5f716c99e792a340b37c8ec65c8f0f8c58456c201c69b381d5b78bf0361f
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Jung Park's [City of Brass](https://web.archive.org/web/20130529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+of+Brass) from *Modern Masters*. Enjoy.
+
+</div>
 
 <table><tbody><tr><td><a href="https://i.ormos.uk/23/5c/235c597e2d84760ba6b636aace9b912ca5335c5e1ad935383a8c4ecf5fd5c603.jpg"><img alt="City of Brass" src="https://i.ormos.uk/94/18/941847a3e090995cbd61bb9ea16f9866abbb33956e6cd38b4d7275e5e4ab209d.jpg"></a></td>&#10;			<td> </td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

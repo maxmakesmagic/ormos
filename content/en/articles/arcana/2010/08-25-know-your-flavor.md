@@ -60,7 +60,11 @@ archive_source:
   sha256: 1280515e998f6c1a8cfe60c92bf32344782d0ead53fc1a3d6c120bd7da2a9784
 render_recovery: []
 ---
+<div class="drop-cap">
+
 How well have you been paying attention?
+
+</div>
 
   
 

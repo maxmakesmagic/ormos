@@ -85,7 +85,11 @@ archive_source:
 ---
 *Author's Note: Hey, it's Jenna. We'll be doing another Planeswalker's Guide next week. Today, we wanted to share flavor from the new Ravnica. A Boros officer investigates a series of murders that are linked with a Golgari riot that happened years before. The story culminates with a preview card in part 2. Thanks for reading!*
 
+<div class="drop-cap">
+
 "Witches and thieves," Branko thought as he studied the line of Golgari prisoners.
+
+</div>
 
 He gripped the handle of his stun-baton. He wanted to scream, batter down the walls of the Azorius Detention Compound, and flee into the sunlight. He wanted to be away from them and their strange mutterings and savage glances.
 

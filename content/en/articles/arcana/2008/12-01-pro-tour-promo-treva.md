@@ -60,7 +60,11 @@ archive_source:
   sha256: 339483aeb81d66be3d585d2bccb2101caf6d1b8178406253c68ea9fcda0d704e
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Do you want one of *these*?
+
+</div>
 
 ![Treva, the Renewer](https://i.ormos.uk/2d/63/2d63c10ead1967e16227a6932fa02638a1e7abd9786daa748539714d59b636d7.jpg)  
 

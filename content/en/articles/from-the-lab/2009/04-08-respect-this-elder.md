@@ -86,7 +86,11 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/4e/20/4e207c537e5068ebb17247b21698e272fcdafa70e42fae8b566e205df24142d9.jpg)
 
+<div class="drop-cap">
+
 Normally, the first sentence of my column is where I warmly and enthusiastically welcome those who are reading with a giant, "Hi!" or "Hello there!" or "No soup for you! Next!" (Oh wait, that's how I welcome telemarketers, not my readers.) Anyways, the reason I'm being a little hush-hush on the welcoming front today is because if I raise my voice to its normal volume level, I'll probably disturb him.
+
+</div>
 
 Assuredly, you guys also know him. Nicol Bolas: Among the last of the old era of planeswalkers, who also happens to have centuries of experience crammed into his astute mind. The one with nearly unlimited amounts of power at his disposal, the one with the oldest and yet coolest library ever, and the very individual who plotted the merging of the five shards of Alara. And his fashion sense? Don't get me started. Nicol Bolas will do for the undone tie what Anton Chigurh did for the bowl cut.
 

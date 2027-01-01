@@ -78,7 +78,11 @@ render_recovery: []
 ---
 **Note:** This article has been updated with a change to the previously announced [Phantom Events event structure.](#phantompoints) 
 
+<div class="drop-cap">
+
 The upcoming weeks for **Magic Online** are going to be bigger than ever. We have the releases *From the Vault: Twenty* and *Duel Decks: Heroes vs. Monsters* on deck, plus upcoming events like the **Magic Online** Community Cup at PAX Prime (which will feature streaming coverage on [Twitch.tv/Magic](https://web.archive.org/web/20130814000000/https://magic.wizards.com/en/events/coverage/pro-tour%E2%80%93amsterdam-standard-qualifier-season-top-8-decklists)). We also have changes to Cube Tickets and New Player Tickets and a recent expansion of the Magic Online team to share.
+
+</div>
 
 Speaking of bigger than ever, **Magic Online** continues to grow by leaps and bounds with more players than ever!
 

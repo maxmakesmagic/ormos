@@ -78,7 +78,11 @@ render_recovery:
   - Rhox Bodyguard
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Wanna see something neat? Here's *Conflux*'s Rhox Bodyguard:
+
+</div>
 
   
   

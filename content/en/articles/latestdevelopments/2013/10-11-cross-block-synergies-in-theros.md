@@ -68,7 +68,11 @@ archive_source:
   sha256: 917bfb24330ad6d0f8882ad8d203723c653814d799728b9abf2b42ae3c6356b9
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Pro Tour *Theros* is right around the corner... and [may actually be going](https://web.archive.org/web/20131011000000/https://magic.wizards.com/en/events/coverage/dezani-proclaims-allez-les-bleus-pro-tour)may actually be going on while you are reading this. Of course, that means that the best pros in the game will be competing against each other for the chance to hoist the trophy, but doing so is going to require that they have pretty good Standard decks. I am looking forward to seeing what they come up with, and seeing which *Theros* cards make their debut at the Pro Tour.
+
+</div>
 
 One of the most important parts to designing and developing sets today is to create cross-block synergies so the sets within Standard play well with each other, but also so that there is enough of a change when Standard rotates to change things up. A diverse and shifting metagame is a healthy metagame. We are seeing that right now in Standard, where cards such as [Sphinx's Revelation](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) remain powerful tools, but at the same time cards like [Elspeth, Sun's Champion](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion); [Fleecemane Lion](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion); and [Nylea, God of the Hunt](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nylea%2C+God+of+the+Hunt) are also showing up in force. This blending of the two sets (hopefully) creates a unique metagame that feels different from *Return to Ravnica* Block, *Theros* Block, or *Theros*-Huey Standard. This constant changing of the metagame is one of the things that keeps players coming back to Standard, and something we are interested in preserving. Getting it to work requires some architectural planning on our part, however.
 

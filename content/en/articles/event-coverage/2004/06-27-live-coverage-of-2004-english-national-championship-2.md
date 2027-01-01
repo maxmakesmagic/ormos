@@ -43,7 +43,11 @@ archive_source:
   sha256: 2c5ad4387fb0513ad41d5505f1b327e5f07400479f5ee27aca58793d619e32cb
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Nick is playing one of the new breeds of Ravager Affinity, replacing the now banned [Skullclamp](https://web.archive.org/web/20040627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp) with Cranial Plate. Jeremy Duck is playing Red/Green Goblins, and looks to be the favourite, due to his 4 maindeck [Oxidize](https://web.archive.org/web/20040627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oxidize) and [Electrostatic Bolt](https://web.archive.org/web/20040627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrostatic+Bolt), and also 4 Naturalise and 3 [Viridian Shaman](https://web.archive.org/web/20040627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Shaman) in his sideboard.
+
+</div>
 
 ### Game 1
 

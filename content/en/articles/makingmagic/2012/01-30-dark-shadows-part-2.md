@@ -91,7 +91,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
+<div class="drop-cap">
+
 Last week, I began telling card-by-card stories of *Dark Ascension*. Whenever I'm the design lead, I tend to have more stories, so I couldn't fit everything in last week (nor this week, as you'll see). Today is part two of my stories. If you haven't read [part one](/en/articles/makingmagic/2012/01-23-dark-shadows-part-1), you might want to give it a peek, although unlike most multi-part columns this one stands alone better than most.
+
+</div>
 
 Before I continue where I left off, I need to talk about two cards I didn't talk about last week that I've received a lot of email on:
 

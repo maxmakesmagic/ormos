@@ -60,7 +60,11 @@ archive_source:
   sha256: cab086372cce9abdc178d4e52c93c6018ba837643f17d390c0129db02628e0d5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Vanguard cards aren't a recent invention for **Magic Online**. They were originally created for the old Arena League in 1997 and worked the same way. Each player would put out his or her card:
+
+</div>
 
 ![Gerrard and Squee from the first Vanguard set](https://i.ormos.uk/d3/c3/d3c3ab3edff2b0a3a5408758f08bccd9851bfebb73fb86d0ec94ec9c9d14a5b5.jpg)  
 

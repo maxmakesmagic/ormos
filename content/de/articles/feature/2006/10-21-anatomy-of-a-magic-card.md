@@ -193,7 +193,11 @@ render_recovery:
 
 * * *
 
+<div class="drop-cap">
+
 Hallo meine Freunde! [Der Artikel in der letzten Woche](/en/articles/academy/2006/07-15-instant-gratification) war ein Vorgeschmack darauf, welche Themen wir in den kommenden Wochen und Monaten abdecken werden. In dieser Woche machen wir aber noch mal einen Schritt zurück und schauen uns mal genauer an, welche Informationen auf einer **Magic**-Karte zu finden sind. Die Menge an Informationen die auf dem kleinen Stück Pappe stehen, können einen am Anfang schon mal verwirren - vor allem bei Karten, die sehr komplex sind. Ein paar Erklärungen zu den wichtigeren Teilen einer Karte sollte dir den Einstieg ins Spiel erleichtert.
+
+</div>
 
 ### ![](https://i.ormos.uk/24/00/2400a0777a8dc34f25363607c2d3b7223cd8a90b182aba487713c4b8e7d928a4.jpg)Name
 

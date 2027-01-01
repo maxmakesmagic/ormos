@@ -76,7 +76,11 @@ archive_source:
   sha256: 76a1a9f38e04c88260a78e6cd71039194d3a6919a19a22eed17a31fcc4ab1ad0
 render_recovery: []
 ---
+<div class="drop-cap">
+
 As I crept down the alleyway like a cat on muscle relaxants, I tried to clear the haze from my eyes. Was my vision blurry due to the inevitable fog rolling in from the bay or the three-day bender I'd been on since my wife left me, my partner got shot, and I lost my hat? Just when I realized it was neither—the haze was pure, thick *danger*—the shadow I had been tailing moved again. It had been dancing down brick walls for half an hour, and now here, in the seediest part of the crummiest neighborhood in Beverly Hills, it coalesced into a shape. A curvy shape. A woman-shaped shape. Oh, but this was no woman-shaped shape—it was a woman. Her raven tresses shone in the moonlight and her long legs reached all the way to the sidewalk—just the way I like them. It was Belinda Snorkleplax, heiress to the rotary phone empire. I stepped out of the shadows and tried to tip my hat to her—damn! I really miss that hat.
+
+</div>
 
 “Belinda,” I growled steelily. “What's a girl like you doing in a piece of genre fiction like this?”
 

@@ -784,7 +784,11 @@ render_recovery:
 
 ![](https://i.ormos.uk/68/7f/687f727ff6a7002c03212d3a15bedb98bb81f8d4d3eaad11890f2e37d4a68fff.jpg)
 
+<div class="drop-cap">
+
 This week the new [Prismatic bannings](https://web.archive.org/web/20050426080351/http://www.wizards.com/default.asp?x=dci/announce/dci20040901a) kick in, which means it's going to be a whole new format (let me be clear: I love the Prismatic format post-bannings). I asked which *Fifth Dawn* rare you wanted me to build my deck around and you [selected](/en/articles/intotheaether/2004/09-07-intotheaether-invites-you) Door to Nothingness, which I'm realizing more and more was awfully sadistic of you in the face of the bannings. 
+
+</div>
 
 Keep in mind the constraints of Prismatic deckbuilding, in addition to the banned list:
 

@@ -84,7 +84,11 @@ archive_source:
   sha256: 3a8e3e83250bbfa58704e4f9b4cdb47568f78f176d9e564edfbfc1e7f8129886
 render_recovery: []
 ---
-Welcometo Name Week! This week we'll be exploring one of the often overlooked creative elements of **Magic** cards – names. Be sure to check out Matt Cavotta's feature article where he examines [what it takes to name a card](/en/articles/feature/2005/04-25-say-my-name). But I write the design column, so I knew I had to find design's take on naming. And then it dawned on me, I had an entire area isolated just for me – design names. (For those who don't know what I'm talking about, design names are the informal names the cards get when they are designed before the creative folk give them their official names.) The topic is a little frothy but then I've been a little serious in my column for the last few columns (Heck I wrote a [serious column about “fun”](/en/articles/makingmagic/2005/04-18-fun-fun-fun)), so I decided it was time for me to tackle an oh-not-so important, light weight topic. So sit back – you don't even need to buckle your seat belt for this one – and enjoy a peek into an area that I promise you very few people have ever examined.
+<div class="drop-cap">
+
+Welcome to Name Week! This week we'll be exploring one of the often overlooked creative elements of **Magic** cards – names. Be sure to check out Matt Cavotta's feature article where he examines [what it takes to name a card](/en/articles/feature/2005/04-25-say-my-name). But I write the design column, so I knew I had to find design's take on naming. And then it dawned on me, I had an entire area isolated just for me – design names. (For those who don't know what I'm talking about, design names are the informal names the cards get when they are designed before the creative folk give them their official names.) The topic is a little frothy but then I've been a little serious in my column for the last few columns (Heck I wrote a [serious column about “fun”](/en/articles/makingmagic/2005/04-18-fun-fun-fun)), so I decided it was time for me to tackle an oh-not-so important, light weight topic. So sit back – you don't even need to buckle your seat belt for this one – and enjoy a peek into an area that I promise you very few people have ever examined.
+
+</div>
 
 ### Design Post Up Ahead
 

@@ -75,7 +75,11 @@ archive_source:
   template: drupal
   sha256: 38e428c5ae1268320d5c872c53f563e87ee6814360f7513acaa736027774da01
 ---
+<div class="drop-cap">
+
 Conflict is the motor of story, and conflict happens when people get in each other's faces.
+
+</div>
 
 Watch just about any TV show—scripted or unscripted—and you'll see this pattern. The characters are likely shoved together in a single location: a police precinct, the emergency ward of a hospital, a battlestar, or maybe a London walk-up where they stop being polite and start getting real. Opportunities for conflict arise all over the place, because the characters are almost stepping on each other, physically, all the time. They're free to get in screaming matches with one another, deliver tragic news to one another, notice each other's matching dresses, or fall in love with each other at all the wrong times.
 

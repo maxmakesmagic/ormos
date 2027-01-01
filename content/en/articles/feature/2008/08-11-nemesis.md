@@ -93,7 +93,11 @@ Find out about the new Game Features in *Nemesis* and the *Mercadian Masques* bl
 *   [![Eruption](https://i.ormos.uk/50/9e/509ee727f5f018709763ac1d7f8e61cef60caf55a58d1f56fcac78d77e246d2e.jpg)Eruption](https://web.archive.org/web/20080811000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_nemesis_themedeck#deck3 "Click to view 'Eruption'.")
 *   [![Breakdown](https://i.ormos.uk/44/3f/443f017ee5a963d44052bb076e7fad2703fc1843f9404fc81449c9a5d585a60b.jpg)Breakdown](https://web.archive.org/web/20080811000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_nemesis_themedeck#deck4 "Click to view 'Breakdown'.")
 
+<div class="drop-cap">
+
 E**dge out the competition** 
+
+</div>
 
 ...with the *Nemesis* expansion for the **Magic: The Gatherin**g trading card game. 
 

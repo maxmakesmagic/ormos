@@ -177,7 +177,11 @@ render_recovery:
   - Bladewing's Thrall
   occurrences: 127
 ---
+<div class="drop-cap">
+
 The last week has been, shall we say, a mixed bag.
+
+</div>
 
 See, I went to a sci-fi / fantasy convention last weekend. (No, not a Star Trek convention—just a regular old literary SF con.) I had a great time, got some books signed, and even got to hang out (and swap **Magic** stories!) with one of my favorite authors. I was even convinced, after some cajoling, to try on some clothing, or "garb."
 

@@ -84,7 +84,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
+<div class="drop-cap">
+
 Welcome, one and all, to another edition, installment, and update (all at once!) of From the Lab. As usual, I'll be bringing casual wackiness to the various **Magic** players who roam the Internet. Today is a very special day for me personally. As faithful readers may know by now, I am not too keen on the menace called "non-theme weeks," and technically we're amidst one right now. However, for the second time in the total history of this column, From the Lab has directly landed on that pseudo-holiday, April Fool's Day.
+
+</div>
 
 ![](https://i.ormos.uk/f2/4c/f24cab6c444ee3e554341c1e27a568f6c0728447e3a1a2988eed7f689c7ea0bb.jpg)
 

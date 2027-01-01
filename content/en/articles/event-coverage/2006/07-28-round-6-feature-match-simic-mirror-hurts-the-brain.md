@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ## Antonino De Rosa vs. Paul Rietzl
 
+<div class="drop-cap">
+
 Antonino and Paul knew they would be playing each other this round since they're both 2-0 in their pod, which isn't surprising since they're both very good with likely the two best decks in the pod. It is a green-blue-red mirror in which Paul has a very solid deck with small guys and lots of card drawing, while Antonino has lots of mana acceleration and large men. After talking to both of them, each considered himself the favorite.
+
+</div>
 
 ### Game 1
 

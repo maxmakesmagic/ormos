@@ -76,7 +76,11 @@ archive_source:
   sha256: 283e52d5d215fa698b2af69e6b2b062e5ef82a66e0ecce7e9be39645b1028fa5
 render_recovery: []
 ---
+<div class="drop-cap">
+
 The Invitational field for Essen has finally been settled...yeah, yeah...I know you thought it had already been settled, but a funny thing happened on the way to the world's largest gaming convention. Every year there is a little bit of a shuffle as some players cannot make the tournament for various reasons and slots then pass down. Reigning World Champion Makihito Mihara can barely find time to attend Pro Tours due to the demands of his job, so the invitation to play one weekend after Valencia was politely declined. 
+
+</div>
 
 ![Makihito Mihara and Olivier Ruel no! Craig Jones yes!](https://i.ormos.uk/d1/e7/d1e77007035ac93e6ebfc7e03e27ba712f11527d15089718adf166b3947536a2.jpg)
 

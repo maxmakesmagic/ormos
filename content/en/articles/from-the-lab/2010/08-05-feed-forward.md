@@ -128,7 +128,11 @@ render_recovery:
   - Twitch
   occurrences: 102
 ---
+<div class="drop-cap">
+
 Hello and welcome to the Lab once again. As you know, it's Feedback Week here under the big top, and I for one am excited. Not only am I stoked to share some crazy ideas from my readers, I want to take some time to share my thoughts on feedback as it pertains to the column.
+
+</div>
 
 ![](https://i.ormos.uk/e3/5f/e35f80446d3d84c840ff81a0b19647c45b5c52043a17b8129373f4fa92a4b047.jpg)
 

@@ -52,7 +52,11 @@ archive_source:
   sha256: 13389b2841e53331e03136eed63df47500ad20088622cead00753760e646f6da
 render_recovery: []
 ---
+<div class="drop-cap">
+
 Welcome to **Wallpaper of the Week**! This week's wallpaper features Chris Rahn's [Nylea, God of the Hunt](https://web.archive.org/web/20131002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nylea%2C+God+of+the+Hunt) from *Theros*. Enjoy.
+
+</div>
 
 <table><tbody><tr><td><img alt="Nylea, God of the Hunt" src="https://i.ormos.uk/64/f5/64f5ae1ab45d33a81633a8c01d1237303bdd0e177249b57f8b5cfe529ff520d4.jpg"></td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Nylea, God of the Hunt" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Nylea%2C+God+of+the+Hunt"></div>&#10;			</div>&#10;			</td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 

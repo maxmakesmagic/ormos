@@ -71,7 +71,11 @@ render_recovery:
   - Thrill of the Hunt
   occurrences: 45
 ---
+<div class="drop-cap">
+
 In tribute of the timeshifted cards, we brought back the Quick Hits questions of coverages past. Check back later this weekend for more.
+
+</div>
 
   
   

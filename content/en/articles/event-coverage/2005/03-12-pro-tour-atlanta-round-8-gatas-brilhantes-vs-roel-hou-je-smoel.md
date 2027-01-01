@@ -45,7 +45,11 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/19/9c/199c1f91a802bb2d46ecae9d4c4a0ef1b7ada8c96b4d2d6796d5f6070d634e0a.jpg)*When you're a PT champion, apparently you glow.*
 
+<div class="drop-cap">
+
 At this point, Shu Komuro needs little introduction to most players. Kai Budde was a little confused about who he was when the feature match was called, but once you win a Pro Tour, people other than Kai tend to remember your name -- at least for a little while (sorry, Michael Loconto).
+
+</div>
 
 Komuro's teammates are not as well known as he is, but Ichirou Shimura finished in the Top 4 of Seattle with S.A.I last year before abandoning that squad for this new one after they finished in the Top 4 of Grand Prix-Osaka. Their third, Tomohide Sasagawa, Top 8'd Grand Prix-Shizuoka as his most prominent individual finish.
 
